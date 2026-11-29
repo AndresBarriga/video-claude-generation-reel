@@ -6,7 +6,7 @@ import { Persona, Asegurador, Soga, accChapar, sogaChapar, aparato, Lupa, Sello,
 import { Gym, PuestoG, VS, XA, I, P0, IRENE, DANI, ROJO, TAB, Grande, COL, golpe, cl, type P } from "./G3comun";
 
 /** Fotograma en que se bloquea el grigri en el gancho. */
-export const FB = 15;
+export const FB = 24;
 /** Tirón de Irene: sube la cuerda hasta FB y ahí se queda clavada (rebote corto). */
 export const tiron = (f: number) => (f < FB ? 0.1 + 0.26 * suave(f / FB) : 0.36 - 0.05 * Math.exp(-(f - FB) / 5) * Math.cos((f - FB) * 1.4));
 /** Plano del gancho (también se usa para cerrar el bucle). */
@@ -35,6 +35,7 @@ export const GGancho: React.FC<P> = () => {
     <>
       <PlanoChapa f={f} />
       <Grande t="¡CUERDA!" top={930} k={12} tam={140} />
+      {f > FB && <Grande t="NO SALE CUERDA" top={800} k={f - FB} tam={54} fondo={ROJO} color="#fff" />}
       <Sello x={700} y={1190} k={(f - FB - 1) / 6} s={0.8} />
     </>
   );

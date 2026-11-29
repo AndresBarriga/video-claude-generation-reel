@@ -1,16 +1,19 @@
-// E81 · escena nueva tras la 4 (≈15 s). CTA 1: «COMENTA TEST» con una captura real del test de chapaje (paso 4/9, A/B) en un móvil.
+// E81 · escena final (29-nov). CTA: «COMENTA TEST» con una captura real del test de chapaje (paso 4/9, A/B) en un móvil; bucle al fotograma 0.
 // Zona segura 430–1530 px; el móvil se ve entero y el rótulo entra antes que él.
 import React from "react";
-import { Img, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Img, staticFile, useCurrentFrame } from "remotion";
+import { bucle } from "../../piezas/kit";
+import { PlanoChapa } from "./G3Gancho";
 import { COL, F, pop, Grande, type P } from "./G3comun";
 
 const AB: React.FC<{ l: string; x: number }> = ({ l, x }) => (
   <div style={{ position: "absolute", left: x, bottom: 12, width: 46, height: 46, borderRadius: 23, background: COL.crema, color: COL.tinta, fontFamily: F, fontWeight: 900, fontSize: 32, display: "flex", alignItems: "center", justifyContent: "center", border: `4px solid ${COL.tinta}` }}>{l}</div>
 );
-export const GTest: React.FC<P> = () => {
-  const f = useCurrentFrame(), e = pop(f - 6);
+export const GTest: React.FC<P> = ({ d }) => {
+  const f = useCurrentFrame(), e = pop(f - 6), b = bucle(f, d, 12);
   return (
     <>
+      <AbsoluteFill style={{ opacity: 1 - b }}>
       <div style={{ position: "absolute", inset: 0, background: "#0E1726" }} />
       <Grande t="COMENTA TEST" top={470} k={f - 2} tam={118} />
       <div style={{ position: "absolute", top: 640, left: 0, right: 0, textAlign: "center", fontFamily: F, fontWeight: 800, fontSize: 46, color: "#fff", opacity: Math.min(1, Math.max(0, (f - 8) / 6)) }}>test de chapaje · 9 preguntas · 2 min</div>
@@ -26,6 +29,8 @@ export const GTest: React.FC<P> = () => {
         </div>
         <div style={{ fontFamily: F, fontWeight: 800, fontSize: 38, color: "#fff", marginTop: 24, lineHeight: 1.1 }}>Una de estas dos cintas está en back-clip. Tócala.</div>
       </div>
+      </AbsoluteFill>
+      {b > 0 && <AbsoluteFill style={{ opacity: b }}><PlanoChapa f={0} /><Grande t="¡CUERDA!" top={930} k={12} tam={140} /></AbsoluteFill>}
     </>
   );
 };

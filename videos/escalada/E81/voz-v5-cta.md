@@ -11,3 +11,7 @@ Mismo ElevenLabs («Danny», ajustes v4). Cuatro tomas sueltas; el resto de voz.
 Hecho en el repo (29-nov): `G3Test.tsx` (escena nueva), `GCta` con «COMENTA TEST» grande (y=950, zona segura), guion y sonido actualizados. Pendiente: audio nuevo → `npm run voz -- E81 --audio ruta` + `python3 tools/alinear-fw.py E81`, render, `qa-final`, hoja.
 Antes de publicar: LinkDM activo en el post de E81 con la palabra TEST (variantes TEST/test/Test) y probar el DM desde otra cuenta.
 Medir: comentarios por 1.000 vistas frente a E79 (5 con 64K) y E80. Gancho y CTA cambian a la vez: el efecto no se separa.
+
+
+## Actualización 29-nov (tarde)
+Sin CTA a mitad. Tomas necesarias: A (gancho nuevo), D, C (cierre «Comenta TEST…»). La toma B ya no hace falta. Gancho: la cuerda corre, tirón, grigri bloquea → «NO SALE CUERDA» (bloqueo a 0,8 s). Escena final = móvil «COMENTA TEST» con bucle al gancho.

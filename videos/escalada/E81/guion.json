@@ -54,16 +54,6 @@
   },
   {
    "tipo": "texto",
-   "visual": "gTest",
-   "bloque": "cta",
-   "texto": "Si chapas tú, comenta TEST y te mando el test de chapaje. Ahora, las tres reglas.",
-   "claves": [
-    "comenta",
-    "TEST"
-   ]
-  },
-  {
-   "tipo": "texto",
    "visual": "gUno",
    "bloque": "pasos",
    "texto": "Uno: la mano de freno no suelta nunca la cuerda.",
@@ -103,7 +93,7 @@
   },
   {
    "tipo": "cta",
-   "visual": "gCta",
+   "visual": "gTest",
    "bloque": "cta",
    "texto": "Comenta TEST y te mando el test de chapaje: nueve preguntas, dos minutos.",
    "claves": [
