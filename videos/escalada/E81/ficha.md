@@ -23,15 +23,15 @@
 ## Publicación
 **Portada:** `portada.jpg` — «CAER Y ASEGURAR · 3/3» + «DAR CUERDA RÁPIDO CON EL GRIGRI» + el puesto con pulgar e índice + «SIN QUITARLE EL FRENO».
 
-**Pie:**
-¿Tu grigri se bloquea cuando tu compañero va a chapar? Así se da cuerda rápido sin quitarle el freno 👇
+**Pie (29-nov, con CTA TEST):**
+Tu compañero va a chapar y tu grigri se bloquea. Así se da cuerda rápido sin quitarle el freno 👇
 Agarrar el grigri entero parece la solución, pero si sujetas el aparato o la leva no puede frenar. El pulgar en la leva es para un instante, no para ir agarrado.
-Mándaselo a quien te asegura 🧗‍♀️
+Comenta TEST y te mando el test de chapaje: 9 preguntas, 2 minutos 🧗‍♀️
 #escalada #escaladadeportiva #grigri #asegurar #ultimopegue
 
 (Comprobar en Instagram que #grigri y #asegurar estén en 10K–500K publicaciones antes de publicar.)
 
-**Comentario fijado:** «¿Cómo das cuerda cuando van a chapar: agarras el grigri o pulgar solo un instante? Cierre de la serie «Caer y asegurar» (1/3 frenada según la pared, 2/3 lo que no es una frenada blanda).»
+**Comentario fijado:** «Comenta TEST y te mando el test de chapaje (9 preguntas, 2 min). Y dime: ¿cómo das cuerda cuando van a chapar, agarras el grigri o pulgar solo un instante?» (cierre de la serie «Caer y asegurar»)
 
 ## Resultado
 (pendiente)
