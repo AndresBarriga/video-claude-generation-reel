@@ -35,3 +35,6 @@ Mándaselo a quien te asegura 🧗‍♀️
 
 ## Resultado
 (pendiente)
+
+## Cambios 29-nov (CTA «comenta TEST» + gancho)
+Motivo: «Comenta TEST» solo como comentario fijado no funcionó (13 DMs en LinkDM en 5 posts; 1 email). Ahora va dentro del vídeo: gancho «Tu compañero va a chapar y tu grigri se bloquea.» · escena `gTest` tras la 4 (captura del test) · tarjeta más corta · cierre «Comenta TEST…» (sin «Mándaselo»). Estado: guion y escenas listos; falta la voz nueva (ver `voz-v5-cta.md`). Hoja de contacto revisada con voz simulada.

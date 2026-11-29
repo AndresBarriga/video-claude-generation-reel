@@ -13,6 +13,7 @@
   { "nombre": "zas", "inicio": { "escena": "gUno" }, "duracion": 0.5, "volumen": 0.3 },
   { "nombre": "roce", "inicio": { "escena": "gDos", "palabra": "instante,", "mas": 0.1 }, "duracion": 0.8, "volumen": 0.35 },
   { "nombre": "clic", "inicio": { "escena": "gTres", "palabra": "chapa,", "mas": 0.05 }, "duracion": 0.3, "volumen": 0.6 },
+  { "nombre": "zas", "inicio": { "escena": "gTest" }, "duracion": 0.5, "volumen": 0.3 },
   { "nombre": "clic", "inicio": { "escena": "gTarjeta" }, "duracion": 0.4, "volumen": 0.4 },
   { "nombre": "zas", "inicio": { "escena": "gCta", "final": true, "mas": -0.6 }, "duracion": 0.5, "volumen": 0.3 }
  ]

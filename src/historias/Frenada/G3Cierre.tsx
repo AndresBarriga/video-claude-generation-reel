@@ -1,9 +1,8 @@
 // E81 · escenas 8-9. Tarjeta para guardar (fija ≥2,5 s; técnica de Petzl, «otro aparato: su manual») y cierre:
-// Irene sigue subiendo con la chapa hecha, Dani atento, «Mándaselo a quien te asegura» + «CAER Y ASEGURAR · 3/3», y bucle al fotograma 0.
+// Irene sigue subiendo con la chapa hecha, Dani atento, «COMENTA TEST» + «CAER Y ASEGURAR · 3/3», y bucle al fotograma 0.
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { Persona, Asegurador, Soga, accEscalar, porChapas, aparato, bucle } from "../../piezas/kit";
-import { Envio } from "../../piezas/kit/Montaje";
 import { Gym, VS, XA, I, P0, IRENE, DANI, COL, F, pop, Grande, ROJO, type P } from "./G3comun";
 import { PlanoChapa } from "./G3Gancho";
 
@@ -46,7 +45,7 @@ export const GTarjeta: React.FC<P> = () => {
   );
 };
 export const GCta: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fM = pal("mándaselo") ?? 4, b = bucle(f, d, 12);
+  const f = useCurrentFrame(), fM = pal("comenta") ?? 4, b = bucle(f, d, 12);
   const sube = accEscalar(VS, P0.y, P0.y - 140, Math.min(1, f / 60));
   return (
     <>
@@ -55,8 +54,9 @@ export const GCta: React.FC<P> = ({ d, pal }) => {
         <Soga pts={porChapas(VS, aparato(VS, XA), I + 1, sube.p)} />
         <Persona p={sube.p} ang={sube.ang} aspecto={IRENE} cara="alivio" />
       </Gym>
-      {b < 0.5 && <Grande t="CAER Y ASEGURAR · 3/3" top={1080} k={f - 2} tam={60} fondo={COL.amarillo} />}
-      {b < 0.5 && <Envio a="quien te asegura" k={(f - fM + 4) / 8} top={1240} />}
+      {b < 0.5 && <Grande t="CAER Y ASEGURAR · 3/3" top={850} k={f - 2} tam={44} fondo={COL.crema} />}
+      {b < 0.5 && <Grande t="COMENTA TEST" top={950} k={f - fM + 3} tam={112} />}
+      {b < 0.5 && <Grande t="test de chapaje · 9 preguntas · 2 min" top={1150} k={f - fM + 9} tam={44} fondo={COL.crema} />}
       {b > 0 && <AbsoluteFill style={{ opacity: b }}><PlanoChapa f={0} /><Grande t="¡CUERDA!" top={930} k={12} tam={140} /></AbsoluteFill>}
     </>
   );
