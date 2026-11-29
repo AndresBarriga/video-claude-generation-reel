@@ -21,7 +21,7 @@ export const PlanoChapa: React.FC<{ f: number; lupa?: number }> = ({ f, lupa = 1
         <Persona p={P0} ang={a.ang} aspecto={IRENE} cara="esfuerzo" tiembla={bloq ? Math.sin(f * 2) * 2 : 0} />
       </Gym>
       <Lupa x={540} y={1330} r={200} fondo="#F4F8FC" k={lupa}>
-        <g transform={`translate(${golpe(f, FB, 10)} 0) scale(0.36) translate(-600 -1000)`}>
+        <g transform={`translate(${golpe(f, FB, 10)} 0) scale(0.28) translate(-640 -880)`}>
           <PuestoG modo="normal" corre={corre} da={bloq ? 0 : 0.5 + 0.5 * Math.sin(f / 2)} leva={rojo > 0.5 ? ROJO : undefined} />
           {rojo > 0 && <circle cx={TAB.x + 60} cy={TAB.y - 80} r={330} fill="none" stroke={ROJO} strokeWidth={22} strokeDasharray="40 22" opacity={rojo} />}
         </g>
@@ -53,7 +53,7 @@ export const GArregla: React.FC<P> = ({ pal }) => {
         <Persona p={P0} ang={accChapar(VS, P0, I, 0.36 + 0.2 * suave((f - fA) / 30)).ang} aspecto={IRENE} cara="esfuerzo" />
       </Gym>
       <Lupa x={700} y={1130} r={250} fondo="#F4F8FC" k={(f - 4) / 6}>
-        <g transform="scale(0.42) translate(-610 -1000)">
+        <g transform="scale(0.31) translate(-640 -880)">
           <PuestoG modo={agarra > 0.5 ? "mal" : "normal"} corre={corre} otra={agarra <= 0.5} />
         </g>
         {agarra > 0 && agarra < 1 && <circle cx={0} cy={0} r={240 * (1 - agarra) + 20} fill="none" stroke={COL.amarillo} strokeWidth={10} />}

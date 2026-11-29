@@ -3,8 +3,8 @@
 // La mano de freno está SIEMPRE dibujada en la cuerda (abajo).
 import React from "react";
 import { interpolate, useCurrentFrame } from "remotion";
-import { Foco } from "../../piezas/kit";
-import { PP, PuestoG, Marca, Contexto, ROJO, TAB, golpe, cl, type P } from "./G3comun";
+import { Foco, Lupa, Persona, Asegurador, caeSuelo, POSE } from "../../piezas/kit";
+import { PP, PuestoG, Marca, Contexto, ROJO, TAB, VS, XA, P0, IRENE, DANI, golpe, cl, type P } from "./G3comun";
 
 const Flecha: React.FC<{ x: number; y: number; o: number; dy: number }> = ({ x, y, o, dy }) => o <= 0 ? null : (
   <g opacity={Math.min(1, o)} transform={`translate(${x} ${y - dy})`}>
@@ -31,6 +31,19 @@ export const GGolpe: React.FC<P> = ({ pal, d }) => {
     </>
   );
 };
+/** Consecuencia: si cae ahora, el freno anulado no la para y va al suelo (lupa pequeña a la izquierda). */
+const CaeSuelo: React.FC<{ k: number }> = ({ k }) => {
+  const c = caeSuelo(VS, Math.max(0, k), P0, POSE.cae, P0.x - 24);
+  return (
+    <Lupa x={205} y={1250} r={200} fondo="#EAF1F8" k={Math.min(1, (k + 6) / 6)}>
+      <g transform={`scale(0.4) translate(${-(XA + 40)} ${-(P0.y + VS.suelo) / 2})`}>
+        <path d={`M-600 ${VS.suelo} H900 V${VS.suelo + 400} H-600 Z`} fill="#2F6FD6" />
+        <Asegurador via={VS} x={XA} aspecto={DANI} alza={1} feed={0} comba={0.05} cara="miedo" />
+        <Persona p={{ x: c.x, y: c.y }} ang={c.ang} aspecto={IRENE} cara="miedo" rot={c.rot} />
+      </g>
+    </Lupa>
+  );
+};
 export const GAgarra: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), fE = (pal("entero") ?? 12) - 2, fL = (pal("aprietas") ?? Math.round(d * 0.5)) - 2, fN = (pal("anulas") ?? Math.round(d * 0.7)) - 3;
   // medio segundo (15 fotogramas) de cuerda corriendo por el aparato; después queda quieta, en rojo: no hay desenlace
@@ -46,6 +59,8 @@ export const GAgarra: React.FC<P> = ({ pal, d }) => {
       {f < fL && <Marca t="AGARRADO ENTERO" ok={false} top={430} k={f - fE} />}
       {f >= fL && f < fN && <Marca t="LEVA APRETADA" ok={false} top={430} k={f - fL + 2} />}
       {f >= fN && <Marca t="FRENO ANULADO" ok={false} top={430} k={f - fN + 2} tam={76} />}
+      {f >= fN && <CaeSuelo k={(f - fN) * 1.15} />}
+      {f >= fN + 8 && <Marca t="SI CAE, AL SUELO" ok={false} top={1470} k={f - fN - 8} tam={60} />}
       {void interpolate}{void cl}
     </>
   );
