@@ -15,3 +15,5 @@ Medir: comentarios por 1.000 vistas frente a E79 (5 con 64K) y E80. Gancho y CTA
 
 ## Actualización 29-nov (tarde)
 Sin CTA a mitad. Tomas necesarias: A (gancho nuevo), D, C (cierre «Comenta TEST…»). La toma B ya no hace falta. Gancho: la cuerda corre, tirón, grigri bloquea → «NO SALE CUERDA» (bloqueo a 0,8 s). Escena final = móvil «COMENTA TEST» con bucle al gancho.
+
+Audio v5 recibido (29-nov 11:09, Danny v4): 36,6 s tras apretar silencios; sincronizado con faster-whisper (105/110 palabras); final.mp4 renderizado (−15,1 LUFS, pico −1,4). Aviso: negro de ~0,13 s a 31,5 s (transición al final), pendiente de revisar.
