@@ -10,12 +10,12 @@ const AB: React.FC<{ l: string; x: number }> = ({ l, x }) => (
   <div style={{ position: "absolute", left: x, bottom: 12, width: 46, height: 46, borderRadius: 23, background: COL.crema, color: COL.tinta, fontFamily: F, fontWeight: 900, fontSize: 32, display: "flex", alignItems: "center", justifyContent: "center", border: `4px solid ${COL.tinta}` }}>{l}</div>
 );
 export const GTest: React.FC<P> = ({ d }) => {
-  const f = useCurrentFrame(), e = pop(f - 6), b = bucle(f, d, 12);
+  const f = useCurrentFrame(), e = pop(f), b = bucle(f, d, 12);
   return (
     <>
       <AbsoluteFill style={{ opacity: 1 - b }}>
       <div style={{ position: "absolute", inset: 0, background: "#0E1726" }} />
-      <Grande t="COMENTA TEST" top={470} k={f - 2} tam={118} />
+      <Grande t="COMENTA TEST" top={470} k={f + 4} tam={118} />
       <div style={{ position: "absolute", top: 640, left: 0, right: 0, textAlign: "center", fontFamily: F, fontWeight: 800, fontSize: 46, color: "#fff", opacity: Math.min(1, Math.max(0, (f - 8) / 6)) }}>test de chapaje · 9 preguntas · 2 min</div>
       <div style={{ position: "absolute", left: 190, width: 700, top: 735, height: 765, borderRadius: 58, background: "#0B1220", border: "10px solid #E8EEF7", boxShadow: "0 18px 0 rgba(0,0,0,.35)", transform: `scale(${e})`, padding: "34px 30px", boxSizing: "border-box" }}>
         <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
