@@ -27,3 +27,13 @@ Montar la reunión, comunicación con palabras acordadas, rapel (E46). Público 
 ## Vídeos que salen
 - **E86 «La vía está hecha. Ahora viene lo peligroso»** (piloto del recurso 1: anillas = el cambio de sistema).
 - Carrusel «¿Te fiarías?» (recurso 2).
+
+## 30-nov · Andrés: reels primero (carrusel más adelante), sin rapel; el paso a paso sí vale con el formato
+Seis ideas con enfoques distintos (verificar mecánica antes de cada guion):
+1. **«Estás desatado a 25 metros»** (info, paso a paso en 3): anclarte → pasar la cuerda (con un bucle antes de soltar el nudo) → atarte y comprobar antes de quitar el cabo. Contador «DESATADO: 0:12» como reloj. Gancho: plano de Irene arriba, sin el ocho, solo el cabo.
+2. **«¿Te tienes que desatar?»** (juego rápido): salen reuniones una a una (mosquetones, cuernos, anilla, maillón, químico, un solo punto) y 1,5 s para decidir sí/no antes de la respuesta. Retención por juego; comentario «¿cuántas acertaste?».
+3. **«3 errores en la reunión que parecen bien hechos»** (así no / así): se te cae la cuerda al pasarla · te vuelves a atar a la anilla del portamaterial o con el ocho sin repasar · quitas el cabo antes de que te tensen («¡te tengo!»).
+4. **«La anilla que te corta la cuerda»** (rayos X / causa visible): hacer top-rope directo en las anillas las gasta → surco con canto vivo; solución: top-rope en tus cintas, solo el último baja por la reunión. Verificar desgaste y la recomendación.
+5. **«Llegas arriba y hay un solo seguro»** (dilema, comentarios): parabolt oxidado y solo; ¿te bajas de ahí, refuerzas con la última chapa o dejas un mosquetón? Pregunta que obliga a elegir bando.
+6. **«¿Me tienes?» — el malentendido en la cadena** (historia real + regla): el escalador cree que le bajan, el asegurador cree que rapela y le quita el seguro. Caso real verificado del AAC; regla: hablarlo en el suelo y no soltar el cabo hasta notar la cuerda tensa.
+Orden propuesto: 1 → 3 → 2 → 6 → 4 → 5 (alternar con otros temas).
