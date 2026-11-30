@@ -1,13 +1,13 @@
-// E85 · escena 4 (rehook «pasa todo el rato»): fichas de informes que no paran de caer (las 4 primeras, casos reales del AAC:
-// solo lugar y altura; el resto, en blanco: «hay muchos más»), el anillo «MÁS DE LA MITAD», y al decir «extremo» el anillo
+// E85 · escena 4 (rehook «pasa todo el rato»): fichas de informes que caen una tras otra (5 casos reales del AAC: solo lugar y altura)
+// y el sello «CASI 80 al descolgar, en diez años» (AAC, Know the Ropes 2013), luego el anillo «MÁS DE LA MITAD»; al decir «accidentes» el anillo
 // sube y abajo el grigri en grande: el cabo corre y se escapa en «pasó».
 import React from "react";
 import { interpolate, useCurrentFrame } from "remotion";
 import { Svg, COL, F, pop, ROJO, T, GrigriCabo, type P } from "./comun";
 
 const ci = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
-const FICHAS: [string, string, string][] = [["COLORADO", "7,5 m", "cuerda recortada"], ["CALIFORNIA", "12 m", "dos tobillos rotos"], ["IDAHO", "10 m", "vía de 33 m"], ["YOSEMITE", "7,5 m", "cuerda recortada"]];
-const N = 14;
+const FICHAS: [string, string, string][] = [["COLORADO", "7,5 m", "cuerda recortada"], ["CALIFORNIA", "12 m", "dos tobillos rotos"], ["IDAHO", "10 m", "vía de 33 m"], ["YOSEMITE", "7,5 m", "cuerda recortada"], ["RUMNEY", "8 m", "cuerda de rocódromo"]];
+const N = FICHAS.length;
 
 export const DDato: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), fM = pal("mitad") ?? Math.round(d * 0.4), fA = pal("accidentes") ?? fM + 14, fP = pal("pasó") ?? Math.round(d * 0.85);
@@ -20,11 +20,11 @@ export const DDato: React.FC<P> = ({ pal, d }) => {
     <>
       <div style={{ position: "absolute", inset: 0, background: f >= fP ? "radial-gradient(circle at 50% 60%, #FFFFFF 0%, #F6D9D2 85%)" : "radial-gradient(circle at 50% 45%, #FFFFFF 0%, #DCE7F2 80%)" }} />
       <Svg>
-        {[...Array.from({ length: N }, (_, i) => i).filter((i) => i >= FICHAS.length), 0, 1, 2, 3].map((i) => {
-          const k = f - i * 5, real = i < FICHAS.length, fila = i % 5;
-          const y = interpolate(k, [0, 8], [-400, 560 + fila * 200 + Math.floor(i / 5) * 40], ci), x = 540 + ((i * 137) % 220) - 110, rot = ((i * 53) % 14) - 7;
+        {Array.from({ length: N }, (_, i) => i).map((i) => {
+          const k = f - i * 7, real = true, fila = i % 5;
+          const y = interpolate(k, [0, 8], [-400, 540 + fila * 205], ci), x = 540 + ((i * 137) % 220) - 110, rot = ((i * 53) % 14) - 7;
           if (k < 0) return null;
-          const [lugar, m, nota] = real ? FICHAS[i] : ["", "", ""];
+          const [lugar, m, nota] = FICHAS[i];
           return (
             <g key={i} transform={`translate(${x} ${y - 1200 * fuera}) rotate(${rot}) scale(${real ? 1 : 0.92})`} opacity={1 - fuera}>
               <rect x={-310} y={-110} width={620} height={230} rx={18} fill={COL.crema} stroke={T} strokeWidth={8} />
@@ -38,6 +38,11 @@ export const DDato: React.FC<P> = ({ pal, d }) => {
             </g>
           );
         })}
+        {f >= N * 7 + 4 && <g opacity={1 - fuera} transform={`translate(540 1020) rotate(-8) scale(${pop((f - N * 7 - 4) * 1.4) * (1 + 0.15 * Math.max(0, 1 - (f - N * 7 - 4) / 5))})`}>
+          <rect x={-330} y={-95} width={660} height={190} rx={26} fill={ROJO} stroke={T} strokeWidth={10} />
+          <text y={-10} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={78} fill="#fff">CASI 80</text>
+          <text y={62} textAnchor="middle" fontFamily={F} fontWeight={800} fontSize={40} fill="#fff">al descolgar, en diez años</text>
+        </g>}
         {fuera > 0 && <g transform={`translate(540 ${880 - 330 * sube}) scale(${pop((f - fM + 10) * 1.2) * (1 - 0.38 * sube)})`}>
           <circle r={R} fill="none" stroke="#fff" strokeWidth={86} /><circle r={R} fill="none" stroke={T} strokeWidth={6} opacity={0.2} />
           <circle r={R} fill="none" stroke={ROJO} strokeWidth={86} strokeDasharray={`${anillo * L} ${L}`} transform="rotate(-90)" />
