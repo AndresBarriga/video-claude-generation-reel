@@ -7,7 +7,7 @@
 - **Aprendizajes:** —
 
 ## Publicación
-**Portada:** `portada.jpg` (Irene bajando, contador SUELO/CUERDA).
+**Portada:** `portada.jpg` (propia, plantilla `DescuelguePortada`, datos `E85P`): «SEGURIDAD · DESCOLGAR» + «TE BAJAN… Y SE ACABA LA CUERDA» + Irene empezando a caer, SUELO 7 / CUERDA 0 y el extremo saliendo del grigri + «3 COSAS PARA QUE NO TE PASE».
 
 **Pie:**
 Te están bajando y la cuerda se acaba antes que la vía 😬 Pasa más de lo que crees: en los informes del Club Alpino Americano, más de la mitad de los accidentes al descolgar acaban con el extremo de la cuerda pasando por el aparato.
