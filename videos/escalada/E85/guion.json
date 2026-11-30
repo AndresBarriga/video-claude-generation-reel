@@ -1,0 +1,109 @@
+{
+ "id": "E85",
+ "titulo": "Te están bajando y se acaba la cuerda",
+ "nicho": "escalada",
+ "plantilla": "Descuelgue",
+ "formato": "fijo",
+ "verificado": true,
+ "apertura": "A",
+ "fuentes": [
+  "AAC, Know the Ropes: Lowering (2013): «more than half of all lowering accidents reported in Accidents in the past decade» acabaron con el extremo pasando por el aparato; cuerda corta, primera causa; nudo de tope; vigilar la marca central. https://publications.americanalpineclub.org/articles/13201212427",
+  "AAC, The Prescription abril 2026: «Lowering errors are a leading cause of climbing accidents». City of Rocks 2023: vía de 33 m que pide 70 m; ~10 m; murió.",
+  "AAC 2018, Devils Head (Colorado): cuerda de 80 m recortada, creía >70, medía ~55; nudo quitado para atarse y no repuesto; ~7,5 m. https://publications.americanalpineclub.org/articles/13201214868",
+  "AAC 2018, Sugarloaf (California): ~12 m, fracturas en ambos tobillos. https://publications.americanalpineclub.org/articles/13201214820",
+  "Petzl, Cuerda demasiado corta: «haga SIEMPRE un nudo en la punta de la cuerda»."
+ ],
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "dGancho",
+   "bloque": "gancho",
+   "texto": "Te están bajando. Te quedan diez metros hasta el suelo… y tres de cuerda.",
+   "claves": [
+    "diez",
+    "tres"
+   ],
+   "pausa": 2.8
+  },
+  {
+   "tipo": "texto",
+   "visual": "dHecha",
+   "bloque": "dentro",
+   "texto": "Y la vía ya estaba hecha.",
+   "claves": [
+    "hecha."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "dCausas",
+   "bloque": "causa",
+   "texto": "Una vía más alta de lo que creías. Una cuerda prestada que nadie sabe exactamente cuánto mide. O una que se ha ido recortando.",
+   "claves": [
+    "alta",
+    "prestada",
+    "recortando."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "dDato",
+   "bloque": "giro",
+   "texto": "Y no es raro: en los informes del Club Alpino Americano, más de la mitad de los accidentes al descolgar se produjeron porque el extremo de la cuerda pasó por el aparato.",
+   "claves": [
+    "mitad",
+    "extremo"
+   ],
+   "cifras": [
+    "más de la mitad"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "dUno",
+   "bloque": "pasos",
+   "texto": "Uno: conoce la longitud real de tu cuerda. Si no es tuya, pregunta. Si se ha cortado, ya no mide lo que ponía.",
+   "claves": [
+    "longitud",
+    "pregunta.",
+    "cortado,"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "dDos",
+   "bloque": "pasos",
+   "texto": "Dos: comprueba la altura de la vía. Para bajarte necesitas el doble. Y si la marca del centro pasa por el grigri antes de la reunión, no llega.",
+   "claves": [
+    "altura",
+    "doble.",
+    "marca",
+    "llega."
+   ],
+   "cifras": [
+    "32 m × 2 = 64 m"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "dTres",
+   "bloque": "pasos",
+   "texto": "Tres: nudo en el extremo. Siempre. Así, si la cuerda se termina, el extremo no pasará por el grigri.",
+   "claves": [
+    "nudo",
+    "Siempre.",
+    "grigri."
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "dCierre",
+   "bloque": "cta",
+   "texto": "Y quien te asegura también tiene que vigilar el extremo de la cuerda. Y mándaselo a quien te asegura.",
+   "claves": [
+    "vigilar",
+    "mándaselo"
+   ]
+  }
+ ]
+}
