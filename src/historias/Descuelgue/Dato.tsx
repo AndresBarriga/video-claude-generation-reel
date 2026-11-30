@@ -1,47 +1,60 @@
-// E85 · escena 4 (rehook «pasa todo el rato»): fichas de informes de accidentes que caen una tras otra (casos reales del AAC,
-// solo lugar y altura), luego el anillo «MÁS DE LA MITAD» de los accidentes al descolgar y el extremo pasando por el aparato.
+// E85 · escena 4 (rehook «pasa todo el rato»): fichas de informes que no paran de caer (las 4 primeras, casos reales del AAC:
+// solo lugar y altura; el resto, en blanco: «hay muchos más»), el anillo «MÁS DE LA MITAD», y al decir «extremo» el anillo
+// sube y abajo el grigri en grande: el cabo corre y se escapa en «pasó».
 import React from "react";
 import { interpolate, useCurrentFrame } from "remotion";
-import { Lupa } from "../../piezas/kit";
-import { Svg, COL, F, pop, ROJO, NAR, T, GrigriCabo, type P } from "./comun";
+import { Svg, COL, F, pop, ROJO, T, GrigriCabo, type P } from "./comun";
 
 const ci = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const FICHAS: [string, string, string][] = [["COLORADO", "7,5 m", "cuerda recortada"], ["CALIFORNIA", "12 m", "dos tobillos rotos"], ["IDAHO", "10 m", "vía de 33 m"], ["YOSEMITE", "7,5 m", "cuerda recortada"]];
+const N = 14;
 
 export const DDato: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), fM = pal("mitad") ?? Math.round(d * 0.45), fE = pal("extremo") ?? Math.round(d * 0.8);
+  const f = useCurrentFrame(), fM = pal("mitad") ?? Math.round(d * 0.4), fA = pal("accidentes") ?? fM + 14, fP = pal("pasó") ?? Math.round(d * 0.85);
   const anillo = interpolate(f, [fM - 4, fM + 14], [0, 0.56], ci), fuera = interpolate(f, [fM - 10, fM - 2], [0, 1], ci);
+  const sube = 1 - Math.pow(1 - interpolate(f, [fA + 4, fA + 16], [0, 1], ci), 3);
   const R = 230, L = 2 * Math.PI * R;
+  // cabo: baja desde que sube el anillo y se acaba justo en «pasó»; luego sale disparado
+  const cabo = f < fP ? interpolate(f, [fA + 10, fP], [420, 0], ci) : -(f - fP) * 26;
   return (
     <>
-      <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 45%, #FFFFFF 0%, #DCE7F2 80%)" }} />
+      <div style={{ position: "absolute", inset: 0, background: f >= fP ? "radial-gradient(circle at 50% 60%, #FFFFFF 0%, #F6D9D2 85%)" : "radial-gradient(circle at 50% 45%, #FFFFFF 0%, #DCE7F2 80%)" }} />
       <Svg>
-        {FICHAS.map(([lugar, m, nota], i) => {
-          const k = f - i * 7, y = interpolate(k, [0, 9], [-500, 560 + i * 245], ci), rot = (i % 2 ? 1 : -1) * 3;
-          return k < 0 ? null : (
-            <g key={lugar} transform={`translate(${540 + (i % 2 ? 50 : -50)} ${y - 900 * fuera}) rotate(${rot})`} opacity={1 - fuera}>
+        {[...Array.from({ length: N }, (_, i) => i).filter((i) => i >= FICHAS.length), 0, 1, 2, 3].map((i) => {
+          const k = f - i * 5, real = i < FICHAS.length, fila = i % 5;
+          const y = interpolate(k, [0, 8], [-400, 560 + fila * 200 + Math.floor(i / 5) * 40], ci), x = 540 + ((i * 137) % 220) - 110, rot = ((i * 53) % 14) - 7;
+          if (k < 0) return null;
+          const [lugar, m, nota] = real ? FICHAS[i] : ["", "", ""];
+          return (
+            <g key={i} transform={`translate(${x} ${y - 1200 * fuera}) rotate(${rot}) scale(${real ? 1 : 0.92})`} opacity={1 - fuera}>
               <rect x={-310} y={-110} width={620} height={230} rx={18} fill={COL.crema} stroke={T} strokeWidth={8} />
               <rect x={-310} y={-110} width={620} height={52} rx={18} fill={T} />
               <text x={-284} y={-73} fontFamily={F} fontWeight={800} fontSize={28} fill="#fff">ACCIDENTE AL DESCOLGAR · INFORME</text>
-              <text x={-284} y={20} fontFamily={F} fontWeight={900} fontSize={62} fill={T}>{lugar}</text>
-              <text x={284} y={20} textAnchor="end" fontFamily={F} fontWeight={900} fontSize={66} fill={ROJO}>{m}</text>
-              <text x={-284} y={88} fontFamily="Figtree" fontWeight={700} fontSize={40} fill="#5A6478">{nota}</text>
+              {real ? <>
+                <text x={-284} y={20} fontFamily={F} fontWeight={900} fontSize={62} fill={T}>{lugar}</text>
+                <text x={284} y={20} textAnchor="end" fontFamily={F} fontWeight={900} fontSize={66} fill={ROJO}>{m}</text>
+                <text x={-284} y={88} fontFamily="Figtree" fontWeight={700} fontSize={40} fill="#5A6478">{nota}</text>
+              </> : [0, 1, 2].map((r) => <rect key={r} x={-284} y={-20 + r * 40} width={[460, 380, 300][r]} height={18} rx={9} fill="#D8CFC1" />)}
             </g>
           );
         })}
-        {fuera > 0 && <g transform={`translate(540 880) scale(${pop((f - fM + 10) * 1.2)})`}>
+        {fuera > 0 && <g transform={`translate(540 ${880 - 330 * sube}) scale(${pop((f - fM + 10) * 1.2) * (1 - 0.38 * sube)})`}>
           <circle r={R} fill="none" stroke="#fff" strokeWidth={86} /><circle r={R} fill="none" stroke={T} strokeWidth={6} opacity={0.2} />
           <circle r={R} fill="none" stroke={ROJO} strokeWidth={86} strokeDasharray={`${anillo * L} ${L}`} transform="rotate(-90)" />
           <text y={-10} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={84} fill={T}>MÁS DE</text>
           <text y={80} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={84} fill={T}>LA MITAD</text>
-          <text y={R + 110} textAnchor="middle" fontFamily="Figtree" fontWeight={700} fontSize={40} fill="#5A6478">de los accidentes al descolgar</text>
-          <text y={R + 160} textAnchor="middle" fontFamily="Figtree" fontWeight={700} fontSize={34} fill="#5A6478">informes del Club Alpino Americano</text>
+          <g opacity={1 - sube}>
+            <text y={R + 110} textAnchor="middle" fontFamily="Figtree" fontWeight={700} fontSize={40} fill="#5A6478">de los accidentes al descolgar</text>
+            <text y={R + 160} textAnchor="middle" fontFamily="Figtree" fontWeight={700} fontSize={34} fill="#5A6478">informes del Club Alpino Americano</text>
+          </g>
         </g>}
-        {void NAR}
+        {sube > 0 && <g opacity={Math.min(1, sube * 1.5)} transform={`translate(${540 + (f >= fP && f < fP + 9 ? Math.sin((f - fP) * 2.6) * 12 : 0)} ${1230 - 60 * (1 - sube)})`}>
+          <rect x={-420} y={-330} width={840} height={560} rx={40} fill="#fff" stroke={T} strokeWidth={8} opacity={0.9} />
+          <clipPath id="dato-clip"><rect x={-420} y={-330} width={840} height={560} rx={40} /></clipPath>
+          <g clipPath="url(#dato-clip)"><g transform="translate(0 -70) scale(0.85)"><GrigriCabo cabo={cabo} corre={f * 36} /></g></g>
+          {f >= fP - 2 && <g transform={`translate(250 -200) scale(${pop(f - fP + 2)})`}><circle r={62} fill={ROJO} stroke={T} strokeWidth={7} /><text y={24} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={70} fill="#fff">✗</text></g>}
+        </g>}
       </Svg>
-      <Lupa x={860} y={1430} r={140} fondo="#F6D9D2" k={(f - fE + 4) / 6}>
-        <g transform="scale(0.4) translate(0 40)"><GrigriCabo cabo={Math.max(-40, 160 - (f - fE) * 14)} corre={f * 30} /></g>
-      </Lupa>
     </>
   );
 };
