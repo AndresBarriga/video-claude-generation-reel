@@ -193,5 +193,9 @@
  "E82": {
   "corto": "No eres débil: aprietas demasiado",
   "desc": "Réplica de estructura de @climb_at_life: no te cargas por falta de fuerza sino por apretar de más con los brazos doblados; 3 reglas para colgarte gastando menos (según propuesta v3; ficha pendiente en el chat de producción)."
+ },
+ "E85": {
+  "corto": "Te están bajando y se acaba la cuerda",
+  "desc": "Descuelgue en deportiva: la cuerda se acaba antes que la vía; marca central, cuánto mide tu cuerda y la vía, nudo en el extremo. Contador de cuerda + rebobinado (formato E60)."
  }
 }

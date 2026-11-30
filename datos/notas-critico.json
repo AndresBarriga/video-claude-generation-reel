@@ -270,5 +270,12 @@
     "orig": 6,
     "fase": "propuesta v1 (6; envío 5)",
     "hist": "25-nov v1 6"
+  },
+  "E85": {
+    "nota": 7,
+    "envio": 6.5,
+    "version": "propuesta",
+    "fecha": "2026-11-30",
+    "nota_breve": "plano final contradecía la mecánica; gancho con dos medidas; sin caso real (aplicado en v2)"
   }
 }
