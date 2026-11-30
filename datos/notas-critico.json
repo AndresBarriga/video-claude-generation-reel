@@ -277,5 +277,12 @@
     "version": "propuesta",
     "fecha": "2026-11-30",
     "nota_breve": "plano final contradecía la mecánica; gancho con dos medidas; sin caso real (aplicado en v2)"
+  },
+  "E86": {
+    "nota": 6.5,
+    "envio": 7,
+    "version": "propuesta",
+    "fecha": "2026-11-30",
+    "nota_breve": "orden del gancho al revés; regla «siempre dos cosas» falsa (aplicado en v2)"
   }
 }

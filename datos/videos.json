@@ -197,5 +197,9 @@
  "E85": {
   "corto": "Te están bajando y se acaba la cuerda",
   "desc": "Descuelgue en deportiva: la cuerda se acaba antes que la vía; marca central, cuánto mide tu cuerda y la vía, nudo en el extremo. Contador de cuerda + rebobinado (formato E60)."
+ },
+ "E86": {
+  "corto": "Reunión de anillas: desatarte sin caerte",
+  "desc": "Serie Reuniones 1: maniobra en reunión de anillas en 3 pasos (anclarte, pasar con bucle chapado, cargar antes de soltar) con el fallo de cada paso; marcador «qué te sujeta»."
  }
 }
