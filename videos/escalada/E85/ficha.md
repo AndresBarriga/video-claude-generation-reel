@@ -1,5 +1,5 @@
 # E85 — Te están bajando… y se acaba la cuerda
-- **Estado:** renderizado 30-nov (52,6 s, qa-final OK: −14,9 LUFS, pico −1,1 dBTP). Voz de Andrés (ElevenLabs «Danny», v4; texto final suyo, 165 palabras), silencios apretados y pausa de la caída alargada a 2,8 s; sincronía con `alinear-fw.py` (163/165). Pendiente: OK de Andrés y publicar.
+- **Estado:** v2 renderizada 30-nov (gancho en 3 planos por palabra: cerca → abierto con cota de 10 m → grigri a pantalla completa; rebobinado con símbolo ◀◀; madeja en mariposa; cinta métrica en el paso 1). v1: renderizado 30-nov (52,6 s, qa-final OK: −14,9 LUFS, pico −1,1 dBTP). Voz de Andrés (ElevenLabs «Danny», v4; texto final suyo, 165 palabras), silencios apretados y pausa de la caída alargada a 2,8 s; sincronía con `alinear-fw.py` (163/165). Pendiente: OK de Andrés y publicar.
 - **Formato:** info-seguridad con cuerda (H14), plantilla `Descuelgue` (kit). Hilo visual: barras SUELO/CUERDA + lupa del grigri con el cabo. Gancho: la cuerda se acaba a 7 m, caída en dos planos (empieza a caer → suelo, entra por arriba, KO con ojos en X y pierna al revés, sin sangre), rebobina. Causas (vía alta, prestada, recortada) → dato AAC «más de la mitad» → 3 pasos → cierre espejo con el nudo que para.
 - **Propuesta:** `propuesta.md` (v4). Crítico v1: 7/10, envío 6,5 (todo aplicado).
 - **Fuentes:** ver `guion.json` (AAC Know the Ropes 2013; AAC 2026; informes Devils Head, Sugarloaf, Swan Slab, City of Rocks; Petzl).
@@ -19,4 +19,4 @@ Mándaselo a quien te asegura 🧗
 
 #escalada #escaladadeportiva #seguridadenescalada #grigri #escaladaenroca
 
-**Comentario fijado:** En Colorado, a un escalador le bajaban con una cuerda que creía de más de 70 m: medía 55 (se había ido recortando). Tenía nudo en el extremo… pero su asegurador lo deshizo para atarse y no lo volvió a hacer. ¿Lo revisáis cada vez?
+**Comentario fijado:** ¿Nudo en el extremo siempre, o solo cuando la vía «parece larga»? Sed sinceros 👀

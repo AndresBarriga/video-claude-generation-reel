@@ -5,20 +5,29 @@ import { interpolate, useCurrentFrame } from "remotion";
 import { Svg, COL, F, pop, ROJO, NAR, T, type P } from "./comun";
 
 const ci = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
-/** Madeja de cuerda (pantalla). `tag` = etiqueta colgando. */
-export const Madeja: React.FC<{ x: number; y: number; s?: number; tag?: string; tagCol?: string; tachado?: boolean }> = ({ x, y, s = 1, tag, tagCol = COL.crema, tachado }) => (
-  <g transform={`translate(${x} ${y}) scale(${s})`}>
-    <ellipse cx={0} cy={150} rx={200} ry={34} fill="#000" opacity={0.12} />
-    {Array.from({ length: 11 }).map((_, i) => <g key={i}><ellipse cx={(i - 5) * 9} cy={(i % 3) * 4} rx={160} ry={118} fill="none" stroke={T} strokeWidth={24} /><ellipse cx={(i - 5) * 9} cy={(i % 3) * 4} rx={160} ry={118} fill="none" stroke={i % 2 ? NAR : "#E85A14"} strokeWidth={14} /></g>)}
-    <path d="M-40 112 Q-90 150 -170 140" stroke={T} strokeWidth={26} fill="none" strokeLinecap="round" /><path d="M-40 112 Q-90 150 -170 140" stroke={NAR} strokeWidth={16} fill="none" strokeLinecap="round" />
-    {tag && <g transform="translate(120 60) rotate(10)">
-      <path d="M-10 -40 L30 0" stroke={T} strokeWidth={6} />
-      <rect x={20} y={-10} width={230} height={110} rx={20} fill={tagCol} stroke={T} strokeWidth={8} />
-      <text x={135} y={68} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={66} fill={T}>{tag}</text>
-      {tachado && <path d="M34 30 L236 64" stroke={ROJO} strokeWidth={14} strokeLinecap="round" />}
-    </g>}
-  </g>
-);
+/** Cuerda plegada en mariposa (pantalla): lazos en U que cuelgan de una atadura con vueltas, y dos cabos arriba.
+ *  `mueve` = balanceo (grados). `tag` = etiqueta colgando. */
+export const Madeja: React.FC<{ x: number; y: number; s?: number; tag?: string; tagCol?: string; tachado?: boolean; mueve?: number }> = ({ x, y, s = 1, tag, tagCol = COL.crema, tachado, mueve = 0 }) => {
+  const lazos = Array.from({ length: 9 }, (_, i) => { const w = 230 - i * 9, h = 260 + (i % 3) * 18 - i * 6, dx = (i - 4) * 7;
+    return `M${-38 + dx} -70 C${-w - 30 + dx} ${h * 0.25} ${-w + 20 + dx} ${h} ${dx} ${h} C${w - 20 + dx} ${h} ${w + 30 + dx} ${h * 0.25} ${38 + dx} -70`; });
+  const cabos = ["M-20 -110 C-50 -160 -110 -150 -140 -175", "M20 -110 C60 -165 120 -160 150 -190"];
+  const cu = (d: string, k: string | number, c = NAR) => <g key={k}><path d={d} stroke={T} strokeWidth={26} fill="none" strokeLinecap="round" /><path d={d} stroke={c} strokeWidth={15} fill="none" strokeLinecap="round" /><path d={d} stroke="#FFC79E" strokeWidth={3} fill="none" strokeDasharray="10 16" /></g>;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s}) rotate(${mueve})`}>
+      <ellipse cx={0} cy={310} rx={190} ry={26} fill="#000" opacity={0.1} />
+      {lazos.map((d, i) => cu(d, i, i % 2 ? NAR : "#E85A14"))}
+      {cabos.map((d, i) => cu(d, "c" + i))}
+      <rect x={-62} y={-130} width={124} height={92} rx={26} fill="#E85A14" stroke={T} strokeWidth={8} />
+      {[-104, -82, -60].map((yy) => <path key={yy} d={`M-58 ${yy} Q0 ${yy + 14} 58 ${yy}`} stroke={T} strokeWidth={5} fill="none" opacity={0.6} />)}
+      {tag && <g transform="translate(70 -40) rotate(10)">
+        <path d="M-10 -20 L30 0" stroke={T} strokeWidth={6} />
+        <rect x={20} y={-10} width={230} height={110} rx={20} fill={tagCol} stroke={T} strokeWidth={8} />
+        <text x={135} y={68} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={66} fill={T}>{tag}</text>
+        {tachado && <path d="M34 30 L236 64" stroke={ROJO} strokeWidth={14} strokeLinecap="round" />}
+      </g>}
+    </g>
+  );
+};
 const Tijera: React.FC<{ x: number; y: number; abre: number }> = ({ x, y, abre }) => (
   <g transform={`translate(${x} ${y})`}>
     {[1, -1].map((s) => <g key={s} transform={`rotate(${s * (8 + 22 * abre)})`}><path d="M0 0 L-190 8" stroke={T} strokeWidth={26} strokeLinecap="round" /><path d="M0 0 L-190 8" stroke="#C9D1D8" strokeWidth={14} strokeLinecap="round" /><circle cx={70} cy={s * 28} r={36} fill="none" stroke={T} strokeWidth={22} /><circle cx={70} cy={s * 28} r={36} fill="none" stroke={ROJO} strokeWidth={12} /></g>)}
@@ -52,13 +61,14 @@ export const DCausas: React.FC<P> = ({ pal, d }) => {
         </g>}
         {fase === 1 && <g>
           <Titulo t="CUERDA PRESTADA" k={k} />
-          <Madeja x={520} y={1060} s={1.3 + 0.03 * Math.sin(k / 3)} tag="¿? m" />
+          <Madeja x={520} y={900} s={1.15} mueve={4 * Math.sin(k / 6)} tag="¿? m" />
+          {[0, 1, 2].map((i) => { const t = ((k + i * 14) % 42) / 42; return <text key={i} x={360 + i * 170} y={720 - t * 160} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={90} fill={T} opacity={Math.sin(t * Math.PI)}>?</text>; })}
           <g transform={`translate(270 760) scale(${pop(k - 6)})`}><rect x={-170} y={-60} width={360} height={110} rx={50} fill="#fff" stroke={T} strokeWidth={7} /><text x={10} y={18} textAnchor="middle" fontFamily={F} fontWeight={800} fontSize={48} fill={T}>¿Cuánto mide?</text></g>
           <g transform={`translate(820 1430) scale(${pop(k - 22)})`}><rect x={-140} y={-56} width={280} height={104} rx={50} fill={COL.amarillo} stroke={T} strokeWidth={7} /><text x={0} y={16} textAnchor="middle" fontFamily={F} fontWeight={800} fontSize={48} fill={T}>Ni idea.</text></g>
         </g>}
         {fase === 2 && <g>
           <Titulo t="CUERDA RECORTADA" k={k} />
-          <Madeja x={470} y={1040} s={1.3} tag="70 m" />
+          <Madeja x={470} y={900} s={1.15} mueve={2 * Math.sin(k / 7)} tag="70 m" />
           {cortes > 0 && <g transform={`translate(540 1440) scale(${pop(k - 15)})`}><rect x={-230} y={-66} width={460} height={110} rx={30} fill={ROJO} stroke={T} strokeWidth={7} /><text x={0} y={16} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={60} fill="#fff">MIDE {70 - cortes * 4} m</text></g>}
           <Tijera x={860} y={860} abre={abre} />
           {Array.from({ length: cortes }).map((_, i) => <path key={i} d={`M${760 + i * 40} ${1000 + ((k - 6 - i * 9) * 12) % 500} l40 70`} stroke={NAR} strokeWidth={22} strokeLinecap="round" />)}

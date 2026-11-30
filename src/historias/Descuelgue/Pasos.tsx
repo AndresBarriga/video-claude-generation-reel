@@ -26,15 +26,20 @@ const Bocadillo: React.FC<{ x: number; y: number; t: string; k: number; fondo?: 
 
 export const DUno: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), fP = pal("pregunta.") ?? Math.round(d * 0.4), fC = pal("cortado,") ?? Math.round(d * 0.7);
-  const cinta = f >= fC + 6;
+  const cinta = f >= fC + 6, fL = pal("longitud") ?? 10, u = interpolate(f, [fL, fL + 30], [0, 1], ci), w = 620 * u;
   return (
     <>
       <Lamina />
       <Svg>
-        <Madeja x={500} y={900} s={1.4} tag="70 m" tachado={cinta} />
-        {cinta && <g transform={`translate(640 1130) rotate(-6) scale(${pop(f - fC - 6)})`}><rect x={-10} y={-10} width={300} height={110} fill={COL.amarillo} stroke={T} strokeWidth={6} opacity={0.95} /><text x={140} y={70} textAnchor="middle" fontFamily="Figtree" fontWeight={800} fontSize={64} fill={T}>64 m ✓</text></g>}
-        <Bocadillo x={300} y={560} t="¿Cuánto mide?" k={f - fP + 2} />
-        <Bocadillo x={780} y={680} t="Pues…" k={f - fP - 12} fondo={COL.amarillo} />
+        <Madeja x={500} y={720} s={1.1} mueve={3 * Math.sin(f / 7)} tag="70 m" tachado={cinta} />
+        {u > 0 && <g>
+          <rect x={150} y={1290} width={w} height={56} fill={COL.amarillo} stroke={T} strokeWidth={6} />
+          {Array.from({ length: Math.floor(w / 40) }).map((_, i) => <path key={i} d={`M${170 + i * 40} 1292 v${i % 5 ? 16 : 30}`} stroke={T} strokeWidth={4} />)}
+          <rect x={90} y={1270} width={90} height={96} rx={18} fill="#2B3039" stroke={T} strokeWidth={6} />
+          <g transform={`translate(${150 + w} 1318)`}><rect x={-6} y={-70} width={210} height={74} rx={18} fill={cinta ? COL.verde : "#fff"} stroke={T} strokeWidth={6} /><text x={99} y={-18} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={50} fill={cinta ? "#fff" : T}>{Math.round(64 * u)} m{cinta ? " ✓" : ""}</text></g>
+        </g>}
+        {f < fC + 4 && <Bocadillo x={290} y={1170} t="¿Cuánto mide?" k={f - fP + 2} />}
+        {f < fC + 4 && <Bocadillo x={790} y={1170} t="Pues…" k={f - fP - 12} fondo={COL.amarillo} />}
       </Svg>
       <Contador3 n={1} k={f} />
     </>
