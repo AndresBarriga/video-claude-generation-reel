@@ -37,3 +37,5 @@ Seis ideas con enfoques distintos (verificar mecánica antes de cada guion):
 5. **«Llegas arriba y hay un solo seguro»** (dilema, comentarios): parabolt oxidado y solo; ¿te bajas de ahí, refuerzas con la última chapa o dejas un mosquetón? Pregunta que obliga a elegir bando.
 6. **«¿Me tienes?» — el malentendido en la cadena** (historia real + regla): el escalador cree que le bajan, el asegurador cree que rapela y le quita el seguro. Caso real verificado del AAC; regla: hablarlo en el suelo y no soltar el cabo hasta notar la cuerda tensa.
 Orden propuesto: 1 → 3 → 2 → 6 → 4 → 5 (alternar con otros temas).
+
+**Feedback de Andrés (30-nov):** 1 sí (maniobra mítica de reunión + apuntar fallos) → E86 · 2 es «tipos de reunión», pero el formato test/quiz no le convence: buscar otra forma · 3 refuerza la 1 (errores que la complementan; puede ir dentro de E86 o como secuela) · 4 buena · 5 buena (la que más le gusta) · 6 no descartar: «¿me tienes?» u otros errores parecidos de comunicación.
