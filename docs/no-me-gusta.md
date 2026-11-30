@@ -104,3 +104,4 @@ Registro acumulativo. **Léelo antes de escribir un guion o enseñar un vídeo.*
 - 2026-11-25 · E81: con el grigri, «bloquear» es también su función de seguridad (Petzl). «Se bloquea al dar» vale en el gancho, pero la explicación debe distinguir frenar cuando no toca (molesto) de anular el frenado (peligroso).
 - 2026-11-25 · E80: un vídeo de seguridad que solo dice «esto no» no deja nada al novato: decir también qué es lo bueno (sin el cómo exacto). Y no quemar escenarios: «roca» y rocódromo se estaban repitiendo; cada vídeo de una serie en un sitio distinto.
 - 2026-11-30: «Cómo caer / piernas al caer» como tema nuevo: no, está muy machacado.
+- 2026-11-30 (E85): una caída de 1 m no da miedo; el gancho necesita altura (≈10 m) y ver la caída entera hasta el suelo.

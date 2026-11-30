@@ -1,4 +1,4 @@
-# E85 «Te están bajando… y se acaba la cuerda» — propuesta v3 (30-nov)
+# E85 «Te están bajando… y se acaba la cuerda» — propuesta v4 (30-nov)
 Seguridad con cuerda, deportiva en roca. Hermano de E46 (rapel, 73K/229 seg.) pero en el gesto de todos los días: **el descuelgue**. Recurso de las referencias: contador/medidor sobre la cuerda + rebobinado (como E60, nuestro mejor seg./1k).
 
 ## Mensaje primero
@@ -9,6 +9,9 @@ Seguridad con cuerda, deportiva en roca. Hermano de E46 (rapel, 73K/229 seg.) pe
 - **Se identifica:** en la cadena, «¡bájame!», bajando relajado mirando el paisaje.
 
 ## Hechos (verificados, informes del American Alpine Club)
+- **Frecuencia:** en *Accidents* (AAC, 2003–2013) «more than half of all lowering accidents» acabaron con el extremo pasando por el aparato; «nearly 80 lowering incidents» en una década; causas: cuerda corta (la primera), malentendido, mala aseguración, fallo de reunión. AAC 2026: «Lowering errors are a leading cause of climbing accidents». (…/articles/13201212427 · americanalpineclub.org/news/2026/4/13/the-prescriptionapril)
+- **Sugarloaf, California (2017):** se fue por el extremo a ~12 m; fracturas en los dos tobillos, cóccix y vértebra. (…/13201214820)
+- **City of Rocks, Idaho (2023):** vía de 33 m que pide cuerda de 70; la cuerda se salió del aparato, ~10 m, murió dos días después. (AAC 2026)
 - **Devils Head, Colorado (2017):** cuerda de 80 m recortada; el escalador creía tener «más de 70», medía «just over 55». Le bajaban y se fue por el extremo: ~7,5 m, lesión de columna y lesiones internas, helicóptero y cirugía. Tenía nudo en el extremo, pero el asegurador lo deshizo para atarse y **no lo volvió a hacer**. (publications.americanalpineclub.org/articles/13201214868)
 - **Rumney, New Hampshire (2016):** cuerda de 40 m «cortada a una longitud para rocódromo» en una vía de ~23 m; el extremo pasó a 8–9 m del suelo; lesión en las piernas. (…/13201214329)
 - **Yosemite, 3-jul-2017:** dos accidentes el mismo día con cuerdas «cortadas intencionadamente»; uno de 30 m en una vía de 18 m (caída ~7,5 m). (…/13201214633)
@@ -23,18 +26,20 @@ Seguridad con cuerda, deportiva en roca. Hermano de E46 (rapel, 73K/229 seg.) pe
 4. «El accidente más tonto de la escalada pasa cuando ya has terminado.»
 5. «¿Cuánto mide la vía que acabas de hacer? Si no lo sabes, mira esto.»
 
-## Guion v3 (Andrés 30-nov: fuera Yosemite 1999; «conoce la longitud: a veces se corta») · ≈42 s
+## Guion v4 (Andrés 30-nov: más altura y caída que dé miedo; la cuerda cortada es un punto, no el centro; marca central sí como consejo) · ≈44 s
 | # | s | Se ve | Se dice |
 |---|---|---|---|
-| 1 | 0–3 | Ella bajando. Dos barras: **SUELO 4 m** y **CUERDA 3…2…1**. El cabo serpentea hacia el grigri. Titular: **TE ESTÁN BAJANDO / Y SE ACABA LA CUERDA** | Te están bajando. El suelo, a cuatro metros. La cuerda… a tres. |
-| 2 | 3–6 | El cabo sale del grigri; corte seco («¡PLAF!» + polvo). «◀◀ REBOBINA». | Y la cuerda se acaba antes que la vía. |
-| 3 | 6–10 | Etiqueta «70 m» en el saco; la cinta métrica recorre la cuerda y se para en **55**. | Porque no todas las cuerdas que ponen setenta siguen midiendo setenta. |
-| 4 | 10–16 | Tijera cortando una punta gastada, otra vez, otra vez (70 → 66 → 60 → 55). Luego una cuerda «de rocódromo» metida en la mochila para roca. | Cada vez que se gasta una punta, se corta. Y hay quien se lleva a roca la cuerda corta del rocódromo. |
-| 5 | 16–24 | Rehook con caso: Colorado. Rótulos: «creía: +70 m» → «medía: 55 m». El asegurador se desata del nudo del extremo para atarse… y no lo vuelve a hacer. | En Colorado, un escalador creía tener más de setenta metros. Tenía cincuenta y cinco. Y el nudo del extremo, su asegurador lo había deshecho para atarse… y no lo volvió a hacer. |
-| 6 | 24–29 | **1/3** Etiqueta propia en la cuerda con los metros reales escrita a mano. | Uno: sabe cuánto mide tu cuerda. Si la has cortado, ya no mide lo que ponía. |
-| 7 | 29–34 | **2/3** La vía con su altura (reseña «32 m»); la cuerda doblada por la mitad tiene que pasar del suelo. | Dos: mira lo que mide la vía. Para bajarte necesitas el doble. |
-| 8 | 34–37 | **3/3** Nudo en el extremo ✓. | Tres: nudo en el extremo. Siempre. Y si te lo quitas, vuelve a hacerlo. |
-| 9 | 37–42 | Mismo plano del inicio: el cabo llega al grigri, **el nudo lo para**; ella queda colgada a 4 m, entera. Rótulo: **EL NUDO TE PARA**. | Antes de decir «bájame», mira el cabo. Y mándaselo a quien te baja. |
+| 1 | 0–3 | Ella bajando relajada, alto. Dos barras: **SUELO 10 m** y **CUERDA 3… 2… 1…** (la de cuerda se vacía antes). El cabo serpentea hacia el grigri. Titular: **TE ESTÁN BAJANDO / Y SE ACABA LA CUERDA** | Te están bajando. Quedan diez metros de vía… y tres de cuerda. |
+| 2 | 3–7 | El cabo sale del grigri. Caída larga, cámara siguiéndola; golpe seco (polvo, sin sangre). Queda tirada en el suelo, sin poder levantarse. Silencio 0,4 s. | — (pausa) |
+| 3 | 7–9 | «◀◀ REBOBINA» hasta la cadena. | Y la vía ya estaba hecha. |
+| 4 | 9–17 | Tres tarjetas que se ven, no cuentas: reseña «32 m» con cuerda de 60 (dibujo de la cuerda doblada que no llega al suelo) · cuerda prestada con «¿?» · tijera en la punta gastada. | Una vía más alta de lo que creías. Una cuerda que no es tuya y nadie sabe cuánto mide. O una que se ha ido recortando. |
+| 5 | 17–25 | Rehook «pasa todo el rato»: fichas de informe que caen una tras otra (Colorado, 7,5 m · California, 12 m, dos tobillos · Idaho, 10 m…). Rótulo: **MÁS DE LA MITAD**. | Y no es raro: en los informes de accidentes del club alpino americano, más de la mitad de los accidentes al descolgar acaban igual. El extremo, por el aparato. |
+| 6 | 25–30 | **1/3** Etiqueta en la cuerda con los metros reales; si es prestada, pregunta. | Uno: sabe cuánto mide la cuerda. Si no es tuya, pregunta. Si se ha cortado, ya no mide lo que ponía. |
+| 7 | 30–36 | **2/3** Reseña con la altura; mientras sube, la marca central pasa por el grigri antes de la reunión → «NO LLEGA». | Dos: mira lo que mide la vía; para bajarte necesitas el doble. Y si la marca del centro pasa por el grigri antes de la reunión, no llega. |
+| 8 | 36–39 | **3/3** Nudo en el extremo ✓. | Tres: nudo en el extremo. Siempre. |
+| 9 | 39–44 | Mismo plano del inicio, 10 m: el cabo llega al grigri, **el nudo lo para**; ella queda colgada, entera. Rótulo: **EL NUDO TE PARA**. | Antes de decir «bájame», mira el cabo. Y mándaselo a quien te baja. |
+
+Caso de Colorado (el nudo deshecho para atarse) queda como pie de foto o comentario fijado, no en el vídeo.
 
 Pie: pregunta genuina: «¿Alguna vez has bajado con la cuerda justa? ¿Qué pasó?» (caja de sustos → historias con permiso).
 
@@ -43,12 +48,14 @@ Kit de cuerda (`src/piezas/kit`): `REPARTO.ella` escala, `Asegurador` con grigri
 
 ## 4 preguntas
 1. **Gancho:** cuerda que se acaba a 4 m del suelo, con contador bajando; «tú» en la 1.ª frase; se entiende sin audio.
-2. **Rehook (≈16 s):** caso de Colorado: «creía +70, tenía 55» y el nudo que el asegurador deshizo.
+2. **Rehook (≈17 s):** «más de la mitad de los accidentes al descolgar acaban igual» + fichas de casos que caen.
 3. **Hasta el final:** progreso 1/3–3/3 y el plano final que repite el inicio con el nudo salvando.
-4. **Qué sabe la gente:** «nudo al final» lo han oído todos (E46 lo dejó en rapel); lo nuevo es que la cuerda se recorta y deja de medir lo que pone.
+4. **Qué sabe la gente:** «nudo al final» lo han oído todos (E46 lo dejó en rapel); lo nuevo es que pasa todo el rato y por causas tontas (vía más alta, cuerda prestada o recortada).
 
 Viralidad 13/14 (el caso es de EE. UU., no cercano; mejor una historia de seguidor con permiso si llega).
 
 **Crítico (v1):** 7/10, envío 6,5. Aplicado: plano final corregido (el nudo te deja colgado, no en el suelo), dos barras suelo/cuerda, caso real como rehook, «6 → 12» sin exagerar, qué hacer con la marca, «2 × 38 = 76 > 70», nudo como paso 3.
 
 **v3 (30-nov):** Andrés: fuera Yosemite 1999, insistir en que la cuerda se corta. Inspiración de una revisión externa: quitar la pregunta que repetía el gancho, tarjetas más visuales, la marca central fuera de los 3 pasos. Casos nuevos verificados en los informes del AAC.
+
+**v4 (30-nov, Andrés):** caída de 10 m que da miedo y queda en el suelo; causas variadas (no centrar en la cuerda cortada); marca central vuelve como parte del paso 2; estudio de frecuencia del AAC en vez de un solo caso.
