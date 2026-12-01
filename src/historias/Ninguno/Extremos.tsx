@@ -39,7 +39,7 @@ const NGanchoB: React.FC<P> = ({ pal, d }) => {
   return (
     <>
       <div style={{ position: "absolute", inset: 0, filter: congela ? "grayscale(0.6) brightness(0.85)" : undefined }}>
-        <Encuadre esc="arenisca" quien={MUNECOS.virginia} p={p} ang={ang} cuerda={[ABAJO, ANCLA, { ...cabo, sag: 30 }]} cara={atras > 0.2 ? "miedo" : "normal"} anclada={!suelta} cx={cx} cy={cy} z={z} extra={suelta && <path d={`M${nudo(p).x} ${nudo(p).y + 4} q-30 70 -6 140`} stroke="#3D7BE0" strokeWidth={8} fill="none" strokeLinecap="round" />} />
+        <Encuadre esc="gris" quien={MUNECOS.virginia} p={p} ang={ang} cuerda={[ABAJO, ANCLA, { ...cabo, sag: 30 }]} cara={atras > 0.2 ? "miedo" : "normal"} anclada={!suelta} cx={cx} cy={cy} z={z} extra={suelta && <path d={`M${nudo(p).x} ${nudo(p).y + 4} q-30 70 -6 140`} stroke="#3D7BE0" strokeWidth={8} fill="none" strokeLinecap="round" />} />
       </div>
       {congela && <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 50%, rgba(229,72,59,0) 35%, rgba(229,72,59,.5) 100%)" }} />}
       {f < 30 && <Grande t="SUELTA LA CINTA…" top={1330} k={12} tam={56} fondo="#1B1F26" color="#fff" />}

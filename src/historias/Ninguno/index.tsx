@@ -7,9 +7,9 @@ import { Sonidos } from "../../Sonidos";
 import type { P } from "./comun";
 import { NGancho, NCierre } from "./Extremos";
 import { NVirginia, NPilot } from "./Casos1";
-import { NArizona, NVermont } from "./Casos2";
+import { NVermont } from "./Casos2";
 
-const ESCENAS: Record<string, React.FC<P>> = { nGancho: NGancho, nVirginia: NVirginia, nPilot: NPilot, nArizona: NArizona, nVermont: NVermont, nCierre: NCierre };
+const ESCENAS: Record<string, React.FC<P>> = { nGancho: NGancho, nVirginia: NVirginia, nPilot: NPilot, nVermont: NVermont, nCierre: NCierre };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 
 export const Ninguno: React.FC<{ datos: Datos }> = ({ datos }) => {

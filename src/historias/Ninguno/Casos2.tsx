@@ -1,104 +1,58 @@
-// E89 · casos 3-4. Arizona: anclado a la reunión con una cinta; lupa: el mosquetón solo sujeta el NUDO de la cinta (hipótesis
-// del informe), reloj hasta 5:00, se mueve y se suelta. Vermont: pantalla partida: arriba «me baja», abajo «va a rapelar» y
-// se quita el arnés; se echa atrás y la cuerda corre suelta.
+// E89 · caso 3, Vermont (bosque de otoño) con CORTES arriba/abajo en vez de pantalla partida:
+// arriba, ella en la reunión piensa «me va a bajar» → abajo, su compañera piensa «va a rapelar» → abajo, el arnés cae al suelo
+// → arriba, suelta la cinta y se echa atrás → cae → reunión vacía.
 import React from "react";
-import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
-import { Plano, Persona, POSE, nudo, MosquetonGrande } from "../../piezas/kit";
-import { Encuadre, Caso, Falla, Vacio, MUNECOS, HIP, ANCLA, ABAJO, VN, cae, cuerdaBuena, F, T, ROJO, c01, type P } from "./comun";
+import { useCurrentFrame } from "remotion";
+import { Plano, Persona, POSE, nudo } from "../../piezas/kit";
+import { Encuadre, Caso, Falla, Vacio, MUNECOS, HIP, ANCLA, ABAJO, VN, cae, cuerdaBuena, toma, F, T, pop, type P } from "./comun";
+import { FondoOtono } from "./fondos";
 
-const ci = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
-/** Cinta de anclaje (mundo) del arnés a la reunión, con su nudo junto al mosquetón. `suelta` > 0 = se ha salido. */
-const Cinta: React.FC<{ p: { x: number; y: number }; suelta?: number }> = ({ p, suelta = 0 }) => {
-  const n = nudo(p), fin = { x: ANCLA.x - 10 - 40 * suelta, y: ANCLA.y + 30 + 120 * suelta };
-  return (<g>
-    <path d={`M${n.x} ${n.y} Q${(n.x + fin.x) / 2 - 20} ${(n.y + fin.y) / 2 + 10} ${fin.x} ${fin.y}`} stroke={T} strokeWidth={13} fill="none" strokeLinecap="round" />
-    <path d={`M${n.x} ${n.y} Q${(n.x + fin.x) / 2 - 20} ${(n.y + fin.y) / 2 + 10} ${fin.x} ${fin.y}`} stroke="#3D7BE0" strokeWidth={8} fill="none" strokeLinecap="round" />
-    <circle cx={fin.x} cy={fin.y} r={9} fill="#3D7BE0" stroke={T} strokeWidth={4} />
-    <ellipse cx={ANCLA.x - 4} cy={ANCLA.y + 18} rx={8} ry={14} fill="none" stroke="#C9D1D8" strokeWidth={5} />
-  </g>);
-};
-/** Primer plano (pantalla, centro 0,0): mosquetón de seguro cerrado y la cinta de anclaje (cinta cosida con su ojo).
- *  `bien` = el mosquetón ATRAVIESA el ojo de la cinta. Si no, el mosquetón está cerrado sin la cinta dentro y solo el NUDO
- *  queda trabado contra la puerta (hipótesis del informe); `sale` 0–1 = el nudo se escapa y la cinta cae. */
-const Detalle: React.FC<{ bien?: boolean; sale?: number }> = ({ bien, sale = 0 }) => {
-  const az = "#3D7BE0", azo = "#2A5BAE";
-  return (
-    <g>
-      {bien && <ellipse cx={-6} cy={70} rx={46} ry={70} fill="none" stroke={T} strokeWidth={30} />}
-      {bien && <ellipse cx={-6} cy={70} rx={46} ry={70} fill="none" stroke={az} strokeWidth={20} />}
-      <MosquetonGrande x={0} y={-30} s={0.9} rosca={1} />
-      {bien
-        ? <g><path d="M-6 140 L-6 360" stroke={T} strokeWidth={34} strokeLinecap="round" /><path d="M-6 140 L-6 360" stroke={az} strokeWidth={24} strokeLinecap="round" /></g>
-        : <g transform={`translate(${44 + 40 * sale} ${60 + 260 * sale * sale}) rotate(${-30 * sale})`}>
-            <ellipse cx={30} cy={60} rx={40} ry={62} fill="none" stroke={T} strokeWidth={30} /><ellipse cx={30} cy={60} rx={40} ry={62} fill="none" stroke={az} strokeWidth={20} />
-            <path d="M30 120 L30 330" stroke={T} strokeWidth={34} strokeLinecap="round" /><path d="M30 120 L30 330" stroke={az} strokeWidth={24} strokeLinecap="round" />
-            <circle r={40} fill={azo} stroke={T} strokeWidth={7} /><path d="M-24 -6 Q0 -22 24 -6 M-24 12 Q0 -4 24 12" stroke="#9CC3FF" strokeWidth={5} fill="none" />
-          </g>}
-    </g>
-  );
-};
-/** Tarjeta de comparación (pantalla). */
-const Tarjeta: React.FC<{ x: number; t: string; ok: boolean; k: number; children: React.ReactNode }> = ({ x, t, ok, k, children }) => k <= 0 ? null : (
-  <div style={{ position: "absolute", left: x, top: 700, width: 470, height: 720, borderRadius: 34, background: ok ? "#E3F5EA" : "#F9E1DC", border: `8px solid ${T}`, overflow: "hidden", transform: `scale(${Math.min(1, k / 6)})` }}>
-    <div style={{ background: ok ? "#2FB36B" : ROJO, color: "#fff", fontFamily: F, fontWeight: 900, fontSize: 46, textAlign: "center", padding: "8px 0" }}>{t}</div>
-    <svg width={470} height={640} viewBox="-235 -200 470 640">{children}</svg>
+/** Arnés (mundo): cayendo desde la cintura (u 0→1) hasta el suelo. */
+const Arnes: React.FC<{ x: number; y: number; u: number }> = ({ x, y, u }) => (
+  <g transform={`translate(${x} ${y + (VN.suelo - 14 - y) * u * u}) rotate(${u * 25})`}><ellipse rx={60} ry={14} fill="none" stroke="#F2C230" strokeWidth={10} /><ellipse cx={-30} cy={12} rx={26} ry={9} fill="none" stroke="#F2C230" strokeWidth={8} /><ellipse cx={30} cy={12} rx={26} ry={9} fill="none" stroke="#F2C230" strokeWidth={8} /></g>
+);
+const Nube: React.FC<{ t: string; k: number; col?: string; top?: number }> = ({ t, k, col = "#F7F4EE", top = 1180 }) => k <= 0 ? null : (
+  <div style={{ position: "absolute", left: 0, right: 0, top, display: "flex", justifyContent: "center", transform: `scale(${pop(k)})` }}>
+    <div style={{ background: col, border: `7px solid ${T}`, borderRadius: 60, padding: "14px 36px", fontFamily: F, fontWeight: 900, fontSize: 62, color: T, whiteSpace: "nowrap" }}>💭 {t}</div>
   </div>
 );
-
-export const NArizona: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), fC = pal("cinco") ?? Math.round(d * 0.3), fT = (pal("atravesaba") ?? Math.round(d * 0.5)) - 6, fS = (pal("salió.") ?? Math.round(d * 0.9)) - 4;
-  const mins = interpolate(f, [fC - 4, fC + 30], [0, 5], ci), sale = c01((f - fS) / 10);
-  if (f >= fS + 12) {
-    const k = f - fS - 12, c = cae(k);
-    if (k > 16) return (<><Vacio esc="desierto" k={k - 16} /><Caso n={3} lugar="ARIZONA" dato="18 m + 9 rodando · sobrevivió" k={20} /></>);
-    return (<><Encuadre esc="desierto" quien={MUNECOS.arizona} p={c.p} ang={c.ang} cara="miedo" anclada={false} extra={<Cinta p={c.p} suelta={1} />} /><Caso n={3} lugar="ARIZONA" dato="27 m" k={20} /></>);
-  }
-  const comp = f >= fT;
+/** Plano del suelo: la compañera (sin arnés desde `quita`). */
+const Suelo: React.FC<{ f: number; quita: number; z: number }> = ({ f, quita, z }) => {
+  const ase = { x: 380, y: VN.pie }, u = Math.min(1, Math.max(0, (f - quita) / 14));
+  const cx = 460, cy = VN.suelo - 420;
   return (
-    <>
-      <Encuadre esc="desierto" quien={MUNECOS.arizona} anclada={false} extra={<Cinta p={HIP.p} />} />
-      <Caso n={3} lugar="ARIZONA" dato="27 m" k={f + 4} />
-      {!comp && <Falla t="COLGADO DE SU CINTA" top={1430} k={f + 2} ok />}
-      {f >= fC - 4 && <div style={{ position: "absolute", top: 560, right: 50, fontFamily: F, fontWeight: 900, color: "#fff", background: "rgba(5,11,20,.85)", borderRadius: 28, padding: "6px 24px", textAlign: "center" }}>
-        <div style={{ fontSize: 30, opacity: 0.85 }}>COLGADO</div>
-        <div style={{ fontSize: 76 }}>{Math.floor(mins)}:{String(Math.floor((mins % 1) * 60)).padStart(2, "0")}</div>
-      </div>}
-      {comp && <AbsoluteFill style={{ background: "rgba(5,11,20,.45)" }} />}
-      <Tarjeta x={40} t="✓ ASÍ VA" ok k={f - fT}><Detalle bien /></Tarjeta>
-      <Tarjeta x={570} t="✗ ASÍ ESTABA" ok={false} k={f - fT - 4}><Detalle sale={sale} /></Tarjeta>
-      {comp && <div style={{ position: "absolute", top: 1440, left: 0, right: 0, textAlign: "center", fontFamily: "Figtree", fontWeight: 700, fontSize: 38, color: "#fff", textShadow: "0 3px 6px #000" }}>según el informe: solo el nudo quedó trabado</div>}
-    </>
+    <Plano via={VN} cx={cx} cy={cy} z={z * (1 + 0.03 * f / 30)} decorado="roca" cintas={false} fondo={<FondoOtono cx={cx} cy={cy} z={z} />}>
+      <Persona p={ase} ang={f >= quita ? { ...POSE.pie, brazoA: [150, 60] } : POSE.pie} aspecto={MUNECOS.companera} cara="normal" />
+      {f >= quita - 4 && <Arnes x={ase.x + 20} y={ase.y - 4} u={u} />}
+      {f < quita && <path d={`M${ase.x + 18} ${ase.y - 6} L${ABAJO.x + 60} ${ANCLA.y + 1100}`} stroke="#FF6A1F" strokeWidth={10} />}
+    </Plano>
   );
 };
-
-/** Arnés tirado en el suelo (mundo). */
-const ArnesSuelo: React.FC<{ x: number; y: number }> = ({ x, y }) => (
-  <g transform={`translate(${x} ${y})`}><ellipse rx={60} ry={14} fill="none" stroke="#F2C230" strokeWidth={10} /><ellipse cx={-30} cy={10} rx={26} ry={9} fill="none" stroke="#F2C230" strokeWidth={8} /><ellipse cx={30} cy={10} rx={26} ry={9} fill="none" stroke="#F2C230" strokeWidth={8} /></g>
-);
-const Nube: React.FC<{ x: number; y: number; t: string; k: number; col?: string }> = ({ x, y, t, k, col = "#F7F4EE" }) => k <= 0 ? null : (
-  <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%,-50%) scale(${Math.min(1, k / 6)})`, background: col, border: `7px solid ${T}`, borderRadius: 50, padding: "12px 30px", fontFamily: F, fontWeight: 900, fontSize: 54, color: T, whiteSpace: "nowrap" }}>{t}</div>
-);
 export const NVermont: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), fB = pal("bajarla.") ?? Math.round(d * 0.25), fR = pal("rapelar,") ?? Math.round(d * 0.55), fQ = pal("arnés.") ?? Math.round(d * 0.7), fA = (pal("atrás.") ?? Math.round(d * 0.88)) - 4;
-  const k = f - fA, c = k > 0 ? cae(k) : { p: HIP.p, ang: HIP.ang }, sinArnes = f >= fQ;
-  const ase = { x: 360, y: VN.pie };
+  const f = useCurrentFrame(), fS = pal("su") ?? Math.round(d * 0.35), fR = pal("rapelar,") ?? Math.round(d * 0.5), fQ = pal("quitó") ?? Math.round(d * 0.62), fE = pal("echó") ?? Math.round(d * 0.8), fA = (pal("atrás.") ?? Math.round(d * 0.9)) + 2;
+  const caso = <Caso n={3} lugar="VERMONT" dato={f > fA + 14 ? "al suelo · murió" : "al suelo"} k={f + 12} />;
+  if (f >= fA) {
+    const k = f - fA, c = cae(k);
+    if (k > 14) return (<><Vacio esc="bosque" k={k - 14} cuerda={[ABAJO, ANCLA, { x: HIP.p.x + 20, y: HIP.p.y + 220 + 10 * Math.sin(k / 4), sag: 40 }]} />{caso}</>);
+    return (<><Encuadre esc="bosque" quien={MUNECOS.vermont} p={c.p} ang={c.ang} cara="miedo" anclada={false} cuerda={[ABAJO, ANCLA, { ...nudo(c.p), sag: 20 }]} cx={HIP.p.x + 40} cy={HIP.p.y - 30} z={1.6} />{caso}</>);
+  }
+  const abajo = f >= fS - 2 && f < fE - 2;
+  if (abajo) return (
+    <>
+      <Suelo f={f} quita={fQ} z={f < fQ - 2 ? 1.9 : 1.35} />
+      {caso}
+      <Nube t="«VA A RAPELAR»" k={f - fR + 8} col="#FFE3A0" top={1150} />
+      {f >= fQ && <Falla t="SE QUITA EL ARNÉS" top={1330} k={f - fQ + 4} />}
+    </>
+  );
+  const cam = toma(f, [{ f0: 0, cx: HIP.p.x + 10, cy: HIP.p.y - 90, z: 2.3 }, { f0: fE - 2, cx: HIP.p.x + 40, cy: HIP.p.y - 30, z: 1.6 }]);
+  const atras = f >= fE ? Math.min(1, (f - fE) / 10) : 0;
   return (
     <>
-      <AbsoluteFill style={{ clipPath: "inset(0 0 52% 0)" }}>
-        <Encuadre esc="bosque" quien={MUNECOS.vermont} p={c.p} ang={c.ang} cara={k > 0 ? "miedo" : "normal"} anclada={k <= 0} cuerda={k > 0 ? [ABAJO, ANCLA, { ...nudo(c.p), sag: 20 }] : cuerdaBuena()} />
-      </AbsoluteFill>
-      <AbsoluteFill style={{ clipPath: "inset(48% 0 0 0)", filter: "hue-rotate(28deg) saturate(1.15) brightness(0.96)" }}>
-        <Plano via={VN} cx={520} cy={VN.suelo - 760} z={1.05} decorado="roca" cintas={false}>
-          <Persona p={ase} ang={sinArnes ? POSE.pie : { ...POSE.pie, brazoA: [150, 60] }} aspecto={MUNECOS.companera} cara={k > 6 ? "miedo" : "normal"} />
-          {sinArnes ? <ArnesSuelo x={ase.x + 120} y={VN.suelo - 10} /> : <path d={`M${ase.x + 18} ${ase.y - 6} L${ABAJO.x} ${ANCLA.y + 900}`} stroke="#FF6A1F" strokeWidth={10} />}
-        </Plano>
-      </AbsoluteFill>
-      <div style={{ position: "absolute", top: 905, left: 0, right: 0, height: 10, background: T }} />
-      <Caso n={3} lugar="VERMONT" dato={k > 20 ? "al suelo · murió" : "al suelo"} k={f + 4} />
-      <Nube x={330} y={820} t="«ME VA A BAJAR»" k={f - fB + 8} />
-      <Nube x={640} y={1180} t="«VA A RAPELAR»" k={f - fR + 6} col="#FFE3A0" />
-      {sinArnes && <Falla t="SE QUITA EL ARNÉS" top={1430} k={f - fQ} />}
-      {void ROJO}
+      <Encuadre esc="bosque" quien={MUNECOS.vermont} p={HIP.p} ang={{ ...HIP.ang, torso: HIP.ang.torso - 16 * atras }} cuerda={cuerdaBuena()} anclada={f < fE + 4} cara={f >= fE ? "normal" : "alivio"} {...cam} />
+      {caso}
+      {f < fE - 2 && <Nube t="«ME VA A BAJAR»" k={f - 4} top={1180} />}
+      {f >= fE - 2 && <Falla t="SUELTA LA CINTA Y SE ECHA ATRÁS" top={1330} k={f - fE + 8} />}
     </>
   );
 };

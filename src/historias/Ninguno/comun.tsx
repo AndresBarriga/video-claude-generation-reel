@@ -5,6 +5,7 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import { crearVia, PERFILES, Plano, Persona, Soga, Reunion, nudo, accDescolgar, POSE, mix, G, type Via, type Angulos } from "../../piezas/kit";
 import type { Aspecto } from "../../piezas/Rasgos";
+import { FondoAtardecer, FondoOtono } from "./fondos";
 import { COL, F, pop, cl, c01, Grande, golpe, Svg, type P } from "../Frenada/comun";
 export { COL, F, pop, cl, c01, Grande, golpe, Svg, type P };
 
@@ -19,11 +20,11 @@ export const ABAJO = { x: ANCLA.x - 150, y: ANCLA.y + 1400 };
 /** Escenarios: mismo decorado de roca con un filtro de color distinto (y cueva para el de Pilot Mountain). */
 export type Escenario = "gris" | "arenisca" | "desierto" | "bosque" | "vivo";
 const FILTRO: Record<Escenario, string> = {
-  gris: "saturate(0.55) brightness(1.02)",
+  gris: "none",
   vivo: "saturate(1.08) brightness(1.02)",
-  arenisca: "sepia(0.25) saturate(1.2) hue-rotate(-8deg)",
+  arenisca: "sepia(0.2) saturate(1.1)",
   desierto: "sepia(0.55) saturate(1.7) hue-rotate(-22deg) brightness(1.03)",
-  bosque: "hue-rotate(28deg) saturate(1.15) brightness(0.96)",
+  bosque: "none",
 };
 /** Reparto: un muñeco por caso (sin rasgos de las personas reales). */
 export const MUNECOS: Record<string, Aspecto> = {
@@ -41,7 +42,7 @@ export const cae = (k: number) => ({ p: { x: HIP.p.x - k * 2, y: HIP.p.y + G * k
 /** El encuadre común. `cuerda` = puntos de la cuerda (mundo); `extra` = lo que se dibuja encima (cinta, etc.). */
 export const Encuadre: React.FC<{ esc: Escenario; quien: Aspecto; p?: { x: number; y: number }; ang?: Angulos; cara?: any; cuerda?: any[]; extra?: React.ReactNode; z?: number; sh?: number; sinPersona?: boolean; anclada?: boolean; colgando?: boolean; cx?: number; cy?: number }> = (o) => (
   <AbsoluteFill style={{ filter: FILTRO[o.esc] }}>
-    <Plano via={VN} cx={o.cx ?? ANCLA.x - 160} cy={o.cy ?? ANCLA.y + 330} z={o.z ?? 1.35} sh={o.sh} decorado="roca" cintas={false}>
+    <Plano via={VN} cx={o.cx ?? ANCLA.x - 160} cy={o.cy ?? ANCLA.y + 330} z={o.z ?? 1.35} sh={o.sh} decorado="roca" cintas={false} fondo={o.esc === "arenisca" ? <FondoAtardecer cx={o.cx ?? ANCLA.x - 160} cy={o.cy ?? ANCLA.y + 330} z={o.z ?? 1.35} /> : o.esc === "bosque" ? <FondoOtono cx={o.cx ?? ANCLA.x - 160} cy={o.cy ?? ANCLA.y + 330} z={o.z ?? 1.35} /> : undefined}>
       <Reunion x={ANCLA.x} y={ANCLA.y} />
       {o.cuerda && <Soga pts={o.cuerda} />}
       {!o.sinPersona && o.anclada !== false && <CintaAnclaje p={o.p ?? HIP.p} />}
@@ -91,3 +92,11 @@ export const Vacio: React.FC<{ esc: Escenario; k: number; cuerda?: any[]; extra?
   </>
 );
 void cl; void Svg; void golpe; void Grande; void T;
+
+/** CORTES de cámara (ritmo: un plano nuevo cada ~1–2 s, anclado a palabras). Cada toma: desde el fotograma f0, centro (cx, cy) y
+ *  zoom z; dentro de la toma, empuje lento (+3 %/s) para que nada esté quieto. Corte seco al cambiar de toma. */
+export type Toma = { f0: number; cx: number; cy: number; z: number };
+export const toma = (f: number, tomas: Toma[]) => {
+  const t = [...tomas].reverse().find((x) => f >= x.f0) ?? tomas[0];
+  return { cx: t.cx, cy: t.cy, z: t.z * (1 + 0.03 * Math.max(0, f - t.f0) / 30) };
+};
