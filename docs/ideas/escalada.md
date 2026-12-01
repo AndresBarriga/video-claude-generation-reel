@@ -414,3 +414,6 @@ Lectura: lo que trae seguidores es cuerda + el momento de peligro que vives cada
 
 ## Serie «Reuniones» (Andrés, 30-nov) → plan completo en `docs/ideas/reuniones.md`
 Tipos de reunión, qué hacer en cada una, cómo montarla, cuáles no hace falta montar, precauciones según lo que encuentres arriba (un solo seguro, cordinos viejos, óxido, maillón abierto, anillas gastadas). Formato candidato: carrusel «¿Te fiarías de esta reunión?» (bien o mal) + reels de 3 errores. Público: deportiva en roca (57 % pisa roca) y multilargo (más pequeño, aspiracional).
+
+## 1-dic · Continuación de E59 (Andrés)
+- **«La segunda chapa» 2: usa el palo para chapar (clip stick).** La segunda es la más peligrosa (E59: 318K, 863 seg.); la solución que no se contó: prechapar la 1.ª/2.ª con palo. Buscar un enfoque propio (no repetir el gancho de E59) y verificar recomendaciones (cuándo, cómo, que no sustituye a asegurar bien).

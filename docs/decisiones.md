@@ -84,3 +84,4 @@ Lo vigente está resumido en `docs/estrategia.md`.
 - 2026-11-27 · Andrés: IG, TikTok y YouTube Shorts activos (resubidas del mismo archivo). Técnico: capturas de TikTok/YT en `datos/otras-redes.csv`, nunca en `publicados.csv` (el Action y el dashboard mezclarían plataformas por id).
 - 2026-11-29 · Andrés: «Comenta TEST» no ha funcionado (1 email hasta ahora). E81 (grigri, hoy) cierra la serie que ofrece el test. Pendiente decidir qué CTA usar después.
 - 2026-12-01 · Andrés: nada de reels de prueba ni versiones de prueba de un vídeo ya publicado: en todas las pruebas limitaron el alcance. Cada vídeo se publica una vez, en la cuadrícula.
+- 2026-12-01 · Andrés: plan de próximos días = serie «La reunión» (5 vídeos) + continuación de «La segunda chapa» con el palo para chapar. Ver `docs/estrategia.md` (Próximos días).
