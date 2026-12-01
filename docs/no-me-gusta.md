@@ -106,3 +106,4 @@ Registro acumulativo. **Léelo antes de escribir un guion o enseñar un vídeo.*
 - 2026-11-30: «Cómo caer / piernas al caer» como tema nuevo: no, está muy machacado.
 - 2026-11-30 (E85): una caída de 1 m no da miedo; el gancho necesita altura (≈10 m) y ver la caída entera hasta el suelo.
 - 2026-11-30 (E85): la madeja de cuerda como aro no convence (parecía un donut); mejor cuerda plegada en mariposa. Nada de casos concretos en el comentario fijado (el de Colorado, fuera).
+- 2026-12-01: no proponer como vídeo del día un tema ya publicado (E87 = E49 rehecho) aunque esté en la lista de «rehacer»; si se rehace algo, que lo pida él.
