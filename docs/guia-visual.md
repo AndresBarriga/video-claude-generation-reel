@@ -13,6 +13,14 @@ Esto es lo que hace reconocible la cuenta en el feed. Todo vídeo nuevo lo cumpl
 - **Cierre.** En información, CTA fijo de `docs/formato.md` (guardar + «mándaselo a ese que dice…», hablado, ≤4 s, imagen en movimiento). En historias, cierre en bucle: la última escena repite el plano y el rótulo de la primera para que el vídeo empalme consigo mismo, y cierra con una pregunta al espectador que invite a mandárselo a alguien.
 - **Sonido.** Cada vídeo lleva capa de efectos (`sonido.json`, ver `docs/sonido.md`): ambiente constante, un sonido-firma en el momento clave y un silencio justo después.
 
+## Arranque (1-dic, Andrés: los 4 últimos con skip > 30 %)
+Los que retienen (E63 16 %, E6, E15, E46) abren con el objeto o la persona enorme y un titular que se lee en miniatura; los de skip alto (E81 39 %, E72, E68) abren en plano abierto con todo pequeño.
+1. **Plano cerrado en el fotograma 0:** lo importante (mano, grigri, cuerda, cara) ocupa ≥ ⅓ de la pantalla. El plano abierto llega después, como revelación (cerca → abierto).
+2. **Titular grande con la paradoja, no el contexto,** desde el fotograma 0 y legible sin sonido (el karaoke del s 1 solo enseña dos palabras).
+3. **El gancho no se responde antes de ~10 s.**
+4. **Nada oscuro ni collage entre los 3 y los 9 s** (E64 perdió un cuarto del público en un corte así).
+5. **Control antes de enseñar:** `npm run arranque -- <id>` (0 · 1 · 3 s a tamaño de feed). Si a ese tamaño no se lee la promesa, no pasa.
+
 ## Movimiento (reglas de motion designer)
 - **Sincronía con la palabra:** cuando la voz nombra algo, aparece o actúa en ese instante (± 2 frames). Usa `framePalabra()` de `src/piezas/sincro.ts`; nunca tiempos fijos «a ojo» si hay palabra que lo ancle.
 - **Nada lineal.** Entradas con *ease-out*, salidas con *ease-in*, objetos con peso con un pequeño rebote al asentarse (*overshoot* 5–10 %).

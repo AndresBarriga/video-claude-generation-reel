@@ -38,9 +38,9 @@ export const MUNECOS: Record<string, Aspecto> = {
 export const cae = (k: number) => ({ p: { x: HIP.p.x - k * 2, y: HIP.p.y + G * k * k }, ang: mix(HIP.ang, POSE.cae, Math.min(1, k / 5)) });
 
 /** El encuadre común. `cuerda` = puntos de la cuerda (mundo); `extra` = lo que se dibuja encima (cinta, etc.). */
-export const Encuadre: React.FC<{ esc: Escenario; quien: Aspecto; p?: { x: number; y: number }; ang?: Angulos; cara?: any; cuerda?: any[]; extra?: React.ReactNode; z?: number; sh?: number; sinPersona?: boolean; anclada?: boolean; colgando?: boolean }> = (o) => (
+export const Encuadre: React.FC<{ esc: Escenario; quien: Aspecto; p?: { x: number; y: number }; ang?: Angulos; cara?: any; cuerda?: any[]; extra?: React.ReactNode; z?: number; sh?: number; sinPersona?: boolean; anclada?: boolean; colgando?: boolean; cx?: number; cy?: number }> = (o) => (
   <AbsoluteFill style={{ filter: FILTRO[o.esc] }}>
-    <Plano via={VN} cx={ANCLA.x - 160} cy={ANCLA.y + 330} z={o.z ?? 1.35} sh={o.sh} decorado="roca" cintas={false}>
+    <Plano via={VN} cx={o.cx ?? ANCLA.x - 160} cy={o.cy ?? ANCLA.y + 330} z={o.z ?? 1.35} sh={o.sh} decorado="roca" cintas={false}>
       <Reunion x={ANCLA.x} y={ANCLA.y} />
       {o.cuerda && <Soga pts={o.cuerda} />}
       {!o.sinPersona && o.anclada !== false && <CintaAnclaje p={o.p ?? HIP.p} />}
@@ -66,7 +66,7 @@ export const Caso: React.FC<{ n: number; lugar: string; dato: string; k: number 
   return e <= 0 ? null : (
     <div style={{ position: "absolute", top: 430, left: 0, right: 0, display: "flex", justifyContent: "center", transform: `scale(${e})` }}>
       <div style={{ display: "flex", alignItems: "center", gap: 16, background: "rgba(5,11,20,.86)", borderRadius: 34, padding: "10px 28px", fontFamily: F, fontWeight: 900, color: "#fff" }}>
-        <span style={{ fontSize: 40, color: COL.amarillo }}>{n}/4</span>
+        <span style={{ fontSize: 40, color: COL.amarillo }}>{n}/3</span>
         <span style={{ fontSize: 50 }}>{lugar}</span>
         <span style={{ fontSize: 38, opacity: 0.85 }}>· {dato}</span>
       </div>

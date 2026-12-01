@@ -7,7 +7,7 @@
 
 ## Publicación
 **Pie:**
-Ninguno se cayó escalando: todos se cayeron en la reunión, con la vía ya hecha 😶 Cuatro accidentes reales de los informes del Club Alpino Americano.
+Ninguno se cayó escalando: todos se cayeron en la reunión, con la vía ya hecha 😶 Tres accidentes reales de los informes del Club Alpino Americano.
 Antes de soltarte en la reunión:
 ✅ Cuerda atada a tu arnés y pasada por la reunión
 ✅ La cinta de anclaje bien metida en el mosquetón
@@ -19,3 +19,4 @@ Mándaselo a quien escala contigo 🧗
 
 **Comentario fijado:** ¿Os bajan o rapeláis en la reunión? ¿Lo habláis antes de subir?
 - **v2 (1-dic, Andrés):** «los muñecos no pueden volar» → cinta de anclaje del arnés a la reunión en todos mientras están desatados (se quita al caer). Arizona no se entendía → texto nuevo y comparación «✓ así va / ✗ así estaba» (el mosquetón no atraviesa la cinta, solo pilla el nudo), reloj «COLGADO 5:00». Pendiente: frase nueva de Arizona grabada.
+- **v3 (1-dic):** Arizona fuera (no se entendía; audio recortado, original en `voz-original-v1.mp3`): 3 casos, 44,5 s. Arranque según las reglas nuevas: plano cerrado + titular «NINGUNO SE CAYÓ ESCALANDO» desde el fotograma 0; en «después» se abre el plano y entran los 3 lugares (sin mosaico oscuro). qa-final OK (−14,9 LUFS).

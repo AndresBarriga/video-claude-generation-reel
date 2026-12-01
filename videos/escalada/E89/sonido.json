@@ -49,25 +49,6 @@
    "ignoraSilencio": true
   },
   {
-   "nombre": "clic",
-   "inicio": {
-    "escena": "nArizona",
-    "palabra": "nudo"
-   },
-   "duracion": 0.3,
-   "volumen": 0.5
-  },
-  {
-   "nombre": "zas",
-   "inicio": {
-    "escena": "nArizona",
-    "palabra": "salió."
-   },
-   "duracion": 0.5,
-   "volumen": 0.5,
-   "ignoraSilencio": true
-  },
-  {
    "nombre": "zas",
    "inicio": {
     "escena": "nVermont",

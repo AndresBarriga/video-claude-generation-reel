@@ -94,7 +94,7 @@ export const NVermont: React.FC<P> = ({ pal, d }) => {
         </Plano>
       </AbsoluteFill>
       <div style={{ position: "absolute", top: 905, left: 0, right: 0, height: 10, background: T }} />
-      <Caso n={4} lugar="VERMONT" dato={k > 20 ? "al suelo · murió" : "al suelo"} k={f + 4} />
+      <Caso n={3} lugar="VERMONT" dato={k > 20 ? "al suelo · murió" : "al suelo"} k={f + 4} />
       <Nube x={330} y={820} t="«ME VA A BAJAR»" k={f - fB + 8} />
       <Nube x={640} y={1180} t="«VA A RAPELAR»" k={f - fR + 6} col="#FFE3A0" />
       {sinArnes && <Falla t="SE QUITA EL ARNÉS" top={1430} k={f - fQ} />}

@@ -2,34 +2,26 @@
 // reuniones vacías de los casos (escenarios distintos). Cierre: comprueba cuerda atada + por la reunión + cinta dentro, pregunta
 // «¿me tienes?» → «¡te tengo!», y el remate «La vía estaba hecha. El peligro no.» con «Mándaselo a quien escala contigo».
 import React from "react";
-import { AbsoluteFill, useCurrentFrame } from "remotion";
+import { useCurrentFrame } from "remotion";
 import { Envio, nudo } from "../../piezas/kit";
-import { Encuadre, Vacio, MUNECOS, HIP, cuerdaBuena, Falla, Grande, COL, F, T, pop, type P, type Escenario } from "./comun";
+import { Encuadre, MUNECOS, HIP, ANCLA, cuerdaBuena, Falla, Grande, COL, F, T, pop, type P } from "./comun";
 import { OchoMini } from "./Casos1";
 
-const CUATRO: [Escenario, string][] = [["gris", "VIRGINIA"], ["arenisca", "PILOT MOUNTAIN"], ["desierto", "ARIZONA"], ["bosque", "VERMONT"]];
+const LUGARES = ["VIRGINIA", "PILOT MOUNTAIN", "VERMONT"];
 
+/** Gancho (reglas de arranque 1-dic): plano CERRADO de ella colgada en la reunión + titular grande con la paradoja desde el
+ *  fotograma 0; en «después» la cámara se abre (revelación del vacío) y entran los tres lugares, uno a uno, sobre fondo claro. */
 export const NGancho: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), fD = (pal("después") ?? Math.round(d * 0.5)) - 3;
-  if (f < fD) return (
-    <>
-      <Encuadre esc="gris" quien={MUNECOS.cierre} cuerda={cuerdaBuena()} cara="alivio" z={1.35 + 0.004 * f} extra={<OchoMini x={nudo(HIP.p).x} y={nudo(HIP.p).y + 4} />} />
-      <Grande t="VÍA HECHA ✓" top={1330} k={f + 10} tam={84} fondo={COL.verde} color="#fff" />
-    </>
-  );
-  const k = f - fD;
+  const f = useCurrentFrame(), fD = (pal("después") ?? Math.round(d * 0.5)) - 2;
+  const t = Math.max(0, Math.min(1, (f - fD) / 14)), e = 1 - Math.pow(1 - t, 3);
+  const cx = HIP.p.x + 40 * e, cy = HIP.p.y - 60 + 190 * e, z = 2.3 - 1.25 * e;
   return (
-    <AbsoluteFill style={{ background: T }}>
-      {CUATRO.map(([esc, lugar], i) => {
-        const e = pop((k - i * 3) * 1.3);
-        return e <= 0 ? null : (
-          <div key={lugar} style={{ position: "absolute", left: (i % 2) * 540 + 8, top: 380 + Math.floor(i / 2) * 560, width: 524, height: 548, overflow: "hidden", borderRadius: 26, transform: `scale(${e})` }}>
-            <div style={{ position: "absolute", left: -250, top: -185, width: 1080, height: 1920, transform: "scale(0.75)", transformOrigin: "0 0" }}><Vacio esc={esc} k={20} /></div>
-            <div style={{ position: "absolute", bottom: 14, left: 0, right: 0, textAlign: "center", fontFamily: F, fontWeight: 900, fontSize: 40, color: "#fff", textShadow: "0 3px 8px #000" }}>{lugar}</div>
-          </div>
-        );
-      })}
-    </AbsoluteFill>
+    <>
+      <Encuadre esc="gris" quien={MUNECOS.cierre} cuerda={cuerdaBuena()} cara="alivio" cx={cx} cy={cy} z={z} extra={<OchoMini x={nudo(HIP.p).x} y={nudo(HIP.p).y + 4} />} />
+      <Grande t={"NINGUNO SE CAYÓ\nESCALANDO"} top={420} k={12} tam={92} fondo="#fff" />
+      {f >= fD && <Grande t={"TODOS: CON LA VÍA\nYA HECHA"} top={1100} k={f - fD} tam={64} fondo={COL.amarillo} />}
+      {LUGARES.map((l, i) => { const k = f - fD - 10 - i * 6; return k > 0 && <div key={l} style={{ position: "absolute", top: 1300 + i * 82, left: 0, right: 0, margin: "0 auto", width: "fit-content", transform: `scale(${pop(k)})`, fontFamily: F, fontWeight: 900, fontSize: 46, color: T, background: "#fff", border: `5px solid ${T}`, borderRadius: 22, padding: "6px 16px", whiteSpace: "nowrap" }}>{l}</div>; })}
+    </>
   );
 };
 

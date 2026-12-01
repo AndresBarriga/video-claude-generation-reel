@@ -9,7 +9,6 @@
  "fuentes": [
   "Virginia, Hidden Valley: AAC, «Fall on Rock – Failure To Retie Knot Before Lowering» (ANAM, publ. 2016): pasó la cuerda por la reunión y no se volvió a atar al arnés; 15–18 m; mortal. https://publications.americanalpineclub.org/articles/13201214025.pdf",
   "Pilot Mountain (Carolina del Norte), ANAC 2021: ocho en seno chapado al anillo ventral, la cuerda no pasaba por la reunión; ~27 m; mortal (resumen del AAC, etiqueta lowering/how to).",
-  "Owl Rock, Cochise Stronghold (Arizona), 31-ene-2021, AAC The Prescription feb-2022 (tag Cleaning Error): cinta cosida con nudos, mosquetón de seguro a la reunión; hipótesis del informe: el nudo pasó por la abertura sin quedar dentro; aguantó ~5 min; ~18 m + 9 m rodando; sobrevivió.",
   "Vermont, Lower West Bolton, 16-sep-2017, AAC «Ground Fall from Anchor – Miscommunication»: arriba dijo «off belay»; la compañera se quitó el arnés creyendo que iba a rapelar; la cuerda estaba pasada por la reunión para que la bajaran; caída al suelo; mortal. https://publications.americanalpineclub.org/articles/13201214727"
  ],
  "escenas": [
@@ -42,18 +41,6 @@
    "claves": [
     "nudo",
     "reunión:"
-   ]
-  },
-  {
-   "tipo": "texto",
-   "visual": "nArizona",
-   "bloque": "giro",
-   "texto": "En Arizona, un escalador se colgó de la reunión con su cinta de anclaje mientras preparaba la bajada. Estuvo colgado así cinco minutos. Pero, según el informe, el mosquetón no atravesaba la cinta: solo la pillaba por el nudo. Al moverse, se salió.",
-   "claves": [
-    "cinta",
-    "cinco",
-    "atravesaba",
-    "salió."
    ]
   },
   {
