@@ -15,9 +15,14 @@ export const NGancho: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), fD = (pal("después") ?? Math.round(d * 0.5)) - 2;
   const t = Math.max(0, Math.min(1, (f - fD) / 14)), e = 1 - Math.pow(1 - t, 3);
   const cx = HIP.p.x + 40 * e, cy = HIP.p.y - 60 + 190 * e, z = 2.3 - 1.25 * e;
+  // Antes de «después»: la cara alterna cada 0,5 s entre alivio (VÍA HECHA ✓) y KO (ojos en X) con destello rojo; empuje lento
+  // de cámara y balanceo: tensión desde el fotograma 0 (idea de Andrés, 1-dic).
+  const ko = f < fD && Math.floor(f / 15) % 2 === 1, sw = Math.sin(f / 7) * 6;
   return (
     <>
-      <Encuadre esc="gris" quien={MUNECOS.cierre} cuerda={cuerdaBuena()} cara="alivio" cx={cx} cy={cy} z={z} extra={<OchoMini x={nudo(HIP.p).x} y={nudo(HIP.p).y + 4} />} />
+      <Encuadre esc="vivo" quien={MUNECOS.cierre} cuerda={cuerdaBuena()} cara={ko ? "ko" : "alivio"} cx={cx + sw} cy={cy} z={z + (f < fD ? 0.006 * f : 0)} sh={ko && f % 15 < 3 ? 6 : 0} extra={<OchoMini x={nudo(HIP.p).x} y={nudo(HIP.p).y + 4} />} />
+      {ko && <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 50%, rgba(229,72,59,0) 40%, rgba(229,72,59,.45) 100%)" }} />}
+      {f < fD && <Grande t={ko ? "✗" : "VÍA HECHA ✓"} top={1330} k={12} tam={ko ? 110 : 80} fondo={ko ? "#E5483B" : COL.verde} color="#fff" />}
       <Grande t={"NINGUNO SE CAYÓ\nESCALANDO"} top={420} k={12} tam={92} fondo="#fff" />
       {f >= fD && <Grande t={"TODOS: CON LA VÍA\nYA HECHA"} top={1100} k={f - fD} tam={64} fondo={COL.amarillo} />}
       {LUGARES.map((l, i) => { const k = f - fD - 10 - i * 6; return k > 0 && <div key={l} style={{ position: "absolute", top: 1300 + i * 82, left: 0, right: 0, margin: "0 auto", width: "fit-content", transform: `scale(${pop(k)})`, fontFamily: F, fontWeight: 900, fontSize: 46, color: T, background: "#fff", border: `5px solid ${T}`, borderRadius: 22, padding: "6px 16px", whiteSpace: "nowrap" }}>{l}</div>; })}
@@ -31,7 +36,7 @@ export const NCierre: React.FC<P> = ({ pal, d }) => {
   const fila = (t: string, k: number) => k > 0 && <div style={{ display: "flex", alignItems: "center", gap: 18, transform: `scale(${pop(k)})`, transformOrigin: "left center" }}><div style={{ width: 66, height: 66, borderRadius: 33, background: COL.verde, border: `6px solid ${T}`, color: "#fff", fontFamily: F, fontWeight: 900, fontSize: 44, display: "flex", alignItems: "center", justifyContent: "center" }}>✓</div><div style={{ fontFamily: F, fontWeight: 900, fontSize: 46, color: "#fff", textShadow: "0 3px 8px #000" }}>{t}</div></div>;
   return (
     <>
-      <Encuadre esc="gris" quien={MUNECOS.cierre} cuerda={cuerdaBuena()} cara={f > fP + 20 ? "alivio" : "serio"} extra={<OchoMini x={nudo(HIP.p).x} y={nudo(HIP.p).y + 4} />} />
+      <Encuadre esc="vivo" quien={MUNECOS.cierre} cuerda={cuerdaBuena()} cara={f > fP + 20 ? "alivio" : "serio"} extra={<OchoMini x={nudo(HIP.p).x} y={nudo(HIP.p).y + 4} />} />
       {f < fH - 2 && <div style={{ position: "absolute", left: 60, top: 1120, display: "flex", flexDirection: "column", gap: 14 }}>
         {fila("Cuerda atada al arnés", f - fA + 2)}
         {fila("Pasada por la reunión", f - fR + 2)}

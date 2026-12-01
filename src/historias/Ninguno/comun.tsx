@@ -17,9 +17,10 @@ export const HIP = accDescolgar(VN, ANCLA.y + 190, ANCLA.y + 190, 0);
 export const ABAJO = { x: ANCLA.x - 150, y: ANCLA.y + 1400 };
 
 /** Escenarios: mismo decorado de roca con un filtro de color distinto (y cueva para el de Pilot Mountain). */
-export type Escenario = "gris" | "arenisca" | "desierto" | "bosque";
+export type Escenario = "gris" | "arenisca" | "desierto" | "bosque" | "vivo";
 const FILTRO: Record<Escenario, string> = {
   gris: "saturate(0.55) brightness(1.02)",
+  vivo: "saturate(1.3) brightness(1.05) contrast(1.05)",
   arenisca: "sepia(0.25) saturate(1.2) hue-rotate(-8deg)",
   desierto: "sepia(0.55) saturate(1.7) hue-rotate(-22deg) brightness(1.03)",
   bosque: "hue-rotate(28deg) saturate(1.15) brightness(0.96)",
