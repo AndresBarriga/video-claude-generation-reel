@@ -291,5 +291,12 @@
     "version": "propuesta",
     "fecha": "2026-12-01",
     "nota_breve": "demasiado parecido a E49; posición del asegurador mal dicha (aplicado en v2)"
+  },
+  "E88": {
+    "nota": 5.5,
+    "envio": 5,
+    "version": "propuesta",
+    "fecha": "2026-12-01",
+    "nota_breve": "faltaba anclarse antes de desatar; catálogo previsible (aplicado en v2)"
   }
 }

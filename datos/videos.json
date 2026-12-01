@@ -201,5 +201,9 @@
  "E86": {
   "corto": "Reunión de anillas: desatarte sin caerte",
   "desc": "Serie Reuniones 1: maniobra en reunión de anillas en 3 pasos (anclarte, pasar con bucle chapado, cargar antes de soltar) con el fallo de cada paso; marcador «qué te sujeta»."
+ },
+ "E88": {
+  "corto": "Las reuniones que te vas a encontrar",
+  "desc": "Serie Reuniones 1/3: mosquetones/cuernos (no te desatas), anillas y maillón (primero te anclas; fallo visible), y el giro: un solo punto = media reunión."
  }
 }

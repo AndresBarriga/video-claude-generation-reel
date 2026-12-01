@@ -39,3 +39,5 @@ Seis ideas con enfoques distintos (verificar mecánica antes de cada guion):
 Orden propuesto: 1 → 3 → 2 → 6 → 4 → 5 (alternar con otros temas).
 
 **Feedback de Andrés (30-nov):** 1 sí (maniobra mítica de reunión + apuntar fallos) → E86 · 2 es «tipos de reunión», pero el formato test/quiz no le convence: buscar otra forma · 3 refuerza la 1 (errores que la complementan; puede ir dentro de E86 o como secuela) · 4 buena · 5 buena (la que más le gusta) · 6 no descartar: «¿me tienes?» u otros errores parecidos de comunicación.
+
+**Plan (1-dic, Andrés):** tres piezas encadenadas: E88 tipos de reunión → E89 «solo hay un seguro» (qué mirar y cómo reforzarlo; caso Colorado oct-2026, anclaje que falló) → E86 la maniobra completa (el momento más tenso: anclaje, bucle con ocho chapado, desatarse, pasar, atarse, cargar antes de soltar).
