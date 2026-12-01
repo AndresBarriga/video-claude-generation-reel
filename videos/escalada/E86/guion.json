@@ -1,0 +1,119 @@
+{
+ "id": "E86",
+ "titulo": "La luz que no se apaga (la maniobra)",
+ "nicho": "escalada",
+ "plantilla": "Maniobra",
+ "formato": "fijo",
+ "verificado": true,
+ "apertura": "A",
+ "fuentes": [
+  "Orden de la maniobra (ocho en seno, sin desatarse): American Alpine Club, tag «how to» (Step Three: ocho en seno al anillo ventral con mosquetón de seguro; Step Four: comprobar asegurador, nudo, mosquetones y cuerda por las anillas, y solo entonces deshacer el nudo original). American Alpine Institute, «Cleaning anchors on a single pitch climb» (anclarse → bucle por las anillas → ocho al arnés con seguro → tensa → comprobar → quitar cabo → deshacer el nudo).",
+  "Petzl, «How to clean the anchor»: cabo a los dos puntos; quien asegura sigue asegurando toda la secuencia.",
+  "AAC, «Fatal Fall From Anchor — Inexperience at Cleaning»: ocho en seno chapado al anillo ventral, desatada, sin haber pasado el bucle por las anillas. Recomienda decir cada paso en voz alta al asegurador.",
+  "Portamaterial: Black Diamond (no atarse ni chaparse al portamaterial); Petzl (los portamateriales no son para anclarse).",
+  "Si el bucle no cabe por las anillas: volver a atarse (BMC / American Alpine Institute), con alguien con experiencia.",
+  "Portamaterial: Climbing.com, accidente de Luxemburgo (rocódromo, autoasegurador): el mosquetón iba a un portamaterial, que se rompió al cargarlo; mortal. Andrés conoce más casos.",
+  "Nudo en el bucle: ocho o nudo simple en seno (American Alpine Institute: «overhand or eight»).",
+  "Comunicación (Andrés, 1-dic): «¡pilla!» → «¡te tengo!»."
+ ],
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "mGancho",
+   "bloque": "gancho",
+   "texto": "Estás a veinticinco metros y vas a desatarte. Casi todos lo aprendimos así… y no hace falta.",
+   "claves": [
+    "veinticinco",
+    "desatarte.",
+    "no"
+   ],
+   "cifras": [
+    "25 m"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "mCambio",
+   "bloque": "reencuadre",
+   "texto": "El peligro en la reunión es el cambio: un fallo en un paso y no te sujeta nada.",
+   "claves": [
+    "cambio:",
+    "nada."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "mRegla",
+   "bloque": "porEso",
+   "texto": "La regla: nunca te quedes sin nada. Y lo más fácil es no soltar nunca la cuerda.",
+   "claves": [
+    "nunca",
+    "cuerda."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "mAncla",
+   "bloque": "pasos",
+   "texto": "Uno: ánclate corto, con mosquetón de seguro. Al arnés, nunca al portamaterial: se rompe al cargarlo, y ha muerto gente así.",
+   "claves": [
+    "Uno:",
+    "portamaterial:",
+    "muerto"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "mBucle",
+   "bloque": "pasos",
+   "texto": "Dos: pasa un bucle por dentro de las anillas. A una escaladora se le olvidó: lo llevaba chapado al arnés, pero no pasaba por las anillas.",
+   "claves": [
+    "Dos:",
+    "dentro",
+    "olvidó:"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "mOcho",
+   "bloque": "pasos",
+   "texto": "Tres: un nudo en el bucle, un ocho por ejemplo, chapado al arnés con seguro. Y dilo en voz alta, para que te oigan abajo.",
+   "claves": [
+    "Tres:",
+    "nudo",
+    "alta,"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "mCarga",
+   "bloque": "giro",
+   "texto": "Cuatro: «¡pilla!», espera el «¡te tengo!» y siéntate en la cuerda hasta notar que te aguanta. Solo entonces quitas el cabo y deshaces tu nudo. Nunca has estado sin cuerda.",
+   "claves": [
+    "Cuatro:",
+    "aguanta.",
+    "Nunca"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "mSuelo",
+   "bloque": "giro",
+   "texto": "¿Y por qué se cae aquí gente con experiencia? Porque lo haces pocas veces, arriba y cansado. Practícalo en el suelo.",
+   "claves": [
+    "experiencia?",
+    "suelo."
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "mCierre",
+   "bloque": "cta",
+   "texto": "Guárdalo… y mándaselo a quien te asegura.",
+   "claves": [
+    "Guárdalo…",
+    "asegura."
+   ]
+  }
+ ]
+}
