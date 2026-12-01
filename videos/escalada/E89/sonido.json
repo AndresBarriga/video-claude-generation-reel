@@ -1,0 +1,108 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "nCierre",
+    "final": true
+   },
+   "volumen": 0.11,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.8
+   ]
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "nGancho",
+    "palabra": "después"
+   },
+   "duracion": 0.3,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "nVirginia",
+    "palabra": "echarse",
+    "mas": 0.15
+   },
+   "duracion": 0.5,
+   "volumen": 0.5,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "nPilot",
+    "palabra": "nada.",
+    "mas": 0.1
+   },
+   "duracion": 0.5,
+   "volumen": 0.5,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "nArizona",
+    "palabra": "nudo"
+   },
+   "duracion": 0.3,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "nArizona",
+    "palabra": "soltó."
+   },
+   "duracion": 0.5,
+   "volumen": 0.5,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "nVermont",
+    "palabra": "atrás."
+   },
+   "duracion": 0.5,
+   "volumen": 0.5,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "nCierre",
+    "palabra": "atada"
+   },
+   "duracion": 0.3,
+   "volumen": 0.4
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "nCierre",
+    "palabra": "pregunta"
+   },
+   "duracion": 0.3,
+   "volumen": 0.4
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "nVirginia",
+    "palabra": "echarse",
+    "mas": 0.6
+   },
+   "duracion": 0.6
+  }
+ ]
+}

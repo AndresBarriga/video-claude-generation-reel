@@ -1,0 +1,20 @@
+# E89 — Ninguno se cayó escalando (serie «La reunión» 1/5)
+- **Estado:** v1 renderizada 1-dic (55,8 s, qa-final OK: −14,9 LUFS, pico −1,3 dBTP). Voz de Andrés (ElevenLabs «Danny», v4); 22 silencios apretados; sincronía `alinear-fw.py` 174/174. Pendiente: OK de Andrés y publicar.
+- **Formato:** casos reales + patrón (H14). Plantilla `Ninguno` (kit). Mismo encuadre, muñeco y escenario distintos por caso (roca gris, arenisca, desierto, bosque); lupa con lo que parecía bien; caída sin golpe y reunión vacía; «murió» solo en el chip.
+- **Propuesta:** `propuesta.md` (v4 + frase de Vermont de Andrés). Crítico v1: 7,5/10, envío 7.
+- **Fuentes:** `guion.json`.
+- **Resultado:** —
+
+## Publicación
+**Pie:**
+Ninguno se cayó escalando: todos se cayeron en la reunión, con la vía ya hecha 😶 Cuatro accidentes reales de los informes del Club Alpino Americano.
+Antes de soltarte en la reunión:
+✅ Cuerda atada a tu arnés y pasada por la reunión
+✅ La cinta de anclaje bien metida en el mosquetón
+✅ Pregunta en voz alta si te tienen (y el plan, hablado en el suelo)
+Mándaselo a quien escala contigo 🧗
+¿Qué compruebas tú antes de soltarte?
+
+#escalada #escaladadeportiva #seguridadenescalada #escaladaenroca #reunion
+
+**Comentario fijado:** ¿Os bajan o rapeláis en la reunión? ¿Lo habláis antes de subir?
