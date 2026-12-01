@@ -27,7 +27,7 @@ export const Ninguno: React.FC<{ datos: Datos }> = ({ datos }) => {
         const Comp = ESCENAS[e.visual ?? ""] ?? NGancho;
         return <Sequence key={i} from={ini} durationInFrames={d}><Comp e={e} d={d} pal={pal} /></Sequence>;
       })}
-      <Subtitulos palabras={datos.palabras} acento="#fff" estilo="arriba" claves={datos.escenas.flatMap((e) => e.claves ?? [])} />
+      <Subtitulos palabras={datos.palabras.filter((w) => datos.escenas[0]?.visual !== "nGancho" || w.start >= (datos.escenas[1]?.inicio ?? 0) - 0.05)} acento="#fff" estilo="arriba" claves={datos.escenas.flatMap((e) => e.claves ?? [])} />
     </AbsoluteFill>
   );
 };
