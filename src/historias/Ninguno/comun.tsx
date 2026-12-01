@@ -38,16 +38,25 @@ export const MUNECOS: Record<string, Aspecto> = {
 export const cae = (k: number) => ({ p: { x: HIP.p.x - k * 2, y: HIP.p.y + G * k * k }, ang: mix(HIP.ang, POSE.cae, Math.min(1, k / 5)) });
 
 /** El encuadre común. `cuerda` = puntos de la cuerda (mundo); `extra` = lo que se dibuja encima (cinta, etc.). */
-export const Encuadre: React.FC<{ esc: Escenario; quien: Aspecto; p?: { x: number; y: number }; ang?: Angulos; cara?: any; cuerda?: any[]; extra?: React.ReactNode; z?: number; sh?: number; sinPersona?: boolean }> = (o) => (
+export const Encuadre: React.FC<{ esc: Escenario; quien: Aspecto; p?: { x: number; y: number }; ang?: Angulos; cara?: any; cuerda?: any[]; extra?: React.ReactNode; z?: number; sh?: number; sinPersona?: boolean; anclada?: boolean; colgando?: boolean }> = (o) => (
   <AbsoluteFill style={{ filter: FILTRO[o.esc] }}>
     <Plano via={VN} cx={ANCLA.x - 160} cy={ANCLA.y + 330} z={o.z ?? 1.35} sh={o.sh} decorado="roca" cintas={false}>
       <Reunion x={ANCLA.x} y={ANCLA.y} />
       {o.cuerda && <Soga pts={o.cuerda} />}
+      {!o.sinPersona && o.anclada !== false && <CintaAnclaje p={o.p ?? HIP.p} />}
+      {o.colgando && <CintaColgando />}
       {!o.sinPersona && <Persona p={o.p ?? HIP.p} ang={o.ang ?? HIP.ang} aspecto={o.quien} cara={o.cara ?? "normal"} />}
       {o.extra}
     </Plano>
   </AbsoluteFill>
 );
+/** Cinta de anclaje (mundo): del arnés a la reunión con mosquetón de seguro. Sin ella, quien está desatado «flotaría». */
+export const CintaAnclaje: React.FC<{ p: { x: number; y: number } }> = ({ p }) => {
+  const n = nudo(p), a = { x: ANCLA.x - 6, y: ANCLA.y + 20 }, d = `M${n.x} ${n.y + 4} Q${(n.x + a.x) / 2 - 24} ${(n.y + a.y) / 2} ${a.x} ${a.y}`;
+  return (<g><path d={d} stroke={T} strokeWidth={13} fill="none" strokeLinecap="round" /><path d={d} stroke="#3D7BE0" strokeWidth={8} fill="none" strokeLinecap="round" /><ellipse cx={a.x} cy={a.y + 6} rx={9} ry={14} fill="none" stroke="#C9D1D8" strokeWidth={5} /></g>);
+};
+/** La cinta ya desenganchada de la reunión, colgando del arnés que se va (o del aire): se dibuja colgando bajo la reunión. */
+export const CintaColgando: React.FC = () => <path d={`M${ANCLA.x - 6} ${ANCLA.y + 26} q-14 60 4 120`} stroke="#3D7BE0" strokeWidth={8} fill="none" strokeLinecap="round" opacity={0} />;
 /** Cuerda bien puesta para bajar: de abajo, por la reunión, al arnés. */
 export const cuerdaBuena = (p = HIP.p) => [ABAJO, ANCLA, { ...nudo(p), sag: 8 }];
 

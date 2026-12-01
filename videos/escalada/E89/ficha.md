@@ -18,3 +18,4 @@ Mándaselo a quien escala contigo 🧗
 #escalada #escaladadeportiva #seguridadenescalada #escaladaenroca #reunion
 
 **Comentario fijado:** ¿Os bajan o rapeláis en la reunión? ¿Lo habláis antes de subir?
+- **v2 (1-dic, Andrés):** «los muñecos no pueden volar» → cinta de anclaje del arnés a la reunión en todos mientras están desatados (se quita al caer). Arizona no se entendía → texto nuevo y comparación «✓ así va / ✗ así estaba» (el mosquetón no atraviesa la cinta, solo pilla el nudo), reloj «COLGADO 5:00». Pendiente: frase nueva de Arizona grabada.

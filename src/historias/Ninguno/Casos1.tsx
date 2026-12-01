@@ -20,7 +20,7 @@ export const NVirginia: React.FC<P> = ({ pal, d }) => {
   if (f >= fE) {
     const k = f - fE, c = cae(k);
     if (k > 16) return (<><Vacio esc="gris" k={k - 16} cuerda={[ABAJO, ANCLA, { x: cabo.x - 20, y: cabo.y + 60 + 8 * Math.sin(k / 4), sag: 40 }]} /><Caso n={1} lugar="VIRGINIA" dato="15–18 m · murió" k={20} /></>);
-    return (<><Encuadre esc="gris" quien={MUNECOS.virginia} p={c.p} ang={c.ang} cara="miedo" cuerda={cuerda} sh={k < 5 ? Math.sin(k * 2.4) * 8 : 0} /><Caso n={1} lugar="VIRGINIA" dato="15–18 m" k={20} /></>);
+    return (<><Encuadre esc="gris" quien={MUNECOS.virginia} p={c.p} ang={c.ang} cara="miedo" anclada={false} cuerda={cuerda} sh={k < 5 ? Math.sin(k * 2.4) * 8 : 0} /><Caso n={1} lugar="VIRGINIA" dato="15–18 m" k={20} /></>);
   }
   return (
     <>
@@ -45,7 +45,7 @@ export const NPilot: React.FC<P> = ({ pal, d }) => {
   if (f >= fC) {
     const k = f - fC, c = cae(k), nc = nudo(c.p);
     if (k > 16) return (<><Vacio esc="arenisca" k={k - 16} /><Caso n={2} lugar="PILOT MOUNTAIN" dato="27 m · murió" k={20} /></>);
-    return (<><Encuadre esc="arenisca" quien={MUNECOS.pilot} p={c.p} ang={c.ang} cara="miedo" cuerda={[ABAJO, { ...nc, sag: 40 }]} extra={<OchoMini x={nc.x} y={nc.y + 4} />} /><Caso n={2} lugar="PILOT MOUNTAIN" dato="27 m" k={20} /></>);
+    return (<><Encuadre esc="arenisca" quien={MUNECOS.pilot} p={c.p} ang={c.ang} cara="miedo" anclada={false} cuerda={[ABAJO, { ...nc, sag: 40 }]} extra={<OchoMini x={nc.x} y={nc.y + 4} />} /><Caso n={2} lugar="PILOT MOUNTAIN" dato="27 m" k={20} /></>);
   }
   const lupaAnillas = f >= fR - 6;
   return (

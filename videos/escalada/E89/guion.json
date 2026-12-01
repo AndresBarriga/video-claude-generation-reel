@@ -13,11 +13,70 @@
   "Vermont, Lower West Bolton, 16-sep-2017, AAC «Ground Fall from Anchor – Miscommunication»: arriba dijo «off belay»; la compañera se quitó el arnés creyendo que iba a rapelar; la cuerda estaba pasada por la reunión para que la bajaran; caída al suelo; mortal. https://publications.americanalpineclub.org/articles/13201214727"
  ],
  "escenas": [
-  { "tipo": "gancho", "visual": "nGancho", "bloque": "gancho", "texto": "Ninguno se cayó escalando. Todos se cayeron después de completar la vía.", "claves": ["escalando.", "después"] },
-  { "tipo": "texto", "visual": "nVirginia", "bloque": "dentro", "texto": "En Virginia, una escaladora pasó la cuerda por la reunión para que la bajaran. Pero no se la volvió a atar al arnés. Al echarse hacia atrás, nada la sujetaba.", "claves": ["Virginia,", "arnés.", "nada"] },
-  { "tipo": "texto", "visual": "nPilot", "bloque": "giro", "texto": "En Pilot Mountain, otra se hizo el nudo y se lo chapó al arnés. Pero no pasó la cuerda por la reunión: arriba, la cuerda no estaba sujeta a nada.", "claves": ["nudo", "reunión:"] },
-  { "tipo": "texto", "visual": "nArizona", "bloque": "giro", "texto": "En Arizona, un escalador se ancló a la reunión con una cinta. Según el informe, el mosquetón solo sujetaba el nudo de la cinta, sin estar dentro. Aguantó cinco minutos. Al moverse, se soltó.", "claves": ["cinta.", "nudo", "cinco", "soltó."] },
-  { "tipo": "texto", "visual": "nVermont", "bloque": "giro", "texto": "En Vermont, ella pensaba que su compañera iba a bajarla. Su compañera pensaba que iba a rapelar, y se quitó el arnés. Ella se echó hacia atrás.", "claves": ["bajarla.", "rapelar,", "atrás."] },
-  { "tipo": "cierre", "visual": "nCierre", "bloque": "cta", "texto": "Antes de soltarte: cuerda atada al arnés y pasada por la reunión, la cinta de anclaje bien metida en el mosquetón… y pregunta en voz alta si te tienen. Mándaselo a quien escala contigo. La vía estaba hecha. El peligro no.", "claves": ["soltarte:", "pregunta", "peligro"] }
+  {
+   "tipo": "gancho",
+   "visual": "nGancho",
+   "bloque": "gancho",
+   "texto": "Ninguno se cayó escalando. Todos se cayeron después de completar la vía.",
+   "claves": [
+    "escalando.",
+    "después"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "nVirginia",
+   "bloque": "dentro",
+   "texto": "En Virginia, una escaladora pasó la cuerda por la reunión para que la bajaran. Pero no se la volvió a atar al arnés. Al echarse hacia atrás, nada la sujetaba.",
+   "claves": [
+    "Virginia,",
+    "arnés.",
+    "nada"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "nPilot",
+   "bloque": "giro",
+   "texto": "En Pilot Mountain, otra se hizo el nudo y se lo chapó al arnés. Pero no pasó la cuerda por la reunión: arriba, la cuerda no estaba sujeta a nada.",
+   "claves": [
+    "nudo",
+    "reunión:"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "nArizona",
+   "bloque": "giro",
+   "texto": "En Arizona, un escalador se colgó de la reunión con su cinta de anclaje mientras preparaba la bajada. Estuvo colgado así cinco minutos. Pero, según el informe, el mosquetón no atravesaba la cinta: solo la pillaba por el nudo. Al moverse, se salió.",
+   "claves": [
+    "cinta",
+    "cinco",
+    "atravesaba",
+    "salió."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "nVermont",
+   "bloque": "giro",
+   "texto": "En Vermont, ella pensaba que su compañera iba a bajarla. Su compañera pensaba que iba a rapelar, y se quitó el arnés. Ella se echó hacia atrás.",
+   "claves": [
+    "bajarla.",
+    "rapelar,",
+    "atrás."
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "nCierre",
+   "bloque": "cta",
+   "texto": "Antes de soltarte: cuerda atada al arnés y pasada por la reunión, la cinta de anclaje bien metida en el mosquetón… y pregunta en voz alta si te tienen. Mándaselo a quien escala contigo. La vía estaba hecha. El peligro no.",
+   "claves": [
+    "soltarte:",
+    "pregunta",
+    "peligro"
+   ]
+  }
  ]
 }
