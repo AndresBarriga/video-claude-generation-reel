@@ -20,19 +20,19 @@ export const ABAJO = { x: ANCLA.x - 150, y: ANCLA.y + 1400 };
 export type Escenario = "gris" | "arenisca" | "desierto" | "bosque" | "vivo";
 const FILTRO: Record<Escenario, string> = {
   gris: "saturate(0.55) brightness(1.02)",
-  vivo: "saturate(1.3) brightness(1.05) contrast(1.05)",
+  vivo: "saturate(1.08) brightness(1.02)",
   arenisca: "sepia(0.25) saturate(1.2) hue-rotate(-8deg)",
   desierto: "sepia(0.55) saturate(1.7) hue-rotate(-22deg) brightness(1.03)",
   bosque: "hue-rotate(28deg) saturate(1.15) brightness(0.96)",
 };
 /** Reparto: un muñeco por caso (sin rasgos de las personas reales). */
 export const MUNECOS: Record<string, Aspecto> = {
-  virginia: { chaqueta: "#7A4FB8", chaquetaSombra: "#583A86", pantalon: "#2B2F3A", casco: "#F2F2EA", pelo: "#5A3A22", peinado: "coleta", piel: "#E6B994", pielSombra: "#C39470", manos: "piel" } as Aspecto,
-  pilot: { chaqueta: "#2E8C6E", chaquetaSombra: "#1F6550", pantalon: "#3A3530", casco: "#E8A33C", pelo: "#1E1612", peinado: "trenzas", piel: "#8E5E3E", pielSombra: "#6E4630", manos: "piel" } as Aspecto,
+  virginia: { chaqueta: "#7A4FB8", chaquetaSombra: "#583A86", pantalon: "#2B2F3A", casco: "#F2F2EA", pelo: "#5A3A22", peinado: "melena", piel: "#E6B994", pielSombra: "#C39470", manos: "piel" } as Aspecto,
+  pilot: { chaqueta: "#2E8C6E", chaquetaSombra: "#1F6550", pantalon: "#3A3530", casco: "#E8A33C", pelo: "#1E1612", peinado: "melena", piel: "#8E5E3E", pielSombra: "#6E4630", manos: "piel" } as Aspecto,
   arizona: { chaqueta: "#C2603A", chaquetaSombra: "#8F4429", pantalon: "#2F3B4C", casco: null, gorro: "#3D7BE0", pelo: "#2A1E16", peinado: "corto", barba: "#2A1E16", piel: "#C99068", pielSombra: "#A46F4C", manos: "piel" } as Aspecto,
-  vermont: { chaqueta: "#D9B44A", chaquetaSombra: "#A88A34", pantalon: "#2E3440", casco: "#B4553C", pelo: "#7A3B1E", peinado: "rizado", piel: "#E3B48E", pielSombra: "#C08F69", manos: "piel" } as Aspecto,
+  vermont: { chaqueta: "#D9B44A", chaquetaSombra: "#A88A34", pantalon: "#2E3440", casco: "#B4553C", pelo: "#7A3B1E", peinado: "melena", piel: "#E3B48E", pielSombra: "#C08F69", manos: "piel" } as Aspecto,
   companera: { chaqueta: "#3D7BE0", chaquetaSombra: "#2A5BAE", pantalon: "#3A3F33", casco: null, gorro: "#2FB36B", pelo: "#24170F", peinado: "melena", piel: "#B9825A", pielSombra: "#94613E", manos: "piel" } as Aspecto,
-  cierre: { chaqueta: "#3CC9B0", chaquetaSombra: "#279483", pantalon: "#2B2F3A", casco: "#FFC93C", pelo: "#24170F", peinado: "melena", piel: "#C98E66", pielSombra: "#A26C48", manos: "piel" } as Aspecto,
+  cierre: { chaqueta: "#3CC9B0", chaquetaSombra: "#279483", pantalon: "#2B2F3A", casco: "#FFC93C", pelo: "#24170F", peinado: "corto", barba: "#24170F", piel: "#C98E66", pielSombra: "#A26C48", manos: "piel" } as Aspecto,
 };
 
 /** Caída: k fotogramas desde que se suelta (física real); sale de plano por abajo. */

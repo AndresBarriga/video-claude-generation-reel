@@ -4,14 +4,49 @@
 import React from "react";
 import { useCurrentFrame } from "remotion";
 import { Envio, nudo } from "../../piezas/kit";
-import { Encuadre, MUNECOS, HIP, ANCLA, cuerdaBuena, Falla, Grande, COL, F, T, pop, type P } from "./comun";
+import { Encuadre, MUNECOS, HIP, ANCLA, ABAJO, cuerdaBuena, Falla, Grande, COL, F, T, pop, type P } from "./comun";
 import { OchoMini } from "./Casos1";
 
 const LUGARES = ["VIRGINIA", "PILOT MOUNTAIN", "VERMONT"];
 
 /** Gancho (reglas de arranque 1-dic): plano CERRADO de ella colgada en la reunión + titular grande con la paradoja desde el
  *  fotograma 0; en «después» la cámara se abre (revelación del vacío) y entran los tres lugares, uno a uno, sobre fondo claro. */
-export const NGancho: React.FC<P> = ({ pal, d }) => {
+export const NGancho: React.FC<P> = (props) => ((props.e as any)?.arranque === "B" ? <NGanchoB {...props} /> : <NGanchoA {...props} />);
+
+/** Parte común tras «después»: titular, «todos con la vía hecha» y los tres lugares. */
+const Reveal: React.FC<{ f: number; fD: number }> = ({ f, fD }) => (
+  <>
+    <Grande t={"NINGUNO SE CAYÓ\nESCALANDO"} top={420} k={12} tam={92} fondo="#fff" />
+    {f >= fD && <Grande t={"TODOS: CON LA VÍA\nYA HECHA"} top={1100} k={f - fD} tam={64} fondo={COL.amarillo} />}
+    {LUGARES.map((l, i) => { const k = f - fD - 10 - i * 6; return k > 0 && <div key={l} style={{ position: "absolute", top: 1300 + i * 82, left: 0, right: 0, margin: "0 auto", width: "fit-content", transform: `scale(${pop(k)})`, fontFamily: F, fontWeight: 900, fontSize: 46, color: T, background: "#fff", border: `5px solid ${T}`, borderRadius: 22, padding: "6px 16px", whiteSpace: "nowrap" }}>{l}</div>; })}
+  </>
+);
+
+/** B · acción desde el fotograma 0: su mano suelta la cinta de anclaje de la reunión; la cámara baja al arnés: no hay
+ *  cuerda atada (pulso rojo «SIN ATAR»); empieza a echarse atrás y se congela en rojo justo antes de caer. */
+const NGanchoB: React.FC<P> = ({ pal, d }) => {
+  const f = useCurrentFrame(), fD = (pal("después") ?? Math.round(d * 0.5)) - 2;
+  const t = Math.max(0, Math.min(1, (f - fD) / 14)), e = 1 - Math.pow(1 - t, 3);
+  const suelta = f >= 12, baja = Math.max(0, Math.min(1, (f - 14) / 16)), atras = f < fD ? Math.max(0, Math.min(1, (f - 50) / 30)) : 0;
+  const n = nudo(HIP.p), pre = { x: ANCLA.x - 20 + (n.x - ANCLA.x + 20) * baja, y: ANCLA.y + 60 + (n.y - ANCLA.y - 60) * baja };
+  const cx = pre.x + (HIP.p.x + 40 - pre.x) * e, cy = pre.y - 90 + (HIP.p.y + 130 - pre.y + 90) * e, z = 2.6 - 1.55 * e;
+  const p = { x: HIP.p.x - 30 * atras, y: HIP.p.y + 10 * atras }, cabo = { x: n.x + 40, y: n.y + 150 };
+  const congela = f >= fD - 8 && f < fD;
+  return (
+    <>
+      <div style={{ position: "absolute", inset: 0, filter: congela ? "grayscale(0.6) brightness(0.85)" : undefined }}>
+        <Encuadre esc="arenisca" quien={MUNECOS.virginia} p={p} cuerda={[ABAJO, ANCLA, { ...cabo, sag: 30 }]} cara={atras > 0.2 ? "miedo" : "normal"} anclada={!suelta} cx={cx} cy={cy} z={z} />
+      </div>
+      {congela && <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 50%, rgba(229,72,59,0) 35%, rgba(229,72,59,.5) 100%)" }} />}
+      {f >= 8 && f < 30 && <Falla t="SUELTA LA CINTA" top={1330} k={f - 8} />}
+      {f >= 32 && f < fD && <Falla t="¿Y LA CUERDA? SIN ATAR" top={1330} k={f - 32} />}
+      <Reveal f={f} fD={fD} />
+    </>
+  );
+};
+
+/** A · la cara alterna cada 0,5 s entre alivio y «muerto» (ojos en X, boca torcida) con el fotograma en gris y viñeta roja. */
+const NGanchoA: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), fD = (pal("después") ?? Math.round(d * 0.5)) - 2;
   const t = Math.max(0, Math.min(1, (f - fD) / 14)), e = 1 - Math.pow(1 - t, 3);
   const cx = HIP.p.x + 40 * e, cy = HIP.p.y - 60 + 190 * e, z = 2.3 - 1.25 * e;
@@ -20,12 +55,12 @@ export const NGancho: React.FC<P> = ({ pal, d }) => {
   const ko = f < fD && Math.floor(f / 15) % 2 === 1, sw = Math.sin(f / 7) * 6;
   return (
     <>
-      <Encuadre esc="vivo" quien={MUNECOS.cierre} cuerda={cuerdaBuena()} cara={ko ? "ko" : "alivio"} cx={cx + sw} cy={cy} z={z + (f < fD ? 0.006 * f : 0)} sh={ko && f % 15 < 3 ? 6 : 0} extra={<OchoMini x={nudo(HIP.p).x} y={nudo(HIP.p).y + 4} />} />
-      {ko && <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 50%, rgba(229,72,59,0) 40%, rgba(229,72,59,.45) 100%)" }} />}
+      <div style={{ position: "absolute", inset: 0, filter: ko ? "grayscale(1) brightness(0.72) contrast(1.15)" : undefined }}>
+        <Encuadre esc="vivo" quien={MUNECOS.cierre} cuerda={cuerdaBuena()} cara={ko ? "muerto" : "alivio"} cx={cx + sw} cy={cy} z={z + (f < fD ? 0.006 * f : 0)} sh={ko && f % 15 < 3 ? 8 : 0} extra={<OchoMini x={nudo(HIP.p).x} y={nudo(HIP.p).y + 4} />} />
+      </div>
+      {ko && <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 50%, rgba(229,72,59,0) 35%, rgba(229,72,59,.55) 100%)" }} />}
       {f < fD && <Grande t={ko ? "✗" : "VÍA HECHA ✓"} top={1330} k={12} tam={ko ? 110 : 80} fondo={ko ? "#E5483B" : COL.verde} color="#fff" />}
-      <Grande t={"NINGUNO SE CAYÓ\nESCALANDO"} top={420} k={12} tam={92} fondo="#fff" />
-      {f >= fD && <Grande t={"TODOS: CON LA VÍA\nYA HECHA"} top={1100} k={f - fD} tam={64} fondo={COL.amarillo} />}
-      {LUGARES.map((l, i) => { const k = f - fD - 10 - i * 6; return k > 0 && <div key={l} style={{ position: "absolute", top: 1300 + i * 82, left: 0, right: 0, margin: "0 auto", width: "fit-content", transform: `scale(${pop(k)})`, fontFamily: F, fontWeight: 900, fontSize: 46, color: T, background: "#fff", border: `5px solid ${T}`, borderRadius: 22, padding: "6px 16px", whiteSpace: "nowrap" }}>{l}</div>; })}
+      <Reveal f={f} fD={fD} />
     </>
   );
 };
