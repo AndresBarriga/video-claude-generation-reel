@@ -40,3 +40,14 @@ Pie: «¿Qué compruebas tú antes de soltarte en la reunión?» · Siguiente v�
 Viralidad 13/14 (falta un dato cuantitativo; se puede añadir «los errores al descolgar son una de las principales causas de accidente con cuerda» — AAC 2026 — si cabe).
 
 **Crítico (v1):** 7,5/10, envío 7. Aplicado: Vermont contado solo con hechos de la fuente (quién dijo qué, quién se quitó el arnés) sin bocadillo ni «no falló ningún nudo»; Pilot Mountain sin «perfecto» ni sexo; Owl Rock (Arizona) con «según el informe» y sin seguro abierto; acción final que cubre la comunicación («pregunta en voz alta si te tienen»); duraciones 8·6·7·6; sin golpe sordo; «murió» solo en chips; el 27 m de Arizona = 18 + 9 rodando; plano común = estilización.
+
+## v3 (Andrés, 1-dic): que se entienda con voz e imagen qué pasó en cada caso
+- **Imágenes:** mismo encuadre, NO mismo escenario: muñeco y decorado distintos por caso (roca gris, arenisca, desierto rojizo, bosque), para variar.
+- **Texto v3:**
+  1. Ninguno se cayó escalando. Todos se cayeron después de completar la vía.
+  2. En Virginia, una escaladora pasó la cuerda por la reunión para que la bajaran. Pero no se la volvió a atar al arnés. Al echarse hacia atrás, nada la sujetaba.
+  3. En Pilot Mountain, otra se hizo el nudo y se lo chapó al arnés. Pero no pasó la cuerda por la reunión: arriba, la cuerda no estaba sujeta a nada.
+  4. En Arizona, un escalador se aseguró a la reunión con su cabo, la cinta que te sujeta mientras preparas la bajada. Según el informe, el mosquetón solo sujetaba el nudo, sin estar dentro de la cinta. Aguantó cinco minutos. Al moverse, se soltó.
+  5. En Vermont, al llegar arriba, gritó que ya podían dejar de asegurarla. Abajo entendieron que bajaría por su cuenta, y su compañera se quitó el arnés. Pero ella había preparado la cuerda para que la bajaran… y se echó hacia atrás.
+  6. Antes de soltarte: cuerda atada al arnés y pasada por la reunión, cabo bien metido… y pregunta en voz alta si te tienen. Mándaselo a quien escala contigo. La vía estaba hecha. El peligro no.
+- **Imagen por caso (3 golpes):** 1) qué hace · 2) la lupa con lo que falta · 3) lo que pasa al cargar (sale de plano).
