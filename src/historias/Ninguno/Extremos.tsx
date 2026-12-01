@@ -3,7 +3,7 @@
 // «¿me tienes?» → «¡te tengo!», y el remate «La vía estaba hecha. El peligro no.» con «Mándaselo a quien escala contigo».
 import React from "react";
 import { useCurrentFrame } from "remotion";
-import { conMano, mix } from "../../piezas/kit";
+import { conMano, mix, POSE } from "../../piezas/kit";
 import { Envio, nudo } from "../../piezas/kit";
 import { Encuadre, MUNECOS, HIP, ANCLA, ABAJO, cuerdaBuena, Falla, Grande, COL, F, T, pop, type P } from "./comun";
 import { OchoMini } from "./Casos1";
@@ -26,24 +26,22 @@ const Reveal: React.FC<{ f: number; fD: number }> = ({ f, fD }) => (
 /** B · acción desde el fotograma 0: su mano suelta la cinta de anclaje de la reunión; la cámara baja al arnés: no hay
  *  cuerda atada (pulso rojo «SIN ATAR»); empieza a echarse atrás y se congela en rojo justo antes de caer. */
 const NGanchoB: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), fD = (pal("después") ?? Math.round(d * 0.5)) - 2;
+  // 0–0,3 s: la mano ya en el mosquetón de la cinta. 0,3 s: la suelta y CAE YA (gravedad ×1,4, sin quedarse flotando); la cámara
+  // corta al arnés: no hay cuerda atada. Sale de plano en ~0,6 s; queda la reunión vacía hasta «después» (se abre el plano).
+  const f = useCurrentFrame(), fD = (pal("después") ?? Math.round(d * 0.5)) - 2, fS = 9;
   const t = Math.max(0, Math.min(1, (f - fD) / 14)), e = 1 - Math.pow(1 - t, 3);
-  const suelta = f >= 12, baja = Math.max(0, Math.min(1, (f - 14) / 16)), atras = f < fD ? Math.max(0, Math.min(1, (f - 50) / 30)) : 0;
-  const n = nudo(HIP.p), pre = { x: ANCLA.x - 20 + (n.x - ANCLA.x + 20) * baja, y: ANCLA.y + 60 + (n.y - ANCLA.y - 60) * baja };
-  const cx = pre.x + (HIP.p.x + 40 - pre.x) * e, cy = pre.y - 50 + 75 * baja + (HIP.p.y + 130 - pre.y + 50 - 75 * baja) * e, z = 2.6 - 1.55 * e;
-  // fotograma 0: la mano YA está en el mosquetón de la cinta, en la reunión (cadera algo más alta para que llegue)
-  const p = { x: HIP.p.x - 30 * atras, y: HIP.p.y - 40 * (1 - baja) + 10 * atras }, cabo = { x: n.x + 40, y: n.y + 150 };
-  const mano = { x: ANCLA.x - 6 - p.x, y: ANCLA.y + 26 - p.y }, enCinta = f < 14;
-  const ang = enCinta ? conMano(HIP.ang, mano.x, mano.y) : mix(conMano(HIP.ang, mano.x, mano.y), HIP.ang, Math.min(1, (f - 14) / 8));
-  const congela = f >= fD - 8 && f < fD;
+  const p0 = { x: HIP.p.x, y: HIP.p.y - 40 }, k = Math.max(0, f - fS), cayendo = f >= fS;
+  const p = { x: p0.x - k * 3, y: p0.y + 0.925 * 1.4 * k * k };
+  const mano = { x: ANCLA.x - 6 - p0.x, y: ANCLA.y + 26 - p0.y };
+  const ang = cayendo ? mix(HIP.ang, POSE.cae, Math.min(1, k / 4)) : conMano(HIP.ang, mano.x, mano.y);
+  const n0 = nudo(p0), cabo = { x: n0.x + 40, y: n0.y + 150 };
+  const pre = cayendo ? { x: n0.x - 10, y: n0.y + 40 } : { x: ANCLA.x - 20, y: ANCLA.y + 10 };
+  const cx = pre.x + (HIP.p.x + 40 - pre.x) * e, cy = pre.y + (HIP.p.y + 130 - pre.y) * e, z = (cayendo ? 2.3 : 2.6) - (cayendo ? 1.25 : 1.55) * e;
   return (
     <>
-      <div style={{ position: "absolute", inset: 0, filter: congela ? "grayscale(0.6) brightness(0.85)" : undefined }}>
-        <Encuadre esc="gris" quien={MUNECOS.virginia} p={p} ang={ang} cuerda={[ABAJO, ANCLA, { ...cabo, sag: 30 }]} cara={atras > 0.2 ? "miedo" : "normal"} anclada={!suelta} cx={cx} cy={cy} z={z} extra={suelta && <path d={`M${nudo(p).x} ${nudo(p).y + 4} q-30 70 -6 140`} stroke="#3D7BE0" strokeWidth={8} fill="none" strokeLinecap="round" />} />
-      </div>
-      {congela && <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 50%, rgba(229,72,59,0) 35%, rgba(229,72,59,.5) 100%)" }} />}
-      {f < 30 && <Grande t="SUELTA LA CINTA…" top={1330} k={12} tam={56} fondo="#1B1F26" color="#fff" />}
-      {f >= 30 && f < fD && <Falla t="¿Y LA CUERDA? SIN ATAR" top={1330} k={f - 30 + 6} />}
+      <Encuadre esc="gris" quien={MUNECOS.virginia} p={p} ang={ang} cuerda={[ABAJO, ANCLA, { ...cabo, sag: 30 }]} cara={cayendo ? "miedo" : "normal"} anclada={!cayendo} cx={cx} cy={cy} z={z} sh={cayendo && k < 6 ? Math.sin(k * 2.6) * 10 : 0} sinPersona={k > 26} />
+      {!cayendo && <Grande t="SUELTA LA CINTA…" top={1330} k={12} tam={56} fondo="#1B1F26" color="#fff" />}
+      {cayendo && f < fD && <Falla t="¿Y LA CUERDA? SIN ATAR" top={1330} k={k + 6} />}
       <Reveal f={f} fD={fD} />
     </>
   );
