@@ -48,3 +48,4 @@ Sirve para calibrar: comparar la nota con el resultado real (`docs/resultados.md
 | 2026-11-30 | E86 Sin atar a 25 metros (reunión de anillas) | propuesta v1 | 6,5 (envío 7) | fotograma 0 desataba antes del bucle; regla «siempre dos cosas» falsa al quitar el cabo → todo aplicado en v2 |
 | 2026-12-01 | E87 «Se cae él y subes tú» (reedición E49) | propuesta v1 | 6,5 (envío 6,5) | mismo medidor que E49; consecuencia poco visible; «cerca de la pared para no estamparte» contradecía la mecánica → aplicado en v2 |
 | 2026-12-01 | E88 Las reuniones que te vas a encontrar | propuesta v1 | 5,5 (envío 5) | faltaba «primero te anclas» antes de desatarte; catálogo previsible con el giro tarde → aplicado en v2 |
+| 2026-12-01 | E89 Ninguno se cayó escalando | propuesta v1 | 7,5 (envío 7) | Vermont con hechos y estados mentales fuera de la fuente; acción final no cubría la comunicación → aplicado en v2 |
