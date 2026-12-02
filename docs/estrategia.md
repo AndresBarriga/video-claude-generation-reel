@@ -41,8 +41,9 @@ Contexto: E15 189K vistas / 134K espectadores → 62 seguidores (0,05 %). Llega 
 Detalle de la serie de la reunión en `docs/ideas/reuniones.md`; candidatos evaluados en `docs/ideas/escalada.md` (2-dic). Andrés decide fechas.
 - **mié 2:** E86 maniobra (producido) · **jue 3:** E90 palo (producido) · **vie 4:** **E92 «¿Lo terminaste?»** (nudo a medias + check en 5 s; producido, gancho en pantalla partida).
 - **sáb 5:** **E93 «¿Qué reunión tienes?»** (abierta / cerrada / gastada + regla del top-rope) — propuesta v2 en `videos/escalada/E93/propuesta.md`, falta OK de Andrés → texto de voz → producir.
-- **dom 6:** **E94 «¿Cuánto aguanta? #1 el mosquetón»** — serie de material con objetos (coche que cuelga, «¿cuánto crees que aguanta ahora?») en vez de kN; cifras verificadas en `videos/escalada/E75/propuesta.md`. Siguientes de la serie: arnés/portamaterial, cinta, cuerda/arista.
-- **lun 7:** **E91 Kalymnos mezclado con aprendizaje** (episodio de la chapa: qué mirar junto al mar, dejar material y avisar; 316L, no «deja la última cinta y te salvas»).
+- **dom 6 (cambio 2-dic, Andrés):** **E91 Kalymnos, la reunión que parecía normal** (híbrido: gancho + un rebobinado a 2002 + lecciones; fuente UIAA oct-2026, preliminar; `videos/escalada/E91/`). E94 pasa a lun 7 o después; E95 (arista) en cola.
+- ~~dom 6:~~ **E94 «¿Cuánto aguanta? #1 el mosquetón»** — serie de material con objetos (coche que cuelga, «¿cuánto crees que aguanta ahora?») en vez de kN; cifras verificadas en `videos/escalada/E75/propuesta.md`. Siguientes de la serie: arnés/portamaterial, cinta, cuerda/arista.
+- ~~lun 7:~~ (E91 pasa al domingo) **Kalymnos mezclado con aprendizaje** (episodio de la chapa: qué mirar junto al mar, dejar material y avisar; 316L, no «deja la última cinta y te salvas»).
 - **Arranques (2-dic):** en el fotograma 0, tú + situación + el error visible sin sonido (pantalla partida si hace falta) + algo en juego (altura/cifra). El «tú» solo no baja el skip (mediana 28,5 % vs 28,9 %).
 - **Pendiente técnico:** asociar E85 y E89 en `datos/ig-map.json` (sus reels no entran en métricas).
 

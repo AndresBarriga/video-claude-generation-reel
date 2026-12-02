@@ -1,0 +1,101 @@
+{
+ "id": "E91",
+ "titulo": "Kalymnos: la reunión que parecía normal",
+ "nicho": "escalada",
+ "plantilla": "Kalymnos",
+ "formato": "historia-info",
+ "verificado": true,
+ "apertura": "1",
+ "fuentes": [
+  "Planetmountain, Explorersweb, Vertige Media: 27-mar-2026, escalador checo de 60 años, St. Savvas (7b+), Jurassic Park, vía de 2002 (24 años); empezó a bajar limpiando, fallaron los dos pernos de la reunión y el siguiente; murió después en el hospital.",
+  "UIAA Safety Commission, «Initial UIAA Kalymnos inspection findings», 16-oct-2026 (PRELIMINAR): 4 anclajes retirados de St. Savvas, AISI-316L dentro de especificación («más resistente a la corrosión que muchos del mercado»); corrosión bajo tensión confirmada por todas las partes (tipo exacto sin cerrar); sin diferencia de fabricación; «difícil de identificar en el campo»; factores: agua salada, caliza, calor, rutas protegidas de la lluvia. Detalle en 1T 2027. Falta: resultados del laboratorio de los pernos rotos; el vínculo con los analizados es suposición.",
+  "Consejos UIAA: mirar en guías fecha y material del reequipado; inspeccionar cada vez (óxido rojo, marrón o negro = aviso); si dudas, probar o reforzar; avisar a bolter local, autoridades o UIAA.",
+  "NO se afirma: acero de los pernos rotos; «no hizo nada mal» (Rebolt); 15 m (una fuente); rescate lento (sin confirmar); «junto al mar» como hecho de los rotos. Atribución única: UIAA.",
+  "Pendiente sin fuente: gesto para quien ya está colgado de la reunión."
+ ],
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "kGancho",
+   "bloque": "gancho",
+   "texto": "Hizo lo que hacemos todos al bajar. Y se rompieron los dos seguros de la reunión. Murió.",
+   "claves": [
+    "todos",
+    "rompieron",
+    "Murió."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kRebobina",
+   "bloque": "giro",
+   "texto": "Rebobinemos. Veinticuatro años antes, alguien coloca estos pernos.",
+   "claves": [
+    "Rebobinemos.",
+    "Veinticuatro"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kAcero",
+   "bloque": "rehook",
+   "texto": "Y aquí viene lo inquietante: los anclajes de al lado, analizados por la UIAA, eran de acero inoxidable. Del bueno.",
+   "claves": [
+    "inquietante:",
+    "bueno."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kGrieta",
+   "bloque": "mecanismo",
+   "texto": "Pero por dentro, una grieta puede crecer sin que se vea.",
+   "claves": [
+    "dentro,",
+    "grieta"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kNormal",
+   "bloque": "mecanismo",
+   "texto": "Según la UIAA, corrosión bajo tensión. Desde fuera, una reunión normal. Esa era la trampa.",
+   "claves": [
+    "corrosión",
+    "normal.",
+    "trampa."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kLista1",
+   "bloque": "consejo",
+   "texto": "Mira cuándo y con qué material la reequiparon. La edad sola no dice cómo está.",
+   "claves": [
+    "material",
+    "edad"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kLista2",
+   "bloque": "consejo",
+   "texto": "Y que no veas óxido no significa que esté bien. Si dudas, otra vía, y avisa.",
+   "claves": [
+    "óxido",
+    "dudas,",
+    "avisa."
+   ]
+  },
+  {
+   "tipo": "cta",
+   "visual": "kFinal",
+   "bloque": "cta",
+   "texto": "¿Cuántos años tiene la reunión de tu zona? Mándaselo a quien baja limpiando sin mirarla.",
+   "claves": [
+    "años",
+    "Mándaselo"
+   ]
+  }
+ ]
+}
