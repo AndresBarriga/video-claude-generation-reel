@@ -1,0 +1,32 @@
+# Patrones visuales y de estructura de los vídeos que mejor funcionan (2-dic)
+
+Base: 26 reels de IG con >5k vistas (`datos/publicados.csv`, última medición) + fotogramas de E63, E79, E64, E77, E72 (0,5/2/5/12/25 s). **Cautelas:** seguidores por reel son estimados; n pequeño; tema y formato van mezclados. Son hipótesis, no leyes.
+
+## Lo que dicen los números (seg./1k vistas · envíos/1k)
+| Grupo | Vídeos | Seg/1k (mediana) | Env/1k (mediana) |
+|---|---|---|---|
+| Info con lista numerada (3 errores/reglas/razones/fases) | E64, E77, E72, E43, E81, E63, E11 | ~5 | ~13 |
+| Info sin lista (un solo mensaje) | E59, E79, E46, E41, E49, E52, E80, E82 | ~3 | ~11 |
+| Historias/dilemas | E15, E35, E54, E55, E14, E36, E30 | ~1 | ~6 |
+| Humor | E6 | 0,1 | 5,6 |
+
+- **Historia/humor = alcance; info = seguidores y envíos.** La diferencia grande es info vs. historia (×3–5 en seguidores), no lista vs. no lista (los envíos son parecidos: E59 y E79 sin lista rinden igual o más).
+- Lo de «1-2-3» **solo suma en seguidores** y con sospecha de confusión. Los dos mejores en seg/1k con volumen son **E77 (6,1)** y **E72 (6,1)**, ambos con «tres cosas/razones»; E64 5,2. E77 es el único que dice «la última casi nadie la sabe» → ya medido, ahora aplicado en E91 (n=1, no concluyente).
+- Alcance máximo (E59, E63, E6, E15, ~300k): gancho en «tú» con situación concreta o paradoja (E59 «Estás chapando la segunda», E63 «Te gastas 150 €…»).
+
+## Recursos visuales que se repiten en los buenos
+1. **Frame 0 ya es el clímax:** objeto/acción enorme en primer plano (zapato con etiqueta 150 €, escalador cayendo con rótulo «EL PEOR SITIO PARA CAERTE», «6b» gigante, cinta con «CAES↓»). Nada de fondo vacío ni tarjeta de texto.
+2. **Escenario único y constante** (misma pared/rocódromo/cuerda a escala) y lo que cambia es el elemento: el espectador no «reinicia» la atención en cada escena (E79, E64, E77, E72).
+3. **Contador/medidor persistente en pantalla** que avanza con el vídeo: pips «1/4 · DESPLOME», «1 2 ?» (E77), medidor de MIEDO que baja (E72), barra FUERZA (E63), regla de caída 2,7→6,3 m (E64). Es el «reloj visible» de `viralidad.md`.
+4. **Veredicto con color + icono** en cada beat: ✓ verde / ✗ rojo («SECA ✗», «CORTA ≠ BRUSCA ✓», «BIEN», «SIN HUECO ✓»).
+5. **Comparación lado a lado o split** (CON HUECO / SIN HUECO; ROCÓDROMO | ROCA; antes/después).
+6. **Sello-rótulo grande en pastilla de color** que cierra cada idea («NO HAS EMPEORADO», «CALIZA», «SE QUITA CAYENDO»); subtítulos arriba con la palabra clave en caja.
+7. **Cifra grande como gráfico** (150 €, 55/56) en vez de dicha.
+
+## Qué NO tienen los flojos (E35, E55, E14, E36, E68)
+Arranque con escena narrativa/oscura o personaje sin acción (E68: «falla el arranque, no el cuerpo»), sin contador, sin veredicto visual, final sin envío.
+
+## Aplicación
+- Lista «tres cosas»: añadir **pips 1 · 2 · ?** fijos (el «?» es el gancho de la última, como E77). E91 lo tiene solo como chip por escena.
+- Escenas de solo texto sobre roca (E91 lecciones) son lo más débil visualmente: mejor un escenario constante (la reunión) con el veredicto ✓/✗ encima.
+- Próximo paso útil: medir de verdad con la curva de retención por escena de E77/E64/E72 si Andrés sube capturas.
