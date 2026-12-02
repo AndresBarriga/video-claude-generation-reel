@@ -213,5 +213,8 @@
  "E93": {
   "corto": "¿Qué reunión tengo arriba?",
   "desc": "Reuniones abierta (cuernos) vs cerrada (anillas) y su estado (surco = filo); top-rope por debajo; CTA tarjeta gratis: comenta REUNION."
+ },
+ "E91": {
+  "desc": "Kalymnos, la reunión que parecía normal: 24 años, anclajes de acero 316L (UIAA, preliminar), corrosión bajo tensión que no se ve, y qué mirar antes de colgarte."
  }
 }

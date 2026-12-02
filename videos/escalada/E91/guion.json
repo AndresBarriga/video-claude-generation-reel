@@ -39,9 +39,19 @@
    "tipo": "texto",
    "visual": "kAcero",
    "bloque": "rehook",
-   "texto": "Y aquí viene lo inquietante: los anclajes de al lado, analizados por la UIAA, eran de acero inoxidable. Del bueno.",
+   "texto": "Y aquí viene lo inquietante: los anclajes de al lado, analizados por la UIAA,",
    "claves": [
     "inquietante:",
+    "UIAA,"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kAcero2",
+   "bloque": "rehook",
+   "texto": "eran de acero inoxidable. Del bueno.",
+   "claves": [
+    "inoxidable.",
     "bueno."
    ]
   },
@@ -88,7 +98,7 @@
    ]
   },
   {
-   "tipo": "cta",
+   "tipo": "cierre",
    "visual": "kFinal",
    "bloque": "cta",
    "texto": "¿Cuántos años tiene la reunión de tu zona? Mándaselo a quien baja limpiando sin mirarla.",
