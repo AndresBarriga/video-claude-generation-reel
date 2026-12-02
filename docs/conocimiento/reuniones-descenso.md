@@ -7,3 +7,12 @@
 - **Qué mirar antes de fiarte (resumen de `docs/ideas/reuniones.md`):** un solo punto · cordinos viejos al sol · óxido (costa) · maillón con rosca abierta · surco de desgaste · chapa que gira.
 - **Caso Kalymnos (E48, 27-mar-2026):** se rompió una reunión con acero bueno; la UIAA publicó la causa el 16-oct. Historia, no consejo; ver `docs/ideas/reuniones.md`.
 - Series pendientes de producir: la maniobra del momento más tenso, parabolts (Kalymnos), «la palabra que te puede tirar al suelo» (comunicación), «no siempre hace falta» (mosquetones, cuernos). Ver `docs/ideas/reuniones.md`.
+
+## Investigación para la tarjeta de reuniones (2-dic)
+Estado: verificado = fuente certificada leída; foro = solo contexto, no va en la tarjeta.
+- **No atarte con una cinta exprés** (verificado, UIAA «Beware of Quickdraws for Self-Belay»): cinta de 60 cm, 80 kg, factor 2: 18,5 kN nueva; segunda caída con la misma, >27 kN. Un mosquetón de exprés se rompió con el seguro abierto (6 kN). Recomienda: no usar exprés como autoseguro; mejor un tramo corto de cuerda dinámica; mosquetones de rosca/automáticos; si cinta de nailon, quedarse por debajo del anclaje. Climbing: Grand Capucin 2007, caída <2 ft sobre cinta de dyneema, murió. BD: la daisy chain solo soporta peso corporal.
+- **Mosquetón cargado solo en el eje mayor, cerrado y bloqueado** (Petzl): eje menor ≈35 % de resistencia; en voladizo <30 %. Rosca: girarla tras instalar para que no se abra por vibración (Petzl, conexión de anclajes).
+- **Dirección de las puertas:** hay debate (BD, exprés: misma dirección u opuestas, sin consenso). En ganchos abiertos con puertas en la misma dirección, el riesgo es el back-clip si el escalador o la cuerda quedan por encima (AAC, Delap 2024). «Opuestas y enfrentadas» = un seguro (blog de Pigeon Hexahedron; no certificado).
+- **Redundancia (BMC):** bajar siempre de dos puntos independientes; enhebrar los dos si no están unidos o el enlace es dudoso; nunca bajar con la cuerda por una chapa (filos); si hay cadena y anilla, usar la anilla.
+- **Abandonar a mitad de vía (Petzl Access Book n.º 5):** dice que los maillones sirven para abandonar y que se puede dejar la última exprés si se recupera; NO describe procedimiento de uno o dos puntos. Resto: solo foros (UKC/MP). Falta fuente certificada.
+- **Sin fuente / por aclarar:** orientación de la chapa en el parabolt (solo foros); «perrillo» (no identificado); qué parabolt usar arriba/abajo (sin regla certificada: la BMC dice dos independientes).
