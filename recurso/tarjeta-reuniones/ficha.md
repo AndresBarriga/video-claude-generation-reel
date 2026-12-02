@@ -26,3 +26,6 @@ LinkDM REUNION (variantes) → Netlify `reuniones/`. Probar con otra cuenta. Med
 Guía PDF v2 hecha: dibujos con las piezas de E93 (`src/historias/Reuniones/Guia.tsx`, Still `GuiaDib`; render `npx remotion still src/index.ts GuiaDib out/guia/<id>.png --props='{"id":"abierta"}'`), 10 páginas + portada + chuleta; generador `pdf/gen.py`. Añadidos: «nunca te subas por encima: se puede salir» y top-rope sin pasar la cuerda por la reunión.
 
 Sin diseñar. Pendiente: diseñar PNG con el estilo de E93 y la página; revisar los puntos 6 y 7 antes de publicar.
+
+## Estado (2-dic, 14:00)
+Guía v3 (14 págs.) + página web lista en `recurso/reuniones/` (index.html móvil, img, PDF, impressum/privacidad copiados de chapaje). Se regenera con `python3 recurso/tarjeta-reuniones/pdf/gen.py`. Referencias a vídeos del canal por título (sin enlaces: faltan URLs de reels). Pendiente Andrés: subir carpeta a Netlify (`reuniones/` en el sitio), configurar LinkDM REUNION y probar con otra cuenta; enlace AAC Delap genérico (sin URL exacta).
