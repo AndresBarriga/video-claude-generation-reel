@@ -92,7 +92,7 @@ html=f"""<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="
 <style>@font-face{{font-family:B;font-weight:800;src:url(bricolage-grotesque-latin-800-normal.woff2)}}@font-face{{font-family:F;font-weight:500;src:url(figtree-latin-500-normal.woff2)}}@font-face{{font-family:F;font-weight:700;src:url(figtree-latin-700-normal.woff2)}}
 *{{box-sizing:border-box;margin:0}}body{{font-family:F,system-ui,sans-serif;background:#F4EFE6;color:#1B1B1F;line-height:1.45}}main{{max-width:640px;margin:0 auto;padding:24px 16px 60px}}
 h1{{font:800 44px/1 B,Impact,sans-serif;margin:8px 0 12px}}.lead{{font-size:19px;margin-bottom:16px}}
-.btn{{display:block;text-align:center;background:#1B1B1F;color:#fff;font-weight:700;padding:16px;border-radius:14px;text-decoration:none;margin:14px 0 28px;font-size:18px}}
+.b2{{background:#fff;color:#1B1B1F;border:2px solid #1B1B1F;margin-top:-6px}}.btn{{display:block;text-align:center;background:#1B1B1F;color:#fff;font-weight:700;padding:16px;border-radius:14px;text-decoration:none;margin:14px 0 28px;font-size:18px}}
 article{{background:#fff;border-radius:20px;padding:16px;margin-bottom:18px;position:relative}}article.w{{background:#FFF1F1}}
 article h2{{font:800 26px/1.1 B,sans-serif;margin:4px 40px 12px 0}}.n{{position:absolute;right:16px;top:10px;font:800 34px B;color:#d6cfc0}}
 article img{{width:100%;height:auto;border-radius:14px;display:block}}article p{{margin-top:12px;font-size:17px}}.ref{{font-size:14px;color:#666;margin-top:10px}}
@@ -101,7 +101,7 @@ h3{{font:800 24px B;margin:26px 0 10px}}ul{{padding-left:20px;font-size:15px}}li
 footer{{font-size:13px;color:#666;margin-top:28px}}</style></head><body><main>
 <div style="font:700 14px F;color:#777;letter-spacing:1px">GUÍA GRATIS · @ultimo.pegue</div><h1>¿QUÉ REUNIÓN TENGO ARRIBA?</h1>
 <p class="lead">Lo que miro antes de fiarme de una reunión, una a una. Al final, una chuleta para guardar en el móvil.</p>
-<a class="btn" href="guia-reuniones.pdf">Descargar PDF</a>
+<a class="btn" href="guia-reuniones.pdf" download>Descargar PDF (14 págs.)</a><a class="btn b2" href="img/chuleta.png" download="chuleta-reuniones.png">Descargar chuleta (imagen)</a><button class="btn b2" id="sh" style="width:100%;border:0;font-family:inherit">Compartir</button><script>document.getElementById("sh").onclick=function(){{var d={{title:document.title,url:location.href}};if(navigator.share){{navigator.share(d)}}else{{navigator.clipboard.writeText(location.href);this.textContent="Enlace copiado"}}}}</script>
 <p class="lead" style="font-size:16px"><b>NORMA</b> = fuente certificada (BMC, Petzl, UIAA, AAC). <b>PRÁCTICA HABITUAL</b> = uso común, sin norma publicada. No sustituye criterio ni formación.</p>
 {cards}
 <article><h2>Chuleta para llevar</h2><img src="img/chuleta.png" alt="Chuleta de reuniones"><p>Guarda esta imagen en tu móvil.</p></article>
