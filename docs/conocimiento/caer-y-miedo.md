@@ -4,4 +4,5 @@
 - **La pierna que tiembla (pierna de Elvis).** Regla: baja el talón; la chapa ya está puesta, no la atornilles con la pierna. Por qué: de puntillas el gemelo carga todo; un sensor del músculo lo contrae al estirarse y se repite; el miedo sube la sensibilidad (a 3,5 m al borde los reflejos saltan más). Vídeo: Pierna de Elvis (E11). Ojo: texto de la locución cortado en el dump; leer la ficha para el resto de consejos.
 - **Escalas con miedo → escalas por debajo de tu nivel y agarras más tiempo.** Fuente en Pump (E69): con miedo agarras cada presa más tiempo y te mueves más lento (misma travesía, más alta). Guía: miedo.
 - **Mano que agarra al caer** y **cuerda detrás de la pierna:** ver `chapar.md`.
+- **Dato: en una caída parece que dura más.** El cerebro graba más y luego lo recuerda ~36 % más largo (Stetson, Fiesta y Eagleman, PLoS ONE 2007; salto de 31 m a una red). Vídeo: E37 «¿En qué pensaste al caer?» (propuesta v3). No es regla, es gancho.
 - Pendiente (hueco): volver a escalar tras un mal vuelo; caer en bloque; terapia/psicólogo (descartado por riesgo de afirmación de salud).
