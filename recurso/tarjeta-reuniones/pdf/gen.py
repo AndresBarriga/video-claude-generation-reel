@@ -73,10 +73,9 @@ section.chu{{padding:56px 56px 40px;height:2400px}}
 open("guia.html","w").write(html)
 
 import shutil,os
-W="../../reuniones";os.makedirs(W+"/img",exist_ok=True)
+W="../../chapaje/reuniones";os.makedirs(W+"/img",exist_ok=True)
 for n,t,im,tx,tag,w in WEB: shutil.copy(f"img/{im}.png",f"{W}/img/{im}.png")
 shutil.copy("../tarjeta.png",W+"/img/chuleta.png");shutil.copy("guia.pdf",W+"/guia-reuniones.pdf")
-for f in ("impressum.html","privacidad.html"): shutil.copy("../../chapaje/"+f,W+"/"+f)
 cards="".join(f'<article class="{"w" if w else ""}"><div class="n">{n}</div><h2>{t}{"" if not tag else (" <span class=tg>NORMA</span>" if tag=="NORMA" else " <span class=tg p>PRÁCTICA HABITUAL</span>")}</h2><img loading="lazy" src="img/{im}.png" alt="{t}"><p>{tx}</p></article>' for n,t,im,tx,tag,w in WEB)
 FU=[("UIAA · «Beware of Quickdraws for Self-Belay» (cinta exprés como línea de vida)","https://www.theuiaa.org/documents/safety/Beware_of_Quickdraws_for_Self-Belay.pdf"),
 ("UIAA · Anclajes: corrosión y fallos (Safecom, zonas marinas)","https://www.theuiaa.org/documents/safety/Safecom-Report_-Anchors-in-Marine-Areeas.pdf"),
@@ -105,7 +104,7 @@ footer{{font-size:13px;color:#666;margin-top:28px}}</style></head><body><main>
 <p class="lead" style="font-size:16px"><b>NORMA</b> = fuente certificada (BMC, Petzl, UIAA, AAC). <b>PRÁCTICA HABITUAL</b> = uso común, sin norma publicada. No sustituye criterio ni formación.</p>
 {cards}
 <article><h2>Chuleta para llevar</h2><img src="img/chuleta.png" alt="Chuleta de reuniones"><p>Guarda esta imagen en tu móvil.</p></article>
-<h3>Más en el canal</h3><ul><li>«Ninguno se cayó escalando» · 4 accidentes reales en la reunión</li><li>«Reunión de anillas: desatarte sin caerte»</li><li>«Las reuniones que te vas a encontrar»</li><li>«Te están bajando y se acaba la cuerda»</li></ul><h3>Fuentes</h3><ul>{fu}</ul>
-<footer>v1 · dic 2026 · Si dudas, no te fíes: baja con tu material o vuelve. Avisa al equipador o a la federación si ves algo mal. · <a href="impressum.html">Impressum</a> · <a href="privacidad.html">Privacidad</a></footer></main></body></html>"""
+<a class="btn b2" href="../">Haz el test de chapaje</a><h3>Más en el canal</h3><ul><li>«Ninguno se cayó escalando» · 4 accidentes reales en la reunión</li><li>«Reunión de anillas: desatarte sin caerte»</li><li>«Las reuniones que te vas a encontrar»</li><li>«Te están bajando y se acaba la cuerda»</li></ul><h3>Fuentes</h3><ul>{fu}</ul>
+<footer>v1 · dic 2026 · Si dudas, no te fíes: baja con tu material o vuelve. Avisa al equipador o a la federación si ves algo mal. · <a href="../impressum.html">Impressum</a> · <a href="../privacidad.html">Privacidad</a></footer></main></body></html>"""
 open(W+"/index.html","w").write(html)
 for f in ("bricolage-grotesque-latin-800-normal.woff2","figtree-latin-500-normal.woff2","figtree-latin-700-normal.woff2"): shutil.copy(f,W+"/"+f)
