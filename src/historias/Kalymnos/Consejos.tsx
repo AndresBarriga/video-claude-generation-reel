@@ -11,22 +11,34 @@ export const KLista1: React.FC<P> = ({ pal, d }) => {
         <Caja x={540} y={880} w={860} h={420} k={f - 4}><Txt y={-80} t="MIRA CUÁNDO Y" s={64} /><Txt y={0} t="CON QUÉ MATERIAL" s={64} /><Txt y={90} t="LA REEQUIPARON" s={64} /></Caja>
         {f >= fE - 4 && <Caja x={540} y={1330} w={860} h={200} k={f - fE + 4} fill="#FFF3C4"><Txt y={22} t="LA EDAD SOLA NO BASTA" s={54} /></Caja>}
       </Roca>
-      <Chip t="1 · ANTES DE IR" k={f + 6} top={470} tam={56} />
+      <Chip t="TRES COSAS · 1" k={f + 6} top={470} tam={56} />
       {f >= fM && <Pill t="FECHA + MATERIAL" top={1620} k={f - fM} ok tam={52} />}
     </>
   );
 };
 
 export const KLista2: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), fO = pal("óxido") ?? Math.round(d * 0.1), fD = pal("dudas") ?? Math.round(d * 0.6), fA = pal("avisa") ?? Math.round(d * 0.85);
+  const f = useCurrentFrame(), fD = pal("dudas") ?? Math.round(d * 0.2), fA = pal("avisa") ?? Math.round(d * 0.7);
   return (
     <>
       <Roca tono="#E8F2FC">
-        <Caja x={540} y={800} w={860} h={330} k={f - fO + 8}><Txt y={-30} t="SIN ÓXIDO" s={80} /><Txt y={70} t="NO ES “ESTÁ BIEN”" s={62} fill={ROJO} /></Caja>
-        {f >= fD - 4 && <Caja x={540} y={1240} w={860} h={330} k={f - fD + 4}><Txt y={-30} t="¿DUDAS?" s={80} /><Txt y={70} t="OTRA VÍA" s={62} fill={VERDE} /></Caja>}
+        <Caja x={540} y={900} w={860} h={360} k={f - fD + 8}><Txt y={-30} t="¿DUDAS?" s={96} /><Txt y={80} t="OTRA VÍA" s={72} fill={VERDE} /></Caja>
       </Roca>
-      <Chip t="2 · CADA VEZ" k={f - fO + 8} top={470} tam={56} />
-      {f >= fA - 4 && <Pill t="Y AVISA AL EQUIPADOR" top={1600} k={f - fA + 4} ok tam={50} />}
+      <Chip t="2 · SI DUDAS" k={f + 6} top={470} tam={56} />
+      {f >= fA - 4 && <Pill t="Y AVISA AL EQUIPADOR" top={1560} k={f - fA + 4} ok tam={50} />}
+    </>
+  );
+};
+
+export const KLista3: React.FC<P> = ({ pal, d }) => {
+  const f = useCurrentFrame(), fO = pal("óxido") ?? Math.round(d * 0.4), fB = pal("bien") ?? Math.round(d * 0.8);
+  return (
+    <>
+      <Roca tono="#FFF3C4">
+        <Caja x={540} y={900} w={860} h={420} k={f - fO + 10}><Txt y={-40} t="SIN ÓXIDO" s={100} /><Txt y={90} t="NO ES “ESTÁ BIEN”" s={68} fill={ROJO} /></Caja>
+      </Roca>
+      <Chip t="3 · LA QUE CASI NADIE MIRA" k={f + 6} top={470} tam={52} />
+      {f >= fB - 4 && <Pill t="LA GRIETA NO SE VE" top={1560} k={f - fB + 4} tam={54} />}
     </>
   );
 };

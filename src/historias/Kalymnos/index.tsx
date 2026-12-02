@@ -7,9 +7,9 @@ import { Sonidos } from "../../Sonidos";
 import type { P } from "./comun";
 import { KGancho } from "./Gancho";
 import { KRebobina, KAcero, KAcero2, KGrieta, KNormal } from "./Pasado";
-import { KLista1, KLista2, KFinal } from "./Consejos";
+import { KLista1, KLista2, KLista3, KFinal } from "./Consejos";
 
-const ESCENAS: Record<string, React.FC<P>> = { kGancho: KGancho, kRebobina: KRebobina, kAcero: KAcero, kAcero2: KAcero2, kGrieta: KGrieta, kNormal: KNormal, kLista1: KLista1, kLista2: KLista2, kFinal: KFinal };
+const ESCENAS: Record<string, React.FC<P>> = { kGancho: KGancho, kRebobina: KRebobina, kAcero: KAcero, kAcero2: KAcero2, kGrieta: KGrieta, kNormal: KNormal, kLista1: KLista1, kLista2: KLista2, kLista3: KLista3, kFinal: KFinal };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 
 export const Kalymnos: React.FC<{ datos: Datos }> = ({ datos }) => {

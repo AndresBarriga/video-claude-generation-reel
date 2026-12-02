@@ -80,8 +80,9 @@
    "tipo": "texto",
    "visual": "kLista1",
    "bloque": "consejo",
-   "texto": "Mira cuándo y con qué material la reequiparon. La edad sola no dice cómo está.",
+   "texto": "Tres cosas. Una: mira cuándo y con qué material la reequiparon. La edad sola no dice cómo está.",
    "claves": [
+    "Una:",
     "material",
     "edad"
    ]
@@ -90,11 +91,21 @@
    "tipo": "texto",
    "visual": "kLista2",
    "bloque": "consejo",
-   "texto": "Y que no veas óxido no significa que esté bien. Si dudas, otra vía, y avisa.",
+   "texto": "Dos: si dudas, otra vía, y avisa.",
    "claves": [
-    "óxido",
     "dudas,",
     "avisa."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kLista3",
+   "bloque": "consejo",
+   "texto": "Y la tercera casi nadie la tiene en cuenta: que no veas óxido no significa que esté bien.",
+   "claves": [
+    "tercera",
+    "óxido",
+    "bien."
    ]
   },
   {
