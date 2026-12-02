@@ -2,7 +2,7 @@
 import React from "react";
 import { MosquetonGrande } from "../../piezas/kit";
 import { SurcoCerca } from "./Surco";
-import { Reunion2, Anilla, Cuerno, Hilo, Calavera, Cinta, Tick, Cuchillo, T, ROJO, VERDE, ACERO, ACERO_S, F, mezcla } from "./comun";
+import { Reunion2, Anilla, Cuerno, Hilo, Calavera, Cinta, Tick, Cuchillo, T, ROJO, VERDE, ACERO, ACERO_S, F, mezcla, CUERDA } from "./comun";
 
 const Fondo: React.FC<{ tono?: string }> = ({ tono = "#E9E2D0" }) => (
   <g><rect width={1080} height={1300} fill={tono} />
@@ -121,8 +121,37 @@ const Top = () => {
   </>);
 };
 
-const D: Record<string, React.FC> = { abierta: Abierta, nunca: Nunca, cerrada: Cerrada, estado: Estado, dos: Dos, mosq: Mosq, expres: Expres, altura: Altura, maillon: Maillon, top: Top };
+
+const Mar = () => (<>
+  <path d="M0 1010 Q135 960 270 1010 T540 1010 T810 1010 T1080 1010 L1080 1300 L0 1300Z" fill="#9CC7D9" /><path d="M0 1090 Q135 1040 270 1090 T540 1090 T810 1090 T1080 1090 L1080 1300 L0 1300Z" fill="#7DB4CB" />
+  <g transform="translate(540 430) scale(1.9)"><Anilla x={0} y={0} r={120} mal={1} /></g>
+  <g stroke={T} strokeWidth={8} strokeLinecap="round" fill="none"><path d="M470 660 l20 40 l-14 26 l22 36" /><path d="M640 640 l-16 34 l18 22" /></g>
+  <Et x={540} y={920} t="ACERO CERCA DEL MAR" c={ROJO} s={46} /><Et x={540} y={1190} t="PUEDE FALLAR CON POCA CARGA" c={T} s={38} />
+</>);
+
+const Antes = () => (<>
+  <MosquetonGrande x={540} y={200} s={1.2} rosca={1} />
+  <Hilo d="M470 300 Q400 700 440 960 Q470 1040 540 1040" w={32} /><Hilo d="M610 300 Q680 600 660 800" w={32} />
+  <g transform="translate(540 1030)"><circle r={58} fill={CUERDA} stroke={T} strokeWidth={10} /><circle r={30} fill="none" stroke={T} strokeWidth={10} /><path d="M-56 0 A56 56 0 0 1 0 -56" stroke="#fff" strokeWidth={8} fill="none" opacity={0.6} /></g>
+  <Et x={540} y={1180} t="NUDO EN EL EXTREMO" c={VERDE} s={48} />
+  <g transform="translate(850 520)"><rect x={-150} y={-70} width={300} height={140} rx={40} fill="#fff" stroke={T} strokeWidth={8} /><text textAnchor="middle" y={22} fontFamily={F} fontWeight={900} fontSize={60} fill={T}>¡TOMO!</text></g>
+  <g transform="translate(240 760)"><rect x={-170} y={-70} width={340} height={140} rx={40} fill="#fff" stroke={T} strokeWidth={8} /><text textAnchor="middle" y={22} fontFamily={F} fontWeight={900} fontSize={52} fill={T}>¡BAJA YA!</text></g>
+</>);
+
+const Portada = () => (<>
+  <Hilo d="M200 1180 L200 360 Q200 190 330 170 L760 170 Q900 190 900 360 L900 1180" w={36} />
+  <Reunion2 cx={540} cy={330} sep={620} r={140} />
+  <g transform="translate(0 700)">
+    {[[200, 0], [540, 1], [880, 2]].map(([x, i]) => <g key={i}><circle cx={x} cy={250} r={170} fill="#fff" stroke={T} strokeWidth={8} opacity={0.9} />
+      {i === 0 && <Cuerno x={x + 30} y={130} s={0.55} />}
+      {i === 1 && <MosquetonGrande x={x} y={240} s={0.75} rosca={1} />}
+      {i === 2 && <g transform={`translate(${x} 260) scale(0.8)`}><Anilla x={0} y={0} r={110} mal={1} chapa={false} /></g>}</g>)}
+    <Tick x={200} y={470} ok k={1} s={0.9} /><Tick x={540} y={470} ok k={1} s={0.9} /><Tick x={880} y={470} ok={false} k={1} s={0.9} />
+  </g>
+</>);
+
+const D: Record<string, React.FC> = { abierta: Abierta, nunca: Nunca, cerrada: Cerrada, estado: Estado, dos: Dos, mosq: Mosq, expres: Expres, mar: Mar, antes: Antes, portada: Portada, altura: Altura, maillon: Maillon, top: Top };
 export const GuiaDib: React.FC<{ id: string }> = ({ id }) => {
   const C = D[id] ?? Abierta;
-  return <svg viewBox="0 0 1080 1300" width={1080} height={1300}><Fondo tono={id === "expres" || id === "nunca" ? "#F6DAD4" : "#E9E2D0"} /><C /></svg>;
+  return <svg viewBox="0 0 1080 1300" width={1080} height={1300}><Fondo tono={id === "expres" || id === "nunca" ? "#F6DAD4" : id === "mar" ? "#DCEAF0" : "#E9E2D0"} /><C /></svg>;
 };
