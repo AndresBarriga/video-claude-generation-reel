@@ -27,17 +27,17 @@ Idea buena (paradoja: tu cuerda pasó pruebas… ninguna sobre un canto), pero c
 4. «Casi la mitad de las cuerdas rotas se cortaron así.»
 5. «Una cuerda no se rompe por el peso. Se rompe por dónde roza.»
 
-## Guion (~44 s)
+## Guion v2 (~40 s, tras crítico: protagonista = mosquetón de reunión)
 | s | Se ve | Se dice |
 |---|---|---|
-| 0–3 | Cuerda tensa sobre un canto en primer plano, caída; rótulo del ensayo | Tu cuerda pasó la prueba de caída. Ninguna sobre un canto. |
-| 3–10 | Dos pruebas: caída en el aire ✓ / caída sobre canto «sin norma» ✗ | La norma no exige resistir un canto. Y esa prueba se retiró. |
-| 10–16 | REHOOK: barra 128 roturas, 48 % cortadas con filo | De ciento veintiocho cuerdas rotas conocidas, casi la mitad se cortaron con algo afilado. |
-| 16–23 | Uno: caída con la cuerda apoyada tras un lomo; cinta larga la aleja | Uno: mira por dónde bajará la cuerda si caes. Si roza un canto, cinta larga. |
-| 23–31 | Dos: top-rope con péndulo, cuerda arrastrada sobre un canto | Dos: en top-rope, con un péndulo, la cuerda se arrastra por el canto. |
-| 31–38 | Tres: mosquetón de reunión con ranura brillante, rótulo «filo» | Tres: el mosquetón de la reunión, con una ranura. Con el dedo no se nota. Otro mosquetón y avisa. |
-| 38–44 | Todo ✓; CTA | Es raro. Pero tu cuerda no está probada contra esto. Mándaselo a quien dice «mi cuerda es nueva». |
-Comentario fijado: «¿Qué canto de tu zona te da más cosa?»
+| 0–4 | Escalador justo tras chapar, cuerda apoyada en un lomo, zoom al roce | Tu cuerda aguanta una caída. La norma no dice nada de un canto. |
+| 4–10 | Reencuadre «No es el peso: es el roce»; dos pruebas: caída en el aire ✓ / sobre canto «sin norma» | No es el peso: es dónde roza. La prueba del canto era voluntaria, y se abandonó. |
+| 10–17 | REHOOK: cifras 128 roturas conocidas (≈50 años) · 48 % cortadas con filo | Pero es raro: ciento veintiocho roturas conocidas en medio siglo. Casi la mitad, cortadas con algo afilado. |
+| 17–31 | Primer plano del mosquetón de la reunión con ranura brillante; dedo que no la nota; ✓/✗ | Y el filo que sí tocas en cada vía: el mosquetón de la reunión. Con el uso se hace una ranura que con el dedo no se nota. Mírala antes de bajar. Si hay ranura, otro mosquetón, y avisa. |
+| 31–36 | Cuerda tras la chapa pegada a un canto; cinta larga la aleja | Y si la cuerda queda pegada a un canto, cinta larga. |
+| 36–40 | Primer plano del mosquetón; CTA | Casi nunca pasa. Pero el mosquetón de la reunión lo tocas siempre. Mándaselo a quien baja sin mirar. |
+Comentario fijado: «¿Qué mosquetón de reunión tiene más ranura en tu zona?» (sin caso concreto).
+Cambios vs v1: protagonista mosquetón; fuera el péndulo de top-rope; «es raro» + 128 y 48 % en s10; «voluntaria y se abandonó» (no «se retiró»); sin «de las caídas»; fotograma 0 con persona. Extrapolación a deportiva: se dice «en cualquier vía con un canto», sin sugerir que sea frecuente.
 
 ## Las 4 preguntas
 1. Gancho: paradoja con dato («pasó la prueba… ninguna sobre un canto»); imagen = la cuerda en el canto.
@@ -48,3 +48,5 @@ Comentario fijado: «¿Qué canto de tu zona te da más cosa?»
 ## Viralidad (auto): 11/14: falta caso real propio de deportiva y envío más específico.
 ## Cierre honesto: «Es raro» obligatorio en la voz (si no, asusta sin base).
 ## Pendiente de verificar: situación 1 en deportiva (el caso de Hornaksla es con friend en fisura, no con chapa); ranuras en mosquetones de reunión frecuentes en roco/roca.
+
+## Crítico (v1): 5/10 (envío 5). Aplicado en v2. Riesgo: tema de seguridad poco común (no-me-gusta); decidir si merece producirse. Verificar con qué frecuencia aparecen ranuras en mosquetones de reunión (UIAA dice «pueden dañar», no «cortan»).
