@@ -1,0 +1,95 @@
+{
+ "id": "E93",
+ "titulo": "¿Qué reunión tienes? (abierta, cerrada, gastada)",
+ "nicho": "escalada",
+ "plantilla": "Reuniones",
+ "formato": "fijo",
+ "verificado": false,
+ "apertura": "A",
+ "fuentes": [
+  "AAC (Delap, IFMGA, 2024) «Mussy Hooks: Be a Pro, Keep it Low»: ganchos abiertos con las puertas en la misma dirección → riesgo de back-clip si escalador o cuerda quedan por encima; poco ideales para top-rope de muchos.",
+  "Petzl «Principales peligros durante la utilización de una cuerda»: cuerdas cortadas por aristas de roca, caída de piedras o mosquetones dejados fijos con aristas cortantes por el desgaste.",
+  "Top-rope en tus cintas y último por la fija: ASCA vía Pigeon Hexahedron; Gripped; Black Diamond QC Lab (ver propuesta.md). Surcos: el filo daña la funda (BD, muestra pequeña); el mensaje es «tu cuerda», no «el mosquetón no falla».",
+  "Cerrada = maniobra de E86 (sin quedarte sin cuerda). SIN FUENTE: «cuernos en pareja» (fuera del vídeo).",
+  "PENDIENTE verificar: «mosquetones fijos de bajada» sin desatarte en fuente de fabricante/equipador para el tipo exacto; «nunca por encima» solo verificado para ganchos (mussy)."
+ ],
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "rGancho",
+   "bloque": "gancho",
+   "texto": "Llegas a la reunión y sacas tus mosquetones. En unas sobran. En otras, la que paga es tu cuerda.",
+   "claves": [
+    "sobran.",
+    "paga",
+    "cuerda."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "rAbierta",
+   "bloque": "tipo",
+   "texto": "Abierta: ganchos o mosquetones fijos de bajada. Pasas la cuerda y te bajan, sin desatarte. Con ganchos, nunca subas por encima.",
+   "claves": [
+    "Abierta:",
+    "desatarte.",
+    "encima."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "rCerrada",
+   "bloque": "tipo",
+   "texto": "Cerrada: anillas o cadena. Primero te anclas, luego pasas la cuerda. Nunca te quedas sin ella.",
+   "claves": [
+    "Cerrada:",
+    "anclas,",
+    "sin"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "rEstado",
+   "bloque": "rehook",
+   "texto": "Y en las dos, mira el estado. Con un surco, el filo puede dañar o cortar tu cuerda. Baja por tu material y avisa.",
+   "claves": [
+    "estado.",
+    "surco,",
+    "cortar",
+    "avisa."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "rTop",
+   "bloque": "pasos",
+   "texto": "¿Varios pegues? En tus cintas, por debajo. Solo el último baja por la reunión.",
+   "claves": [
+    "cintas,",
+    "último"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "rRegla",
+   "bloque": "regla",
+   "texto": "Una reunión no se juzga por su nombre, sino por cómo está.",
+   "claves": [
+    "nombre,",
+    "está."
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "rCta",
+   "bloque": "cta",
+   "texto": "¿Cuál te encuentras más en tu zona? Y lo que no cabe aquí, qué mirar antes de fiarte, está en una tarjeta gratis. Comenta REUNION y te la mando.",
+   "claves": [
+    "zona?",
+    "fiarte,",
+    "gratis.",
+    "REUNION"
+   ]
+  }
+ ]
+}

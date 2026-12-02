@@ -209,5 +209,9 @@
  "E89": {
   "corto": "Ninguno se cayó escalando",
   "desc": "Serie La reunión 1/5: 4 accidentes reales en la reunión (Virginia, Pilot Mountain, Arizona, Vermont) en el mismo plano con lupa; cierre: comprueba tu conexión y pregunta si te tienen."
+ },
+ "E93": {
+  "corto": "¿Qué reunión tengo arriba?",
+  "desc": "Reuniones abierta (cuernos) vs cerrada (anillas) y su estado (surco = filo); top-rope por debajo; CTA tarjeta gratis: comenta REUNION."
  }
 }
