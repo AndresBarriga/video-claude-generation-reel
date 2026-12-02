@@ -28,9 +28,9 @@ Idea visual: arranca en el clímax y rebobina UNA vez, de golpe, hasta 2002. Lue
 |---|---|---|
 | 0–4 | Dos placas saltan de la roca; la cuerda se tensa (sin caída ni cuerpo, silueta) | Hizo lo que hacemos todos al bajar. Y se rompieron los dos seguros de la reunión. |
 | 4–9 | Línea de tiempo que rebobina de golpe: 2026 → 2002, polvo, se perfora la roca | Rebobinemos. Veinticuatro años atrás, alguien coloca estos pernos. |
-| 9–19 | REHOOK: tarjeta «ANCLAJES DE AL LADO: 316L ✓ (UIAA)»; corte del perno con grieta, rótulo «ESQUEMA: así puede pasar» | Y no era acero malo: los anclajes de al lado, analizados por la UIAA, eran de los buenos. Pero por dentro, una grieta puede crecer sin que se vea. |
+| 9–19 | REHOOK: tarjeta «ANCLAJES DE AL LADO: 316L ✓ (UIAA)»; corte del perno con grieta, rótulo «ESQUEMA: así puede pasar» | Y aquí viene lo inquietante: los anclajes de al lado, analizados por la UIAA, eran de acero 316L. De los buenos. Pero por dentro una grieta puede crecer sin que se vea. |
 | 19–27 | Avanza: la reunión intacta, igual que cualquier otra; rótulo «PRELIMINAR» | Según la UIAA, corrosión bajo tensión. Desde fuera, una reunión normal. Esa era la trampa. |
-| 27–36 | Lista: fecha del reequipado · «sin óxido ≠ bien» · dudas: otra vía y avisa | Mira cuándo la reequiparon: cuanto más vieja, menos te fíes. Y que no veas óxido no significa que esté bien. Si dudas, otra vía y avisa. |
+| 27–36 | Lista: fecha y material del reequipado · «sin óxido ≠ bien» · dudas: otra vía y avisa | Mira cuándo y con qué material la reequiparon; la edad sola no dice cómo está. Y que no veas óxido no significa que esté bien. Si dudas, otra vía y avisa. |
 | 36–42 | Primer plano de la reunión (bucle); CTA | ¿Cuántos años tiene la reunión de tu zona? Mándaselo a quien baja limpiando sin mirarla. |
 
 ## Versión B · Con lecciones, en orden (~44 s) (v2)
@@ -38,8 +38,8 @@ Idea visual: arranca en el clímax y rebobina UNA vez, de golpe, hasta 2002. Lue
 |---|---|---|
 | 0–4 | Reunión de Kalymnos, rótulo «24 AÑOS» | Hizo lo que hacemos todos al bajar. Y se rompieron los dos seguros de la reunión. |
 | 4–12 | Sube St. Savvas, baja limpiando; las placas saltan (silueta) | Kalymnos, marzo de dos mil veintiséis. Termina la vía y empieza a bajar limpiando. Fallan los pernos de la reunión. Murió. |
-| 12–22 | REHOOK: tarjeta «ANCLAJES DE AL LADO: 316L ✓ (UIAA)» → corte con grieta, rótulo «ESQUEMA» | ¿Acero malo? No: los anclajes de al lado, analizados por la UIAA, eran de los buenos. Pero tenía veinticuatro años y una grieta por dentro es difícil de ver. |
-| 22–38 | Lista 1-2-3 con progreso | Uno: mira cuándo reequiparon la vía; cuanto más vieja, menos te fíes. Dos: óxido rojo, marrón o negro, desconfía; y si no lo ves, no significa que esté bien. Tres: si dudas, otra vía, y avisa al equipador. |
+| 12–22 | REHOOK: tarjeta «ANCLAJES DE AL LADO: 316L ✓ (UIAA)» → corte con grieta, rótulo «ESQUEMA» | Y aquí viene lo inquietante: los anclajes de al lado, analizados por la UIAA, eran de acero 316L. De los buenos. Y una grieta por dentro es difícil de ver. |
+| 22–38 | Lista 1-2-3 con progreso | Uno: mira cuándo y con qué material reequiparon la vía; la edad sola no dice cómo está. Dos: óxido rojo, marrón o negro, desconfía; y si no lo ves, no significa que esté bien. Tres: si dudas, otra vía, y avisa al equipador. |
 | 38–44 | Reunión intacta; CTA | La reunión parecía normal. Mándaselo a quien baja limpiando sin mirarla. |
 
 ## Cuál elijo
@@ -58,3 +58,6 @@ Híbrido (crítico 7/10): gancho de B, un solo rebobinado de A, lecciones correg
 
 ## Crítico (v1): A 6 · B 6,5 · híbrido 7. Aplicado en v2: fuera ✓ 316L en los pernos rotos (solo «los de al lado»); «según la UIAA» + «preliminar» en pantalla; grieta rotulada «ESQUEMA: así puede pasar»; fuera 15 m, «y el siguiente», «le bajan»; lecciones con «sin óxido ≠ bien» (la corrosión es difícil de ver); un solo salto de rebobinado; sin repaso largo antes del CTA.
 ## Pendiente: gesto para quien YA está en la reunión (¿dejar cintas puestas hasta fiarse?). No se dice sin fuente verificada; no hay en las fuentes revisadas. Los 15 m, «clipó la reunión» y «junto al mar» siguen sin respaldo múltiple: no van en voz.
+
+## v3 (Andrés, 2-dic): «No era acero malo» → «lo inquietante: los de al lado eran 316L»; fuera «cuanto más vieja, menos te fíes» (la UIAA dice que importan las condiciones más que el tiempo desde el reequipado; edad sola no basta); gesto para quien ya está colgado sigue pendiente, no se inventa.
+## Rescate: NO entra. Fuentes: «rescate lento» es de testimonios sin confirmar (Vertige); «murió por el retraso» no está establecido. Distrae del mensaje (material). Si interesa, vídeo aparte con verificación.
