@@ -84,3 +84,10 @@ Viralidad estimada 12/14 (clímax del s 1 suave: no hay peligro inmediato). Crí
 **Tarjeta (ver `recurso/tarjeta-reuniones/ficha.md`):** un solo PNG para móvil, fondo claro; «Si dudas, no te fíes: baja con tu material o vuelve»; «esto no sustituye criterio ni formación»; «v1 · dic 2026» + nombre de la cuenta; «avisa al equipador o a tu federación».
 **Pendiente:** fuente de cuernos; verificar los 6 puntos de «qué mirar» o dejar los 3 más claros; Andrés pone el enlace en la bio. Si baja el alcance, mover el enlace al comentario fijado (hipótesis del crítico, no hecho).
 **Crítico v3:** 7,5/10, envío 6,5. Duda del crítico: ¿mejor dejar E93 sin CTA y dedicar un vídeo al recurso? Decisión de Andrés (2-dic): probar aquí; medir guardados frente a E92.
+
+## v5 (2-dic) — entrega con LinkDM + Netlify (decisión de Andrés)
+- **Mecánica:** «Comenta REUNION» → LinkDM envía el DM con el enlace (LinkDM funcionó con TEST: todo llegó; el problema fue el vídeo, skip altísimo, no la herramienta). Palabra descriptiva y corta; una por recurso. Configurar variantes: REUNION, reunión, reuniones.
+- **Alojamiento:** página en Netlify (mismo sitio del test, una carpeta por recurso: `…/reuniones/`), no Drive. La página muestra la tarjeta (PNG descargable y compartible) y enlaza a los vídeos relacionados.
+- **CTA (≈5 s, s 40–45), voz:** «¿Cuál te encuentras más en tu zona? Y lo que no cabe aquí, qué mirar antes de fiarte, está en una tarjeta gratis. Comenta REUNION y te la mando.» Rótulo: **COMENTA «REUNION»**. Comentario fijado: «Comenta REUNION y te mando la tarjeta. ¿Cuál te encuentras más en tu zona?»
+- **Prueba obligatoria antes de publicar:** comentar desde otra cuenta con las variantes y comprobar que llega el DM y que abre la página en móvil.
+- **Medir:** comentarios con la palabra (LinkDM), guardados, envíos, skip (compararlo con E92 sin CTA).
