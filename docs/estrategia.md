@@ -37,15 +37,14 @@ Contexto: E15 189K vistas / 134K espectadores → 62 seguidores (0,05 %). Llega 
 - Orden propuesto, sin cerrar: checklist primera salida a roca → guía miedo a caer → chuleta de seguridad con cuerda.
 - Los consejos de los vídeos se organizan en `docs/conocimiento/` para reutilizarlos en guías.
 
-## Próximos días (desde 1-dic, vigente)
-Detalle y fuentes en `docs/ideas/reuniones.md`. Un vídeo cada uno, sin reels de prueba (decisión 1-dic). Orden orientativo; Andrés decide fechas.
-1. **«Ninguno se cayó escalando»** — patrón inquietante a través de 4 casos reales de la reunión (en guion, 1-dic).
-2. **«El momento más tenso de la vía»** — la maniobra: volver a atarte o doble ocho (no te desatas nunca), anclarte, cargar antes de soltar, portamaterial ✗, «que salga automático: practícalo en el suelo».
-3. **«Los dos parabolts se rompieron a la vez»** (Kalymnos, mar-2026) — reunión dudosa: qué mirar, dejar la última cinta al bajar, tu material.
-4. **«La palabra que te puede tirar al suelo»** — comunicación con quien asegura (comprobar cómo se enseña en España antes).
-5. **«No siempre hace falta»** — mosquetones y cuernos, top-rope en tus cintas, anillas gastadas.
-6. **Continuación de E59 «La segunda chapa»** (Andrés, 1-dic): la segunda es la más peligrosa → **usa el palo para chapar (clip stick)**; enfoque propio, no copia de E59.
-**Aparte, más adelante:** bajarte a mitad de vía y recuperar el material (falta fuente clara) · chapaje en Z · E86/E88 (propuestas previas, absorbidas por los puntos 2 y 5).
+## Próximos días (actualizado 2-dic, vigente)
+Detalle de la serie de la reunión en `docs/ideas/reuniones.md`; candidatos evaluados en `docs/ideas/escalada.md` (2-dic). Andrés decide fechas.
+- **mié 2:** E86 maniobra (producido) · **jue 3:** E90 palo (producido) · **vie 4:** **E92 «¿Lo terminaste?»** (nudo a medias + check en 5 s; producido, gancho en pantalla partida).
+- **sáb 5:** **E93 «¿Qué reunión tienes?»** (abierta / cerrada / gastada + regla del top-rope) — propuesta v2 en `videos/escalada/E93/propuesta.md`, falta OK de Andrés → texto de voz → producir.
+- **dom 6:** **E94 «¿Cuánto aguanta? #1 el mosquetón»** — serie de material con objetos (coche que cuelga, «¿cuánto crees que aguanta ahora?») en vez de kN; cifras verificadas en `videos/escalada/E75/propuesta.md`. Siguientes de la serie: arnés/portamaterial, cinta, cuerda/arista.
+- **lun 7:** **E91 Kalymnos mezclado con aprendizaje** (episodio de la chapa: qué mirar junto al mar, dejar material y avisar; 316L, no «deja la última cinta y te salvas»).
+- **Arranques (2-dic):** en el fotograma 0, tú + situación + el error visible sin sonido (pantalla partida si hace falta) + algo en juego (altura/cifra). El «tú» solo no baja el skip (mediana 28,5 % vs 28,9 %).
+- **Pendiente técnico:** asociar E85 y E89 en `datos/ig-map.json` (sus reels no entran en métricas).
 
 ## Plan de contenido 12-nov → ~3-dic (sustituido el 1-dic)
 Base: H14 (seguridad/cuerpo con cuerda = más seguidores), H1/H3 (dilemas = alcance, convierten poco), historias del hito 1.000 (79 % cuerda, 75 % ≤6b+, piden miedo a caer). Reparto ≈60 % seguridad/miedo · 25 % dilema de escalada/montaña · 15 % prueba. Fuera de nicho, no (E55 0,5/1k; E56 archivado, ~2,6K).

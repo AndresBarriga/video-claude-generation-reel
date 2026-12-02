@@ -1,0 +1,103 @@
+{
+ "id": "E92",
+ "titulo": "¿Lo terminaste? (el nudo a medias)",
+ "nicho": "escalada",
+ "plantilla": "Nudo",
+ "formato": "fijo",
+ "verificado": true,
+ "apertura": "A",
+ "fuentes": [
+  "Lynn Hill, Buoux 9-may-1989: «got distracted and forgot to finish tying my knot» (Outside, «Queen of the Mountain»); 22–25 m según fuente (Outside 72 ft; climbing-history.org 85 ft/25 m) → «más de veinte metros»; un árbol frenó la caída; codo luxado y pie roto; volvió a las ~6 semanas.",
+  "AAC «Fall on Rock – Incomplete Tie-In Knot» (Québec): ocho con 4–5 cm de cola, sin rehacer ni check, se deshizo; calcáneo roto. Recomendación: atarse sin distracciones, comprobar y que el compañero lo revise.",
+  "AAC «Know the Ropes: Human Factors»: escaladores con experiencia fallan con nudos conocidos; check visual y físico; corte de revisar al compañero experto.",
+  "Nudo al final de la cuerda: ver E85.",
+  "Sin estadística de frecuencia por experiencia: se cuenta el mecanismo, no una cifra."
+ ],
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "nGancho",
+   "bloque": "gancho",
+   "texto": "Estás atándote el ocho… y alguien te pregunta algo.",
+   "claves": [
+    "atándote",
+    "pregunta"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "nSuelta",
+   "bloque": "reencuadre",
+   "texto": "Contestas, te pones los gatos… y el nudo se queda así.",
+   "claves": [
+    "así."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "nSube",
+   "bloque": "porEso",
+   "texto": "Y parece hecho. Subiendo, aguanta.",
+   "claves": [
+    "hecho.",
+    "aguanta."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "nHill",
+   "bloque": "giro",
+   "texto": "A Lynn Hill, una de las mejores escaladoras de la historia, le pasó. Se distrajo atándose, subió la vía, se sentó para que la bajaran… y la cuerda se salió del arnés. Más de veinte metros. La frenó un árbol.",
+   "claves": [
+    "Lynn",
+    "arnés.",
+    "veinte"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "nVeterano",
+   "bloque": "dentro",
+   "texto": "El que empieza mira su nudo diez veces. El que se lo sabe de memoria se ata hablando.",
+   "claves": [
+    "diez",
+    "hablando."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "nReglas",
+   "bloque": "pasos",
+   "texto": "Así que, uno: el nudo no se interrumpe. Si te hablan, contesta luego. Dos: si te han interrumpido, deshazlo y empieza de cero.",
+   "claves": [
+    "uno:",
+    "Dos:",
+    "cero."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "nCheck",
+   "bloque": "pasos",
+   "texto": "Y tres: antes de despegar, check en cinco segundos, tocando. Tu nudo, terminado. Las hebillas del arnés. El aparato, con el mosquetón cerrado. Y nudo al final de la cuerda.",
+   "claves": [
+    "tres:",
+    "tocando.",
+    "nudo,",
+    "hebillas",
+    "aparato,",
+    "final"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "nCierre",
+   "bloque": "cta",
+   "texto": "Mándaselo a con quien escalas… y hacedlo los dos.",
+   "claves": [
+    "Mándaselo",
+    "dos."
+   ]
+  }
+ ]
+}

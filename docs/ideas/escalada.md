@@ -417,3 +417,21 @@ Tipos de reunión, qué hacer en cada una, cómo montarla, cuáles no hace falta
 
 ## 1-dic · Continuación de E59 (Andrés)
 - **«La segunda chapa» 2: usa el palo para chapar (clip stick).** La segunda es la más peligrosa (E59: 318K, 863 seg.); la solución que no se contó: prechapar la 1.ª/2.ª con palo. Buscar un enfoque propio (no repetir el gancho de E59) y verificar recomendaciones (cuándo, cómo, que no sustituye a asegurar bien).
+
+## 2-dic · Candidatos para vie 4 / sáb 5 / dom 6 (Andrés: apuntar y evaluar)
+Semana: E89 (1-dic), E86 maniobra (hoy), E90 palo (mañana). Criterios: gancho, cuerda/seguridad (80 % de seguidores), envío con mecanismo, no solapar con la semana, coste/rigor.
+| Idea | Gancho | Nota | Pega |
+|---|---|---|---|
+| **El nudo a medias** (paradoja de experiencia; colab @sistemacima) | «Cuanto más escalas, más fácil que un día no termines el nudo» | ★★★★½ | verificar casos (AAC/DAV) |
+| **No siempre hace falta**, en reto | «Tres reuniones. En una no sacas nada. En otra no deberías bajar. ¿Cuál es cuál?» | ★★★★ | rigor: cuernos/mosquetones fijos, anilla gastada; no «se juzga por el aspecto» |
+| **La caída que puede cortar tu cuerda** (arista) | caída con la cuerda sobre un borde | ★★★★ | rigor estricto; contar cuándo pasa y cuándo no |
+| **E75 Cuánto aguanta tu material** (propuesta escrita) | «Aguanta 2 toneladas… así, unos cientos de kilos» | ★★★★ | prepara Kalymnos |
+| **Kalymnos** (Andrés: domingo) | «Se rompieron los dos seguros de la reunión a la vez» | ★★★ | tragedia ajena, pocos seguidores |
+| E76 Cuando te bajan (DAV 2025, propuesta escrita) | 15 de 31 golpes al bajar | ★★★½ | otro de «bajar» (E85, E89) |
+| La comba que te lleva al suelo | caes en la 3.ª y tocas el suelo | ★★★½ | se cruza con E59/E90 |
+| Dónde chapar (chapa a la cintura) | «Chapas en cuanto la ves… y ahí arriesgas más» | ★★★½ | 3.º de chapar seguido |
+| En roca solo miras arriba (pies) | 6b en roco, en roca los pies abajo | ★★★ | |
+| Chapar rápido (comparativa 1 s vs 4 s) | | ★★★ | |
+| E74 Quinto pegue (propuesta escrita) | | ★★★ | menos seguidores |
+| Nunca te fíes de una reunión | | ★★ | repite E89/E86/Kalymnos |
+| Descartadas ahora: «el miedo te roba grado» (repite E72), «tu cinta arriba/abajo» (hecha), placa/desplome tobillos (Andrés 30-nov: no). |

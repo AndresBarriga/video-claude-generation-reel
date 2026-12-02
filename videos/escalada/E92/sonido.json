@@ -1,0 +1,100 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "nCierre",
+    "final": true
+   },
+   "volumen": 0.11,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.8
+   ]
+  },
+  {
+   "nombre": "viento",
+   "inicio": {
+    "escena": "nSube"
+   },
+   "fin": {
+    "escena": "nVeterano"
+   },
+   "volumen": 0.1,
+   "bucle": true,
+   "fundido": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "nHill",
+    "palabra": "arnés.",
+    "mas": 0.2
+   },
+   "duracion": 0.6
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "nHill",
+    "palabra": "arnés."
+   },
+   "duracion": 0.5,
+   "volumen": 0.5,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "nHill",
+    "palabra": "árbol."
+   },
+   "duracion": 1.0,
+   "volumen": 0.55
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "nCheck",
+    "palabra": "nudo,"
+   },
+   "duracion": 0.3,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "nCheck",
+    "palabra": "hebillas"
+   },
+   "duracion": 0.3,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "nCheck",
+    "palabra": "aparato,"
+   },
+   "duracion": 0.3,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "nCheck",
+    "palabra": "final"
+   },
+   "duracion": 0.3,
+   "volumen": 0.5
+  }
+ ]
+}
