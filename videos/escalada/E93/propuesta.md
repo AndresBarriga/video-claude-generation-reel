@@ -68,3 +68,19 @@ Viralidad estimada 12/14 (clímax del s 1 suave: no hay peligro inmediato). Crí
 **Comentario fijado:** «Tarjeta de reuniones gratis, en el enlace de mi perfil. ¿Cuál te encuentras más en tu zona?»
 **Cambios de tiempo:** ~48 s (antes 45). Si pasa de 50, recortar el top-rope (29–38) a una frase.
 **Pendiente antes de producir:** (1) verificar «nunca por encima» y «cuernos en pareja» en fuente de fabricante/equipador; (2) Andrés pone el enlace de la bio (Drive) antes de publicar; (3) la tarjeta se diseña con la plantilla de la serie y se revisa antes de publicar.
+
+## v4 (2-dic) — tras el crítico (v3: 7,5 · envío 6,5) y verificación
+**Verificado:** «nunca por encima» de los ganchos abiertos (mussy): AAC (Delap, IFMGA, 2024): puertas en la misma dirección → riesgo de back-clip si el escalador o la cuerda quedan por encima; poco ideales para top-rope de muchos. **NO verificado: «cuernos en pareja»** → fuera del vídeo y de la tarjeta hasta tener fuente. **Corrección de fondo:** Petzl avisa de cuerdas cortadas por mosquetones fijos desgastados con aristas cortantes → el mensaje de GASTADA no es «solo pela la funda»: **el filo puede dañar o cortar tu cuerda; baja por tu material y avisa**. No decir «no se rompe» ni «tranquilo».
+**Cambios aplicados:**
+1. **Dos ejes, no tres casillas:** TIPO (abierta / cerrada) + ESTADO («¿gastada? sí/no» en cualquiera de las dos). Voz y tarjeta, igual.
+2. «Abierta = bajas sin desatarte» solo **si es de bajada y está en buen estado**.
+3. **CTA ≤5 s (s 40–45)** y regla en s 38–40; total ~45–46 s. La tarjeta **sustituye** al «guárdalo» (no se suma).
+4. **Pregunta en voz y en pantalla** («¿Cuál te encuentras más en tu zona?») + refuerzo en comentario fijado.
+5. **Motivo = promesa concreta:** «lo que no cabe en 45 s: qué mirar antes de fiarte». En pantalla solo 2–3 puntos de la lista (el resto, al descargarla).
+6. La tarjeta no se muestra estática: resalta casilla a casilla, zoom a «qué mirar», flecha al perfil (≥ cambio cada ~1 s).
+7. Top-rope: dibujo claro de «tus cintas por debajo de la reunión».
+8. Maniobra de cerrada: «con la cuerda atada o anclado; practícala en el suelo» (no «la de siempre»).
+**Voz del CTA (≈5 s):** «¿Cuál te encuentras más en tu zona? Y lo que no cabe aquí, qué mirar antes de fiarte, está en una tarjeta gratis: enlace en mi perfil.» Rótulo: **TARJETA GRATIS · ENLACE EN MI PERFIL** (sin duplicar «gratis» en voz si el rótulo ya lo dice: decidir al grabar).
+**Tarjeta (ver `recurso/tarjeta-reuniones/ficha.md`):** un solo PNG para móvil, fondo claro; «Si dudas, no te fíes: baja con tu material o vuelve»; «esto no sustituye criterio ni formación»; «v1 · dic 2026» + nombre de la cuenta; «avisa al equipador o a tu federación».
+**Pendiente:** fuente de cuernos; verificar los 6 puntos de «qué mirar» o dejar los 3 más claros; Andrés pone el enlace en la bio. Si baja el alcance, mover el enlace al comentario fijado (hipótesis del crítico, no hecho).
+**Crítico v3:** 7,5/10, envío 6,5. Duda del crítico: ¿mejor dejar E93 sin CTA y dedicar un vídeo al recurso? Decisión de Andrés (2-dic): probar aquí; medir guardados frente a E92.
