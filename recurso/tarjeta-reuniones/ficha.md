@@ -1,5 +1,5 @@
 # Recurso gratis · «¿Qué reunión tengo arriba?» (v2, 2-dic)
-- **Qué es:** página para llevar a roca (PNG móvil + página Netlify `reuniones/`). CTA en E93 (sáb 5-dic): «Comenta REUNION» → LinkDM.
+- **Qué es:** página para llevar a roca (PNG móvil + página Cloudflare Pages `reuniones/`). CTA en E93 (sáb 5-dic): «Comenta REUNION» → LinkDM.
 - **Decisión Andrés (2-dic):** incluir TODO, también lo sin fuente certificada. Condición que aplico: cada punto lleva marca **Norma** (fuente certificada) o **Práctica habitual** (foros/experiencia, sin norma publicada) y no se presenta como regla universal. Revisar con experto externo cuando se pueda.
 
 ## Contenido (orden en la tarjeta)
@@ -20,7 +20,7 @@ AAC Delap 2024 · Petzl (filos, carga de mosquetón, Speedy/GO, anclajes multi-l
 Detalle en `docs/conocimiento/reuniones-descenso.md`.
 
 ## Entrega y medición
-LinkDM REUNION (variantes) → Netlify `reuniones/`. Probar con otra cuenta. Medir comentarios, guardados, envíos, skip vs E92. ROCA queda para el checklist de roca.
+LinkDM REUNION (variantes) → Cloudflare Pages `reuniones/`. Probar con otra cuenta. Medir comentarios, guardados, envíos, skip vs E92. ROCA queda para el checklist de roca.
 
 ## Estado (2-dic tarde)
 Guía PDF v2 hecha: dibujos con las piezas de E93 (`src/historias/Reuniones/Guia.tsx`, Still `GuiaDib`; render `npx remotion still src/index.ts GuiaDib out/guia/<id>.png --props='{"id":"abierta"}'`), 10 páginas + portada + chuleta; generador `pdf/gen.py`. Añadidos: «nunca te subas por encima: se puede salir» y top-rope sin pasar la cuerda por la reunión.
@@ -28,4 +28,4 @@ Guía PDF v2 hecha: dibujos con las piezas de E93 (`src/historias/Reuniones/Guia
 Sin diseñar. Pendiente: diseñar PNG con el estilo de E93 y la página; revisar los puntos 6 y 7 antes de publicar.
 
 ## Estado (2-dic, 14:00)
-Guía v3 (14 págs.) + página web lista en `recurso/reuniones/` (index.html móvil, img, PDF, impressum/privacidad copiados de chapaje). Se regenera con `python3 recurso/tarjeta-reuniones/pdf/gen.py`. Referencias a vídeos del canal por título (sin enlaces: faltan URLs de reels). Pendiente Andrés: subir carpeta a Netlify (`reuniones/` en el sitio), configurar LinkDM REUNION y probar con otra cuenta; enlace AAC Delap genérico (sin URL exacta).
+Guía v3 (14 págs.) + página web lista en `recurso/reuniones/` (index.html móvil, img, PDF, impressum/privacidad copiados de chapaje). Se regenera con `python3 recurso/tarjeta-reuniones/pdf/gen.py`. Referencias a vídeos del canal por título (sin enlaces: faltan URLs de reels). Pendiente Andrés: subir carpeta a Cloudflare Pages (`reuniones/` en el sitio), configurar LinkDM REUNION y probar con otra cuenta; enlace AAC Delap genérico (sin URL exacta).
