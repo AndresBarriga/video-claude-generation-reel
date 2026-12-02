@@ -32,6 +32,7 @@ Sale del análisis de las cuentas de referencia (numerosdepareja, dasdingo, resu
 - **Cadena de bucles:** cada parte deja una pregunta abierta que resuelve la siguiente; nunca un punto donde parezca que ya ha terminado.
 - **Pausa antes del clímax** (0,3–0,6 s de silencio), corta, que no parezca un fallo.
 - **«Una cosa más»:** un último dato sorprendente justo antes del bucle (ej.: «a Joe le dijeron que no volvería a escalar; dos años después escalaba»). Retiene hasta el final.
+- **«Son tres… y la última casi nadie la sabe» (Andrés, 2-dic):** cuando el contenido lo permita (varias razones, errores o gestos), enumerar y dejar la **más sorprendente o menos conocida para el final** y anunciarla («la tercera casi nadie la sabe»). Es bucle abierto + progreso visible + final que retiene. Solo si la última lo es de verdad (no inventar el «casi nadie»).
 - **Primer fotograma = portada.** Que se lea en la cuadrícula del perfil: rótulo grande y una imagen clara.
 - **Series** para historias largas o temas que funcionan («Parte 1/2», o un nombre de serie fijo como «Historias que no te cuentan de la escalada»): dan motivo para seguir la cuenta.
 - **Descripción con palabras clave** (Instagram y TikTok también son buscadores): nombres propios y términos que la gente busca («Tocando el vacío», «Joe Simpson», «escalada»), 3–5 hashtags de nicho.
