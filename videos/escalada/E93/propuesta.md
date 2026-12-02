@@ -55,3 +55,16 @@ Viralidad estimada 12/14 (clímax del s 1 suave: no hay peligro inmediato). Crí
 | 29–38 | Top-rope: contador de pegues en tus cintas por debajo; la fija limpia; el último baja por ella | ¿Vais a hacer varios pegues? En vuestras cintas, por debajo de la reunión. Solo el último baja por ella. |
 | 38–45 | Tarjeta ABIERTA / CERRADA / GASTADA + guardar + pregunta | Guárdalo para tu próxima vía en roca. ¿Cuál te encuentras más en tu zona? |
 4 preguntas: 1) gancho = tú + tus mosquetones en la mano + «la que paga es tu cuerda» sin decir cuál; 2) rehook = «no se rompe, te pela la cuerda»; 3) hasta el final = las 3 casillas + la regla del top-rope; 4) lo que se sabe = el debate del top-rope por la reunión → comentario. Viralidad estimada 12–13/14.
+
+## v3 (2-dic) — E93 lleva el CTA del recurso (en voz e imagen)
+**Decisión de Andrés (2-dic):** E92 (vie 4) sale sin CTA de recurso. El recurso se entrega en un vídeo con CTA hablado y visible: este.
+**Recurso:** tarjeta de una página «¿Qué reunión tengo arriba?» (PNG/PDF, `recurso/tarjeta-reuniones/`): ABIERTA / CERRADA / GASTADA con qué haces en cada una + regla del top-rope + **lo que el vídeo no dice**: «qué mirar antes de fiarte» (un solo punto, cordinos viejos al sol, óxido sobre todo junto al mar, maillón con la rosca abierta, surco de desgaste, chapa que gira). Es el motivo para pedirla.
+**Entrega (sin «comenta X», sin DM, sin email):** enlace en la bio (Drive) + comentario fijado con la misma frase. Medición: toques al enlace de la bio (Insights), guardados y envíos del reel.
+**CTA (una sola, la del recurso; la pregunta pasa al comentario fijado):**
+| s | Se ve | Se dice |
+|---|---|---|
+| 38–41 | Regla: «se juzga por cómo está». | Una reunión no se juzga por cómo se llama, sino por cómo está. |
+| 41–48 | La tarjeta completa, a pantalla casi entera, con las 3 casillas y la lista «QUÉ MIRAR ANTES DE FIARTE» visible. Flecha al perfil + rótulo fijo **TARJETA GRATIS · ENLACE EN MI PERFIL**. | Tengo esta tarjeta para llevarla a roca: las tres reuniones y qué mirar antes de fiarte. Gratis, en el enlace de mi perfil. |
+**Comentario fijado:** «Tarjeta de reuniones gratis, en el enlace de mi perfil. ¿Cuál te encuentras más en tu zona?»
+**Cambios de tiempo:** ~48 s (antes 45). Si pasa de 50, recortar el top-rope (29–38) a una frase.
+**Pendiente antes de producir:** (1) verificar «nunca por encima» y «cuernos en pareja» en fuente de fabricante/equipador; (2) Andrés pone el enlace de la bio (Drive) antes de publicar; (3) la tarjeta se diseña con la plantilla de la serie y se revisa antes de publicar.
