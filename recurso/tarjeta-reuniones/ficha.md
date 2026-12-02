@@ -1,9 +1,26 @@
-# Recurso gratis · Tarjeta «¿Qué reunión tengo arriba?» (borrador, 2-dic)
-- **Qué es:** una página (PNG + PDF) para llevar a roca. Se anuncia con CTA hablado y visible en E93 (sáb 5-dic).
-- **Contenido:** TIPO: ABIERTA (ganchos o mosquetones fijos de bajada, si están bien: pasas la cuerda y te bajan; nunca por encima) · CERRADA (anillas, cadena: maniobra de E86, cuerda atada o anclado) · ESTADO, en cualquiera: ¿GASTADA? (un filo puede dañar o cortar tu cuerda: baja por tu material y avisa al equipador) · regla del top-rope (en tus cintas por debajo; solo el último baja por la fija) · **QUÉ MIRAR ANTES DE FIARTE** (un solo punto, cordinos viejos al sol, óxido sobre todo junto al mar, maillón con rosca abierta, surco, chapa que gira). Fuentes: `videos/escalada/E93/propuesta.md` y `docs/ideas/reuniones.md`.
-- **Etiqueta:** `gratis` entera. Seguridad vital: no se reserva nada para pago. Para pago, en su día: guía por zonas con las reuniones de cada sector.
-- **Entrega (decisión 2-dic):** «Comenta REUNION» → LinkDM → página en Netlify (carpeta `reuniones/` del sitio de recursos; no Drive). Sin email por ahora. Una palabra por recurso: REUNION (esta); ROCA queda para el checklist de primera salida a roca.
-- **Medir:** comentarios con la palabra (LinkDM), guardados, envíos y skip del reel.
-- **Verificado:** «nunca por encima» (AAC, Delap 2024, ganchos abiertos); filos desgastados que cortan cuerdas (Petzl). **Sin fuente: «cuernos en pareja» (fuera).**
-- **Formato:** un solo PNG móvil, fondo claro; «Si dudas, no te fíes: baja con tu material o vuelve»; «no sustituye criterio ni formación»; «v1 · dic 2026» + cuenta; «avisa al equipador/federación».
-- **Estado:** sin diseñar. Verificar los 6 puntos de «qué mirar» o dejar los 3 más claros; revisar antes de publicar.
+# Recurso gratis · «¿Qué reunión tengo arriba?» (v2, 2-dic)
+- **Qué es:** página para llevar a roca (PNG móvil + página Netlify `reuniones/`). CTA en E93 (sáb 5-dic): «Comenta REUNION» → LinkDM.
+- **Decisión Andrés (2-dic):** incluir TODO, también lo sin fuente certificada. Condición que aplico: cada punto lleva marca **Norma** (fuente certificada) o **Práctica habitual** (foros/experiencia, sin norma publicada) y no se presenta como regla universal. Revisar con experto externo cuando se pueda.
+
+## Contenido (orden en la tarjeta)
+1. **Tipo:** ABIERTA (cuernos o mosquetones fijos con cierre: pasas la cuerda y te bajan; nunca subas por encima) · CERRADA (anillas + cadena: te anclas con línea de vida y mosquetón de seguridad, luego pasas la cuerda).
+2. **Estado:** óxido, surco = filo que puede cortar tu cuerda. Si dudas: baja por tu material y avisa al equipador.
+3. **Dos puntos independientes** (Norma: BMC, Petzl). Enhebra los dos si no están unidos o el enlace es dudoso. Nunca la cuerda por una chapa suelta (filos). Si hay anilla, anilla.
+4. **Mosquetón:** cargado en el eje mayor, cerrado y bloqueado; en el eje menor aguanta ~35 % (Norma: Petzl). Rosca: gírala tras instalar.
+5. **NUNCA una cinta exprés como línea de vida** (Norma: UIAA; 60 cm, 80 kg: 18,5 kN nueva, >27 kN la segunda caída; un mosquetón de exprés se rompió abierto). Mejor tramo corto de cuerda dinámica + mosquetón de rosca.
+6. **Anillas a distinta altura** (Práctica habitual): suele cargarse la de arriba y la de abajo es respaldo; si la de abajo es mosquetón abierto, comprueba que tú y el asegurador clipáis las dos (riesgo de que solo quede una en el sistema). Chapa orientada en la dirección de la carga.
+7. **Abandonar a mitad de vía** (Práctica habitual; Norma solo en: maillon de acero, no aluminio — Petzl; dos puntos — BMC): maillon de acero o mosquetón de rosca en un punto comprobado, mejor dos; revisa la chapa antes. Sin nudo suelto ni cordino al sol.
+8. **Top-rope:** en tus cintas por debajo; solo el último baja por la fija.
+
+## Pie
+«Si dudas, no te fíes: baja con tu material o vuelve» · «no sustituye criterio ni formación» · «v1 · dic 2026» + cuenta · «avisa al equipador/federación».
+
+## Fuentes (enlazar en la página, texto propio)
+AAC Delap 2024 · Petzl (filos, carga de mosquetón, Speedy/GO, anclajes multi-largo) · UIAA «Beware of Quickdraws for Self-Belay» · BMC lower-off. Foros solo como contexto (no se citan).
+Detalle en `docs/conocimiento/reuniones-descenso.md`.
+
+## Entrega y medición
+LinkDM REUNION (variantes) → Netlify `reuniones/`. Probar con otra cuenta. Medir comentarios, guardados, envíos, skip vs E92. ROCA queda para el checklist de roca.
+
+## Estado
+Sin diseñar. Pendiente: diseñar PNG con el estilo de E93 y la página; revisar los puntos 6 y 7 antes de publicar.
