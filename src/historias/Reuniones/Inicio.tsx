@@ -38,7 +38,7 @@ export const RAbierta: React.FC<P> = ({ pal, d }) => {
       </Roca>
       <Paso n={1} t="ABIERTA · CUERNOS" k={f + 6} top={470} />
       {f >= fC && <Pill t="CUERNOS" top={1550} k={f - fC} neutro tam={46} />}
-      {f >= fM && <Pill t="FIJO, CON SEGURO · NO ES UNA EXPRÉS" top={1650} k={f - fM} neutro tam={42} />}
+      {f >= fM && <Pill t="FIJO, CON CIERRE · NO ES UNA EXPRÉS" top={1650} k={f - fM} neutro tam={42} />}
     </>
   );
 };

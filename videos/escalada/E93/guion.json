@@ -4,14 +4,17 @@
  "nicho": "escalada",
  "plantilla": "Reuniones",
  "formato": "fijo",
- "verificado": false,
+ "verificado": true,
  "apertura": "A",
  "fuentes": [
   "AAC (Delap, IFMGA, 2024) «Mussy Hooks: Be a Pro, Keep it Low»: ganchos abiertos con las puertas en la misma dirección → riesgo de back-clip si escalador o cuerda quedan por encima; poco ideales para top-rope de muchos.",
   "Petzl «Principales peligros durante la utilización de una cuerda»: cuerdas cortadas por aristas de roca, caída de piedras o mosquetones dejados fijos con aristas cortantes por el desgaste.",
   "Top-rope en tus cintas y último por la fija: ASCA vía Pigeon Hexahedron; Gripped; Black Diamond QC Lab (ver propuesta.md). Surcos: el filo daña la funda (BD, muestra pequeña); el mensaje es «tu cuerda», no «el mosquetón no falla».",
   "Cerrada = maniobra de E86 (sin quedarte sin cuerda). SIN FUENTE: «cuernos en pareja» (fuera del vídeo).",
-  "PENDIENTE verificar: «mosquetones fijos de bajada» sin desatarte en fuente de fabricante/equipador para el tipo exacto; «nunca por encima» solo verificado para ganchos (mussy)."
+  "PENDIENTE verificar: «mosquetones fijos de bajada» sin desatarte en fuente de fabricante/equipador para el tipo exacto; «nunca por encima» solo verificado para ganchos (mussy).",
+  "AAC (Delap 2024) también: el último que limpia clipa la cuerda en los ganchos mientras sigue encordado y el asegurador tensa (respalda «pasas la cuerda… sin desatarte»); mantener arnés, cuerda y anclajes por debajo hasta bajar.",
+  "Petzl EASYTOP STAINLESS (mosquetón de reunión fijo, 316L, EN 362/12275): se mosquetonea la cuerda y lleva bloqueo automático con varilla de control de desgaste; TIPTOP: gatillo con gran abertura. Prueba de que existen mosquetones fijos de bajada con mecanismo, distintos de una exprés. No dicen «sin desatarte» ni todos llevan bloqueo: en pantalla solo «con cierre».",
+  "Sin fuente certificada: «cuernos» como término (aparece en la foto de Andrés; la fuente AAC los llama mussy hooks, con gatillo sin bloqueo). Visual: sin gatillo dibujado, como en las fotos de Andrés."
  ],
  "escenas": [
   {
