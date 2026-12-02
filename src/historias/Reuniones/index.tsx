@@ -5,8 +5,12 @@ import type { Datos } from "../../tipos";
 import { Subtitulos } from "../../Subtitulos";
 import { Sonidos } from "../../Sonidos";
 import type { P } from "./comun";
-import { RGancho, RAbierta, RBaja, RCerrada } from "./Inicio";
-import { REstado, RTop, RRegla, RCta } from "./Final";
+import { RGancho } from "./Gancho";
+import { RAbierta, RBaja } from "./Abierta";
+import { RCerrada } from "./Cerrada";
+import { REstado } from "./Estado";
+import { RTop, RRegla } from "./Top";
+import { RCta } from "./Final";
 
 const ESCENAS: Record<string, React.FC<P>> = { rGancho: RGancho, rAbierta: RAbierta, rBaja: RBaja, rCerrada: RCerrada, rEstado: REstado, rTop: RTop, rRegla: RRegla, rCta: RCta };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
