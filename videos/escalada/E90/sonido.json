@@ -1,0 +1,97 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "pCierre",
+    "final": true
+   },
+   "volumen": 0.11,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.8
+   ]
+  },
+  {
+   "nombre": "viento",
+   "inicio": {
+    "escena": 0
+   },
+   "volumen": 0.1,
+   "bucle": true,
+   "fundido": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "pSuelo",
+    "palabra": "suelo"
+   },
+   "duracion": 1.0,
+   "volumen": 0.6
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "pSuelo",
+    "palabra": "suelo",
+    "mas": 0.4
+   },
+   "duracion": 0.6
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "pPalo",
+    "palabra": "arriba:"
+   },
+   "duracion": 0.3,
+   "volumen": 0.6,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "pCaso",
+    "palabra": "encima"
+   },
+   "duracion": 0.3,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "chasquido",
+   "inicio": {
+    "escena": "pCae",
+    "palabra": "saltó"
+   },
+   "duracion": 0.6,
+   "volumen": 0.6
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "pCae",
+    "palabra": "suelo."
+   },
+   "duracion": 1.0,
+   "volumen": 0.6
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "pDosTres",
+    "palabra": "también."
+   },
+   "duracion": 0.3,
+   "volumen": 0.6
+  }
+ ]
+}
