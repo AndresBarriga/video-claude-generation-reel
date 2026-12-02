@@ -29,9 +29,17 @@
    "tipo": "texto",
    "visual": "rAbierta",
    "bloque": "tipo",
-   "texto": "Abierta: ganchos o mosquetones fijos de bajada. Pasas la cuerda y te bajan, sin desatarte. Con ganchos, nunca subas por encima.",
+   "texto": "Abierta: cuernos o mosquetones fijos de bajada.",
    "claves": [
-    "Abierta:",
+    "Abierta:"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "rBaja",
+   "bloque": "tipo",
+   "texto": "Pasas la cuerda y te bajan, sin desatarte. Con cuernos, nunca subas por encima.",
+   "claves": [
     "desatarte.",
     "encima."
    ]

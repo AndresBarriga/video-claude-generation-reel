@@ -5,10 +5,10 @@ import type { Datos } from "../../tipos";
 import { Subtitulos } from "../../Subtitulos";
 import { Sonidos } from "../../Sonidos";
 import type { P } from "./comun";
-import { RGancho, RAbierta, RCerrada } from "./Inicio";
+import { RGancho, RAbierta, RBaja, RCerrada } from "./Inicio";
 import { REstado, RTop, RRegla, RCta } from "./Final";
 
-const ESCENAS: Record<string, React.FC<P>> = { rGancho: RGancho, rAbierta: RAbierta as any, rCerrada: RCerrada, rEstado: REstado, rTop: RTop, rRegla: RRegla, rCta: RCta };
+const ESCENAS: Record<string, React.FC<P>> = { rGancho: RGancho, rAbierta: RAbierta, rBaja: RBaja, rCerrada: RCerrada, rEstado: REstado, rTop: RTop, rRegla: RRegla, rCta: RCta };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 
 export const Reuniones: React.FC<{ datos: Datos }> = ({ datos }) => {
