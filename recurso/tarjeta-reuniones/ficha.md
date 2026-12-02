@@ -22,5 +22,7 @@ Detalle en `docs/conocimiento/reuniones-descenso.md`.
 ## Entrega y medición
 LinkDM REUNION (variantes) → Netlify `reuniones/`. Probar con otra cuenta. Medir comentarios, guardados, envíos, skip vs E92. ROCA queda para el checklist de roca.
 
-## Estado
+## Estado (2-dic tarde)
+Guía PDF v2 hecha: dibujos con las piezas de E93 (`src/historias/Reuniones/Guia.tsx`, Still `GuiaDib`; render `npx remotion still src/index.ts GuiaDib out/guia/<id>.png --props='{"id":"abierta"}'`), 10 páginas + portada + chuleta; generador `pdf/gen.py`. Añadidos: «nunca te subas por encima: se puede salir» y top-rope sin pasar la cuerda por la reunión.
+
 Sin diseñar. Pendiente: diseñar PNG con el estilo de E93 y la página; revisar los puntos 6 y 7 antes de publicar.
