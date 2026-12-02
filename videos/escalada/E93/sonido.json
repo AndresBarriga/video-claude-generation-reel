@@ -1,8 +1,102 @@
 {
  "bajoVoz": 0.4,
  "efectos": [
-  {"nombre": "musica", "inicio": {"escena": 0}, "fin": {"escena": "rCta", "final": true}, "volumen": 0.11, "bucle": true, "fundido": [0.05, 0.8]},
-  {"nombre": "clic", "inicio": {"escena": "rCerrada", "palabra": "anclas,"}, "duracion": 0.3, "volumen": 0.5},
-  {"nombre": "zas", "inicio": {"escena": "rEstado", "palabra": "surco,"}, "duracion": 0.5, "volumen": 0.4}
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "rCta",
+    "final": true
+   },
+   "volumen": 0.11,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.8
+   ]
+  },
+  {
+   "nombre": "crujido",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "rGancho",
+    "palabra": "sacas"
+   },
+   "volumen": 0.5,
+   "bucle": true,
+   "fundido": [
+    0.0,
+    0.15
+   ]
+  },
+  {
+   "nombre": "agarre",
+   "inicio": {
+    "escena": "rGancho",
+    "palabra": "sacas"
+   },
+   "duracion": 0.5,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "rGancho",
+    "palabra": "sobran"
+   },
+   "duracion": 0.3,
+   "volumen": 0.5
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "rGancho",
+    "palabra": "paga",
+    "mas": -0.05
+   },
+   "duracion": 0.5
+  },
+  {
+   "nombre": "chasquido",
+   "inicio": {
+    "escena": "rGancho",
+    "palabra": "paga"
+   },
+   "duracion": 1.2,
+   "volumen": 0.9,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "rCerrada",
+    "palabra": "anclas,"
+   },
+   "duracion": 0.3,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "crujido",
+   "inicio": {
+    "escena": "rEstado",
+    "palabra": "dañar"
+   },
+   "duracion": 1.0,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "chasquido",
+   "inicio": {
+    "escena": "rEstado",
+    "palabra": "cortar"
+   },
+   "duracion": 1.2,
+   "volumen": 0.9,
+   "ignoraSilencio": true
+  }
  ]
 }
