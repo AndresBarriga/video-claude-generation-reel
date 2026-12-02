@@ -1,0 +1,5 @@
+# Roca y grados
+- **Eres de 6b en rocódromo, en roca un 5+ te hace sudar. 3 razones:** 1) en el rocódromo la vía te la dan hecha (color, presa buena); en roca dudas y mientras dudas te cansas; 2) cada roca se escala distinto (caliza: regletas y agujeros; granito: adherencia y fisuras; conglomerado: bolos); tus dedos y pies vienen de la resina; 3) el grado se opina: lo pone quien equipa comparando con su zona; en escuelas clásicas suelen ser más duros (un 6a de entonces puede ser un 6b de hoy). Vídeo: 6b rocódromo vs roca (E77). Guía: checklist roca.
+- **Primeros días en roca / zona nueva:** empieza 2 o 3 escalones por debajo; lee la vía desde abajo (el magnesio marca las presas); repite vías. Mismo vídeo (E77).
+- **Segunda chapa, palo, cuerda que llega, nudo en el extremo, back-clip:** ver `chapar.md` y `reuniones-descenso.md`.
+- Pendiente (hueco): cómo elegir sector/vía, material mínimo con enlaces de afiliación (cuerda, casco, cintas, palo), etiqueta en la escuela, qué hacer si no hay reunión de anillas.

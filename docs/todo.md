@@ -30,3 +30,11 @@ Fuente: conversación de estrategia 24–25-nov + `docs/referencias-skills.md`. 
 - [ ] E · Cita semanal fija y reconocer a los que comentan siempre.
 - [ ] E · Sorteo solo con marca/rocódromo y premio de escalada con cuerda (más adelante).
 - [ ] A · Lanzar a mano la Action «Radar de virales» la primera vez y revisar `docs/radar.md` (cuentas que fallan = personales o nombre mal).
+
+## 2-dic · Recursos y conocimiento
+- [ ] E · Contenido del checklist de primera salida a roca (qué entra y qué no, enlaces de afiliación) → Andrés corrige antes de dibujar.
+- [ ] E · Revisar contra ficha/fuente las entradas de `docs/conocimiento/` que vayan a una guía (marcadas «Ojo»); completar E11, E49, E52, E82 (sin nombre o locución cortada en el volcado).
+- [ ] P · Cada vídeo nuevo: añadir sus reglas a `docs/conocimiento/<tema>.md`.
+- [ ] A · Apuntar por recurso guardados y envíos del post que lo anuncia (sin analítica).
+- [ ] E · Web de recursos: solo cuando haya 4–5 recursos.
+

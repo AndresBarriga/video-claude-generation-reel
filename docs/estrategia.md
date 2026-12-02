@@ -32,6 +32,11 @@ Contexto: E15 189K vistas / 134K espectadores → 62 seguidores (0,05 %). Llega 
 - **Comentarios (regla en cada publicación)**: pie de foto con pregunta que obligue a elegir bando (nunca «¿qué opináis?»); Andrés responde a todos en la primera hora, preferiblemente con otra pregunta; fijar el comentario más polémico; dejar en el vídeo un detalle discutible que invite a opinar o corregir. Ojo: según Instagram pesan más tasa de saltos y envíos; los comentarios son consecuencia del dilema, no sustituto.
 - **Reels de prueba / versiones**: solo de vídeos con ≥3× la media de la cuenta (hoy solo E15). Cada versión cambia de verdad los primeros 3 s (escena de apertura + rótulo + música; mejor si cambia la primera frase), no solo el rótulo, por la detección de duplicados. Primero 1 versión de E15 cuando el original baje de ~5K vistas/día; si se distribuye bien, 1 por semana. En vídeos nuevos: 2–3 aperturas como prueba, gana la de menor tasa de saltos y mayor % visto a 48 h.
 
+## Recursos gratis y conocimiento (2-dic, vigente)
+- Secuencia: un recurso gratis, luego otro, luego otro; con 4–5, web con todos; de ahí, material o guías de pago más completas. Sin analítica por ahora; señal = guardados/envíos del post que lo anuncia. El test de chapaje (`recurso/chapaje/`) sigue como recurso interactivo; «Comenta TEST» dio 1 email (Brevo: 3 en total).
+- Orden propuesto, sin cerrar: checklist primera salida a roca → guía miedo a caer → chuleta de seguridad con cuerda.
+- Los consejos de los vídeos se organizan en `docs/conocimiento/` para reutilizarlos en guías.
+
 ## Próximos días (desde 1-dic, vigente)
 Detalle y fuentes en `docs/ideas/reuniones.md`. Un vídeo cada uno, sin reels de prueba (decisión 1-dic). Orden orientativo; Andrés decide fechas.
 1. **«Ninguno se cayó escalando»** — patrón inquietante a través de 4 casos reales de la reunión (en guion, 1-dic).

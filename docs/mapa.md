@@ -8,6 +8,7 @@ Para no perder el rastro. Si algo no está aquí, búscalo en el sitio que indic
 | Qué vídeos hay y en qué estado, la cola y qué toca | **`docs/dashboard.html`** (`npm run dashboard`); la cola es «Resumen de estado» en `docs/ideas/escalada.md` |
 | Cómo se hace un vídeo de información | **`docs/formato.md`** (formato fijo, manda) |
 | Reglas de trabajo con Andrés y de cada guion | `CLAUDE.md` |
+| Consejos y reglas de los vídeos por tema (para guías) | `docs/conocimiento/` |
 | Qué hacemos ahora y por qué | `docs/estrategia.md` · historial en `docs/decisiones.md` |
 | Qué ha funcionado (datos) | `datos/publicados.csv` · `docs/resultados.md` · hipótesis en `docs/aprendizajes.md` (+ pruebas en `datos/pruebas.json`) |
 | Qué no le gusta / le gusta a Andrés | `docs/no-me-gusta.md` |
