@@ -50,3 +50,4 @@ Sirve para calibrar: comparar la nota con el resultado real (`docs/resultados.md
 | 2026-12-01 | E88 Las reuniones que te vas a encontrar | propuesta v1 | 5,5 (envío 5) | faltaba «primero te anclas» antes de desatarte; catálogo previsible con el giro tarde → aplicado en v2 |
 | 2026-12-01 | E89 Ninguno se cayó escalando | propuesta v1 | 7,5 (envío 7) | Vermont con hechos y estados mentales fuera de la fuente; acción final no cubría la comunicación → aplicado en v2 |
 | 2026-12-02 | E93 Tres reuniones (CTA tarjeta) | propuesta v3 | 7,5 (envío 6,5) | CTA de 7 s compite con guardar y sin pregunta en voz; abierta/cerrada/gastada mezclaba tipo y estado; «nunca por encima» y «cuernos en pareja» sin fuente; «no se rompe» contradice a Petzl (filos que cortan cuerdas) → aplicado en v4 |
+| 2026-12-02 | E94 ¿Cuánto aguanta? #1 mosquetón | propuesta v1 | 6 (envío 6) | falsa seguridad: kilos quietos sin zona de caída normal (2–5 kN); puntos 1 y 3 redundantes → aplicado en v2 |
