@@ -1,6 +1,7 @@
 // E93 · rehook: el estado. Anilla oxidada con surco afilado, cuchillo (surco = filo) y la cuerda cortada.
 import React from "react";
 import { useCurrentFrame } from "remotion";
+import { SurcoCerca } from "./Surco";
 import { Roca, Anilla, Hilo, Cuchillo, Chip, Pill, Cam, sacude, T, ROJO, pop, mezcla, type P } from "./comun";
 
 const FIBRAS = [[-12, 0], [-4, -9], [6, -4], [13, 7], [0, 12], [-9, 10]];
@@ -21,14 +22,9 @@ export const REstado: React.FC<P> = ({ pal, d }) => {
           <clipPath id="lupa"><circle cx={540} cy={1410} r={230} /></clipPath>
           <circle cx={540} cy={1410} r={230} fill="#F3EFD9" />
           <g clipPath="url(#lupa)"><g transform={`translate(540 1410) scale(2.6) translate(-540 ${-gy + 14})`}>
-            <g transform="translate(540 860) scale(2)"><Anilla x={0} y={0} r={120} mal={1} chapa={false} /></g>
-            {f >= fF && f < fD && <g transform={`translate(0 ${-120 * (1 - pop(f - fF + 6))})`}><Cuchillo x={540} y={gy + 6} s={1} /></g>}
-            {f >= fD && !cut && <Hilo d={entera} w={26} />}
-            {cut && <g>
-              <Hilo d={`M300 ${gy - 150} Q 420 ${gy - 20} 500 ${gy - 14}`} w={26} />
-              <Hilo d={`M780 ${gy - 150} Q 660 ${gy - 20} 586 ${gy - 14}`} w={26} />
-              {FIBRAS.map(([dx, dy], i) => <path key={i} d={`M${500 + dx + (i < 3 ? 0 : 86)} ${gy - 14 + dy} l${(i < 3 ? 1 : -1) * 22} ${dy * 1.5}`} stroke="#fff" strokeWidth={4} strokeLinecap="round" />)}
-            </g>}
+            <SurcoCerca f={f} rope={f >= fD} sierra fall={cut ? (f - fC) / 8 : 0} w={56}>
+              {f >= fF && f < fD && <g transform={`translate(0 ${-120 * (1 - pop(f - fF + 6))})`}><Cuchillo x={540} y={gy + 6} s={1} /></g>}
+            </SurcoCerca>
           </g></g>
           <circle cx={540} cy={1410} r={230} fill="none" stroke={T} strokeWidth={14} />
         </g>}

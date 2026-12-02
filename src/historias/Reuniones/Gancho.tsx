@@ -3,25 +3,12 @@
 import React from "react";
 import { useCurrentFrame, interpolate } from "remotion";
 import { MosquetonGrande, Agarre } from "../../piezas/kit";
-import { Roca, Anilla, Reunion2, Hilo, Cam, Tick, Chip, Pill, ROJO, IRENE, cl, sacude, mezcla, type P } from "./comun";
+import { SurcoCerca, SY } from "./Surco";
+import { Roca, Reunion2, Cam, Tick, Chip, Pill, ROJO, IRENE, cl, sacude, mezcla, type P } from "./comun";
 
-const GY = 1058;
-const FIB = [[-12, 0], [-4, -9], [6, -4], [13, 7], [0, 12], [-9, 10]];
-/** Plano muy cerrado del surco: la cuerda sierra (o ya cortada). */
-const Surco: React.FC<{ f: number; cut: boolean; fc: number }> = ({ f, cut, fc }) => {
-  const ix = cut ? 0 : Math.sin(f * 1.1) * 30, ent = `M300 ${GY - 190} Q ${420 + ix} ${GY - 24} ${540 + ix} ${GY - 22} Q ${660 + ix} ${GY - 24} 780 ${GY - 190}`;
-  return (
-    <g transform={`translate(540 1130) scale(2.3) translate(-540 ${-GY})`}>
-      <g transform="translate(540 860) scale(2)"><Anilla x={0} y={0} r={120} mal={1} chapa={false} /></g>
-      {!cut && <Hilo d={ent} w={30} />}
-      {!cut && FIB.map(([dx, dy], i) => <path key={i} d={`M${540 + ix + dx * 2} ${GY - 22 + dy} l${dx} ${dy * 1.4 + 8}`} stroke="#fff" strokeWidth={4} strokeLinecap="round" opacity={0.5 + 0.5 * Math.sin(f + i)} />)}
-      {cut && <g>
-        <Hilo d={`M300 ${GY - 190} Q 420 ${GY - 24} 504 ${GY - 16}`} w={30} /><Hilo d={`M780 ${GY - 190} Q 660 ${GY - 24} 590 ${GY - 16}`} w={30} />
-        {FIB.map(([dx, dy], i) => <path key={i} d={`M${504 + dx + (i < 3 ? 0 : 86)} ${GY - 16 + dy} l${(i < 3 ? 1 : -1) * 24} ${dy * 1.6}`} stroke="#fff" strokeWidth={4} strokeLinecap="round" />)}
-      </g>}
-    </g>
-  );
-};
+const Surco: React.FC<{ f: number; cut: boolean; fc: number }> = ({ f, cut, fc }) => (
+  <g transform={`translate(540 1180) scale(1.9) translate(-540 ${-SY})`}><SurcoCerca f={f} rope sierra fall={cut ? (f - fc) / 8 : 0} /></g>
+);
 
 export const RGancho: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), fM = pal("sacas") ?? 40, fS = pal("sobran") ?? Math.round(d * 0.55), fO = pal("otras") ?? Math.round(d * 0.66), fP = pal("paga") ?? Math.round(d * 0.8);

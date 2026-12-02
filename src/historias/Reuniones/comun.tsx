@@ -111,3 +111,4 @@ export const Cam: React.FC<{ z: number; cx?: number; cy?: number; dx?: number; d
   <g transform={`translate(${dx} ${dy}) translate(${cx} ${cy}) scale(${z}) translate(${-cx} ${-cy})`}>{children}</g>
 );
 export const sacude = (f: number, f0: number, n = 9, a = 14) => f >= f0 && f < f0 + n ? { dx: Math.sin((f - f0) * 3.1) * a, dy: Math.cos((f - f0) * 2.3) * a * 0.6 } : { dx: 0, dy: 0 };
+export const FIBRAS_X = [[-12, 0], [-4, -9], [6, -4], [13, 7], [0, 12], [-9, 10]];
