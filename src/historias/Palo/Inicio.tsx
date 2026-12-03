@@ -18,7 +18,7 @@ export const ConPalo: React.FC<{ a: { x: number; y: number }; cinta?: boolean; q
 };
 
 /** Plano del gancho: Irene estirada a la 2.ª con la cuerda sacada; temblor. */
-const Estirada: React.FC<{ f: number; fantasma?: number }> = ({ f, fantasma = 0 }) => {
+const Estirada: React.FC<{ f: number; fantasma?: number; caida?: number }> = ({ f, fantasma = 0, caida = 0 }) => {
   const a = accChapar(VIA, P0, 1, 0.55, { temblor: 0.4 + 0.02 * f });
   return (
     <Pared cx={P0.x - 250} cy={P0.y + 250} z={1.18}>
@@ -26,6 +26,7 @@ const Estirada: React.FC<{ f: number; fantasma?: number }> = ({ f, fantasma = 0 
       <Dani alza={1} comba={0.5} />
       <Irene p={P0} ang={a.ang} cara="miedo" />
       <Soga pts={sogaChapar(VIA, AP, 1, P0, a)} brillo={0.6} desde={1} />
+      {caida > 0 && <g opacity={caida}><path d={`M${P0.x + 10} ${P0.y + 60} L${P0.x + 10} ${VIA.suelo - 30}`} stroke="#E5483B" strokeWidth={14} strokeDasharray="30 20" strokeLinecap="round" /><path d={`M${P0.x - 22} ${VIA.suelo - 62} L${P0.x + 10} ${VIA.suelo - 22} L${P0.x + 42} ${VIA.suelo - 62}`} fill="none" stroke="#E5483B" strokeWidth={14} strokeLinecap="round" strokeLinejoin="round" /></g>}
       {fantasma > 0 && <g opacity={Math.min(1, fantasma)}><PaloMundo de={{ x: XA + 120, y: VIA.pie - 60 }} a={{ x: M2.x - 4, y: M2.y - 50 }} fantasma /></g>}
     </Pared>
   );
@@ -35,8 +36,10 @@ export const PGancho: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), fS = pal("suelo.") ?? Math.round(d * 0.75);
   return (
     <>
-      <Estirada f={f} fantasma={(f - fS + 6) / 8} />
-      <Grande t={"¿Y SI LA CHAPAS\nDESDE EL SUELO?"} top={1240} k={f + 12} tam={84} fondo="#fff" />
+      <Estirada f={f} fantasma={(f - fS + 6) / 8} caida={f < fS - 4 ? 1 : Math.max(0, 1 - (f - fS + 4) / 8)} />
+      {f < fS - 4
+        ? <Pill t="SI FALLAS AQUÍ → AL SUELO" top={1240} k={f + 12} tam={60} />
+        : <Grande t={"¿Y SI LA CHAPAS\nDESDE EL SUELO?"} top={1240} k={f - fS + 4} tam={84} fondo="#fff" />}
     </>
   );
 };

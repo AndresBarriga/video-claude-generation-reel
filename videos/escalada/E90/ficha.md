@@ -1,4 +1,5 @@
 # E90 — La segunda, desde el suelo (palo para chapar)
+- **3-dic:** gancho con lo que está en juego en el fotograma 0 («SI FALLAS AQUÍ → AL SUELO» + línea de caída); la pregunta del palo entra al decir «suelo». Voz igual. Re-render, qa-final OK.
 - **Estado:** v2 2-dic (Andrés: sin cuerda doble —el asegurador ya no dibuja su tramo—, la cinta que salta cae al suelo sin la chapa, primer plano del palo colgando la cinta con la cuerda ya pasada, Dani más separado de la pared). v1 renderizada 1-dic (51,5 s, qa-final OK: −14,7 LUFS, pico −1,4 dBTP). Voz de Andrés (ElevenLabs «Danny», v4); 34 silencios apretados; sincronía `alinear-fw.py` 161/161. Pendiente: OK de Andrés y publicar.
 - **Formato:** información con caso (H14), continuación de E59 sin repetir su gancho. Plantilla `Palo` (kit). Escenario propio: pared gris por la mañana con pinar (distinto de E86 y E89). Reparto: Irene y Dani; el caso con dos muñecos distintos.
 - **Hilo visual:** los 3 errores del caso aparecen como ✗ (cinta encima de otra, cuerda al revés, sin chapar la 1.ª) y vuelven como los 3 pasos ✓. Lupa de la cinta de lado (hacia ti ✓ / pegada a la roca ✗).
