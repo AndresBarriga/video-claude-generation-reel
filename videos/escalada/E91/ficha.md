@@ -8,3 +8,13 @@ Tono: sin nombre, sin cuerpo, silueta.
 Comentario fijado: ¿Cuántos años tiene la reunión de tu zona?
 ## Resultado y aprendizajes
 (pendiente)
+
+- **4-dic v4 (producido):** voz Danny v4, 50,7 s. Gancho: se rompe la reunión, cae, salta el siguiente seguro, cae a la repisa (contador 1·2·3). UIAA preliminar (corrosión bajo tensión) + «el óxido se ve; las grietas internas, no necesariamente». 3 consejos: no te fíes del aspecto · comprueba cuándo y con qué se reequipó · si dudas, otra vía y avisa. Cierre Rebolt Kalymnos (antes de 2005 sin reequipar, 1 de cada 4, casi 400 reequipadas, donaciones). Escenario de Kalymnos: caliza naranja con tufas y estalactitas, Telendos al fondo.
+- **Fuentes v4:** Vertige Media y Lacrux (tres puntos fallaron, vía de 2002, ~1.000 de ~4.500 vías anteriores a 2005 sin reequipar, 383 reequipadas con titanio); Planetmountain / Explorersweb / Lezec (recomendación de Rebolt: evitar vías anteriores a 2005 sin reequipar); Mountain Project (bajaba desde la reunión; el ritmo depende de donaciones); UIAA 16-oct-2026 (preliminar). Fuera: marca de los pernos, «defecto de fabricación» (Reeve, jun, anterior a la UIAA), rescate.
+- **Pie v4:** Se rompieron los dos seguros de la reunión y el siguiente. Kalymnos, marzo de 2026. El informe de la UIAA es preliminar: apunta a corrosión bajo tensión, una grieta por dentro que casi no se ve 👀
+1️⃣ No te fíes del aspecto
+2️⃣ Comprueba cuándo y con qué material se reequipó
+3️⃣ Si dudas, otra vía, y avisa al equipador
+¿Vas a Kalymnos? Rebolt Kalymnos recomienda evitar las vías de antes de 2005 sin reequipar.
+#escalada #kalymnos #escaladadeportiva #ultimopegue
+- **Comentario fijado v4:** Rebolt Kalymnos reequipa la isla con voluntarios y donaciones. Si vas a escalar allí, échales una mano: reboltkalymnos.org (comprobar enlace). ¿Cuántos años tiene la reunión de tu zona?

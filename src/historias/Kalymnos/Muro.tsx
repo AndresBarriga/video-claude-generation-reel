@@ -125,7 +125,7 @@ export const KKaly: React.FC<P> = ({ pal, d }) => {
         <Persona p={p} ang={mix(POSE.colgado, POSE.reposo, 0.3)} aspecto={REPARTO.ase} cara="normal" />
       </Muro>
       {f < 8 && <AbsoluteFill style={{ background: "rgba(255,255,255,0.35)" }}><div style={{ position: "absolute", top: 900, width: 1080, textAlign: "center", fontFamily: F, fontWeight: 900, fontSize: 120, color: T }}>◀◀</div></AbsoluteFill>}
-      <Chip t="KALYMNOS · MARZO 2026" k={f - 4} top={470} tam={54} />
+      <Chip t="KALYMNOS · MARZO 2026 · VÍA DE 2002" k={f - 4} top={470} tam={46} />
       {f >= fB - 2 && <Pill t="BAJANDO, COMO TODOS" top={1560} k={f - fB + 2} neutro tam={56} />}
     </>
   );
@@ -174,3 +174,46 @@ export const KFin: React.FC<P> = ({ pal }) => {
   );
 };
 void VERDE; void Lupa;
+
+/** 1 · no te fíes del aspecto: la reunión brillante de la pared con la lupa de rayos X (grieta) · junto al mar, más ojo. */
+export const KT1: React.FC<P> = ({ pal, d }) => {
+  const f = useCurrentFrame(), fT = pal("Tres") ?? 4, fU = pal("Una:") ?? Math.round(d * 0.35), fG = pal("grieta.") ?? Math.round(d * 0.85);
+  const z = interpolate(f, [0, d], [2.0, 2.3], cl);
+  return (
+    <>
+      <Muro cx={ANCLA.x - 60} cy={ANCLA.y + 60} z={z}>
+        <Reunion x={ANCLA.x} y={ANCLA.y} />
+        <Soga pts={[{ x: ANCLA.x, y: ANCLA.y + 10 }, { x: ANCLA.x - 30, y: ANCLA.y + 900, sag: 20 }]} />
+      </Muro>
+      {f < fU - 2 && <div style={{ position: "absolute", top: 780, width: 1080, textAlign: "center", transform: `scale(${pop(f - fT + 4)})`, fontFamily: F, fontWeight: 900, fontSize: 120, color: "#fff", WebkitTextStroke: `11px ${T}`, paintOrder: "stroke" }}>3 COSAS</div>}
+      {f >= fU - 2 && <Pill t="NO TE FÍES DEL ASPECTO" top={1420} k={f - fU + 2} tam={56} />}
+      {f >= fG - 10 && <Lupa x={760} y={1080} r={190} fondo="#EADFC8" k={(f - fG + 10) / 6}><g transform="scale(0.5) translate(-220 0)"><rect x={-60} y={-250} width={560} height={500} fill="#D8CFB8" /><rect x={-20} y={-20} width={380} height={40} rx={8} fill="#C9D1D8" stroke={T} strokeWidth={8} /><path d="M60 -20 L46 -8 L68 2 L50 12 L62 20" stroke={ROJO} strokeWidth={9} fill="none" /></g></Lupa>}
+      {f >= fU && <div style={{ position: "absolute", top: 1560, width: 1080, textAlign: "center", fontFamily: F, fontWeight: 800, fontSize: 40, color: "#fff", opacity: Math.min(1, (f - fU) / 8) }}><span style={{ background: "rgba(5,11,20,.7)", borderRadius: 30, padding: "8px 24px" }}>Junto al mar, más ojo</span></div>}
+      <Pips3 n={1} k={f - fU + 6} />
+    </>
+  );
+};
+/** 3 · si dudas, otra vía, y avisa: al pie, se va a la vía de al lado. */
+export const KT3: React.FC<P> = ({ pal, d }) => {
+  const f = useCurrentFrame(), fD = pal("dudas,") ?? Math.round(d * 0.3), fA = pal("avisa") ?? Math.round(d * 0.65);
+  const x0 = VIA.xF(VIA.pie) - 170, mueve = interpolate(f, [fD, fD + 24], [0, 1], cl), hip = { x: x0 - 360 * mueve, y: VIA.pie };
+  return (
+    <>
+      <Muro cx={x0 - 200} cy={VIA.pie - 500} z={1.0}>
+        {[0, 1, 2, 3].map((i) => <Seg key={i} i={i} />)}
+        {[3, 6, 9, 12].map((m) => <circle key={m} cx={VIA.xF(VIA.aM(m)) - 360} cy={VIA.aM(m)} r={14} fill="#9FE0B8" stroke={T} strokeWidth={4} />)}
+        <Persona p={hip} ang={POSE.pie} aspecto={REPARTO.ase} cara="normal" />
+      </Muro>
+      {f >= fD - 2 && <Pill t="¿DUDAS? OTRA VÍA" top={1420} k={f - fD + 2} ok tam={58} />}
+      {f >= fA - 2 && <Pill t="Y AVISA AL EQUIPADOR" top={1560} k={f - fA + 2} neutro tam={54} />}
+      <Pips3 n={3} k={f + 6} />
+    </>
+  );
+};
+const Pips3: React.FC<{ n: number; k: number }> = ({ n, k }) => k <= 0 ? null : (
+  <div style={{ position: "absolute", top: 440, left: 0, right: 0, display: "flex", justifyContent: "center", transform: `scale(${pop(k)})` }}>
+    <div style={{ display: "flex", gap: 12, background: "#F7F1E1", border: `7px solid ${T}`, borderRadius: 40, padding: "10px 24px" }}>
+      {[1, 2, 3].map((i) => <div key={i} style={{ width: 40, height: 40, borderRadius: 20, border: `5px solid ${T}`, background: i < n ? VERDE : i === n ? "#F2C14E" : "#fff" }} />)}
+    </div>
+  </div>
+);

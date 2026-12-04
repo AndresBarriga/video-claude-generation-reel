@@ -55,13 +55,13 @@ export const KEdad: React.FC<P> = ({ pal, d }) => {
 
 /** Casi 400 vías con titanio (contador) · lo pagan con donaciones · «si vas, échales una mano». */
 export const KTitanio: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), fT = pal("titanio,") ?? Math.round(d * 0.3), fD = pal("donaciones.") ?? Math.round(d * 0.55), fM = pal("mano.") ?? Math.round(d * 0.92);
+  const f = useCurrentFrame(), fT = pal("cuatrocientas,") ?? Math.round(d * 0.5), fD = pal("donaciones.") ?? Math.round(d * 0.75), fM = d + 99;
   const n = Math.round(interpolate(f, [0, fT], [0, 383], cl));
   return (
     <AbsoluteFill style={{ background: "#E6EEF3" }}>
       <Chip t="REBOLT KALYMNOS · VOLUNTARIOS" k={f + 6} top={470} tam={46} />
       <Num y={620} t={`${n}`} s={230} color="#fff" k={f + 6} />
-      <Num y={910} t="VÍAS CON TITANIO" s={64} color={T} k={f + 2} />
+      <Num y={910} t="VÍAS REEQUIPADAS" s={64} color={T} k={f + 2} />
       <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
         {f >= fD - 6 && <g transform={`translate(540 1290) scale(${pop(f - fD + 6)})`}>
           <path d="M0 60 C-140 -40 -110 -150 -40 -150 C-10 -150 0 -120 0 -110 C0 -120 10 -150 40 -150 C110 -150 140 -40 0 60 Z" fill={ROJO} stroke={T} strokeWidth={9} />
@@ -131,3 +131,38 @@ export const KL3: React.FC<P> = ({ pal, d }) => {
   );
 };
 void Tick;
+
+/** «El óxido se ve. Las grietas internas, no necesariamente»: reunión oxidada (SE VE) y reunión brillante con la grieta en lupa (NO SE VE). */
+export const KVe: React.FC<P> = ({ pal, d }) => {
+  const f = useCurrentFrame(), fO = pal("óxido") ?? 4, fG = pal("grietas") ?? Math.round(d * 0.5);
+  return (
+    <>
+      <Roca tono="#E9E2D0">
+        <g transform="translate(-260 0)"><Reunion2 cx={540} cy={860} sep={230} r={62} mal={0.9} f={f} /></g>
+        {f >= fG - 6 && <g transform="translate(260 0)"><Reunion2 cx={540} cy={860} sep={230} r={62} f={f} /></g>}
+      </Roca>
+      <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+        {f >= fO - 2 && <text x={280} y={1040} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={56} fill={OXIDO} transform={`translate(280 1020) scale(${pop(f - fO + 2)}) translate(-280 -1020)`}>SE VE</text>}
+        {f >= fG && <><text x={800} y={1040} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={56} fill={ROJO}>NO SE VE</text>
+          <g transform={`translate(800 1260) scale(${Math.min(1, (f - fG) / 6)})`}><circle r={160} fill="#EADFC8" stroke={T} strokeWidth={12} /><g transform="scale(0.45) translate(-220 0)"><PernoCorte x={0} y={0} g={Math.min(1, (f - fG) / 20)} /></g></g></>}
+      </svg>
+    </>
+  );
+};
+
+/** 2 · no mires solo cuándo se equipó: la guía con «Equipada 2002» y «Reequipada 2024 · titanio». */
+export const KT2: React.FC<P> = ({ pal, d }) => {
+  const f = useCurrentFrame(), fE = pal("equipó.") ?? Math.round(d * 0.3), fR = pal("reequipó.") ?? Math.round(d * 0.85), fMa = pal("material") ?? Math.round(d * 0.7);
+  return (
+    <>
+      <Roca tono="#E9E2D0" />
+      <div style={{ position: "absolute", left: 120, top: 660, width: 840, background: "#fff", border: `9px solid ${T}`, borderRadius: 36, padding: "34px 40px", transform: `scale(${pop(f + 2)})` }}>
+        <div style={{ fontFamily: F, fontWeight: 900, fontSize: 40, color: "#4C566A" }}>GUÍA · TU VÍA</div>
+        <div style={{ fontFamily: F, fontWeight: 900, fontSize: 58, color: T, marginTop: 14, opacity: f >= fE - 6 ? 1 : 0.3 }}>Equipada: 2002 {f >= fE && <span style={{ color: ROJO }}>✕ no basta</span>}</div>
+        <div style={{ fontFamily: F, fontWeight: 900, fontSize: 58, color: T, opacity: f >= fMa - 6 ? 1 : 0.15 }}>Reequipada: <span style={{ color: VERDE }}>2024</span></div>
+        <div style={{ fontFamily: F, fontWeight: 900, fontSize: 58, color: T, opacity: f >= fMa - 2 ? 1 : 0.15 }}>Material: <span style={{ color: VERDE }}>titanio</span> {f >= fR - 4 && <span style={{ color: VERDE }}>✓</span>}</div>
+      </div>
+      <Pips n={2} t="REEQUIPADA: CUÁNDO Y CON QUÉ" k={f + 6} />
+    </>
+  );
+};
