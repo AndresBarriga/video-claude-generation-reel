@@ -53,3 +53,4 @@ Sirve para calibrar: comparar la nota con el resultado real (`docs/resultados.md
 | 2026-12-02 | E94 ¿Cuánto aguanta? #1 mosquetón | propuesta v1 | 6 (envío 6) | falsa seguridad: kilos quietos sin zona de caída normal (2–5 kN); puntos 1 y 3 redundantes → aplicado en v2 |
 | 2026-12-02 | E91 Kalymnos reunión (A rebobinar / B lecciones) | propuesta v1 | A 6 / B 6,5 / híbrido 7 | se afirmaba el acero 316L de los pernos rotos (la UIAA lo midió en los de al lado); lecciones con falsa seguridad si no hay óxido visible → aplicado en v2 |
 | 2026-12-02 | E95 La caída que puede cortar tu cuerda | propuesta v1 | 5 (envío 5) | riesgo raro sin casos de deportiva; lista de 3 sin protagonista; «es raro» tarde → v2 con mosquetón de reunión |
+| 2026-12-04 | E92 v2 Lynn Hill + nudo | propuesta | 7 | imagen «ocho» vs nudo desconocido de Hill; caso Canadá sobra (aplicado: «ya ha pasado»); «atravesó un árbol» → «un árbol frenó la caída»; bucle abierto con la cuarta |
