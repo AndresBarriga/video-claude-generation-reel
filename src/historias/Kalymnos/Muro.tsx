@@ -253,7 +253,7 @@ export const KT3: React.FC<P> = ({ pal, d }) => {
 const Pips3: React.FC<{ n: number; k: number }> = ({ n, k }) => k <= 0 ? null : (
   <div style={{ position: "absolute", top: 440, left: 0, right: 0, display: "flex", justifyContent: "center", transform: `scale(${pop(k)})` }}>
     <div style={{ display: "flex", gap: 12, background: "#F7F1E1", border: `7px solid ${T}`, borderRadius: 40, padding: "10px 24px" }}>
-      {[1, 2, 3].map((i) => <div key={i} style={{ width: 40, height: 40, borderRadius: 20, border: `5px solid ${T}`, background: i < n ? VERDE : i === n ? "#F2C14E" : "#fff" }} />)}
+      {[1, 2, 3].map((i) => <div key={i} style={{ width: 54, height: 54, borderRadius: 27, border: `5px solid ${T}`, background: i < n ? VERDE : i === n ? "#F2C14E" : "#fff", color: i < n ? "#fff" : T, fontFamily: F, fontWeight: 900, fontSize: 32, display: "flex", alignItems: "center", justifyContent: "center" }}>{i}</div>)}
     </div>
   </div>
 );

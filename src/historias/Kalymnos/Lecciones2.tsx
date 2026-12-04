@@ -12,7 +12,7 @@ const Num: React.FC<{ y: number; t: string; s?: number; color?: string; k: numbe
 const Pips: React.FC<{ n: number; t: string; k: number }> = ({ n, t, k }) => k <= 0 ? null : (
   <div style={{ position: "absolute", top: 440, left: 0, right: 0, display: "flex", justifyContent: "center", transform: `scale(${pop(k)})` }}>
     <div style={{ display: "flex", alignItems: "center", gap: 12, background: "#F7F1E1", border: `7px solid ${T}`, borderRadius: 40, padding: "8px 24px" }}>
-      {[1, 2, 3].map((i) => <div key={i} style={{ width: 38, height: 38, borderRadius: 19, border: `5px solid ${T}`, background: i < n ? VERDE : i === n ? "#F2C14E" : "#fff" }} />)}
+      {[1, 2, 3].map((i) => <div key={i} style={{ width: 50, height: 50, borderRadius: 25, border: `5px solid ${T}`, background: i < n ? VERDE : i === n ? "#F2C14E" : "#fff", color: i < n ? "#fff" : T, fontFamily: F, fontWeight: 900, fontSize: 30, display: "flex", alignItems: "center", justifyContent: "center" }}>{i}</div>)}
       <div style={{ fontFamily: F, fontWeight: 900, fontSize: 44, color: T, marginLeft: 8, whiteSpace: "nowrap" }}>{t}</div>
     </div>
   </div>
@@ -182,16 +182,18 @@ export const KPerno: React.FC<P> = ({ pal, d }) => {
           <path d={`M${CARA} 560 Q${CARA - 20} 760 ${CARA + 6} ${Y} Q${CARA + 24} 1240 ${CARA - 10} 1440 L1080 1440 L1080 560 Z`} fill="url(#e91-corte)" stroke={T} strokeWidth={10} />
           {[[640, 700], [820, 1300], [960, 820], [700, 1220]].map(([x, y], i) => <ellipse key={i} cx={x} cy={y} rx={26} ry={16} fill="#7A4520" opacity={0.5} />)}
           <text x={900} y={640} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={44} fill="#5A3010">ROCA</text>
-          {/* taladro y perno */}
+          {/* taladro y perno: la varilla sale apenas lo justo para la chapa y la tuerca */}
           <rect x={CARA} y={Y - 38} width={470} height={76} fill="#6E3E1C" opacity={0.55} />
-          <rect x={300} y={Y - 22} width={560} height={44} rx={8} fill="#C9D1D8" stroke={T} strokeWidth={8} />
-          {Array.from({ length: 12 }).map((_, i) => <path key={i} d={`M${310 + i * 18} ${Y - 22} l-10 44`} stroke="#8A96A3" strokeWidth={4} />)}
+          <rect x={CARA - 70} y={Y - 22} width={930} height={44} rx={8} fill="#C9D1D8" stroke={T} strokeWidth={8} />
+          {Array.from({ length: 7 }).map((_, i) => <path key={i} d={`M${CARA - 60 + i * 18} ${Y - 22} l-10 44`} stroke="#8A96A3" strokeWidth={4} />)}
           <path d={`M860 ${Y - 30} L930 ${Y - 14} L930 ${Y + 14} L860 ${Y + 30} Z`} fill="#8A96A3" stroke={T} strokeWidth={8} />
-          {/* chapa, tuerca, anilla y cuerda (fuera, en el aire) */}
-          <rect x={CARA - 34} y={Y - 140} width={30} height={250} rx={10} fill="#C9D1D8" stroke={T} strokeWidth={8} />
-          <rect x={CARA - 80} y={Y - 36} width={46} height={72} rx={8} fill="#8A96A3" stroke={T} strokeWidth={8} />
-          <ellipse cx={CARA - 60} cy={Y + 190} rx={48} ry={62} fill="none" stroke={T} strokeWidth={20} /><ellipse cx={CARA - 60} cy={Y + 190} rx={48} ry={62} fill="none" stroke="#C9D1D8" strokeWidth={10} />
-          <path d={`M${CARA - 60} ${Y + 252} Q${CARA - 90} 1500 ${CARA - 160} 1920`} stroke={T} strokeWidth={42} fill="none" /><path d={`M${CARA - 60} ${Y + 252} Q${CARA - 90} 1500 ${CARA - 160} 1920`} stroke="#E2561A" strokeWidth={30} fill="none" />
+          {/* chapa (de perfil): pegada a la cara de la roca y doblada hacia fuera abajo, con el agujero donde va la anilla */}
+          <path d={`M${CARA - 8} ${Y - 80} L${CARA - 8} ${Y + 110} Q${CARA - 8} ${Y + 140} ${CARA - 40} ${Y + 150} L${CARA - 150} ${Y + 172}`} stroke={T} strokeWidth={38} fill="none" strokeLinejoin="round" strokeLinecap="round" />
+          <path d={`M${CARA - 8} ${Y - 80} L${CARA - 8} ${Y + 110} Q${CARA - 8} ${Y + 140} ${CARA - 40} ${Y + 150} L${CARA - 150} ${Y + 172}`} stroke="#C9D1D8" strokeWidth={22} fill="none" strokeLinejoin="round" strokeLinecap="round" />
+          <rect x={CARA - 64} y={Y - 34} width={40} height={68} rx={8} fill="#8A96A3" stroke={T} strokeWidth={8} />
+          {/* anilla pasando por el agujero de la chapa, y la cuerda */}
+          <ellipse cx={CARA - 125} cy={Y + 230} rx={44} ry={62} fill="none" stroke={T} strokeWidth={20} /><ellipse cx={CARA - 125} cy={Y + 230} rx={44} ry={62} fill="none" stroke="#C9D1D8" strokeWidth={10} />
+          <path d={`M${CARA - 125} ${Y + 292} Q${CARA - 150} 1500 ${CARA - 220} 1920`} stroke={T} strokeWidth={42} fill="none" /><path d={`M${CARA - 125} ${Y + 292} Q${CARA - 150} 1500 ${CARA - 220} 1920`} stroke="#E2561A" strokeWidth={30} fill="none" />
           <text x={180} y={700} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={44} fill={T}>FUERA</text>
           {/* la grieta: en la rosca, ya dentro de la roca */}
           {g > 0 && <g><circle cx={CARA + 60} cy={Y} r={70 * luz} fill={ROJO} opacity={0.18} />
