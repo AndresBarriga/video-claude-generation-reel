@@ -1,10 +1,77 @@
 {
  "bajoVoz": 0.4,
  "efectos": [
-  {"nombre": "musica", "inicio": {"escena": 0}, "fin": {"escena": "kFinal", "final": true}, "volumen": 0.11, "bucle": true, "fundido": [0.05, 0.8]},
-  {"nombre": "viento", "inicio": {"escena": 0}, "fin": {"escena": "kRebobina"}, "volumen": 0.3, "bucle": true, "fundido": [0.1, 0.2]},
-  {"nombre": "crujido", "inicio": {"escena": 0}, "fin": {"escena": "kGancho", "palabra": "rompieron"}, "volumen": 0.5, "bucle": true},
-  {"nombre": "chasquido", "inicio": {"escena": "kGancho", "palabra": "rompieron"}, "duracion": 1.2, "volumen": 1, "ignoraSilencio": true},
-  {"silencio": true, "inicio": {"escena": "kGancho", "palabra": "Murió", "mas": 0.1}, "duracion": 0.9}
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "kFin",
+    "final": true
+   },
+   "volumen": 0.11,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.8
+   ]
+  },
+  {
+   "nombre": "viento",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "kKaly"
+   },
+   "volumen": 0.3,
+   "bucle": true,
+   "fundido": [
+    0.1,
+    0.2
+   ]
+  },
+  {
+   "nombre": "crujido",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "kCae",
+    "palabra": "rompieron"
+   },
+   "volumen": 0.5,
+   "bucle": true
+  },
+  {
+   "nombre": "chasquido",
+   "inicio": {
+    "escena": "kCae",
+    "palabra": "rompieron"
+   },
+   "duracion": 1.2,
+   "volumen": 1,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "chasquido",
+   "inicio": {
+    "escena": "kCae",
+    "palabra": "siguiente,"
+   },
+   "duracion": 1.2,
+   "volumen": 0.9,
+   "ignoraSilencio": true
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "kCae",
+    "palabra": "murió.",
+    "mas": 0.1
+   },
+   "duracion": 0.7
+  }
  ]
 }

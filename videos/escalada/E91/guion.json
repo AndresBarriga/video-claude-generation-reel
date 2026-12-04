@@ -16,107 +16,58 @@
  "escenas": [
   {
    "tipo": "gancho",
-   "visual": "kGancho",
-   "bloque": "gancho",
-   "texto": "Se rompieron los dos seguros de la reunión. Murió. Y hacía lo que hacemos todos al bajar.",
-   "claves": [
-    "todos",
-    "rompieron",
-    "Murió."
-   ]
+   "visual": "kCae",
+   "texto": "Se rompieron los dos seguros de la reunión. Y el siguiente, también. Un escalador murió."
   },
   {
    "tipo": "texto",
-   "visual": "kRebobina",
-   "bloque": "giro",
-   "texto": "Rebobinemos. Veinticuatro años antes, alguien coloca estos pernos.",
-   "claves": [
-    "Rebobinemos.",
-    "Veinticuatro"
-   ]
+   "visual": "kKaly",
+   "texto": "Kalymnos, marzo de dos mil veintiséis. Bajaba de la vía, como hacemos todos."
   },
   {
    "tipo": "texto",
-   "visual": "kAcero",
-   "bloque": "rehook",
-   "texto": "Y aquí viene lo inquietante: los anclajes de al lado, analizados por la UIAA,",
-   "claves": [
-    "inquietante:",
-    "UIAA,"
-   ]
+   "visual": "kNada",
+   "texto": "Y lo inquietante: nada avisaba desde fuera."
   },
   {
    "tipo": "texto",
-   "visual": "kAcero2",
-   "bloque": "rehook",
-   "texto": "eran de acero inoxidable. Del bueno.",
-   "claves": [
-    "inoxidable.",
-    "bueno."
-   ]
+   "visual": "kGrieta2",
+   "texto": "Aún se investiga. El informe preliminar de la UIAA apunta a corrosión bajo tensión: una grieta que crece por dentro y es muy difícil de ver."
   },
   {
    "tipo": "texto",
-   "visual": "kGrieta",
-   "bloque": "mecanismo",
-   "texto": "Pero por dentro, una grieta puede crecer sin que se vea.",
-   "claves": [
-    "dentro,",
-    "grieta"
-   ]
+   "visual": "kEdad",
+   "texto": "La vía era de dos mil dos, pero no fue solo la edad: cuentan el material, cómo se colocó y el aire del mar."
   },
   {
    "tipo": "texto",
-   "visual": "kNormal",
-   "bloque": "mecanismo",
-   "texto": "Según la UIAA, corrosión bajo tensión. Desde fuera, una reunión normal. Esa era la trampa.",
-   "claves": [
-    "corrosión",
-    "normal.",
-    "trampa."
-   ]
+   "visual": "kIsla",
+   "texto": "Desde entonces, allí se recomienda no escalar vías de antes de dos mil cinco sin reequipar. Eran casi una de cada cuatro."
   },
   {
    "tipo": "texto",
-   "visual": "kLista1",
-   "bloque": "consejo",
-   "texto": "Tres cosas. Una: mira cuándo y con qué material la reequiparon. La edad sola no dice cómo está.",
-   "claves": [
-    "Una:",
-    "material",
-    "edad"
-   ]
+   "visual": "kTitanio",
+   "texto": "Ya han reequipado casi cuatrocientas con titanio, y en Bolt Beta puedes ver si cada vía está reequipada y de cuándo son sus seguros."
   },
   {
    "tipo": "texto",
-   "visual": "kLista2",
-   "bloque": "consejo",
-   "texto": "Dos: si dudas, otra vía, y avisa.",
-   "claves": [
-    "dudas,",
-    "avisa."
-   ]
+   "visual": "kL1",
+   "texto": "Y esto vale para tu zona. Uno: el óxido no te dice si una reunión aguanta."
   },
   {
    "tipo": "texto",
-   "visual": "kLista3",
-   "bloque": "consejo",
-   "texto": "Y la tercera casi nadie la tiene en cuenta: que no veas óxido no significa que esté bien.",
-   "claves": [
-    "tercera",
-    "óxido",
-    "bien."
-   ]
+   "visual": "kL2",
+   "texto": "Dos: la edad, sola, tampoco."
+  },
+  {
+   "tipo": "texto",
+   "visual": "kL3",
+   "texto": "Y tres: mira el material y cuándo la reequiparon. Si dudas, otra vía, y avisa."
   },
   {
    "tipo": "cierre",
-   "visual": "kFinal",
-   "bloque": "cta",
-   "texto": "¿Cuántos años tiene la reunión de tu zona? Mándaselo a quien baja limpiando sin mirarla.",
-   "claves": [
-    "años",
-    "Mándaselo"
-   ]
+   "visual": "kFin",
+   "texto": "Mándaselo a quien vaya a Kalymnos."
   }
  ]
 }

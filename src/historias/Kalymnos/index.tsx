@@ -8,8 +8,10 @@ import type { P } from "./comun";
 import { KGancho } from "./Gancho";
 import { KRebobina, KAcero, KAcero2, KGrieta, KNormal } from "./Pasado";
 import { KLista1, KLista2, KLista3, KFinal } from "./Consejos";
+import { KCae, KKaly, KNada, KIsla, KFin } from "./Muro";
+import { KGrieta2, KEdad, KTitanio, KL1, KL2, KL3 } from "./Lecciones2";
 
-const ESCENAS: Record<string, React.FC<P>> = { kGancho: KGancho, kRebobina: KRebobina, kAcero: KAcero, kAcero2: KAcero2, kGrieta: KGrieta, kNormal: KNormal, kLista1: KLista1, kLista2: KLista2, kLista3: KLista3, kFinal: KFinal };
+const ESCENAS: Record<string, React.FC<P>> = { kGancho: KGancho, kRebobina: KRebobina, kAcero: KAcero, kAcero2: KAcero2, kGrieta: KGrieta, kNormal: KNormal, kLista1: KLista1, kLista2: KLista2, kLista3: KLista3, kFinal: KFinal, kCae: KCae, kKaly: KKaly, kNada: KNada, kIsla: KIsla, kFin: KFin, kGrieta2: KGrieta2, kEdad: KEdad, kTitanio: KTitanio, kL1: KL1, kL2: KL2, kL3: KL3 };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 
 export const Kalymnos: React.FC<{ datos: Datos }> = ({ datos }) => {
