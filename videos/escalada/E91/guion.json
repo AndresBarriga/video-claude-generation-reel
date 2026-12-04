@@ -26,7 +26,7 @@
   },
   {
    "tipo": "texto",
-   "visual": "kGrieta2",
+   "visual": "kPerno",
    "texto": "Aún se investiga. El informe preliminar de la UIAA apunta a corrosión bajo tensión."
   },
   {
@@ -41,7 +41,7 @@
   },
   {
    "tipo": "texto",
-   "visual": "kT2",
+   "visual": "kT2b",
    "texto": "Dos: no mires solo cuándo se equipó. Comprueba cuándo y con qué material se reequipó."
   },
   {
@@ -56,7 +56,7 @@
   },
   {
    "tipo": "texto",
-   "visual": "kTitanio",
+   "visual": "kRebolt",
    "texto": "Sus voluntarios ya han reequipado casi cuatrocientas, con donaciones."
   },
   {

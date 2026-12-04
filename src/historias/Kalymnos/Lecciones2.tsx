@@ -166,3 +166,74 @@ export const KT2: React.FC<P> = ({ pal, d }) => {
     </>
   );
 };
+
+/** El perno DENTRO DE LA PARED (corte): a la izquierda el aire con la chapa, la anilla y la cuerda; a la derecha la roca
+ *  cortada con el taladro, la varilla roscada y la cuña. La grieta nace en la rosca, dentro de la roca, y crece. */
+export const KPerno: React.FC<P> = ({ pal, d }) => {
+  const f = useCurrentFrame(), fU = pal("UIAA") ?? Math.round(d * 0.3), fC = pal("corrosión") ?? Math.round(d * 0.6);
+  const ent = interpolate(f, [0, 10], [1.25, 1], cl), g = interpolate(f, [fC - 6, fC + 26], [0, 1], cl), luz = 0.6 + 0.4 * Math.sin(f / 3);
+  const Y = 1000, CARA = 470;
+  return (
+    <AbsoluteFill style={{ background: "#CFE6F3" }}>
+      <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
+        <g transform={`translate(540 ${Y}) scale(${ent}) translate(-540 ${-Y})`}>
+          <defs><linearGradient id="e91-corte" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#E3A15A" /><stop offset="1" stopColor="#A9652E" /></linearGradient></defs>
+          {/* roca cortada */}
+          <path d={`M${CARA} 560 Q${CARA - 20} 760 ${CARA + 6} ${Y} Q${CARA + 24} 1240 ${CARA - 10} 1440 L1080 1440 L1080 560 Z`} fill="url(#e91-corte)" stroke={T} strokeWidth={10} />
+          {[[640, 700], [820, 1300], [960, 820], [700, 1220]].map(([x, y], i) => <ellipse key={i} cx={x} cy={y} rx={26} ry={16} fill="#7A4520" opacity={0.5} />)}
+          <text x={900} y={640} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={44} fill="#5A3010">ROCA</text>
+          {/* taladro y perno */}
+          <rect x={CARA} y={Y - 38} width={470} height={76} fill="#6E3E1C" opacity={0.55} />
+          <rect x={300} y={Y - 22} width={560} height={44} rx={8} fill="#C9D1D8" stroke={T} strokeWidth={8} />
+          {Array.from({ length: 12 }).map((_, i) => <path key={i} d={`M${310 + i * 18} ${Y - 22} l-10 44`} stroke="#8A96A3" strokeWidth={4} />)}
+          <path d={`M860 ${Y - 30} L930 ${Y - 14} L930 ${Y + 14} L860 ${Y + 30} Z`} fill="#8A96A3" stroke={T} strokeWidth={8} />
+          {/* chapa, tuerca, anilla y cuerda (fuera, en el aire) */}
+          <rect x={CARA - 34} y={Y - 140} width={30} height={250} rx={10} fill="#C9D1D8" stroke={T} strokeWidth={8} />
+          <rect x={CARA - 80} y={Y - 36} width={46} height={72} rx={8} fill="#8A96A3" stroke={T} strokeWidth={8} />
+          <ellipse cx={CARA - 60} cy={Y + 190} rx={48} ry={62} fill="none" stroke={T} strokeWidth={20} /><ellipse cx={CARA - 60} cy={Y + 190} rx={48} ry={62} fill="none" stroke="#C9D1D8" strokeWidth={10} />
+          <path d={`M${CARA - 60} ${Y + 252} Q${CARA - 90} 1500 ${CARA - 160} 1920`} stroke={T} strokeWidth={42} fill="none" /><path d={`M${CARA - 60} ${Y + 252} Q${CARA - 90} 1500 ${CARA - 160} 1920`} stroke="#E2561A" strokeWidth={30} fill="none" />
+          <text x={180} y={700} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={44} fill={T}>FUERA</text>
+          {/* la grieta: en la rosca, ya dentro de la roca */}
+          {g > 0 && <g><circle cx={CARA + 60} cy={Y} r={70 * luz} fill={ROJO} opacity={0.18} />
+            <path d={`M${CARA + 52} ${Y - 22} L${CARA + 40} ${Y - 8} L${CARA + 62} ${Y + 2} L${CARA + 44} ${Y + 12} L${CARA + 58} ${Y + 22}`} stroke={ROJO} strokeWidth={10} fill="none" strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={`${g} 1.01`} /></g>}
+          {g > 0.5 && <g><path d={`M${CARA + 60} ${Y + 40} L${CARA + 140} ${Y + 170}`} stroke={T} strokeWidth={6} /><text x={CARA + 150} y={Y + 210} fontFamily={F} fontWeight={900} fontSize={46} fill={ROJO}>GRIETA</text></g>}
+        </g>
+      </svg>
+      <Chip t={f >= fU - 2 ? "UIAA · INFORME PRELIMINAR" : "AÚN SE INVESTIGA"} k={f + 6} top={470} tam={52} />
+      {f >= fC - 4 && <Pill t="CORROSIÓN BAJO TENSIÓN" top={1560} k={f - fC + 4} tam={54} />}
+      <div style={{ position: "absolute", top: 1680, width: 1080, textAlign: "center", fontFamily: F, fontWeight: 800, fontSize: 36, color: T, opacity: 0.7 }}>ESQUEMA</div>
+    </AbsoluteFill>
+  );
+};
+
+/** 2 · equipada vs reequipada: en la roca, la reunión vieja (placas y cadena, 2002) frente a la nueva (químicos de titanio, 2024). */
+const Placa: React.FC<{ x: number; y: number }> = ({ x, y }) => <g transform={`translate(${x} ${y}) scale(1.6) translate(${-x} ${-y})`}><rect x={x - 26} y={y - 40} width={52} height={80} rx={14} fill="#B9C0C8" stroke={T} strokeWidth={7} /><circle cx={x} cy={y - 14} r={12} fill="#8A96A3" stroke={T} strokeWidth={5} /></g>;
+const Quimico: React.FC<{ x: number; y: number }> = ({ x, y }) => <g transform={`translate(${x} ${y}) scale(1.6) translate(${-x} ${-y})`}><path d={`M${x - 26} ${y - 30} L${x - 26} ${y + 10} Q${x} ${y + 50} ${x + 26} ${y + 10} L${x + 26} ${y - 30}`} stroke={T} strokeWidth={24} fill="none" strokeLinecap="round" /><path d={`M${x - 26} ${y - 30} L${x - 26} ${y + 10} Q${x} ${y + 50} ${x + 26} ${y + 10} L${x + 26} ${y - 30}`} stroke="#C7D3DD" strokeWidth={13} fill="none" strokeLinecap="round" /></g>;
+export const KT2b: React.FC<P> = ({ pal, d }) => {
+  const f = useCurrentFrame(), fE = pal("equipó.") ?? Math.round(d * 0.3), fMa = pal("material") ?? Math.round(d * 0.7);
+  return (
+    <AbsoluteFill style={{ background: "linear-gradient(90deg, #E3A15A, #C27A3C)" }}>
+      <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
+        <g transform="translate(540 1000) scale(1.0) translate(-540 -1000)">
+        {[[200, 760], [880, 1300], [520, 1500], [900, 640]].map(([x, y], i) => <ellipse key={i} cx={x} cy={y} rx={30} ry={18} fill="#7A4520" opacity={0.45} />)}
+        <g opacity={f >= fE - 8 ? 1 : 0.35}>
+          <Placa x={170} y={900} /><Placa x={370} y={900} />
+          <path d="M170 920 Q270 1040 370 920" stroke={T} strokeWidth={14} fill="none" /><path d="M170 920 Q270 1040 370 920" stroke="#8A96A3" strokeWidth={7} fill="none" strokeDasharray="14 8" />
+          <circle cx={270} cy={1010} r={30} fill="none" stroke={T} strokeWidth={14} /><circle cx={270} cy={1010} r={30} fill="none" stroke="#B9C0C8" strokeWidth={7} />
+          <g transform={`translate(270 1160) scale(${pop(f - fE + 8)})`}><rect x={-200} y={-50} width={400} height={100} rx={22} fill="#fff" stroke={T} strokeWidth={7} /><text y={16} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={44} fill={T}>EQUIPADA 2002</text></g>
+          {f >= fE && <g transform={`translate(270 1290) scale(${pop(f - fE)})`}><circle r={44} fill={ROJO} stroke={T} strokeWidth={6} /><path d="M-16 -16 L16 16 M16 -16 L-16 16" stroke="#fff" strokeWidth={10} strokeLinecap="round" /></g>}
+          {f >= fE && <text x={270} y={1380} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={40} fill="#fff" stroke={T} strokeWidth={6} paintOrder="stroke">NO BASTA</text>}
+        </g>
+        {f >= fMa - 8 && <g>
+          <Quimico x={710} y={900} /><Quimico x={910} y={900} />
+          <circle cx={810} cy={1000} r={34} fill="none" stroke={T} strokeWidth={14} /><circle cx={810} cy={1000} r={34} fill="none" stroke="#C7D3DD" strokeWidth={7} />
+          <path d="M710 930 L790 985 M910 930 L830 985" stroke={T} strokeWidth={10} />
+          <g transform={`translate(810 1160) scale(${pop(f - fMa + 8)})`}><rect x={-190} y={-58} width={380} height={116} rx={22} fill="#fff" stroke={T} strokeWidth={7} /><text y={-6} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={42} fill={T}>REEQUIPADA 2024</text><text y={40} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={40} fill={VERDE}>TITANIO</text></g>
+          <g transform={`translate(810 1300) scale(${pop(f - fMa + 2)})`}><circle r={44} fill={VERDE} stroke={T} strokeWidth={6} /><path d="M-18 2 L-4 16 L20 -14" stroke="#fff" strokeWidth={10} fill="none" strokeLinecap="round" strokeLinejoin="round" /></g>
+        </g>}
+        </g>
+      </svg>
+      <Pips n={2} t="CUÁNDO Y CON QUÉ" k={f + 6} />
+    </AbsoluteFill>
+  );
+};

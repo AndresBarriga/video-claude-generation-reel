@@ -11,6 +11,9 @@ export const XA = VIA.xF(VIA.pie) - 520;
 export const AP = aparato(VIA, XA);
 export const ANCLA = { x: VIA.xF(VIA.aM(14)) - 8, y: VIA.aM(14) };
 const P0 = { x: VIA.hipX(ANCLA.y + 190), y: ANCLA.y + 190 };
+/** El escalador del accidente: hombre de unos 60, piel clara, pelo y barba canosos, casco. */
+export const ESCALADOR = { ...REPARTO.el, piel: "#EBC6A4", pielSombra: "#C89D7A", pelo: "#B5B5B5", barba: "#B5B5B5", gorro: undefined, casco: "#E9E4D8", chaqueta: "#3E6FB0", chaquetaSombra: "#2C5288", pantalon: "#2F3540" } as typeof REPARTO.el;
+const ASEG = { ...REPARTO.tu, piel: "#E3B48E", pielSombra: "#C08F69", pelo: "#5A3A22" } as typeof REPARTO.tu;
 const FILTRO = "saturate(1.05) brightness(1.03)";
 
 /** Fondo de Kalymnos: cielo pálido, el Egeo azul intenso y Telendos (la isla-montaña en punta) al fondo. */
@@ -28,6 +31,7 @@ export const FondoMar: React.FC<{ cx: number; cy: number; z: number }> = ({ cx, 
         <path d="M300 720 Q350 690 400 740 Q460 840 520 900 Q420 860 360 800 Z" fill="#A8A39A" />
         <path d="M-700 1140 L1700 1140 L1700 2600 L-700 2600 Z" fill="url(#e91-mar)" />
         {Array.from({ length: 16 }).map((_, i) => <path key={i} d={`M${-600 + random(`ox${i}`) * 2200} ${1180 + random(`oy${i}`) * 420} q30 -8 60 0`} stroke="#A9D3EC" strokeWidth={5} fill="none" opacity={0.55} />)}
+        <g transform="translate(-60 1240)"><path d="M-70 0 L70 0 L50 26 L-52 26 Z" fill="#F4F1EA" stroke="#3A4150" strokeWidth={5} /><rect x={-28} y={-30} width={46} height={30} rx={4} fill="#F4F1EA" stroke="#3A4150" strokeWidth={5} /><rect x={-20} y={-24} width={30} height={12} fill="#7FB3D6" /><path d="M-90 34 q40 -10 90 0 t90 0" stroke="#D9EEF8" strokeWidth={5} fill="none" /></g>
         <path d="M-700 1600 Q-200 1560 200 1620 L200 2600 L-700 2600 Z" fill="#E9E4DA" opacity={0.6} />
       </g>
     </g>
@@ -59,7 +63,7 @@ export const Muro: React.FC<{ cx: number; cy: number; z: number; sh?: number; ch
   </AbsoluteFill>
 );
 const Seg: React.FC<{ i: number }> = ({ i }) => <g><circle cx={VIA.xF(VIA.chapas[i]) + 4} cy={VIA.chapas[i]} r={11} fill="#B8C0C8" stroke={T} strokeWidth={4} /></g>;
-const Ase: React.FC<{ alza?: number; cara?: any }> = ({ alza = 0.8, cara = "normal" }) => <Asegurador via={VIA} x={XA} aspecto={REPARTO.el} cuerda={false} cara={cara} alza={alza} comba={0.1} />;
+const Ase: React.FC<{ alza?: number; cara?: any }> = ({ alza = 0.8, cara = "normal" }) => <Asegurador via={VIA} x={XA} aspecto={ASEG} cuerda={false} cara={cara} alza={alza} comba={0.1} />;
 
 /** Contador de seguros rotos (1·2 = la reunión, 3 = el siguiente). */
 const Rotos: React.FC<{ n: number; k: number }> = ({ n, k }) => k <= 0 ? null : (
@@ -100,7 +104,7 @@ export const KCae: React.FC<P> = ({ pal, d }) => {
         <Destello x={m1.x} y={m1.y} k={f - fS} r={80} />
         <Ase alza={fase === 1 && c1.j >= 0 ? 1.4 : 0.8} cara={fase > 0 ? "miedo" : "normal"} />
         <Soga pts={cuerda} />
-        <g opacity={posado ? Math.max(0.25, 1 - c2.j / 10) : 1}><Persona p={p} ang={ang} rot={rot} aspecto={REPARTO.ase} cara={fase > 0 ? "miedo" : "normal"} /></g>
+        <g opacity={posado ? Math.max(0.25, 1 - c2.j / 10) : 1}><Persona p={p} ang={ang} rot={rot} aspecto={ESCALADOR} cara={fase > 0 ? "miedo" : "normal"} /></g>
         <Polvo x={p.x} k={posado ? c2.j : -1} suelo={VIA.suelo} />
       </Muro>
       <Rotos n={f < fR ? 0 : f < fS ? 2 : 3} k={f - fR + 4} />
@@ -122,7 +126,7 @@ export const KKaly: React.FC<P> = ({ pal, d }) => {
         <Reunion x={ANCLA.x} y={ANCLA.y} />
         <Ase />
         <Soga pts={[AP, VIA.mos(0), VIA.mos(1), VIA.mos(2), ANCLA, { ...nudo(p), sag: 8 }]} />
-        <Persona p={p} ang={mix(POSE.colgado, POSE.reposo, 0.3)} aspecto={REPARTO.ase} cara="normal" />
+        <Persona p={p} ang={mix(POSE.colgado, POSE.reposo, 0.3)} aspecto={ESCALADOR} cara="normal" />
       </Muro>
       {f < 8 && <AbsoluteFill style={{ background: "rgba(255,255,255,0.35)" }}><div style={{ position: "absolute", top: 900, width: 1080, textAlign: "center", fontFamily: F, fontWeight: 900, fontSize: 120, color: T }}>◀◀</div></AbsoluteFill>}
       <Chip t="KALYMNOS · MARZO 2026 · VÍA DE 2002" k={f - 4} top={470} tam={46} />
@@ -146,17 +150,53 @@ export const KNada: React.FC<P> = ({ pal, d }) => {
   );
 };
 
-/** «Casi una de cada cuatro»: cuatro vías en la pared; una (de antes de 2005, sin reequipar) en rojo. */
+/** «Casi una de cada cuatro»: cuatro vías dibujadas EN la roca (chapas unidas por la línea de la vía y reunión arriba);
+ *  una, de antes de 2005 sin reequipar, se vuelve roja con ✕. */
+const RUTAS = [140, 360, 580, 800];
+export const Ruta: React.FC<{ dx: number; color: string; linea?: string; r?: number }> = ({ dx, color, linea = "#F7E2BF", r = 16 }) => {
+  const ms = [2, 5, 8, 11, 14], pts = ms.map((m) => ({ x: VIA.xF(VIA.aM(m)) + dx, y: VIA.aM(m) }));
+  return (
+    <g>
+      <path d={pts.map((q, i) => `${i ? "L" : "M"}${q.x} ${q.y}`).join(" ")} stroke={linea} strokeWidth={10} strokeDasharray="22 16" fill="none" opacity={0.8} />
+      {pts.slice(0, -1).map((q, i) => <circle key={i} cx={q.x} cy={q.y} r={r} fill={color} stroke={T} strokeWidth={5} />)}
+      {[-26, 26].map((o) => <circle key={o} cx={pts[4].x + o} cy={pts[4].y} r={r + 2} fill={color} stroke={T} strokeWidth={5} />)}
+      <path d={`M${pts[4].x - 26} ${pts[4].y} Q${pts[4].x} ${pts[4].y + 40} ${pts[4].x + 26} ${pts[4].y}`} stroke={T} strokeWidth={6} fill="none" />
+    </g>
+  );
+};
 export const KIsla: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), fA = pal("antes") ?? Math.round(d * 0.3), fC = pal("cuatro.") ?? Math.round(d * 0.85);
-  const xs = [-520, -180, 160, 500];
+  const f = useCurrentFrame(), fA = pal("antes") ?? Math.round(d * 0.35), fC = pal("cuatro.") ?? Math.round(d * 0.85);
   return (
     <>
-      <Muro cx={XA + 330} cy={VIA.aM(8)} z={0.5}>
-        {xs.map((dx, i) => { const roja = i === 2 && f >= fA; return <g key={i}>{[2, 5, 8, 11, 14].map((m) => <circle key={m} cx={VIA.xF(VIA.aM(m)) + dx} cy={VIA.aM(m)} r={roja ? 22 : 16} fill={roja ? ROJO : "#B8C0C8"} stroke={T} strokeWidth={5} />)}{roja && <path d={`M${VIA.xF(VIA.aM(2)) + dx} ${VIA.aM(2)} L${VIA.xF(VIA.aM(14)) + dx} ${VIA.aM(14)}`} stroke={ROJO} strokeWidth={10} strokeDasharray="30 20" />}</g>; })}
+      <Muro cx={VIA.xF(VIA.aM(8)) + 300} cy={VIA.aM(8)} z={0.55}>
+        {RUTAS.map((dx, i) => { const roja = i === 2 && f >= fA; return <Ruta key={i} dx={dx} color={roja ? ROJO : "#C9D1D8"} linea={roja ? ROJO : "#F7E2BF"} r={roja ? 22 : 16} />; })}
+        <Persona p={{ x: VIA.xF(VIA.aM(6)) + RUTAS[0] - 70, y: VIA.aM(6) }} ang={POSE.agarre} aspecto={REPARTO.tu} cara="esfuerzo" />
       </Muro>
-      {f >= fA && <Chip t="ANTES DE 2005, SIN REEQUIPAR: NO" k={f - fA + 2} top={470} tam={48} />}
+      <Chip t="REBOLT KALYMNOS RECOMIENDA" k={f + 6} top={470} tam={48} />
+      {f >= fA && <Pill t="ANTES DE 2005 SIN REEQUIPAR: NO ✕" top={1260} k={f - fA + 2} tam={50} />}
       {f >= fC - 6 && <div style={{ position: "absolute", top: 1380, width: 1080, textAlign: "center", transform: `scale(${pop(f - fC + 6)})`, fontFamily: F, fontWeight: 900, fontSize: 130, color: "#fff", WebkitTextStroke: `11px ${T}`, paintOrder: "stroke" }}>1 DE CADA 4</div>}
+    </>
+  );
+};
+
+/** «Sus voluntarios ya han reequipado casi cuatrocientas, con donaciones»: en la misma pared, un voluntario con el taladro
+ *  y las vías pasando a verde (titanio) mientras sube el contador; corazón de donaciones. */
+export const KRebolt: React.FC<P> = ({ pal, d }) => {
+  const f = useCurrentFrame(), fC = pal("cuatrocientas,") ?? Math.round(d * 0.5), fD = pal("donaciones.") ?? Math.round(d * 0.8);
+  const n = Math.round(interpolate(f, [0, fC], [0, 383], cl)), verdes = Math.min(4, Math.floor(interpolate(f, [0, fC], [0, 4.99], cl)));
+  const vol = { x: VIA.xF(VIA.aM(9)) + RUTAS[2] - 70, y: VIA.aM(9) };
+  return (
+    <>
+      <Muro cx={VIA.xF(VIA.aM(8)) + 300} cy={VIA.aM(8)} z={0.55}>
+        {RUTAS.map((dx, i) => <Ruta key={i} dx={dx} color={i < verdes ? VERDE : "#C9D1D8"} linea={i < verdes ? "#B8F0CC" : "#F7E2BF"} />)}
+        <Soga pts={[{ x: VIA.xF(VIA.aM(14)) + RUTAS[2], y: VIA.aM(14) }, { x: vol.x + 18, y: vol.y - 6 }]} />
+        <Persona p={vol} ang={mix(POSE.colgado, POSE.agarre, 0.5)} aspecto={REPARTO.el} cara="esfuerzo" />
+        <g transform={`translate(${vol.x + 70} ${vol.y - 40}) rotate(${Math.sin(f) * 3})`}><rect x={0} y={-16} width={70} height={36} rx={8} fill="#E2A33A" stroke={T} strokeWidth={5} /><rect x={70} y={-4} width={44} height={10} fill="#9AA3AE" stroke={T} strokeWidth={3} /><rect x={10} y={18} width={20} height={36} rx={6} fill="#3A4150" stroke={T} strokeWidth={5} /></g>
+      </Muro>
+      <Chip t="REBOLT KALYMNOS · VOLUNTARIOS" k={f + 6} top={470} tam={46} />
+      <div style={{ position: "absolute", top: 1180, width: 1080, textAlign: "center", fontFamily: F, fontWeight: 900, fontSize: 170, color: "#fff", WebkitTextStroke: `12px ${T}`, paintOrder: "stroke" }}>{n}</div>
+      <div style={{ position: "absolute", top: 1380, width: 1080, textAlign: "center", fontFamily: F, fontWeight: 900, fontSize: 58, color: "#fff", WebkitTextStroke: `8px ${T}`, paintOrder: "stroke" }}>VÍAS CON TITANIO</div>
+      {f >= fD - 6 && <Pill t="❤ CON DONACIONES" top={1560} k={f - fD + 6} tam={56} />}
     </>
   );
 };
@@ -196,13 +236,13 @@ export const KT1: React.FC<P> = ({ pal, d }) => {
 /** 3 · si dudas, otra vía, y avisa: al pie, se va a la vía de al lado. */
 export const KT3: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), fD = pal("dudas,") ?? Math.round(d * 0.3), fA = pal("avisa") ?? Math.round(d * 0.65);
-  const x0 = VIA.xF(VIA.pie) - 170, mueve = interpolate(f, [fD, fD + 24], [0, 1], cl), hip = { x: x0 - 360 * mueve, y: VIA.pie };
+  const x0 = VIA.xF(VIA.pie) - 170, mueve = interpolate(f, [fD, fD + 24], [0, 1], cl), hip = { x: x0 + 300 * mueve, y: VIA.pie };
   return (
     <>
-      <Muro cx={x0 - 200} cy={VIA.pie - 500} z={1.0}>
-        {[0, 1, 2, 3].map((i) => <Seg key={i} i={i} />)}
-        {[3, 6, 9, 12].map((m) => <circle key={m} cx={VIA.xF(VIA.aM(m)) - 360} cy={VIA.aM(m)} r={14} fill="#9FE0B8" stroke={T} strokeWidth={4} />)}
-        <Persona p={hip} ang={POSE.pie} aspecto={REPARTO.ase} cara="normal" />
+      <Muro cx={x0 + 160} cy={VIA.pie - 560} z={0.9}>
+        <Ruta dx={20} color={f >= fD ? ROJO : "#C9D1D8"} linea={f >= fD ? ROJO : "#F7E2BF"} />
+        <Ruta dx={300} color={f >= fD ? VERDE : "#C9D1D8"} linea={f >= fD ? "#B8F0CC" : "#F7E2BF"} />
+        <Persona p={hip} ang={POSE.pie} aspecto={ESCALADOR} cara="normal" />
       </Muro>
       {f >= fD - 2 && <Pill t="¿DUDAS? OTRA VÍA" top={1420} k={f - fD + 2} ok tam={58} />}
       {f >= fA - 2 && <Pill t="Y AVISA AL EQUIPADOR" top={1560} k={f - fA + 2} neutro tam={54} />}
