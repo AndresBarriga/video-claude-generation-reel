@@ -17,93 +17,47 @@
   {
    "tipo": "gancho",
    "visual": "nCae",
-   "bloque": "gancho",
    "texto": "Una de las mejores escaladoras de la historia cayó más de veinte metros. Por un nudo a medias."
   },
   {
    "tipo": "texto",
-   "visual": "nGancho",
-   "bloque": "gancho",
-   "texto": "Estás atándote el ocho… y alguien te pregunta algo.",
-   "claves": [
-    "atándote",
-    "pregunta"
-   ]
-  },
-  {
-   "tipo": "texto",
-   "visual": "nSuelta",
-   "bloque": "reencuadre",
-   "texto": "Contestas, te pones los gatos… y el nudo se queda así.",
-   "claves": [
-    "así."
-   ]
-  },
-  {
-   "tipo": "texto",
-   "visual": "nSube",
-   "bloque": "porEso",
-   "texto": "Y parece hecho. Subiendo, aguanta.",
-   "claves": [
-    "hecho.",
-    "aguanta."
-   ]
+   "visual": "nCaso",
+   "texto": "Le pasó a Lynn Hill, en Francia. Se estaba atando, se distrajo… y no lo terminó."
   },
   {
    "tipo": "texto",
    "visual": "nHill",
-   "bloque": "giro",
-   "texto": "A Lynn Hill le pasó así. Se distrajo atándose, subió la vía, se sentó para que la bajaran… y la cuerda se salió del arnés. La frenó un árbol.",
-   "claves": [
-    "Lynn",
-    "arnés.",
-    "veinte"
-   ]
+   "texto": "Subió la vía entera. Arriba se echó atrás para que la bajaran… y la cuerda se salió del arnés. Un árbol frenó la caída y sobrevivió."
   },
   {
    "tipo": "texto",
-   "visual": "nVeterano",
-   "bloque": "dentro",
-   "texto": "El que empieza mira su nudo diez veces. El que se lo sabe de memoria se ata hablando.",
-   "claves": [
-    "diez",
-    "hablando."
-   ]
+   "visual": "nSube",
+   "texto": "Lo peor: un nudo a medias, a simple vista, puede parecer un nudo. Y subiendo no lo notas, porque nada tira de él hasta que te cuelgas."
   },
   {
    "tipo": "texto",
-   "visual": "nReglas",
-   "bloque": "pasos",
-   "texto": "Así que, uno: el nudo no se interrumpe. Si te hablan, contesta luego. Dos: si te han interrumpido, deshazlo y empieza de cero.",
-   "claves": [
-    "uno:",
-    "Dos:",
-    "cero."
-   ]
+   "visual": "nPuntos",
+   "texto": "Así que, cuatro cosas. Y la cuarta es la que le habría avisado a ella. Una: el nudo va siempre por los dos puntos del arnés, nunca por el anillo central."
   },
   {
    "tipo": "texto",
-   "visual": "nCheck",
-   "bloque": "pasos",
-   "texto": "Y tres: antes de despegar, check en cinco segundos, tocando. Tu nudo, terminado. Las hebillas del arnés. El aparato, con el mosquetón cerrado. Y nudo al final de la cuerda.",
-   "claves": [
-    "tres:",
-    "tocando.",
-    "nudo,",
-    "hebillas",
-    "aparato,",
-    "final"
-   ]
+   "visual": "nPares",
+   "texto": "Dos: cuenta los pares. Un ocho terminado tiene cinco, todos paralelos."
+  },
+  {
+   "tipo": "texto",
+   "visual": "nCola",
+   "texto": "Tres: deja un palmo de cola. Con cuatro centímetros se puede deshacer al caer. Ya ha pasado."
+  },
+  {
+   "tipo": "texto",
+   "visual": "nArriba",
+   "texto": "Y cuatro, la de Lynn Hill: arriba, antes de que te bajen, comprueba otra vez el nudo."
   },
   {
    "tipo": "cierre",
    "visual": "nCierre",
-   "bloque": "cta",
-   "texto": "Mándaselo a tu compañero de cordada… y hacedlo los dos.",
-   "claves": [
-    "Mándaselo",
-    "dos."
-   ]
+   "texto": "Mándaselo a tu compañero… y antes de empezar a escalar, mirad el nudo del escalador."
   }
  ]
 }
