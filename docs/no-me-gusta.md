@@ -108,3 +108,4 @@ Registro acumulativo. **Léelo antes de escribir un guion o enseñar un vídeo.*
 - 2026-11-30 (E85): la madeja de cuerda como aro no convence (parecía un donut); mejor cuerda plegada en mariposa. Nada de casos concretos en el comentario fijado (el de Colorado, fuera).
 - 2026-12-01: no proponer como vídeo del día un tema ya publicado (E87 = E49 rehecho) aunque esté en la lista de «rehacer»; si se rehace algo, que lo pida él.
 - 2026-12-01 (E89): «mismo escenario» con filtros de color no cuenta como sitio distinto, y planos de un escalador colgado varios segundos sin cambios aburren. Cada caso con fondo propio (día, atardecer, bosque de otoño) y un corte de plano cada ~1–2 s anclado a la palabra (general → manos → arnés → reacción), como piden las reglas de ritmo de guia-visual.
+- 4-dic (Andrés): los ochos dibujados como el número «8» no valen: la forma tiene que ser la real del nudo (calcar de referencia). También rechaza nudos irregulares/«churro».

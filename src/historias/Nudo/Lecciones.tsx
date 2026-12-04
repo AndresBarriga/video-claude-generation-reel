@@ -27,15 +27,22 @@ const Marca: React.FC<{ x: number; y: number; ok: boolean; k: number; s?: number
 
 /** Arnés de frente (como en la foto de referencia): cinturón, punto de arriba, punto de abajo (puente de las perneras),
  *  anillo central en rojo a un lado; el ocho terminado cuelga debajo con su lazo pasando por los dos puntos. */
-const PX = 533, PU = 840, PD = 990;
+const PX = 533, PU = 800, PD = 980;
 const Arnes: React.FC<{ g: number }> = ({ g }) => (
   <g>
-    <path d="M100 720 Q540 650 980 720 L980 800 Q540 730 100 800 Z" fill="#3A4150" stroke={T} strokeWidth={10} />
-    {[300, 780].map((x) => <path key={x} d={`M${PX} ${PD + 20} Q${x} ${PD + 60} ${x} 1300`} stroke="#3A4150" strokeWidth={46} fill="none" />)}
-    <ellipse cx={PX - 120} cy={(PU + PD) / 2} rx={50} ry={(PD - PU) / 2 + 20} fill="none" stroke="#C0392B" strokeWidth={26} />
-    <OchoReal x={PX + 22} y={PD + 360 - 160 * (1 - g)} s={0.85} rot={180} repaso={1} bucle banda={false} lazo={250} arriba={500} cola={150} />
-    <rect x={PX - 70} y={PU - 26} width={140} height={52} rx={22} fill="none" stroke="#7A8494" strokeWidth={22} />
-    <rect x={PX - 70} y={PD - 26} width={140} height={52} rx={22} fill="none" stroke="#E9ECEF" strokeWidth={22} />
+    {/* cinturón con hebilla, como en la foto: punto de arriba integrado en el cinturón */}
+    <path d="M60 700 Q540 640 1020 700 L1020 790 Q540 730 60 790 Z" fill="#2B3039" stroke={T} strokeWidth={10} />
+    <rect x={760} y={690} width={90} height={70} rx={10} fill="none" stroke="#9AA3AE" strokeWidth={12} />
+    <path d={`M${PX - 60} 760 Q${PX} ${PU + 40} ${PX + 60} 760`} fill="none" stroke="#2B3039" strokeWidth={40} />
+    {/* perneras saliendo del punto de abajo */}
+    {[220, 860].map((x) => <path key={x} d={`M${PX} ${PD + 30} Q${(x + PX) / 2} ${PD + 120} ${x} 1420`} stroke="#2B3039" strokeWidth={50} fill="none" strokeLinecap="round" />)}
+    {/* anillo central (rojo) a un lado */}
+    <ellipse cx={PX - 150} cy={(PU + PD) / 2 + 10} rx={48} ry={(PD - PU) / 2 + 30} fill="none" stroke="#C0392B" strokeWidth={24} />
+    <OchoReal x={PX + 22} y={PD + 330 - 160 * (1 - g)} s={0.78} rot={180} repaso={1} bucle banda={false} lazo={330} arriba={500} cola={150} />
+    {/* punto de abajo: lazo blanco acolchado por delante de la cuerda */}
+    <path d={`M${PX - 66} ${PD - 50} L${PX - 66} ${PD + 10} Q${PX} ${PD + 60} ${PX + 66} ${PD + 10} L${PX + 66} ${PD - 50}`} fill="none" stroke={T} strokeWidth={44} strokeLinecap="round" />
+    <path d={`M${PX - 66} ${PD - 50} L${PX - 66} ${PD + 10} Q${PX} ${PD + 60} ${PX + 66} ${PD + 10} L${PX + 66} ${PD - 50}`} fill="none" stroke="#EEF0F2" strokeWidth={30} strokeLinecap="round" />
+    <path d={`M${PX - 64} ${PU + 10} Q${PX} ${PU + 46} ${PX + 64} ${PU + 10}`} fill="none" stroke="#2B3039" strokeWidth={30} strokeLinecap="round" />
   </g>
 );
 

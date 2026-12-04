@@ -24,23 +24,23 @@ const catmull = (p: Pt[], n = 14): Pt[] => {
   o.push(p[p.length - 1]);
   return o;
 };
-const S1 = catmull(BASE);
+const S1 = catmull(BASE, 24);
 const W = 46; // separación entre las dos cuerdas del repaso
 const normal = (a: Pt[], i: number) => {
-  const p = a[Math.max(0, i - 1)], q = a[Math.min(a.length - 1, i + 1)], dx = q.x - p.x, dy = q.y - p.y, l = Math.hypot(dx, dy) || 1;
+  const p = a[Math.max(0, i - 8)], q = a[Math.min(a.length - 1, i + 8)], dx = q.x - p.x, dy = q.y - p.y, l = Math.hypot(dx, dy) || 1;
   return { x: -dy / l, y: dx / l };
 };
 const S2 = S1.map((p, i) => { const n = normal(S1, i); return { x: p.x + n.x * W, y: p.y + n.y * W }; });
 const near = (q: [number, number]) => { const t = { x: (q[0] - 370) * 0.55, y: (q[1] - 560) * 0.55 }; let b = 0, bd = 1e9; S1.forEach((p, i) => { const d = Math.hypot(p.x - t.x, p.y - t.y); if (d < bd) { bd = d; b = i; } }); return b; };
 const dOf = (a: Pt[], i0 = 0, i1 = a.length - 1) => a.slice(Math.max(0, i0), Math.min(a.length, i1 + 1)).map((p, i) => `${i ? "L" : "M"}${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join(" ");
 // Tramos que van POR ENCIMA en cada cruce (alternos, como en el nudo real).
-const ENCIMA: [number, number][] = [[near([333, 235]), near([335, 95])], [near([200, 450]), near([350, 498])], [near([470, 690]), near([525, 530])], [near([480, 888]), near([360, 880])]].map(([a, b]) => [Math.min(a, b), Math.max(a, b)] as [number, number]);
+const ENCIMA: [number, number][] = [[near([328, 300]), near([335, 60])], [near([170, 435]), near([380, 510])], [near([445, 740]), near([545, 470])], [near([530, 878]), near([320, 860])]].map(([a, b]) => [Math.min(a, b), Math.max(a, b)] as [number, number]);
 
-const Tramo: React.FC<{ d: string; claro?: boolean; w?: number }> = ({ d, claro, w = 34 }) => (
+const Tramo: React.FC<{ d: string; claro?: boolean; w?: number; cap?: "round" | "butt" }> = ({ d, claro, w = 34, cap = "round" }) => (
   <g>
-    <path d={d} stroke={C.cuerdaS} strokeWidth={w + 12} fill="none" strokeLinecap="round" strokeLinejoin="round" />
-    <path d={d} stroke={claro ? "#FF9A4A" : C.cuerda} strokeWidth={w} fill="none" strokeLinecap="round" strokeLinejoin="round" />
-    <path d={d} stroke="#FFC79A" strokeWidth={5} fill="none" strokeDasharray="18 22" opacity={0.6} />
+    <path d={d} stroke={C.cuerdaS} strokeWidth={w + 12} fill="none" strokeLinecap={cap} strokeLinejoin="round" />
+    <path d={d} stroke={claro ? "#FF9A4A" : C.cuerda} strokeWidth={w} fill="none" strokeLinecap={cap} strokeLinejoin="round" />
+    <path d={d} transform="translate(-5 -6)" stroke={claro ? "#FFD2AE" : "#FFB27F"} strokeWidth={w * 0.28} fill="none" strokeLinecap={cap} strokeLinejoin="round" opacity={0.85} />
   </g>
 );
 
@@ -67,7 +67,7 @@ export const OchoReal: React.FC<{ x: number; y: number; s?: number; repaso?: num
       <Tramo d={dOf(S1)} />
       {iR > 0 && <Tramo d={dOf(S2, 0, iR)} claro />}
       {repaso >= 1 && <Tramo d={tail} claro />}
-      {ENCIMA.map(([i0, i1], k) => <g key={k}><Tramo d={dOf(S1, i0, i1)} />{iR >= i1 && <Tramo d={dOf(S2, i0, i1)} claro />}</g>)}
+      {ENCIMA.map(([i0, i1], k) => <g key={k}><Tramo d={dOf(S1, i0, i1)} cap="butt" />{iR >= i1 && <Tramo d={dOf(S2, i0, i1)} claro cap="butt" />}</g>)}
       {falta && repaso < 1 && <path d={dOf(S2, iR, n)} stroke="#E5483B" strokeWidth={16} fill="none" strokeDasharray="16 14" strokeLinecap="round" opacity={0.9} />}
     </g>
   );
