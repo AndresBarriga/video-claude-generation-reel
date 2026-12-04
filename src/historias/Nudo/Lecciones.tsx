@@ -25,26 +25,44 @@ const Marca: React.FC<{ x: number; y: number; ok: boolean; k: number; s?: number
   </g>
 );
 
-/** Arnés de frente (como en la foto de referencia): cinturón, punto de arriba, punto de abajo (puente de las perneras),
- *  anillo central en rojo a un lado; el ocho terminado cuelga debajo con su lazo pasando por los dos puntos. */
-const PX = 533, PU = 800, PD = 980;
-const Arnes: React.FC<{ g: number }> = ({ g }) => (
-  <g>
-    {/* cinturón con hebilla, como en la foto: punto de arriba integrado en el cinturón */}
-    <path d="M60 700 Q540 640 1020 700 L1020 790 Q540 730 60 790 Z" fill="#2B3039" stroke={T} strokeWidth={10} />
-    <rect x={760} y={690} width={90} height={70} rx={10} fill="none" stroke="#9AA3AE" strokeWidth={12} />
-    <path d={`M${PX - 60} 760 Q${PX} ${PU + 40} ${PX + 60} 760`} fill="none" stroke="#2B3039" strokeWidth={40} />
-    {/* perneras saliendo del punto de abajo */}
-    {[220, 860].map((x) => <path key={x} d={`M${PX} ${PD + 30} Q${(x + PX) / 2} ${PD + 120} ${x} 1420`} stroke="#2B3039" strokeWidth={50} fill="none" strokeLinecap="round" />)}
-    {/* anillo central (rojo) a un lado */}
-    <ellipse cx={PX - 150} cy={(PU + PD) / 2 + 10} rx={48} ry={(PD - PU) / 2 + 30} fill="none" stroke="#C0392B" strokeWidth={24} />
-    <OchoReal x={PX + 22} y={PD + 330 - 160 * (1 - g)} s={0.78} rot={180} repaso={1} bucle banda={false} lazo={330} arriba={500} cola={150} />
-    {/* punto de abajo: lazo blanco acolchado por delante de la cuerda */}
-    <path d={`M${PX - 66} ${PD - 50} L${PX - 66} ${PD + 10} Q${PX} ${PD + 60} ${PX + 66} ${PD + 10} L${PX + 66} ${PD - 50}`} fill="none" stroke={T} strokeWidth={44} strokeLinecap="round" />
-    <path d={`M${PX - 66} ${PD - 50} L${PX - 66} ${PD + 10} Q${PX} ${PD + 60} ${PX + 66} ${PD + 10} L${PX + 66} ${PD - 50}`} fill="none" stroke="#EEF0F2" strokeWidth={30} strokeLinecap="round" />
-    <path d={`M${PX - 64} ${PU + 10} Q${PX} ${PU + 46} ${PX + 64} ${PU + 10}`} fill="none" stroke="#2B3039" strokeWidth={30} strokeLinecap="round" />
-  </g>
+/** Arnés de frente, en primer plano (como la foto de referencia): cintura con camiseta y vaqueros detrás, cinturón acolchado
+ *  con hebilla, punto de arriba (cinta reforzada), punto de abajo (lazo blanco del puente de las perneras), anillo central
+ *  en rojo, y la cuerda subiendo por los dos puntos con el ocho debajo. Las piezas que la cuerda atraviesa se dibujan en dos
+ *  mitades (detrás / delante) para que se vea enhebrada. */
+const PX = 540, PU = 860, PD = 1035;
+const Cinta: React.FC<{ d: string; w: number; color: string; borde?: string }> = ({ d, w, color, borde = T }) => (
+  <g><path d={d} fill="none" stroke={borde} strokeWidth={w + 12} strokeLinecap="round" strokeLinejoin="round" /><path d={d} fill="none" stroke={color} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" /></g>
 );
+const Arnes: React.FC<{ g: number }> = ({ g }) => {
+  const arriba = `M${PX - 62} ${PU - 50} L${PX - 62} ${PU + 18} Q${PX} ${PU + 58} ${PX + 62} ${PU + 18} L${PX + 62} ${PU - 50}`;
+  const abajo = `M${PX - 70} ${PD + 60} L${PX - 70} ${PD - 6} Q${PX} ${PD - 62} ${PX + 70} ${PD - 6} L${PX + 70} ${PD + 60}`;
+  return (
+    <g>
+      {/* cuerpo: camiseta y vaqueros, apagados para que mande el material */}
+      <rect x={0} y={0} width={1080} height={760} fill="#39404C" />
+      <path d="M0 760 Q540 720 1080 760 L1080 1920 L0 1920 Z" fill="#4F6A8C" />
+      <path d="M520 1100 L560 1920" stroke="#3F5878" strokeWidth={8} />
+      {/* perneras y puente (por debajo de todo) */}
+      {[[-1, 40], [1, 1040]].map(([sx, x]) => <Cinta key={sx} d={`M${PX + sx * 60} ${PD + 40} Q${PX + sx * 260} ${PD + 140} ${x} ${PD + 330}`} w={64} color="#2B3039" />)}
+      {/* cinturón acolchado con ribetes y hebilla */}
+      <path d="M-20 690 Q540 625 1100 690 L1100 830 Q540 765 -20 830 Z" fill="#2B3039" stroke={T} strokeWidth={10} />
+      <path d="M-20 705 Q540 640 1100 705" stroke="#4C566A" strokeWidth={8} fill="none" />
+      <path d="M-20 815 Q540 750 1100 815" stroke="#4C566A" strokeWidth={8} fill="none" />
+      <rect x={780} y={700} width={110} height={86} rx={14} fill="none" stroke={T} strokeWidth={22} /><rect x={780} y={700} width={110} height={86} rx={14} fill="none" stroke="#B8C0C8" strokeWidth={12} />
+      {/* anillo central (rojo), del punto de arriba al de abajo, a un lado */}
+      <Cinta d={`M${PX - 40} ${PU + 10} C${PX - 190} ${PU + 30} ${PX - 190} ${PD - 20} ${PX - 40} ${PD - 10}`} w={30} color="#C0392B" />
+      {/* mitades de detrás de los dos puntos */}
+      <path d={arriba} fill="none" stroke="#1A1F27" strokeWidth={44} strokeLinecap="round" />
+      <path d={abajo} fill="none" stroke="#B9C0C8" strokeWidth={46} strokeLinecap="round" />
+      {/* cuerda y ocho */}
+      <OchoReal x={PX + 4} y={PD + 400 - 160 * (1 - g)} s={0.85} rot={180} repaso={1} bucle banda={false} lazo={330} arriba={520} cola={170} />
+      {/* mitades de delante: la cuerda pasa por dentro */}
+      <Cinta d={`M${PX - 62} ${PU - 4} L${PX - 62} ${PU + 18} Q${PX} ${PU + 58} ${PX + 62} ${PU + 18} L${PX + 62} ${PU - 4}`} w={30} color="#2B3039" />
+      <path d={`M${PX - 40} ${PU + 30} L${PX + 40} ${PU + 30}`} stroke="#6B7686" strokeWidth={10} strokeLinecap="round" />
+      <Cinta d={`M${PX - 70} ${PD + 30} L${PX - 70} ${PD - 6} Q${PX} ${PD - 62} ${PX + 70} ${PD - 6} L${PX + 70} ${PD + 30}`} w={34} color="#EEF0F2" />
+    </g>
+  );
+};
 
 export const NPuntos: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), fU = pal("Una:") ?? Math.round(d * 0.45), fP = pal("puntos") ?? Math.round(d * 0.65), fC = pal("central.") ?? Math.round(d * 0.9);
@@ -63,8 +81,8 @@ export const NPuntos: React.FC<P> = ({ pal, d }) => {
     <AbsoluteFill style={{ background: "linear-gradient(#F3EFD9, #E3D7B6)" }}>
       <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
         <Arnes g={g} />
-        {f >= fP + 8 && <><Marca x={720} y={PU} ok k={f - fP - 8} s={0.8} /><Marca x={720} y={PD} ok k={f - fP - 12} s={0.8} /></>}
-        {f >= fC - 6 && <Marca x={PX - 250} y={(PU + PD) / 2} ok={false} k={f - fC + 6} s={0.9} />}
+        {f >= fP + 8 && <><Marca x={PX + 180} y={PU + 10} ok k={f - fP - 8} s={0.8} /><Marca x={PX + 190} y={PD} ok k={f - fP - 12} s={0.8} /></>}
+        {f >= fC - 6 && <Marca x={PX - 250} y={(PU + PD) / 2 + 10} ok={false} k={f - fC + 6} s={0.9} />}
       </svg>
       <Paso4 n={1} t="LOS DOS PUNTOS" k={f - fU + 8} />
       {f >= fC - 6 && <Pill t="NUNCA POR EL ANILLO CENTRAL" top={1620} k={f - fC + 6} tam={52} />}
@@ -98,7 +116,7 @@ export const NCola: React.FC<P> = ({ pal, d }) => {
       <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
         <g opacity={f >= fCo - 4 ? 1 : 0.3}>
           <OchoReal x={290} y={1100} s={0.8} repaso={1} cola={230} arriba={300} />
-          <text x={60} y={720} fontFamily={F} fontWeight={900} fontSize={46} fill={VERDE}>UN PALMO</text>
+          <text x={30} y={800} fontFamily={F} fontWeight={900} fontSize={46} fill={VERDE}>UN PALMO</text>
           <Marca x={290} y={1560} ok k={f - fCo + 2} s={0.9} />
         </g>
         {f >= fCu - 4 && <g>
