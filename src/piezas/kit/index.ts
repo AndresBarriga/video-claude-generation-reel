@@ -12,3 +12,4 @@ export * from "./acciones";
 export * from "./Montaje";
 export * from "./Info";
 export * from "./InfoCta";
+export * from "./OchoReal";

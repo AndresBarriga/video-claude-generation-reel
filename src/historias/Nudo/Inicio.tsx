@@ -1,10 +1,10 @@
 // E92 · gancho (te interrumpen atándote), el nudo se queda a medias, subes, y el caso de Lynn Hill (Buoux 1989).
 import React from "react";
-import { interpolate, useCurrentFrame } from "remotion";
-import { Persona, Asegurador, Soga, Reunion, Lupa, Bocadillo, OchoGrande, Expres, porChapas, accEscalar, nudo, caeSuelo, POSE, mix, REPARTO } from "../../piezas/kit";
+import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
+import { Persona, Asegurador, Soga, Reunion, Lupa, Bocadillo, OchoGrande, OchoReal, Expres, porChapas, accEscalar, nudo, caeSuelo, POSE, mix, REPARTO } from "../../piezas/kit";
 import { Pared, Arbol, NudoCerca, Chip, Pill, Grande, VIA, XA, AP, ANCLA, ARBOL, IRENE, DANI, ROJO, F, T, cl, pop, type P } from "./comun";
 
-export const NudoMini: React.FC<{ repaso: number; s?: number }> = ({ repaso, s = 0.42 }) => <g transform={`scale(${s}) translate(-20 -60)`}><OchoGrande x={0} y={0} repaso={repaso} /></g>;
+export const NudoMini: React.FC<{ repaso: number; s?: number }> = ({ repaso, s = 0.42 }) => <OchoReal x={0} y={20} s={s * 1.25} repaso={repaso} falta={repaso < 1} arriba={200} />;
 const Cintas: React.FC = () => <g>{[0, 1, 2, 3].map((i) => <Expres key={i} x={VIA.xF(VIA.chapas[i])} y={VIA.chapas[i]} />)}</g>;
 const Dani: React.FC<{ cara?: any; alza?: number }> = (o) => <Asegurador via={VIA} x={XA} aspecto={DANI} cuerda={false} cara={o.cara ?? "normal"} alza={o.alza ?? 0.5} comba={0.1} />;
 
@@ -13,13 +13,25 @@ const Dani: React.FC<{ cara?: any; alza?: number }> = (o) => <Asegurador via={VI
 /** Gancho 4-dic: primer plano del ocho a medias; «+20 M» y «por un nudo a medias». */
 export const NCae: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), fV = pal("veinte") ?? Math.round(d * 0.4), fM = pal("medias.") ?? Math.round(d * 0.85);
+  // 0–1,2 s: el nudo a medias se carga y se sale del arnés (sube y desaparece). Luego, de vuelta al nudo a medias, acercándose.
+  const kS = f - 4, sale = kS > 0 && f < 34, dy = sale ? -Math.min(2400, 3.2 * kS * kS) : 0, sh = sale && kS < 8 ? Math.sin(f * 2.6) * 10 : 0;
+  const z = f < 34 ? 1 : interpolate(f, [34, d], [1, 1.15], cl);
   return (
-    <>
-      <div style={{ position: "absolute", inset: 0, transform: "scale(1.35)", transformOrigin: "540px 1150px" }}><NudoCerca repaso={0.4} f={f} mal pulso /></div>
-      <div style={{ position: "absolute", top: 330, left: 0, width: 1080, textAlign: "center", transform: `scale(${pop(f + 6) * (1 + (f >= fV ? 0.12 * Math.max(0, 1 - (f - fV) / 8) : 0))})`, fontFamily: F, fontWeight: 900, fontSize: 210, color: "#fff", WebkitTextStroke: `13px ${T}`, paintOrder: "stroke" }}>+20 M</div>
-      <Pill t="POR UN NUDO A MEDIAS" top={1640} k={f + 2} tam={66} />
+    <AbsoluteFill style={{ background: "linear-gradient(#F3EFD9, #E3D7B6)" }}>
+      <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
+        <g transform={`translate(${540 + sh} 1100) scale(${z}) translate(-540 -1100)`}>
+          {f < 34 ? <>
+            {sale && <rect x={400} y={1430} width={300} height={56} rx={20} fill="#3A4150" stroke={T} strokeWidth={8} />}
+            <OchoReal x={540} y={1020} s={1.3} repaso={0.4} bucle={!sale} dy={dy} arriba={420} />
+          </> : <OchoReal x={540} y={1020} s={1.3} repaso={0.4} falta arriba={420} />}
+        </g>
+      </svg>
+      {sale && kS < 6 && <AbsoluteFill style={{ background: ROJO, opacity: 0.35 * (1 - kS / 6) }} />}
+      {f >= 10 && f < 34 && <Pill t="SE SALE DEL ARNÉS" top={1600} k={f - 10} tam={60} />}
+      <div style={{ position: "absolute", top: 440, left: 0, width: 1080, textAlign: "center", transform: `scale(${pop(f + 6) * (1 + (f >= fV ? 0.12 * Math.max(0, 1 - (f - fV) / 8) : 0))})`, fontFamily: F, fontWeight: 900, fontSize: 210, color: "#fff", WebkitTextStroke: `13px ${T}`, paintOrder: "stroke" }}>+20 M</div>
+      {f >= 34 && <Pill t="POR UN NUDO A MEDIAS" top={1640} k={f - 34} tam={66} />}
       {void fM}
-    </>
+    </AbsoluteFill>
   );
 };
 

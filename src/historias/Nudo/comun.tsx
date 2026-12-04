@@ -2,7 +2,7 @@
 // distinto de E86 (atardecer), E89 (cielo azul) y E90 (pinar). Hilo visual: el ocho en primer plano con `repaso` (0–1).
 import React from "react";
 import { AbsoluteFill, random } from "remotion";
-import { crearVia, PERFILES, Plano, aparato, OchoGrande, Agarre, type Via } from "../../piezas/kit";
+import { crearVia, PERFILES, Plano, aparato, OchoGrande, OchoReal, puntoReal, Agarre, type Via } from "../../piezas/kit";
 import { COL, F, pop, cl, c01, Grande, IRENE, DANI, type P } from "../Frenada/comun";
 import { Pill } from "../Maniobra/comun";
 export { COL, F, pop, cl, c01, Grande, IRENE, DANI, Pill, type P };
@@ -52,18 +52,13 @@ export const puntoOcho = (t: number) => {
 };
 const OCHO_D = "M0 -170 C84 -170 84 -62 0 -62 C-84 -62 -84 46 0 46 C84 46 84 -62 0 -62 C-84 -62 -84 -170 0 -170";
 export const NudoCerca: React.FC<{ repaso: number; mano?: number; f?: number; mal?: boolean; pulso?: boolean; fondo?: string }> = ({ repaso, mano = 1, f = 0, mal, pulso, fondo = "linear-gradient(#F3EFD9, #E3D7B6)" }) => {
-  const K = { x: 520, y: 1080, s: 1.35 }, q = puntoOcho(repaso), P = { x: K.x + K.s * (q.x + 13), y: K.y + K.s * (q.y + 9) };
-  const sw = Math.sin(f / 9) * 14, cola = `M${P.x} ${P.y} Q${P.x + 260} ${P.y + 40 + sw} ${P.x + 300} ${P.y + 420} T${P.x + 260} ${P.y + 900}`;
+  const K = { x: 540, y: 1020, s: 1.3 }, q = puntoReal(repaso), P = { x: K.x + K.s * q.x, y: K.y + K.s * q.y };
+  const sw = Math.sin(f / 9) * 14, cola = `M${P.x} ${P.y} Q${P.x + 240} ${P.y + 40 + sw} ${P.x + 280} ${P.y + 420} T${P.x + 240} ${P.y + 900}`;
   return (
   <AbsoluteFill style={{ background: fondo }}>
     <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
-      <OchoGrande x={K.x} y={K.y} s={K.s} repaso={repaso} />
-      {repaso < 0.97 && <g><path d={cola} stroke="#C2441A" strokeWidth={58} fill="none" strokeLinecap="round" /><path d={cola} stroke="#FF9A4A" strokeWidth={46} fill="none" strokeLinecap="round" /></g>}
-      {mal && repaso < 0.97 && <g transform={`translate(${K.x + 13 * K.s} ${K.y + 9 * K.s}) scale(${K.s})`} opacity={pulso ? 0.75 + 0.25 * Math.sin(f / 2.5) : 1}>
-        <mask id="e92-falta" maskUnits="userSpaceOnUse" x={-300} y={-400} width={600} height={700}><path d={OCHO_D} pathLength={1} strokeDasharray={`${1 - repaso} 1`} strokeDashoffset={-repaso} stroke="#fff" strokeWidth={34} fill="none" /></mask>
-        <path d={OCHO_D} pathLength={1} strokeDasharray={`${1 - repaso} 1`} strokeDashoffset={-repaso} stroke="#fff" strokeWidth={30} fill="none" opacity={0.85} />
-        <path d={OCHO_D} pathLength={100} strokeDasharray="5 4" stroke={ROJO} strokeWidth={22} fill="none" mask="url(#e92-falta)" />
-      </g>}
+      <g opacity={mal && pulso ? 1 : 1}><OchoReal x={K.x} y={K.y} s={K.s} repaso={repaso} falta={mal} arriba={420} /></g>
+      {repaso < 0.99 && <g><path d={cola} stroke="#C2441A" strokeWidth={58} fill="none" strokeLinecap="round" /><path d={cola} stroke="#FF9A4A" strokeWidth={46} fill="none" strokeLinecap="round" /></g>}
       {mano > 0 && <Agarre x={P.x + 250 + 420 * (1 - mano)} y={P.y + 330 + 20 * Math.sin(f / 5)} s={0.72} rot={-25} cierra={0.55} piel={IRENE.piel} pielS={IRENE.pielSombra} manga={IRENE.chaqueta} />}
     </svg>
   </AbsoluteFill>
@@ -87,4 +82,4 @@ export const Chip: React.FC<{ t: string; k: number; top?: number; tam?: number }
     <div style={{ fontFamily: F, fontWeight: 900, fontSize: tam, color: "#fff", background: "rgba(5,11,20,.86)", borderRadius: 34, padding: "10px 28px" }}>{t}</div>
   </div>
 );
-void cl; void c01; void Grande; void DANI;
+void cl; void c01; void OchoGrande; void ROJO; void Grande; void DANI;

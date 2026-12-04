@@ -1,7 +1,7 @@
 // E92 v2 · las cuatro comprobaciones: dos puntos del arnés, cinco pares, un palmo de cola y mirarse el nudo arriba; cierre.
 import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
-import { Persona, Asegurador, Soga, Reunion, Lupa, OchoGrande, CuerdaGrande, Expres, POSE, accEscalar, nudo, mix, REPARTO } from "../../piezas/kit";
+import { Persona, Asegurador, Soga, Reunion, Lupa, OchoGrande, OchoReal, paresReal, CuerdaGrande, Expres, POSE, accEscalar, nudo, mix, REPARTO } from "../../piezas/kit";
 import { Pared, Chip, Pill, COL, F, T, ROJO, VERDE, VIA, XA, AP, ANCLA, IRENE, DANI, cl, pop, puntoOcho, type P } from "./comun";
 import { NudoMini } from "./Inicio";
 
@@ -25,15 +25,17 @@ const Marca: React.FC<{ x: number; y: number; ok: boolean; k: number; s?: number
   </g>
 );
 
-/** Arnés de frente: cinturón, perneras, punto de arriba, punto de abajo y anillo central (rojo). */
-const Arnes: React.FC = () => (
+/** Arnés de frente (como en la foto de referencia): cinturón, punto de arriba, punto de abajo (puente de las perneras),
+ *  anillo central en rojo a un lado; el ocho terminado cuelga debajo con su lazo pasando por los dos puntos. */
+const PX = 533, PU = 840, PD = 990;
+const Arnes: React.FC<{ g: number }> = ({ g }) => (
   <g>
-    <path d="M140 760 Q540 690 940 760 L940 860 Q540 790 140 860 Z" fill="#3A4150" stroke={T} strokeWidth={10} />
-    {[360, 720].map((x) => <ellipse key={x} cx={x} cy={1330} rx={190} ry={100} fill="none" stroke="#3A4150" strokeWidth={62} />)}
-    {[360, 720].map((x) => <path key={x} d={`M540 1130 Q${x} 1170 ${x} 1235`} stroke="#3A4150" strokeWidth={40} fill="none" />)}
-    <rect x={480} y={800} width={120} height={70} rx={30} fill="none" stroke="#7A8494" strokeWidth={26} />
-    <rect x={480} y={1080} width={120} height={70} rx={30} fill="none" stroke="#7A8494" strokeWidth={26} />
-    <ellipse cx={505} cy={975} rx={55} ry={150} fill="none" stroke="#C0392B" strokeWidth={26} opacity={0.9} />
+    <path d="M100 720 Q540 650 980 720 L980 800 Q540 730 100 800 Z" fill="#3A4150" stroke={T} strokeWidth={10} />
+    {[300, 780].map((x) => <path key={x} d={`M${PX} ${PD + 20} Q${x} ${PD + 60} ${x} 1300`} stroke="#3A4150" strokeWidth={46} fill="none" />)}
+    <ellipse cx={PX - 120} cy={(PU + PD) / 2} rx={50} ry={(PD - PU) / 2 + 20} fill="none" stroke="#C0392B" strokeWidth={26} />
+    <OchoReal x={PX + 22} y={PD + 360 - 160 * (1 - g)} s={0.85} rot={180} repaso={1} bucle banda={false} lazo={250} arriba={500} cola={150} />
+    <rect x={PX - 70} y={PU - 26} width={140} height={52} rx={22} fill="none" stroke="#7A8494" strokeWidth={22} />
+    <rect x={PX - 70} y={PD - 26} width={140} height={52} rx={22} fill="none" stroke="#E9ECEF" strokeWidth={22} />
   </g>
 );
 
@@ -49,15 +51,13 @@ export const NPuntos: React.FC<P> = ({ pal, d }) => {
       </AbsoluteFill>
     );
   }
-  const g = interpolate(f, [fP - 6, fP + 14], [0, 1], cl);
-  const cuerda = `M800 1900 Q660 1500 580 ${1150} L580 ${1150 - 330 * g} Q585 700 660 620`;
+  const g = interpolate(f, [fU, fP + 10], [0, 1], cl);
   return (
     <AbsoluteFill style={{ background: "linear-gradient(#F3EFD9, #E3D7B6)" }}>
       <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
-        <Arnes />
-        <CuerdaGrande d={cuerda} w={34} />
-        {f >= fP + 8 && <><Marca x={760} y={835} ok k={f - fP - 8} s={0.8} /><Marca x={760} y={1115} ok k={f - fP - 12} s={0.8} /></>}
-        {f >= fC - 6 && <><path d="M540 975 m-90 0" /><Marca x={330} y={975} ok={false} k={f - fC + 6} s={0.9} /><path d="M410 975 L460 975" stroke={ROJO} strokeWidth={10} /></>}
+        <Arnes g={g} />
+        {f >= fP + 8 && <><Marca x={720} y={PU} ok k={f - fP - 8} s={0.8} /><Marca x={720} y={PD} ok k={f - fP - 12} s={0.8} /></>}
+        {f >= fC - 6 && <Marca x={PX - 250} y={(PU + PD) / 2} ok={false} k={f - fC + 6} s={0.9} />}
       </svg>
       <Paso4 n={1} t="LOS DOS PUNTOS" k={f - fU + 8} />
       {f >= fC - 6 && <Pill t="NUNCA POR EL ANILLO CENTRAL" top={1620} k={f - fC + 6} tam={52} />}
@@ -69,13 +69,13 @@ export const NPuntos: React.FC<P> = ({ pal, d }) => {
 const TS = [0.06, 0.22, 0.42, 0.6, 0.86];
 export const NPares: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), fP = pal("pares.") ?? Math.round(d * 0.25), fC = pal("cinco,") ?? Math.round(d * 0.75), fPa = pal("paralelos.") ?? Math.round(d * 0.9);
-  const K = { x: 540, y: 1180, s: 2.3 };
+  const K = { x: 540, y: 1080, s: 1.55 };
   const n = f < fP ? 0 : Math.min(5, 1 + Math.floor(((f - fP) / Math.max(1, fC - fP)) * 5));
   return (
     <AbsoluteFill style={{ background: "linear-gradient(#F3EFD9, #E3D7B6)" }}>
       <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
-        <OchoGrande x={K.x} y={K.y} s={K.s} repaso={1} />
-        {TS.slice(0, n).map((t, i) => { const q = puntoOcho(t), x = K.x + K.s * (q.x + 6), y = K.y + K.s * (q.y + 4); return (
+        <OchoReal x={K.x} y={K.y} s={K.s} repaso={1} arriba={300} />
+        {paresReal().slice(0, n).map((q, i) => { const x = K.x + K.s * q.x, y = K.y + K.s * q.y; return (
           <g key={i} transform={`translate(${x} ${y}) scale(${pop(f - fP - i * ((fC - fP) / 5) + 2)})`}><circle r={44} fill={COL.amarillo} stroke={T} strokeWidth={8} /><text y={18} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={52} fill={T}>{i + 1}</text></g>); })}
       </svg>
       <Paso4 n={2} t="CUENTA LOS PARES" k={f + 6} />
@@ -90,16 +90,13 @@ export const NCola: React.FC<P> = ({ pal, d }) => {
     <AbsoluteFill style={{ background: "linear-gradient(#F3EFD9, #E3D7B6)" }}>
       <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
         <g opacity={f >= fCo - 4 ? 1 : 0.3}>
-          <OchoGrande x={290} y={1120} s={1.05} repaso={1} />
-          <CuerdaGrande d="M174 805 Q120 700 150 590" w={36} />
-          <path d="M210 600 L210 800" stroke={VERDE} strokeWidth={8} strokeDasharray="14 10" />
-          <text x={250} y={560} fontFamily={F} fontWeight={900} fontSize={46} fill={VERDE}>UN PALMO</text>
+          <OchoReal x={290} y={1100} s={0.8} repaso={1} cola={230} arriba={300} />
+          <text x={60} y={720} fontFamily={F} fontWeight={900} fontSize={46} fill={VERDE}>UN PALMO</text>
           <Marca x={290} y={1560} ok k={f - fCo + 2} s={0.9} />
         </g>
         {f >= fCu - 4 && <g>
-          <OchoGrande x={790} y={1120} s={1.05} repaso={0.965} />
-          <CuerdaGrande d="M780 935 Q760 910 742 890" w={36} />
-          <text x={700} y={830} fontFamily={F} fontWeight={900} fontSize={46} fill={ROJO}>4 CM</text>
+          <OchoReal x={790} y={1100} s={0.8} repaso={1} cola={28} arriba={300} />
+          <text x={640} y={760} fontFamily={F} fontWeight={900} fontSize={46} fill={ROJO}>4 CM</text>
           <Marca x={790} y={1560} ok={false} k={f - fCu + 4} s={0.9} />
         </g>}
       </svg>
@@ -147,4 +144,4 @@ export const NCierre2: React.FC<P> = ({ pal, d }) => {
   );
 };
 const Marca2: React.FC<{ k: number }> = ({ k }) => <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}><Marca x={900} y={880} ok k={k} /></svg>;
-void accEscalar; void Chip;
+void accEscalar; void Chip; void OchoGrande; void CuerdaGrande; void puntoOcho; void TS;
