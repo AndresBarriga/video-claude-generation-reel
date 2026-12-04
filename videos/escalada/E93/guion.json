@@ -21,7 +21,7 @@
    "tipo": "gancho",
    "visual": "rGancho",
    "bloque": "gancho",
-   "texto": "Llegas a la reunión y sacas tus mosquetones. En unas sobran. En otras, la que paga es tu cuerda.",
+   "texto": "Hay reuniones que pueden cortarte la cuerda mientras te bajan. En unas, tus mosquetones sobran. En otras, la que paga es tu cuerda.",
    "claves": [
     "sobran.",
     "paga",

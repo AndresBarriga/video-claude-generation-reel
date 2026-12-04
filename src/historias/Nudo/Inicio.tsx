@@ -10,6 +10,19 @@ const Dani: React.FC<{ cara?: any; alza?: number }> = (o) => <Asegurador via={VI
 
 /** GANCHO en pantalla partida: arriba, tú a 20 m sentándote para que te bajen; abajo, TU nudo ahora mismo, a medias,
  *  con lo que falta parpadeando en rojo y la interrupción ya en marcha. Al cerrar la escena, el nudo ocupa todo. */
+/** Gancho 4-dic: primer plano del ocho a medias; «+20 M» y «por un nudo a medias». */
+export const NCae: React.FC<P> = ({ pal, d }) => {
+  const f = useCurrentFrame(), fV = pal("veinte") ?? Math.round(d * 0.4), fM = pal("medias.") ?? Math.round(d * 0.85);
+  return (
+    <>
+      <div style={{ position: "absolute", inset: 0, transform: "scale(1.35)", transformOrigin: "540px 1150px" }}><NudoCerca repaso={0.4} f={f} mal pulso /></div>
+      <div style={{ position: "absolute", top: 330, left: 0, width: 1080, textAlign: "center", transform: `scale(${pop(f + 6) * (1 + (f >= fV ? 0.12 * Math.max(0, 1 - (f - fV) / 8) : 0))})`, fontFamily: F, fontWeight: 900, fontSize: 210, color: "#fff", WebkitTextStroke: `13px ${T}`, paintOrder: "stroke" }}>+20 M</div>
+      <Pill t="POR UN NUDO A MEDIAS" top={1640} k={f + 2} tam={66} />
+      {void fM}
+    </>
+  );
+};
+
 export const NGancho: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), fP = pal("pregunta") ?? Math.round(d * 0.6);
   const rep = interpolate(f, [0, fP], [0.32, 0.42], cl);

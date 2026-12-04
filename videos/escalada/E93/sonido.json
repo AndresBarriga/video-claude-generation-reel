@@ -24,7 +24,7 @@
    },
    "fin": {
     "escena": "rGancho",
-    "palabra": "sacas"
+    "palabra": "tus"
    },
    "volumen": 0.5,
    "bucle": true,
@@ -37,7 +37,7 @@
    "nombre": "agarre",
    "inicio": {
     "escena": "rGancho",
-    "palabra": "sacas"
+    "palabra": "tus"
    },
    "duracion": 0.5,
    "volumen": 0.5

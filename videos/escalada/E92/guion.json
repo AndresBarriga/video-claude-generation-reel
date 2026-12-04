@@ -16,6 +16,12 @@
  "escenas": [
   {
    "tipo": "gancho",
+   "visual": "nCae",
+   "bloque": "gancho",
+   "texto": "Una de las mejores escaladoras de la historia cayó más de veinte metros. Por un nudo a medias."
+  },
+  {
+   "tipo": "texto",
    "visual": "nGancho",
    "bloque": "gancho",
    "texto": "Estás atándote el ocho… y alguien te pregunta algo.",
@@ -47,7 +53,7 @@
    "tipo": "texto",
    "visual": "nHill",
    "bloque": "giro",
-   "texto": "A Lynn Hill, una de las mejores escaladoras de la historia, le pasó. Se distrajo atándose, subió la vía, se sentó para que la bajaran… y la cuerda se salió del arnés. Más de veinte metros. La frenó un árbol.",
+   "texto": "A Lynn Hill le pasó así. Se distrajo atándose, subió la vía, se sentó para que la bajaran… y la cuerda se salió del arnés. La frenó un árbol.",
    "claves": [
     "Lynn",
     "arnés.",
@@ -93,7 +99,7 @@
    "tipo": "cierre",
    "visual": "nCierre",
    "bloque": "cta",
-   "texto": "Mándaselo a con quien escalas… y hacedlo los dos.",
+   "texto": "Mándaselo a tu compañero de cordada… y hacedlo los dos.",
    "claves": [
     "Mándaselo",
     "dos."

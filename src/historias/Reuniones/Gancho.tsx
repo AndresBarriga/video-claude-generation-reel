@@ -11,7 +11,7 @@ const Surco: React.FC<{ f: number; cut: boolean; fc: number }> = ({ f, cut, fc }
 );
 
 export const RGancho: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), fM = pal("sacas") ?? 40, fS = pal("sobran") ?? Math.round(d * 0.55), fO = pal("otras") ?? Math.round(d * 0.66), fP = pal("paga") ?? Math.round(d * 0.8);
+  const f = useCurrentFrame(), fM = pal("tus") ?? pal("sacas") ?? 40, fS = pal("sobran") ?? Math.round(d * 0.55), fO = pal("otras") ?? Math.round(d * 0.66), fP = pal("paga") ?? Math.round(d * 0.8);
   const a = f < fM, b = f >= fM && f < fS - 6, c = f >= fS - 6 && f < fO, e = f >= fO;
   const cut = f >= fP, sk = sacude(f, fP, 10, 18), caen = mezcla(f, fS, fS + 12);
   const ent = interpolate(f - fM, [0, 14], [0, 1], cl), hx = 150 + 260 * ent + Math.sin(f / 4) * 5, hy = 1560 - 260 * ent + Math.cos(f / 5) * 6;

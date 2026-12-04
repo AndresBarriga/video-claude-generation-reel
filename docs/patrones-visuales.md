@@ -35,3 +35,15 @@ Arranque con escena narrativa/oscura o personaje sin acción (E68: «falla el ar
 Skip <25 %: Cortas, Grossglockner, Nanga, Free BASE, Rapel (Balin), Pies de gato, Último pegue, Factor. Todos abren con **alguien en peligro de muerte o una situación que entiende cualquiera** (amigo colgando de tu cuerda, cuerda que no llega, «no veo nada» en la cumbre, 150 € en zapatos).
 Desde el 19-nov (formato de las referencias + estilo claro de rocódromo + 4 vídeos seguidos de reunión): 30–45 %. Ganchos técnicos que solo entiende quien escala (grigri, desplome, reunión, palo, frenada) y sin consecuencia grave en la 1.ª frase. Ese formato convierte más seguidores/1k (Grados, Miedo a caer, 3 errores) pero se ve menos.
 Hipótesis: el skip lo sube el gancho de nicho sin muerte/peligro claro, no el formato del cuerpo. No se puede separar del cambio de estilo visual (mismas fechas). Prueba: mismo cuerpo de información con gancho de peligro grave entendible por no escaladores.
+
+## Investigación a fondo (4-dic): qué cambió el 19-nov
+Skip mediano: **26 % antes del 19-nov (25 vídeos) → 34 % después (13)**. Hojas de los fotogramas 0,1 y 1,5 s de 28 vídeos ordenados por skip (regenerables con `npm run fotograma`).
+Lo que tienen los de skip <26 % y no los de >30 %:
+1. **Primer plano del objeto en peligro llenando la pantalla** (navaja sobre la cuerda, cabo de cuerda colgando, yemas rotas, cara con ojos ciegos, pie con 150 €). Los de >30 % abren en **plano general con figuras pequeñas** del kit de vías a escala (Frenada, Grados, Frenada blanda, Grigri, Miedo a caer, Palo).
+2. **Rótulo grande con lo que está en juego en el fotograma 0** («¿CORTAS?», «QUEDAN 12 m», «A 50 METROS», «SIN CUERDA», «150 €»). El 19-nov se decidió «sin rótulo aparte en el fotograma 0, el gancho es el subtítulo» y los subtítulos pasaron **arriba y pequeños**: en los de >30 % el gancho casi no se lee.
+3. **Paleta oscura y de cine** (noche, azul, nieve) en casi todos los de skip bajo. La regla del 23-nov «nunca fondo oscuro en el fotograma 0» salió de Poleas y Mano que se abre (rayos X abstracto), no de la oscuridad: la prueba con fondo claro de Mano que se abre dio el mismo skip (39,8 vs 40,7). Desde entonces, rocódromo claro con banderines y presas de colores: mucho ruido y ningún foco.
+4. **Idea:** peligro de muerte o situación universal en la 1.ª frase vs. pregunta técnica de nicho; y 4 vídeos seguidos del mismo tema (reunión).
+Sin diferencia: volumen del primer segundo (−15 a −18 dB en los dos grupos; Frenada blanda y Grigri −25/−27, más flojo), duración, «tú» en el gancho.
+Contraejemplo útil: Pies de gato (20-nov, después del cambio) = 16 %: primer plano + «150 €» enorme + fondo oscuro. Confirma que no es la fecha ni el algoritmo.
+
+**Propuesta de reglas (pendiente de OK de Andrés):** fotograma 0 = primer plano del objeto en peligro + rótulo grande con la cifra/consecuencia; se vuelve a permitir fondo oscuro (salvo rayos X abstracto); plano general solo a partir de ~2 s; subtítulos más grandes; no más de 2 vídeos seguidos del mismo tema. El cuerpo de información (lista 1-2-3, ✓/✗, contador) se mantiene: es lo que convierte.
