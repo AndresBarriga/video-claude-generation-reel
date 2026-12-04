@@ -47,3 +47,11 @@ Sin diferencia: volumen del primer segundo (−15 a −18 dB en los dos grupos; 
 Contraejemplo útil: Pies de gato (20-nov, después del cambio) = 16 %: primer plano + «150 €» enorme + fondo oscuro. Confirma que no es la fecha ni el algoritmo.
 
 **Propuesta de reglas (pendiente de OK de Andrés):** fotograma 0 = primer plano del objeto en peligro + rótulo grande con la cifra/consecuencia; se vuelve a permitir fondo oscuro (salvo rayos X abstracto); plano general solo a partir de ~2 s; subtítulos más grandes; no más de 2 vídeos seguidos del mismo tema. El cuerpo de información (lista 1-2-3, ✓/✗, contador) se mantiene: es lo que convierte.
+
+## Revisión con niveles de confianza (4-dic, 2.ª pasada) — sustituye a lo anterior donde choque
+- **Comprobado (dato, n completo):** historias/casos reales con muerte o peligro extremo = skip 17–24 % (¿Cortas?, Grossglockner, Nanga, Free BASE, Balin: 5 de 5). Historias sin peligro (Honnold, Hippies) 28–37 %. **Desde el 19-nov no hemos publicado ninguna historia**: solo información. Parte de la subida del skip es el cambio de mezcla.
+- **Comprobado:** información antes del 19-nov skip 28 % (12 vídeos) → después 34 % (13). Pero **después tiene más vistas (mediana 22,5K vs 5,6K), más envíos (11,6 vs 7,4/1k) y más seguidores (4,5 vs 2,7/1k)**. No hemos perdido la viralidad en conjunto; el skip sí empeora.
+- **Dato reciente (n=1 serie):** Frenada 1/3 80K → 2/3 22K → 3/3 15K. Las segundas partes de serie rinden mucho menos; ahora llevamos 4 de reuniones (sin datos aún: no estaban asociadas).
+- **Indicio (confianza media-baja):** primer plano del objeto en el fotograma 0: 6 de 10 con skip bajo vs 2 de 11 con skip alto. Confundido con la fecha (kit desde el 16-nov).
+- **Descartado:** «rótulo grande en el fotograma 0» — 6 de los 11 de skip alto lo tienen. «Fondo oscuro»: 7/10 vs 4/11, débil. Volumen del primer segundo, duración, hora: sin diferencia.
+- Seguidores de la cuenta: siguen subiendo (5.674 → 6.173 del 30-nov al 3-dic), más despacio que la semana anterior.
