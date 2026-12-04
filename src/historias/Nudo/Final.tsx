@@ -89,7 +89,7 @@ export const NCierre: React.FC<P> = ({ pal, d }) => {
         ))}
         <div style={{ fontFamily: F, fontWeight: 900, fontSize: 38, color: "#C0392B", marginTop: 6 }}>Si te interrumpen: deshazlo y de cero</div>
       </div>
-      {f >= fM - 2 && <div style={{ position: "absolute", top: 1330, left: 0, right: 0, display: "flex", justifyContent: "center", opacity: Math.min(1, (f - fM + 2) / 6) }}><div style={{ fontFamily: "Figtree", fontWeight: 700, fontSize: 46, color: "#fff", background: "rgba(5,11,20,.86)", borderRadius: 40, padding: "14px 36px", textAlign: "center" }}>Mándaselo a con quien escalas</div></div>}
+      {f >= fM - 2 && <div style={{ position: "absolute", top: 1330, left: 0, right: 0, display: "flex", justifyContent: "center", opacity: Math.min(1, (f - fM + 2) / 6) }}><div style={{ fontFamily: "Figtree", fontWeight: 700, fontSize: 46, color: "#fff", background: "rgba(5,11,20,.86)", borderRadius: 40, padding: "14px 36px", textAlign: "center" }}>Mándaselo a tu compañero de cordada</div></div>}
     </AbsoluteFill>
   );
 };
