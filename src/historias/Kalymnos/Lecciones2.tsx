@@ -22,7 +22,7 @@ export const KGrieta2: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), fU = pal("UIAA") ?? Math.round(d * 0.25), fG = pal("grieta") ?? Math.round(d * 0.55), fV = pal("ver.") ?? Math.round(d * 0.9);
   return (
     <>
-      <Roca tono="#EADFC8"><PernoCorte x={380} y={960} s={2.2} g={(f - fG + 6) / 40} /></Roca>
+      <Roca tono="#EADFC8"><PernoCorte x={150} y={960} s={1.75} g={(f - fG + 6) / 40} /></Roca>
       <Chip t={f >= fU - 2 ? "UIAA · INFORME PRELIMINAR" : "AÚN SE INVESTIGA"} k={f + 6} top={470} tam={52} />
       {f >= fG - 4 && <Pill t="CORROSIÓN BAJO TENSIÓN" top={1380} k={f - fG + 4} tam={54} />}
       {f >= fV - 4 && <Pill t="ESQUEMA: CASI NO SE VE" top={1520} k={f - fV + 4} neutro tam={50} />}
@@ -94,7 +94,7 @@ export const KL1: React.FC<P> = ({ pal, d }) => {
       <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
         <text x={280} y={1040} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={46} fill={OXIDO}>CON ÓXIDO</text>
         <text x={800} y={1040} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={46} fill={T}>SIN ÓXIDO</text>
-        {f >= fO && <><Tick x={280} y={1150} ok={false} k={f - fO + 2} s={0.9} /><text x={280} y={1250} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={70} fill={T}>?</text></>}
+        {f >= fO && <><text x={280} y={1250} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={70} fill={T}>?</text></>}
         {f >= fO + 6 && <g transform={`translate(800 1260) scale(${Math.min(1, (f - fO - 6) / 6)})`}><circle r={150} fill="#EADFC8" stroke={T} strokeWidth={12} /><g transform="scale(0.42) translate(-220 0)"><PernoCorte x={0} y={0} g={1} /></g></g>}
       </svg>
       <Pips n={1} t="EL ÓXIDO" k={f + 6} />
