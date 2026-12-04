@@ -5,6 +5,17 @@
 - **Fuentes:** `guion.json`.
 - **Resultado:** —
 
+- **4-dic v2:** reescrito tras la investigación del skip y la revisión de hechos. Gancho Lynn Hill (+20 m), caída corregida (un árbol frena, llega al suelo, sobrevive), «nada tira de él hasta que te cuelgas», 4 comprobaciones (dos puntos del arnés, cinco pares, un palmo de cola, mirarse el nudo antes de que te bajen), cierre «mirad el nudo del escalador». Crítico 7/10. Voz Danny v4, 55,9 s, qa-final OK.
+- **Fuentes v2:** Outside (Hill), 8a.nu (22 m), AAC «Fall on Rock – Incomplete Tie-In Knot» (Québec, 1,5–2 in de cola), REI/GearJunkie/99Boulders (cinco pares, ≥15 cm), Petzl (puntos de encordamiento). No decimos qué nudo usaba Hill.
+- **Pie v2:** Lynn Hill cayó más de 20 metros por un nudo a medias 🪢 Un nudo a medias parece un nudo, y subiendo no lo notas. 4 comprobaciones:
+1️⃣ Por los dos puntos del arnés, nunca por el anillo central
+2️⃣ Cinco pares, paralelos
+3️⃣ Un palmo de cola
+4️⃣ Arriba, antes de que te bajen, mírate el nudo otra vez
+Mándaselo a tu compañero.
+#escalada #escaladadeportiva #ultimopegue
+- **Comentario fijado v2:** ¿Quién te mira el nudo a ti antes de empezar a escalar?
+
 ## Publicación
 **Pie:**
 Estás atándote el ocho y alguien te pregunta algo… 🪢 A Lynn Hill le pasó: se distrajo, no terminó el nudo y cayó más de veinte metros.

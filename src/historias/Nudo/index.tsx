@@ -5,10 +5,11 @@ import type { Datos } from "../../tipos";
 import { Subtitulos } from "../../Subtitulos";
 import { Sonidos } from "../../Sonidos";
 import type { P } from "./comun";
-import { NCae, NGancho, NSuelta, NSube, NHill } from "./Inicio";
+import { NCae, NCaso, NGancho, NSuelta, NSube, NHill } from "./Inicio";
+import { NPuntos, NPares, NCola, NArriba, NCierre2 } from "./Lecciones";
 import { NVeterano, NReglas, NCheck, NCierre } from "./Final";
 
-const ESCENAS: Record<string, React.FC<P>> = { nCae: NCae, nGancho: NGancho, nSuelta: NSuelta, nSube: NSube, nHill: NHill, nVeterano: NVeterano, nReglas: NReglas, nCheck: NCheck, nCierre: NCierre };
+const ESCENAS: Record<string, React.FC<P>> = { nCae: NCae, nCaso: NCaso, nPuntos: NPuntos, nPares: NPares, nCola: NCola, nArriba: NArriba, nGancho: NGancho, nSuelta: NSuelta, nSube: NSube, nHill: NHill, nVeterano: NVeterano, nReglas: NReglas, nCheck: NCheck, nCierre: NCierre, nCierre2: NCierre2 };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 
 export const Nudo: React.FC<{ datos: Datos }> = ({ datos }) => {

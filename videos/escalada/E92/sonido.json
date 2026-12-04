@@ -7,7 +7,7 @@
     "escena": 0
    },
    "fin": {
-    "escena": "nCierre",
+    "escena": "nCierre2",
     "final": true
    },
    "volumen": 0.11,
@@ -23,7 +23,7 @@
     "escena": "nSube"
    },
    "fin": {
-    "escena": "nVeterano"
+    "escena": "nPuntos"
    },
    "volumen": 0.1,
    "bucle": true,
@@ -55,7 +55,7 @@
    "nombre": "golpe",
    "inicio": {
     "escena": "nHill",
-    "palabra": "árbol."
+    "palabra": "árbol"
    },
    "duracion": 1.0,
    "volumen": 0.55
@@ -63,8 +63,8 @@
   {
    "nombre": "clic",
    "inicio": {
-    "escena": "nCheck",
-    "palabra": "nudo,"
+    "escena": "nPuntos",
+    "palabra": "puntos"
    },
    "duracion": 0.3,
    "volumen": 0.5
@@ -72,8 +72,8 @@
   {
    "nombre": "clic",
    "inicio": {
-    "escena": "nCheck",
-    "palabra": "hebillas"
+    "escena": "nPares",
+    "palabra": "cinco,"
    },
    "duracion": 0.3,
    "volumen": 0.5
@@ -81,8 +81,8 @@
   {
    "nombre": "clic",
    "inicio": {
-    "escena": "nCheck",
-    "palabra": "aparato,"
+    "escena": "nCola",
+    "palabra": "cola."
    },
    "duracion": 0.3,
    "volumen": 0.5
@@ -90,8 +90,8 @@
   {
    "nombre": "clic",
    "inicio": {
-    "escena": "nCheck",
-    "palabra": "final"
+    "escena": "nArriba",
+    "palabra": "nudo."
    },
    "duracion": 0.3,
    "volumen": 0.5
