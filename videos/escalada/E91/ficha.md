@@ -18,3 +18,15 @@ Comentario fijado: ¿Cuántos años tiene la reunión de tu zona?
 ¿Vas a Kalymnos? Rebolt Kalymnos recomienda evitar las vías de antes de 2005 sin reequipar.
 #escalada #kalymnos #escaladadeportiva #ultimopegue
 - **Comentario fijado v4:** Rebolt Kalymnos reequipa la isla con voluntarios y donaciones. Si vas a escalar allí, échales una mano: reboltkalymnos.org (comprobar enlace). ¿Cuántos años tiene la reunión de tu zona?
+
+## Publicación definitiva (4-dic)
+**Pie:**
+Se rompieron los dos seguros de la reunión. Y el siguiente. Kalymnos, marzo de 2026.
+El informe preliminar de la UIAA apunta a corrosión bajo tensión: una grieta por dentro que casi no se ve 👀
+1️⃣ No te fíes del aspecto
+2️⃣ Comprueba cuándo y con qué material se reequipó
+3️⃣ Si dudas, otra vía, y avisa al equipador
+¿Vas a Kalymnos? 📲 Mira en Bolt Beta qué vías ha reequipado Rebolt Kalymnos y avisa ahí si ves algo raro. Y si puedes, dona: lo hacen voluntarios y se paga con donaciones 👉 reboltkalymnos.org
+#escalada #kalymnos #escaladadeportiva #seguridadescalada #ultimopegue
+
+**Comentario fijado:** ¿Cuántos años tiene la reunión de tu zona? 👇 (Y si vas a Kalymnos: Rebolt Kalymnos vive de donaciones, échales una mano.)
