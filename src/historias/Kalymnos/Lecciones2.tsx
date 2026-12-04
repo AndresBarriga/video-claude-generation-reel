@@ -53,31 +53,22 @@ export const KEdad: React.FC<P> = ({ pal, d }) => {
   );
 };
 
-/** Casi 400 vías con titanio (contador) y Bolt Beta: si cada vía está reequipada y de cuándo son sus seguros. */
+/** Casi 400 vías con titanio (contador) · lo pagan con donaciones · «si vas, échales una mano». */
 export const KTitanio: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), fT = pal("titanio,") ?? Math.round(d * 0.35), fB = pal("Bolt") ?? Math.round(d * 0.5);
+  const f = useCurrentFrame(), fT = pal("titanio,") ?? Math.round(d * 0.3), fD = pal("donaciones.") ?? Math.round(d * 0.55), fM = pal("mano.") ?? Math.round(d * 0.92);
   const n = Math.round(interpolate(f, [0, fT], [0, 383], cl));
-  if (f < fB - 2) return (
-    <AbsoluteFill style={{ background: "#E6EEF3" }}>
-      <Num y={640} t={`${n}`} s={230} color="#fff" k={f + 6} />
-      <Num y={930} t="VÍAS REEQUIPADAS" s={62} color={T} k={f + 2} />
-      {f >= fT - 4 && <Pill t="CON TITANIO" top={1180} k={f - fT + 4} ok tam={64} />}
-    </AbsoluteFill>
-  );
-  const filas: [string, string, boolean][] = [["Vía A", "Reequipada 2025 · titanio", true], ["Vía B", "2002 · sin reequipar", false], ["Vía C", "Reequipada 2026 · titanio", true]];
   return (
     <AbsoluteFill style={{ background: "#E6EEF3" }}>
-      <div style={{ position: "absolute", left: 230, top: 520, width: 620, height: 1080, background: T, borderRadius: 70, padding: 26, transform: `scale(${pop(f - fB + 6)})` }}>
-        <div style={{ background: "#F7F9FB", borderRadius: 50, height: "100%", padding: "40px 30px" }}>
-          <div style={{ fontFamily: F, fontWeight: 900, fontSize: 46, color: T, marginBottom: 30 }}>BOLT BETA</div>
-          {filas.map(([v, t, ok], i) => (
-            <div key={v} style={{ display: "flex", alignItems: "center", gap: 18, padding: "22px 10px", borderTop: "4px solid #DDE3E8", opacity: f >= fB + 6 + i * 8 ? 1 : 0 }}>
-              <div style={{ width: 54, height: 54, borderRadius: 27, background: ok ? VERDE : ROJO, color: "#fff", fontFamily: F, fontWeight: 900, fontSize: 34, display: "flex", alignItems: "center", justifyContent: "center" }}>{ok ? "✓" : "✕"}</div>
-              <div><div style={{ fontFamily: F, fontWeight: 900, fontSize: 40, color: T }}>{v}</div><div style={{ fontFamily: "Figtree", fontWeight: 700, fontSize: 32, color: "#4C566A" }}>{t}</div></div>
-            </div>
-          ))}
-        </div>
-      </div>
+      <Chip t="REBOLT KALYMNOS · VOLUNTARIOS" k={f + 6} top={470} tam={46} />
+      <Num y={620} t={`${n}`} s={230} color="#fff" k={f + 6} />
+      <Num y={910} t="VÍAS CON TITANIO" s={64} color={T} k={f + 2} />
+      <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+        {f >= fD - 6 && <g transform={`translate(540 1290) scale(${pop(f - fD + 6)})`}>
+          <path d="M0 60 C-140 -40 -110 -150 -40 -150 C-10 -150 0 -120 0 -110 C0 -120 10 -150 40 -150 C110 -150 140 -40 0 60 Z" fill={ROJO} stroke={T} strokeWidth={9} />
+          <text y={150} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={60} fill={T}>CON DONACIONES</text>
+        </g>}
+      </svg>
+      {f >= fM - 6 && <Pill t="SI VAS, ÉCHALES UNA MANO" top={1560} k={f - fM + 6} ok tam={54} />}
     </AbsoluteFill>
   );
 };

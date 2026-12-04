@@ -6,31 +6,56 @@ import { crearVia, PERFILES, Plano, aparato, Reunion, Persona, Asegurador, Soga,
 import { Chip, Pill, T, ROJO, VERDE, F, pop, type P } from "./comun";
 
 const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
-export const VIA: Via = crearVia({ perfil: PERFILES.vertical, metros: [3, 6, 9, 12] });
+export const VIA: Via = crearVia({ perfil: PERFILES.desplome, metros: [3, 6, 9, 12] });
 export const XA = VIA.xF(VIA.pie) - 520;
 export const AP = aparato(VIA, XA);
 export const ANCLA = { x: VIA.xF(VIA.aM(14)) - 8, y: VIA.aM(14) };
 const P0 = { x: VIA.hipX(ANCLA.y + 190), y: ANCLA.y + 190 };
-const FILTRO = "saturate(0.95) brightness(1.04) sepia(0.12) hue-rotate(-4deg)";
+const FILTRO = "saturate(1.05) brightness(1.03)";
 
-/** Fondo de Kalymnos: cielo claro, el Egeo y la isla de Telendos al fondo. */
+/** Fondo de Kalymnos: cielo pálido, el Egeo azul intenso y Telendos (la isla-montaña en punta) al fondo. */
 export const FondoMar: React.FC<{ cx: number; cy: number; z: number }> = ({ cx, cy, z }) => {
   const px = (cx - 600) * 0.2, py = (cy - 2000) * 0.1, s = 1 + (z - 1) * 0.2;
   return (
     <g>
-      <defs><linearGradient id="e91-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#7FC4EC" /><stop offset="1" stopColor="#E4F3F8" /></linearGradient></defs>
+      <defs>
+        <linearGradient id="e91-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#9CC9E6" /><stop offset="1" stopColor="#EEF3F2" /></linearGradient>
+        <linearGradient id="e91-mar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#5E9CC4" /><stop offset="1" stopColor="#1F5F8E" /></linearGradient>
+      </defs>
       <rect x={-800} y={-600} width={2800} height={3400} fill="url(#e91-cielo)" />
       <g transform={`translate(540 960) scale(${s}) translate(${-540 - px} ${-960 - py})`}>
-        <path d="M-200 1130 Q100 900 380 960 Q620 1010 780 1130 Z" fill="#B9A992" />
-        <path d="M-700 1130 L1700 1130 L1700 2600 L-700 2600 Z" fill="#3E8FC2" />
-        {Array.from({ length: 14 }).map((_, i) => <path key={i} d={`M${-600 + random(`ox${i}`) * 2200} ${1170 + random(`oy${i}`) * 300} q30 -10 60 0`} stroke="#9CCFEA" strokeWidth={6} fill="none" opacity={0.7} />)}
+        <path d="M-300 1140 Q-120 1100 40 1020 Q170 900 300 720 Q350 690 400 740 Q520 900 700 1040 Q820 1110 1000 1140 Z" fill="#8E8A82" />
+        <path d="M300 720 Q350 690 400 740 Q460 840 520 900 Q420 860 360 800 Z" fill="#A8A39A" />
+        <path d="M-700 1140 L1700 1140 L1700 2600 L-700 2600 Z" fill="url(#e91-mar)" />
+        {Array.from({ length: 16 }).map((_, i) => <path key={i} d={`M${-600 + random(`ox${i}`) * 2200} ${1180 + random(`oy${i}`) * 420} q30 -8 60 0`} stroke="#A9D3EC" strokeWidth={5} fill="none" opacity={0.55} />)}
+        <path d="M-700 1600 Q-200 1560 200 1620 L200 2600 L-700 2600 Z" fill="#E9E4DA" opacity={0.6} />
       </g>
+    </g>
+  );
+};
+/** Roca de Kalymnos: caliza naranja-dorada desplomada, con tufas (columnas colgantes) y estalactitas en el techo. */
+export const RocaKaly: React.FC<{ xF: (y: number) => number; suelo: number }> = ({ xF, suelo }) => {
+  const ys = Array.from({ length: 80 }, (_, i) => -1300 + i * 52), cara = ys.map((y) => `${xF(y)} ${y}`).join(" L");
+  return (
+    <g>
+      <defs><linearGradient id="e91-roca" x1="0" y1="0" x2="1" y2="0.2"><stop offset="0" stopColor="#F0B46A" /><stop offset="0.25" stopColor="#D88F45" /><stop offset="0.7" stopColor="#B86F33" /><stop offset="1" stopColor="#8F5426" /></linearGradient></defs>
+      <path d={`M${cara} L2400 ${suelo + 400} L2400 -1300 Z`} fill="url(#e91-roca)" />
+      {/* tufas: columnas onduladas que cuelgan pegadas a la cara */}
+      {Array.from({ length: 7 }).map((_, i) => { const y0 = -200 + i * 360 + random(`ty${i}`) * 120, x0 = xF(y0) + 20 + random(`tx${i}`) * 260, l = 380 + random(`tl${i}`) * 360, w = 34 + random(`tw${i}`) * 30;
+        return <g key={i}><path d={`M${x0} ${y0} q${-16} ${l * 0.35} ${-8} ${l * 0.6} q8 ${l * 0.25} ${-14} ${l * 0.4}`} stroke="#7A4520" strokeWidth={w + 10} fill="none" strokeLinecap="round" opacity={0.35} /><path d={`M${x0} ${y0} q${-16} ${l * 0.35} ${-8} ${l * 0.6} q8 ${l * 0.25} ${-14} ${l * 0.4}`} stroke="#F2BF7C" strokeWidth={w} fill="none" strokeLinecap="round" opacity={0.85} /><path d={`M${x0 - 8} ${y0 + 20} q${-14} ${l * 0.33} ${-6} ${l * 0.55}`} stroke="#FBE0B3" strokeWidth={w * 0.25} fill="none" strokeLinecap="round" opacity={0.7} /></g>; })}
+      {/* estalactitas colgando del borde */}
+      {Array.from({ length: 16 }).map((_, i) => { const y = -260 + i * 170 + random(`sy${i}`) * 60, x = xF(y), h = 50 + random(`sh${i}`) * 110; return <path key={i} d={`M${x - 4} ${y - 18} L${x - 22 - random(`sx${i}`) * 14} ${y + h} L${x + 10} ${y + 10} Z`} fill="#C98446" stroke="#6E3E1C" strokeWidth={4} />; })}
+      {Array.from({ length: 36 }).map((_, i) => { const y = random(`ay${i}`) * 2700, x = xF(y) + 70 + random(`ax${i}`) * 760, r = 8 + random(`ar${i}`) * 14; return <ellipse key={i} cx={x} cy={y} rx={r} ry={r * 0.65} fill="#6E3E1C" opacity={0.6} />; })}
+      <path d={`M${cara}`} stroke="#FFE2B0" strokeWidth={10} fill="none" opacity={0.6} />
+      <path d={`M${cara}`} stroke="#3A2010" strokeWidth={4} fill="none" opacity={0.6} />
+      <path d={`M-400 ${suelo + 14} Q300 ${suelo - 12} 900 ${suelo} L1600 ${suelo} L1600 3200 L-400 3200 Z`} fill="#A9927A" />
+      {[[-140, 40, 90], [240, 30, 56], [980, 20, 120]].map(([x, dy, r], i) => <ellipse key={i} cx={x} cy={suelo + dy} rx={r} ry={r * 0.45} fill="#C2B39C" stroke="#6B5D4B" strokeWidth={5} />)}
     </g>
   );
 };
 export const Muro: React.FC<{ cx: number; cy: number; z: number; sh?: number; children?: React.ReactNode }> = ({ cx, cy, z, sh, children }) => (
   <AbsoluteFill style={{ filter: FILTRO }}>
-    <Plano via={VIA} cx={cx} cy={cy} z={z} sh={sh} decorado="roca" cintas={false} fondo={<FondoMar cx={cx} cy={cy} z={z} />}>{children}</Plano>
+    <Plano via={VIA} cx={cx} cy={cy} z={z} sh={sh} decorado="roca" cintas={false} fondo={<FondoMar cx={cx} cy={cy} z={z} />} mundo={<RocaKaly xF={VIA.xF} suelo={VIA.suelo} />}>{children}</Plano>
   </AbsoluteFill>
 );
 const Seg: React.FC<{ i: number }> = ({ i }) => <g><circle cx={VIA.xF(VIA.chapas[i]) + 4} cy={VIA.chapas[i]} r={11} fill="#B8C0C8" stroke={T} strokeWidth={4} /></g>;
@@ -55,7 +80,7 @@ export const KCae: React.FC<P> = ({ pal, d }) => {
   const k1 = (f - fR) * esc, c1 = caeCuerda(Math.max(0, k1), pA, POSE.colgado, { d: dC, ancla: VIA.mos(2) });
   const cS = caeCuerda(Math.max(0, (fS - fR) * esc), pA, POSE.colgado, { d: dC, ancla: VIA.mos(2) });
   const yS = Math.min(cS.y, VIA.pie - 200);
-  const k2 = f - fS, c2 = caeSuelo(VIA, Math.max(0, k2), { x: cS.x, y: yS }, cS.ang, cS.x - 60);
+  const k2 = f - fS, c2 = caeSuelo(VIA, Math.max(0, k2), { x: cS.x, y: yS }, cS.ang, Math.max(cS.x + 120, XA + 260));
   const fase = f < fR ? 0 : f < fS ? 1 : 2;
   const p = fase === 0 ? pA : fase === 1 ? c1 : c2, ang = fase === 0 ? POSE.colgado : fase === 1 ? c1.ang : c2.ang, rot = fase === 2 ? c2.rot : 0;
   const posado = fase === 2 && c2.j >= 0;
