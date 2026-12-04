@@ -30,3 +30,8 @@ Arranque con escena narrativa/oscura o personaje sin acción (E68: «falla el ar
 - Lista «tres cosas»: añadir **pips 1 · 2 · ?** fijos (el «?» es el gancho de la última, como E77). E91 lo tiene solo como chip por escena.
 - Escenas de solo texto sobre roca (E91 lecciones) son lo más débil visualmente: mejor un escenario constante (la reunión) con el veredicto ✓/✗ encima.
 - Próximo paso útil: medir de verdad con la curva de retención por escena de E77/E64/E72 si Andrés sube capturas.
+
+## Skip al alza (4-dic)
+Skip <25 %: Cortas, Grossglockner, Nanga, Free BASE, Rapel (Balin), Pies de gato, Último pegue, Factor. Todos abren con **alguien en peligro de muerte o una situación que entiende cualquiera** (amigo colgando de tu cuerda, cuerda que no llega, «no veo nada» en la cumbre, 150 € en zapatos).
+Desde el 19-nov (formato de las referencias + estilo claro de rocódromo + 4 vídeos seguidos de reunión): 30–45 %. Ganchos técnicos que solo entiende quien escala (grigri, desplome, reunión, palo, frenada) y sin consecuencia grave en la 1.ª frase. Ese formato convierte más seguidores/1k (Grados, Miedo a caer, 3 errores) pero se ve menos.
+Hipótesis: el skip lo sube el gancho de nicho sin muerte/peligro claro, no el formato del cuerpo. No se puede separar del cambio de estilo visual (mismas fechas). Prueba: mismo cuerpo de información con gancho de peligro grave entendible por no escaladores.
