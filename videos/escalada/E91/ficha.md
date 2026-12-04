@@ -30,3 +30,6 @@ El informe preliminar de la UIAA apunta a corrosión bajo tensión: una grieta p
 #escalada #kalymnos #escaladadeportiva #seguridadescalada #ultimopegue
 
 **Comentario fijado:** ¿Cuántos años tiene la reunión de tu zona? 👇 (Y si vas a Kalymnos: Rebolt Kalymnos vive de donaciones, échales una mano.)
+
+**Comentario fijado (cambio 4-dic, opción 1 de Andrés):** ¿Quieres la guía gratis de qué mirar en una reunión antes de colgarte? Comenta REUNION y te la mando por mensaje 📩
+(Las donaciones a Rebolt Kalymnos quedan en el pie. LinkDM: activar REUNION en este post.)
