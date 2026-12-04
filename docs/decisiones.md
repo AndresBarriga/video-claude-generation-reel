@@ -97,3 +97,4 @@ Lo vigente está resumido en `docs/estrategia.md`.
 - 2-dic · Andrés: usar, cuando encaje, la fórmula «son tres razones y la última casi nadie la sabe» (lista con la más desconocida al final); anotada en `docs/viralidad.md`.
 - 2026-12-04 · Skip 26 % → 34 % desde el 19-nov: investigación en `docs/patrones-visuales.md` (primer plano + rótulo de lo que está en juego en el fotograma 0, fondo oscuro permitido, ganchos de peligro entendible). Nudo y reuniones: primera frase nueva y voz por regrabar (Andrés).
 - 2026-12-04 · Nudos dibujados: el ocho se dibuja con `OchoReal` (forma calcada de un dibujo técnico, cruces alternos, repaso paralelo, tubo con brillo), nunca como el número 8 (Andrés).
+- 2026-12-04 · Orden: vie E92 nudo v2 · sáb E91 Kalymnos. E93 reuniones aplazado ≥1 semana (fatiga de tema). La guía de reuniones se anuncia en la historia del sábado ligada a Kalymnos.
