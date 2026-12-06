@@ -3,9 +3,9 @@ import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame, Easing } from "remotion";
 import type { P } from "../Kalymnos/comun";
 
-const T = "#14161B", AMA = "#F2B632", F = "Bricolage Grotesque";
-const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
-const pop = (k: number) => (k <= 0 ? 0 : k > 10 ? 1 : 1 + Math.sin((k / 10) * Math.PI) * 0.15 * (1 - k / 10) - (1 - Math.min(1, k / 5)) * 0.4);
+export const T = "#14161B", AMA = "#F2B632", F = "Bricolage Grotesque";
+export const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+export const pop = (k: number) => (k <= 0 ? 0 : k > 10 ? 1 : 1 + Math.sin((k / 10) * Math.PI) * 0.15 * (1 - k / 10) - (1 - Math.min(1, k / 5)) * 0.4);
 
 /** Mosquetón asimétrico (D) en coordenadas locales: lomo a la izquierda, gatillo a la derecha. `abre` 0–1 abre el gatillo. */
 const LOMO = "M-18 -150 C-70 -150 -92 -118 -92 -70 L-92 96 C-92 140 -62 162 -18 162 L36 162 C78 162 100 136 96 96";
@@ -32,7 +32,7 @@ export const Mosqueton: React.FC<{ x: number; y: number; s?: number; rot?: numbe
 };
 
 /** Taller: pared de bloques, cartel LOAD TEST, rayas de peligro, pórtico amarillo y gancho. */
-const Taller: React.FC<{ luz: number }> = ({ luz }) => (
+export const Taller: React.FC<{ luz: number }> = ({ luz }) => (
   <g>
     <rect width={1080} height={1920} fill="#3A3F48" />
     {Array.from({ length: 22 }).map((_, r) => Array.from({ length: 7 }).map((_, c) => <rect key={`${r}-${c}`} x={(r % 2) * -90 + c * 180 + 4} y={r * 90 + 4} width={172} height={82} rx={6} fill={(r + c) % 3 ? "#434955" : "#40454F"} />))}
@@ -46,7 +46,7 @@ const Taller: React.FC<{ luz: number }> = ({ luz }) => (
 );
 
 /** Coche plano de perfil, colgado de una eslinga en V. */
-const Coche: React.FC<{ x: number; y: number; s?: number; rot?: number }> = ({ x, y, s = 1, rot = 0 }) => (
+export const Coche: React.FC<{ x: number; y: number; s?: number; rot?: number }> = ({ x, y, s = 1, rot = 0 }) => (
   <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
     <path d="M0 -40 L-210 80 M0 -40 L210 80" stroke={T} strokeWidth={14} /><path d="M0 -40 L-210 80 M0 -40 L210 80" stroke="#6B7686" strokeWidth={7} />
     <path d="M-260 170 L-250 120 Q-240 92 -200 90 L-130 88 L-80 30 Q-66 14 -40 14 L90 14 Q118 14 134 34 L182 88 L240 96 Q270 102 272 134 L272 170 Z" fill="#2F6FD6" stroke={T} strokeWidth={9} strokeLinejoin="round" />
@@ -58,7 +58,7 @@ const Coche: React.FC<{ x: number; y: number; s?: number; rot?: number }> = ({ x
 );
 
 /** Moto plana de perfil (≈ 230 kg). */
-const Moto: React.FC<{ x: number; y: number; s?: number; rot?: number }> = ({ x, y, s = 1, rot = 0 }) => (
+export const Moto: React.FC<{ x: number; y: number; s?: number; rot?: number }> = ({ x, y, s = 1, rot = 0 }) => (
   <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
     <path d="M0 -40 L-110 60 M0 -40 L110 60" stroke={T} strokeWidth={12} /><path d="M0 -40 L-110 60 M0 -40 L110 60" stroke="#6B7686" strokeWidth={6} />
     {[-120, 130].map((cx) => <g key={cx}><circle cx={cx} cy={170} r={62} fill="#1E2229" stroke={T} strokeWidth={8} /><circle cx={cx} cy={170} r={26} fill="#AEB7C2" /></g>)}
@@ -69,7 +69,7 @@ const Moto: React.FC<{ x: number; y: number; s?: number; rot?: number }> = ({ x,
 );
 
 /** Manómetro: esfera con escala en kg y aguja. */
-const Reloj: React.FC<{ x: number; y: number; kg: number; max: number; rojo?: boolean }> = ({ x, y, kg, max, rojo }) => {
+export const Reloj: React.FC<{ x: number; y: number; kg: number; max: number; rojo?: boolean }> = ({ x, y, kg, max, rojo }) => {
   const a = -120 + 240 * Math.min(1, kg / max);
   return (
     <g transform={`translate(${x} ${y})`}>
@@ -84,11 +84,11 @@ const Reloj: React.FC<{ x: number; y: number; kg: number; max: number; rojo?: bo
 };
 
 /** Diana (anillo pulsante) sobre el punto donde tira la carga. */
-const Diana: React.FC<{ x: number; y: number; f: number; color?: string }> = ({ x, y, f, color = AMA }) => (
+export const Diana: React.FC<{ x: number; y: number; f: number; color?: string }> = ({ x, y, f, color = AMA }) => (
   <g transform={`translate(${x} ${y})`}><circle r={46 + 6 * Math.sin(f / 4)} fill="none" stroke={color} strokeWidth={10} /><circle r={70 + 10 * Math.sin(f / 4)} fill="none" stroke={color} strokeWidth={5} opacity={0.5} /></g>
 );
 
-const Rotulo: React.FC<{ t: string; top: number; k: number; color?: string; tam?: number }> = ({ t, top, k, color = "#fff", tam = 64 }) => k <= 0 ? null : (
+export const Rotulo: React.FC<{ t: string; top: number; k: number; color?: string; tam?: number }> = ({ t, top, k, color = "#fff", tam = 64 }) => k <= 0 ? null : (
   <div style={{ position: "absolute", top, width: 1080, textAlign: "center", transform: `scale(${pop(k)})`, fontFamily: F, fontWeight: 900, fontSize: tam, color, WebkitTextStroke: `9px ${T}`, paintOrder: "stroke" }}>{t}</div>
 );
 

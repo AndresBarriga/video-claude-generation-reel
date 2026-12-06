@@ -1,0 +1,40 @@
+{
+ "plantilla": "Mosqueton",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "mCoche2",
+   "texto": "Un coche entero puede colgar de tu mosquetón. Y no se rompe."
+  },
+  {
+   "tipo": "texto",
+   "visual": "mTres",
+   "texto": "Pero el mismo mosquetón, mal colocado, aguanta mucho menos. Tres formas de ponerlo."
+  },
+  {
+   "tipo": "texto",
+   "visual": "mUno",
+   "texto": "Una: cerrado y tirando a lo largo, por el lomo. Unos dos mil kilos. Un coche."
+  },
+  {
+   "tipo": "texto",
+   "visual": "mDos",
+   "texto": "Dos: tirando de través, o con el gatillo abierto. Unos setecientos. Una vaca."
+  },
+  {
+   "tipo": "texto",
+   "visual": "mNariz",
+   "texto": "Y tres, la que pocos conocen: enganchado por la nariz en la chapa. Unos doscientos kilos. Una moto. Y se puede romper en una caída pequeña."
+  },
+  {
+   "tipo": "texto",
+   "visual": "mGesto",
+   "texto": "Al colgar la cinta, mira que el mosquetón de la chapa quede apoyado por el lomo, no enganchado por la nariz."
+  },
+  {
+   "tipo": "cierre",
+   "visual": "mFinal",
+   "texto": "No es el peso. Es cómo cuelga. Mándaselo a quien chapa sin mirar."
+  }
+ ]
+}

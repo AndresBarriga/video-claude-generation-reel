@@ -6,8 +6,9 @@ import { Subtitulos } from "../../Subtitulos";
 import { Sonidos } from "../../Sonidos";
 import type { P } from "../Kalymnos/comun";
 import { MCoche, MCoche2, MPunta } from "./Banco";
+import { MTres, MUno, MDos, MNariz, MGesto, MFinal } from "./Escenas";
 
-const ESCENAS: Record<string, React.FC<P>> = { mCoche: MCoche, mCoche2: MCoche2, mPunta: MPunta };
+const ESCENAS: Record<string, React.FC<P>> = { mCoche: MCoche, mCoche2: MCoche2, mPunta: MPunta, mTres: MTres, mUno: MUno, mDos: MDos, mNariz: MNariz, mGesto: MGesto, mFinal: MFinal };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 
 export const Mosqueton: React.FC<{ datos: Datos }> = ({ datos }) => {
