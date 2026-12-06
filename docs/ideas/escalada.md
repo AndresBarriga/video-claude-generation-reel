@@ -434,4 +434,5 @@ Semana: E89 (1-dic), E86 maniobra (hoy), E90 palo (mañana). Criterios: gancho, 
 | Chapar rápido (comparativa 1 s vs 4 s) | | ★★★ | |
 | E74 Quinto pegue (propuesta escrita) | | ★★★ | menos seguidores |
 | Nunca te fíes de una reunión | | ★★ | repite E89/E86/Kalymnos |
+| Por qué alargar cintas (6-dic, Andrés) | gancho: una cinta que se rompe (Andrés recuerda un caso real: buscarlo y verificarlo); techos/repisas, roce, cinta alpina; «no todo vale»: sin goma en cinta alargada (Petzl, BMC), no empalmar mosquetón con mosquetón (solo foros: verificar) | ★★★ | sale de E94 |
 | Descartadas ahora: «el miedo te roba grado» (repite E72), «tu cinta arriba/abajo» (hecha), placa/desplome tobillos (Andrés 30-nov: no). |
