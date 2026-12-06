@@ -2,7 +2,7 @@
 import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame, Easing } from "remotion";
 import type { P } from "../Kalymnos/comun";
-import { Coche, Mosqueton, T, F, AMA, cl } from "./Banco";
+import { Coche, Mosqueton, Taller, T, F, AMA, cl } from "./Banco";
 import { Vaca } from "./Escenas";
 import { Chapa, situa, enMundo, PUNTA, SENTADO, FONDO, VERDE, ROJO } from "./Cinta";
 
@@ -23,13 +23,13 @@ export const Scooter: React.FC<{ x: number; y: number; s?: number; rot?: number 
 type Modo = "bien" | "traves" | "nariz";
 const Col: React.FC<{ x: number; modo: Modo; k: number; roto?: number; cae?: number; children: React.ReactNode }> = ({ x, modo, k, roto = 0, cae = 0, children }) => {
   if (k <= 0) return null;
-  const hy = 440, s = 0.36, rot = modo === "nariz" ? -42 : modo === "traves" ? 90 : 0;
+  const hy = 650, s = 0.34, rot = modo === "nariz" ? -42 : modo === "traves" ? 90 : 0;
   const p = situa(x, hy, s, rot, modo === "nariz" ? PUNTA : SENTADO), b = enMundo(p, s, rot, FONDO);
   const baja = interpolate(k, [0, 10], [-240, 0], { ...cl, easing: Easing.out(Easing.back(1.4)) }) + cae;
   return (
     <g>
-      <Chapa hx={x} hy={hy} s={0.28} />
-      <path d={`M${b.x} ${b.y + cae} L${x} ${700 + baja}`} stroke={T} strokeWidth={14} /><path d={`M${b.x} ${b.y + cae} L${x} ${700 + baja}`} stroke="#E2561A" strokeWidth={7} />
+      <Chapa hx={x} hy={hy} s={0.28} /><rect x={x - 26} y={548} width={52} height={20} fill="#6B7686" stroke={T} strokeWidth={5} />
+      <path d={`M${b.x} ${b.y + cae} L${x} ${860 + baja}`} stroke={T} strokeWidth={14} /><path d={`M${b.x} ${b.y + cae} L${x} ${860 + baja}`} stroke="#E2561A" strokeWidth={7} />
       <g transform={`translate(0 ${cae})`}><Mosqueton x={p.x} y={p.y} s={s} rot={rot} marcas={false} abre={modo === "nariz" ? 0.3 : 0} roto={roto} /></g>
       <g transform={`translate(0 ${baja})`}>{children}</g>
     </g>
@@ -40,23 +40,24 @@ export const MKn: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame();
   const fB = pal("Bien") ?? 0, fT = pal("través,") ?? Math.round(d * 0.15), fN = pal("nariz,") ?? Math.round(d * 0.3), fC = pal("caer,") ?? Math.round(d * 0.55), fL = pal("llega.") ?? Math.round(d * 0.9);
   const fR = fL - 6, k = Math.max(0, f - fR), cae = f >= fR ? 2 * k * k : 0, roto = f >= fR ? Math.min(1, k / 3) : 0;
-  const BASE = 1520, H = 560, X = [200, 540, 880];
-  const barra = (i: number, v: number, c: string, k0: number) => { const h = interpolate(f, [k0, k0 + 10], [0, H * v], { ...cl, easing: Easing.out(Easing.back(1.6)) }); return <rect x={X[i] - 110} y={BASE - h} width={220} height={h} rx={12} fill={c} stroke={T} strokeWidth={9} />; };
+  const BASE = 1600, H = 440, X = [300, 540, 780];
+  const barra = (i: number, v: number, c: string, k0: number) => { const h = interpolate(f, [k0, k0 + 10], [0, H * v], { ...cl, easing: Easing.out(Easing.back(1.6)) }); return <rect x={X[i] - 85} y={BASE - h} width={170} height={h} rx={12} fill={c} stroke={T} strokeWidth={9} />; };
   const et = (i: number, t: string, c: string, k0: number, y: number, tam: number) => f < k0 ? null : <text x={X[i]} y={y} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={tam} fill={c} stroke={T} strokeWidth={9} paintOrder="stroke">{t}</text>;
   return (
     <AbsoluteFill style={{ background: "#2B2F36" }}>
       <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
-        <Col x={X[0]} modo="bien" k={f - fB + 4}><Coche x={X[0]} y={740} s={0.4} /></Col>
-        <Col x={X[1]} modo="traves" k={f - fT + 4}><Vaca x={X[1]} y={740} s={0.42} /></Col>
-        <Col x={X[2]} modo="nariz" k={f - fN + 4} roto={roto} cae={cae}><Scooter x={X[2]} y={740} s={0.5} /></Col>
-        <rect x={60} y={BASE} width={960} height={12} fill="#6B7686" />
+        <Taller luz={1} />
+        <Col x={X[0]} modo="bien" k={f - fB + 4}><Coche x={X[0]} y={900} s={0.43} /></Col>
+        <Col x={X[1]} modo="traves" k={f - fT + 4}><Vaca x={X[1]} y={900} s={0.5} /></Col>
+        <Col x={X[2]} modo="nariz" k={f - fN + 4} roto={roto} cae={cae}><Scooter x={X[2]} y={900} s={0.56} /></Col>
+        <rect x={170} y={BASE} width={740} height={14} fill="#1C1F25" />
         {f >= fB && barra(0, 1, VERDE, fB)}{f >= fT && barra(1, 0.35, AMA, fT)}{f >= fN && barra(2, 0.1, ROJO, fN)}
-        {et(0, "BIEN", VERDE, fB, 930, 50)}{et(1, "DE TRAVÉS", AMA, fT, 930, 50)}{et(2, "NARIZ", ROJO, fN, 930, 50)}
-        {et(0, "2.000 kg", VERDE, fB, BASE + 80, 58)}{et(1, "700 kg", AMA, fT, BASE + 80, 58)}{et(2, "< 200 kg", ROJO, fN, BASE + 80, 58)}
-        {f >= fC - 2 && <path d={`M760 ${BASE - H * 0.1 - 70} L1000 ${BASE - H * 0.1 - 70}`} stroke={NARANJA} strokeWidth={10} strokeDasharray="24 14" />}
+        {et(0, "BIEN", VERDE, fB, 1080, 44)}{et(1, "DE TRAVÉS", AMA, fT, 1080, 44)}{et(2, "NARIZ", ROJO, fN, 1080, 44)}
+        {et(0, "2.000 kg", VERDE, fB, BASE + 76, 50)}{et(1, "700 kg", AMA, fT, BASE + 76, 50)}{et(2, "< 200 kg", ROJO, fN, BASE + 76, 50)}
+        {f >= fC - 2 && <path d={`M690 ${BASE - H * 0.1 - 60} L880 ${BASE - H * 0.1 - 70}`} stroke={NARANJA} strokeWidth={10} strokeDasharray="24 14" />}
       </svg>
-      {f >= fC - 2 && <div style={{ position: "absolute", top: 1700, width: 1080, textAlign: "center", fontFamily: F, fontWeight: 900, fontSize: 52, color: NARANJA, WebkitTextStroke: `8px ${T}`, paintOrder: "stroke" }}>AL CAER: VARIAS VECES TU PESO</div>}
-      {f >= fR && <div style={{ position: "absolute", top: 1200, left: 680, width: 400, textAlign: "center", fontFamily: F, fontWeight: 900, fontSize: 72, color: ROJO, WebkitTextStroke: `9px ${T}`, paintOrder: "stroke" }}>SE PARTE ✕</div>}
+      {f >= fC - 2 && <div style={{ position: "absolute", top: 1702, width: 1080, textAlign: "center", fontFamily: F, fontWeight: 900, fontSize: 46, color: NARANJA, WebkitTextStroke: `8px ${T}`, paintOrder: "stroke" }}>AL CAER: VARIAS VECES TU PESO</div>}
+      {f >= fR && <div style={{ position: "absolute", top: 1280, left: 620, width: 340, textAlign: "center", fontFamily: F, fontWeight: 900, fontSize: 72, color: ROJO, WebkitTextStroke: `9px ${T}`, paintOrder: "stroke" }}>SE PARTE ✕</div>}
     </AbsoluteFill>
   );
 };

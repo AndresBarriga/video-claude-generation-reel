@@ -44,7 +44,8 @@ const Pip: React.FC<{ x: number; y: number; n: string; k: number; c?: string }> 
 
 /** 6 · Qué mirar: mira arriba → 1 la punta sin tocar la chapa · 2 el gatillo cerrado y sin roca · goma solo abajo. */
 export const MMira: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), f1 = pal("Uno:") ?? Math.round(d * 0.2), f2 = pal("Dos:") ?? Math.round(d * 0.5), fG = pal("techos,") ?? Math.round(d * 0.8);
+  const f = useCurrentFrame(), f1 = pal("Uno:") ?? Math.round(d * 0.2), f2 = pal("Dos:") ?? Math.round(d * 0.5), fG = pal("techos,") ?? Math.round(d * 0.8), fRo = pal("roca.") ?? Math.round(d * 0.68);
+  const roca = interpolate(f, [f2 + 4, f2 + 12, fRo - 2, fRo + 8], [0, 1, 1, 0], { ...cl, easing: Easing.inOut(Easing.cubic) });
   const sube = interpolate(f, [0, 14], [700, 0], { ...cl, easing: Easing.out(Easing.cubic) });
   const z = interpolate(f, [fG - 8, fG + 6], [1, 0.62], { ...cl, easing: Easing.inOut(Easing.cubic) });
   const H = { x: 520, y: 640 }, s = 1.0, g = geoCinta(H.x, H.y, s, 0, false), nz = enMundo(g.p, s, 0, PUNTA), ga = enMundo(g.p, s, 0, { x: 86, y: 0 });
@@ -52,8 +53,9 @@ export const MMira: React.FC<P> = ({ pal, d }) => {
     <AbsoluteFill style={{ background: "#2B2F36" }}>
       <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
         <g transform={`translate(0 ${sube}) translate(540 ${H.y}) scale(${z}) translate(-540 ${-H.y})`}>
-          <Roca /><Chapa hx={H.x} hy={H.y} s={0.8} /><Cinta hx={H.x} hy={H.y} s={s} largo={300 + interpolate(f, [fG + 2, fG + 14], [0, 380], cl)} goma={f >= fG ? null : "abajo"} color={f >= fG ? "#E8C53A" : "#3D7FD0"} />
-          <Pip x={nz.x + 90} y={nz.y - 40} n="1" k={f - f1 + 4} /><Pip x={ga.x + 90} y={ga.y + 40} n="2" k={f - f2 + 4} />
+          <Roca /><Chapa hx={H.x} hy={H.y} s={0.8} /><Cinta hx={H.x} hy={H.y} s={s} abre={roca * 0.45} largo={300 + interpolate(f, [fG + 2, fG + 14], [0, 380], cl)} goma={f >= fG ? null : "abajo"} color={f >= fG ? "#E8C53A" : "#3D7FD0"} />
+          {roca > 0 && <g transform={`translate(${(1 - roca) * 260} 0)`}><path d={`M${ga.x + 24} ${ga.y - 90} Q${ga.x + 120} ${ga.y - 140} ${ga.x + 400} ${ga.y - 120} L${ga.x + 400} ${ga.y + 140} Q${ga.x + 140} ${ga.y + 150} ${ga.x + 20} ${ga.y + 60} Q${ga.x - 4} ${ga.y - 20} ${ga.x + 24} ${ga.y - 90} Z`} fill="#9C8768" stroke={T} strokeWidth={10} /><text x={ga.x + 230} y={ga.y + 30} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={110} fill={ROJO} stroke={T} strokeWidth={10} paintOrder="stroke">✕</text></g>}
+          <Pip x={nz.x + 90} y={nz.y - 40} n="1" k={f - f1 + 4} /><Pip x={ga.x - 230} y={ga.y + 40} n="2" k={f - f2 + 4} />
           
         </g>
       </svg>

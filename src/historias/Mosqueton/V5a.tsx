@@ -15,7 +15,7 @@ const estado = (t: number) => {
   const y0 = HY + 30, tT = 17, yT = y0 + 10 * tT + 1.2 * tT * tT;
   let y = t <= 0 ? y0 + Math.min(0, t) * 6 : t < tT ? y0 + 10 * t + 1.2 * t * t : yT + 40 * (1 - Math.exp(-(t - tT) / 4));
   const roto = t >= FS ? Math.min(1, (t - FS) / 4) : 0;
-  const k = t >= FS ? (t - FS) : 0, cae = k > 0 ? 3 * k + 1.2 * k * k : 0;
+  const k = t >= FS ? (t - FS) : 0, cae = k > 0 ? 3 * k + 0.4 * k * k : 0;
   y += cae;
   const ang = t <= 0 ? POSE.agarreMira : t < tT ? mix(POSE.agarreMira, POSE.cae, Math.min(1, t / 8)) : POSE.cae;
   const tension = t >= tT && t < FS ? (t - tT) / (FS - tT) : 0;
