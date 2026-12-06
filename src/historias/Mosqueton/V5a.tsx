@@ -40,7 +40,7 @@ const Caida: React.FC<{ t: number; zk?: number; sh?: number }> = ({ t, zk = 0, s
   );
 };
 
-/** 1 · Gancho: ya cae; tensa; el mosquetón de la chapa se parte (cámara lenta). «20 kN ≈ UN COCHE» → tachado. */
+/** 1 · Gancho: ya cae; tensa; el mosquetón de la chapa se parte (cámara lenta). «20 kN ≈ 2.000 KG» → tachado. */
 export const MParte: React.FC<P> = () => {
   const f = useCurrentFrame();
   const t = f < FS ? f : FS + (f - FS) * (f < FS + 22 ? 0.3 : 1) - (f < FS + 22 ? 0 : 22 * 0.7);
@@ -51,7 +51,7 @@ export const MParte: React.FC<P> = () => {
     <AbsoluteFill style={{ background: "#2B2F36" }}>
       <Caida t={t} sh={sh} zk={zk} />
       <div style={{ position: "absolute", top: 420, width: 1080, textAlign: "center" }}>
-        <span style={{ position: "relative", display: "inline-block", fontFamily: F, fontWeight: 900, fontSize: 86, color: "#fff", WebkitTextStroke: `10px ${T}`, paintOrder: "stroke" }}>20 kN ≈ UN COCHE
+        <span style={{ position: "relative", display: "inline-block", fontFamily: F, fontWeight: 900, fontSize: 86, color: "#fff", WebkitTextStroke: `10px ${T}`, paintOrder: "stroke" }}>20 kN ≈ 2.000 KG
           <span style={{ position: "absolute", left: -10, top: "50%", height: 16, width: `${tacha * 104}%`, background: ROJO, border: `5px solid ${T}`, borderRadius: 8, transform: "rotate(-4deg)" }} /></span>
       </div>
       {f >= FS + 6 && <Rotulo t="CAÍDA DE MEDIO METRO" top={560} k={f - FS - 6} color={ROJO} tam={72} />}

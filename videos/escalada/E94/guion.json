@@ -3,7 +3,7 @@
   "escenas": [
     {
       "tipo": "gancho",
-      "texto": "Este mosquetón aguanta veinte kilonewtons, un coche. Y se acaba de partir en una caída de nada.",
+      "texto": "Este mosquetón aguanta dos mil kilos, un coche. Y se acaba de partir en una caída de nada.",
       "visual": "mParte"
     },
     {
@@ -18,17 +18,17 @@
     },
     {
       "tipo": "texto",
-      "texto": "Así aguanta menos de dos kilonewtons. Una décima parte. Y eso lo da una caída pequeña, o botar para probar la cinta.",
+      "texto": "Bien puesto, unos dos mil kilos. De través, setecientos. Por la nariz, menos de doscientos. Y al caer, la fuerza es varias veces tu peso: una caída pequeña ya llega.",
       "visual": "mKn"
     },
     {
       "tipo": "texto",
-      "texto": "Pasa al chapar con prisa. Pero también por mala suerte: la cinta gira al moverte, o roza en un techo, y se queda así justo cuando caes.",
+      "texto": "Pasa al chapar con prisa, o en techos y repisas, donde la cuerda tira de lado y gira la cinta.",
       "visual": "mCuando"
     },
     {
       "tipo": "texto",
-      "texto": "Después de chapar, mira arriba un segundo. Uno: la punta, sin tocar la chapa. Dos: el gatillo, cerrado y sin apoyar en la roca. Y la goma, solo en el de la cuerda.",
+      "texto": "Después de chapar, mira arriba un segundo. Uno: la punta, sin tocar la chapa. Dos: el gatillo, cerrado y sin apoyar en la roca. Y en techos, alarga la cinta.",
       "visual": "mMira"
     },
     {

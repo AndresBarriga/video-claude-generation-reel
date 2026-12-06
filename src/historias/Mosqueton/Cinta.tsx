@@ -41,8 +41,8 @@ export const geoCinta = (hx: number, hy: number, s: number, rot: number, nariz: 
   const q = situa(c.x, c.y, s, ang, SENTADO), r = enMundo(q, s, ang, { x: 6, y: 140 });
   return { p, b, c, q, r, ang };
 };
-export const Cinta: React.FC<{ hx: number; hy: number; s: number; rot?: number; nariz?: boolean | number; roto?: number; goma?: "abajo" | "dos" | null; color?: string; abre?: number }> = ({ hx, hy, s, rot = 0, nariz = false, roto = 0, goma = "abajo", color = "#3D7FD0", abre = 0 }) => {
-  const g = geoCinta(hx, hy, s, rot, nariz);
+export const Cinta: React.FC<{ hx: number; hy: number; s: number; rot?: number; nariz?: boolean | number; roto?: number; goma?: "abajo" | "dos" | null; color?: string; abre?: number; largo?: number }> = ({ hx, hy, s, rot = 0, nariz = false, roto = 0, goma = "abajo", color = "#3D7FD0", abre = 0, largo = 300 }) => {
+  const g = geoCinta(hx, hy, s, rot, nariz, largo);
   return (
     <g>
       <Mosqueton x={g.p.x} y={g.p.y} s={s} rot={rot} roto={roto} marcas={false} abre={Math.max(abre, 0.3 * Number(nariz))} />

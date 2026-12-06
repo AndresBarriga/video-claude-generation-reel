@@ -8,7 +8,8 @@ import type { P } from "../Kalymnos/comun";
 import { MCoche, MCoche2, MPunta } from "./Banco";
 import { MTres, MUno, MDos, MNariz, MGesto, MFinal } from "./Escenas";
 import { MParte, MRebobina, MPartes } from "./V5a";
-import { MKn, MCuando, MMira, MCierre } from "./V5b";
+import { MCuando, MMira, MCierre } from "./V5b";
+import { MKn } from "./V5c";
 
 const ESCENAS: Record<string, React.FC<P>> = { mCoche: MCoche, mCoche2: MCoche2, mPunta: MPunta, mTres: MTres, mUno: MUno, mDos: MDos, mNariz: MNariz, mGesto: MGesto, mFinal: MFinal, mParte: MParte, mRebobina: MRebobina, mPartes: MPartes, mKn: MKn, mCuando: MCuando, mMira: MMira, mCierre: MCierre };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
