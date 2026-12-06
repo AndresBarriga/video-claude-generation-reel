@@ -7,7 +7,7 @@ import { ESCALADOR } from "../Kalymnos/Muro";
 import { Mosqueton, Rotulo, Diana, T, F, cl } from "./Banco";
 import { Roca, Chapa, Cinta, geoCinta, Etiqueta, enMundo, PUNTA, SENTADO, VERDE, ROJO } from "./Cinta";
 
-const HX = 380, HY = 620, SC = 0.42, SM = 0.5, ROT = -42, FS = 30; // chapa, mosquetón y fotograma de la rotura
+const HX = 380, HY = 620, SC = 0.26, SM = 0.32, ROT = -42, FS = 30; // chapa, mosquetón y fotograma de la rotura
 const BEL = { x: 160, y: 2300 }, SP = 2.6; // escala del escalador
 const atado = (p: { x: number; y: number }) => ({ x: p.x + 18 * SP, y: p.y - 6 * SP });
 /** Estado de la caída en el instante t (fotogramas; t<0 = antes de caer). */
@@ -22,18 +22,19 @@ const estado = (t: number) => {
   return { p: { x: HX + 300 + (t > 0 ? Math.min(t, 24) * 2 : 0), y }, ang, roto, cae, tension, tT };
 };
 
-const Caida: React.FC<{ t: number; z?: number; sh?: number }> = ({ t, z = 1, sh = 0 }) => {
+const Caida: React.FC<{ t: number; zk?: number; sh?: number }> = ({ t, zk = 0, sh = 0 }) => {
+  const z = 1 + zk * 3.2, cx = HX + (540 - HX) * zk, cy = HY + 260 + (820 - HY - 260) * zk;
   const e = estado(t), g = geoCinta(HX, HY, SM, ROT - e.tension * 8, true);
   const off = e.cae * 0.9, r = { x: g.r.x, y: g.r.y + off };
   return (
     <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
-      <g transform={`translate(${HX + sh} ${HY}) scale(${z}) translate(${-HX} ${-HY}) translate(0 ${z > 1 ? 0 : 260})`}>
+      <g transform={`translate(${cx + sh} ${cy}) scale(${z}) translate(${-HX} ${-HY})`}>
         <Roca />
         <Chapa hx={HX} hy={HY} s={SC} />
         <g transform={`translate(0 ${off})`}><Cinta hx={HX} hy={HY} s={SM} rot={ROT - e.tension * 8} nariz roto={e.roto} /></g>
         <Soga pts={[BEL, { ...r, sag: 0 }, { ...atado(e.p), sag: t < e.tT ? 60 : 0 }]} w={12} />
         <g transform={`translate(${e.p.x} ${e.p.y}) scale(${SP}) translate(${-e.p.x} ${-e.p.y})`}><Persona p={e.p} ang={e.ang} aspecto={ESCALADOR} cara={t > 2 ? "miedo" : "normal"} /></g>
-        {t >= FS && <Destello x={g.p.x + 40} y={HY} k={t - FS} r={150} />}
+        {t >= FS && <Destello x={HX} y={HY + 10} k={(t - FS) * 2.5} r={70} color="#FFE08A" />}
       </g>
     </svg>
   );
@@ -42,12 +43,13 @@ const Caida: React.FC<{ t: number; z?: number; sh?: number }> = ({ t, z = 1, sh 
 /** 1 · Gancho: ya cae; tensa; el mosquetón de la chapa se parte (cámara lenta). «20 kN ≈ UN COCHE» → tachado. */
 export const MParte: React.FC<P> = () => {
   const f = useCurrentFrame();
-  const t = f < FS ? f : FS + (f - FS) * (f < FS + 16 ? 0.3 : 1) - (f < FS + 16 ? 0 : 16 * 0.7);
+  const t = f < FS ? f : FS + (f - FS) * (f < FS + 22 ? 0.3 : 1) - (f < FS + 22 ? 0 : 22 * 0.7);
   const sh = f >= FS && f < FS + 8 ? Math.sin(f * 3) * 14 : 0;
   const tacha = interpolate(f, [FS + 2, FS + 8], [0, 1], cl);
+  const zk = interpolate(f, [FS - 4, FS, FS + 18, FS + 26], [0, 1, 1, 0], { ...cl, easing: Easing.inOut(Easing.cubic) });
   return (
     <AbsoluteFill style={{ background: "#2B2F36" }}>
-      <Caida t={t} sh={sh} />
+      <Caida t={t} sh={sh} zk={zk} />
       <div style={{ position: "absolute", top: 420, width: 1080, textAlign: "center" }}>
         <span style={{ position: "relative", display: "inline-block", fontFamily: F, fontWeight: 900, fontSize: 86, color: "#fff", WebkitTextStroke: `10px ${T}`, paintOrder: "stroke" }}>20 kN ≈ UN COCHE
           <span style={{ position: "absolute", left: -10, top: "50%", height: 16, width: `${tacha * 104}%`, background: ROJO, border: `5px solid ${T}`, borderRadius: 8, transform: "rotate(-4deg)" }} /></span>
@@ -61,12 +63,12 @@ export const MParte: React.FC<P> = () => {
 export const MRebobina: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), fP = pal("peso.") ?? Math.round(d * 0.8);
   const t = interpolate(f, [0, 16], [FS + 6, -14], { ...cl, easing: Easing.inOut(Easing.quad) });
-  const z = interpolate(f, [18, 40], [1, 2.6], { ...cl, easing: Easing.inOut(Easing.cubic) });
+  const zk = interpolate(f, [18, 40], [0, 1], { ...cl, easing: Easing.inOut(Easing.cubic) });
   return (
     <AbsoluteFill style={{ background: "#2B2F36" }}>
-      <Caida t={t} z={z} />
+      <Caida t={t} zk={zk} />
       {f < 16 && <AbsoluteFill style={{ background: "rgba(255,255,255,0.25)" }}><div style={{ position: "absolute", top: 860, width: 1080, textAlign: "center", fontFamily: F, fontWeight: 900, fontSize: 140, color: T }}>◀◀</div></AbsoluteFill>}
-      {f >= 44 && <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}><Diana x={HX + 20} y={HY + 260 * 0 + 10} f={f} color={ROJO} /></svg>}
+      {f >= 44 && <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}><Diana x={540 + 60} y={820} f={f} color={ROJO} /></svg>}
       {f >= fP - 2 && <Rotulo t="NO ES EL PESO" top={1500} k={f - fP + 2} color="#fff" tam={90} />}
     </AbsoluteFill>
   );
