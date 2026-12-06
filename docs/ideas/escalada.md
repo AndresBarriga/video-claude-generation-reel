@@ -435,4 +435,6 @@ Semana: E89 (1-dic), E86 maniobra (hoy), E90 palo (mañana). Criterios: gancho, 
 | E74 Quinto pegue (propuesta escrita) | | ★★★ | menos seguidores |
 | Nunca te fíes de una reunión | | ★★ | repite E89/E86/Kalymnos |
 | Por qué alargar cintas (6-dic, Andrés) | gancho: una cinta que se rompe (Andrés recuerda un caso real: buscarlo y verificarlo); techos/repisas, roce, cinta alpina; «no todo vale»: sin goma en cinta alargada (Petzl, BMC), no empalmar mosquetón con mosquetón (solo foros: verificar) | ★★★ | sale de E94 |
+| Partner check «Encuentra el fallo» (6-dic) | gancho: escalador listo a pie de vía, «va a caer al suelo, ¿ves por qué?», 3 s de cuenta atrás; rondas: nudo solo por el anillo central, GriGri al revés, sin nudo en el extremo, seguro sin cerrar; cierre: el check de 5 s tocando (nudo · aparato · mosquetón · extremo). Verificar cada fallo con fabricante. Posible colab @sistemacima | ★★★ | |
+| Gobright, Potrero Chico (6-dic) | historia: de los mejores free soloists, muere en un rápel corto; rápel simultáneo, cuerda sin igualar, sin nudos en los extremos (Outside). Ojo: E46 ya lo cita y E46/E85 ya dicen nudo en el extremo → contarlo como historia, lección nueva = rápel simultáneo | ★★ | |
 | Descartadas ahora: «el miedo te roba grado» (repite E72), «tu cinta arriba/abajo» (hecha), placa/desplome tobillos (Andrés 30-nov: no). |
