@@ -99,3 +99,4 @@ Lo vigente está resumido en `docs/estrategia.md`.
 - 2026-12-04 · Nudos dibujados: el ocho se dibuja con `OchoReal` (forma calcada de un dibujo técnico, cruces alternos, repaso paralelo, tubo con brillo), nunca como el número 8 (Andrés).
 - 2026-12-04 · Orden: vie E92 nudo v2 · sáb E91 Kalymnos. E93 reuniones aplazado ≥1 semana (fatiga de tema). La guía de reuniones se anuncia en la historia del sábado ligada a Kalymnos.
 - 2026-12-04 · Kalymnos: la guía de reuniones va en el comentario fijado («Comenta REUNION»), sin tocar el vídeo; historia del sábado = historia-kalymnos.png.
+- 2026-12-06: plantilla de ganchos en docs/ganchos.md; rellenarla en cada guion antes del resto.
