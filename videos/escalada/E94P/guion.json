@@ -1,0 +1,15 @@
+{
+ "plantilla": "Mosqueton",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "mCoche2",
+   "texto": "Un coche entero cuelga de tu mosquetón. Y no se rompe."
+  },
+  {
+   "tipo": "texto",
+   "visual": "mPunta",
+   "texto": "Pero engánchalo por la punta en la chapa, y una moto lo parte."
+  }
+ ]
+}
