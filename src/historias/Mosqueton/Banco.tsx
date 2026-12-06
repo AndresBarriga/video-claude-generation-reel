@@ -15,15 +15,15 @@ export const Mosqueton: React.FC<{ x: number; y: number; s?: number; rot?: numbe
   return (
     <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
       {[LOMO, NARIZ].map((d, i) => <g key={i} transform={roto > 0 && i === 1 ? `translate(${roto * 40} ${-roto * 60}) rotate(${roto * 40} 20 -140)` : undefined}>
-        <path d={d} fill="none" stroke={T} strokeWidth={46} strokeLinecap="round" />
-        <path d={d} fill="none" stroke={color} strokeWidth={32} strokeLinecap="round" />
-        <path d={d} fill="none" stroke="#000" strokeWidth={10} strokeLinecap="round" opacity={0.18} transform="translate(5 5)" />
-        <path d={d} fill="none" stroke="#FFD9C2" strokeWidth={7} strokeLinecap="round" opacity={0.9} transform="translate(-6 -4)" />
+        <path d={d} fill="none" stroke={T} strokeWidth={62} strokeLinecap="round" />
+        <path d={d} fill="none" stroke={color} strokeWidth={46} strokeLinecap="round" />
+        <path d={d} fill="none" stroke="#000" strokeWidth={14} strokeLinecap="round" opacity={0.2} transform="translate(7 7)" />
+        <path d={d} fill="none" stroke="#FFD9C2" strokeWidth={9} strokeLinecap="round" opacity={0.9} transform="translate(-9 -6)" />
       </g>)}
       {/* gatillo: pivota abajo a la derecha */}
       <g transform={`rotate(${gA} 96 96)`}>
-        <path d="M96 96 L70 -112" stroke={T} strokeWidth={24} strokeLinecap="round" />
-        <path d="M96 96 L70 -112" stroke="#C9D1D8" strokeWidth={13} strokeLinecap="round" />
+        <path d="M96 96 L70 -112" stroke={T} strokeWidth={32} strokeLinecap="round" />
+        <path d="M96 96 L70 -112" stroke="#C9D1D8" strokeWidth={19} strokeLinecap="round" />
         <path d="M93 70 L74 -86" stroke="#F4F7FA" strokeWidth={4} strokeLinecap="round" />
       </g>
       {marcas && <g transform="translate(-92 0) rotate(-90)"><text x={0} y={7} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={22} fill="#FFE6D6" letterSpacing={1}>↕24kN  ↔7  ⊂7</text></g>}

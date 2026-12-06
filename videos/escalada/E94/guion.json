@@ -1,40 +1,40 @@
 {
- "plantilla": "Mosqueton",
- "escenas": [
-  {
-   "tipo": "gancho",
-   "visual": "mCoche2",
-   "texto": "Un coche entero puede colgar de tu mosquetón. Y no se rompe."
-  },
-  {
-   "tipo": "texto",
-   "visual": "mTres",
-   "texto": "Pero el mismo mosquetón, mal colocado, aguanta mucho menos. Tres formas de ponerlo."
-  },
-  {
-   "tipo": "texto",
-   "visual": "mUno",
-   "texto": "Una: cerrado y tirando a lo largo, por el lomo. Unos dos mil kilos. Un coche."
-  },
-  {
-   "tipo": "texto",
-   "visual": "mDos",
-   "texto": "Dos: tirando de través, o con el gatillo abierto. Unos setecientos. Una vaca."
-  },
-  {
-   "tipo": "texto",
-   "visual": "mNariz",
-   "texto": "Y tres, la que pocos conocen: enganchado por la nariz en la chapa. Unos doscientos kilos. Una moto. Y se puede romper en una caída pequeña."
-  },
-  {
-   "tipo": "texto",
-   "visual": "mGesto",
-   "texto": "Al colgar la cinta, mira que el mosquetón de la chapa quede apoyado por el lomo, no enganchado por la nariz."
-  },
-  {
-   "tipo": "cierre",
-   "visual": "mFinal",
-   "texto": "No es el peso. Es cómo cuelga. Mándaselo a quien chapa sin mirar."
-  }
- ]
+  "plantilla": "Mosqueton",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "texto": "Este mosquetón aguanta veinte kilonewtons, un coche. Y se acaba de partir en una caída de nada.",
+      "visual": "mParte"
+    },
+    {
+      "tipo": "texto",
+      "texto": "De los pocos que se rompen escalando, la mayoría se rompen igual. Y no es por el peso.",
+      "visual": "mRebobina"
+    },
+    {
+      "tipo": "texto",
+      "texto": "La nariz es la punta, donde cierra el gatillo. Si se queda enganchada en la chapa, la fuerza tira de ahí, no del lomo.",
+      "visual": "mPartes"
+    },
+    {
+      "tipo": "texto",
+      "texto": "Así aguanta menos de dos kilonewtons. Una décima parte. Y eso lo da una caída pequeña, o botar para probar la cinta.",
+      "visual": "mKn"
+    },
+    {
+      "tipo": "texto",
+      "texto": "Pasa al chapar con prisa, o cuando la cinta gira al moverte.",
+      "visual": "mCuando"
+    },
+    {
+      "tipo": "texto",
+      "texto": "Después de chapar, mira arriba un segundo. Uno: la punta, sin tocar la chapa. Dos: el gatillo, cerrado y sin apoyar en la roca. Y la goma, solo en el de la cuerda.",
+      "visual": "mMira"
+    },
+    {
+      "tipo": "cierre",
+      "texto": "Aguanta un coche… si cuelga bien. Mándaselo a quien chapa sin mirar.",
+      "visual": "mCierre"
+    }
+  ]
 }
