@@ -11,27 +11,45 @@ const Dani: React.FC<{ cara?: any; alza?: number }> = (o) => <Asegurador via={VI
 /** GANCHO en pantalla partida: arriba, tú a 20 m sentándote para que te bajen; abajo, TU nudo ahora mismo, a medias,
  *  con lo que falta parpadeando en rojo y la interrupción ya en marcha. Al cerrar la escena, el nudo ocupa todo. */
 /** Gancho 4-dic: primer plano del ocho a medias; «+20 M» y «por un nudo a medias». */
+/** Lynn Hill (1989): mujer, piel clara, pelo castaño claro rizado, sin casco. */
+export const LYNN = { ...REPARTO.ella, piel: "#F0CBA8", pielSombra: "#D2A684", pelo: "#A0703F", peinado: "rizado", casco: null, chaqueta: "#D9534F", chaquetaSombra: "#A83D3A" } as typeof REPARTO.ella;
+
+/** GANCHO (6-dic, como Kalymnos): la persona cayendo en el primer segundo. Arriba se echa atrás, la cuerda se sale del arnés,
+ *  cae junto a la pared atravesando el árbol (+20 M). Al decir «por un nudo a medias», corte al ocho a medias en primer plano. */
 export const NCae: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), fV = pal("veinte") ?? Math.round(d * 0.4), fM = pal("medias.") ?? Math.round(d * 0.85);
-  // 0–1,2 s: el nudo a medias se carga y se sale del arnés (sube y desaparece). Luego, de vuelta al nudo a medias, acercándose.
-  const kS = f - 4, sale = kS > 0 && f < 34, dy = sale ? -Math.min(2400, 3.2 * kS * kS) : 0, sh = sale && kS < 8 ? Math.sin(f * 2.6) * 10 : 0;
-  const z = f < 34 ? 1 : interpolate(f, [34, d], [1, 1.15], cl);
+  const f = useCurrentFrame(), fV = pal("veinte") ?? Math.round(d * 0.45), fM = pal("medias.") ?? Math.round(d * 0.82);
+  if (f >= fM - 4) {
+    const k = f - fM + 4;
+    return (
+      <>
+        <NudoCerca repaso={0.4} f={f} mal pulso mano={0} />
+        <div style={{ position: "absolute", top: 440, left: 0, width: 1080, textAlign: "center", fontFamily: F, fontWeight: 900, fontSize: 170, color: "#fff", WebkitTextStroke: `12px ${T}`, paintOrder: "stroke" }}>+20 M</div>
+        <Pill t="POR UN NUDO A MEDIAS" top={1640} k={k} tam={66} />
+      </>
+    );
+  }
+  const top = { x: VIA.hipX(ANCLA.y + 190) - 30, y: ANCLA.y + 200 };
+  const k = f - 5, c = caeSuelo(VIA, Math.max(0, k) * 0.8, top, POSE.colgado, ARBOL.x + 40);
+  const p = k > 0 ? c : top, ang = k > 0 ? c.ang : POSE.colgado, rot = k > 0 ? c.rot : 0;
+  const cabo = { x: ANCLA.x - 6, y: ANCLA.y + Math.min(600, Math.max(0, k) * 24) };
+  const cuerda = k > 0 ? [AP, ...[0, 1, 2, 3].map((i) => VIA.mos(i)), ANCLA, { ...cabo, sag: 20 }] : [AP, ...[0, 1, 2, 3].map((i) => VIA.mos(i)), ANCLA, { ...nudo(p), sag: 6 }];
+  const enArbol = k > 0 && Math.abs(p.y - ARBOL.y) < 200, posado = k > 0 && c.j >= 0;
+  const cy = interpolate(p.y, [ANCLA.y, VIA.pie], [ANCLA.y + 380, VIA.pie - 520], cl);
   return (
-    <AbsoluteFill style={{ background: "linear-gradient(#F3EFD9, #E3D7B6)" }}>
-      <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
-        <g transform={`translate(${540 + sh} 1100) scale(${z}) translate(-540 -1100)`}>
-          {f < 34 ? <>
-            {sale && <rect x={400} y={1430} width={300} height={56} rx={20} fill="#3A4150" stroke={T} strokeWidth={8} />}
-            <OchoReal x={540} y={1020} s={1.3} repaso={0.4} bucle={!sale} dy={dy} arriba={420} />
-          </> : <OchoReal x={540} y={1020} s={1.3} repaso={0.4} falta arriba={420} />}
-        </g>
-      </svg>
-      {sale && kS < 6 && <AbsoluteFill style={{ background: ROJO, opacity: 0.35 * (1 - kS / 6) }} />}
-      {f >= 10 && f < 34 && <Pill t="SE SALE DEL ARNÉS" top={1600} k={f - 10} tam={60} />}
-      <div style={{ position: "absolute", top: 440, left: 0, width: 1080, textAlign: "center", transform: `scale(${pop(f + 6) * (1 + (f >= fV ? 0.12 * Math.max(0, 1 - (f - fV) / 8) : 0))})`, fontFamily: F, fontWeight: 900, fontSize: 210, color: "#fff", WebkitTextStroke: `13px ${T}`, paintOrder: "stroke" }}>+20 M</div>
-      {f >= 34 && <Pill t="POR UN NUDO A MEDIAS" top={1640} k={f - 34} tam={66} />}
-      {void fM}
-    </AbsoluteFill>
+    <>
+      <Pared cx={p.x + 120} cy={cy} z={0.9} sh={k >= 0 && k < 6 ? Math.sin(f * 2.7) * 10 : posado && c.j < 8 ? Math.sin(c.j * 2.4) * 10 : enArbol ? Math.sin(f * 3) * 8 : 0}>
+        <g transform={enArbol ? `translate(${ARBOL.x} ${ARBOL.y + 200}) rotate(${Math.sin(f * 2) * 4}) translate(${-ARBOL.x} ${-ARBOL.y - 200})` : undefined}><Arbol /></g>
+        <Reunion x={ANCLA.x} y={ANCLA.y} />
+        <Cintas />
+        <Dani cara={k > 0 ? "miedo" : "normal"} alza={1} />
+        <Soga pts={cuerda} />
+        <Persona p={p} ang={ang} rot={rot} aspecto={LYNN} cara={k > 0 ? (posado ? "dolor" : "miedo") : "normal"} />
+      </Pared>
+      {k >= 0 && k < 6 && <AbsoluteFill style={{ background: ROJO, opacity: 0.3 * (1 - k / 6) }} />}
+      <Chip t="LYNN HILL · 1989" k={f + 6} top={470} tam={54} />
+      {k >= 2 && !posado && <Pill t="LA CUERDA SE SALE DEL ARNÉS" top={1560} k={k - 2} tam={50} />}
+      {f >= fV - 4 && <div style={{ position: "absolute", top: 640, left: 0, width: 1080, textAlign: "center", transform: `scale(${pop(f - fV + 4)})`, fontFamily: F, fontWeight: 900, fontSize: 170, color: "#fff", WebkitTextStroke: `12px ${T}`, paintOrder: "stroke" }}>+20 M</div>}
+    </>
   );
 };
 
@@ -120,7 +138,7 @@ export const NHill: React.FC<P> = ({ pal, d }) => {
         <Cintas />
         <Dani cara={k > 0 ? "miedo" : "normal"} alza={1} />
         <Soga pts={cuerda} />
-        <Persona p={p} ang={ang} rot={rot} aspecto={REPARTO.ase} cara={k > 0 ? (c.j >= 0 ? "dolor" : "miedo") : "normal"} />
+        <Persona p={p} ang={ang} rot={rot} aspecto={LYNN} cara={k > 0 ? (c.j >= 0 ? "dolor" : "miedo") : "normal"} />
       </Pared>
       <Chip t="LYNN HILL · FRANCIA · 1989" k={f + 6} />
       {f >= fAr - 2 && f < fArb - 2 && <Pill t="LA CUERDA SALE DEL ARNÉS" top={1400} k={f - fAr + 2} tam={50} />}

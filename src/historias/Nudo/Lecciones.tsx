@@ -11,7 +11,7 @@ export const Paso4: React.FC<{ n: number; t: string; k: number; top?: number }> 
   return e <= 0 ? null : (
     <div style={{ position: "absolute", top, left: 0, right: 0, display: "flex", justifyContent: "center", transform: `scale(${e})` }}>
       <div style={{ display: "flex", alignItems: "center", gap: 12, background: COL.crema, border: `7px solid ${T}`, borderRadius: 40, padding: "8px 24px" }}>
-        {[1, 2, 3, 4].map((i) => <div key={i} style={{ width: 38, height: 38, borderRadius: 19, border: `5px solid ${T}`, background: i < n ? VERDE : i === n ? COL.amarillo : "#fff", fontFamily: F, fontWeight: 900, fontSize: 24, display: "flex", alignItems: "center", justifyContent: "center", color: T }}>{i === 4 && n < 4 ? "?" : ""}</div>)}
+        {[1, 2, 3, 4].map((i) => <div key={i} style={{ width: 52, height: 52, borderRadius: 26, border: `5px solid ${T}`, background: i < n ? VERDE : i === n ? COL.amarillo : "#fff", fontFamily: F, fontWeight: 900, fontSize: 30, display: "flex", alignItems: "center", justifyContent: "center", color: i < n ? "#fff" : T }}>{i === 4 && n < 4 ? "?" : i}</div>)}
         {t && <div style={{ fontFamily: F, fontWeight: 900, fontSize: 44, color: T, marginLeft: 8, whiteSpace: "nowrap" }}>{t}</div>}
       </div>
     </div>
