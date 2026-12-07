@@ -102,3 +102,4 @@ Lo vigente está resumido en `docs/estrategia.md`.
 - 2026-12-06: plantilla de ganchos en docs/ganchos.md; rellenarla en cada guion antes del resto.
 - 2026-12-07: banco de ganchos reales del nicho en docs/banco-ganchos.md (6 moldes, sacados del radar); cada guion elige molde y escribe 5 aperturas con 2–3 moldes.
 - 2026-12-07: evaluados repos de ganchos; se adopta el método de Kallaway (4 fallos, contraste, formato «mago») vía hook-master-skill (MIT); se descartan listas sin datos y repos no comerciales. Validación: A/B con reels de prueba > skip propio por molde > outliers vs media de su cuenta.
+- 2026-12-07 (Andrés): se pueden usar repos con licencia no comercial como referencia (la cuenta no es comercial); recurrencia de arquetipos y rúbrica de 7 puntos en docs/banco-ganchos.md.

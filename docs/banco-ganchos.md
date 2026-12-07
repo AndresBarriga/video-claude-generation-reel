@@ -57,15 +57,30 @@ Molde: **«Deja de [gesto habitual]»**. Funciona en técnica; en seguridad suen
 ## Cómo se amplía
 Tras cada `npm run radar` (o captura de Andrés), añadir los reels con ≥ 3× a su molde (máx. 4 filas por molde; quitar las más flojas). Si un molde no encaja, crear uno nuevo con al menos 2 ejemplos.
 
-## Fuentes externas evaluadas (7-dic)
-| Repo | Licencia | Qué tiene | ¿Vale? |
+## Qué se repite entre fuentes (7-dic)
+Fuentes: 4 repos (Kallaway vía hook-master-skill · 10 categorías de rediumvex · 694 ganchos de kumard3 · 711 TikToks virales de shixinzhang con su patrón y vistas), nuestro radar (× sobre la media de cada cuenta) y nuestro skip.
+| Arquetipo | En cuántas fuentes (de 6) | Lo más fuerte | Nuestro molde |
 |---|---|---|---|
-| Liamrjohnston/hook-master-skill | MIT | Marco de Kallaway: 4 fallos del gancho (retraso, confusión, irrelevancia, desinterés), 6 formatos, «contraste» en una línea, comparar con la media del propio creador | **Sí, como método** (sin datos propios, pero coherente con los nuestros). Adoptado abajo |
-| kumard3/viral-hooks-skill | MIT | 694 ganchos «medidos» en 16 nichos | **Poco.** Mezcla anuncios (días en circulación) con orgánico en cifras absolutas, sin base de comparación; nicho deportes/escalada no existe; es escaparate de FluidCut. Solo un dato útil: la 1.ª palabra suena a ~0,2 s (nosotros ya: 0–0,2 s) |
-| rediumvex/viral-hooks-skill | MIT | 100 fórmulas en 10 «disparadores» | **No.** Plantillas sin ninguna medida |
-| shixinzhang/tiktok-viral-hooks | CC BY-NC-SA | Desgloses de TikToks virales | **No** (no comercial; nichos ajenos) |
-| artemnovitckii/content-skills, fliqrlabs/instagram-creator-skills | MIT | Reescritura de ganchos; embudo de una empresa | Duplican lo anterior / publicidad |
-| Blogs «la ciencia de los 3 primeros segundos» | — | Cifras propias sin método | **No.** Única cifra con método: Emplifi (voz y persona en 3 s) |
+| **Contraste / rompe creencia** («No es X, es Y», mito, «deja de») | 6 | Radar: el que más ×, 4–22×; 14 % de los 711 | 1 y 6 |
+| **Acción o peligro en marcha en el fotograma 0** (el «mago» de Kallaway) | 5 | Mayor mediana de vistas de los 711 (2,3 M vs ~1,6 M); nuestro skip más bajo (17–24 %) | Kalymnos, Lynn Hill, E94 |
+| **Dolor o situación reconocible del espectador** | 5 | 11 % de los 711; radar 5–7× | 3 |
+| **Dato concreto que choca** | 5 | Radar 5–11× | 2 |
+| **Curiosidad / bucle abierto / giro** | 5 | El más frecuente de los 711 (21 %) | todos (pregunta abierta) |
+| **Pregunta** | 4 | Solo si no se contesta «no» y se pasa (Kallaway) | 4 |
+| **Historia / confesión** | 4 | 10 % de los 711 | 5 |
+| **Reto o decisión** | 2 + nosotros | E15 (203K) | juego E97 |
+Lectura: lo que más se repite y más rinde junto es **contraste + acción en el fotograma 0** (imagen = peligro en marcha; voz = «no es lo que crees»). Ojo: las cifras de los repos son absolutas y de vídeos ya virales (sesgo de supervivencia): dicen qué es frecuente entre éxitos, no qué funciona mejor. Para eso, nuestras pruebas.
+Licencias: la cuenta no es comercial hoy (Andrés, 7-dic), se pueden usar repos NC como referencia; si se monetiza, revisar.
+
+## Rúbrica del gancho (0–2 cada una; ≥ 11/14 para producir)
+1. Fotograma 0 con acción/peligro en marcha (no título, no plano quieto).
+2. Contraste claro A→B (la frase «la gente cree A, el vídeo enseña B» sale sola).
+3. Sin retraso: 1.ª palabra ≤ 0,3 s y tema claro ≤ 1,5 s.
+4. Sin confusión: lo entiende alguien que no escala; sin jerga en la 1.ª frase.
+5. Relevante: habla de lo que hace o le pasa al espectador, no de nosotros.
+6. Hueco de curiosidad que no se adivina y que se cierra más tarde.
+7. Verdad: el gancho se cumple en el vídeo y el dato está comprobado (sin cebo).
+Se apunta en la propuesta y en la ficha (molde + nota + skip real) para ver si la rúbrica predice.
 
 ## Cómo saber si un gancho vale (de más a menos fiable)
 1. **Prueba A/B nuestra:** mismo vídeo, 2 aperturas, reels de prueba de Instagram (solo no seguidores). Gana menor skip y mayor % visto a 48 h.
