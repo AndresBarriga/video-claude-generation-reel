@@ -111,3 +111,4 @@ Registro acumulativo. **Léelo antes de escribir un guion o enseñar un vídeo.*
 - 4-dic (Andrés): los ochos dibujados como el número «8» no valen: la forma tiene que ser la real del nudo (calcar de referencia). También rechaza nudos irregulares/«churro».
 - 6-dic (Andrés): le gusta el rollo de @betaclimblab (ilustración plana cuidada, diana en la presa/el punto que importa, comparación lado a lado). Adoptar ese estilo poco a poco; la diana como recurso fijo.
 - 2026-12-06 (mosquetón): ✗ mosquetón enorme al lado del escalador; ✗ rotura que no se ve (→ acercar la cámara al romper); ✓ barras de estadística + la imagen de la carga colgando; ✓ la paradoja necesita un coche ENORME de una cinta pequeña (si no parece un llavero); los fallos no son solo por descuido: también mala suerte (cinta que gira, techo).
+- 2026-12-07 (Andrés): ✗ proponer aplazar vídeos «porque no da tiempo»: producir uno lleva ~1 h; no usar el tiempo de producción como motivo para posponer.
