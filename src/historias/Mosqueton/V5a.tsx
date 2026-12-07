@@ -4,7 +4,7 @@ import { AbsoluteFill, interpolate, useCurrentFrame, Easing } from "remotion";
 import type { P } from "../Kalymnos/comun";
 import { Persona, Soga, Destello, POSE, mix } from "../../piezas/kit";
 import { ESCALADOR } from "../Kalymnos/Muro";
-import { Mosqueton, Rotulo, Diana, T, F, cl } from "./Banco";
+import { Mosqueton, Rotulo, Diana, T, F, AMA, cl } from "./Banco";
 import { Roca, Chapa, Cinta, geoCinta, Etiqueta, enMundo, PUNTA, SENTADO, VERDE, ROJO } from "./Cinta";
 
 const HX = 380, HY = 620, SC = 0.26, SM = 0.32, ROT = -42, FS = 30; // chapa, mosquetón y fotograma de la rotura
@@ -41,12 +41,12 @@ const Caida: React.FC<{ t: number; zk?: number; sh?: number }> = ({ t, zk = 0, s
 };
 
 /** 1 · Gancho: ya cae; tensa; el mosquetón de la chapa se parte (cámara lenta). «20 kN ≈ 2.000 KG» → tachado. */
-export const MParte: React.FC<P> = () => {
-  const f = useCurrentFrame();
+const Parte: React.FC<{ b?: boolean }> = ({ b = false }) => {
+  const f0 = useCurrentFrame(), f = b ? f0 + 18 : f0; // B: arranca en el primer plano, se parte a 0,4 s
   const t = f < FS ? f : FS + (f - FS) * (f < FS + 22 ? 0.3 : 1) - (f < FS + 22 ? 0 : 22 * 0.7);
   const sh = f >= FS && f < FS + 8 ? Math.sin(f * 3) * 14 : 0;
   const tacha = interpolate(f, [FS + 2, FS + 8], [0, 1], cl);
-  const zk = interpolate(f, [FS - 4, FS, FS + 18, FS + 26], [0, 1, 1, 0], { ...cl, easing: Easing.inOut(Easing.cubic) });
+  const zk = b ? interpolate(f0, [0, 30, 40], [1, 1, 0], { ...cl, easing: Easing.inOut(Easing.cubic) }) : interpolate(f, [FS - 4, FS, FS + 18, FS + 26], [0, 1, 1, 0], { ...cl, easing: Easing.inOut(Easing.cubic) });
   return (
     <AbsoluteFill style={{ background: "#2B2F36" }}>
       <Caida t={t} sh={sh} zk={zk} />
@@ -55,9 +55,13 @@ export const MParte: React.FC<P> = () => {
           <span style={{ position: "absolute", left: -10, top: "50%", height: 16, width: `${tacha * 104}%`, background: ROJO, border: `5px solid ${T}`, borderRadius: 8, transform: "rotate(-4deg)" }} /></span>
       </div>
       {f >= FS + 6 && <Rotulo t="CAÍDA DE MEDIO METRO" top={560} k={f - FS - 6} color={ROJO} tam={72} />}
+      {f0 >= 84 && <Rotulo t="NO ES EL PESO." top={1480} k={f0 - 84} color="#fff" tam={84} />}
+      {f0 >= 100 && <Rotulo t="ES CÓMO CUELGA." top={1590} k={f0 - 100} color={AMA} tam={84} />}
     </AbsoluteFill>
   );
 };
+export const MParte: React.FC<P> = () => <Parte />;
+export const MParteB: React.FC<P> = () => <Parte b />;
 
 /** 2 · Rebobinado hasta antes de la caída y acercamiento a la chapa: la nariz, enganchada. */
 export const MRebobina: React.FC<P> = ({ pal, d }) => {

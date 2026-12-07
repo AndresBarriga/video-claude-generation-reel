@@ -47,12 +47,17 @@ export const MMira: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), f1 = pal("Uno:") ?? Math.round(d * 0.2), f2 = pal("Dos:") ?? Math.round(d * 0.5), fG = pal("techos,") ?? Math.round(d * 0.8), fRo = pal("roca.") ?? Math.round(d * 0.68);
   const roca = interpolate(f, [f2 + 4, f2 + 12, fRo - 2, fRo + 8], [0, 1, 1, 0], { ...cl, easing: Easing.inOut(Easing.cubic) });
   const sube = interpolate(f, [0, 14], [700, 0], { ...cl, easing: Easing.out(Easing.cubic) });
-  const z = interpolate(f, [fG - 8, fG + 6], [1, 0.62], { ...cl, easing: Easing.inOut(Easing.cubic) });
   const H = { x: 520, y: 640 }, s = 1.0, g = geoCinta(H.x, H.y, s, 0, false), nz = enMundo(g.p, s, 0, PUNTA), ga = enMundo(g.p, s, 0, { x: 86, y: 0 });
+  // cámara: acerca al 1 (punta), pasa al 2 (gatillo), vuelve y se aleja para la cinta larga
+  const ez = { ...cl, easing: Easing.inOut(Easing.cubic) };
+  const k1 = interpolate(f, [f1 - 2, f1 + 10], [0, 1], ez) - interpolate(f, [f2 - 6, f2 + 6], [0, 1], ez);
+  const k2 = interpolate(f, [f2 - 6, f2 + 6], [0, 1], ez) - interpolate(f, [fG - 14, fG - 2], [0, 1], ez);
+  const z = 1 + 0.45 * (k1 + k2) - 0.38 * interpolate(f, [fG - 8, fG + 6], [0, 1], ez);
+  const fx = 540 + (nz.x - 540) * k1 + (ga.x + 60 - 540) * k2, fy = H.y + (nz.y - H.y) * k1 + (ga.y - H.y) * k2;
   return (
     <AbsoluteFill style={{ background: "#2B2F36" }}>
       <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
-        <g transform={`translate(0 ${sube}) translate(540 ${H.y}) scale(${z}) translate(-540 ${-H.y})`}>
+        <g transform={`translate(0 ${sube}) translate(540 ${H.y + 260 * (k1 + k2)}) scale(${z}) translate(${-fx} ${-fy})`}>
           <Roca /><Chapa hx={H.x} hy={H.y} s={0.8} /><Cinta hx={H.x} hy={H.y} s={s} abre={roca * 0.45} largo={300 + interpolate(f, [fG + 2, fG + 14], [0, 380], cl)} goma={f >= fG ? null : "abajo"} color={f >= fG ? "#E8C53A" : "#3D7FD0"} />
           {roca > 0 && <g transform={`translate(${(1 - roca) * 260} 0)`}><path d={`M${ga.x + 24} ${ga.y - 90} Q${ga.x + 120} ${ga.y - 140} ${ga.x + 400} ${ga.y - 120} L${ga.x + 400} ${ga.y + 140} Q${ga.x + 140} ${ga.y + 150} ${ga.x + 20} ${ga.y + 60} Q${ga.x - 4} ${ga.y - 20} ${ga.x + 24} ${ga.y - 90} Z`} fill="#9C8768" stroke={T} strokeWidth={10} /><text x={ga.x + 230} y={ga.y + 30} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={110} fill={ROJO} stroke={T} strokeWidth={10} paintOrder="stroke">✕</text></g>}
           <Pip x={nz.x + 90} y={nz.y - 40} n="1" k={f - f1 + 4} /><Pip x={ga.x - 230} y={ga.y + 40} n="2" k={f - f2 + 4} />
@@ -84,6 +89,7 @@ export const MCierre: React.FC<P> = ({ pal, d }) => {
       </svg>
       <div style={{ position: "absolute", top: 1130, width: 1080, ...txt(VERDE, 100) }}>20 kN ✓</div>
       {f >= fS - 2 && <div style={{ position: "absolute", top: 1260, width: 1080, ...txt("#fff", 84) }}>SI CUELGA BIEN.</div>}
+      {f >= fM + 12 && <div style={{ position: "absolute", top: 1680, width: 1080, ...txt("#fff", 44) }}>Y GUÁRDALO PARA TU PRÓXIMA VÍA</div>}
       {f >= fM - 2 && <div style={{ position: "absolute", top: 1540, left: 140, width: 800, padding: "26px 0", borderRadius: 60, background: "#fff", border: `8px solid ${T}`, ...txt(T, 42), WebkitTextStroke: "0px", transform: `scale(${interpolate(f, [fM - 2, fM + 6], [0.6, 1], cl)})` }}>➤ Mándaselo a quien chapa sin mirar</div>}
     </AbsoluteFill>
   );

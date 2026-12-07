@@ -1,0 +1,25 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  {"nombre": "musica", "inicio": {"escena": 0}, "fin": {"escena": "mCierre", "final": true}, "volumen": 0.1, "bucle": true, "fundido": [0.05, 0.8]},
+  {"nombre": "viento", "inicio": {"escena": 0}, "fin": {"escena": "mPartes"}, "volumen": 0.25, "bucle": true, "fundido": [0.05, 0.3]},
+  {"nombre": "zas", "inicio": {"escena": 0, "mas": 0.05}, "duracion": 0.6, "volumen": 0.8},
+  {"silencio": true, "inicio": {"escena": 0, "mas": 0.62}, "duracion": 0.35},
+  {"nombre": "chasquido", "inicio": {"escena": 0, "mas": 0.98}, "duracion": 1.2, "volumen": 1, "ignoraSilencio": true},
+  {"nombre": "caida", "inicio": {"escena": 0, "mas": 1.9}, "duracion": 1.2, "volumen": 0.6},
+  {"nombre": "zas", "inicio": {"escena": "mRebobina"}, "duracion": 0.6, "volumen": 0.7},
+  {"nombre": "clic", "inicio": {"escena": "mPartes", "palabra": "nariz"}, "duracion": 0.3, "volumen": 0.6},
+  {"nombre": "clic", "inicio": {"escena": "mPartes", "palabra": "chapa,"}, "duracion": 0.3, "volumen": 0.6},
+  {"nombre": "tintineo", "inicio": {"escena": "mKn", "palabra": "Bien"}, "duracion": 0.5, "volumen": 0.5},
+  {"nombre": "tintineo", "inicio": {"escena": "mKn", "palabra": "través,"}, "duracion": 0.5, "volumen": 0.5},
+  {"nombre": "tintineo", "inicio": {"escena": "mKn", "palabra": "nariz,"}, "duracion": 0.5, "volumen": 0.5},
+  {"nombre": "chasquido", "inicio": {"escena": "mKn", "palabra": "llega.", "mas": -0.2}, "duracion": 1, "volumen": 0.9},
+  {"nombre": "zas", "inicio": {"escena": "mCuando", "palabra": "prisa,"}, "duracion": 0.5, "volumen": 0.6},
+  {"nombre": "roce", "inicio": {"escena": "mCuando", "palabra": "techos"}, "duracion": 1, "volumen": 0.5},
+  {"nombre": "clic", "inicio": {"escena": "mMira", "palabra": "Uno:"}, "duracion": 0.3, "volumen": 0.6},
+  {"nombre": "clic", "inicio": {"escena": "mMira", "palabra": "Dos:"}, "duracion": 0.3, "volumen": 0.6},
+  {"nombre": "zas", "inicio": {"escena": "mMira", "palabra": "techos,"}, "duracion": 0.5, "volumen": 0.5},
+  {"nombre": "golpe", "inicio": {"escena": "mCierre", "mas": 0.4}, "duracion": 0.6, "volumen": 0.8},
+  {"nombre": "clic", "inicio": {"escena": "mCierre", "palabra": "Mándaselo"}, "duracion": 0.6, "volumen": 0.6}
+ ]
+}
