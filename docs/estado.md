@@ -1,0 +1,37 @@
+# Estado (qué toca ahora; se reescribe, no se acumula · 7-dic)
+
+## La cuenta
+- @ultimo.pegue · «Último pegue · escalada segura». ~6.200 seguidores (3-dic). Instagram principal; TikTok y YouTube Shorts con el mismo archivo (1–5 % del alcance de IG).
+- Objetivo: seguidores. Experimento de tiempo libre, sin carga fija. Audiencia: escaladores de cuerda (79 %), nivel medio, mayoría hombres, muchos de Chile/Latinoamérica.
+- Qué funciona (datos): información de seguridad con cuerda = seguidores; historias reales con peligro = alcance y skip bajo. Tras una semana floja (skip ~40 %), Kalymnos (historia real + consejos) volvió a skip ~23 %.
+
+## Estrategia vigente
+1. Vídeos que funcionan: mezcla de información útil y 1–2 historias con peligro por semana; nunca dos del mismo tema seguidos.
+2. Recursos gratis, uno tras otro (piezas pequeñas, valor real): ya está la guía de reuniones (REUNION, ultimo-pegue.pages.dev/reuniones/); siguiente candidato, checklist de primera salida a roca (ROCA). Con 4–5 recursos, web con todos; después, guías de pago o material.
+3. Historias de Instagram para conocer a la audiencia (preguntar → resultados → vídeo), sin calendario fijo.
+4. Marcas y producto propio: abiertos, más adelante.
+
+## Semana 7–13 dic (orientativa; decide Andrés)
+- dom 6 ✓ Nudo a medias (Lynn Hill) · lun 7 ✓ Mosquetón (subido por automatización).
+- Gobright en Potrero Chico (historia): propuesta hecha; faltan los cambios de la rúbrica y tu OK.
+- Partner check «Encuentra el fallo» (juego): borrador sin voz; faltan los cambios de la rúbrica y tu OK al texto.
+- Reuniones (E93, «Comenta REUNION»): regrabar voz con el gancho nuevo; verificar «pueden cortarte la cuerda mientras te bajan».
+- Colchón objetivo: 2 vídeos terminados.
+
+## Cola (máx. 10, en orden; el almacén está en `docs/ideas/`)
+1. Gobright en Potrero Chico (historia; rápel simultáneo).
+2. Partner check «Encuentra el fallo» (juego; asegurador).
+3. Reuniones E93 (información + recurso REUNION).
+4. Factor de caída: «una caída de 4 m puede pegar más que una de 10» (dato que choca; verificar).
+5. Por qué alargar cintas (gancho: una cinta que se rompe; Andrés recuerda un caso real: buscarlo; qué vale y qué no para alargar).
+
+## Pruebas en curso (se miden en la ficha de cada vídeo)
+- Titular en el fotograma 0 (N7): sí/no frente a skip.
+- Rúbrica del gancho: nota frente a skip real (¿predice?).
+- Reels de prueba solo antes de publicar (N16): pocos datos todavía.
+
+## Pendientes
+- Enlaces de los reels del Nudo y del Mosquetón → `datos/ig-map.json` (sin ellos no entran sus métricas).
+- Push de los commits locales (con OK de Andrés).
+- Análisis de métricas a fondo (Andrés: más adelante).
+- Reorganización del repo: manual nuevo (este), mover el resto a `registro/` y `evidencia/`, críticos nuevos, `/propuesta`, CLAUDE.md corto.
