@@ -1,6 +1,12 @@
-# Normas (se cumplen siempre; cada una con su porqué)
+# Normas y guías
 
-Si una norma choca con lo que pide Andrés para un vídeo concreto, manda Andrés para ese vídeo. Las normas se cambian en la revisión semanal, con datos, y se apunta en `registro/decisiones.md`.
+Hay dos clases, para que el manual ayude sin volverse una fábrica de vídeos iguales:
+- **Duras (no se saltan):** N2 verdad · N10 sentido de tres formas · N15 puertas · N17 correcciones → reglas · N18 no rehacer ni subir sin preguntar · N19 nombres. Son las que protegen la credibilidad y la confianza de Andrés.
+- **Guías (todo lo demás):** lo que suele funcionar. Se pueden saltar **diciendo por qué** en la propuesta. Una guía que se salta a menudo y sale bien se cambia.
+
+**Variedad a propósito:** uno de cada ~4 vídeos prueba algo nuevo (formato, estructura, estilo) y se apunta como prueba. No dos vídeos seguidos con la misma estructura. Si un vídeo «cumple todo» pero se parece demasiado a los anteriores, se dice.
+
+Si una norma choca con lo que pide Andrés para un vídeo concreto, manda Andrés. Normas y guías se cambian en la revisión semanal, con datos, y se apunta en `registro/decisiones.md`.
 
 ## Contenido
 **N1 · Mensaje primero.** Antes de ganchos o estructura, cinco líneas: qué mensaje, qué problema tiene el espectador, qué valor se lleva, cómo le ayuda y en qué situación se reconoce en 1 s. Si no salen, no hay vídeo.
@@ -24,7 +30,7 @@ Si una norma choca con lo que pide Andrés para un vídeo concreto, manda André
 **N7 · Titular grande en el fotograma 0 (recomendado).** Lo que está en juego o la paradoja, legible en miniatura y sin sonido.
 *Por qué:* Andrés cree que ayuda y los datos no lo contradicen (aparece en buenos y malos: decide lo demás). Se apunta en la ficha para medirlo.
 
-**N8 · Gancho puntuado.** Contraste en una línea, 5 aperturas con 2–3 tipos distintos, rúbrica ≥ 11/14 y las 4 preguntas (`gancho.md`).
+**N8 · Gancho puntuado.** Contraste en una línea, 5 aperturas con 2–3 tipos distintos, rúbrica (orientación ≥ 11/14, no es un corte) y las 4 preguntas (`gancho.md`).
 
 **N9 · Retención.** Bucle abierto antes de 5 s que se cierra al final; segundo gancho a mitad; si hay lista, la más sorprendente al final y anunciada («la tercera casi nadie la sabe»); progreso visible (1/3, contador). Primera palabra hablada en ≤ 0,3 s.
 

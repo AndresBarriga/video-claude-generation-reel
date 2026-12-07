@@ -10,7 +10,7 @@ El gancho decide el alcance: los vídeos que pasan de 60K conservan ≥ 70 % a l
    - **Confusión:** ¿lo repite alguien cansado que no escala? (sin jerga en la 1.ª frase)
    - **Irrelevancia:** ¿va de él o de nosotros?
    - **Desinterés:** ¿hay hueco entre lo que cree y lo que va a ver?
-4. **Puntúa con la rúbrica** (≥ 11/14) y apúntala en la ficha junto al skip real después: así sabremos si la rúbrica acierta.
+4. **Puntúa con la rúbrica** y apúntala en la ficha junto al skip real después: así sabremos si acierta. No es un corte: por debajo de 11/14 se dice y se propone cómo subirla; decide Andrés.
 
 ## Tipos (por lo que más se repite entre éxitos: 6 fuentes + nuestro radar + nuestro skip)
 | Tipo | Ejemplo | Nuestro uso |
@@ -25,7 +25,7 @@ El gancho decide el alcance: los vídeos que pasan de 60K conservan ≥ 70 % a l
 | **«Deja de…»** | «Stop pulling so hard» | Técnica; en seguridad suena a sermón |
 Mejor combinación vista: **peligro en la imagen + contraste en la voz**.
 
-## Rúbrica (0–2 cada una; producir con ≥ 11/14)
+## Rúbrica (0–2 cada una; orientación ≥ 11/14)
 | | 0 | 1 | 2 |
 |---|---|---|---|
 | 1 Fotograma 0 | quieto, título o contexto | algo pasa | peligro/acción en marcha, plano cerrado |
