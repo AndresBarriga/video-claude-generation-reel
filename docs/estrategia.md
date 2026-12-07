@@ -39,11 +39,7 @@ Contexto: E15 189K vistas / 134K espectadores → 62 seguidores (0,05 %). Llega 
 
 ## Próximos días (actualizado 2-dic, vigente)
 Detalle de la serie de la reunión en `docs/ideas/reuniones.md`; candidatos evaluados en `docs/ideas/escalada.md` (2-dic). Andrés decide fechas.
-- **mié 2:** E86 maniobra · **jue 3:** E90 palo · **vie 4 (cambio 4-dic):** **E92 v2 Lynn Hill + comprobar el nudo** (producido).
-- **sáb 5 (cambio 4-dic, Andrés):** **E91 Kalymnos v4** (producido). La guía de reuniones se mueve con él: historia del sábado `recurso/tarjeta-reuniones/social/historia-kalymnos.png` («¿Te fías de esa reunión? Después de Kalymnos…», REUNION en el reel de Kalymnos o enlace en bio). Si LinkDM no admite la palabra REUNION en ese post, usar solo el enlace.
-- **E93 reuniones: aplazado** (5.º vídeo seguido de reuniones; skip alto en la serie). Gancho nuevo ya en el guion (voz por regrabar) y falta verificar «pueden cortarte la cuerda mientras te bajan». Publicar dentro de ≥1 semana, después de 2 vídeos de otro tema, con «Comenta REUNION».
-- ~~dom 6:~~ **E94 «¿Cuánto aguanta? #1 el mosquetón»** — serie de material con objetos (coche que cuelga, «¿cuánto crees que aguanta ahora?») en vez de kN; cifras verificadas en `videos/escalada/E75/propuesta.md`. Siguientes de la serie: arnés/portamaterial, cinta, cuerda/arista.
-- ~~lun 7:~~ (E91 pasa al domingo) **Kalymnos mezclado con aprendizaje** (episodio de la chapa: qué mirar junto al mar, dejar material y avisar; 316L, no «deja la última cinta y te salvas»).
+- **Semana 7–13 dic (7-dic):** dom 6 ✓ E92 nudo Lynn Hill (subido) · **mar 8:** E94 mosquetón (montado) · **mié 9:** E95 Gobright/Potrero Chico como historia (rápel simultáneo; propuesta pendiente) · **jue 10:** E93 reuniones con «Comenta REUNION» (regrabar voz; verificar «pueden cortarte la cuerda mientras te bajan») · vie–dom: hueco (partner check «Encuentra el fallo» para la semana siguiente).
 - **Arranques (2-dic):** en el fotograma 0, tú + situación + el error visible sin sonido (pantalla partida si hace falta) + algo en juego (altura/cifra). El «tú» solo no baja el skip (mediana 28,5 % vs 28,9 %).
 - **Pendiente técnico:** asociar E85 y E89 en `datos/ig-map.json` (sus reels no entran en métricas).
 
