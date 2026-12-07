@@ -6,7 +6,7 @@ Confianza: alta = ≥2 cuentas y ≥5 reels orgánicos · media = 1–2 cuentas 
 | Patrón | Dónde (evidencia) | Por qué funciona | ¿Repetir? | Confianza |
 |---|---|---|---|---|
 | Gancho de reatribución «No eres débil / no es X: es tu Y» | climb_at_life (6 reels, 8–187×: apretar, techo, salida del techo, lance, agarre, pies), boldr (3/3: puerta, tirar, deadpoint, 6×), levitation (dominadas 16,8×, antagonistas 6,6×); orgánicos | Quita la culpa y promete un arreglo fácil; el espectador se reconoce en 1 s | **Sí**: serie «No eres débil» | **Alta** (3 cuentas, 11 reels) |
-| Medidor sobre el cuerpo (barra de energía del brazo, Nm, m/s, HUD de seguimiento «01/03») | boldr 3/3, climb_at_life 6/6 | La causa se ve como número que cambia; progreso visible | **Sí**: barra de energía/fuerza en el muñeco | **Alta** (2 cuentas, 9 reels) |
+| Medidor sobre el cuerpo (barra de energía del brazo, Nm, m/s, HUD de seguimiento «01/03») | boldr 5/5, climb_at_life 6/6 | La causa se ve como número que cambia; progreso visible | **Sí**: barra de energía/fuerza en el muñeco | **Alta** (2 cuentas, 9 reels) |
 | Analogía de casa para el término técnico (cajón, mesa, caña de pescar, ganchos/cadenas/muelles) | climb_at_life (5), diariodeescalada_ dedos | Se entiende sin saber jerga; hace recordable el arreglo | **Sí** | **Alta** |
 | Estudio con cifra convertido en gráfico | climb_at_life (Grenoble, sensores, Bielefeld), diariodeescalada_ (depresión 6,9×) | Prueba + «¿cómo que…?» a mitad | **Sí**, verificado; uno por vídeo (el reel con dos estudios es el más flojo) | **Alta** |
 | Fallo ya ocurriendo en 0–3 s (caída, ✗ roja) → «◀◀ rebobina» / ✓ arreglo | boldr (2 con REWIND, 6×), verticalnetwork (3 con ✗/✓, 4,7–11,9×) | Clímax en el s 1; el resto es «¿por qué?» | **Sí**: idea «bien o mal» y rebobinado | Media (verticalnetwork es grande y persona real) |
@@ -26,7 +26,12 @@ Confianza: alta = ≥2 cuentas y ≥5 reels orgánicos · media = 1–2 cuentas 
 | Coach o persona a cámara | levitation (5), verticalnetwork (3), paradigm | Autoridad de la persona; el gancho sí se copia | **No** el formato; **sí** sus ganchos | — |
 | Promo de app/curso en el pie | climb_at_life, verticalnetwork | No mueve cifras | Irrelevante | — |
 
-## 2026-12-07 · Sin análisis: `docs/radar.md` sigue con fecha 2026-11-30 (la Action «Radar de virales» no ha regenerado esta semana); revisar la Action.
+## 2026-12-07 · @boldr.climbing, 5 outliers (2 nuevos: cadera 5,6× y romos 3,8×) + alta de @sendsmaster
+- **Kit idéntico en los 5** (25–34 s, 3,9k seg.): titular de culpa reatribuida («no es la presa / no eres débil: Carl está mal colocado») → medidor sobre el cuerpo → «THE FIX» → cifra de cierre. El motor es repetible y no depende del tamaño.
+- **Nuevo: el problema como hueco medible** («14 cm short» → «+17 cm»): el espectador ve que el arreglo cierra el hueco. Medidores sobre el cuerpo pasan a 5/5 en boldr.
+- **El más flojo (romos 3,8×) es el único que abre estático** y el único sin envío de identidad (solo «guárdalo»). n=1, pero cuadra con «fallo en movimiento en 0–3 s» y «el amigo que…».
+- **Duración:** todos 25–34 s; nuestro formato de información va a 45–60 s. Candidata a prueba: una versión de ≤35 s del mismo formato.
+- `docs/radar.md` sí se regeneró hoy (7-dic); la nota anterior de «sin análisis» queda superada.
 
 ## 2026-11-30 · 25 outliers desmontados (`radar/*/analisis.md`; 5 sin vídeo)
 - La reatribución «no es X, es tu Y» pasa a **alta**: 3 cuentas, 11 reels orgánicos, también en español (levitation 16,8× con «20 dominadas y te caes en el mismo bloqueo»).
