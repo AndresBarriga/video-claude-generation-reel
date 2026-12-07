@@ -101,3 +101,4 @@ Lo vigente está resumido en `docs/estrategia.md`.
 - 2026-12-04 · Kalymnos: la guía de reuniones va en el comentario fijado («Comenta REUNION»), sin tocar el vídeo; historia del sábado = historia-kalymnos.png.
 - 2026-12-06: plantilla de ganchos en docs/ganchos.md; rellenarla en cada guion antes del resto.
 - 2026-12-07: banco de ganchos reales del nicho en docs/banco-ganchos.md (6 moldes, sacados del radar); cada guion elige molde y escribe 5 aperturas con 2–3 moldes.
+- 2026-12-07: evaluados repos de ganchos; se adopta el método de Kallaway (4 fallos, contraste, formato «mago») vía hook-master-skill (MIT); se descartan listas sin datos y repos no comerciales. Validación: A/B con reels de prueba > skip propio por molde > outliers vs media de su cuenta.
