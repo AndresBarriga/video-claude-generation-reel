@@ -32,6 +32,6 @@
 
 ## Pendientes
 - Asociar el Mosquetón en `datos/ig-map.json` cuando la Action lo detecte (las Actions detectan los reels nuevos solos; solo hay que poner qué vídeo es).
-- Push de los commits locales (con OK de Andrés).
 - Análisis de métricas a fondo (Andrés: más adelante).
-- Reorganización del repo: manual nuevo (este), mover el resto a `registro/` y `evidencia/`, críticos nuevos, `/propuesta`, CLAUDE.md corto.
+- ✓ Reorganización hecha (7-dic). Queda: que el dashboard lea la cola de aquí (ahora usa `datos/plan.json`, desfasado) y muestre tipo de gancho, rúbrica, titular y prueba.
+- Revisión semanal automática: lunes 10:23 (primera, 14-dic); contestar el brief.
