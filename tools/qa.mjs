@@ -99,7 +99,7 @@ if (fs.existsSync(sonPath)) {
   }
 }
 
-// Formato fijo (docs/formato.md): guion con "formato": "fijo" y cada escena con "bloque". Desde el 19-nov no es estricto (Andrés):
+// Formato fijo (docs/evidencia/formato.md): guion con "formato": "fijo" y cada escena con "bloque". Desde el 19-nov no es estricto (Andrés):
 // solo es fallo un gancho que no esté o un reencuadre tardío; lo demás (giro, cifras, CTA) son avisos.
 if (g.formato === "fijo") {
   const esc = (d?.escenas ?? g.escenas), bl = (b) => esc.find((e) => e.bloque === b);

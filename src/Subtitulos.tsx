@@ -6,7 +6,7 @@ import type { Palabra } from "./tipos";
 /** Subtítulos palabra a palabra: grupos de 3-4 palabras, la palabra activa resaltada. */
 const norm = (w: string) => w.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-zñ0-9%]/g, "");
 
-/** Formato fijo (19-nov, docs/formato.md): arriba, 2–5 palabras que aparecen al decirse; lo dicho en gris,
+/** Formato fijo (19-nov, docs/evidencia/formato.md): arriba, 2–5 palabras que aparecen al decirse; lo dicho en gris,
  *  la palabra que suena en blanco; las palabras CLAVE (lista `claves`) en un recuadro con tiradores. */
 const Arriba: React.FC<{ palabras: Palabra[]; claves: string[]; t: number }> = ({ palabras, claves, t }) => {
   const grupos: Palabra[][] = [];

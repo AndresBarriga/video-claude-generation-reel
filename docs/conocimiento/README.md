@@ -34,4 +34,4 @@ Historias y dilemas (Tocando el vacío, Revol, Everest…) no son consejos: est�
 E3, E6, E30, E31/E31B/E32, E50 (humor); E14, E15, E34, E35, E36, E40, E53, E54, E55, E56, E65 (historias/dilemas; ver `docs/ideas/historias.md`); E48 (caso Kalymnos).
 
 ## Huecos (temas pedidos o a medias, sin vídeo)
-Bajarte a mitad de vía y recuperar el material · chapaje en Z · comunicación con quien asegura (comprobar cómo se enseña en España) · mosquetones, cuernos y anillas gastadas · calentamiento · cómo caer en bloque. Ver `docs/estrategia.md` (Próximos días).
+Bajarte a mitad de vía y recuperar el material · chapaje en Z · comunicación con quien asegura (comprobar cómo se enseña en España) · mosquetones, cuernos y anillas gastadas · calentamiento · cómo caer en bloque. Ver `docs/estado.md` (Próximos días).

@@ -25,9 +25,9 @@ if (fs.existsSync(dir)) for (const id of fs.readdirSync(dir)) {
   if (m) estados[id] = m[1].trim();
 }
 
-// Hipótesis (docs/aprendizajes.md)
+// Hipótesis (docs/registro/hipotesis.md)
 const ids = (s) => [...new Set(s.match(/\bE\d+[A-Z]?(?:-[A-Z])?\b/g) || [])];
-const hipotesis = read('docs/aprendizajes.md').split('\n').filter((l) => /^\|\s*H\d+/.test(l)).map((l) => {
+const hipotesis = read('docs/registro/hipotesis.md').split('\n').filter((l) => /^\|\s*H\d+/.test(l)).map((l) => {
   const c = l.split('|').slice(1, -1).map((s) => s.trim());
   return { id: c[0], h: c[1], fav: c[2], con: c[3], ref: c[4], estado: c[5].split('(')[0].trim(), estadoNota: (c[5].match(/\((.+)\)/) || [])[1] || '', favIds: ids(c[2]), conIds: ids(c[3]) };
 });
@@ -84,7 +84,7 @@ const html = `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta n
 </div>
 <div id="pg-plan" hidden></div>
 <div id="pg-crit" hidden></div>
-<footer class="sub">Fuentes: datos/claves.json · datos/ig-diario.json · datos/publicados.csv · datos/cuenta.json · datos/pruebas.json · datos/videos.json · datos/criterios.json · datos/notas-critico.json · datos/plan.json · docs/aprendizajes.md · docs/viralidad.md · docs/ideas/escalada.md · fichas · Regenerar: <code>npm run dashboard</code> · Medir: <code>npm run medir -- E15 vistas=… seg=…</code></footer>
+<footer class="sub">Fuentes: datos/claves.json · datos/ig-diario.json · datos/publicados.csv · datos/cuenta.json · datos/pruebas.json · datos/videos.json · datos/criterios.json · datos/notas-critico.json · datos/plan.json · docs/registro/hipotesis.md · docs/evidencia/viralidad.md · docs/ideas/escalada.md · fichas · Regenerar: <code>npm run dashboard</code> · Medir: <code>npm run medir -- E15 vistas=… seg=…</code></footer>
 </main>
 <aside id="drawer" class="drawer" hidden></aside>
 <script type="application/json" id="data">${json}</script>

@@ -3,7 +3,7 @@ Fuente: github.com/social-media-skills/skills (MIT, 106 skills genéricas; depen
 
 ## Ya aplicado
 - Perfil = página de aterrizaje: nombre con palabra clave buscable, bio quién/qué/por qué, fijados = lo que convierte (cambiado 25-nov).
-- Gancho sin sonido y plantilla de pie de foto → `docs/formato.md` §8.
+- Gancho sin sonido y plantilla de pie de foto → `docs/evidencia/formato.md` §8.
 
 ## Para aplicar ya
 - **Originalidad (instagram-growth, reels-script):** Instagram no recomienda contenido repetido; resubir mucho (la fuente cita «10+ en 30 días») puede excluir **toda la cuenta** de recomendaciones. Riesgo directo para la cuenta EN (7 reels traducidos con los mismos fotogramas) → encaja con las 27 vistas del 1.er reel. TikTok/Shorts: subir siempre el archivo limpio, sin marca de agua.

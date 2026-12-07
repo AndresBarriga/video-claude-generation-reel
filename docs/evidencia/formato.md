@@ -1,6 +1,6 @@
 # Formato fijo (19-nov, Andrés: «adoptar todo»)
 
-Sale del análisis de las referencias de @pin_v1ew (pies de gato) y @diariodeescalada_ (poleas, antebrazos, depresión), apuntadas en `docs/referencias.md`. Son los mismos temas que nuestros E39 y E43 y tienen 10–100× más vistas: **la diferencia es de ejecución y formato, no de tema**.
+Sale del análisis de las referencias de @pin_v1ew (pies de gato) y @diariodeescalada_ (poleas, antebrazos, depresión), apuntadas en `docs/evidencia/referencias.md`. Son los mismos temas que nuestros E39 y E43 y tienen 10–100× más vistas: **la diferencia es de ejecución y formato, no de tema**.
 
 ## 1. Patrones de las referencias (todos)
 **Tema**
@@ -146,7 +146,7 @@ Mantenemos nuestra animación, los personajes, el humor y el kit. Cambia el **fo
 - **Para nosotros:** nuestro público es de cuerda y seguridad, de nivel medio (no compite con su vol. 1). Embudo: «Comenta CUERDA» → DM automático con una checklist gratis (imán) → correo → guía de pago («De rocódromo a roca: cuerda sin miedo»). Falta: herramienta de DM automático, la checklist y la guía.
 
 ## 5. Plan de implantación
-1. **Normas:** CLAUDE.md («Cada guion»), `docs/viralidad.md` (tabla nueva con los mínimos), `docs/guia-visual.md`, el crítico y `npm run qa` (que compruebe los mínimos medibles).
+1. **Normas:** CLAUDE.md («Cada guion»), `docs/evidencia/viralidad.md` (tabla nueva con los mínimos), `docs/evidencia/guia-visual.md`, el crítico y `npm run qa` (que compruebe los mínimos medibles).
 2. **Herramientas:** subtítulos arriba con karaoke y recuadro; kit infográfico; filtro de rayos X; música de fondo continua por defecto; CTA con la hoja de enviar animada; plantilla de estructura (escenas 1–9 con nombres fijos en `guion.json`).
 3. **Contenido:** banco de analogías y de estudios verificados por tema; las ideas de la cola se reescriben al formato.
 4. **Cuenta:** bio con promesa, portadas con título, plantilla de descripción (1.ª línea = gancho personal).

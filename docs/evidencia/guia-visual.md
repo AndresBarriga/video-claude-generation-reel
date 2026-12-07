@@ -3,14 +3,14 @@
 Objetivo: que cada fotograma aguante comparación con las cuentas de referencia (numerosdepareja, dasdingo, resultaaquee). Si un fotograma no la aguanta, no se enseña.
 
 ## Identidad de la cuenta (norma fija, no se cambia por vídeo)
-Esto es lo que hace reconocible la cuenta en el feed. Todo vídeo nuevo lo cumple; si alguna vez hay que romperlo, se decide en el chat de Estrategia y se anota en `docs/decisiones.md`.
+Esto es lo que hace reconocible la cuenta en el feed. Todo vídeo nuevo lo cumple; si alguna vez hay que romperlo, se decide en el chat de Estrategia y se anota en `docs/registro/decisiones.md`.
 - **Personajes con cara y expresión.** Las caras son la firma de la cuenta. Lo fijo es el **estilo**, no los personajes: cada vídeo tiene su reparto. Estilo de `src/piezas/Escalador.tsx`: cabeza redonda de piel cálida, casco de color, dos ojos + boca, cuerpo de bloques redondeados con extremidades gruesas, guantes y botas oscuros, sombra en el suelo. Las emociones se cuentan con la cara (miedo, dolor, esfuerzo, alivio, ojos cerrados) y la postura, nunca con iconos ni símbolos. Siempre hay al menos una cara reaccionando en cada escena con personajes.
 - **Reparto variado, mismo estilo.** Cambia en cada vídeo: género, edad, pelo, tono de piel, ropa, casco o gorro, complexión, gafas, barba… Mismo dibujo (proporciones, trazo, caras), personas distintas. Joe (rojo, casco amarillo) y Simon (azul petróleo, casco blanco) son de E15, no protagonistas de la cuenta. En historias reales se presenta a cada personaje con su nombre en una etiqueta de su color la primera vez que sale. En vídeos de identidad, que el espectador pueda verse en alguno (variedad de perfiles).
-- **La cuerda naranja (`#FF6A1F`) es el hilo conductor.** Es el único naranja intenso de la paleta: une a los personajes, marca la tensión y, cuando se rompe, se ve deshilachada. Subtítulos (desde 19-nov): palabra que suena en blanco y lo dicho en gris; el naranja queda para el recuadro de la palabra clave (`docs/formato.md`). En mascotas el equivalente es la correa verde.
+- **La cuerda naranja (`#FF6A1F`) es el hilo conductor.** Es el único naranja intenso de la paleta: une a los personajes, marca la tensión y, cuando se rompe, se ve deshilachada. Subtítulos (desde 19-nov): palabra que suena en blanco y lo dicho en gris; el naranja queda para el recuadro de la palabra clave (`docs/evidencia/formato.md`). En mascotas el equivalente es la correa verde.
 - **Paleta.** Fríos de montaña (azules noche, gris nieve, hielo) + naranja de acento; los cálidos (arena, atardecer, fuego) solo para alivio o final. Nada de violetas brillantes, neón ni degradados de interfaz.
 - **Tipografía.** Bricolage Grotesque 800 para rótulos, contadores y subtítulos; Figtree 700 para textos secundarios. Subtítulos con contorno oscuro grueso.
 - **Apertura en tensión.** El primer fotograma ya es la acción en primer plano y en movimiento (una mano, una cuerda, una cara). La primera frase hablada es el gancho y en pantalla es el propio subtítulo, desde el fotograma 0: **sin rótulo aparte** (19-nov, todos los vídeos). Nada de presentaciones, logos ni contexto antes del gancho.
-- **Cierre.** En información, CTA fijo de `docs/formato.md` (guardar + «mándaselo a ese que dice…», hablado, ≤4 s, imagen en movimiento). En historias, cierre en bucle: la última escena repite el plano y el rótulo de la primera para que el vídeo empalme consigo mismo, y cierra con una pregunta al espectador que invite a mandárselo a alguien.
+- **Cierre.** En información, CTA fijo de `docs/evidencia/formato.md` (guardar + «mándaselo a ese que dice…», hablado, ≤4 s, imagen en movimiento). En historias, cierre en bucle: la última escena repite el plano y el rótulo de la primera para que el vídeo empalme consigo mismo, y cierra con una pregunta al espectador que invite a mandárselo a alguien.
 - **Sonido.** Cada vídeo lleva capa de efectos (`sonido.json`, ver `docs/sonido.md`): ambiente constante, un sonido-firma en el momento clave y un silencio justo después.
 
 ## Arranque (1-dic, Andrés: los 4 últimos con skip > 30 %)
@@ -49,14 +49,14 @@ Los que retienen (E63 16 %, E6, E15, E46) abren con el objeto o la persona enorm
 - Tres planos: fondo (cielo/montaña, poco contraste), medio (escena), primer plano (nieve, roca, cuerda) que enmarca.
 - Luz: un degradado de cielo + sombra proyectada simple bajo personajes y objetos.
 - Textura sutil (grano o ruido al 3–5 %) para evitar el "vector plano de plantilla".
-- Zona segura 1080×1920 (actualizada 25-nov, ver `docs/formato.md` §9): nada importante en los **250 px superiores** ni en los **350 px inferiores** (botones y pie de foto). Texto, caras y acción en el centro; lo clave, dentro del recorte 3:4 central (y≈240–1680), que es lo que se ve en la cuadrícula del perfil.
+- Zona segura 1080×1920 (actualizada 25-nov, ver `docs/evidencia/formato.md` §9): nada importante en los **250 px superiores** ni en los **350 px inferiores** (botones y pie de foto). Texto, caras y acción en el centro; lo clave, dentro del recorte 3:4 central (y≈240–1680), que es lo que se ve en la cuadrícula del perfil.
 
 ## Color
 - Paleta por vídeo de 5–6 colores + el color-hilo (cuerda, correa…). Prohibido: degradados violeta/azul con brillo, neón sobre negro, glassmorphism, etiquetas "// 01", interfaces de dashboard.
 - Escalada: fríos de montaña + acento naranja. Mascotas: cálidos de casa + acento verde.
 
 ## Texto en pantalla
-- **Desde el 19-nov (formato fijo):** subtítulo **arriba**, 2–5 palabras, karaoke (dicho = gris, sonando = blanco), **palabra clave en recuadro**. Los datos van dentro de su gráfico, con etiqueta en versalitas; nada de rótulos grandes compitiendo con el subtítulo. Composición en la franja media (libre de botones de IG y descripción). Detalle en `docs/formato.md`.
+- **Desde el 19-nov (formato fijo):** subtítulo **arriba**, 2–5 palabras, karaoke (dicho = gris, sonando = blanco), **palabra clave en recuadro**. Los datos van dentro de su gráfico, con etiqueta en versalitas; nada de rótulos grandes compitiendo con el subtítulo. Composición en la franja media (libre de botones de IG y descripción). Detalle en `docs/evidencia/formato.md`.
 - Subtítulos palabra a palabra, contorno oscuro, palabra activa en color-hilo. Máx. 4 palabras por bloque.
 - Rótulo superior solo para **datos** (cifra, lugar, tiempo). Nunca repite lo que dice la voz.
 - Cifras animadas (contadores) cuando una cifra es el clímax.

@@ -1,6 +1,6 @@
 # Banco de ganchos (7-dic)
 
-Ganchos reales de nuestro nicho que funcionaron muy por encima de su cuenta. Fuente: `datos/radar.json` (30-nov, 14 cuentas, 60 días). «×» = vistas / mediana de la cuenta. **Ojo:** es la 1.ª línea del pie, que casi siempre repite la 1.ª frase del vídeo, pero no es la transcripción. Se usan como molde: estructura sí, texto nunca (ver `docs/decisiones.md`, 23-nov). Complementa `docs/ganchos.md` (cómo elegir y comprobar) y `docs/radar-analisis.md`.
+Ganchos reales de nuestro nicho que funcionaron muy por encima de su cuenta. Fuente: `datos/radar.json` (30-nov, 14 cuentas, 60 días). «×» = vistas / mediana de la cuenta. **Ojo:** es la 1.ª línea del pie, que casi siempre repite la 1.ª frase del vídeo, pero no es la transcripción. Se usan como molde: estructura sí, texto nunca (ver `docs/registro/decisiones.md`, 23-nov). Complementa `docs/evidencia/ganchos.md` (cómo elegir y comprobar) y `docs/evidencia/radar-analisis.md`.
 
 ## 1 · Reatribución: «No es X. Es Y» (el motor que más se repite)
 | × | Cuenta | Gancho |
@@ -100,4 +100,4 @@ Se apunta en la propuesta y en la ficha (molde + nota + skip real) para ver si l
    - Desinterés: ¿hay hueco entre lo que cree y lo que verá?
 4. **Preguntas como gancho** solo si no se pueden contestar «no» y pasar.
 5. **Prueba A/B** cuando haya dos aperturas buenas (render de la 1.ª escena: barato).
-6. **Tras publicar:** anotar molde + skip en la ficha; a las 4–5 publicaciones por molde, sacar conclusión en `docs/aprendizajes.md`.
+6. **Tras publicar:** anotar molde + skip en la ficha; a las 4–5 publicaciones por molde, sacar conclusión en `docs/registro/hipotesis.md`.

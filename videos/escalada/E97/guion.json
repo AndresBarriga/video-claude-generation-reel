@@ -1,0 +1,48 @@
+{
+  "plantilla": "Check",
+  "escenas": [
+    {
+      "visual": "cGancho",
+      "tipo": "gancho",
+      "texto": "Este escalador va a acabar en el suelo. ¿Qué le pasa a su asegurador?",
+      "pausa": 1.5
+    },
+    {
+      "visual": "cR1",
+      "tipo": "texto",
+      "texto": "El aparato va al portamaterial, no al anillo. Es para colgar cintas, no personas: puede romperse."
+    },
+    {
+      "visual": "cR2q",
+      "tipo": "texto",
+      "texto": "Te miran el nudo. ¿Quién mira al asegurador? Esta es más difícil.",
+      "pausa": 2
+    },
+    {
+      "visual": "cR2",
+      "tipo": "texto",
+      "texto": "El mosquetón del aparato, sin cerrar. Con un tirón, la cuerda se puede salir."
+    },
+    {
+      "visual": "cR3q",
+      "tipo": "texto",
+      "texto": "Y la que más se escapa.",
+      "pausa": 2
+    },
+    {
+      "visual": "cR3",
+      "tipo": "texto",
+      "texto": "La cuerda, metida al revés en el GriGri. Por fuera parece igual. Pero no frena."
+    },
+    {
+      "visual": "cCheck",
+      "tipo": "texto",
+      "texto": "Mirar no basta. Uno: anillo. Dos: mosquetón cerrado, apriétalo. Tres: cuerda según el dibujo. Y cuatro: un tirón fuerte antes de empezar."
+    },
+    {
+      "visual": "cCta",
+      "tipo": "cierre",
+      "texto": "¿Cuál se te escaparía a ti? Uno, dos o tres. Y mándaselo a tu asegurador."
+    }
+  ]
+}

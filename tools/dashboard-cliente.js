@@ -250,7 +250,7 @@ function renderForm() {
 }
 function renderCambios() {
   const L = [];
-  for (const [k, v] of Object.entries(S.cambios)) L.push(`docs/aprendizajes.md: ${k} → ${v}`);
+  for (const [k, v] of Object.entries(S.cambios)) L.push(`docs/registro/hipotesis.md: ${k} → ${v}`);
   for (const [k, o] of Object.entries(S.pesos)) for (const [a, b] of Object.entries(o)) L.push(`datos/pruebas.json: ${k} ${a} = ${b}`);
   $('#cambios').innerHTML = `<div class="card">${L.length ? `<ul>${L.map((l) => `<li>${esc(l)}</li>`).join('')}</ul><pre id="ctxt">${esc(L.join('\n'))}</pre><button data-copy="ctxt">Copiar</button> <button id="creset">Descartar</button>` : '<span class="mut">Ningún cambio. Cambia el estado o los pesos de una hipótesis en su tarjeta y aparecerá aquí para copiarlo.</span>'}</div>`;
 }
@@ -269,7 +269,7 @@ function renderCrit() {
   const notas = C.notas_critico.map((n) => ({ ...n, v: V[n.video] })).sort((a, b) => b.nota - a.nota);
   const pub = notas.filter((n) => n.v && n.v.last.vistas);
   const r1 = rho(pub.map((n) => n.nota), pub.map((n) => n.v.last.vistas)), r2 = rho(pub.map((n) => n.nota), pub.map((n) => M(n.v, 'segk', 'last').val));
-  $('#pg-crit').innerHTML = `<section><h2>Estado del manual <small>docs/viralidad.md</small></h2><div class="card"><p><b>Congelado:</b> ${esc(C.estado.congelado)} · <b>último cambio:</b> ${esc(C.estado.ultima_edicion)}</p><p>${esc(C.estado.texto)}</p></div></section>
+  $('#pg-crit').innerHTML = `<section><h2>Estado del manual <small>docs/evidencia/viralidad.md</small></h2><div class="card"><p><b>Congelado:</b> ${esc(C.estado.congelado)} · <b>último cambio:</b> ${esc(C.estado.ultima_edicion)}</p><p>${esc(C.estado.texto)}</p></div></section>
 <section><h2>Criterios y lo que dicen los datos <small>con 6 vídeos medidos: pistas, no reglas</small></h2><div class="tw"><table><tr><th>#</th><th>Criterio</th><th>Estado</th><th>Lo que dicen los datos</th><th>Qué hacer</th></tr>${C.criterios.map((c) => `<tr><td><b>${c.id}</b></td><td><b>${esc(c.nombre)}</b><div class="desc">${esc(c.regla)}<br><i>Origen: ${esc(c.origen)}</i></div></td><td><span class="pill ${EP[c.estado] ?? ''}">${esc(c.estado)}</span><br><small>n=${c.n ?? '?'}</small>${c.hip ? `<br><span class="pill">${c.hip}</span>` : ''}</td><td>${esc(c.datos)}</td><td>${esc(c.accion)}</td></tr>`).join('')}</table></div></section>
 <section><h2>La nota del crítico frente al resultado <small>¿predice?</small></h2><div class="tw"><table><tr><th>Vídeo</th><th>Nota</th><th>Fase</th><th>Vistas</th><th>Seg./1k</th><th>Skip</th><th>Env. %</th></tr>${notas.map((n) => `<tr><td>${nm(n.video)}</td><td><b>${n.nota}</b></td><td>${esc(n.fase)}</td>${n.v && n.v.last.vistas ? `<td>${fmt(n.v.last.vistas)}</td><td>${fmt(M(n.v, 'segk', 'last').val, 2)}</td><td>${n.v.last.skip_pct != null ? fmt(n.v.last.skip_pct, 1) + ' %' : '–'}</td><td>${n.v.last.envios ? fmt((n.v.last.envios / n.v.last.vistas) * 100, 2) : '–'}</td>` : '<td colspan="4" class="dim">sin publicar</td>'}</tr>`).join('')}</table></div>
 <div class="card"><b>Lectura (n=${pub.length}):</b> con tan pocos vídeos no se puede concluir nada. Solo orientativo: correlación nota↔vistas ρ=${r1 == null ? '–' : fmt(r1, 2)} y nota↔seg./1k ρ=${r2 == null ? '–' : fmt(r2, 2)}. Se vuelve a mirar con más vídeos (H6: ≥8).</div></section>

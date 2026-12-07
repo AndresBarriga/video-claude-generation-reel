@@ -1,4 +1,4 @@
-// KIT · INFO: capa infográfica del formato fijo (docs/formato.md). Todo en coordenadas de PANTALLA (1080×1920).
+// KIT · INFO: capa infográfica del formato fijo (docs/evidencia/formato.md). Todo en coordenadas de PANTALLA (1080×1920).
 // k = aparición 0→1 (fotogramas desde que entra / duración de entrada). Se usan CUANDO ENCAJAN, no siempre.
 import React from "react";
 import { useCurrentFrame } from "remotion";

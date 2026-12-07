@@ -1,4 +1,4 @@
-// E63 v5 «180 € para sufrir» — primer vídeo con el formato fijo (docs/formato.md). Una escena por bloque; aquí solo se encadenan.
+// E63 v5 «180 € para sufrir» — primer vídeo con el formato fijo (docs/evidencia/formato.md). Una escena por bloque; aquí solo se encadenan.
 import React from "react";
 import { AbsoluteFill, Audio, Sequence, staticFile, useVideoConfig } from "remotion";
 import type { Datos } from "../../tipos";

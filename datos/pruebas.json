@@ -1,5 +1,5 @@
 {
- "_ayuda": "Pruebas comprobables de cada hipótesis de docs/aprendizajes.md. videos = ids o palabras clave de la cola (docs/ideas/escalada.md). ventana = horas. refuta_si: m = vistas|segk|envk|skip_pct, op = < <= > >=. modo: 'todos' (refuta si todos los vídeos la refutan) o 'alguno'. Al cambiar una hipótesis, actualiza su prueba aquí. Pesos (estimación editable): impacto 1-5 = cuánto cambia la estrategia; calidad 1-5 = lo buena que es nuestra forma de validarla; coste 1-3 = esfuerzo de probarla. Prioridad = impacto × calidad / coste.",
+ "_ayuda": "Pruebas comprobables de cada hipótesis de docs/registro/hipotesis.md. videos = ids o palabras clave de la cola (docs/ideas/escalada.md). ventana = horas. refuta_si: m = vistas|segk|envk|skip_pct, op = < <= > >=. modo: 'todos' (refuta si todos los vídeos la refutan) o 'alguno'. Al cambiar una hipótesis, actualiza su prueba aquí. Pesos (estimación editable): impacto 1-5 = cuánto cambia la estrategia; calidad 1-5 = lo buena que es nuestra forma de validarla; coste 1-3 = esfuerzo de probarla. Prioridad = impacto × calidad / coste.",
  "H1": {
   "texto": "Los 2 próximos dilemas < 20K vistas a 48 h",
   "videos": [
@@ -320,7 +320,7 @@
   ],
   "modo": "todos",
   "importa": "Es la norma de producción adoptada el 19-nov sin datos propios; decide si todos los vídeos de información se hacen así.",
-  "decide": "Plantilla obligatoria de información (docs/formato.md) y umbral de monetización",
+  "decide": "Plantilla obligatoria de información (docs/evidencia/formato.md) y umbral de monetización",
   "impacto": 5,
   "calidad": 2,
   "coste": 2,
