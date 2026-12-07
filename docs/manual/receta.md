@@ -25,7 +25,7 @@ Un solo mensaje y `propuesta.md`, siempre con este orden (`/propuesta`):
 ## 3 · Final (Claude)
 `npm run voz -- <id> --audio <ruta>` → `python3 tools/alinear-fw.py <id>` → `npm run render` → `npm run qa-final` → **revisor del vídeo** (abajo) → arreglos «obligatorio» → ficha.
 
-**Hecho =** `qa` y `qa-final` sin fallos · revisor sin «obligatorio» abierto · ficha completa (abajo) · reglas del vídeo en `docs/conocimiento/` · vídeo en `datos/videos.json` · vista previa en `previews/` · `npm run dashboard` · commit (push solo con OK).
+**Hecho =** `qa` y `qa-final` sin fallos · revisor sin «obligatorio» abierto · ficha completa (abajo) · reglas del vídeo en `docs/conocimiento/` · vídeo en `datos/videos.json` (descripción + `gancho`, `rubrica`, `titular`, `prueba` para poder comparar) · vista previa en `previews/` · `npm run dashboard` · commit (push solo con OK).
 
 **◆3 · Andrés aprueba el vídeo final** y publica (o lo programa). Recibe descripción y comentario fijado.
 

@@ -20,4 +20,4 @@ Poda `$ARGUMENTS` (lee `videos/*/<id>/guion.json`) con tres reglas de Andrés:
 - Verbos blandos («es», «hay», «tiene») donde cabe una acción; pasiva («se cometen errores») → quién hace qué.
 - **8 segundos planos**: ningún tramo de ~8 s sin dato nuevo, tensión o giro; si lo hay, corta o inserta el rehook.
 
-Aplica los cortes en `guion.json`, comprueba que sigue cumpliendo `docs/evidencia/viralidad.md` (≥12/14) y ejecuta `npm run texto -- <id>` y `npm run qa -- <id>`. Entrega en pocas líneas: palabras antes → después, duración estimada y la lista de lo que quitaste (una línea cada una, para que Andrés pueda recuperar algo). Si el vídeo ya tenía audio, avisa de que hay que regenerar la voz. Commit + push.
+Aplica los cortes en `guion.json`, comprueba que el gancho sigue igual de fuerte (rúbrica de `docs/manual/gancho.md`) y ejecuta `npm run texto -- <id>` y `npm run qa -- <id>`. Entrega en pocas líneas: palabras antes → después, duración estimada y la lista de lo que quitaste (una línea cada una, para que Andrés pueda recuperar algo). Si el vídeo ya tenía audio, avisa de que hay que regenerar la voz. Commit + push.
