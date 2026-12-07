@@ -26,6 +26,8 @@ Confianza: alta = ≥2 cuentas y ≥5 reels orgánicos · media = 1–2 cuentas 
 | Coach o persona a cámara | levitation (5), verticalnetwork (3), paradigm | Autoridad de la persona; el gancho sí se copia | **No** el formato; **sí** sus ganchos | — |
 | Promo de app/curso en el pie | climb_at_life, verticalnetwork | No mueve cifras | Irrelevante | — |
 
+## 2026-12-07 · Sin análisis: `docs/radar.md` sigue con fecha 2026-11-30 (la Action «Radar de virales» no ha regenerado esta semana); revisar la Action.
+
 ## 2026-11-30 · 25 outliers desmontados (`radar/*/analisis.md`; 5 sin vídeo)
 - La reatribución «no es X, es tu Y» pasa a **alta**: 3 cuentas, 11 reels orgánicos, también en español (levitation 16,8× con «20 dominadas y te caes en el mismo bloqueo»).
 - Nuevo recurso común a las dos cuentas animadas: **medidor sobre el cuerpo** (barra del brazo que se vacía, Nm, m/s). Es lo que más nos falta.
