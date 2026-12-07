@@ -57,3 +57,5 @@ Sirve para calibrar: comparar la nota con el resultado real (`docs/resultados.md
 | 2026-12-04 | E91 v4 Kalymnos | propuesta | 7 | «confirma» y «sin óxido» sobreafirman (aplicado); «1 de cada 4» (mantenido: Vertige lo da sobre las ~4.500 vías); fecha absoluta; cierre «a quien vaya a Kalymnos» |
 | 2026-12-06 | E94 v3 ¿Cuánto aguanta tu mosquetón? | propuesta | 7,5 | 227→«unos doscientos» kg; «de través» vs abierto; explicar lomo/nariz; gesto final concreto (aplicado) |
 | 2026-12-06 | E94 v4 (mosquetón nariz) | propuesta | 7 | goma no causa la nariz según fuentes; «gatillo no cierra» y «casi todos» sin respaldo; escena 5 densa → aplicado |
+| 2026-12-07 | E96 Gobright Potrero Chico | propuesta | 6,5 | bucle cerrado en la esc. 4, mecánica del simultáneo (anclaje) imprecisa y lección «los dos lados llegan» no comprobable → aplicado |
+| 2026-12-07 | E97 Encuentra el fallo (partner check) | propuesta | 6,5 | R2 casi duplica R1; «tocando» choca con R3; gancho promete suelo sin pagarlo → aplicado |
