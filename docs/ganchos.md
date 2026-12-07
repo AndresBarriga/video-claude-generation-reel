@@ -1,6 +1,6 @@
 # Plantilla de ganchos (6-dic)
 
-Rellenar en cada guion **antes** de escribir el resto. Complementa `docs/viralidad.md` (reglas) y `docs/patrones-visuales.md` (datos de skip).
+Rellenar en cada guion **antes** de escribir el resto. Complementa `docs/viralidad.md` (reglas), `docs/patrones-visuales.md` (datos de skip) y `docs/banco-ganchos.md` (ganchos reales del nicho por molde).
 
 ## Lo que dicen nuestros datos (skip = % que se va en los 3 primeros s)
 - **Persona en peligro moviéndose en el fotograma 0** → skip 17–24 % (Grossglockner, Nanga, Free BASE, Balin, Kalymnos ~23 %). Lo más fiable que tenemos.

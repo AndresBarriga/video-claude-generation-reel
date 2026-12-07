@@ -100,3 +100,4 @@ Lo vigente está resumido en `docs/estrategia.md`.
 - 2026-12-04 · Orden: vie E92 nudo v2 · sáb E91 Kalymnos. E93 reuniones aplazado ≥1 semana (fatiga de tema). La guía de reuniones se anuncia en la historia del sábado ligada a Kalymnos.
 - 2026-12-04 · Kalymnos: la guía de reuniones va en el comentario fijado («Comenta REUNION»), sin tocar el vídeo; historia del sábado = historia-kalymnos.png.
 - 2026-12-06: plantilla de ganchos en docs/ganchos.md; rellenarla en cada guion antes del resto.
+- 2026-12-07: banco de ganchos reales del nicho en docs/banco-ganchos.md (6 moldes, sacados del radar); cada guion elige molde y escribe 5 aperturas con 2–3 moldes.
