@@ -33,7 +33,7 @@ async function get(params) {
 async function cuenta(user, formato) {
   const posts = formato === 'posts';
   const campos = 'id,caption,media_type,media_product_type,media_url,permalink,timestamp,like_count,comments_count,view_count';
-  const desde = Date.now() - DIAS * 864e5, reels = [];
+  const desde = Date.now() - (posts ? 365 : DIAS) * 864e5, reels = []; // posts: un año (publican poco)
   let after = '', base;
   for (let pag = 0; pag < 6; pag++) { // ≤300 publicaciones
     const media = `media${after ? `.after(${after})` : ''}.limit(50){${campos}}`;
