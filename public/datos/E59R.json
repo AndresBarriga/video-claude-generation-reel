@@ -5,7 +5,7 @@
   "plantilla": "Chapa",
   "fps": 30,
   "voz": "voz/E59R.mp3",
-  "duracion": 44.43,
+  "duracion": 43.41,
   "palabras": [
     {
       "w": "Estás",
@@ -25,7 +25,7 @@
     {
       "w": "segunda.",
       "start": 0.92,
-      "end": 1.26
+      "end": 1.22
     },
     {
       "w": "Si",
@@ -45,26 +45,26 @@
     {
       "w": "puedes",
       "start": 2.48,
-      "end": 2.98
+      "end": 2.96
     },
     {
       "w": "llegar",
-      "start": 2.98,
-      "end": 3.28
+      "start": 2.96,
+      "end": 3.26
     },
     {
       "w": "al",
-      "start": 3.28,
+      "start": 3.26,
       "end": 3.44
     },
     {
       "w": "suelo.",
       "start": 3.44,
-      "end": 3.74
+      "end": 3.72
     },
     {
       "w": "Y",
-      "start": 3.74,
+      "start": 3.72,
       "end": 4.16
     },
     {
@@ -85,11 +85,11 @@
     {
       "w": "primera",
       "start": 4.6,
-      "end": 4.88
+      "end": 4.86
     },
     {
       "w": "está",
-      "start": 4.88,
+      "start": 4.86,
       "end": 5.12
     },
     {
@@ -110,16 +110,16 @@
     {
       "w": "chapar",
       "start": 6.2,
-      "end": 6.6
+      "end": 6.58
     },
     {
       "w": "por",
-      "start": 6.6,
-      "end": 6.76
+      "start": 6.58,
+      "end": 6.74
     },
     {
       "w": "encima",
-      "start": 6.76,
+      "start": 6.74,
       "end": 7.06
     },
     {
@@ -130,86 +130,86 @@
     {
       "w": "la",
       "start": 7.2,
-      "end": 7.32
+      "end": 7.3
     },
     {
       "w": "cabeza,",
-      "start": 7.32,
-      "end": 7.68
+      "start": 7.3,
+      "end": 7.66
     },
     {
       "w": "sacas",
-      "start": 7.68,
-      "end": 8.3
+      "start": 7.66,
+      "end": 8.28
     },
     {
       "w": "metro",
-      "start": 8.3,
-      "end": 8.62
+      "start": 8.28,
+      "end": 8.6
     },
     {
       "w": "y",
-      "start": 8.62,
-      "end": 8.86
+      "start": 8.6,
+      "end": 8.84
     },
     {
       "w": "medio",
-      "start": 8.86,
+      "start": 8.84,
       "end": 9.1
     },
     {
       "w": "de",
       "start": 9.1,
-      "end": 9.26
+      "end": 9.24
     },
     {
       "w": "cuerda.",
-      "start": 9.26,
-      "end": 9.62
+      "start": 9.24,
+      "end": 9.6
     },
     {
       "w": "Si",
-      "start": 9.98,
-      "end": 10.02
+      "start": 10.0,
+      "end": 10.0
     },
     {
       "w": "fallas,",
-      "start": 10.02,
-      "end": 10.52
+      "start": 10.0,
+      "end": 10.5
     },
     {
       "w": "caes",
-      "start": 10.72,
-      "end": 11.18
+      "start": 10.7,
+      "end": 11.16
     },
     {
       "w": "lo",
-      "start": 11.18,
-      "end": 11.36
+      "start": 11.16,
+      "end": 11.34
     },
     {
       "w": "mismo",
-      "start": 11.36,
+      "start": 11.34,
       "end": 11.62
     },
     {
       "w": "que",
       "start": 11.62,
-      "end": 11.84
+      "end": 11.82
     },
     {
       "w": "si",
-      "start": 11.84,
+      "start": 11.82,
       "end": 11.96
     },
     {
       "w": "la",
       "start": 11.96,
-      "end": 12.1
+      "end": 12.08
     },
     {
       "w": "chapas",
-      "start": 12.1,
+      "start": 12.08,
       "end": 12.42
     },
     {
@@ -250,21 +250,21 @@
     {
       "w": "Y",
       "start": 14.5,
-      "end": 14.88
+      "end": 14.86
     },
     {
       "w": "en",
-      "start": 14.88,
+      "start": 14.86,
       "end": 14.96
     },
     {
       "w": "la",
       "start": 14.96,
-      "end": 15.06
+      "end": 15.04
     },
     {
       "w": "segunda,",
-      "start": 15.06,
+      "start": 15.04,
       "end": 15.44
     },
     {
@@ -275,41 +275,41 @@
     {
       "w": "abajo",
       "start": 16.0,
-      "end": 16.36
+      "end": 16.34
     },
     {
       "w": "es",
-      "start": 16.36,
-      "end": 16.56
+      "start": 16.34,
+      "end": 16.54
     },
     {
       "w": "el",
-      "start": 16.56,
+      "start": 16.54,
       "end": 16.68
     },
     {
       "w": "suelo.",
       "start": 16.68,
-      "end": 16.98
+      "end": 16.96
     },
     {
       "w": "Por",
-      "start": 17.26,
+      "start": 17.22,
       "end": 17.3
     },
     {
       "w": "eso",
       "start": 17.3,
-      "end": 17.46
+      "end": 17.44
     },
     {
       "w": "la",
-      "start": 17.46,
-      "end": 17.6
+      "start": 17.44,
+      "end": 17.58
     },
     {
       "w": "segunda",
-      "start": 17.6,
+      "start": 17.58,
       "end": 17.92
     },
     {
@@ -325,81 +325,81 @@
     {
       "w": "chapa",
       "start": 18.26,
-      "end": 18.52
+      "end": 18.5
     },
     {
       "w": "más",
-      "start": 18.52,
+      "start": 18.5,
       "end": 18.72
     },
     {
       "w": "peligrosa:",
       "start": 18.72,
-      "end": 19.46
+      "end": 19.54
     },
     {
       "w": "alto",
       "start": 19.58,
-      "end": 19.9
+      "end": 19.88
     },
     {
       "w": "para",
-      "start": 19.9,
-      "end": 20.12
+      "start": 19.88,
+      "end": 20.1
     },
     {
       "w": "hacerte",
-      "start": 20.12,
-      "end": 20.52
+      "start": 20.1,
+      "end": 20.5
     },
     {
       "w": "daño,",
-      "start": 20.52,
-      "end": 20.86
+      "start": 20.5,
+      "end": 20.84
     },
     {
       "w": "bajo",
       "start": 21.08,
-      "end": 21.42
+      "end": 21.4
     },
     {
       "w": "para",
-      "start": 21.42,
+      "start": 21.4,
       "end": 21.68
     },
     {
       "w": "que",
       "start": 21.68,
-      "end": 21.84
+      "end": 21.82
     },
     {
       "w": "la",
-      "start": 21.84,
+      "start": 21.82,
       "end": 21.96
     },
     {
       "w": "cuerda",
       "start": 21.96,
-      "end": 22.3
+      "end": 22.28
     },
     {
       "w": "te",
-      "start": 22.3,
-      "end": 22.48
+      "start": 22.28,
+      "end": 22.46
     },
     {
       "w": "pare.",
-      "start": 22.48,
+      "start": 22.46,
       "end": 22.68
     },
     {
       "w": "Y",
       "start": 22.68,
-      "end": 23.02
+      "end": 23.0
     },
     {
       "w": "si",
-      "start": 23.02,
+      "start": 23.0,
       "end": 23.12
     },
     {
@@ -410,41 +410,41 @@
     {
       "w": "la",
       "start": 23.24,
-      "end": 23.38
+      "end": 23.36
     },
     {
       "w": "pones",
-      "start": 23.38,
+      "start": 23.36,
       "end": 23.58
     },
     {
       "w": "en",
       "start": 23.58,
-      "end": 23.76
+      "end": 23.74
     },
     {
       "w": "la",
-      "start": 23.76,
-      "end": 23.86
+      "start": 23.74,
+      "end": 23.84
     },
     {
       "w": "boca",
-      "start": 23.86,
-      "end": 24.08
+      "start": 23.84,
+      "end": 24.06
     },
     {
       "w": "para",
-      "start": 24.08,
+      "start": 24.06,
       "end": 24.32
     },
     {
       "w": "sacar",
       "start": 24.32,
-      "end": 24.56
+      "end": 24.54
     },
     {
       "w": "más,",
-      "start": 24.56,
+      "start": 24.54,
       "end": 24.96
     },
     {
@@ -480,247 +480,247 @@
     {
       "w": "suelo:",
       "start": 26.44,
-      "end": 26.74
+      "end": 26.72
     },
     {
       "w": "al",
-      "start": 27.12,
-      "end": 27.28
+      "start": 26.72,
+      "end": 27.2
     },
     {
       "w": "caer,",
-      "start": 27.28,
-      "end": 27.64
+      "start": 27.2,
+      "end": 27.62
     },
     {
       "w": "se",
-      "start": 27.64,
-      "end": 27.86
+      "start": 27.62,
+      "end": 27.82
     },
     {
       "w": "tensa",
-      "start": 27.86,
-      "end": 28.22
+      "start": 27.82,
+      "end": 28.18
     },
     {
       "w": "entre",
-      "start": 28.22,
-      "end": 28.38
+      "start": 28.18,
+      "end": 28.34
     },
     {
       "w": "tus",
-      "start": 28.38,
-      "end": 28.58
+      "start": 28.34,
+      "end": 28.54
     },
     {
       "w": "dientes.",
-      "start": 28.58,
-      "end": 28.94
+      "start": 28.54,
+      "end": 28.92
     },
     {
       "w": "Si",
-      "start": 28.94,
-      "end": 29.46
+      "start": 29.24,
+      "end": 29.44
     },
     {
       "w": "necesitas",
-      "start": 29.46,
-      "end": 30.0
+      "start": 29.44,
+      "end": 29.96
     },
     {
       "w": "la",
-      "start": 30.0,
-      "end": 30.14
+      "start": 29.96,
+      "end": 30.1
     },
     {
       "w": "boca,",
-      "start": 30.14,
-      "end": 30.38
+      "start": 30.1,
+      "end": 30.36
     },
     {
       "w": "sacas",
-      "start": 30.38,
-      "end": 31.02
+      "start": 30.36,
+      "end": 31.0
     },
     {
       "w": "demasiada",
-      "start": 31.02,
-      "end": 31.5
+      "start": 31.0,
+      "end": 31.46
     },
     {
       "w": "cuerda.",
-      "start": 31.5,
-      "end": 31.9
+      "start": 31.46,
+      "end": 31.88
     },
     {
       "w": "Sube",
-      "start": 32.12,
-      "end": 32.42
+      "start": 32.08,
+      "end": 32.38
     },
     {
       "w": "hasta",
-      "start": 32.42,
-      "end": 32.64
+      "start": 32.38,
+      "end": 32.6
     },
     {
       "w": "tenerla",
-      "start": 32.64,
-      "end": 33.1
+      "start": 32.6,
+      "end": 33.08
     },
     {
       "w": "en",
-      "start": 33.1,
-      "end": 33.2
+      "start": 33.08,
+      "end": 33.16
     },
     {
       "w": "la",
-      "start": 33.2,
-      "end": 33.28
+      "start": 33.16,
+      "end": 33.24
     },
     {
       "w": "cintura.",
-      "start": 33.28,
-      "end": 33.74
+      "start": 33.24,
+      "end": 33.72
     },
     {
       "w": "Y",
-      "start": 33.74,
-      "end": 34.12
+      "start": 33.72,
+      "end": 34.08
     },
     {
       "w": "quien",
-      "start": 34.12,
-      "end": 34.36
+      "start": 34.08,
+      "end": 34.32
     },
     {
       "w": "asegura:",
-      "start": 34.36,
+      "start": 34.32,
       "end": 34.92
     },
     {
       "w": "en",
       "start": 34.92,
-      "end": 35.16
+      "end": 35.12
     },
     {
       "w": "esta",
-      "start": 35.16,
-      "end": 35.38
+      "start": 35.12,
+      "end": 35.34
     },
     {
       "w": "chapa,",
-      "start": 35.38,
-      "end": 35.74
+      "start": 35.34,
+      "end": 35.7
     },
     {
       "w": "cerca",
-      "start": 35.74,
-      "end": 36.0
+      "start": 35.7,
+      "end": 35.94
     },
     {
       "w": "de",
-      "start": 36.0,
-      "end": 36.2
+      "start": 35.94,
+      "end": 36.16
     },
     {
       "w": "la",
-      "start": 36.2,
-      "end": 36.28
+      "start": 36.16,
+      "end": 36.24
     },
     {
       "w": "pared,",
-      "start": 36.28,
-      "end": 36.64
+      "start": 36.24,
+      "end": 36.62
     },
     {
       "w": "llevándote",
-      "start": 36.84,
-      "end": 37.44
+      "start": 36.62,
+      "end": 37.4
     },
     {
       "w": "corto",
-      "start": 37.44,
-      "end": 37.84
+      "start": 37.4,
+      "end": 37.82
     },
     {
       "w": "y",
-      "start": 37.84,
-      "end": 37.94
+      "start": 37.82,
+      "end": 37.9
     },
     {
       "w": "muy",
-      "start": 37.94,
-      "end": 38.1
+      "start": 37.9,
+      "end": 38.08
     },
     {
       "w": "pendiente…",
-      "start": 38.1,
-      "end": 38.64
+      "start": 38.08,
+      "end": 38.6
     },
     {
       "w": "y",
-      "start": 38.94,
-      "end": 39.0
+      "start": 38.6,
+      "end": 38.94
     },
     {
       "w": "dando",
-      "start": 39.0,
-      "end": 39.22
+      "start": 38.94,
+      "end": 39.18
     },
     {
       "w": "cuerda",
-      "start": 39.22,
-      "end": 39.68
+      "start": 39.18,
+      "end": 39.64
     },
     {
       "w": "rápido",
-      "start": 39.68,
-      "end": 40.0
+      "start": 39.64,
+      "end": 39.98
     },
     {
       "w": "cuando",
-      "start": 40.0,
-      "end": 40.34
+      "start": 39.98,
+      "end": 40.32
     },
     {
       "w": "chapas.",
-      "start": 40.34,
-      "end": 40.92
+      "start": 40.32,
+      "end": 40.88
     },
     {
       "w": "Así",
-      "start": 41.08,
-      "end": 41.26
+      "start": 41.1,
+      "end": 41.22
     },
     {
       "w": "que",
-      "start": 41.26,
-      "end": 41.44
+      "start": 41.22,
+      "end": 41.4
     },
     {
       "w": "cuidado",
-      "start": 41.44,
-      "end": 41.68
+      "start": 41.4,
+      "end": 41.66
     },
     {
       "w": "al",
-      "start": 41.68,
-      "end": 41.88
+      "start": 41.66,
+      "end": 41.84
     },
     {
       "w": "chapar",
-      "start": 41.88,
-      "end": 42.26
+      "start": 41.84,
+      "end": 42.2
     },
     {
       "w": "la",
-      "start": 42.26,
-      "end": 42.36
+      "start": 42.2,
+      "end": 42.32
     },
     {
       "w": "segunda.",
-      "start": 42.36,
-      "end": 42.7
+      "start": 42.32,
+      "end": 42.56
     }
   ],
   "escenas": [
@@ -729,56 +729,56 @@
       "visual": "gancho",
       "texto": "Estás chapando la segunda. Si fallas ahora… puedes llegar al suelo.",
       "inicio": 0,
-      "fin": 2.614
+      "fin": 2.612
     },
     {
       "tipo": "texto",
       "visual": "cuerda",
       "texto": "Y eso que la primera está chapada. Pero para chapar por encima de la cabeza, sacas metro y medio de cuerda.",
-      "inicio": 3.74,
-      "fin": 9.631
+      "inicio": 3.72,
+      "fin": 9.622
     },
     {
       "tipo": "texto",
       "visual": "igual",
       "texto": "Si fallas, caes lo mismo que si la chapas en la cintura… pero empiezas más abajo. Y en la segunda, más abajo es el suelo.",
-      "inicio": 9.98,
-      "fin": 15.597
+      "inicio": 10.0,
+      "fin": 15.587
     },
     {
       "tipo": "texto",
       "visual": "peligrosa",
       "texto": "Por eso la segunda es la chapa más peligrosa: alto para hacerte daño, bajo para que la cuerda te pare.",
-      "inicio": 17.26,
-      "fin": 20.889
+      "inicio": 17.22,
+      "fin": 20.877
     },
     {
       "tipo": "texto",
       "visual": "boca",
       "texto": "Y si te la pones en la boca para sacar más, ya no te juegas solo el suelo: al caer, se tensa entre tus dientes.",
       "inicio": 22.68,
-      "fin": 29.107
+      "fin": 29.073
     },
     {
       "tipo": "texto",
       "visual": "cintura",
       "texto": "Si necesitas la boca, sacas demasiada cuerda. Sube hasta tenerla en la cintura.",
-      "inicio": 28.94,
-      "fin": 33.772
+      "inicio": 29.24,
+      "fin": 33.738
     },
     {
       "tipo": "texto",
       "visual": "asegura",
       "texto": "Y quien asegura: en esta chapa, cerca de la pared, llevándote corto y muy pendiente… y dando cuerda rápido cuando chapas.",
-      "inicio": 33.74,
-      "fin": 40.892
+      "inicio": 33.72,
+      "fin": 40.857
     },
     {
       "tipo": "cierre",
       "visual": "cierre",
       "texto": "Así que cuidado al chapar la segunda.",
-      "inicio": 41.08,
-      "fin": 43.833
+      "inicio": 41.1,
+      "fin": 42.814
     }
   ],
   "sonido": {
