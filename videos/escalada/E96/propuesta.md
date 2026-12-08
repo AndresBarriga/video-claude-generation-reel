@@ -1,25 +1,48 @@
-# E96 · Gobright, Potrero Chico: el rápel «tan corto» (historia)
+# E96 v2 · Gobright, Potrero Chico: «se veía la punta» (historia) — rehecha con la receta nueva (8-dic)
 
-Mensaje: el rápel corto, el de «esto es un momento», es el que se salta los pasos; en simultáneo, si uno se queda sin cuerda caen los dos.
-Problema: confianza al final del día; el rápel parece la parte fácil.
-Valor: entender el rápel simultáneo (nuevo en la cuenta) y una comprobación: los dos lados llegan + nudo en cada extremo.
-Identificación: «bajamos rápido, que es nada».
-Solape: E46 ya cita a Gobright de pasada y E46/E85 ya dicen «nudo en el extremo» → aquí es historia; la lección nueva es el simultáneo; el nudo va en una frase.
+## 1 · Opinión
+Buena historia y la lección nueva (rápel simultáneo) es real. La v1 no tenía lo mejor del caso, que sale del informe del AAC: **veían una punta de la cuerda en la repisa y por eso no la igualaron; era la del compañero**. Eso convierte un «no hizo nudos» (ya contado en «¿Llega tu cuerda?» y «Te están bajando») en una trampa visual que cualquiera puede tener. Riesgo: tercera historia de accidente en pocos días (Kalymnos, Lynn Hill).
 
-Gancho (`docs/ganchos.md`): tipo 1+2. Fotograma 0: dos escaladores bajando a la vez por una cara de caliza, el extremo de un lado sale del GriGri. Pregunta abierta: ¿cómo cae uno de los mejores?
-Alternativas: 1 «Era de los mejores del mundo. Murió en un rápel que su compañero llamó "tan corto".» (elegida) · 2 «Se conocieron por Instagram esa mañana.» (morboso, no es la causa) · 3 «Bajaban a la vez. Uno se quedó sin cuerda y cayeron los dos.» · 4 «El rápel mata a más escaladores que cualquier otra cosa.» · 5 «Sin nudos. Era un rápel corto.»
+## 2 · Mensaje (N1) y contraste
+- Mensaje: ver una punta de la cuerda abajo no dice que lleguen las dos.
+- Problema: al final del día el rápel parece lo fácil y «se ve que llega».
+- Valor: tres comprobaciones antes de cargar la cuerda; qué es el rápel simultáneo y por qué el fallo de uno arrastra al otro.
+- Cómo le ayuda: la próxima vez que vea la cuerda en la repisa se preguntará «¿cuál de las dos es?».
+- Se reconoce en 1 s: «se ve la cuerda abajo, bajamos».
+- **Contraste:** la gente cree «si veo la punta abajo, llega». El vídeo enseña: «solo ves una de las dos».
 
+## 3 · Gancho
+Tipo: peligro en marcha (imagen) + «tenía lo correcto… y aun así» (voz).
+1. **(elegida, mago)** Fotograma 0: primer plano, la punta naranja sale del aparato y la cuerda se dispara hacia arriba. Titular «SE VEÍA LA PUNTA. NO LLEGABA.» Voz: «Veían una punta de la cuerda, abajo, en la repisa. Pero la cuerda tiene dos.»
+2. «Era de los mejores escaladores del mundo. Murió en un rápel que parecía obvio.»
+3. «Ves la cuerda llegar a la repisa. Pero solo ves una punta.»
+4. «Bajaban a la vez. A uno se le acabó la cuerda… y cayeron los dos.»
+5. «Uno escalaba con él por primera vez. Ese día bajaron juntos por la misma cuerda.»
+Los 4 fallos (elegida): retraso — «punta de la cuerda… abajo» antes de 1,5 s, el titular lo dice en 0 s · confusión — sin jerga · irrelevancia — es de un tercero, se recupera en el cierre · desinterés — hueco claro entre «se veía» y «no llegaba».
+Rúbrica: fotograma 0 **2** · contraste **2** · retraso **2** · claridad **2** · relevancia **1** · curiosidad **2** · verdad **2** = **13/14**.
+
+## 4 · Guion (~45 s)
 | # | Voz | Imagen |
 |---|---|---|
-| 1 | Brad Gobright era de los mejores escaladores del mundo. Y murió en un rápel que su compañero llamó «tan corto». | Fotograma 0: los dos colgando a ambos lados de la cuerda; extremo que corre hacia el aparato |
-| 2 | Dos mil diecinueve, El Potrero Chico, México. Bajaban a la vez, cada uno por un lado de la misma cuerda, pasada por el anclaje. Rápel simultáneo: van unidos, uno sujeta al otro. Y había algo que desde arriba no se veía. | Esquema balanza: anclaje arriba, dos personas, flechas de peso |
-| 3 | La cuerda no tenía nudos en los extremos. Y, según su compañero, el lado de Brad se había enganchado en un arbusto: tenía menos cuerda de la que creían. | Cuerda en el arbusto; contador de metros de cada lado (el de Brad baja) |
-| 4 rehook | Se le acabó. El extremo salió por su aparato… y la cuerda empezó a correr por el anclaje, arrastrando al otro. Cayeron los dos. | El extremo sale; la cuerda corre por las anillas; el compañero cae |
-| 5 | A su compañero lo pararon unos arbustos y una repisa. Brad cayó cientos de metros. | Plano lejano, sin cuerpo; silencio |
-| 6 | El rápel es una de las causas de muerte más comunes en escalada. Y el corto es el que te salta los pasos. Nudo en cada extremo. Siempre. | Dos comprobaciones numeradas sobre la cuerda |
-| 7 | En simultáneo, el error de uno arrastra a los dos. ¿Tú bajas con nudo en el extremo, siempre? | Balanza vacía; CTA |
+| 1 | Veían una punta de la cuerda, abajo, en la repisa. Pero la cuerda tiene dos. | Fotograma 0 (arriba). Titular fijo. |
+| 2 | Brad Gobright, de los mejores escaladores del mundo. El Potrero Chico, México, dos mil diecinueve. | «◀◀» rebobina: pared de caliza enorme, dos figuras en una reunión. |
+| 3 | Bajaban a la vez, uno a cada lado de la misma cuerda. Cada uno hace de contrapeso del otro. | Esquema balanza: anclaje arriba, una persona en cada ramal, flechas de peso iguales. |
+| 4 (2.º gancho) | Pero la punta que veían era la de su compañero. La de Brad estaba enredada en unos arbustos. | Cámara baja por cada ramal: el izquierdo llega a la repisa ✓; la punta de Brad colgada y atrapada en un arbusto, a la vista; la del compañero, libre en la repisa. Sin cifras. |
+| 5 | Según su compañero, no llevaron la cuerda hasta la marca de la mitad. Parecía obvio que llegaba. | Marca de la mitad lejos del anclaje, ✗. |
+| 6 | Brad pensaba desenredarla al bajar. La punta salió del aparato con el que frenaba… y sin su peso, el otro también cayó. | La punta sale del GriGri; la balanza se vacía; la cuerda corre por las anillas. Sonido-firma. |
+| 7 | Al compañero lo paró una repisa. Brad cayó cientos de metros. | Plano muy lejano, sin cuerpos; silencio. |
+| 8 | Antes de cargar la cuerda: marca de la mitad en el anclaje. Nudo en cada punta. Y si no lo tienes claro, bajad de uno en uno. | Progreso 1/3 marca de la mitad · 2/3 nudos · 3/3 bajar de uno en uno, sobre la cuerda naranja. |
+| 9 | Si ves una punta abajo, no te dice nada de la otra. Mándaselo a con quien bajas. | Las dos puntas, una con ✓ y otra con «?»; CTA. |
 
-Fuentes: Outside (Bisharat, entrevista a Jacobson): rápel desde el largo 9, cuerda de 80 m sin igualar, sin nudos, lado enganchado en un arbusto, GriGri (Gobright) / ATC + prusik (Jacobson), «such a short rap», caída >600 ft; «el rápel, la muerte más común». AP/CBS: Jacobson frenado por vegetación, lesión de tobillo. Fall: Protección Civil 300 m vs Outside ~200 m → «cientos de metros».
-Tono: sin heroizar ni culpar; una atribución («su compañero»); nada del anclaje ocupado (foros).
+## 5 · Las 4 preguntas
+1. **Gancho:** la punta saliendo del aparato (peligro en 0 s) + la paradoja «se veía y no llegaba».
+2. **Segundo gancho:** esc. 4 (~15 s): «la punta que veían era la de su compañero».
+3. **Hasta el final:** primero «¿por qué no llegaba si la veían?» (se cierra en 4); luego «¿qué le pasa al otro?» (se cierra en 7) y la lista 1/3→3/3; el cierre vuelve al gancho («una punta no te dice nada de la otra»).
+4. **Qué sabe la gente:** Gobright es conocido en el nicho (récords en El Capitán, free solo); su muerte salió en medios (CNN, Outside). Su nombre va en el pie como palabra buscable; «rápel simultáneo» casi no se explica en español.
 
-Crítico 6,5 aplicado: mecánica por el anclaje, arbusto atribuido a Jacobson (única atribución junto a «tan corto», del mismo testigo), lección comprobable (nudos), bucle extra antes de la esc. 3, cierre con pregunta.
+## 6 · Fuentes
+AAC Accidents 2020 («Rappel Error – Uneven Ropes, No Stopper Knots»): cuerda de 80 m, rápel simultáneo, no la llevaron a la marca de la mitad porque «parecía obvio», una punta visible en la repisa y la de Gobright enredada en arbustos, pensaba desenredarla al bajar, el compañero cae cuando la cuerda corre por el anclaje y lo para una de las pocas repisas grandes; lecciones: nudos o controlar las puntas, marca de la mitad, comprobar las puntas. Outside (Bisharat, entrevista al compañero). CBS/AP: caída de ~300 m según Protección Civil, ~200 m según Outside → «cientos de metros».
+No se dice: anclaje ocupado (foros), «se conocieron por Instagram», culpas.
+
+## 7 · Poda y crítico
+Crítico (8-dic), aplicado: (obligatorio) la comprobación «mira las dos puntas» contradecía la historia → marca de la mitad + nudos + bajar de uno en uno; (conviene) «la otra» no se entendía sin escalar → «pero la cuerda tiene dos», «aparato con el que frenaba»; (detalle) sin contador de metros: el informe no da cuánto faltaba. ¿Se lo mandarías? Sí, a la pareja de cordada: «Mira esto antes de que bajemos juntos. A mí también me parecería obvio.»

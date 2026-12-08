@@ -59,3 +59,4 @@ Sirve para calibrar: comparar la nota con el resultado real (`docs/registro/resu
 | 2026-12-06 | E94 v4 (mosquetón nariz) | propuesta | 7 | goma no causa la nariz según fuentes; «gatillo no cierra» y «casi todos» sin respaldo; escena 5 densa → aplicado |
 | 2026-12-07 | E96 Gobright Potrero Chico | propuesta | 6,5 | bucle cerrado en la esc. 4, mecánica del simultáneo (anclaje) imprecisa y lección «los dos lados llegan» no comprobable → aplicado |
 | 2026-12-07 | E97 Encuentra el fallo (partner check) | propuesta | 6,5 | R2 casi duplica R1; «tocando» choca con R3; gancho promete suelo sin pagarlo → aplicado |
+| 2026-12-08 | E96 v2 Gobright (receta nueva) | propuesta | — | (oblig.) «mira las dos puntas» contradecía la historia; (conv.) «la otra» sin referente para quien no escala; (det.) contador de metros sin fuente → aplicado |
