@@ -1,7 +1,7 @@
 // E97 · el quinto punto (el tirón), «al revés no bloquea» (y vuelve la caída), choque de puños y cierre con Zoe escalando.
 import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame, Easing } from "remotion";
-import { Agarre, Destello, Persona, Asegurador, Soga, Bocadillo, Envio, Chip, Expres, accEscalar, accAseg, porChapas, POSE } from "../../piezas/kit";
+import { Agarre, Destello, Persona, Asegurador, Soga, Bocadillo, Envio, Chip, Expres, Lupa, accEscalar, accAseg, porChapas, aparato, nudo, conMano, mano, POSE } from "../../piezas/kit";
 import { Caida } from "./Gancho";
 import { Pared, Hud, Grigri, Rotulo, Fondo, VIA, XA, AP, ZOE, BRUNO, VERDE, ROJO, AMA, T, F, cl, pop, type P } from "./comun";
 
@@ -15,20 +15,32 @@ const ConManos: React.FC<{ x: number; y: number; s: number; tira: number; reves?
   </g>
 );
 
-/** «Y el último no se ve: se nota.» El GriGri parece bien; al «Tirón», Zoe tira seco y la leva bloquea (clac). */
+/** «Y el último no se ve: se nota.» A pie de vía: Zoe coge su cuerda por encima del nudo y, al «Tirón», tira seco hacia abajo;
+ *  el GriGri bloquea (lupa: clac) y Bruno se levanta un poco del suelo. Su mano de freno no suelta la cuerda. */
 export const KTiron: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), fN = pal("nota.") ?? Math.round(d * 0.35), fT = pal("Tirón") ?? Math.round(d * 0.45), fF = pal("freno.") ?? Math.round(d * 0.95);
-  const tira = interpolate(f, [fT, fT + 4, fT + 9], [0, 120, 70], cl);
+  const f = useCurrentFrame(), fN = pal("nota.") ?? Math.round(d * 0.35), fT = pal("Tirón") ?? Math.round(d * 0.45);
+  const tira = interpolate(f, [fT, fT + 4, fT + 10], [0, 1, 0.75], { ...cl, easing: Easing.out(Easing.quad) });
+  const sube = f < fT + 3 ? 0 : -75 * Math.exp(-(f - fT - 3) / 14) * (1 - Math.exp(-(f - fT - 3) / 2));
+  const pz = VIA.cadera(VIA.pie), base = { ...POSE.pie, torso: -8 - 10 * tira };
+  const ang = conMano(base, 34, -190 + 70 * tira), h = mano(ang), m = { x: pz.x + h.x, y: pz.y + h.y };
+  const ap = aparato(VIA, XA, sube);
   return (
-    <Fondo c="#C7CDD4">
-      <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
-        <ConManos x={540} y={1010} s={0.95} tira={tira} clac={f - fT - 4} marca={f >= fT + 4 ? 1 : 0} />
-      </svg>
-      {f < fN - 2 && <Rotulo t="NO SE VE…" top={1330} k={f + 4} c="#fff" tam={78} />}
-      {f >= fN - 2 && f < fT && <Rotulo t="SE NOTA" top={1330} k={f - fN + 2} c={AMA} tam={90} />}
-      {f >= fT && <Rotulo t="5 · TIRÓN SECO" top={1330} k={f - fT} c={f >= fT + 4 ? VERDE : "#fff"} tam={66} />}
+    <AbsoluteFill>
+      <Pared cx={(pz.x + XA) / 2 + 10} cy={VIA.pie - 300} z={interpolate(f, [0, d], [1.6, 1.75], cl)} sh={f >= fT + 3 && f < fT + 9 ? Math.sin(f * 2.6) * 7 : 0}>
+        <Expres x={VIA.xF(VIA.chapas[0])} y={VIA.chapas[0]} />
+        <Asegurador via={VIA} x={XA} hacia={pz} aspecto={BRUNO} cuerda={false} cara={f >= fT + 3 ? "esfuerzo" : "serio"} dy={sube} vuelo={Math.min(1, -sube / 50)} comba={0} alza={1} />
+        <Soga pts={[ap, VIA.mos(0), { ...m, sag: 0 }, { ...nudo(pz), sag: 14 }]} />
+        <Persona p={pz} ang={ang} aspecto={ZOE} cara={f >= fT ? "esfuerzo" : "normal"} />
+      </Pared>
+      <Lupa x={890} y={1420} r={155} k={interpolate(f, [fT - 8, fT], [0, 1], cl)} fondo="#C7CDD4">
+        <g transform="translate(0 40)"><Grigri x={0} y={0} s={0.42} marca={f >= fT + 4 ? 1 : 0} /></g>
+        <Destello x={-10} y={-30} k={f - fT - 4} r={70} color={AMA} />
+      </Lupa>
+      {f < fN - 2 && <Rotulo t="NO SE VE…" top={720} k={f + 4} c="#fff" tam={78} />}
+      {f >= fN - 2 && f < fT && <Rotulo t="SE NOTA" top={720} k={f - fN + 2} c={AMA} tam={90} />}
+      {f >= fT && <Rotulo t="5 · TIRÓN SECO" top={720} k={f - fT} c={f >= fT + 4 ? VERDE : "#fff"} tam={66} />}
       <Hud n={f >= fT + 4 ? 5 : 4} k={10} lado={1} />
-    </Fondo>
+    </AbsoluteFill>
   );
 };
 

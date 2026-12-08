@@ -11,8 +11,9 @@ const Cintas: React.FC = () => <g>{[0, 1, 2, 3].map((i) => <Expres key={i} x={VI
 export const Caida: React.FC<{ k: number; filtro?: string; lupa?: number }> = ({ k, filtro, lupa = 0 }) => {
   const c = caeSuelo(VIA, Math.max(0, k), P0, POSE.agarre, P0.x - 40);
   const p = k > 0 ? c : P0, ang = k > 0 ? c.ang : POSE.agarre, posado = k > 0 && c.j >= 0, n = nudo(p);
-  const cy = interpolate(p.y, [P0.y, VIA.pie], [P0.y + 60, VIA.pie - 560], cl), cx = interpolate(p.y, [P0.y, VIA.pie], [p.x - 60, (p.x + XA) / 2], cl);
-  const zz = interpolate(p.y, [P0.y, VIA.pie], [1.25, 0.95], cl);
+  const cy0 = interpolate(p.y, [P0.y, VIA.pie], [P0.y + 60, VIA.pie - 560], cl), cx0 = interpolate(p.y, [P0.y, VIA.pie], [p.x - 60, (p.x + XA) / 2], cl);
+  const cerca = interpolate(k, [0, 14], [1, 0], { ...cl, easing: Easing.inOut(Easing.cubic) }), cy = cy0 + (n.y - cy0) * cerca, cx = cx0 + (n.x - cx0) * cerca;
+  const zz = k < 14 ? interpolate(k, [0, 14], [2.6, 1.25], { ...cl, easing: Easing.inOut(Easing.cubic) }) : interpolate(p.y, [P0.y, VIA.pie], [1.25, 0.95], cl);
   const sh = posado && c.j < 8 ? Math.sin(c.j * 2.4) * 18 : 0;
   return (
     <AbsoluteFill>
@@ -43,7 +44,7 @@ export const KGancho: React.FC<P> = ({ pal, d }) => {
     <AbsoluteFill>
       <Caida k={kk} lupa={interpolate(f, [8, 14], [0, 1], cl) * (kk > 40 ? 0 : 1)} filtro={rebob ? "grayscale(0.8) contrast(1.1)" : undefined} />
       {f < 4 && <AbsoluteFill style={{ background: ROJO, opacity: 0.25 * (1 - f / 4) }} />}
-      <Rotulo t="EL NUDO ESTABA BIEN" top={1240} k={f + 6} c="#fff" tam={78} />
+      <Rotulo t="EL NUDO ESTABA BIEN" top={1300} k={f + 6} c="#fff" tam={78} />
       {rebob && <div style={{ position: "absolute", top: 860, width: 1080, textAlign: "center", fontFamily: F, fontWeight: 900, fontSize: 200, color: "#fff", WebkitTextStroke: `12px ${T}`, paintOrder: "stroke" }}>◀◀</div>}
       {void fLand}
     </AbsoluteFill>
@@ -69,6 +70,7 @@ export const KIda: React.FC<P> = ({ pal, d }) => {
         {arco(cabB, { x: cabZ.x, y: cabZ.y + 20 }, 150, tI, AMA)}
         {arco({ x: cabZ.x - 20, y: cabZ.y + 170 }, { x: cabB.x + 40, y: cabB.y + 190 }, -200, tV, AMA)}
       </Pared>
+      <Rotulo t="PARTNER CHECK" top={720} k={f - (pal("partner") ?? 10) + 3} c={AMA} tam={96} />
       <Hud n={0} k={f - fI + 4} />
     </AbsoluteFill>
   );

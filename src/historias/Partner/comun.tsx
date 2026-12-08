@@ -13,7 +13,7 @@ export const ZOE: Aspecto = { chaqueta: "#8E3B5A", chaquetaSombra: "#662840", pa
 export const BRUNO: Aspecto = { chaqueta: "#7A8A3A", chaquetaSombra: "#58652A", pantalon: "#3A3530", casco: null, gorro: "#D9D4C7", pelo: "#A3A3A3", peinado: "corto", barba: "#B5B5B5", piel: "#EBC3A0", pielSombra: "#C99A78", manos: "piel", gafas: true } as Aspecto;
 
 export const VIA: Via = crearVia({ perfil: PERFILES.vertical, metros: [3, 6, 9, 12] });
-export const XA = VIA.xF(VIA.pie) - 470;
+export const XA = VIA.xF(VIA.pie) - 290; // cerca de la pared: primera chapa (Andrés, 8-dic)
 export const AP = aparato(VIA, XA);
 export const pop = (k: number) => (k <= 0 ? 0 : interpolate(k, [0, 6], [0.4, 1], { ...cl, easing: Easing.out(Easing.back(2.2)) }));
 

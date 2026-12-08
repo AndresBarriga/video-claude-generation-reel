@@ -13,15 +13,77 @@
   "Caída del gancho: ilustrativa, no un caso real (no se dice dónde ni a quién)."
  ],
  "escenas": [
-  {"tipo": "gancho", "visual": "kGancho", "texto": "El nudo estaba perfecto. Y se cayó igual."},
-  {"tipo": "texto", "visual": "kIda", "texto": "Porque el check no es solo el nudo: es de ida y vuelta.", "claves": ["vuelta"]},
-  {"tipo": "texto", "visual": "kOcho", "texto": "Él te mira a ti. Uno: el ocho. Cuenta los pares de cuerda: tienen que ser cinco.", "claves": ["cinco"]},
-  {"tipo": "texto", "visual": "kPuntos", "texto": "Dos: por los dos puntos de encordamiento. Nunca por el portamaterial.", "claves": ["portamaterial"]},
-  {"tipo": "texto", "visual": "kSeguro", "texto": "Ahora tú a él. Tres: el mosquetón del GriGri, con el seguro cerrado.", "claves": ["cerrado"]},
-  {"tipo": "texto", "visual": "kDibujo", "texto": "Cuatro: la cuerda, según el dibujo.", "claves": ["dibujo"]},
-  {"tipo": "texto", "visual": "kTiron", "texto": "Y el último no se ve: se nota. Tirón seco a la cuerda del que escala, con la mano en el freno.", "claves": ["tirón"]},
-  {"tipo": "texto", "visual": "kReves", "texto": "Si no bloquea, está al revés.", "claves": ["revés"]},
-  {"tipo": "texto", "visual": "kPunos", "texto": "Choque de puños. ¡Diviértete!"},
-  {"tipo": "cierre", "visual": "kCierre", "texto": "Mándaselo a quien te asegura. Y guárdalo."}
+  {
+   "tipo": "gancho",
+   "visual": "kGancho",
+   "texto": "El nudo estaba perfecto. Y se cayó igual."
+  },
+  {
+   "tipo": "texto",
+   "visual": "kIda",
+   "texto": "Porque el partner check no es solo el nudo: es de ida y vuelta.",
+   "claves": [
+    "partner",
+    "vuelta"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kOcho",
+   "texto": "Él te mira a ti. Uno: el ocho. Cuenta los pares de cuerda: tienen que ser cinco.",
+   "claves": [
+    "cinco"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kPuntos",
+   "texto": "Dos: por los dos puntos de encordamiento. Nunca por el portamaterial.",
+   "claves": [
+    "portamaterial"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kSeguro",
+   "texto": "Ahora tú a él. Tres: el mosquetón del GriGri, con el seguro cerrado.",
+   "claves": [
+    "cerrado"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kDibujo",
+   "texto": "Cuatro: la cuerda, según el dibujo.",
+   "claves": [
+    "dibujo"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kTiron",
+   "texto": "Y el último no se ve: se nota. Tirón seco a la cuerda del que escala, con la mano en el freno.",
+   "claves": [
+    "tirón"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kReves",
+   "texto": "Si no bloquea, está al revés.",
+   "claves": [
+    "revés"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kPunos",
+   "texto": "Choque de puños. ¡Diviértete!"
+  },
+  {
+   "tipo": "cierre",
+   "visual": "kCierre",
+   "texto": "Mándaselo a quien te asegura. Y guárdalo."
+  }
  ]
 }
