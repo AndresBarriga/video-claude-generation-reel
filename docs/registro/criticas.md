@@ -60,3 +60,4 @@ Sirve para calibrar: comparar la nota con el resultado real (`docs/registro/resu
 | 2026-12-07 | E96 Gobright Potrero Chico | propuesta | 6,5 | bucle cerrado en la esc. 4, mecánica del simultáneo (anclaje) imprecisa y lección «los dos lados llegan» no comprobable → aplicado |
 | 2026-12-07 | E97 Encuentra el fallo (partner check) | propuesta | 6,5 | R2 casi duplica R1; «tocando» choca con R3; gancho promete suelo sin pagarlo → aplicado |
 | 2026-12-08 | E96 v2 Gobright (receta nueva) | propuesta | — | (oblig.) «mira las dos puntas» contradecía la historia; (conv.) «la otra» sin referente para quien no escala; (det.) contador de metros sin fuente → aplicado |
+| 2026-12-08 | E97 v3 Partner check (información) | propuesta | 11/14 → 13/14 | (oblig.) con GriGri lo que se suelta es el aparato, no la cuerda; fuentes del portamaterial verificadas; (conv.) fotograma 0 con la caída; «no bloquea», «al anillo de asegurar», «y guárdalo» → aplicado |
