@@ -69,3 +69,12 @@ LECTURA: datos/publicados.csv + capturas     DECISIÓN: adoptar / retirar / repe
 |---|---|---|---|---|---|---|
 | 2026-11-25 | Perfil (nombre, bio, fijados) | antes vs después | visitas al perfil → seguidores (7 d) | pendiente (2-dic) | se queda si ≥ +20 % | |
 | 2026-11-25 | Apertura E79 (plan B) | A normal vs C de prueba (solo si A skip >30 % a 24 h) | skip y % a 3 s | pendiente | C se queda como referencia de gancho si baja skip ≥20 % | |
+
+## 2026-12-08 · Revisión con los peores + análisis independiente de números (`docs/evidencia/analisis-numeros-2026-12-08.md`)
+Solo 19 vídeos tienen seguidores fiables (captura manual ≥ 24 h); el resto son estimación de la API (reparte el alta del día, artefactos tipo Poleas 2 = 150 seg. con 5K). Se corrigió el cruce ¿Cortas?/Último pegue en `ig-map.json` y en las filas API de 716 h (Último pegue = 11K, no 300K).
+- **H14 → matizada:** seguridad del escalador con consecuencia visible = mediana ≈7 d 27–72K y 3,1–5,1 seg./1k (n 4 fiables). «Cómo se hace» no es el problema (3,1 vs 1,7 seg./1k fiables); lo que falla es explicar sin error ni peligro visible y con skip alto (grigri 1.º 4,2K / 35 %; reunión de anillas 13K / 34 %).
+- **H7 (cuerpo por dentro) → refutada como tema:** 6 de los 9 peores (<6K) son cuerpo/técnica sin error visible. Funcionan cuando plantean tu problema y lo arreglan (Pump 1.º 38K, 5,1; Aprietas 50K).
+- **H3 (historias: alcance, poca conversión) → se sostiene:** casos reales/historias 0,74 seg./1k (n 6) frente a 3,0 del resto (n 13). Híbrido con lección útil (Ninguno se cayó: 24 envíos/1k) mejor. Kalymnos 78K en 68 h.
+- **H5 (skip) → apoyo:** skip ≤ 22 % → mediana 75K; > 32 % → 12K. Pero el skip sube con envíos/guardados: lo útil pierde gente al principio.
+- **Nueva (H17):** seguidores/1k no depende de las vistas (ρ −0,04) y sí de envíos/1k (0,48) y guardados/1k (0,54): juzgar cada vídeo por envíos+guardados/1k.
+- **Hueco:** E90 (palo) sin filas en `publicados.csv`.
