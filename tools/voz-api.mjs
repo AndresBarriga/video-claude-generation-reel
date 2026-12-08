@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Voz por API de ElevenLabs para la Action «Voz por API» (no hace falta ejecutarlo a mano).
 // Busca videos/**/pedir-voz.json, manda su texto-voz.txt (el mismo que se pega en la web) y guarda voz-api.mp3 en la carpeta del vídeo.
-// pedir-voz.json: {} o { "voice_id": "...", "model_id": "...", "stability": 0.45, "similarity_boost": 0.78, "style": 0, "max_caracteres": 1500 }
+// pedir-voz.json: {} (vídeo normal, voz de Danny) · {"prueba": true} (reel de prueba, voz_prueba) · o { "voice_id": "...", "model_id": "...", "stability": 0.45, "similarity_boost": 0.78, "style": 0, "max_caracteres": 1500 }
 // Voz por defecto: config.json → "voz" (voice_id puede venir del secreto ELEVENLABS_VOICE_ID). Después, en la sesión:
 //   npm run voz -- <id> --audio videos/<nicho>/<id>/voz-api.mp3  &&  python3 tools/alinear-fw.py <id>
 import fs from "node:fs";
@@ -11,7 +11,7 @@ import crypto from "node:crypto";
 const raiz = path.resolve(import.meta.dirname, "..");
 const KEY = process.env.ELEVENLABS_API_KEY;
 if (!KEY) { console.error("Falta el secreto ELEVENLABS_API_KEY"); process.exit(1); }
-const config = JSON.parse(fs.readFileSync(path.join(raiz, "config.json"), "utf8")).voz ?? {};
+const cfg = JSON.parse(fs.readFileSync(path.join(raiz, "config.json"), "utf8"));
 
 const buscar = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((d) =>
   d.isDirectory() ? buscar(path.join(dir, d.name)) : d.name === "pedir-voz.json" ? [path.join(dir, d.name)] : []);
@@ -22,7 +22,7 @@ let fallos = 0;
 for (const p of pedidos) {
   const dir = path.dirname(p), id = path.basename(dir);
   const pide = JSON.parse(fs.readFileSync(p, "utf8") || "{}");
-  const v = { ...config, ...pide };
+  const v = { ...(pide.prueba ? cfg.voz_prueba : cfg.voz), ...pide }; // reels de prueba: voz_prueba; vídeos normales: voz (Danny)
   const voice = v.voice_id && !String(v.voice_id).startsWith("PON_AQUI") ? v.voice_id : process.env.ELEVENLABS_VOICE_ID;
   const txtPath = path.join(dir, "texto-voz.txt");
   if (!voice || !fs.existsSync(txtPath)) { console.error(`${id}: falta voice_id o texto-voz.txt (npm run texto -- ${id})`); fallos++; continue; }

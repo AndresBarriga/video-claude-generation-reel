@@ -2,11 +2,18 @@
   "cuenta": "@tu_cuenta",
   "idioma": "es-ES",
   "voz": {
-    "voice_id": "5vRWedd4xV6g3a1SoelU",
+    "voice_id": "PON_AQUI_EL_ID_DE_DANNY",
     "model_id": "eleven_multilingual_v2",
     "stability": 0.45,
     "similarity_boost": 0.78,
     "style": 0
   },
-  "fps": 30
+  "fps": 30,
+  "voz_prueba": {
+    "voice_id": "5vRWedd4xV6g3a1SoelU",
+    "model_id": "eleven_multilingual_v2",
+    "stability": 0.45,
+    "similarity_boost": 0.78,
+    "style": 0
+  }
 }
