@@ -1,0 +1,808 @@
+{
+  "id": "E97",
+  "titulo": "Partner check de ida y vuelta",
+  "nicho": "escalada",
+  "plantilla": "Partner",
+  "fps": 30,
+  "voz": "voz/E97.mp3",
+  "duracion": 33.38,
+  "palabras": [
+    {
+      "w": "El",
+      "start": 0.0,
+      "end": 0.18
+    },
+    {
+      "w": "nudo",
+      "start": 0.18,
+      "end": 0.38
+    },
+    {
+      "w": "estaba",
+      "start": 0.38,
+      "end": 0.88
+    },
+    {
+      "w": "perfecto.",
+      "start": 0.88,
+      "end": 1.52
+    },
+    {
+      "w": "Y",
+      "start": 1.52,
+      "end": 1.76
+    },
+    {
+      "w": "se",
+      "start": 1.76,
+      "end": 1.88
+    },
+    {
+      "w": "cayó",
+      "start": 1.88,
+      "end": 2.1
+    },
+    {
+      "w": "igual.",
+      "start": 2.1,
+      "end": 2.38
+    },
+    {
+      "w": "Porque",
+      "start": 2.7,
+      "end": 2.9
+    },
+    {
+      "w": "el",
+      "start": 2.9,
+      "end": 3.08
+    },
+    {
+      "w": "partner",
+      "start": 3.08,
+      "end": 3.36
+    },
+    {
+      "w": "check",
+      "start": 3.36,
+      "end": 3.7
+    },
+    {
+      "w": "no",
+      "start": 3.7,
+      "end": 4.08
+    },
+    {
+      "w": "es",
+      "start": 4.08,
+      "end": 4.22
+    },
+    {
+      "w": "solo",
+      "start": 4.22,
+      "end": 4.36
+    },
+    {
+      "w": "el",
+      "start": 4.36,
+      "end": 4.54
+    },
+    {
+      "w": "nudo:",
+      "start": 4.54,
+      "end": 4.78
+    },
+    {
+      "w": "es",
+      "start": 5.06,
+      "end": 5.22
+    },
+    {
+      "w": "de",
+      "start": 5.22,
+      "end": 5.36
+    },
+    {
+      "w": "ida",
+      "start": 5.36,
+      "end": 5.54
+    },
+    {
+      "w": "y",
+      "start": 5.54,
+      "end": 5.64
+    },
+    {
+      "w": "vuelta.",
+      "start": 5.64,
+      "end": 5.94
+    },
+    {
+      "w": "Él",
+      "start": 6.26,
+      "end": 6.38
+    },
+    {
+      "w": "te",
+      "start": 6.38,
+      "end": 6.52
+    },
+    {
+      "w": "mira",
+      "start": 6.52,
+      "end": 6.74
+    },
+    {
+      "w": "a",
+      "start": 6.74,
+      "end": 6.94
+    },
+    {
+      "w": "ti.",
+      "start": 6.94,
+      "end": 7.06
+    },
+    {
+      "w": "Uno:",
+      "start": 7.06,
+      "end": 7.84
+    },
+    {
+      "w": "el",
+      "start": 7.84,
+      "end": 7.94
+    },
+    {
+      "w": "ocho.",
+      "start": 7.94,
+      "end": 8.54
+    },
+    {
+      "w": "Cuenta",
+      "start": 8.54,
+      "end": 8.72
+    },
+    {
+      "w": "los",
+      "start": 8.72,
+      "end": 8.9
+    },
+    {
+      "w": "pares",
+      "start": 8.9,
+      "end": 9.2
+    },
+    {
+      "w": "de",
+      "start": 9.2,
+      "end": 9.3
+    },
+    {
+      "w": "cuerda:",
+      "start": 9.3,
+      "end": 9.66
+    },
+    {
+      "w": "tienen",
+      "start": 10.0,
+      "end": 10.08
+    },
+    {
+      "w": "que",
+      "start": 10.08,
+      "end": 10.26
+    },
+    {
+      "w": "ser",
+      "start": 10.26,
+      "end": 10.42
+    },
+    {
+      "w": "cinco.",
+      "start": 10.42,
+      "end": 11.224
+    },
+    {
+      "w": "Dos:",
+      "start": 11.224,
+      "end": 11.76
+    },
+    {
+      "w": "por",
+      "start": 11.76,
+      "end": 11.82
+    },
+    {
+      "w": "los",
+      "start": 11.82,
+      "end": 12.0
+    },
+    {
+      "w": "dos",
+      "start": 12.0,
+      "end": 12.12
+    },
+    {
+      "w": "puntos",
+      "start": 12.12,
+      "end": 12.42
+    },
+    {
+      "w": "de",
+      "start": 12.42,
+      "end": 12.64
+    },
+    {
+      "w": "encordamiento.",
+      "start": 12.64,
+      "end": 13.18
+    },
+    {
+      "w": "Nunca",
+      "start": 13.64,
+      "end": 13.88
+    },
+    {
+      "w": "por",
+      "start": 13.88,
+      "end": 14.16
+    },
+    {
+      "w": "el",
+      "start": 14.16,
+      "end": 14.28
+    },
+    {
+      "w": "portamaterial.",
+      "start": 14.28,
+      "end": 15.28
+    },
+    {
+      "w": "Ahora",
+      "start": 15.28,
+      "end": 15.56
+    },
+    {
+      "w": "tú",
+      "start": 15.56,
+      "end": 15.94
+    },
+    {
+      "w": "a",
+      "start": 15.94,
+      "end": 16.04
+    },
+    {
+      "w": "él.",
+      "start": 16.04,
+      "end": 16.24
+    },
+    {
+      "w": "Tres:",
+      "start": 16.24,
+      "end": 17.02
+    },
+    {
+      "w": "el",
+      "start": 17.02,
+      "end": 17.1
+    },
+    {
+      "w": "mosquetón",
+      "start": 17.1,
+      "end": 17.6
+    },
+    {
+      "w": "del",
+      "start": 17.6,
+      "end": 17.76
+    },
+    {
+      "w": "GriGri,",
+      "start": 17.76,
+      "end": 18.16
+    },
+    {
+      "w": "con",
+      "start": 18.16,
+      "end": 18.4
+    },
+    {
+      "w": "el",
+      "start": 18.4,
+      "end": 18.52
+    },
+    {
+      "w": "seguro",
+      "start": 18.52,
+      "end": 18.78
+    },
+    {
+      "w": "cerrado.",
+      "start": 18.78,
+      "end": 19.22
+    },
+    {
+      "w": "Cuatro:",
+      "start": 19.22,
+      "end": 20.1
+    },
+    {
+      "w": "la",
+      "start": 20.1,
+      "end": 20.18
+    },
+    {
+      "w": "cuerda,",
+      "start": 20.18,
+      "end": 20.54
+    },
+    {
+      "w": "según",
+      "start": 20.54,
+      "end": 20.8
+    },
+    {
+      "w": "el",
+      "start": 20.8,
+      "end": 20.98
+    },
+    {
+      "w": "dibujo.",
+      "start": 20.98,
+      "end": 21.5
+    },
+    {
+      "w": "Y",
+      "start": 21.62,
+      "end": 21.7
+    },
+    {
+      "w": "el",
+      "start": 21.7,
+      "end": 21.8
+    },
+    {
+      "w": "último",
+      "start": 21.8,
+      "end": 22.06
+    },
+    {
+      "w": "no",
+      "start": 22.06,
+      "end": 22.28
+    },
+    {
+      "w": "se",
+      "start": 22.28,
+      "end": 22.44
+    },
+    {
+      "w": "ve:",
+      "start": 22.44,
+      "end": 22.58
+    },
+    {
+      "w": "se",
+      "start": 22.88,
+      "end": 23.06
+    },
+    {
+      "w": "nota.",
+      "start": 23.06,
+      "end": 23.26
+    },
+    {
+      "w": "Tirón",
+      "start": 23.58,
+      "end": 23.82
+    },
+    {
+      "w": "seco",
+      "start": 23.82,
+      "end": 24.2
+    },
+    {
+      "w": "a",
+      "start": 24.2,
+      "end": 24.28
+    },
+    {
+      "w": "la",
+      "start": 24.28,
+      "end": 24.36
+    },
+    {
+      "w": "cuerda",
+      "start": 24.36,
+      "end": 24.7
+    },
+    {
+      "w": "del",
+      "start": 24.7,
+      "end": 24.86
+    },
+    {
+      "w": "que",
+      "start": 24.86,
+      "end": 24.98
+    },
+    {
+      "w": "escala,",
+      "start": 24.98,
+      "end": 25.34
+    },
+    {
+      "w": "con",
+      "start": 25.6,
+      "end": 25.7
+    },
+    {
+      "w": "la",
+      "start": 25.7,
+      "end": 25.82
+    },
+    {
+      "w": "mano",
+      "start": 25.82,
+      "end": 26.04
+    },
+    {
+      "w": "en",
+      "start": 26.04,
+      "end": 26.18
+    },
+    {
+      "w": "el",
+      "start": 26.18,
+      "end": 26.26
+    },
+    {
+      "w": "freno.",
+      "start": 26.26,
+      "end": 26.6
+    },
+    {
+      "w": "Si",
+      "start": 26.8,
+      "end": 26.94
+    },
+    {
+      "w": "no",
+      "start": 26.94,
+      "end": 27.04
+    },
+    {
+      "w": "bloquea,",
+      "start": 27.04,
+      "end": 27.5
+    },
+    {
+      "w": "está",
+      "start": 27.74,
+      "end": 27.96
+    },
+    {
+      "w": "al",
+      "start": 27.96,
+      "end": 28.14
+    },
+    {
+      "w": "revés.",
+      "start": 28.14,
+      "end": 28.44
+    },
+    {
+      "w": "Choque",
+      "start": 28.72,
+      "end": 28.98
+    },
+    {
+      "w": "de",
+      "start": 28.98,
+      "end": 29.1
+    },
+    {
+      "w": "puños.",
+      "start": 29.1,
+      "end": 29.46
+    },
+    {
+      "w": "¡Diviértete!",
+      "start": 29.8,
+      "end": 30.32
+    },
+    {
+      "w": "Mándaselo",
+      "start": 30.6,
+      "end": 31.12
+    },
+    {
+      "w": "a",
+      "start": 31.12,
+      "end": 31.24
+    },
+    {
+      "w": "quien",
+      "start": 31.24,
+      "end": 31.34
+    },
+    {
+      "w": "te",
+      "start": 31.34,
+      "end": 31.5
+    },
+    {
+      "w": "asegura.",
+      "start": 31.5,
+      "end": 31.94
+    },
+    {
+      "w": "Y",
+      "start": 31.94,
+      "end": 32.22
+    },
+    {
+      "w": "guárdalo.",
+      "start": 32.22,
+      "end": 32.66
+    }
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "visual": "kGancho",
+      "texto": "El nudo estaba perfecto. Y se cayó igual.",
+      "inicio": 0,
+      "fin": 2.428
+    },
+    {
+      "tipo": "texto",
+      "visual": "kIda",
+      "texto": "Porque el partner check no es solo el nudo: es de ida y vuelta.",
+      "claves": [
+        "partner",
+        "vuelta"
+      ],
+      "inicio": 2.7,
+      "fin": 6.027
+    },
+    {
+      "tipo": "texto",
+      "visual": "kOcho",
+      "texto": "Él te mira a ti. Uno: el ocho. Cuenta los pares de cuerda: tienen que ser cinco.",
+      "claves": [
+        "cinco"
+      ],
+      "inicio": 6.26,
+      "fin": 10.88
+    },
+    {
+      "tipo": "texto",
+      "visual": "kPuntos",
+      "texto": "Dos: por los dos puntos de encordamiento. Nunca por el portamaterial.",
+      "claves": [
+        "portamaterial"
+      ],
+      "inicio": 11.224,
+      "fin": 15.051
+    },
+    {
+      "tipo": "texto",
+      "visual": "kSeguro",
+      "texto": "Ahora tú a él. Tres: el mosquetón del GriGri, con el seguro cerrado.",
+      "claves": [
+        "cerrado"
+      ],
+      "inicio": 15.28,
+      "fin": 18.703
+    },
+    {
+      "tipo": "texto",
+      "visual": "kDibujo",
+      "texto": "Cuatro: la cuerda, según el dibujo.",
+      "claves": [
+        "dibujo"
+      ],
+      "inicio": 19.22,
+      "fin": 21.405
+    },
+    {
+      "tipo": "texto",
+      "visual": "kTiron",
+      "texto": "Y el último no se ve: se nota. Tirón seco a la cuerda del que escala, con la mano en el freno.",
+      "claves": [
+        "tirón"
+      ],
+      "inicio": 21.62,
+      "fin": 26.59
+    },
+    {
+      "tipo": "texto",
+      "visual": "kReves",
+      "texto": "Si no bloquea, está al revés.",
+      "claves": [
+        "revés"
+      ],
+      "inicio": 26.8,
+      "fin": 28.505
+    },
+    {
+      "tipo": "texto",
+      "visual": "kPunos",
+      "texto": "Choque de puños. ¡Diviértete!",
+      "inicio": 28.72,
+      "fin": 30.401
+    },
+    {
+      "tipo": "cierre",
+      "visual": "kCierre",
+      "texto": "Mándaselo a quien te asegura. Y guárdalo.",
+      "inicio": 30.6,
+      "fin": 32.777
+    }
+  ],
+  "sonido": {
+    "bajoVoz": 0.4,
+    "efectos": [
+      {
+        "nombre": "musica",
+        "inicio": {
+          "escena": 0
+        },
+        "fin": {
+          "escena": "kCierre",
+          "final": true
+        },
+        "volumen": 0.11,
+        "bucle": true,
+        "fundido": [
+          0.05,
+          0.8
+        ]
+      },
+      {
+        "nombre": "pajaros",
+        "inicio": {
+          "escena": 0
+        },
+        "volumen": 0.22,
+        "bucle": true,
+        "fundido": [
+          0.05,
+          0.6
+        ]
+      },
+      {
+        "nombre": "zas",
+        "inicio": {
+          "escena": 0,
+          "mas": 0.02
+        },
+        "duracion": 0.8,
+        "volumen": 0.9,
+        "ignoraSilencio": true
+      },
+      {
+        "nombre": "roce",
+        "inicio": {
+          "escena": 0,
+          "mas": 0.3
+        },
+        "duracion": 1.2,
+        "volumen": 0.7
+      },
+      {
+        "nombre": "golpe",
+        "inicio": {
+          "escena": 0,
+          "palabra": "igual",
+          "mas": 0.3
+        },
+        "duracion": 1,
+        "volumen": 0.8
+      },
+      {
+        "nombre": "roce",
+        "inicio": {
+          "escena": "kIda",
+          "mas": -0.4
+        },
+        "duracion": 0.5,
+        "volumen": 0.5
+      },
+      {
+        "nombre": "clic",
+        "inicio": {
+          "escena": "kOcho",
+          "palabra": "cinco"
+        },
+        "duracion": 0.4,
+        "volumen": 0.7
+      },
+      {
+        "nombre": "clic",
+        "inicio": {
+          "escena": "kPuntos",
+          "palabra": "puntos"
+        },
+        "duracion": 0.4,
+        "volumen": 0.7
+      },
+      {
+        "nombre": "clic",
+        "inicio": {
+          "escena": "kSeguro",
+          "palabra": "cerrado"
+        },
+        "duracion": 0.4,
+        "volumen": 0.7
+      },
+      {
+        "nombre": "clic",
+        "inicio": {
+          "escena": "kDibujo",
+          "palabra": "dibujo"
+        },
+        "duracion": 0.4,
+        "volumen": 0.7
+      },
+      {
+        "silencio": true,
+        "inicio": {
+          "escena": "kTiron",
+          "palabra": "Tirón",
+          "mas": -0.5
+        },
+        "duracion": 0.5
+      },
+      {
+        "nombre": "chasquido",
+        "inicio": {
+          "escena": "kTiron",
+          "palabra": "Tirón",
+          "mas": 0.12
+        },
+        "duracion": 0.6,
+        "volumen": 1,
+        "ignoraSilencio": true
+      },
+      {
+        "nombre": "chasquido",
+        "inicio": {
+          "escena": "kReves",
+          "mas": 0.27
+        },
+        "duracion": 0.5,
+        "volumen": 0.8
+      },
+      {
+        "nombre": "roce",
+        "inicio": {
+          "escena": "kReves",
+          "mas": 0.25
+        },
+        "duracion": 1.2,
+        "volumen": 0.8
+      },
+      {
+        "nombre": "zas",
+        "inicio": {
+          "escena": "kPunos",
+          "mas": -0.25
+        },
+        "duracion": 0.7,
+        "volumen": 0.7
+      },
+      {
+        "nombre": "golpe",
+        "inicio": {
+          "escena": "kPunos",
+          "palabra": "puños"
+        },
+        "duracion": 0.5,
+        "volumen": 0.6
+      }
+    ]
+  }
+}
