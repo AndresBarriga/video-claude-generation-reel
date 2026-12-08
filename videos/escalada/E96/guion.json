@@ -1,0 +1,26 @@
+{
+ "id": "E96",
+ "titulo": "Gobright: se veía la punta",
+ "nicho": "escalada",
+ "plantilla": "Potrero",
+ "formato": "historia",
+ "verificado": true,
+ "apertura": "1",
+ "fuentes": [
+  "AAC Accidents 2020, «Rappel Error – Uneven Ropes, No Stopper Knots» (México, El Potrero Chico, 27-nov-2019): rápel simultáneo con una cuerda de 80 m desde anclajes; no la llevaron a la marca de la mitad porque parecía obvio que había cuerda a ambos lados; una punta visible en la repisa, la de Gobright enredada en arbustos; él pensaba desenredarla al bajar; sin nudos; la punta pasó por su aparato; la cuerda del compañero corrió por el anclaje y lo paró una de las pocas repisas grandes. Lecciones: nudos o controlar las puntas, marca de la mitad, comprobar las puntas.",
+  "Outside (Bisharat, entrevista al compañero, Aidan Jacobson). CBS/AP: ~300 m según Protección Civil de Nuevo León, ~200 m según Outside → «cientos de metros».",
+  "Deducción (no literal en la fuente): la punta visible era la del compañero, por eliminación (dos puntas; la de Brad, en los arbustos).",
+  "NO se dice: anclaje ocupado (foros), que no se conocían de antes, culpas."
+ ],
+ "escenas": [
+  {"tipo": "gancho", "visual": "pGancho", "texto": "Veían una punta de la cuerda, abajo, en la repisa. Pero la cuerda tiene dos."},
+  {"tipo": "texto", "visual": "pRebobina", "texto": "Brad Gobright, de los mejores escaladores del mundo. El Potrero Chico, México, dos mil diecinueve."},
+  {"tipo": "texto", "visual": "pBalanza", "texto": "Bajaban a la vez, uno a cada lado de la misma cuerda. Cada uno hace de contrapeso del otro."},
+  {"tipo": "texto", "visual": "pTrampa", "texto": "Pero la punta que veían era la de su compañero. La de Brad estaba enredada en unos arbustos.", "claves": ["arbustos"]},
+  {"tipo": "texto", "visual": "pMitad", "texto": "Según su compañero, no llevaron la cuerda hasta la marca de la mitad. Parecía obvio que llegaba.", "claves": ["mitad"]},
+  {"tipo": "texto", "visual": "pSale", "texto": "Brad pensaba desenredarla al bajar. La punta salió del aparato con el que frenaba… y sin su peso, el otro también cayó."},
+  {"tipo": "texto", "visual": "pLejos", "texto": "Al compañero lo paró una repisa. Brad cayó cientos de metros."},
+  {"tipo": "texto", "visual": "pChecks", "texto": "Antes de cargar la cuerda: marca de la mitad en el anclaje. Nudo en cada punta. Y si no lo tienes claro, bajad de uno en uno.", "claves": ["mitad", "nudo", "uno"]},
+  {"tipo": "cierre", "visual": "pCierre", "texto": "Si ves una punta abajo, no te dice nada de la otra. Mándaselo a con quien bajas."}
+ ]
+}

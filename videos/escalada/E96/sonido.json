@@ -1,0 +1,18 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  { "nombre": "musica", "inicio": { "escena": 0 }, "fin": { "escena": "pCierre", "final": true }, "volumen": 0.11, "bucle": true, "fundido": [0.05, 0.8] },
+  { "nombre": "viento", "inicio": { "escena": 0 }, "volumen": 0.28, "bucle": true, "fundido": [0.05, 0.6] },
+  { "nombre": "zas", "inicio": { "escena": 0, "mas": 0.05 }, "duracion": 0.8, "volumen": 0.9, "ignoraSilencio": true },
+  { "nombre": "roce", "inicio": { "escena": "pRebobina" }, "duracion": 0.7, "volumen": 0.6 },
+  { "nombre": "crujido", "inicio": { "escena": "pBalanza" }, "fin": { "escena": "pTrampa" }, "volumen": 0.3, "bucle": true, "fundido": [0.2, 0.3] },
+  { "nombre": "roce", "inicio": { "escena": "pTrampa", "palabra": "arbustos" }, "duracion": 0.8, "volumen": 0.7 },
+  { "silencio": true, "inicio": { "escena": "pSale", "palabra": "salió", "mas": -0.5 }, "duracion": 0.6 },
+  { "nombre": "zas", "inicio": { "escena": "pSale", "palabra": "salió" }, "duracion": 0.8, "volumen": 1, "ignoraSilencio": true },
+  { "nombre": "caida", "inicio": { "escena": "pSale", "palabra": "cayó" }, "duracion": 1.4, "volumen": 0.9 },
+  { "nombre": "golpe", "inicio": { "escena": "pLejos", "palabra": "repisa" }, "duracion": 1.0, "volumen": 0.7 },
+  { "nombre": "clic", "inicio": { "escena": "pChecks", "palabra": "marca" }, "duracion": 0.4, "volumen": 0.7 },
+  { "nombre": "clic", "inicio": { "escena": "pChecks", "palabra": "Nudo" }, "duracion": 0.4, "volumen": 0.7 },
+  { "nombre": "clic", "inicio": { "escena": "pChecks", "palabra": "uno" }, "duracion": 0.4, "volumen": 0.7 }
+ ]
+}
