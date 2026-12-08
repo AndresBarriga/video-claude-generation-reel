@@ -2,7 +2,7 @@
   "cuenta": "@tu_cuenta",
   "idioma": "es-ES",
   "voz": {
-    "voice_id": "PON_AQUI_EL_ID_DE_LA_VOZ",
+    "voice_id": "5vRWedd4xV6g3a1SoelU",
     "model_id": "eleven_multilingual_v2",
     "stability": 0.45,
     "similarity_boost": 0.78,
