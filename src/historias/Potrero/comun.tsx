@@ -10,7 +10,7 @@ export { Svg, golpe, type P } from "../../piezas/kit";
 /** Pared vertical: canto en x ≈ 640. Anclaje arriba; repisa grande abajo; arbusto en un repecho entre medias. */
 /** Perfil irregular de caliza: panzas y entrantes (nada de canto recto). */
 const PERFIL = (y: number) => 640 + 34 * Math.sin(y / 330) + 16 * Math.sin(y / 113 + 1) + 7 * Math.sin(y / 37);
-export const VP = crearVia({ perfil: PERFIL, suelo: 9000, chapas: [] });
+export const VP = crearVia({ perfil: PERFIL, suelo: 16000, chapas: [] });
 export const ANC: Pt = { x: VP.xF(300) - 10, y: 300 };
 export const REPISA = 2350, ARBUSTO = 1850;
 export const MITAD_Y = 0; // reservado
@@ -56,7 +56,7 @@ const Pita: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) =
 );
 
 /** Pared gris de caliza (mundo): vetas verticales, chorreras, repisa grande con pitas, arbusto en el repecho. */
-export const ParedPotrero: React.FC<{ arbusto?: number; hasta?: number }> = ({ arbusto = 0, hasta = 9000 }) => {
+export const ParedPotrero: React.FC<{ arbusto?: number; hasta?: number }> = ({ arbusto = 0, hasta = 16000 }) => {
   const ys = Array.from({ length: Math.ceil((hasta + 600) / 60) }, (_, i) => -600 + i * 60), cara = ys.map((y) => `${VP.xF(y)} ${y}`).join(" L");
   return (
     <g>

@@ -10,17 +10,19 @@ const G = 1.85, finComp = { x: VP.xF(REPISA) - 200, y: REPISA - 8 };
 
 export const PSale: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), fS = (pal("salió") ?? Math.round(d * 0.45)) + 2, fK = pal("cayó.") ?? pal("cayó") ?? Math.round(d * 0.85);
-  const k = f - fS, k2 = k - 5, yC = ANC.y + 760;
+  const k = f - fS, kk = k > 0 ? k * 0.45 : k, k2 = kk - 2, yC = ANC.y + 760; // cámara lenta tras «salió»
   const yb = k > 0 ? YB : YB - 260 + 260 * Math.min(1, f / Math.max(10, fS - 4)), rb = rapel(yb, f / 30);
   const cola = Math.max(0, (YB + 60 - yb) * 0.9 + 30); // lo que queda de cola bajo el aparato (px)
   const rc = rapel(yC), dyC = k2 > 0 ? 0.5 * G * k2 * k2 : 0;
-  const zoom = k > 0 ? Math.max(0.55, 1.25 - k * 0.02) : 1.25;
+  const zoom = k > 0 ? Math.max(0.85, 1.25 - kk * 0.015) : 1.25;
   return (
     <>
-      <PlanoP cx={rb.p.x + 40} cy={k > 0 ? YB + 60 + 0.25 * G * k * k : yb - 80} z={zoom} sh={golpe(f, fS, 12) + golpe(f, fS + 5, 8)} arbusto={k > 0 ? 1 : 0}>
+      <PlanoP cx={rb.p.x + 40 - (k > 0 ? Math.min(160, kk * 6) : 0)} cy={k > 0 ? YB + 60 + 0.45 * G * Math.min(kk, 30) ** 2 : yb - 80} z={zoom} sh={golpe(f, fS, 12) + golpe(f, fS + 5, 8)} arbusto={k > 0 ? 1 : 0}>
         <Anclaje />
         {k2 <= 0 ? <Rapelador y={yC} aspecto={COMP} fin={finComp} cara={k > 0 ? "miedo" : "normal"} />
-          : <><Soga pts={[{ x: ANC.x - 30, y: ANC.y + 60 + dyC * 0.2 }, { ...rc.ap, y: rc.ap.y + dyC }]} /><Persona p={{ x: rc.p.x - 20, y: rc.p.y + dyC }} ang={mix(rc.ang, POSE.cae, Math.min(1, k2 / 8))} aspecto={COMP} cara="miedo" rot={-Math.min(20, k2 * 1.5)} /></>}
+          : rc.p.y + dyC >= REPISA - 40
+            ? <><Persona p={{ x: rc.p.x - 60, y: REPISA - 40 }} ang={POSE.sentado} aspecto={COMP} cara="miedo" rot={0} /><Polvo x={rc.p.x - 60} k={k2 - Math.sqrt((2 * (REPISA - 40 - rc.p.y)) / G)} suelo={REPISA} /></>
+            : <><Soga pts={[{ x: ANC.x - 30, y: ANC.y + 60 + dyC * 0.2 }, { ...rc.ap, y: rc.ap.y + dyC }]} /><Persona p={{ x: rc.p.x - 20, y: rc.p.y + dyC }} ang={mix(rc.ang, POSE.cae, Math.min(1, k2 / 8))} aspecto={COMP} cara="miedo" rot={-Math.min(20, k2 * 1.5)} /></>}
         {k <= 0 ? <>
           <Soga pts={[ANC, { ...rb.ap, sag: 4 }]} />
           <Soga pts={[rb.ap, { x: rb.ap.x - 8, y: rb.ap.y + cola }]} />
@@ -28,8 +30,8 @@ export const PSale: React.FC<P> = ({ pal, d }) => {
           <Persona p={rb.p} ang={mix(rb.ang, POSE.agarreMira, f > fS - 20 ? 0.4 : 0)} aspecto={BRAD} cara="esfuerzo" />
           <Aparato p={rb.ap} />
         </> : <>
-          <Soga pts={[{ x: ANC.x - 30, y: ANC.y + 60 }, { x: rb.ap.x + 20, y: rb.ap.y - 30 - k * 30, sag: 30 }]} />
-          <BradCae k={k} />
+          <Soga pts={[{ x: ANC.x - 30, y: ANC.y + 60 }, { x: rb.ap.x + 20, y: rb.ap.y - 30 - kk * 30, sag: 30 }]} />
+          <BradCae k={kk} />
         </>}
         <Destello x={rb.ap.x} y={rb.ap.y} k={k} r={80} />
       </PlanoP>

@@ -44,6 +44,21 @@ export const AnclaCuerda: React.FC<{ marca: number }> = ({ marca }) => {
   );
 };
 
+
+/** Gráfico (pantalla): la cuerda de 80 m como barra; la mitad debería caer en las anillas (40 + 40). */
+const Barra: React.FC<{ k: number }> = ({ k }) => {
+  const e = Math.max(0, Math.min(1, k)); if (e <= 0) return null;
+  return (
+    <div style={{ position: "absolute", top: 470, left: 90, right: 90, opacity: e, fontFamily: "Bricolage Grotesque", fontWeight: 800, color: "#fff", textAlign: "center" }}>
+      <div style={{ fontSize: 50, WebkitTextStroke: "8px #050B14", paintOrder: "stroke fill" }}>CUERDA DE 80 M</div>
+      <div style={{ position: "relative", height: 46, marginTop: 14, borderRadius: 23, border: "6px solid #050B14", background: "#FF6A1F" }}>
+        <div style={{ position: "absolute", left: "50%", top: -24, bottom: -24, width: 14, marginLeft: -7, background: "#1B1F26", border: "4px solid #fff" }} />
+      </div>
+      <div style={{ display: "flex", justifyContent: "space-between", fontSize: 54, marginTop: 8, WebkitTextStroke: "8px #050B14", paintOrder: "stroke fill" }}><span>40 M</span><span style={{ color: "#FFE3A0" }}>MITAD</span><span>40 M</span></div>
+    </div>
+  );
+};
+
 export const PMitad: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), fM = pal("mitad.") ?? pal("mitad") ?? Math.round(d * 0.5), fO = pal("obvio") ?? Math.round(d * 0.8);
   const marca = ANC.y + 68 + 420, kM = (f - fM + 4) / 8;
@@ -54,6 +69,7 @@ export const PMitad: React.FC<P> = ({ pal, d }) => {
         <AnclaCuerda marca={marca} />
         {kM > 0 && <g opacity={Math.min(1, kM)}><rect x={ANC.x - 45} y={ANC.y + 30} width={26} height={60} fill="none" stroke="#8FE0AE" strokeWidth={5} strokeDasharray="8 6" /><path d={`M${ANC.x - 90} ${marca} Q${ANC.x - 180} ${(marca + ANC.y) / 2} ${ANC.x - 70} ${ANC.y + 90}`} stroke={T} strokeWidth={14} fill="none" /><path d={`M${ANC.x - 90} ${marca} Q${ANC.x - 180} ${(marca + ANC.y) / 2} ${ANC.x - 70} ${ANC.y + 90}`} stroke="#FFE3A0" strokeWidth={7} fill="none" strokeDasharray="14 10" /></g>}
       </PlanoP>
+      <Barra k={(f - 4) / 8} />
       <Chip texto="MARCA DE LA MITAD" top={1400} k={kM} tam={56} />
       <Sello x={820} y={1150} ok={false} k={(f - fM - 6) / 10} s={0.8} />
       {f >= fO - 4 && <Rotulo t="«PARECÍA OBVIO»" top={1500} k={f - fO + 4} tam={84} col="#FFE3A0" />}
