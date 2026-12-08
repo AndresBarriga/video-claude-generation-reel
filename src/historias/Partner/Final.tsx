@@ -15,30 +15,29 @@ const ConManos: React.FC<{ x: number; y: number; s: number; tira: number; reves?
   </g>
 );
 
-/** «Y el último no se ve: se nota.» A pie de vía: Zoe coge su cuerda por encima del nudo y, al «Tirón», tira seco hacia abajo;
- *  el GriGri bloquea (lupa: clac) y Bruno se levanta un poco del suelo. Su mano de freno no suelta la cuerda. */
+/** «Y el último no se ve: se nota.» A pie de vía, sin chapar nada: la cuerda va del GriGri de Bruno al nudo de Zoe.
+ *  Al «Tirón», Zoe tira seco de su lado: el GriGri bloquea (lupa: clac) y Bruno da un tironcito hacia ella. Mano de freno siempre en la cuerda. */
 export const KTiron: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), fN = pal("nota.") ?? Math.round(d * 0.35), fT = pal("Tirón") ?? Math.round(d * 0.45);
-  const tira = interpolate(f, [fT, fT + 4, fT + 10], [0, 1, 0.75], { ...cl, easing: Easing.out(Easing.quad) });
-  const sube = f < fT + 3 ? 0 : -75 * Math.exp(-(f - fT - 3) / 14) * (1 - Math.exp(-(f - fT - 3) / 2));
-  const pz = VIA.cadera(VIA.pie), base = { ...POSE.pie, torso: -8 - 10 * tira };
-  const ang = conMano(base, 34, -190 + 70 * tira), h = mano(ang), m = { x: pz.x + h.x, y: pz.y + h.y };
-  const ap = aparato(VIA, XA, sube);
+  const tira = interpolate(f, [fT, fT + 4, fT + 10], [0, 1, 0.8], { ...cl, easing: Easing.out(Easing.quad) });
+  const arrastra = f < fT + 3 ? 0 : 38 * (1 - Math.exp(-(f - fT - 3) / 2.5)) * Math.exp(-(f - fT - 3) / 22);
+  const pz = VIA.cadera(VIA.pie), base = { ...POSE.pie, torso: 4 + 12 * tira };
+  const ang = conMano(base, -95 + 55 * tira, -40 + 10 * tira), h = mano(ang), m = { x: pz.x + h.x, y: pz.y + h.y };
+  const xa = XA + arrastra, ap = aparato(VIA, xa, 0);
   return (
     <AbsoluteFill>
-      <Pared cx={(pz.x + XA) / 2 + 10} cy={VIA.pie - 300} z={interpolate(f, [0, d], [1.6, 1.75], cl)} sh={f >= fT + 3 && f < fT + 9 ? Math.sin(f * 2.6) * 7 : 0}>
-        <Expres x={VIA.xF(VIA.chapas[0])} y={VIA.chapas[0]} />
-        <Asegurador via={VIA} x={XA} hacia={pz} aspecto={BRUNO} cuerda={false} cara={f >= fT + 3 ? "esfuerzo" : "serio"} dy={sube} vuelo={Math.min(1, -sube / 50)} comba={0} alza={1} />
-        <Soga pts={[ap, VIA.mos(0), { ...m, sag: 0 }, { ...nudo(pz), sag: 14 }]} />
+      <Pared cx={(pz.x + XA) / 2 + 10} cy={VIA.pie - 60} z={interpolate(f, [0, d], [1.75, 1.9], cl)} sh={f >= fT + 3 && f < fT + 8 ? Math.sin(f * 2.6) * 6 : 0}>
+        <Asegurador via={VIA} x={xa} hacia={pz} aspecto={BRUNO} cuerda={false} cara={f >= fT + 3 ? "esfuerzo" : "serio"} paso={arrastra / 30} comba={0} alza={0} />
+        <Soga pts={[ap, { ...m, sag: tira > 0.5 ? 2 : 30 }, { ...nudo(pz), sag: 14 }]} />
         <Persona p={pz} ang={ang} aspecto={ZOE} cara={f >= fT ? "esfuerzo" : "normal"} />
       </Pared>
-      <Lupa x={890} y={1420} r={155} k={interpolate(f, [fT - 8, fT], [0, 1], cl)} fondo="#C7CDD4">
-        <g transform="translate(0 40)"><Grigri x={0} y={0} s={0.42} marca={f >= fT + 4 ? 1 : 0} /></g>
-        <Destello x={-10} y={-30} k={f - fT - 4} r={70} color={AMA} />
+      <Lupa x={540} y={1430} r={125} k={interpolate(f, [fT - 8, fT], [0, 1], cl)} fondo="#C7CDD4">
+        <g transform="translate(0 30)"><Grigri x={0} y={0} s={0.32} marca={f >= fT + 4 ? 1 : 0} /></g>
+        <Destello x={-8} y={-20} k={f - fT - 4} r={55} color={AMA} />
       </Lupa>
-      {f < fN - 2 && <Rotulo t="NO SE VE…" top={720} k={f + 4} c="#fff" tam={78} />}
-      {f >= fN - 2 && f < fT && <Rotulo t="SE NOTA" top={720} k={f - fN + 2} c={AMA} tam={90} />}
-      {f >= fT && <Rotulo t="5 · TIRÓN SECO" top={720} k={f - fT} c={f >= fT + 4 ? VERDE : "#fff"} tam={66} />}
+      {f < fN - 2 && <Rotulo t="NO SE VE…" top={590} k={f + 4} c="#fff" tam={78} />}
+      {f >= fN - 2 && f < fT && <Rotulo t="SE NOTA" top={590} k={f - fN + 2} c={AMA} tam={90} />}
+      {f >= fT && <Rotulo t="5 · TIRÓN SECO" top={590} k={f - fT} c={f >= fT + 4 ? VERDE : "#fff"} tam={66} />}
       <Hud n={f >= fT + 4 ? 5 : 4} k={10} lado={1} />
     </AbsoluteFill>
   );

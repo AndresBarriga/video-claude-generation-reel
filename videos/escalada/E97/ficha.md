@@ -37,7 +37,7 @@ Guárdalo y mándaselo a quien te asegura.
 ## Críticos
 - Propuesta (8-dic): (oblig.) «al revés» sin fuente → verificado después con Petzl y recuperado a petición de Andrés; (oblig.) «ni el ventral» exagerado → solo el portamaterial con ✗; (conv.) «cuenta pares: cinco» y «apriétalo» reescritos.
 - Revisor (8-dic): (oblig.) la lupa del portamaterial tapaba «2 · DOS PUNTOS» → rótulo arriba; (conv.) mano del seguro flotando y rótulo encima del mosquetón → mano en la rosca, rótulo arriba. Aviso de qa aceptado: el gancho no habla al espectador (elegido así).
-- Andrés (borrador): asegurador más cerca de la pared, nombrar «partner check», tirón con los personajes (Bruno se levanta al bloquear). Ve el principio «muy igual» a otros ganchos de caída, pero lo acepta.
+- Andrés (borrador y final): asegurador más cerca de la pared, nombrar «partner check», tirón con los personajes a pie de vía sin cinta chapada (bloquea y arrastra un poco a Bruno hacia Zoe). Ve el principio «muy igual» a otros ganchos de caída, pero lo acepta.
 
 ## Resultado
 (pendiente: 48 h y 7 d)
