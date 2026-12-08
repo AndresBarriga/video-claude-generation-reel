@@ -439,3 +439,8 @@ Semana: E89 (1-dic), E86 maniobra (hoy), E90 palo (mañana). Criterios: gancho, 
 | Gobright, Potrero Chico (6-dic) | historia: de los mejores free soloists, muere en un rápel corto; rápel simultáneo, cuerda sin igualar, sin nudos en los extremos (Outside). Ojo: E46 ya lo cita y E46/E85 ya dicen nudo en el extremo → contarlo como historia, lección nueva = rápel simultáneo | ★★ | |
 | Factor de caída (7-dic) | molde 2 «dato que choca»: una caída de 4 m puede pegar más que una de 10 (reinodecumbres 5,1×). Hacerlo con nuestro ángulo y la física verificada (factor = altura / cuerda que trabaja) | ★★★ | banco-ganchos |
 | Descartadas ahora: «el miedo te roba grado» (repite E72), «tu cinta arriba/abajo» (hecha), placa/desplome tobillos (Andrés 30-nov: no). |
+
+## 8-dic · Nuevas (Andrés + revisión para una semana fuerte)
+- **Panic de Kong** (Andrés): cinta semirrígida (30 cm; XL 45 cm) con mosquetón que queda abierto hasta tocar la chapa; para chapas lejanas sin estirarte al límite. Encaja como secuela de «La segunda chapa»: «la chapa que no llegas» → palo, Panic, o destrepar/mejor presa. Verificar recomendaciones (fabricante; no sustituye a escalar bien).
+- **«En polea también llegas al suelo»** (reenfoque de «por qué escalar en top rope», Andrés): estiramiento de la cuerda dinámica con mucha cuerda fuera + comba del asegurador. Verificar EN 892 antes de cifras.
+- **Todd Skinner, Leaning Tower 2006** (historia + material): se rompió el anillo ventral, muy gastado; ya había pedido un arnés nuevo. Fuentes: AAC 2007, National Parks Traveler, Climbing. Lección: revisar anillo ventral y puntos de roce; cuándo jubilar. No el mismo día que otro rápel.
