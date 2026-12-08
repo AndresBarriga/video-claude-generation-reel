@@ -1,0 +1,21 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  { "nombre": "musica", "inicio": { "escena": 0 }, "fin": { "escena": "kCierre", "final": true }, "volumen": 0.11, "bucle": true, "fundido": [0.05, 0.8] },
+  { "nombre": "pajaros", "inicio": { "escena": 0 }, "volumen": 0.22, "bucle": true, "fundido": [0.05, 0.6] },
+  { "nombre": "zas", "inicio": { "escena": 0, "mas": 0.02 }, "duracion": 0.8, "volumen": 0.9, "ignoraSilencio": true },
+  { "nombre": "roce", "inicio": { "escena": 0, "mas": 0.3 }, "duracion": 1.2, "volumen": 0.7 },
+  { "nombre": "golpe", "inicio": { "escena": 0, "palabra": "igual" , "mas": 0.3 }, "duracion": 1.0, "volumen": 0.8 },
+  { "nombre": "roce", "inicio": { "escena": "kIda" , "mas": -0.4 }, "duracion": 0.5, "volumen": 0.5 },
+  { "nombre": "clic", "inicio": { "escena": "kOcho", "palabra": "cinco" }, "duracion": 0.4, "volumen": 0.7 },
+  { "nombre": "clic", "inicio": { "escena": "kPuntos", "palabra": "puntos" }, "duracion": 0.4, "volumen": 0.7 },
+  { "nombre": "clic", "inicio": { "escena": "kSeguro", "palabra": "cerrado" }, "duracion": 0.4, "volumen": 0.7 },
+  { "nombre": "clic", "inicio": { "escena": "kDibujo", "palabra": "dibujo" }, "duracion": 0.4, "volumen": 0.7 },
+  { "silencio": true, "inicio": { "escena": "kTiron", "palabra": "Tirón", "mas": -0.5 }, "duracion": 0.5 },
+  { "nombre": "chasquido", "inicio": { "escena": "kTiron", "palabra": "Tirón", "mas": 0.12 }, "duracion": 0.6, "volumen": 1, "ignoraSilencio": true },
+  { "nombre": "chasquido", "inicio": { "escena": "kReves", "mas": 0.27 }, "duracion": 0.5, "volumen": 0.8 },
+  { "nombre": "roce", "inicio": { "escena": "kReves", "mas": 0.25 }, "duracion": 1.2, "volumen": 0.8 },
+  { "nombre": "zas", "inicio": { "escena": "kPunos", "mas": -0.25 }, "duracion": 0.7, "volumen": 0.7 },
+  { "nombre": "golpe", "inicio": { "escena": "kPunos", "palabra": "puños" }, "duracion": 0.5, "volumen": 0.6 }
+ ]
+}

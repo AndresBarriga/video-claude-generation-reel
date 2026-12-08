@@ -1,41 +1,27 @@
 {
- "plantilla": "Check",
- "escenas": [
-  {
-   "visual": "cGancho",
-   "tipo": "gancho",
-   "texto": "Al asegurador no lo mira nadie. Y este tiene tres fallos."
-  },
-  {
-   "visual": "cR1",
-   "tipo": "texto",
-   "texto": "Uno: el aparato va al portamaterial. Es para colgar cintas, no personas: puede romperse."
-  },
-  {
-   "visual": "cR2",
-   "tipo": "texto",
-   "texto": "Dos: el mosquetón del aparato, sin cerrar. Si se abre, el aparato se suelta del arnés."
-  },
-  {
-   "visual": "cR3q",
-   "tipo": "texto",
-   "texto": "Y el tercero es el que casi nadie ve."
-  },
-  {
-   "visual": "cR3",
-   "tipo": "texto",
-   "texto": "La cuerda, metida al revés en el GriGri. Por fuera parece igual. Pero no bloquea: si el escalador cae, la cuerda corre."
-  },
-  {
-   "visual": "cCheck",
-   "tipo": "texto",
-   "texto": "Mirar no basta. El aparato, al anillo de asegurar. Mosquetón cerrado: apriétalo. Cuerda según el dibujo. Y un tirón fuerte antes de empezar."
-  },
-  {
-   "visual": "cCta",
-   "tipo": "cierre",
-   "texto": "Mándaselo a tu asegurador. Y guárdalo."
-  }
+ "id": "E97",
+ "titulo": "Partner check de ida y vuelta",
+ "nicho": "escalada",
+ "plantilla": "Partner",
+ "formato": "informacion",
+ "verificado": true,
+ "apertura": "1",
+ "fuentes": [
+  "REI Expert Advice, «How to tie climbing knots»: el ocho se comprueba contando cinco pares de cuerdas paralelas.",
+  "Petzl, «Belay loop and tie-in points»: encordarse por los dos puntos de encordamiento; el anillo ventral es resistente pero se desaconseja en deportiva por desgaste (por eso solo el portamaterial va con ✗).",
+  "Petzl, nota técnica GRIGRI / GRIGRI+ (2024): conector con seguro; antes de cada uso, prueba de funcionamiento para comprobar que la cuerda va en la dirección correcta; con la cuerda en la dirección equivocada no funcionan el bloqueo ni el control del descenso.",
+  "Caída del gancho: ilustrativa, no un caso real (no se dice dónde ni a quién)."
  ],
- "formato": "informacion"
+ "escenas": [
+  {"tipo": "gancho", "visual": "kGancho", "texto": "El nudo estaba perfecto. Y se cayó igual."},
+  {"tipo": "texto", "visual": "kIda", "texto": "Porque el check no es solo el nudo: es de ida y vuelta.", "claves": ["vuelta"]},
+  {"tipo": "texto", "visual": "kOcho", "texto": "Él te mira a ti. Uno: el ocho. Cuenta los pares de cuerda: tienen que ser cinco.", "claves": ["cinco"]},
+  {"tipo": "texto", "visual": "kPuntos", "texto": "Dos: por los dos puntos de encordamiento. Nunca por el portamaterial.", "claves": ["portamaterial"]},
+  {"tipo": "texto", "visual": "kSeguro", "texto": "Ahora tú a él. Tres: el mosquetón del GriGri, con el seguro cerrado.", "claves": ["cerrado"]},
+  {"tipo": "texto", "visual": "kDibujo", "texto": "Cuatro: la cuerda, según el dibujo.", "claves": ["dibujo"]},
+  {"tipo": "texto", "visual": "kTiron", "texto": "Y el último no se ve: se nota. Tirón seco a la cuerda del que escala, con la mano en el freno.", "claves": ["tirón"]},
+  {"tipo": "texto", "visual": "kReves", "texto": "Si no bloquea, está al revés.", "claves": ["revés"]},
+  {"tipo": "texto", "visual": "kPunos", "texto": "Choque de puños. ¡Diviértete!"},
+  {"tipo": "cierre", "visual": "kCierre", "texto": "Mándaselo a quien te asegura. Y guárdalo."}
+ ]
 }
