@@ -6,7 +6,7 @@ import { Cerca } from "../Check/Escenas";
 import { Hud, Grigri, Cuerda, ArnesAseg, Rotulo, Diana, Fondo, ANILLO, ZOOM, z, ZOE, BRUNO, VERDE, ROJO, AMA, T, F, cl, pop, type P } from "./comun";
 
 const Num: React.FC<{ x: number; y: number; n: number; k: number; c?: string }> = ({ x, y, n, k, c = AMA }) => k <= 0 ? null : (
-  <g transform={`translate(${x} ${y}) scale(${pop(k)})`}>
+  <g transform={`translate(${x} ${y}) scale(${pop(k) * 0.85})`}>
     <circle r={40} fill={c} stroke={T} strokeWidth={8} /><text y={16} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={46} fill={T}>{n}</text>
   </g>
 );
@@ -23,11 +23,13 @@ export const KOcho: React.FC<P> = ({ pal, d }) => {
         <g transform={`translate(540 1000) scale(${zz}) translate(-540 -1000)`}>
           <rect x={0} y={1180} width={1080} height={740} fill={ZOE.chaqueta} />
           <OchoReal x={K.x} y={K.y} s={K.s} repaso={1} arriba={460} />
-          {pares.map((q, i) => <Num key={i} x={q.x - 120} y={q.y} n={i + 1} k={f - (fP + i * paso)} />)}
-          {f >= fP - 6 && <Agarre x={dedo.x + 150 + 20 * Math.sin(f / 4)} y={dedo.y + 90} s={0.55} rot={-35} cierra={0.2} piel={BRUNO.piel} pielS={BRUNO.pielSombra} manga={BRUNO.chaqueta} />}
+          {/* anillo sobre el par que se cuenta (sin mano: tapaba el nudo) */}
+          {f >= fP && iN < 5 && <circle cx={dedo.x} cy={dedo.y} r={58} fill="none" stroke={AMA} strokeWidth={10} opacity={0.9} />}
+          {/* cada número, pegado a su par y desplazado hacia fuera del centro del nudo */}
+          {pares.map((q, i) => { const dx = q.x - K.x, dy = q.y - (K.y + 40), m = Math.hypot(dx, dy) || 1; return <Num key={i} x={q.x + (dx / m) * 52} y={q.y + (dy / m) * 52} n={i + 1} k={f - (fP + i * paso)} />; })}
         </g>
       </svg>
-      <Rotulo t="1 · EL OCHO" top={1290} k={f - fU + 3} c="#fff" tam={66} />
+      {f < fP - 2 && <Rotulo t="1 · EL OCHO" top={680} k={f - fU + 3} c="#fff" tam={66} />}
       {f >= fC - 2 && <Diana x={540} y={960} r={290} c={VERDE} k={f - fC + 2} />}
       <Hud n={f >= fC ? 1 : 0} k={f + 10} lado={0} />
     </Fondo>
