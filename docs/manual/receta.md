@@ -23,7 +23,7 @@ Un solo mensaje y `propuesta.md`, siempre con este orden (`/propuesta`):
 **◆2 · Andrés ve el borrador sin voz** y da el texto por bueno (o lo cambia). Recibe `texto-voz.txt` para grabar.
 
 ## 3 · Final (Claude)
-`npm run voz -- <id> --audio <ruta>` → `python3 tools/alinear-fw.py <id>` → `npm run render` → `npm run qa-final` → **revisor del vídeo** (abajo) → arreglos «obligatorio» → ficha.
+Voz por API (sin que Andrés pegue nada): `npm run texto -- <id>` → crea `videos/<nicho>/<id>/pedir-voz.json` (`{}`) → commit + push → la Action «Voz por API» deja `voz-api.mp3` en el repo (pull). Luego, o con el audio manual: `npm run voz -- <id> --audio <ruta>` → `python3 tools/alinear-fw.py <id>` → `npm run render` → `npm run qa-final` → **revisor del vídeo** (abajo) → arreglos «obligatorio» → ficha.
 
 **Hecho =** `qa` y `qa-final` sin fallos · revisor sin «obligatorio» abierto · ficha completa (abajo) · reglas del vídeo en `docs/conocimiento/` · vídeo en `datos/videos.json` (descripción + `gancho`, `rubrica`, `titular`, `prueba` para poder comparar) · vista previa en `previews/` · `npm run dashboard` · commit (push solo con OK).
 

@@ -1,0 +1,32 @@
+# Voz por API: al subir videos/**/pedir-voz.json genera voz-api.mp3 con ElevenLabs y la sube al repo.
+# Secrets: ELEVENLABS_API_KEY (obligatorio), ELEVENLABS_VOICE_ID (opcional si config.json ya tiene voice_id). Ver tools/voz-api.mjs.
+name: Voz por API
+on:
+  push:
+    paths: ['videos/**/pedir-voz.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: voz-api
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Generar y commit
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+        run: |
+          git config user.name "voz-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          node tools/voz-api.mjs
+          git add -A videos
+          git diff --cached --quiet && { echo "Sin cambios"; exit 0; }
+          git commit -m "Voz por API (ElevenLabs)"
+          for i in 1 2 3; do git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q && exit 0; sleep 5; done
+          exit 1
