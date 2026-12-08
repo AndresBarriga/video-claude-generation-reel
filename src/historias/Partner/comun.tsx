@@ -9,8 +9,8 @@ import { T, F, VERDE, AMA, cl } from "../Check/comun";
 export { Seguro, Grigri, Cuerda, ArnesAseg, Rotulo, Diana, ANILLO, PORTA, ZOOM, z, T, F, ROJO, VERDE, AMA, CUERDA, cl, type P } from "../Check/comun";
 
 /** Zoe (escala): granate, casco azul claro, melena negra, piel oscura. Bruno (asegura): oliva, gorro gris claro, canoso con barba y gafas. */
-export const ZOE: Aspecto = { chaqueta: "#8E3B5A", chaquetaSombra: "#662840", pantalon: "#2B2F3A", casco: "#9CC3E6", pelo: "#15100D", peinado: "melena", piel: "#7A4B2E", pielSombra: "#5C3620", manos: "piel" } as Aspecto;
-export const BRUNO: Aspecto = { chaqueta: "#7A8A3A", chaquetaSombra: "#58652A", pantalon: "#3A3530", casco: null, gorro: "#D9D4C7", pelo: "#A3A3A3", peinado: "corto", barba: "#B5B5B5", piel: "#EBC3A0", pielSombra: "#C99A78", manos: "piel", gafas: true } as Aspecto;
+export const ZOE: Aspecto = { chaqueta: "#2F6F86", chaquetaSombra: "#1F4E60", pantalon: "#2B2F3A", casco: "#9CC3E6", pelo: "#15100D", peinado: "melena", piel: "#7A4B2E", pielSombra: "#5C3620", manos: "piel" } as Aspecto;
+export const BRUNO: Aspecto = { chaqueta: "#B4553C", chaquetaSombra: "#82392A", pantalon: "#3A3530", casco: null, gorro: "#D9B44A", pelo: "#A3A3A3", peinado: "corto", barba: "#B5B5B5", piel: "#EBC3A0", pielSombra: "#C99A78", manos: "piel", gafas: true } as Aspecto;
 
 export const VIA: Via = crearVia({ perfil: PERFILES.vertical, metros: [3, 6, 9, 12] });
 export const XA = VIA.xF(VIA.pie) - 290; // cerca de la pared: primera chapa (Andrés, 8-dic)
@@ -63,4 +63,4 @@ export const Hud: React.FC<{ n: number; k: number; lado?: number }> = ({ n, k, l
     </div>
   );
 };
-export const Fondo: React.FC<{ c?: string; children: React.ReactNode }> = ({ c = "linear-gradient(#EFE6D2, #D9CBAE)", children }) => <AbsoluteFill style={{ background: c }}>{children}</AbsoluteFill>;
+export const Fondo: React.FC<{ c?: string; children: React.ReactNode }> = ({ c = "linear-gradient(#E6E8E1, #CBD0C2)", children }) => <AbsoluteFill style={{ background: c }}>{children}</AbsoluteFill>;
