@@ -66,3 +66,27 @@ Plantilla `Check` por dentro, pero **reparto y escenario nuevos** (pie de vía e
 
 ## 9 · Crítico (8-dic)
 Aplicado: (oblig.) «si no bloquea, está al revés» y «casi nadie» sin fuente → «tirón seco a la cuerda del que escala, con el freno en la mano; si no bloquea, no se sube: se monta otra vez»; (oblig.) «ni el ventral» lo ponía al nivel del portamaterial → solo el portamaterial es ✗; (conv.) «cuenta pares: cinco» → «cuenta los pares de cuerda: tienen que ser cinco», «apriétalo» → «con el seguro cerrado»; hebillas y nudo en el extremo, al pie. Rúbrica 13/14 → 14/14. ¿Se lo mandarías? Sí, a quien te asegura con GriGri: «Antes de la próxima vía hacemos esto los dos, y choque de puños.»
+
+## 10 · Alternativas pedidas por Andrés (8-dic, 12:33)
+Andrés: gancho sin caída (ya hubo mucha caída → evitar), ver formato juego, segundo gancho más típico; **cuerda al revés no bloquea** (confirmado: Petzl, nota técnica GRIGRI+ 2024: «The blocking function and descent control will not work if the rope is installed in the wrong direction»; la prueba antes de cada uso sirve para comprobar la dirección). Se recupera en voz.
+
+### A · Información, gancho sin caída: «Dos GriGris iguales»
+- Fotograma 0: dos GriGris lado a lado, idénticos por fuera, manos tirando de las dos cuerdas a la vez; uno bloquea (clac), el otro corre. Titular **«UNO NO FRENA»**. Voz: «Estos dos GriGris parecen iguales. Uno no frena.»
+- Contraste: la gente cree «si está montado, se ve»; el vídeo enseña «el fallo peor no se ve: se nota con un tirón».
+- Bucle: ¿cuál y por qué? Se cierra en el punto 5 (tirón) → cuerda al revés.
+- Resto igual que la v4 (ida y vuelta, 5 puntos, puños).
+- Rúbrica estimada 13/14 (fotograma 0: 1–2, hay acción pero sin persona en peligro).
+- Otra opción sin caída: «Mirarle el nudo a tu compañero no es desconfiar.» Plano cerrado de una mano ajena cogiendo tu ocho; titular «NO ES DESCONFIAR». Más relación, menos peligro (fotograma 0: 1).
+
+### B · Juego: «¿Saldrías con este?»
+1. Fotograma 0: escalador ya con un pie en la primera presa; titular **«¿SALDRÍAS CON ESTE?»**, 2 s con tic-tac y movimiento (no silencio). Voz: «Tiene dos segundos para salir. ¿Ves el fallo?»
+2. R1 (fácil, nudo): ocho con cuatro pares → «cuenta los pares de cuerda: cinco».
+3. R2 (media, arnés): cuerda por el portamaterial → «por los dos puntos de encordamiento».
+4. R3 (difícil, asegurador): mosquetón del GriGri sin cerrar.
+5. R4 (segundo gancho): «Y en esta no vas a ver nada.» Todo parece bien; la cuenta atrás termina, nadie acierta → tirón: corre. Cuerda al revés: «Al revés, el GriGri no bloquea. Solo lo pilla el tirón.»
+6. Resumen: los 5 puntos en 5 s, de ida y vuelta, choque de puños y «¡Diviértete!».
+7. Cierre: «¿Cuántos pillaste? Mándaselo a quien te asegura.» Fijado: «¿Cuántos pillaste de 4?»
+- ~40 s. Riesgo: sin datos de juego en la cuenta y la cuenta atrás puede ser hueco (por eso con tic-tac y movimiento, ≤ 2 s). A favor: comentarios con número y revisionado; buen candidato a reel de prueba (N16).
+
+### Segundo gancho (frases sin dato inventado)
+«Y el último no se ve: se nota.» · «Y el último se te escapa.» · «Y el último lo puedes tener montado ahora mismo.» · «Y en este no vas a ver nada.» (para el juego). Evitar «casi nadie lo sabe» (no hay dato).
