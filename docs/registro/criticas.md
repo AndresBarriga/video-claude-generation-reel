@@ -62,3 +62,4 @@ Sirve para calibrar: comparar la nota con el resultado real (`docs/registro/resu
 | 2026-12-08 | E96 v2 Gobright (receta nueva) | propuesta | — | (oblig.) «mira las dos puntas» contradecía la historia; (conv.) «la otra» sin referente para quien no escala; (det.) contador de metros sin fuente → aplicado |
 | 2026-12-08 | E97 v3 Partner check (información) | propuesta | 11/14 → 13/14 | (oblig.) con GriGri lo que se suelta es el aparato, no la cuerda; fuentes del portamaterial verificadas; (conv.) fotograma 0 con la caída; «no bloquea», «al anillo de asegurar», «y guárdalo» → aplicado |
 | 2026-12-08 | E97 v4 Partner check de ida y vuelta | propuesta | 13/14 → 14/14 | (oblig.) test GriGri sin fuente «al revés»; «ni el ventral» exagerado → aplicado |
+| 2026-12-08 | E97 Partner check de ida y vuelta | vídeo | — | (oblig.) lupa tapaba «2 · DOS PUNTOS»; (conv.) mano del seguro flotando → aplicado |

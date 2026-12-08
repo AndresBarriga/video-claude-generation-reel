@@ -14,13 +14,13 @@
 ## Semana 7–13 dic (orientativa; decide Andrés)
 - dom 6 ✓ Nudo a medias (Lynn Hill) · lun 7 ✓ Mosquetón (subido por automatización).
 - Gobright en Potrero Chico (historia): propuesta hecha; faltan los cambios de la rúbrica y tu OK.
-- Partner check «Encuentra el fallo» (juego): borrador sin voz; faltan los cambios de la rúbrica y tu OK al texto.
+- ✓ Partner check de ida y vuelta (información): montado con voz (8-dic), pendiente de publicar. El formato juego queda para otro tema (idea: ronda «en esta no vas a ver nada»).
 - Reuniones (E93, «Comenta REUNION»): regrabar voz con el gancho nuevo; verificar «pueden cortarte la cuerda mientras te bajan».
 - Colchón objetivo: 2 vídeos terminados.
 
 ## Cola (máx. 10, en orden; el almacén está en `docs/ideas/`)
 1. Gobright en Potrero Chico (historia; rápel simultáneo).
-2. Partner check «Encuentra el fallo» (juego; asegurador).
+2. ✓ Partner check de ida y vuelta: montado, falta publicar.
 3. Reuniones E93 (información + recurso REUNION).
 4. Factor de caída: «una caída de 4 m puede pegar más que una de 10» (dato que choca; verificar).
 5. Por qué alargar cintas (gancho: una cinta que se rompe; Andrés recuerda un caso real: buscarlo; qué vale y qué no para alargar).

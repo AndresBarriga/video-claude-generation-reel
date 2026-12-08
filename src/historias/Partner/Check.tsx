@@ -49,7 +49,7 @@ export const KPuntos: React.FC<P> = ({ pal, d }) => {
         <path d="M470 1040 Q545 1015 620 1040 L620 1085 Q545 1065 470 1085 Z" fill="#2B3039" stroke={T} strokeWidth={8} />
       </g></svg>
       {f >= fD - 2 && <><Diana x={z(arr).x} y={z(arr).y} r={95} c={VERDE} k={f - fD + 2} /><Diana x={z(aba).x} y={z(aba).y} r={95} c={VERDE} k={f - fD - 4} /></>}
-      <Rotulo t="2 · DOS PUNTOS" top={1260} k={f - fD + 3} c={VERDE} tam={64} />
+      <Rotulo t="2 · DOS PUNTOS" top={590} k={f - fD + 3} c={VERDE} tam={64} />
       <Lupa x={780} y={1400} r={170} k={interpolate(f, [fN - 4, fN + 4], [0, 1], cl)} fondo="#3A414D">
         <path d="M-150 -40 Q-130 90 0 70 Q120 90 150 -40" stroke={T} strokeWidth={34} fill="none" /><path d="M-150 -40 Q-130 90 0 70 Q120 90 150 -40" stroke="#7FB2E5" strokeWidth={22} fill="none" />
         <Cuerda d="M-30 -220 Q-40 60 20 80 Q70 60 60 -220" w={30} />
@@ -70,10 +70,10 @@ export const KSeguro: React.FC<P> = ({ pal, d }) => {
     <Fondo c="#2B2F36">
       <div style={{ position: "absolute", inset: 0, transform: `scale(${interpolate(f, [0, 10], [1.12, 1], cl)})` }}><Cerca abierto={ab} /></div>
       <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
-        {f >= fT - 6 && f < fC + 6 && <Agarre x={sx + 210} y={sy + 40 + 30 * Math.sin(f / 3)} s={0.5} rot={-150} cierra={0.6} piel={ZOE.piel} pielS={ZOE.pielSombra} manga={ZOE.chaqueta} />}
+        {f >= fT - 6 && f < fC + 6 && <Agarre x={sx + 120 + 30 * Math.max(0, 1 - (f - fT + 6) / 10)} y={sy + 20 + 6 * Math.sin(f / 2)} s={0.5} rot={-170} cierra={interpolate(f, [fC - 14, fC], [0.3, 0.8], cl)} piel={ZOE.piel} pielS={ZOE.pielSombra} manga={ZOE.chaqueta} />}
       </svg>
-      {f < fT - 2 && <Rotulo t="AHORA TÚ A ÉL" top={1330} k={f + 4} c={AMA} tam={72} />}
-      {f >= fT - 2 && <Rotulo t="3 · SEGURO CERRADO" top={1330} k={f - fT + 2} c={f >= fC ? VERDE : "#fff"} tam={62} />}
+      {f < fT - 2 && <Rotulo t="AHORA TÚ A ÉL" top={590} k={f + 4} c={AMA} tam={72} />}
+      {f >= fT - 2 && <Rotulo t="3 · SEGURO CERRADO" top={590} k={f - fT + 2} c={f >= fC ? VERDE : "#fff"} tam={62} />}
       {f >= fC - 2 && <Diana x={sx} y={sy} r={100} c={VERDE} k={f - fC + 2} />}
       <Hud n={f >= fC ? 3 : 2} k={10} lado={1} />
     </Fondo>

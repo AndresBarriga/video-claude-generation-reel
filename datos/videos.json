@@ -222,5 +222,12 @@
  },
  "E96": {
   "desc": "Gobright en El Potrero Chico: veían una punta de la cuerda en la repisa, la otra estaba enredada; rápel simultáneo, sin su peso cae el otro; marca de la mitad, nudos, de uno en uno."
+ },
+ "E97": {
+  "desc": "Partner check de ida y vuelta: el nudo estaba bien y se cayó igual; él te mira a ti (ocho con cinco pares, dos puntos de encordamiento) y tú a él (seguro cerrado, cuerda según el dibujo, tirón: si no bloquea, está al revés); choque de puños.",
+  "gancho": "peligro en marcha + contraste",
+  "rubrica": 14,
+  "titular": true,
+  "prueba": false
  }
 }
