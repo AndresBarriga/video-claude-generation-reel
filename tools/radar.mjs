@@ -40,7 +40,7 @@ async function cuenta(user, formato) {
     const j = await get({ fields: `business_discovery.username(${user}){username,name,followers_count,media_count,${media}}` });
     base = j.business_discovery;
     const datos = base.media?.data || [];
-    for (const m of datos) if ((m.media_product_type === 'REELS' || posts) && new Date(m.timestamp) >= desde) reels.push(posts ? { ...m, view_count: m.like_count, media_url: null } : m);
+    for (const m of datos) if ((m.media_product_type === 'REELS' || posts) && new Date(m.timestamp) >= desde) reels.push(posts ? { ...m, view_count: m.like_count, imagen: m.media_url, media_url: null } : m);
     after = base.media?.paging?.cursors?.after;
     if (!after || !datos.length || new Date(datos.at(-1).timestamp) < desde) break;
   }
@@ -51,7 +51,8 @@ async function cuenta(user, formato) {
     .sort((a, b) => b.ratio - a.ratio).slice(0, 5);
   const menciones = reels.flatMap((r) => (r.caption || '').match(/@[\w.]{3,30}/g) || []).map((m) => m.slice(1).replace(/\.$/, '').toLowerCase());
   return { menciones, user: base.username, nombre: base.name, seguidores: base.followers_count, reels: reels.length, mediana: Math.round(med),
-    metrica: posts ? 'likes' : 'vistas', vistas_por_seguidor: base.followers_count ? +(med / base.followers_count).toFixed(2) : null, outliers: top.filter((t) => t.ratio >= MIN_RATIO).length, top };
+    metrica: posts ? 'likes' : 'vistas', vistas_por_seguidor: base.followers_count ? +(med / base.followers_count).toFixed(2) : null, outliers: top.filter((t) => t.ratio >= MIN_RATIO).length, top,
+    ...(posts ? { posts: reels.map((r) => ({ url: r.permalink, fecha: r.timestamp.slice(0, 10), tipo: r.media_type, likes: r.like_count, comentarios: r.comments_count, imagen: r.imagen || null, pie: r.caption || '' })) } : {}) };
 }
 
 const lista = leer('datos/radar-cuentas.json', { cuentas: [] }).cuentas;
