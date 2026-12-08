@@ -29,8 +29,10 @@ async function get(params) {
   return j;
 }
 
-async function cuenta(user) {
-  const campos = 'id,caption,media_product_type,media_url,permalink,timestamp,like_count,comments_count,view_count';
+// formato "posts" (datos/radar-cuentas.json): también imágenes y carruseles; la API no da vistas de esos, así que se mide por «me gusta».
+async function cuenta(user, formato) {
+  const posts = formato === 'posts';
+  const campos = 'id,caption,media_type,media_product_type,media_url,permalink,timestamp,like_count,comments_count,view_count';
   const desde = Date.now() - DIAS * 864e5, reels = [];
   let after = '', base;
   for (let pag = 0; pag < 6; pag++) { // ≤300 publicaciones
@@ -38,7 +40,7 @@ async function cuenta(user) {
     const j = await get({ fields: `business_discovery.username(${user}){username,name,followers_count,media_count,${media}}` });
     base = j.business_discovery;
     const datos = base.media?.data || [];
-    for (const m of datos) if (m.media_product_type === 'REELS' && new Date(m.timestamp) >= desde) reels.push(m);
+    for (const m of datos) if ((m.media_product_type === 'REELS' || posts) && new Date(m.timestamp) >= desde) reels.push(posts ? { ...m, view_count: m.like_count, media_url: null } : m);
     after = base.media?.paging?.cursors?.after;
     if (!after || !datos.length || new Date(datos.at(-1).timestamp) < desde) break;
   }
@@ -49,14 +51,14 @@ async function cuenta(user) {
     .sort((a, b) => b.ratio - a.ratio).slice(0, 5);
   const menciones = reels.flatMap((r) => (r.caption || '').match(/@[\w.]{3,30}/g) || []).map((m) => m.slice(1).replace(/\.$/, '').toLowerCase());
   return { menciones, user: base.username, nombre: base.name, seguidores: base.followers_count, reels: reels.length, mediana: Math.round(med),
-    vistas_por_seguidor: base.followers_count ? +(med / base.followers_count).toFixed(2) : null, outliers: top.filter((t) => t.ratio >= MIN_RATIO).length, top };
+    metrica: posts ? 'likes' : 'vistas', vistas_por_seguidor: base.followers_count ? +(med / base.followers_count).toFixed(2) : null, outliers: top.filter((t) => t.ratio >= MIN_RATIO).length, top };
 }
 
 const lista = leer('datos/radar-cuentas.json', { cuentas: [] }).cuentas;
 const ok = [], fallos = [];
 for (const c of lista) {
   const user = (c.user || c).replace(/^@/, '');
-  try { const r = await cuenta(user); ok.push({ ...r, nota: c.nota || '', tipo: c.tipo || 'nicho' }); console.log(`@${user}: ${r.seguidores} seg · ${r.reels} reels · mediana ${r.mediana} · ${r.outliers} outliers`); }
+  try { const r = await cuenta(user, c.formato); ok.push({ ...r, nota: c.nota || '', tipo: c.tipo || 'nicho' }); console.log(`@${user}: ${r.seguidores} seg · ${r.reels} reels · mediana ${r.mediana} · ${r.outliers} outliers`); }
   catch (e) { fallos.push({ user, error: e.message }); console.warn(`@${user}: ${e.message}`); }
 }
 // Cuentas nuevas: las que mencionan las referencias (colaboraciones, citas). Se prueban y se proponen, no se añaden solas.
@@ -77,9 +79,9 @@ fs.writeFileSync('datos/radar.json', JSON.stringify({ fecha, dias: DIAS, cuentas
 
 const md = [`# Radar de virales · ${fecha} (reels de los últimos ${DIAS} días)`, '', 'Generado por `tools/radar.mjs`; no editar a mano. Método y uso: `docs/radar-metodo.md`.', '',
   '| Cuenta | Tipo | Seg. | Reels | Mediana vistas | Vistas/seg. | Outliers (≥3×) |', '|---|---|---|---|---|---|---|',
-  ...ok.map((c) => `| @${c.user} | ${c.tipo} | ${c.seguidores} | ${c.reels} | ${c.mediana} | ${c.vistas_por_seguidor} | ${c.outliers} |`), '',
+  ...ok.map((c) => `| @${c.user} | ${c.tipo}${c.metrica === 'likes' ? ' (posts, por likes)' : ''} | ${c.seguidores} | ${c.reels} | ${c.mediana} | ${c.vistas_por_seguidor} | ${c.outliers} |`), '',
   '## Reels que más superan a su cuenta', '', '🎁 = promete algo a cambio (palabra clave, enlace, sorteo): parte de las cifras las pone el CTA, no el contenido. «com/1k» = comentarios por 1.000 vistas (si es muy alto, lo empuja el CTA).', '',
-  ...ok.flatMap((c) => c.top.filter((t) => t.ratio >= MIN_RATIO).map((t) => `- **${t.ratio}×** ${REGALO.has(t.cta) ? `🎁 ${t.cta} · ` : `orgánico${t.cta ? ' (promo)' : ''} · `}@${c.user} · ${t.vistas} vistas · ${t.comentarios} com. (${t.com_por_mil}/1k) · ${t.fecha} · [ver](${t.url}) — ${t.pie}`)),
+  ...ok.flatMap((c) => c.top.filter((t) => t.ratio >= MIN_RATIO).map((t) => `- **${t.ratio}×** ${REGALO.has(t.cta) ? `🎁 ${t.cta} · ` : `orgánico${t.cta ? ' (promo)' : ''} · `}@${c.user} · ${t.vistas} ${c.metrica === 'likes' ? 'likes' : 'vistas'} · ${t.comentarios} com. (${t.com_por_mil}/1k) · ${t.fecha} · [ver](${t.url}) — ${t.pie}`)),
   ...(candidatas.length ? ['', '## Cuentas candidatas (mencionadas por las referencias; añadir a `datos/radar-cuentas.json` si son de divulgación)', '', ...candidatas.map((c) => `- @${c.user} · ${c.seguidores} seg. · citada por ${c.veces} · ${c.bio}`)] : []),
   ...(fallos.length ? ['', '## No se pudieron leer (cuenta personal, nombre mal escrito o privada)', '', ...fallos.map((f) => `- @${f.user}: ${f.error}`)] : [])];
 fs.writeFileSync('docs/radar.md', md.join('\n') + '\n');
