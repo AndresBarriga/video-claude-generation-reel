@@ -5,7 +5,18 @@ import { crearVia, REPARTO, POSE, conMano, mix, pChapa, caeSuelo as caeSueloKit,
 export { C, Etiqueta, Svg, clamp, golpe, type P, PC, G, PM, nudo, hombro, mano, cabeza, boca, ikBrazo, conMano, mix, suave, resbala, pNudo } from "../../piezas/kit";
 export type { Angulos, Cara };
 
-export const ELLA = REPARTO.ella, EL = REPARTO.el, FANTASMA = REPARTO.fantasma;
+export const FANTASMA = REPARTO.fantasma;
+/** Reparto y decorado; una variante (otra versión del vídeo) los cambia con setVariante() desde index.tsx. */
+export let ELLA = REPARTO.ella, EL = REPARTO.el;
+export let CALIDO = 0;
+export const VARIANTES: Record<string, { ella?: Partial<typeof REPARTO.ella>; el?: Partial<typeof REPARTO.el>; calido?: number }> = {
+  // E59R (reel de prueba, 8-dic): otra ropa y atardecer más cálido; mismo guion, escenas y arranque
+  E59R: { ella: { chaqueta: "#4F8A5B", chaquetaSombra: "#36643F", casco: "#E9E4D8" }, el: { chaqueta: "#6A5A9A", chaquetaSombra: "#4B3F70", gorro: "#D9B44A" }, calido: 1 },
+};
+export function setVariante(id: string) {
+  const v = VARIANTES[id] ?? {};
+  ELLA = { ...REPARTO.ella, ...v.ella }; EL = { ...REPARTO.el, ...v.el }; CALIDO = v.calido ?? 0;
+}
 
 /* ---- geometría de esta vía ---- */
 export const VIA = crearVia({ chapas: [2086, 1831, 1531, 1231, 931], presas: [1700, 1765, 1850, 1930, 2010, 2105, 2190, 2280, 2370, 2460] });

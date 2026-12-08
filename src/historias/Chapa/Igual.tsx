@@ -4,7 +4,7 @@ import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
 import { Panel, Divisor, Pildora, Dato } from "../Factor/comun";
 import { Fondo } from "../Suelta/comun";
-import { clamp, golpe, type P, ALTO, CINT, SUELO, PC, D_CAIDA, mano, pAlto, pCint, resbala, caeSuelo, caeCuerda } from "./comun";
+import { clamp, golpe, type P, ALTO, CINT, SUELO, PC, D_CAIDA, mano, pAlto, pCint, resbala, caeSuelo, caeCuerda, CALIDO } from "./comun";
 import { Mundo, Soga, Aseg, Ella, Polvo, Chapa1 } from "./piezas";
 import { tramo } from "./Gancho";
 
@@ -32,7 +32,7 @@ export const Igual: React.FC<P> = ({ pal }) => {
     const e = estado(alto, f, fFa, f0), ini = alto ? ALTO : CINT, h = mano(e.ang), H = { x: e.p.x + h.x, y: e.p.y + h.y }, pies = ini.y + 136, ax = ini.x - 100;
     const fImp = alto ? f0 + 22 : -99;
     return (
-      <Panel key={i} lado={i as 0 | 1} cx={CAM.cx} cy={CAM.cy} z={CAM.z} sh={alto ? golpe(f, fImp, 14) : 0} fondo={<Fondo cx={CAM.cx} cy={CAM.cy} z={CAM.z} />}>
+      <Panel key={i} lado={i as 0 | 1} cx={CAM.cx} cy={CAM.cy} z={CAM.z} sh={alto ? golpe(f, fImp, 14) : 0} fondo={<Fondo cx={CAM.cx} cy={CAM.cy} z={CAM.z} calido={CALIDO} />}>
         <Mundo>
           {nivel > 0 && <path d={`M${ax - 120} ${pies} H${ax - 120 + 560 * nivel}`} stroke="#fff" strokeWidth={5} strokeDasharray="14 12" opacity={0.85} />}
           {alto && nivel > 0 && <g opacity={nivel}><path d={`M400 ${CINT.y + 136} H640`} stroke="#fff" strokeWidth={4} strokeDasharray="6 12" opacity={0.5} />

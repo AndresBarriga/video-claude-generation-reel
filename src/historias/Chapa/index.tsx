@@ -5,7 +5,7 @@ import type { Datos } from "../../tipos";
 import { Subtitulos } from "../../Subtitulos";
 import { Grano } from "../../piezas/Grano";
 import { Sonidos } from "../../Sonidos";
-import { C, type P } from "./comun";
+import { C, setVariante, type P } from "./comun";
 import { Gancho } from "./Gancho";
 import { CuerdaE } from "./CuerdaE";
 import { Igual } from "./Igual";
@@ -21,6 +21,7 @@ const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,
 export const Chapa: React.FC<{ datos: Datos }> = ({ datos }) => {
   const { fps, durationInFrames } = useVideoConfig();
   const n = datos.escenas.length;
+  setVariante(datos.id);
   return (
     <AbsoluteFill style={{ background: "#050B14" }}>
       {datos.voz && <Audio src={staticFile(datos.voz)} />}
