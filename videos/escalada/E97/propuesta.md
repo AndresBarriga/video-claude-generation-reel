@@ -1,48 +1,68 @@
-# E97 v3 · Partner check: los 3 fallos del asegurador (información) — 8-dic
+# E97 v4 · Partner check de ida y vuelta (información) — 8-dic
+
+Idea de Andrés (8-dic): un partner check útil y completo, **de los dos lados**. Asegurador → escalador: nudo (contar pares), por los dos puntos de encordamiento, ni anillo ventral ni portamaterial. Escalador → asegurador: mosquetón cerrado, la cuerda bloquea con un tirón (detalle del GriGri). Cierre: choque de puños, «diviértete», y el otro empieza a escalar.
 
 ## 1 · Opinión
-Pasa de juego a **información tipo «Cómo chapar: 3 errores»** (82k, +419 seguidores), que es el formato probado más parecido. El juego no tiene datos en la cuenta, sus cuentas atrás son silencios donde se va la gente y @sistemacima ya hizo el reto de partner check. Riesgo: tema muy visto; lo nuevo es mirar al **asegurador**, no el nudo, y que el tercer fallo «por fuera parece igual».
+Mejor que la v3: es un **ritual que se copia tal cual** en la próxima sesión (N4) y el choque de puños le da algo humano que ninguna lista tiene. Riesgo: que sea una clase de pie de vía sin peligro (tema muy visto, skip alto). Arreglo: abrir con la caída que el check habría evitado y no cerrarla hasta el tirón del final; el check entero va como cuenta de progreso, no como lección.
+
+**Tipo:** información. **Prueba:** sí (estructura nueva: «ritual de dos lados» con final emocional); candidato a reel de prueba (N16).
 
 ## 2 · Mensaje (N1) y contraste
-- Mensaje: el nudo se mira; al asegurador casi nadie lo mira, y sus fallos parecen montados.
-- Problema: «ya lo he mirado» → solo el nudo, y por encima.
-- Valor: tres fallos reales del asegurador que se ven en 1 s si sabes dónde mirar + check de 4 puntos.
-- Cómo le ayuda: en el pie de vía mira también el aparato y da un tirón.
-- Se reconoce en 1 s: tu compañero te mira el nudo y tú a él no le miras nada.
-- **Contraste:** la gente cree «el peligro está en el nudo del que escala». El vídeo enseña: «el asegurador también falla, y parece bien montado».
+- Mensaje: el partner check es de ida y vuelta: él te mira a ti y tú a él; son 5 cosas y la última es un tirón.
+- Problema: «ya me mira el nudo» (y al asegurador no lo mira nadie).
+- Valor: el check completo de los dos lados, en orden, en 10 segundos.
+- Cómo le ayuda: en el pie de vía lo hacéis los dos y acabáis con un choque de puños.
+- Se reconoce en 1 s: dos escaladores a pie de vía, uno se ata y el otro se pone el GriGri.
+- **Contraste:** la gente cree «el check es mirarle el nudo al que escala». El vídeo enseña: «es de los dos: el nudo estaba bien y se cayó igual».
 
 ## 3 · Gancho
-Tipo: tu situación + peligro en marcha (imagen).
-1. **(elegida)** Fotograma 0 = el peor momento: el escalador cae junto al asegurador, plano cerrado a las manos y al aparato; corta y rebobina a la pared. Titular «AL ASEGURADOR NO LO MIRA NADIE». Voz: «Al asegurador no lo mira nadie. Y este tiene tres fallos.»
-2. «Este escalador va a acabar en el suelo. Y el fallo no es suyo.»
-3. «Te miran el nudo. ¿Y al asegurador?»
-4. «Parece bien montado. Tiene tres fallos.»
-5. «El tercero casi nadie lo ve.»
-Los 4 fallos: retraso — «asegurador» en la 2.ª palabra (<1 s) · confusión — sin jerga · irrelevancia — es tu pie de vía · desinterés — «tres fallos» abre el bucle con contador 0/3.
-Rúbrica (tras el crítico): fotograma 0 **2** · contraste **2** · retraso **2** · claridad **2** · relevancia **2** · curiosidad **1** (los dos primeros se adivinan) · verdad **2** = **13/14**. La v3 inicial era 11/14 según el crítico.
+Tipo elegido: **peligro en marcha (imagen) + contraste (voz)**, la mejor combinación vista.
+1. **(elegida, «mago»)** Fotograma 0: el escalador cae a ~10 m, plano cerrado al GriGri: la cuerda corre y no bloquea. Titular **«EL NUDO ESTABA BIEN»**. Voz: «El nudo estaba perfecto. Y se cayó igual.» ◀◀ rebobina al pie de vía.
+2. (contraste) «Pedirle el check a tu compañero no es desconfiar. Es esto.» Titular «NO ES DESCONFIAR».
+3. (tu situación) «Te atas, él se pone el GriGri… y empezáis sin miraros nada.»
+4. (pregunta) «¿Cuándo le miraste el GriGri a tu asegurador por última vez?»
+5. (contraste) «El check no es mirarle el nudo. Es de ida y vuelta.»
 
-## 4 · Guion (~35 s, sin pausas declaradas)
+**4 fallos (elegida):** retraso: «nudo» en la 2.ª palabra (< 1 s), caída desde el fotograma 0 · confusión: sin jerga en la 1.ª frase · irrelevancia: es su pie de vía · desinterés: «se cayó igual» abre el «¿por qué?» y se cierra con el tirón.
+**Rúbrica:** fotograma 0 **2** · contraste **2** · retraso **2** · claridad **2** · relevancia **2** · curiosidad **2** (no se adivina que es el GriGri; se cierra al final) · verdad **2** = **14/14** tras aplicar el crítico (él dio 13/14: verdad 1 por «al revés» y «casi nadie» sin fuente; quitados). Fila con más riesgo: curiosidad (si se ve demasiado claro el GriGri en la caída, se adivina → plano a la cuerda corriendo, no al aparato entero).
+
+## 4 · Guion (~38 s)
+HUD fijo arriba: dos columnas **ÉL → TI** y **TÚ → ÉL**, cada punto con ✓ al cumplirse (progreso 0/5 → 5/5).
+
 | # | Voz | Imagen |
 |---|---|---|
-| 1 | Al asegurador no lo mira nadie. Y este tiene tres fallos. | Fotograma 0: la caída junto al asegurador (plano cerrado) → «◀◀» a la pared; contador 0/3. **Sin cuenta atrás.** |
-| 2 | Uno: el aparato va al portamaterial. Es para colgar cintas, no personas: puede romperse. | Lupa + diana al arnés; consecuencia en 1 s: el portamaterial cede, el escalador cae (paga el gancho). 1/3. |
-| 3 | Dos: el mosquetón del aparato, sin cerrar. Si se abre, el aparato se suelta del arnés. | Lupa a la rosca abierta (franja roja); el gatillo se abre contra el anillo y el GriGri, con la cuerda dentro, sale del mosquetón. 2/3. |
-| 4 (2.º gancho) | Y el tercero es el que casi nadie ve. La cuerda, metida al revés en el GriGri. Por fuera parece igual. Pero no bloquea: si el escalador cae, la cuerda corre. | Lado a lado con el dibujo grabado del aparato; la leva no muerde y la cuerda corre. 3/3. |
-| 5 | Mirar no basta. El aparato, al anillo de asegurar. Mosquetón cerrado: apriétalo. Cuerda según el dibujo. Y un tirón fuerte antes de empezar. | Manos sobre cada punto, numerados 1–4. |
-| 6 | Mándaselo a tu asegurador. Y guárdalo. | CTA (≤ 3 s). |
+| 1 | El nudo estaba perfecto. Y se cayó igual. | Caída a ~10 m, la cuerda corre por el aparato mal montado (plano cerrado a la cuerda, no al GriGri entero). Titular «EL NUDO ESTABA BIEN». ◀◀ al pie de vía, 5 s antes. |
+| 2 | Porque el check no es solo el nudo. Es de ida y vuelta. | Los dos frente a frente a pie de vía; aparecen las dos columnas del HUD. |
+| 3 | Él te mira a ti. Uno: el ocho. Cuenta los pares de cuerda: tienen que ser cinco. | Lupa al ocho (forma real, calcada); se iluminan los 5 pares uno a uno, contador 1-2-3-4-5. ✓1 |
+| 4 | Dos: por los dos puntos de encordamiento. Nunca por el portamaterial. | Diana a los dos puntos de encordamiento (cintura y perneras); al lado, en pequeño, ✗ rojo solo para la cuerda por el portamaterial. El ventral no sale como ✗ (Petzl lo desaconseja por desgaste, no por resistencia). ✓2 |
+| 5 | Ahora tú a él. Tres: el mosquetón del GriGri, con el seguro cerrado. | El escalador gira la rosca con los dedos; franja roja → verde. ✓3 |
+| 6 | Cuatro: la cuerda, según el dibujo del GriGri. | Detalle del aparato: el dibujo grabado (mano del escalador / mano de freno) y la cuerda siguiéndolo. ✓4 |
+| 7 (2.º gancho) | Y el que se salta: tirón seco a la cuerda del que escala, con el freno en la mano. Si no bloquea, no se sube: se monta otra vez. | La mano de freno del asegurador se ve sujetando; el escalador tira seco de su lado: bloquea (✓5). Lado a lado: aparato mal montado, el tirón corre → corte a la caída del principio (cierra el bucle). |
+| 8 | Choque de puños. —¡Diviértete! | Choque de puños en plano cerrado; el escalador echa mano a la primera presa y empieza. HUD 5/5. |
+| 9 | Mándaselo a quien te asegura. Y guárdalo. | Cierre ≤ 3 s, el escalador ya subiendo. |
+
+Texto para voz (podado, tras el crítico): «El nudo estaba perfecto. Y se cayó igual. Porque el check no es solo el nudo: es de ida y vuelta. Él te mira a ti. Uno: el ocho. Cuenta los pares de cuerda: tienen que ser cinco. Dos: por los dos puntos de encordamiento. Nunca por el portamaterial. Ahora tú a él. Tres: el mosquetón del GriGri, con el seguro cerrado. Cuatro: la cuerda, según el dibujo del GriGri. Y el que se salta: tirón seco a la cuerda del que escala, con el freno en la mano. Si no bloquea, no se sube: se monta otra vez. Choque de puños. ¡Diviértete! Mándaselo a quien te asegura. Y guárdalo.»
 
 ## 5 · Las 4 preguntas
-1. **Gancho:** el asegurador en el que nadie se fija + «tres fallos» (bucle con contador).
-2. **Segundo gancho:** esc. 4, «el que casi nadie ve».
-3. **Hasta el final:** contador 0/3→3/3; el fallo más difícil, al final; el check cierra los tres.
-4. **Qué sabe la gente:** «partner check» y «revisa el nudo» son conocidos; lo nuevo es el asegurador y la cuerda al revés que parece bien.
+1. **Gancho:** caída en marcha + «el nudo estaba bien» (choca con lo que cree: si el nudo está bien, estoy a salvo).
+2. **Segundo gancho:** esc. 7, «y el que se salta».
+3. **Hasta el final:** el «¿por qué se cayó?» solo se cierra con el tirón; HUD 0/5 → 5/5; final emocional (puños).
+4. **Qué sabe la gente:** «partner check», «contar pares», «revisa el nudo» son conocidos; lo nuevo es el lado del asegurador y el tirón.
 
 ## 6 · Fuentes
-Climbing.com, «Why people keep dying on auto belays» (Luxemburgo, RedRock, 2-jun: según el cofundador, el mosquetón del autoasegurador al portamaterial, que se arrancó al cargarlo); BMC incidents (rápel de 25 m colgado de un portamaterial de plástico, 1988). Fallo 2: con un GriGri la cuerda va dentro del aparato, no en el mosquetón (el caso BMC de «la cuerda podría salirse» era un ATC en mosquetón: no aplica); lo que se suelta con el gatillo abierto es el aparato. Petzl: conector con seguro y cerrado; Petzl GRIGRI: cuerda según el dibujo grabado, comprobación de instalación y prueba de funcionamiento (tirón) antes de cada uso.
+- Ocho: comprobarlo contando **cinco pares de cuerdas paralelas** (REI Expert Advice, «How to tie climbing knots»).
+- Petzl («Belay loop and tie-in points»): recomienda encordarse por los **dos puntos de encordamiento**; el anillo ventral es resistente pero se desaconseja en deportiva por desgaste. Por eso solo el portamaterial lleva ✗. Portamaterial: no es para cargas (fichas de arneses; caso Luxemburgo/RedRock en Climbing.com, ver v3).
+- Mosquetón de seguro **cerrado** (Petzl GRIGRI: conector con seguro).
+- GRIGRI: cuerda según el dibujo grabado y **prueba antes de cada uso** para comprobar la instalación y el funcionamiento (Petzl, nota técnica GRIGRI: «A test must be carried out before each use…»); si la prueba falla, no se usa y se revisa la instalación (Petzl). **No** decimos «al revés = no bloquea» ni «casi nadie lo hace»: sin fuente seria (solo foros).
+- La caída del fotograma 0 es ilustrativa (no un caso real concreto): no se dice dónde ni a quién.
 
-## 7 · Producción (desde la v2)
-Reaprovechar la plantilla `Check`: quitar las cuentas atrás y el tic-tac de `cGancho`, `cR2q` y `cR3q` (sin `pausa`); contador 0/3 en el gancho; titular en el fotograma 0. Regrabar voz con el texto nuevo.
-**Pie:** primera línea «Al asegurador no lo mira nadie: 3 fallos que parecen bien montados #partnercheck» + check de 4 puntos + «Guárdalo». **Comentario fijado:** «¿Cuál se te escaparía a ti: el 1, el 2 o el 3?»
+## 7 · Guías que se saltan
+- Duración ~38 s (información suele ir a 40–60): el ritual es corto y alargarlo sería clase.
+- Final con diálogo («¡Diviértete!») antes del CTA: es la idea de Andrés y el gancho emocional del vídeo; el CTA sigue ≤ 3 s.
 
-## 8 · Crítico (8-dic)
-Aplicado: (oblig.) fallo 2 decía «la cuerda se puede salir»: con GriGri es el aparato el que se suelta → corregido y fuentes del fallo 1 verificadas; (conv.) fotograma 0 sin peligro → abre con la caída; (conv.) «no frena» → «no bloquea: la cuerda corre», «anillo» → «al anillo de asegurar», «Y guárdalo» (N13). Rúbrica del crítico 11/14 → 13/14. ¿Se lo mandarías? Sí, a quien te asegura en el rocódromo: «Antes de empezar, mírame el aparato a mí, no solo el nudo».
+## 8 · Producción
+Plantilla `Check` por dentro, pero **reparto y escenario nuevos** (pie de vía en roca por la mañana; dos personajes no usados). Ocho con la forma real (gustos 4-dic). Detalle del GriGri dibujado por nosotros (dibujo grabado genérico, sin copiar fotos de Petzl). Sonido-firma en el tirón (clac de la leva) y en el choque de puños.
+**Pie:** «El nudo estaba bien y se cayó igual. El partner check es de ida y vuelta #partnercheck» + los 5 puntos + «Antes de todo esto: hebillas del arnés y nudo en el extremo de la cuerda» + «Guárdalo». **Comentario fijado:** «¿Lo hacéis los dos o solo se mira el nudo?»
+
+## 9 · Crítico (8-dic)
+Aplicado: (oblig.) «si no bloquea, está al revés» y «casi nadie» sin fuente → «tirón seco a la cuerda del que escala, con el freno en la mano; si no bloquea, no se sube: se monta otra vez»; (oblig.) «ni el ventral» lo ponía al nivel del portamaterial → solo el portamaterial es ✗; (conv.) «cuenta pares: cinco» → «cuenta los pares de cuerda: tienen que ser cinco», «apriétalo» → «con el seguro cerrado»; hebillas y nudo en el extremo, al pie. Rúbrica 13/14 → 14/14. ¿Se lo mandarías? Sí, a quien te asegura con GriGri: «Antes de la próxima vía hacemos esto los dos, y choque de puños.»
