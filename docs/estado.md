@@ -18,17 +18,18 @@
 2. **Por qué no pasas de 6b** (progresión: la causa; sale de la experiencia de Andrés).
 3. **Cómo coger cada agarre** (técnica: qué haces con la mano; candidato a serie o carrusel).
 
-**Después:**
-4. Técnica en roca / escalar mejor (categoría): primero «En roca solo miras arriba» (pies).
-4b. Factor de caída con ángulo nuevo (el original dio 241 seguidores, 5,0/1k: tema bueno; no repetir el mismo vídeo).
-5. Los seguros de la vía: «Chapas 15 parabolts por vía y no miras ninguno» (lo que sí se ve; límite claro: lo de Kalymnos no se ve). Viene de la duda nº 1 de los comentarios (vía Muse), sin reunión ni prusik.
-6. Miedo a caer, vídeo nuevo + plan (recurso 2).
-7. Un solo vídeo de bloque, muy bueno, como prueba de público.
-8. Mitos (categoría nueva).
-9. Grados y debate (alcance y comentarios; convierte poco).
-10. Gobright en Potrero Chico (historia), la próxima historia de la semana.
-- Aparcados: Z-clip (llevará el CTA del TEST), Brazos estirados (distinto del pump), Alargar cintas.
-- Fuera: tercera chapa (poco riesgo real), Reuniones E93 (solo recurso).
+**Después (elegidas por Andrés 9-dic; filtro: 3 «sí» + gancho fuerte):**
+4. **Comba en las primeras chapas**: «Esta comba te lleva al suelo» (el gancho visual es la comba; distinto de La segunda chapa).
+5. **Z-clip**: «Has chapado… y no estás asegurado» (pasa poco, gancho de los mejores; lleva el CTA del TEST).
+6. **Mano de freno suelta**: «Tu asegurador lleva años asegurándote mal y ninguno lo sabe» (el error, no la maniobra del grigri).
+7. **Lo que hace un 7c que tú no haces. Y no es tirar más** (progresión, aspiracional).
+8. Técnica concreta, una sola idea distinta de Fermín/puerta y de «aprietas demasiado»: candidata **desplomes: «tus pies aguantan más del 60 % de tu peso… si los usas»** (estudio de Grenoble citado por @climb_at_life, 25,7×: verificar).
+9. Debate **altos vs bajos** (tema sonado; alcance y comentarios).
+10. Gobright (historia de la semana) · Factor de caída con ángulo nuevo · Miedo a caer + plan · Los seguros de la vía · Pies en roca · Mitos (buscar mitos «sonados», no el de estirar).
+- Dudas: «Haces 6c en el roco y te caes en un 6a de placa» (tiene que quedar distinto de Rocódromo vs roca).
+- Unificado: «Llevas 2 años en 6b. No es fuerza» = gancho de «Por qué no pasas de 6b».
+- Aparcados: Brazos estirados (distinto del pump), Alargar cintas, estirar antes de escalar (mito poco sonado).
+- Fuera: «Un 6a de Siurana no es un 6a de tu roco» (casi el mismo tema que Rocódromo vs roca), tercera chapa (poco riesgo real), Reuniones E93 (solo recurso).
 
 ## Prueba de categorías (9-dic)
 **Pregunta:** ¿qué tipo de vídeo trae más seguidores? 3 vídeos de 3 categorías (seguridad · progresión · técnica). Marca una dirección; no demuestra nada.
