@@ -92,7 +92,7 @@ export const PUno: React.FC<P> = ({ pal, d }) => {
   return (
     <AbsoluteFill style={{ background: COL.crema }}>
       <Pill t="1 · MIRA LA CUERDA DESDE ABAJO" top={470} k={f + 6} neutro tam={48} />
-      {lado(false, 50, f - fH + 6)}
+      {lado(false, 50, Math.max(f - 4, f - fH + 6))}
       {lado(true, 560, f - fR + 6)}
       {f >= fB && <Pill t="SI NO: BÁJALA Y VUELVE A CHAPAR" top={1330} k={f - fB} tam={46} />}
     </AbsoluteFill>

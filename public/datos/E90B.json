@@ -1,0 +1,760 @@
+{
+  "id": "E90B",
+  "titulo": "El palo: los dos al suelo (versión 2, empezar por el final)",
+  "nicho": "escalada",
+  "plantilla": "Palo",
+  "fps": 30,
+  "voz": "voz/E90B.mp3",
+  "duracion": 34.15,
+  "palabras": [
+    {
+      "w": "Llegaron",
+      "start": 0.0,
+      "end": 0.4
+    },
+    {
+      "w": "los",
+      "start": 0.4,
+      "end": 0.54
+    },
+    {
+      "w": "dos",
+      "start": 0.54,
+      "end": 0.68
+    },
+    {
+      "w": "al",
+      "start": 0.68,
+      "end": 0.84
+    },
+    {
+      "w": "suelo.",
+      "start": 0.84,
+      "end": 1.18
+    },
+    {
+      "w": "Y",
+      "start": 1.38,
+      "end": 1.5
+    },
+    {
+      "w": "había",
+      "start": 1.5,
+      "end": 1.68
+    },
+    {
+      "w": "chapado",
+      "start": 1.68,
+      "end": 2.08
+    },
+    {
+      "w": "la",
+      "start": 2.08,
+      "end": 2.22
+    },
+    {
+      "w": "segunda",
+      "start": 2.22,
+      "end": 2.52
+    },
+    {
+      "w": "con",
+      "start": 2.52,
+      "end": 2.8
+    },
+    {
+      "w": "el",
+      "start": 2.8,
+      "end": 2.96
+    },
+    {
+      "w": "palo.",
+      "start": 2.96,
+      "end": 3.3
+    },
+    {
+      "w": "En",
+      "start": 3.44,
+      "end": 3.56
+    },
+    {
+      "w": "California.",
+      "start": 3.56,
+      "end": 4.06
+    },
+    {
+      "w": "Colgaron",
+      "start": 4.32,
+      "end": 4.8
+    },
+    {
+      "w": "una",
+      "start": 4.8,
+      "end": 4.92
+    },
+    {
+      "w": "cinta",
+      "start": 4.92,
+      "end": 5.22
+    },
+    {
+      "w": "encima",
+      "start": 5.22,
+      "end": 5.54
+    },
+    {
+      "w": "de",
+      "start": 5.54,
+      "end": 5.7
+    },
+    {
+      "w": "otra,",
+      "start": 5.7,
+      "end": 5.92
+    },
+    {
+      "w": "la",
+      "start": 6.28,
+      "end": 6.38
+    },
+    {
+      "w": "cuerda",
+      "start": 6.38,
+      "end": 6.66
+    },
+    {
+      "w": "quedó",
+      "start": 6.66,
+      "end": 6.9
+    },
+    {
+      "w": "al",
+      "start": 6.9,
+      "end": 7.02
+    },
+    {
+      "w": "revés,",
+      "start": 7.02,
+      "end": 7.34
+    },
+    {
+      "w": "y",
+      "start": 7.34,
+      "end": 7.46
+    },
+    {
+      "w": "pensó:",
+      "start": 7.46,
+      "end": 7.88
+    },
+    {
+      "w": "«ya",
+      "start": 8.1,
+      "end": 8.2
+    },
+    {
+      "w": "lo",
+      "start": 8.2,
+      "end": 8.32
+    },
+    {
+      "w": "arreglo",
+      "start": 8.32,
+      "end": 8.64
+    },
+    {
+      "w": "cuando",
+      "start": 8.64,
+      "end": 8.84
+    },
+    {
+      "w": "llegue».",
+      "start": 8.84,
+      "end": 9.36
+    },
+    {
+      "w": "Ni",
+      "start": 9.52,
+      "end": 9.66
+    },
+    {
+      "w": "chapó",
+      "start": 9.66,
+      "end": 9.98
+    },
+    {
+      "w": "la",
+      "start": 9.98,
+      "end": 10.1
+    },
+    {
+      "w": "primera.",
+      "start": 10.1,
+      "end": 10.38
+    },
+    {
+      "w": "Bien",
+      "start": 10.76,
+      "end": 10.9
+    },
+    {
+      "w": "usado,",
+      "start": 10.9,
+      "end": 11.28
+    },
+    {
+      "w": "es",
+      "start": 11.28,
+      "end": 11.58
+    },
+    {
+      "w": "lo",
+      "start": 11.58,
+      "end": 11.7
+    },
+    {
+      "w": "más",
+      "start": 11.7,
+      "end": 11.84
+    },
+    {
+      "w": "seguro:",
+      "start": 11.84,
+      "end": 12.16
+    },
+    {
+      "w": "la",
+      "start": 12.48,
+      "end": 12.58
+    },
+    {
+      "w": "cinta",
+      "start": 12.58,
+      "end": 12.84
+    },
+    {
+      "w": "va",
+      "start": 12.84,
+      "end": 13.04
+    },
+    {
+      "w": "en",
+      "start": 13.04,
+      "end": 13.16
+    },
+    {
+      "w": "la",
+      "start": 13.16,
+      "end": 13.28
+    },
+    {
+      "w": "punta",
+      "start": 13.28,
+      "end": 13.58
+    },
+    {
+      "w": "con",
+      "start": 13.58,
+      "end": 13.76
+    },
+    {
+      "w": "la",
+      "start": 13.76,
+      "end": 13.86
+    },
+    {
+      "w": "cuerda",
+      "start": 13.86,
+      "end": 14.18
+    },
+    {
+      "w": "ya",
+      "start": 14.18,
+      "end": 14.32
+    },
+    {
+      "w": "pasada,",
+      "start": 14.32,
+      "end": 14.72
+    },
+    {
+      "w": "y",
+      "start": 15.02,
+      "end": 15.08
+    },
+    {
+      "w": "empiezas",
+      "start": 15.08,
+      "end": 15.44
+    },
+    {
+      "w": "con",
+      "start": 15.44,
+      "end": 15.6
+    },
+    {
+      "w": "la",
+      "start": 15.6,
+      "end": 15.72
+    },
+    {
+      "w": "cuerda",
+      "start": 15.72,
+      "end": 16.02
+    },
+    {
+      "w": "por",
+      "start": 16.02,
+      "end": 16.18
+    },
+    {
+      "w": "arriba:",
+      "start": 16.18,
+      "end": 16.4
+    },
+    {
+      "w": "la",
+      "start": 16.78,
+      "end": 16.88
+    },
+    {
+      "w": "primera,",
+      "start": 16.88,
+      "end": 17.16
+    },
+    {
+      "w": "y",
+      "start": 17.54,
+      "end": 17.62
+    },
+    {
+      "w": "si",
+      "start": 17.62,
+      "end": 17.72
+    },
+    {
+      "w": "llega,",
+      "start": 17.72,
+      "end": 17.98
+    },
+    {
+      "w": "la",
+      "start": 18.36,
+      "end": 18.46
+    },
+    {
+      "w": "segunda.",
+      "start": 18.46,
+      "end": 18.78
+    },
+    {
+      "w": "Uno:",
+      "start": 19.16,
+      "end": 19.36
+    },
+    {
+      "w": "mira",
+      "start": 19.76,
+      "end": 19.86
+    },
+    {
+      "w": "la",
+      "start": 19.86,
+      "end": 20.04
+    },
+    {
+      "w": "cuerda",
+      "start": 20.04,
+      "end": 20.38
+    },
+    {
+      "w": "desde",
+      "start": 20.38,
+      "end": 20.54
+    },
+    {
+      "w": "abajo.",
+      "start": 20.54,
+      "end": 20.86
+    },
+    {
+      "w": "Tiene",
+      "start": 21.16,
+      "end": 21.34
+    },
+    {
+      "w": "que",
+      "start": 21.34,
+      "end": 21.5
+    },
+    {
+      "w": "salir",
+      "start": 21.5,
+      "end": 21.7
+    },
+    {
+      "w": "de",
+      "start": 21.7,
+      "end": 21.88
+    },
+    {
+      "w": "la",
+      "start": 21.88,
+      "end": 21.98
+    },
+    {
+      "w": "cinta",
+      "start": 21.98,
+      "end": 22.32
+    },
+    {
+      "w": "hacia",
+      "start": 22.32,
+      "end": 22.52
+    },
+    {
+      "w": "ti,",
+      "start": 22.52,
+      "end": 22.76
+    },
+    {
+      "w": "no",
+      "start": 23.04,
+      "end": 23.16
+    },
+    {
+      "w": "pegada",
+      "start": 23.16,
+      "end": 23.54
+    },
+    {
+      "w": "a",
+      "start": 23.54,
+      "end": 23.64
+    },
+    {
+      "w": "la",
+      "start": 23.64,
+      "end": 23.72
+    },
+    {
+      "w": "roca.",
+      "start": 23.72,
+      "end": 24.0
+    },
+    {
+      "w": "Si",
+      "start": 24.26,
+      "end": 24.46
+    },
+    {
+      "w": "no,",
+      "start": 24.46,
+      "end": 24.62
+    },
+    {
+      "w": "bájala",
+      "start": 24.88,
+      "end": 25.18
+    },
+    {
+      "w": "y",
+      "start": 25.18,
+      "end": 25.32
+    },
+    {
+      "w": "vuelve",
+      "start": 25.32,
+      "end": 25.58
+    },
+    {
+      "w": "a",
+      "start": 25.58,
+      "end": 25.68
+    },
+    {
+      "w": "chapar.",
+      "start": 25.68,
+      "end": 25.96
+    },
+    {
+      "w": "Dos:",
+      "start": 26.28,
+      "end": 26.46
+    },
+    {
+      "w": "una",
+      "start": 26.84,
+      "end": 27.0
+    },
+    {
+      "w": "cinta",
+      "start": 27.0,
+      "end": 27.28
+    },
+    {
+      "w": "por",
+      "start": 27.28,
+      "end": 27.48
+    },
+    {
+      "w": "chapa.",
+      "start": 27.48,
+      "end": 27.72
+    },
+    {
+      "w": "Tres:",
+      "start": 27.72,
+      "end": 28.24
+    },
+    {
+      "w": "cuando",
+      "start": 28.5,
+      "end": 28.66
+    },
+    {
+      "w": "llegues",
+      "start": 28.66,
+      "end": 29.0
+    },
+    {
+      "w": "a",
+      "start": 29.0,
+      "end": 29.08
+    },
+    {
+      "w": "la",
+      "start": 29.08,
+      "end": 29.16
+    },
+    {
+      "w": "primera,",
+      "start": 29.16,
+      "end": 29.42
+    },
+    {
+      "w": "chápala",
+      "start": 29.72,
+      "end": 30.08
+    },
+    {
+      "w": "también.",
+      "start": 30.08,
+      "end": 30.38
+    },
+    {
+      "w": "Guárdalo…",
+      "start": 30.7,
+      "end": 31.04
+    },
+    {
+      "w": "y",
+      "start": 31.26,
+      "end": 31.36
+    },
+    {
+      "w": "mándaselo",
+      "start": 31.36,
+      "end": 31.84
+    },
+    {
+      "w": "al",
+      "start": 31.84,
+      "end": 31.94
+    },
+    {
+      "w": "que",
+      "start": 31.94,
+      "end": 32.08
+    },
+    {
+      "w": "dice",
+      "start": 32.08,
+      "end": 32.3
+    },
+    {
+      "w": "que",
+      "start": 32.3,
+      "end": 32.48
+    },
+    {
+      "w": "el",
+      "start": 32.48,
+      "end": 32.6
+    },
+    {
+      "w": "palo",
+      "start": 32.6,
+      "end": 32.86
+    },
+    {
+      "w": "es",
+      "start": 32.86,
+      "end": 32.94
+    },
+    {
+      "w": "de",
+      "start": 32.94,
+      "end": 33.04
+    },
+    {
+      "w": "cobardes.",
+      "start": 33.04,
+      "end": 33.52
+    }
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "visual": "pGancho2",
+      "texto": "Llegaron los dos al suelo. Y había chapado la segunda con el palo.",
+      "inicio": 0,
+      "fin": 3.233
+    },
+    {
+      "tipo": "texto",
+      "visual": "pCaso",
+      "bloque": "giro",
+      "texto": "En California. Colgaron una cinta encima de otra, la cuerda quedó al revés, y pensó: «ya lo arreglo cuando llegue». Ni chapó la primera.",
+      "claves": [
+        "mal",
+        "encima",
+        "revés,",
+        "primera."
+      ],
+      "rebobina": true,
+      "inicio": 3.44,
+      "fin": 10.512
+    },
+    {
+      "tipo": "texto",
+      "visual": "pPalo",
+      "bloque": "dentro",
+      "texto": "Bien usado, es lo más seguro: la cinta va en la punta con la cuerda ya pasada, y empiezas con la cuerda por arriba: la primera, y si llega, la segunda.",
+      "claves": [
+        "palo",
+        "arriba:"
+      ],
+      "inicio": 10.76,
+      "fin": 18.934
+    },
+    {
+      "tipo": "texto",
+      "visual": "pUno",
+      "bloque": "pasos",
+      "texto": "Uno: mira la cuerda desde abajo. Tiene que salir de la cinta hacia ti, no pegada a la roca. Si no, bájala y vuelve a chapar.",
+      "claves": [
+        "uno:",
+        "hacia",
+        "roca."
+      ],
+      "inicio": 19.16,
+      "fin": 25.942
+    },
+    {
+      "tipo": "texto",
+      "visual": "pDosTres",
+      "bloque": "pasos",
+      "texto": "Dos: una cinta por chapa. Tres: cuando llegues a la primera, chápala también.",
+      "claves": [
+        "Dos:",
+        "Tres:",
+        "también."
+      ],
+      "inicio": 26.28,
+      "fin": 30.499
+    },
+    {
+      "tipo": "cierre",
+      "visual": "pCierre",
+      "bloque": "cta",
+      "texto": "Guárdalo… y mándaselo al que dice que el palo es de cobardes.",
+      "claves": [
+        "Guárdalo",
+        "cobardes."
+      ],
+      "inicio": 30.7,
+      "fin": 33.547
+    }
+  ],
+  "sonido": {
+    "bajoVoz": 0.4,
+    "efectos": [
+      {
+        "nombre": "musica",
+        "inicio": {
+          "escena": 0
+        },
+        "fin": {
+          "escena": "pCierre",
+          "final": true
+        },
+        "volumen": 0.11,
+        "bucle": true,
+        "fundido": [
+          0.05,
+          0.8
+        ]
+      },
+      {
+        "nombre": "viento",
+        "inicio": {
+          "escena": 0
+        },
+        "volumen": 0.1,
+        "bucle": true,
+        "fundido": [
+          0.3,
+          0.5
+        ]
+      },
+      {
+        "nombre": "clic",
+        "inicio": {
+          "escena": "pPalo",
+          "palabra": "arriba:"
+        },
+        "duracion": 0.3,
+        "volumen": 0.6,
+        "ignoraSilencio": true
+      },
+      {
+        "nombre": "clic",
+        "inicio": {
+          "escena": "pCaso",
+          "palabra": "encima"
+        },
+        "duracion": 0.3,
+        "volumen": 0.5
+      },
+      {
+        "nombre": "chasquido",
+        "inicio": {
+          "escena": "pGancho2",
+          "mas": 0.07
+        },
+        "duracion": 0.6,
+        "volumen": 0.6,
+        "ignoraSilencio": true
+      },
+      {
+        "nombre": "golpe",
+        "inicio": {
+          "escena": "pGancho2",
+          "palabra": "suelo."
+        },
+        "duracion": 1,
+        "volumen": 0.6
+      },
+      {
+        "nombre": "clic",
+        "inicio": {
+          "escena": "pDosTres",
+          "palabra": "también."
+        },
+        "duracion": 0.3,
+        "volumen": 0.6
+      }
+    ]
+  }
+}

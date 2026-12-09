@@ -16,7 +16,7 @@ export const PGancho2: React.FC<P> = ({ pal, d }) => {
   const kS = Math.max(0, f - fSa), c = caeSuelo(VIA, kS, p0, POSE.cae, p0.x - 60);
   // cámara: primer plano de la chapa (z 3) → plano de los dos en el suelo (z 1.2)
   const t = interpolate(f, [4, 26], [0, 1], { ...cl, easing: Easing.inOut(Easing.cubic) });
-  const cx = CH2.x - 40 + (XI - 220 - (CH2.x - 40)) * t, cy = CH2.y + 30 + (VIA.pie - 530 - CH2.y - 30) * t, z = 3 - 1.8 * t;
+  const cx = CH2.x - 40 + (XI - 220 - (CH2.x - 40)) * t, cy = CH2.y - 170 + (VIA.pie - 530 - CH2.y + 170) * t, z = 3 - 1.8 * t;
   const sh = c.j >= 0 && c.j < 8 ? Math.sin(c.j * 2.4) * 10 : 0;
   return (
     <>
