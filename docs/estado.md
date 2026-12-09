@@ -12,22 +12,21 @@
 3. Historias de Instagram para conocer a la audiencia (preguntar → resultados → vídeo), sin calendario fijo.
 4. Marcas y producto propio: abiertos, más adelante.
 
-## Calendario hasta el dom 13 (9-dic; 1 reel al día, 20–21 h)
-- jue 10 · **Asegurar mirando el móvil** (prueba 1, seguridad).
-- vie 11 · **Gobright en Potrero Chico** (historia de la semana; propuesta hecha, falta OK).
-- sáb 12 · **Llevas 2 años en 6b. No es fuerza** (prueba 2, progresión).
-- dom 13 · **Comba en las primeras chapas** (seguridad).
-- lun 14 · **Cómo coger cada agarre** (prueba 3, técnica).
-Preparar los cuatro de jue–dom antes del jueves (propuesta → borrador → final).
+## Calendario hasta el dom 13 (9-dic; 1 reel al día, 20–21 h; temas alternos)
+- mié 9 · **Gobright en Potrero Chico** (historia de la semana).
+- jue 10 · **Asegurar mirando el móvil** (prueba 1 · seguridad; + mito «el asegurador solo da cuerda y frena»).
+- vie 11 · **Lo que hace un 7c que tú no haces. Y no es tirar más** (prueba 2 · progresión/técnica).
+- sáb 12 · **Comba en las primeras chapas** (seguridad; fuera de la prueba).
+- dom 13 · **Mito: más dominadas / una a un brazo** (prueba 3 · mito/fuerza; el 7c va de técnica para no pisarse).
 
-## Prioridad después
-1. Z-clip + CTA TEST (sin email) · 2. Mano de freno suelta (+ mito grigri) · 3. Mito: después de los 40 · 4. Lo que hace un 7c · 5. Factor de caída, ángulo nuevo · 6. Mito: dominadas / una a un brazo · 7. Desplomes: tus pies aguantan >60 % (verificar) · 8. Miedo a caer + plan · 9. Mito: campus · 10. Altos vs bajos (debate) · 11. Los seguros de la vía · 12. Pies en roca · 13. Mito: roca en el roco · 14. Mito: magnesio (verificar) · 15. Mito: pies de gato (solo si distinto).
+## Prioridad después (orden de Andrés, 9-dic)
+1. Mano de freno suelta (+ mito grigri) · 2. Miedo a caer + plan · 3. Desplomes: tus pies aguantan >60 % (verificar) · 4. Altos vs bajos · 5. Z-clip + CTA TEST · 6. Pies en roca · después: Llevas 2 años en 6b (se pisa con el 7c: decidir tras sus datos) · Cómo coger cada agarre · Mito: después de los 40 · Factor de caída (ángulo nuevo) · Mito: campus · Los seguros de la vía · Mito: roca en el roco · Mito: magnesio (verificar) · Mito: pies de gato.
 
 ## Cola (máx. 10, en orden; el almacén está en `docs/ideas/`)
 **Prueba de categorías (ver abajo):**
 1. **Asegurar mirando el móvil** (seguridad; se envía al asegurador).
-2. **Por qué no pasas de 6b** (progresión: la causa; sale de la experiencia de Andrés).
-3. **Cómo coger cada agarre** (técnica: qué haces con la mano; candidato a serie o carrusel).
+2. **Lo que hace un 7c** (progresión/técnica).
+3. **Mito: más dominadas / una a un brazo** (mito/fuerza).
 
 **Después (elegidas por Andrés 9-dic; filtro: 3 «sí» + gancho fuerte):**
 4. **Comba en las primeras chapas**: «Esta comba te lleva al suelo» (el gancho visual es la comba; distinto de La segunda chapa).
@@ -44,9 +43,9 @@ Preparar los cuatro de jue–dom antes del jueves (propuesta → borrador → fi
 - Fuera: «Un 6a de Siurana no es un 6a de tu roco» (casi el mismo tema que Rocódromo vs roca), tercera chapa (poco riesgo real), Reuniones E93 (solo recurso).
 
 ## Prueba de categorías (9-dic)
-**Pregunta:** ¿qué tipo de vídeo trae más seguidores? 3 vídeos de 3 categorías (seguridad · progresión · técnica). Marca una dirección; no demuestra nada.
+**Pregunta:** ¿qué tipo de vídeo trae más seguidores? 3 vídeos de 3 categorías (seguridad · progresión · mito). Marca una dirección; no demuestra nada.
 
-**Igual en los 3 (si no, no se comparan):** reel normal (no de prueba) · uno cada 2 días, 20–21 h, nunca dos el mismo día · 30–45 s · voz de Danny · titular en el fotograma 0 · cierre «mándaselo a…» sin CTA de recurso · misma puerta de calidad.
+**Igual en los 3 (si no, no se comparan):** reel normal (no de prueba) · 1 al día, 20–21 h, temas alternos · 30–45 s · voz de Danny · titular en el fotograma 0 · cierre «mándaselo a…» sin CTA de recurso · misma puerta de calidad.
 
 **Métricas (Muse, a 7 días):** seguidores (objetivo) · seg./1k (el tema) · vistas (alcance) · skip (el gancho) · guardados/1k a 24 h (aviso temprano).
 
@@ -62,8 +61,8 @@ Preparar los cuatro de jue–dom antes del jueves (propuesta → borrador → fi
 | Vídeo | Categoría | Publicado | Vistas 7 d | Seguidores 7 d | Seg./1k | Skip | Guard./1k 24 h | Caja |
 |---|---|---|---|---|---|---|---|---|
 | Asegurar mirando el móvil | Seguridad | | | | | | | |
-| Por qué no pasas de 6b | Progresión | | | | | | | |
-| Cómo coger cada agarre | Técnica | | | | | | | |
+| Lo que hace un 7c | Progresión | | | | | | | |
+| Mito: más dominadas | Mito | | | | | | | |
 
 ## Otras pruebas
 - Rúbrica del gancho: nota frente a skip real (¿predice?). Sigue, sin esfuerzo extra.
