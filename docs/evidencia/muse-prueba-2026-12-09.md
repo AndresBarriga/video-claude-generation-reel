@@ -20,6 +20,13 @@
 3. «Agrupa los comentarios y DMs de todos los reels por tema y por miedo o duda que expresan» → frases para el banco de `audiencia.md`.
 4. «Entre nuestros seguidores, ¿qué tipo de reels de escalada de otras cuentas guardan o envían más?» → seguramente no lo dé. Si lo da, es lo más valioso de la prueba.
 
+**Ampliación (9-dic, Andrés: el 4 es el más interesante).** Hecho: Muse habla desde @ultimo.pegue y no enseña guardados de otras personas.
+5. Dónde abandona la gente: la curva de retención segundo a segundo de 3 reels (comparar con la gráfica de la app).
+6. Huecos: temas que pide la audiencia y nadie cubre en español.
+7. Reels de prueba: no seguidores frente a seguidores; qué haría que se compartieran con todos.
+8. El algoritmo: solo como prueba barata. Probablemente dé la versión oficial; vale si da algo concreto de nuestra cuenta.
+9. Lo que más mueve a seguir: qué hicieron los seguidores nuevos justo antes de seguir.
+
 ## Cómo se apunta
 Pregunta, respuesta resumida y comprobación (✓ coincide / ✗ no coincide / ? no se puede comprobar) en este archivo. Lo que se confirme pasa a `audiencia.md` o a `registro/hipotesis.md`. Muse sirve si pasa el control 0 y da al menos una cosa nueva comprobable en los pasos 1–4.
 
