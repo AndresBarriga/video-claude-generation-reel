@@ -25,7 +25,8 @@
 7. **Lo que hace un 7c que tú no haces. Y no es tirar más** (progresión, aspiracional).
 8. Técnica concreta, una sola idea distinta de Fermín/puerta y de «aprietas demasiado»: candidata **desplomes: «tus pies aguantan más del 60 % de tu peso… si los usas»** (estudio de Grenoble citado por @climb_at_life, 25,7×: verificar).
 9. Debate **altos vs bajos** (tema sonado; alcance y comentarios).
-10. Gobright (historia de la semana) · Factor de caída con ángulo nuevo · Miedo a caer + plan · Los seguros de la vía · Pies en roca · Mitos (buscar mitos «sonados», no el de estirar).
+10. Gobright (historia de la semana) · Factor de caída con ángulo nuevo · Miedo a caer + plan · Los seguros de la vía · Pies en roca · Mitos (ver abajo).
+- **Mitos elegidos (9-dic, uno por vídeo):** «Para escalar mejor, más dominadas / tienes que hacer una a un brazo» · «Si haces campus, mejorarás más rápido» (no para todos los niveles) · «Después de los 40 ya no progresas» · «Para mejorar en roca tienes que escalar en roca» · «Magnesio, cuanto más mejor» (verificar) · «Los pies de gato tienen que doler» (solo si queda distinto de 180 €). Unidos a ideas existentes: «Con grigri no puedo cometer un error grave» → Mano de freno suelta (6); «El asegurador solo da cuerda y frena» → Asegurar mirando el móvil (1). Todos con fuente.
 - Dudas: «Haces 6c en el roco y te caes en un 6a de placa» (tiene que quedar distinto de Rocódromo vs roca).
 - Unificado: «Llevas 2 años en 6b. No es fuerza» = gancho de «Por qué no pasas de 6b».
 - Aparcados: Brazos estirados (distinto del pump), Alargar cintas, estirar antes de escalar (mito poco sonado).
