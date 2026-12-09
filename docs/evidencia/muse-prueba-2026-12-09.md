@@ -32,3 +32,18 @@ Pregunta, respuesta resumida y comprobación (✓ coincide / ✗ no coincide / ?
 
 ## Resultados
 - 9-dic · Control 0 superado (Andrés: las comprobaciones cuadran). Se descartan las preguntas que ya contestan nuestros datos (retención, cifras por reel). Va una sola petición con: comentarios cruzados, huecos, límites de los reels de prueba, qué empuja a seguir y el algoritmo.
+
+### 9-dic · Respuesta 1 (32 reels, 1-nov → 9-dic; texto completo pegado por Andrés en el chat)
+**Lo que Muse ve y nuestra API no**
+- **Seguidores reales por reel ("Follows")**, comparados con nuestra estimación: La segunda chapa **2.179** (estimábamos 863) · Cómo chapar **538** (419) · Frenada **484** (295) · Pies de gato/150 € **322** (428). Por 1.000 vistas: los tres de cuerda ≈ **6**; pies de gato **0,8**. El reparto por vistas del día infravalora los virales de cuerda y sobrevalora los de material. ⚠ Comprobar uno en la app (seguimientos de La segunda chapa ≈ 2.179) antes de cambiar `publicados.csv`.
+- Fuente de vistas por reel: Reels 60–72 %, Explorar 8–20 %, Feed 10–23 %. Los de prueba: 85–90 % pestaña Reels y casi nada por Feed o Perfil.
+- Comentarios: 281 de otras cuentas; 39 son solo «Test» o «Reunión» (respuestas a la llamada a comentar). Los reels con más etiquetas (máx. 6) son identidad, dilema y compra; los más guardados casi no tienen etiquetas. Nadie escribe «se lo mando»: los envíos se hacen por DM, no se ven en comentarios.
+
+**Lo que Muse no da:** envíos (los nuestros salen de la API), DMs (sin conectar), de dónde vienen los seguidores, peso de cada señal en el algoritmo. Dice que no tiene el dato, no lo inventa ✓.
+
+**Reels de prueba (lo más útil):** 6 de prueba, 144–5.626 vistas, 0–10 seguidores, ninguno compartido después. **3 eran duplicados** de reels ya publicados (La segunda chapa, Se te abre la mano y Lo que dice un escalador ×2): incumplen la decisión del 21-nov y es probable que Instagram los frenara por eso. Los de prueba no sirven para medir un tema que ya se ha publicado.
+
+**Algoritmo:** ni el skip, ni el % de me gusta, ni el % de guardados predicen las vistas por sí solos (Cómo chapar gana en guardados y seguidores y tiene 4,7× menos vistas). Coincide con nuestro Spearman (lo único estable es visto medio/duración).
+
+**Dudas sin vídeo propio (comentarios literales)** → ideas en `docs/ideas/escalada.md` (bloque 9-dic).
+- Huecos frente a otras cuentas: pies, dedos/poleas, calentamiento, autorrescate (Grigri + Prusik, bloqueo manos libres) y leer la vía. Muse no puede ver guardados ajenos; los «me gusta» de los ejemplos sirven como señal, no como tamaño de mercado.

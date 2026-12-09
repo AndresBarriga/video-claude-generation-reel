@@ -452,3 +452,12 @@ Refs: Vagabond (tienda Málaga, mascota IA con voz, 50–70 s): «Tu cuerda se j
 - **Refuerzo de «La comba que te lleva al suelo» (2-dic): dónde se pone el asegurador en las primeras chapas** — Sima 12,7K en 4 h (✓ pegado a la pared / ✗ a 3 m). Ángulo: «alejarte para ver mejor = metros de caída hacia el suelo»; lado a lado de lo que cae + el asegurador lejos sale disparado a la pared al frenar. Giro: más arriba sí separarse/moverse. Candidato a «Caer y asegurar 4/3». No solapa con E59 (cómo chapar, no dónde se pone el asegurador).
 - **«Encuentra el fallo» 2: errores que no parecen errores** (juego, tras el partner check) ★★★ — rondas: dedo metido en la chapa al chapar, pelo largo junto al aparato, pie dentro de la cinta, asegurador con el móvil, puerta del mosquetón contra la roca. El más fuerte: «Un dedo cabe en una chapa. Al caer, ya no sale» → si hay casos documentados (amputación/lesión), vídeo propio. Verificar cada uno.
 Formato a probar (reel de prueba, N16): ✓/✗ ultracorto 6–10 s, un solo error, sin voz, en bucle (backclip de Sima: 242K con 2,5K seguidores). Cierres que traen comentarios en Vagabond: «Etiqueta a…» y «¿qué curiosidad quieres para la próxima?». No copiar de Sima: personajes IA que se parecen a alguien real (comentarios «Obama» en vez del tema).
+
+## 9-dic · Dudas repetidas en comentarios (fuente: Muse, `docs/evidencia/muse-prueba-2026-12-09.md`)
+Con cuerda (lo que más seguidores trae, ≈6 por 1.000 vistas):
+- **El check del asegurador**: el check en los dos sentidos, también el asegurador («comparte la responsabilidad»). El partner check del 8-dic se quedó en 8,4K con 1 comentario: el ángulo es otro.
+- **¿Te fías de este anclaje?**: cómo comprobar uno dudoso antes de colgarte y qué haces si ya estás arriba. Es el tema más repetido (Kalymnos, Ninguno se cayó, Lynn Hill).
+- **Llegas al nudo y no tocas el suelo**: qué hace el asegurador. Es la pregunta literal en los reels de rapel y de la cuerda que se acaba.
+- **La tercera chapa / la segunda lejos**: secuela de La segunda chapa, el reel con más comentarios (39).
+- **Puerta del mosquetón: parabolt frente a químico**: discusión en Cómo chapar. ⚠ Lo de «se rompen en químicos» está sin comprobar; antes, fabricante o FEDME.
+Material o cuerpo (alcance, menos seguidores): pies de gato con juanetes o pie ancho, piel frente a sintético · pies en bloque · dedos (crimp frente a agarre abierto) · calentamiento · leer la vía.
