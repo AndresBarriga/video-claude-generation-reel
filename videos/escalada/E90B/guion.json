@@ -1,77 +1,77 @@
 {
- "id": "E90B",
- "titulo": "El palo: los dos al suelo (versión 2, empezar por el final)",
- "nicho": "escalada",
- "plantilla": "Palo",
- "formato": "fijo",
- "verificado": true,
- "apertura": "A",
- "fuentes": [
-  "Caso: AAC, «Ground Fall — Broken Carabiner», California, Mickey's Beach (Kombucha Crag), 14-may-2022, publ. 2023: grupo nuevo con el palo; colgaron otra cinta en la 2.ª chapa (encima de la existente), cuerda al revés («lo arreglo en una postura cómoda»), no chapó la 1.ª; cayó, la cinta se separó de la chapa, golpeó repisa y asegurador; los dos al suelo (~3 m más). Hematoma y protrusión discal leve. El informe da tres hipótesis de por qué se soltó la cinta. https://publications.americanalpineclub.org/articles/13201216605",
-  "Cuerda al revés (back-clip): MEC «Tips for first-time leaders at the crag» (el extremo que va a tu nudo sale hacia fuera, hacia ti); REI «How to clip quickdraws».",
-  "Palo para la primera chapa alta o salida difícil: MEC. Chapar con palo la segunda: práctica habitual (Mountain Project), «si llega».",
-  "Segunda chapa y caída al suelo con la primera chapada: E59 (ver sus fuentes)."
- ],
- "escenas": [
-  {
-   "tipo": "gancho",
-   "visual": "pGancho2",
-   "texto": "Llegaron los dos al suelo. Y había chapado la segunda con el palo."
-  },
-  {
-   "tipo": "texto",
-   "visual": "pCaso",
-   "bloque": "giro",
-   "texto": "En California. Colgaron una cinta encima de otra, la cuerda quedó al revés, y pensó: «ya lo arreglo cuando llegue». Ni chapó la primera.",
-   "claves": [
-    "mal",
-    "encima",
-    "revés,",
-    "primera."
-   ],
-   "rebobina": true
-  },
-  {
-   "tipo": "texto",
-   "visual": "pPalo",
-   "bloque": "dentro",
-   "texto": "Bien usado, es lo más seguro: la cinta va en la punta con la cuerda ya pasada, y empiezas con la cuerda por arriba: la primera, y si llega, la segunda.",
-   "claves": [
-    "palo",
-    "arriba:"
-   ]
-  },
-  {
-   "tipo": "texto",
-   "visual": "pUno",
-   "bloque": "pasos",
-   "texto": "Uno: mira la cuerda desde abajo. Tiene que salir de la cinta hacia ti, no pegada a la roca. Si no, bájala y vuelve a chapar.",
-   "claves": [
-    "uno:",
-    "hacia",
-    "roca."
-   ]
-  },
-  {
-   "tipo": "texto",
-   "visual": "pDosTres",
-   "bloque": "pasos",
-   "texto": "Dos: una cinta por chapa. Tres: cuando llegues a la primera, chápala también.",
-   "claves": [
-    "Dos:",
-    "Tres:",
-    "también."
-   ]
-  },
-  {
-   "tipo": "cierre",
-   "visual": "pCierre",
-   "bloque": "cta",
-   "texto": "Guárdalo… y mándaselo al que dice que el palo es de cobardes.",
-   "claves": [
-    "Guárdalo",
-    "cobardes."
-   ]
-  }
- ]
+  "id": "E90B",
+  "titulo": "El palo: los dos al suelo (versión 2, empezar por el final)",
+  "nicho": "escalada",
+  "plantilla": "Palo",
+  "formato": "fijo",
+  "verificado": true,
+  "apertura": "A",
+  "fuentes": [
+    "Caso: AAC, «Ground Fall — Broken Carabiner», California, Mickey's Beach (Kombucha Crag), 14-may-2022, publ. 2023: grupo nuevo con el palo; colgaron otra cinta en la 2.ª chapa (encima de la existente), cuerda al revés («lo arreglo en una postura cómoda»), no chapó la 1.ª; cayó, la cinta se separó de la chapa, golpeó repisa y asegurador; los dos al suelo (~3 m más). Hematoma y protrusión discal leve. El informe da tres hipótesis de por qué se soltó la cinta. https://publications.americanalpineclub.org/articles/13201216605",
+    "Cuerda al revés (back-clip): MEC «Tips for first-time leaders at the crag» (el extremo que va a tu nudo sale hacia fuera, hacia ti); REI «How to clip quickdraws».",
+    "Palo para la primera chapa alta o salida difícil: MEC. Chapar con palo la segunda: práctica habitual (Mountain Project), «si llega».",
+    "Segunda chapa y caída al suelo con la primera chapada: E59 (ver sus fuentes)."
+  ],
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "visual": "pGancho2",
+      "texto": "Llegó al suelo. Y había chapado la segunda con el palo."
+    },
+    {
+      "tipo": "texto",
+      "visual": "pCaso",
+      "bloque": "giro",
+      "texto": "En California. Colgaron una cinta encima de otra, la cuerda quedó al revés, y pensó: «ya lo arreglo cuando llegue». Ni chapó la primera.",
+      "claves": [
+        "mal",
+        "encima",
+        "revés,",
+        "primera."
+      ],
+      "rebobina": true
+    },
+    {
+      "tipo": "texto",
+      "visual": "pPalo",
+      "bloque": "dentro",
+      "texto": "Bien usado, es lo más seguro: la cinta va en la punta con la cuerda ya pasada, y empiezas con la cuerda por arriba: la primera, y si llega, la segunda.",
+      "claves": [
+        "palo",
+        "arriba:"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "visual": "pUno",
+      "bloque": "pasos",
+      "texto": "Uno: mira la cuerda desde abajo. Tiene que salir de la cinta hacia ti, no pegada a la roca. Si no, bájala y vuelve a chapar.",
+      "claves": [
+        "uno:",
+        "hacia",
+        "roca."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "visual": "pDosTres",
+      "bloque": "pasos",
+      "texto": "Dos: una cinta por chapa. Tres: cuando llegues a la primera, chápala también.",
+      "claves": [
+        "Dos:",
+        "Tres:",
+        "también."
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "visual": "pCierre",
+      "bloque": "cta",
+      "texto": "Guárdalo… y mándaselo al que dice que el palo es de cobardes.",
+      "claves": [
+        "Guárdalo",
+        "cobardes."
+      ]
+    }
+  ]
 }

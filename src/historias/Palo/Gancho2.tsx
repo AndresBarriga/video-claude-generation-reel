@@ -1,5 +1,5 @@
 // E90B · gancho nuevo («empezar por el final»): fotograma 0 = primer plano de la 2.ª chapa con la cinta roja saltando,
-// rótulo grande «LOS DOS AL SUELO»; la cámara abre y se ven caer los dos al suelo. Con «palo», el palo fantasma señala la chapa.
+// rótulo grande «HASTA EL SUELO»; la cámara abre y se le ve llegar al suelo (quien asegura sigue de pie). Con «palo», el palo fantasma señala la chapa.
 import React from "react";
 import { interpolate, useCurrentFrame, Easing } from "remotion";
 import { Persona, Soga, Polvo, Destello, caeSuelo, POSE, REPARTO } from "../../piezas/kit";
@@ -23,14 +23,14 @@ export const PGancho2: React.FC<P> = ({ pal, d }) => {
       <Pared cx={cx} cy={cy} z={z} sh={sh}>
         <DosCintas cae={f - fSa} />
         <circle cx={CH1.x + 4} cy={CH1.y} r={11} fill="#B8C0C8" stroke={T} strokeWidth={4} />
-        <Dani aspecto={ASE} alza={1} comba={0.05} cara={c.j >= 0 ? "dolor" : "miedo"} />
+        <Dani aspecto={ASE} alza={1} comba={0.05} cara="miedo" />
         <Soga pts={[AP, { x: c.x + 18, y: c.y - 6, sag: 80 }]} />
         <Persona p={c} ang={c.ang} aspecto={EL} cara={c.j >= 0 ? "dolor" : "miedo"} rot={c.rot} />
         <Destello x={CH2.x} y={CH2.y + 20} k={f - fSa} r={70} />
         <Polvo x={c.x} k={c.j} suelo={VIA.suelo} />
         {f >= fPa - 4 && <PaloMundo de={{ x: XI + 40, y: VIA.pie - 110 }} a={{ x: CH2.x + 4, y: CH2.y + 2 }} fantasma color="#E5483B" />}
       </Pared>
-      <Pill t="LOS DOS AL SUELO" top={470} k={f + 8} tam={78} />
+      <Pill t="HASTA EL SUELO" top={470} k={f + 8} tam={78} />
       {f >= fPa - 4 && <Pill t="CHAPADA CON EL PALO" top={1330} k={f - fPa + 4} neutro tam={54} />}
     </>
   );
