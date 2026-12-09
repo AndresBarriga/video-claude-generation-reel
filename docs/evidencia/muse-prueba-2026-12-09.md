@@ -31,4 +31,4 @@
 Pregunta, respuesta resumida y comprobación (✓ coincide / ✗ no coincide / ? no se puede comprobar) en este archivo. Lo que se confirme pasa a `audiencia.md` o a `registro/hipotesis.md`. Muse sirve si pasa el control 0 y da al menos una cosa nueva comprobable en los pasos 1–4.
 
 ## Resultados
-(pendiente)
+- 9-dic · Control 0 superado (Andrés: las comprobaciones cuadran). Se descartan las preguntas que ya contestan nuestros datos (retención, cifras por reel). Va una sola petición con: comentarios cruzados, huecos, límites de los reels de prueba, qué empuja a seguir y el algoritmo.
