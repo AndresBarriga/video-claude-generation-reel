@@ -22,13 +22,12 @@
 
 ## Cola (máx. 10, en orden; el almacén está en `docs/ideas/`) · 9-dic
 Base: **problema que el espectador siente escalando** (chapar, caer, pump, frenada); fuera procedimiento puro, material y reuniones. Historia real: 1 cada 2 semanas. Máx. 1 reel al día.
-**Prueba (3 vídeos):** ≥ 4 seguidores/1k vistas a 7 días (Muse); si no, la hipótesis es falsa.
-1. **Z-clip** (chapar; pasa poco pero se ve en un fotograma) + CTA hablado «Comenta TEST» (test de chapaje ya existe).
-2. **Brazos estirados**: dónde descansas, «cuelga del hueso, no del bíceps». Distinto del pump (nada de fisiología ni barra que se llena).
-3. **Alargar cintas** como error propio (arrastre, la cuerda hace eses).
-4. **Pies: «En roca solo miras arriba»**: primera prueba de técnica, después de la prueba.
-5. **Miedo a caer, vídeo nuevo** que lleva el recurso «plan de 4 sesiones para perder el miedo a caer».
-6. Gobright en Potrero Chico (historia), dentro de ~2 semanas.
+**Prueba (3 vídeos, 3 categorías; 9-dic):** ≥ 4 seguidores/1k vistas a 7 días (Muse). Filtro de los 3 «sí»: le pasa a todo el mundo · consecuencia brutal (o, en progresión, promesa clara) · se ve en un fotograma.
+1. **Asegurar mirando el móvil** (seguridad; se envía al asegurador).
+2. **Por qué no pasas de 6b** (progresión/entrenamiento; categoría nueva).
+3. **Cómo coger cada agarre** (regleta, roma, pinza, bidedo…; técnica/progresión; candidato a serie o carrusel por guardados).
+Después: Pies en roca («solo miras arriba») · Miedo a caer + plan · un solo vídeo de bloque, muy bueno, como prueba · mitos (categoría nueva) · grados/debate (alcance y comentarios; convierte poco) · Gobright (~2 semanas).
+Aparcados: Z-clip (con CTA TEST cuando se haga), Brazos estirados, Alargar cintas.
 - Fuera de la cola: Factor de caída (repetido de «Te caes dos metros…»), tercera chapa (poco riesgo real), Reuniones E93 (queda como recurso en la web, sin vídeo).
 
 ## Pruebas en curso (se miden en la ficha de cada vídeo)
