@@ -6,12 +6,12 @@ import { Persona, Soga, Expres, Polvo, Destello, Lupa, Bocadillo, caeSuelo, accE
 import { Pared, PaloMundo, CintaLado, Lista, Chip, Pill, Grande, VIA, XA, AP, XI, COL, F, T, VERDE, cl, pop, type P } from "./comun";
 import { Dani, Irene, P0 } from "./Inicio";
 
-const M1 = VIA.mos(0), M2 = VIA.mos(1);
-const CH1 = { x: VIA.xF(VIA.chapas[0]), y: VIA.chapas[0] }, CH2 = { x: VIA.xF(VIA.chapas[1]), y: VIA.chapas[1] };
+export const M1 = VIA.mos(0), M2 = VIA.mos(1);
+export const CH1 = { x: VIA.xF(VIA.chapas[0]), y: VIA.chapas[0] }, CH2 = { x: VIA.xF(VIA.chapas[1]), y: VIA.chapas[1] };
 const EL = REPARTO.el, ASE = REPARTO.tu;
 const ERR = ["CINTA ENCIMA DE OTRA", "CUERDA AL REVÉS", "SIN CHAPAR LA 1.ª"];
 /** Dos cintas en la misma chapa (mundo): la de antes (azul) y la nueva colgada encima (roja). */
-const DosCintas: React.FC<{ cae?: number }> = ({ cae = -1 }) => {
+export const DosCintas: React.FC<{ cae?: number }> = ({ cae = -1 }) => {
   // la cinta roja salta de la chapa y cae con gravedad hasta el suelo, donde se queda
   const yMax = VIA.suelo - CH2.y - 46, kL = Math.sqrt(yMax / 1.6), k = Math.min(cae, kL);
   const tr = cae < 0 ? undefined : `translate(${-5 * k} ${Math.min(1.6 * k * k, yMax)}) rotate(${Math.min(cae * 12, 100)} ${CH2.x + 8} ${CH2.y + 40})`;
@@ -27,7 +27,8 @@ const DosCintas: React.FC<{ cae?: number }> = ({ cae = -1 }) => {
   );
 };
 
-export const PCaso: React.FC<P> = ({ pal, d }) => {
+export const PCaso: React.FC<P> = ({ pal, d, e }) => {
+  const rebobina = !!(e as { rebobina?: boolean } | undefined)?.rebobina;
   const f = useCurrentFrame(), fCh = pal("chaparon") ?? 50, fEn = pal("encima") ?? 120, fRe = pal("revés,") ?? 170, fPe = pal("pensó:") ?? 200, fNi = pal("Ni") ?? Math.round(d * 0.85);
   const sube = interpolate(f, [fCh, fCh + 22], [0, 1], cl), hip = fNi > 0 && f >= fNi ? accEscalar(VIA, VIA.pie, M1.y - 40, interpolate(f, [fNi, d], [0, 1], cl)) : { p: { x: XI, y: VIA.pie }, ang: POSE.pie };
   const est = (i: number, fx: number): [string, number, number] => [ERR[i], f >= fx ? -1 : 0, f - fx];
@@ -42,6 +43,7 @@ export const PCaso: React.FC<P> = ({ pal, d }) => {
         <Persona p={hip.p} ang={hip.ang} aspecto={EL} cara="normal" />
         {f < fNi && sube < 1 && f >= fCh - 4 && <PaloMundo de={{ x: XI + 40, y: VIA.pie - 110 }} a={tip} color="#E5483B" />}
       </Pared>
+      {rebobina && f < 10 && <Pill t="◀◀" top={820} k={f + 8} neutro tam={140} />}
       <Chip t="CALIFORNIA · 2022" k={f + 4} />
       {f < fCh && <Pill t="MAL USADO, NO TE SALVA" top={1330} k={f} tam={56} />}
       <Lista items={[est(0, fEn), est(1, fRe), est(2, fNi)]} top={560} />

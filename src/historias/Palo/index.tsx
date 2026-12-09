@@ -7,8 +7,9 @@ import { Sonidos } from "../../Sonidos";
 import type { P } from "./comun";
 import { PGancho, PNovato, PSuelo, PPalo } from "./Inicio";
 import { PCaso, PCae, PUno, PDosTres, PCierre } from "./Caso";
+import { PGancho2 } from "./Gancho2";
 
-const ESCENAS: Record<string, React.FC<P>> = { pGancho: PGancho, pNovato: PNovato, pSuelo: PSuelo, pPalo: PPalo, pCaso: PCaso, pCae: PCae, pUno: PUno, pDosTres: PDosTres, pCierre: PCierre };
+const ESCENAS: Record<string, React.FC<P>> = { pGancho: PGancho, pNovato: PNovato, pSuelo: PSuelo, pPalo: PPalo, pCaso: PCaso, pCae: PCae, pUno: PUno, pDosTres: PDosTres, pCierre: PCierre, pGancho2: PGancho2 };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 
 export const Palo: React.FC<{ datos: Datos }> = ({ datos }) => {
