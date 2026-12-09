@@ -17,3 +17,6 @@ Mándaselo al que dice que el palo es de cobardes.
 #escalada #escaladadeportiva #ultimopegue
 
 **Comentario fijado:** ¿Tú usas palo o te la juegas en la segunda?
+
+## Resultado
+- Reel de prueba (8-dic 16:44). 9-dic 07:56 (~15 h): 1.697 vistas, 1.520 espectadores, visto medio 16 s de ~60 s, 5 seguidores (≈2,9/1k, buena conversión), skip 31,3 % («más bajo» que sus pruebas típicas), likes 0,9 %, guardados 0,2 %, envíos 0. No cumple el criterio para compartir (skip ≤ 30 % y visto medio ≥ mediana). Confirma rehacerlo: empezar por la caída, ≤ 45 s.

@@ -41,3 +41,4 @@ Guárdalo y mándaselo a quien te asegura.
 
 ## Resultado
 (pendiente: 48 h y 7 d)
+- 9-dic 07:56 (~11 h, captura; republicado tras borrar el primero a los 2 min): 6.758 vistas, 5.188 espectadores, visto medio 15 s de 34 s, 7 seguidores, skip 34,3 % (más alto que lo típico), envíos 0,9 % (más bajo), likes 3,4 % y guardados 1,0 % (más altos), 43 envíos, 51 guardados. Curva por debajo de la típica desde ~2 h (≈6K frente a ≈11K a 12 h). Lectura: quien lo ve lo valora (guarda y da like), pero el arranque deja pasar a mucha gente; posible efecto del borrado y resubida el mismo día (no se puede separar).
