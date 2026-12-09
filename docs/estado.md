@@ -29,6 +29,7 @@
 - Titular en el fotograma 0 (N7): sí/no frente a skip.
 - Rúbrica del gancho: nota frente a skip real (¿predice?).
 - **Reels de prueba (plan, 7-dic):** cuando un vídeo tenga riesgo o dos caminos (tema nuevo, gancho raro, formato juego), sale primero como prueba (solo no seguidores). A las 24–48 h: si el skip ≤ 30 % y el visto medio ≥ la mediana de la cuenta → «compartir con todos» desde el mismo reel; si no, se queda como prueba y se aprende. Nunca A/B con dos versiones casi iguales (Instagram limita lo repetido). Tras 3–4 pruebas, decidir si sirve. Primer candidato: el partner check (juego).
+- **Muse (Meta) como fuente de datos (9-dic):** cruzar seguidores, guardados y comentarios; no publica. Plan y control anti-invención en `docs/evidencia/muse-prueba-2026-12-09.md`.
 
 ## Pendientes
 - Asociar el Mosquetón en `datos/ig-map.json` cuando la Action lo detecte (las Actions detectan los reels nuevos solos; solo hay que poner qué vídeo es).
