@@ -20,12 +20,16 @@
 
 **9-dic (seguidores reales, Muse):** lo que convierte es un error o sensación de una sesión normal (chapar, asegurar, cuerpo): 5–7,6 seg./1k. Reunión, rapel, historias y material: 0,9–3,3. Desde el 1-dic todo ≤ 3,1. Priorizar lo primero.
 
-## Cola (máx. 10, en orden; el almacén está en `docs/ideas/`)
-1. Gobright en Potrero Chico (historia; rápel simultáneo).
-2. ✓ Partner check de ida y vuelta: montado, falta publicar.
-3. Reuniones E93 (información + recurso REUNION).
-4. Factor de caída: «una caída de 4 m puede pegar más que una de 10» (dato que choca; verificar).
-5. Por qué alargar cintas (gancho: una cinta que se rompe; Andrés recuerda un caso real: buscarlo; qué vale y qué no para alargar).
+## Cola (máx. 10, en orden; el almacén está en `docs/ideas/`) · 9-dic
+Base: **problema que el espectador siente escalando** (chapar, caer, pump, frenada); fuera procedimiento puro, material y reuniones. Historia real: 1 cada 2 semanas. Máx. 1 reel al día.
+**Prueba (3 vídeos):** ≥ 4 seguidores/1k vistas a 7 días (Muse); si no, la hipótesis es falsa.
+1. **Z-clip** (chapar; pasa poco pero se ve en un fotograma) + CTA hablado «Comenta TEST» (test de chapaje ya existe).
+2. **Brazos estirados**: dónde descansas, «cuelga del hueso, no del bíceps». Distinto del pump (nada de fisiología ni barra que se llena).
+3. **Alargar cintas** como error propio (arrastre, la cuerda hace eses).
+4. **Pies: «En roca solo miras arriba»**: primera prueba de técnica, después de la prueba.
+5. **Miedo a caer, vídeo nuevo** que lleva el recurso «plan de 4 sesiones para perder el miedo a caer».
+6. Gobright en Potrero Chico (historia), dentro de ~2 semanas.
+- Fuera de la cola: Factor de caída (repetido de «Te caes dos metros…»), tercera chapa (poco riesgo real), Reuniones E93 (queda como recurso en la web, sin vídeo).
 
 ## Pruebas en curso (se miden en la ficha de cada vídeo)
 - Titular en el fotograma 0 (N7): sí/no frente a skip.
