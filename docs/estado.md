@@ -18,6 +18,8 @@
 - Reuniones (E93, «Comenta REUNION»): regrabar voz con el gancho nuevo; verificar «pueden cortarte la cuerda mientras te bajan».
 - Colchón objetivo: 2 vídeos terminados.
 
+**9-dic (seguidores reales, Muse):** lo que convierte es un error o sensación de una sesión normal (chapar, asegurar, cuerpo): 5–7,6 seg./1k. Reunión, rapel, historias y material: 0,9–3,3. Desde el 1-dic todo ≤ 3,1. Priorizar lo primero.
+
 ## Cola (máx. 10, en orden; el almacén está en `docs/ideas/`)
 1. Gobright en Potrero Chico (historia; rápel simultáneo).
 2. ✓ Partner check de ida y vuelta: montado, falta publicar.

@@ -47,3 +47,10 @@ Pregunta, respuesta resumida y comprobación (✓ coincide / ✗ no coincide / ?
 
 **Dudas sin vídeo propio (comentarios literales)** → ideas en `docs/ideas/escalada.md` (bloque 9-dic).
 - Huecos frente a otras cuentas: pies, dedos/poleas, calentamiento, autorrescate (Grigri + Prusik, bloqueo manos libres) y leer la vía. Muse no puede ver guardados ajenos; los «me gusta» de los ejemplos sirven como señal, no como tamaño de mercado.
+
+### 9-dic · Respuesta 2: seguidores reales de los 32 reels (`datos/muse-follows-2026-12-09.csv`)
+Confirmado en la app: La segunda chapa = 2.179 (el dato es real, no estimado). Suma de los reels normales: 6.066 de ~6.977 seguidores totales.
+- **Corrección a la conclusión de la respuesta 1:** no basta con que sea «de cuerda». Lo que trae seguidores (5–7,6 por 1.000 vistas) es **un error o sensación de una sesión normal que el espectador vive** al chapar, al asegurar o en el cuerpo: Fermín/la puerta 7,6 · La segunda chapa 6,2 · Cómo chapar 6,2 · Se te abre la mano 6,0 · Antebrazos 5,5 · Frenada 5,4 · Caída dura/suave 5,0. Reunión, rapel, accidentes ajenos y datos de material se quedan en 0,9–3,3 aunque sean de cuerda (Kalymnos 2,3, Lynn Hill 2,6, Ninguno se cayó 3,1, la cuerda se acaba 1,5, Mosquetón 0,9). Dilemas, 0,5–1,6.
+- **Alerta:** desde el 1-dic ningún reel normal pasa de 3,1/1k. La cola se ha ido hacia reunión e historias.
+- Guardados/1k es lo que mejor predice seguidores/1k (Spearman +0,52; vistas +0,26; skip +0,30). Los guardados ya los tenemos por API: sirven de aviso a 24 h.
+- Muse no puede ver a quién siguen nuestros seguidores. Cuentas con audiencia en común: @diariodeescalada_ y @betaclimblab (España).

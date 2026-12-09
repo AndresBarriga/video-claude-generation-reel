@@ -78,3 +78,6 @@ Solo 19 vídeos tienen seguidores fiables (captura manual ≥ 24 h); el resto so
 - **H5 (skip) → apoyo:** skip ≤ 22 % → mediana 75K; > 32 % → 12K. Pero el skip sube con envíos/guardados: lo útil pierde gente al principio.
 - **Nueva (H17):** seguidores/1k no depende de las vistas (ρ −0,04) y sí de envíos/1k (0,48) y guardados/1k (0,54): juzgar cada vídeo por envíos+guardados/1k.
 - **Hueco:** E90 (palo) sin filas en `publicados.csv`.
+
+## 2026-12-09 · Seguidores reales (Muse) — H14 matizada
+Con los seguidores reales por reel, H14 se sostiene solo para **chapar, asegurar y cuerpo en una sesión normal** (5–7,6/1k). Lo de cuerda en reunión, rapel o accidentes ajenos da 1,5–3,3/1k. H7 (cuerpo) reforzada: antebrazos 5,5, se te abre la mano 6,0, Fermín 7,6. H3 reforzada: pies de gato 0,8/1k con 409K vistas.
