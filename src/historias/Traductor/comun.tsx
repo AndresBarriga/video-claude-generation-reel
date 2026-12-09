@@ -16,6 +16,16 @@ export const LUCIA: Aspecto = { chaqueta: "#2F4A7A", chaquetaSombra: "#1F3355", 
 export const PACO: Aspecto = { chaqueta: "#C9962E", chaquetaSombra: "#8F6A1E", pantalon: "#2B3442", piel: "#EBC2A0", pielSombra: "#CF9F7C", casco: null, pelo: "#D6D3CE", peinado: "rapado", barba: "#C9C6C0", arnes: false, manos: "piel" };
 export const NICO: Aspecto = { chaqueta: "#7A2E3A", chaquetaSombra: "#55202A", pantalon: "#3A4656", piel: "#F3D2B8", pielSombra: "#DDAE8E", casco: null, pelo: "#9A4A26", peinado: "corto", gafas: true, arnes: false, manos: "piel" };
 
+// Variantes de reparto para reels de prueba (cambian ropa y pelo; mismo personaje).
+const BASE = { LUCIA: { ...LUCIA }, PACO: { ...PACO }, NICO: { ...NICO } };
+const VARIANTES: Record<string, Partial<Record<keyof typeof BASE, Partial<Aspecto>>>> = {
+  E3B: { LUCIA: { chaqueta: "#3E7A5C", chaquetaSombra: "#2A5640" }, PACO: { chaqueta: "#B8563A", chaquetaSombra: "#86392A" }, NICO: { chaqueta: "#3C5A8C", chaquetaSombra: "#283E63", pelo: "#3A2A1E" } },
+};
+export const setVariante = (id: string) => {
+  const v = VARIANTES[id] ?? {};
+  Object.assign(LUCIA, BASE.LUCIA, v.LUCIA); Object.assign(PACO, BASE.PACO, v.PACO); Object.assign(NICO, BASE.NICO, v.NICO);
+};
+
 type PP = Omit<PropsEscalador, "quien" | "aspecto">;
 const S0 = 1.2;
 export const Lucia: React.FC<PP> = (p) => <Escalador quien="joe" aspecto={LUCIA} s={S0} {...p} />;

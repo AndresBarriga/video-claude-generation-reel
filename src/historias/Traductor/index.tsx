@@ -5,7 +5,7 @@ import type { Datos } from "../../tipos";
 import { Subtitulos } from "../../Subtitulos";
 import { Grano } from "../../piezas/Grano";
 import { Sonidos } from "../../Sonidos";
-import { C, type P } from "./comun";
+import { C, setVariante, type P } from "./comun";
 import { Calentar } from "./Calentar";
 import { Cazo } from "./Cazo";
 import { Roco } from "./Roco";
@@ -18,6 +18,7 @@ const ESCENAS: Record<string, React.FC<P>> = { calentar: Calentar, cazo: Cazo, r
 
 export const Traductor: React.FC<{ datos: Datos }> = ({ datos }) => {
   const { fps } = useVideoConfig();
+  setVariante(datos.id);
   const n = datos.escenas.length;
   const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
   return (

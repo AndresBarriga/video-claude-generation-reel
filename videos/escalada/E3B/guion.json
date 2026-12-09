@@ -1,0 +1,57 @@
+{
+  "id": "E3B",
+  "titulo": "Escalador → Español (prueba B)",
+  "nicho": "escalada",
+  "plantilla": "Traductor",
+  "verificado": true,
+  "fuentes": [],
+  "nota": "Prueba B (9-dic) del E3: mismo arranque (roco «es un quinto»). El E3 tuvo skip 19 % pero envíos 3,7/1k: se cae la explicación (maldición del conocimiento), el pegue sube antes, cierre con destinatario que vuelve al gancho. Voz de prueba, colores de reparto cambiados.",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "visual": "roco",
+      "corte": "Aquí,",
+      "texto": "«En mi roco esto es un quinto.» Aquí, otro deporte."
+    },
+    {
+      "tipo": "texto",
+      "visual": "cazo",
+      "corte": "Y",
+      "texto": "«Es un cazo.» Y tú, colgado de una regleta."
+    },
+    {
+      "tipo": "texto",
+      "visual": "pegue",
+      "corte": "Repetición.",
+      "texto": "«Lo tengo a un pegue.» Repetición.",
+      "pausa": 0.9
+    },
+    {
+      "tipo": "texto",
+      "visual": "grados",
+      "corte": "Ya",
+      "texto": "«A mí los grados me dan igual.» Ya ha pedido que se lo suban."
+    },
+    {
+      "tipo": "texto",
+      "visual": "blando",
+      "corte": "Lo",
+      "corto": true,
+      "texto": "«Está blando.» Lo sacó en el pegue treinta."
+    },
+    {
+      "tipo": "texto",
+      "visual": "porteo",
+      "corte": "Y",
+      "texto": "«Te porteo yo.» Y está viendo este vídeo.",
+      "pausa": 0.4
+    },
+    {
+      "tipo": "cierre",
+      "visual": "cierre",
+      "titulo": "PARA EL DEL «QUINTO»",
+      "texto": "Mándaselo al que dice «es un quinto».",
+      "pausa": 0.6
+    }
+  ]
+}

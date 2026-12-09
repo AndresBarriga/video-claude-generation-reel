@@ -43,7 +43,7 @@ const Yemas: React.FC<{ d: number }> = ({ d }) => (
 );
 
 /** 4b · Pantalla partida: arriba AYER (pegue 30, cae, sufre, desaturado) · abajo HOY («regalado», sonriendo). */
-export const Olvido: React.FC<{ d: number; hoy?: string }> = ({ d, hoy = "HOY: «REGALADO»" }) => {
+export const Olvido: React.FC<{ d: number; hoy?: string; maldicion?: boolean }> = ({ d, hoy = "HOY: «REGALADO»", maldicion = true }) => {
   const f = useCurrentFrame();
   const peg = Math.round(interpolate(f, [0, d * 0.5], [1, 30], { ...clamp, easing: Easing.out(Easing.quad) }));
   return (<Camara d={d} empuje={0.04}>
@@ -52,7 +52,7 @@ export const Olvido: React.FC<{ d: number; hoy?: string }> = ({ d, hoy = "HOY: �
     <div style={{ position: "absolute", left: 0, right: 0, top: 954, height: 12, background: "#0B1624" }} />
     <Dato texto={`AYER · PEGUE ${peg}`} top={310} />
     <Dato texto={hoy} top={990} />
-    {f > d * 0.55 && <Dato texto="Maldición del conocimiento" top={1080} />}
+    {maldicion && f > d * 0.55 && <Dato texto="Maldición del conocimiento" top={1080} />}
   </Camara>);
 };
 const Ayer: React.FC<{ f: number }> = ({ f }) => {
@@ -71,4 +71,4 @@ const Hoy: React.FC<{ f: number }> = ({ f }) => (
 );
 
 /** v3 · «Está blando. Como mucho, un seis B.» (Paco, chulo, en el roco) → lo sacó en el pegue treinta (pantalla partida) + maldición del conocimiento. */
-export const Blando: React.FC<P> = (p) => <Partida p={p} dice={(d) => <Dice d={d} />} significa={(d) => <Olvido d={d} hoy="HOY: «ESTÁ BLANDO»" />} />;
+export const Blando: React.FC<P> = (p) => <Partida p={p} dice={(d) => <Dice d={d} />} significa={(d) => <Olvido d={d} hoy="HOY: «ESTÁ BLANDO»" maldicion={!(p.e as { corto?: boolean }).corto} />} />;
