@@ -12,6 +12,17 @@
 3. Historias de Instagram para conocer a la audiencia (preguntar → resultados → vídeo), sin calendario fijo.
 4. Marcas y producto propio: abiertos, más adelante.
 
+## Calendario hasta el dom 13 (9-dic; 1 reel al día, 20–21 h)
+- jue 10 · **Asegurar mirando el móvil** (prueba 1, seguridad).
+- vie 11 · **Gobright en Potrero Chico** (historia de la semana; propuesta hecha, falta OK).
+- sáb 12 · **Llevas 2 años en 6b. No es fuerza** (prueba 2, progresión).
+- dom 13 · **Comba en las primeras chapas** (seguridad).
+- lun 14 · **Cómo coger cada agarre** (prueba 3, técnica).
+Preparar los cuatro de jue–dom antes del jueves (propuesta → borrador → final).
+
+## Prioridad después
+1. Z-clip + CTA TEST (sin email) · 2. Mano de freno suelta (+ mito grigri) · 3. Mito: después de los 40 · 4. Lo que hace un 7c · 5. Factor de caída, ángulo nuevo · 6. Mito: dominadas / una a un brazo · 7. Desplomes: tus pies aguantan >60 % (verificar) · 8. Miedo a caer + plan · 9. Mito: campus · 10. Altos vs bajos (debate) · 11. Los seguros de la vía · 12. Pies en roca · 13. Mito: roca en el roco · 14. Mito: magnesio (verificar) · 15. Mito: pies de gato (solo si distinto).
+
 ## Cola (máx. 10, en orden; el almacén está en `docs/ideas/`)
 **Prueba de categorías (ver abajo):**
 1. **Asegurar mirando el móvil** (seguridad; se envía al asegurador).
@@ -35,7 +46,7 @@
 ## Prueba de categorías (9-dic)
 **Pregunta:** ¿qué tipo de vídeo trae más seguidores? 3 vídeos de 3 categorías (seguridad · progresión · técnica). Marca una dirección; no demuestra nada.
 
-**Igual en los 3 (si no, no se comparan):** reel normal (no de prueba) · uno cada 2 días, 20–21 h, día laborable, nunca dos el mismo día · 30–45 s · voz de Danny · titular en el fotograma 0 · cierre «mándaselo a…» sin CTA de recurso · misma puerta de calidad.
+**Igual en los 3 (si no, no se comparan):** reel normal (no de prueba) · uno cada 2 días, 20–21 h, nunca dos el mismo día · 30–45 s · voz de Danny · titular en el fotograma 0 · cierre «mándaselo a…» sin CTA de recurso · misma puerta de calidad.
 
 **Métricas (Muse, a 7 días):** seguidores (objetivo) · seg./1k (el tema) · vistas (alcance) · skip (el gancho) · guardados/1k a 24 h (aviso temprano).
 
