@@ -1,0 +1,11 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  { "nombre": "musica", "inicio": { "escena": 0 }, "fin": { "escena": "envio", "final": true }, "volumen": 0.1, "bucle": true, "fundido": [0.05, 0.8] },
+  { "nombre": "golpe", "inicio": { "escena": 0, "mas": 0.28 }, "duracion": 0.5, "volumen": 0.9 },
+  { "nombre": "zas", "inicio": { "escena": "pulso", "mas": 0.05 }, "duracion": 0.5, "volumen": 0.4 },
+  { "nombre": "clic", "inicio": { "escena": "estudio", "palabra": "fuerza", "mas": 0.1 }, "duracion": 0.3, "volumen": 0.4 },
+  { "nombre": "golpe", "inicio": { "escena": "dificil", "mas": 0.77 }, "duracion": 0.5, "volumen": 0.8 },
+  { "nombre": "golpe", "inicio": { "escena": "envio", "mas": 2.23 }, "duracion": 0.5, "volumen": 0.9 }
+ ]
+}
