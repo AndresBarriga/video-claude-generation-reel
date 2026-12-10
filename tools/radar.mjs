@@ -57,10 +57,16 @@ async function cuenta(user, formato) {
 
 const lista = leer('datos/radar-cuentas.json', { cuentas: [] }).cuentas;
 const ok = [], fallos = [];
+const previo = leer('datos/radar.json', { cuentas: [] }).cuentas;
 for (const c of lista) {
   const user = (c.user || c).replace(/^@/, '');
   try { const r = await cuenta(user, c.formato); ok.push({ ...r, nota: c.nota || '', tipo: c.tipo || 'nicho' }); console.log(`@${user}: ${r.seguidores} seg · ${r.reels} reels · mediana ${r.mediana} · ${r.outliers} outliers`); }
-  catch (e) { fallos.push({ user, error: e.message }); console.warn(`@${user}: ${e.message}`); }
+  catch (e) {
+    fallos.push({ user, error: e.message }); console.warn(`@${user}: ${e.message}`);
+    // Límite de la API u otro fallo pasajero: conserva lo último que se leyó de esa cuenta (no se pierden datos)
+    const viejo = previo.find((x) => x.user === user);
+    if (viejo) ok.push({ ...viejo, nota: (viejo.nota || '') + (viejo.nota?.includes('(dato anterior)') ? '' : ' (dato anterior)') });
+  }
 }
 // Cuentas nuevas: las que mencionan las referencias (colaboraciones, citas). Se prueban y se proponen, no se añaden solas.
 const conocidas = new Set([...lista.map((c) => (c.user || c).replace(/^@/, '').toLowerCase()), 'ultimo.pegue']);

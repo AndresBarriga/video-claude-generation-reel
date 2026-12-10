@@ -50,16 +50,20 @@ Analiza el vídeo entero (imagen y audio) y devuelve SOLO un JSON con estas clav
 - "replicable_en_animacion": qué recurso concreto podría copiar una cuenta de escalada animada (sin copiar el tema).
 No inventes: si algo no se ve o no se oye, pon null."""
 
-def gemini_modelo():
+MODELOS = []
+def gemini_modelos():
+    global MODELOS
+    if MODELOS: return MODELOS
     if os.environ.get("GEMINI_MODEL"):
-        return os.environ["GEMINI_MODEL"]
+        MODELOS = [os.environ["GEMINI_MODEL"]]; return MODELOS
     j = json.load(urllib.request.urlopen(f"https://generativelanguage.googleapis.com/v1beta/models?pageSize=200&key={GEMINI}"))
     ok = [m["name"] for m in j.get("models", []) if "generateContent" in m.get("supportedGenerationMethods", [])
           and "flash" in m["name"] and not any(x in m["name"] for x in ("lite", "image", "tts", "live", "audio", "exp", "thinking"))]
     ok.sort(key=lambda n: ("preview" in n, [-int(x) if x.isdigit() else 0 for x in n.replace("-", ".").split(".")]))
-    return ok[0] if ok else "models/gemini-flash-latest"
+    MODELOS = (ok[:3] or ["models/gemini-flash-latest"])
+    return MODELOS
 
-def gemini_ficha(mp4):
+def gemini_ficha(mp4, modelo_g):
     n = os.path.getsize(mp4)
     req = urllib.request.Request("https://generativelanguage.googleapis.com/upload/v1beta/files", method="POST",
         headers={"x-goog-api-key": GEMINI, "X-Goog-Upload-Protocol": "resumable", "X-Goog-Upload-Command": "start",
@@ -75,7 +79,6 @@ def gemini_ficha(mp4):
         time.sleep(3)
         f = json.load(urllib.request.urlopen(urllib.request.Request(
             f"https://generativelanguage.googleapis.com/v1beta/{f['name']}", headers={"x-goog-api-key": GEMINI})))
-    modelo_g = gemini_modelo()
     cuerpo = {"contents": [{"parts": [{"file_data": {"mime_type": "video/mp4", "file_uri": f["uri"]}}, {"text": FICHA}]}],
               "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}
     req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/{modelo_g}:generateContent", method="POST",
@@ -92,14 +95,16 @@ def gemini_ficha(mp4):
 
 def con_gemini(d, mp4):
     if not GEMINI: return
-    for intento, espera in enumerate((0, 20, 60, 120)):  # 503 = modelo saturado; 429 = límite: reintentar
+    # 503 = modelo saturado: se prueba el siguiente modelo flash; 429 = límite: una espera y otro intento
+    intentos = [(m, w) for m in gemini_modelos() for w in (0, 20)]
+    for i, (m, espera) in enumerate(intentos):
         time.sleep(espera)
         try:
-            json.dump(gemini_ficha(mp4), open(f"{d}/gemini.json", "w"), ensure_ascii=False, indent=1)
-            print(f"{d}: ficha Gemini ok (intento {intento + 1})"); break
+            json.dump(gemini_ficha(mp4, m), open(f"{d}/gemini.json", "w"), ensure_ascii=False, indent=1)
+            print(f"{d}: ficha Gemini ok ({m})"); break
         except Exception as e:
             err = str(e)
-            print(f"{d}: Gemini intento {intento + 1} falló: {err[:150]}")
+            print(f"{d}: Gemini {m} falló: {err[:120]}")
             if not any(x in err for x in ("503", "429", "500", "timed out", "Timeout")): break
     time.sleep(7)  # margen para el límite por minuto del plan gratis
 

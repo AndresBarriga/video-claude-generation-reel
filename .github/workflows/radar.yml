@@ -9,6 +9,10 @@ on:
         description: 'Reels concretos a bajar (códigos de URL, p. ej. DfNQfA0NE1o,DfW9qUitXVN). Vacío = los 8 mejores'
         required: false
         default: ''
+      solo_gemini:
+        description: 'Solo fichas de Gemini con los enlaces ya guardados (no llama a la API de Instagram: evita su límite)'
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency: ig-metricas
@@ -34,7 +38,7 @@ jobs:
         run: |
           git config user.name "metricas-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          node tools/radar.mjs
+          if [ "${{ github.event.inputs.solo_gemini }}" != "true" ]; then node tools/radar.mjs; fi
           python3 tools/radar-media.py
           git add datos/radar.json docs/radar.md radar
           git diff --cached --quiet && exit 0
