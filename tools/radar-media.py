@@ -5,17 +5,21 @@ Guarda radar/<cuenta>-<id>/: f_XXs.jpg, transcripcion.txt (con tiempos), pie.txt
 Uso (lo corre la Action «Radar de virales»): pip install faster-whisper && python3 tools/radar-media.py
 Si el dueño desactivó descargas, la API no da el vídeo: queda meta.json con "sin_video": true.
 """
-import json, os, subprocess, sys, urllib.request
+import json, os, subprocess, sys, time, urllib.request
 
 MAX, RATIO = 8, 3
 # RADAR_IDS="id1,id2" (o códigos de reel como DfNQfA0NE1o): procesa esos reels aunque no entren en los 8 mejores
 PEDIDOS = [x.strip() for x in os.environ.get("RADAR_IDS", "").split(",") if x.strip()]
+GEMINI = os.environ.get("GEMINI_API_KEY", "")
+GEMINI_MAX = int(os.environ.get("GEMINI_MAX", "10"))  # vídeos ya procesados a los que añadir la ficha de Gemini por ejecución
 radar = json.load(open("datos/radar.json"))
-pendientes, pedidos = [], []
+pendientes, pedidos, solo_gemini = [], [], []
 for c in radar["cuentas"]:
     for t in c["top"]:
         d = f"radar/{c['user']}-{t['id']}"
         if os.path.exists(f"{d}/meta.json"):
+            if GEMINI and t.get("video") and not os.path.exists(f"{d}/gemini.json") and t.get("ratio") and t["ratio"] >= RATIO:
+                solo_gemini.append((d, c, t))
             continue
         if any(p == t["id"] or p in t.get("url", "") for p in PEDIDOS):
             pedidos.append((d, c, t))
@@ -23,8 +27,87 @@ for c in radar["cuentas"]:
             pendientes.append((d, c, t))
 pendientes.sort(key=lambda x: -x[2]["ratio"])
 pendientes = pedidos + pendientes[:MAX]
-if not pendientes:
+solo_gemini.sort(key=lambda x: -x[2]["ratio"])
+solo_gemini = solo_gemini[:GEMINI_MAX]
+if not pendientes and not solo_gemini:
     print("Radar media: nada nuevo"); sys.exit(0)
+
+FICHA = """Eres analista de vídeos cortos. Este reel de escalada superó de 3 a 100 veces las vistas medias de su cuenta.
+Analiza el vídeo entero (imagen y audio) y devuelve SOLO un JSON con estas claves, en español:
+- "fotograma_0": qué se ve exactamente en el primer fotograma (plano, sujeto, texto, colores).
+- "gancho_voz": la primera frase hablada literal y en qué segundo termina.
+- "gancho_texto": texto en pantalla de los primeros 3 s, literal.
+- "primeros_3s": qué cambia segundo a segundo en 0–3 s.
+- "planos": lista de {"s": segundo de inicio, "que_se_ve": breve, "texto_pantalla": literal o "", "movimiento": qué se anima o se mueve}.
+- "cambios_por_10s": número aproximado de cambios visuales cada 10 s.
+- "graficos": lista de {"s", "tipo" (barra, línea, contador, medidor sobre el cuerpo, flecha, ✗/✓, diagrama…), "que_muestra", "como_se_anima"}.
+- "estudio_o_cifra": estudios o cifras que cita y cómo los presenta.
+- "estructura_retencion": una de [error→consecuencia→solución, antes/después, recompensa progresiva, bucle abierto, escalada, expectativa→giro, demostración→explicación, lista, historia] y por qué.
+- "bucles": lista de {"s_abre", "promesa", "s_cierra"}.
+- "cierre_cta": cómo acaba y qué pide.
+- "estilo_visual": tipo de animación o grabación, paleta, personajes.
+- "por_que_funciona": 3 hipótesis concretas, cada una ligada a un segundo del vídeo.
+- "replicable_en_animacion": qué recurso concreto podría copiar una cuenta de escalada animada (sin copiar el tema).
+No inventes: si algo no se ve o no se oye, pon null."""
+
+def gemini_modelo():
+    if os.environ.get("GEMINI_MODEL"):
+        return os.environ["GEMINI_MODEL"]
+    j = json.load(urllib.request.urlopen(f"https://generativelanguage.googleapis.com/v1beta/models?pageSize=200&key={GEMINI}"))
+    ok = [m["name"] for m in j.get("models", []) if "generateContent" in m.get("supportedGenerationMethods", [])
+          and "flash" in m["name"] and not any(x in m["name"] for x in ("lite", "image", "tts", "live", "audio", "exp", "thinking"))]
+    ok.sort(key=lambda n: ("preview" in n, [-int(x) if x.isdigit() else 0 for x in n.replace("-", ".").split(".")]))
+    return ok[0] if ok else "models/gemini-flash-latest"
+
+def gemini_ficha(mp4):
+    n = os.path.getsize(mp4)
+    req = urllib.request.Request("https://generativelanguage.googleapis.com/upload/v1beta/files", method="POST",
+        headers={"x-goog-api-key": GEMINI, "X-Goog-Upload-Protocol": "resumable", "X-Goog-Upload-Command": "start",
+                 "X-Goog-Upload-Header-Content-Length": str(n), "X-Goog-Upload-Header-Content-Type": "video/mp4",
+                 "Content-Type": "application/json"}, data=json.dumps({"file": {"display_name": "reel"}}).encode())
+    up = urllib.request.urlopen(req).headers["X-Goog-Upload-URL"]
+    req = urllib.request.Request(up, method="POST", data=open(mp4, "rb").read(),
+        headers={"Content-Length": str(n), "X-Goog-Upload-Offset": "0", "X-Goog-Upload-Command": "upload, finalize"})
+    f = json.load(urllib.request.urlopen(req))["file"]
+    for _ in range(60):
+        if f.get("state") == "ACTIVE": break
+        if f.get("state") == "FAILED": raise RuntimeError("Gemini: vídeo FAILED")
+        time.sleep(3)
+        f = json.load(urllib.request.urlopen(urllib.request.Request(
+            f"https://generativelanguage.googleapis.com/v1beta/{f['name']}", headers={"x-goog-api-key": GEMINI})))
+    modelo_g = gemini_modelo()
+    cuerpo = {"contents": [{"parts": [{"file_data": {"mime_type": "video/mp4", "file_uri": f["uri"]}}, {"text": FICHA}]}],
+              "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}
+    req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/{modelo_g}:generateContent", method="POST",
+        headers={"x-goog-api-key": GEMINI, "Content-Type": "application/json"}, data=json.dumps(cuerpo).encode())
+    r = json.load(urllib.request.urlopen(req, timeout=300))
+    txt = "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
+    try: out = json.loads(txt)
+    except Exception: out = {"texto": txt}
+    out["_modelo"] = modelo_g
+    try: urllib.request.urlopen(urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/{f['name']}",
+                                method="DELETE", headers={"x-goog-api-key": GEMINI}))
+    except Exception: pass
+    return out
+
+def con_gemini(d, mp4):
+    if not GEMINI: return
+    try:
+        json.dump(gemini_ficha(mp4), open(f"{d}/gemini.json", "w"), ensure_ascii=False, indent=1)
+        print(f"{d}: ficha Gemini ok")
+    except Exception as e:
+        print(f"{d}: Gemini falló: {str(e)[:200]}")
+    time.sleep(7)  # margen para el límite por minuto del plan gratis
+
+for d, c, t in solo_gemini:
+    mp4 = "/tmp/radar.mp4"
+    try:
+        urllib.request.urlretrieve(t["video"], mp4)
+        con_gemini(d, mp4)
+    except Exception as e:
+        print(f"{d}: descarga para Gemini falló: {str(e)[:150]}")
+    finally:
+        if os.path.exists(mp4): os.remove(mp4)
 
 modelo = None
 def transcribir(mp4):
@@ -56,6 +139,7 @@ for d, c, t in pendientes:
             lang, txt = transcribir(mp4)
             meta["idioma"] = lang
             open(f"{d}/transcripcion.txt", "w").write(txt)
+            con_gemini(d, mp4)
         except Exception as e:  # URL caducada, vídeo sin audio…
             meta["error"] = str(e)[:200]
         finally:

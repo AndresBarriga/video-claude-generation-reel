@@ -30,6 +30,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           RADAR_IDS: ${{ github.event.inputs.ids }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           git config user.name "metricas-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
