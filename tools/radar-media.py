@@ -80,7 +80,7 @@ def gemini_ficha(mp4):
               "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}
     req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/{modelo_g}:generateContent", method="POST",
         headers={"x-goog-api-key": GEMINI, "Content-Type": "application/json"}, data=json.dumps(cuerpo).encode())
-    r = json.load(urllib.request.urlopen(req, timeout=300))
+    r = json.load(urllib.request.urlopen(req, timeout=600))
     txt = "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
     try: out = json.loads(txt)
     except Exception: out = {"texto": txt}
@@ -92,11 +92,15 @@ def gemini_ficha(mp4):
 
 def con_gemini(d, mp4):
     if not GEMINI: return
-    try:
-        json.dump(gemini_ficha(mp4), open(f"{d}/gemini.json", "w"), ensure_ascii=False, indent=1)
-        print(f"{d}: ficha Gemini ok")
-    except Exception as e:
-        print(f"{d}: Gemini falló: {str(e)[:200]}")
+    for intento, espera in enumerate((0, 20, 60, 120)):  # 503 = modelo saturado; 429 = límite: reintentar
+        time.sleep(espera)
+        try:
+            json.dump(gemini_ficha(mp4), open(f"{d}/gemini.json", "w"), ensure_ascii=False, indent=1)
+            print(f"{d}: ficha Gemini ok (intento {intento + 1})"); break
+        except Exception as e:
+            err = str(e)
+            print(f"{d}: Gemini intento {intento + 1} falló: {err[:150]}")
+            if not any(x in err for x in ("503", "429", "500", "timed out", "Timeout")): break
     time.sleep(7)  # margen para el límite por minuto del plan gratis
 
 for d, c, t in solo_gemini:
