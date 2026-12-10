@@ -101,3 +101,6 @@ Se apunta en la propuesta y en la ficha (molde + nota + skip real) para ver si l
 4. **Preguntas como gancho** solo si no se pueden contestar «no» y pasar.
 5. **Prueba A/B** cuando haya dos aperturas buenas (render de la 1.ª escena: barato).
 6. **Tras publicar:** anotar molde + skip en la ficha; a las 4–5 publicaciones por molde, sacar conclusión en `docs/registro/hipotesis.md`.
+
+## Banco de 100 (10-dic)
+`banco-100-ganchos-2026-12-10.md`: 100 aperturas originales por mecanismo (reconocimiento, consecuencia, reatribución, curiosidad, psicología, humor, espectáculo, dilema, comparación, dato). Solo inspiración. Sus reglas 1–2 («no abras con pregunta») están superadas por `manual/gancho.md` v2; su rúbrica de 100 puntos, sus porcentajes de calendario y su protocolo A/B no se usan (en Instagram no se puede A/B sin duplicar).
