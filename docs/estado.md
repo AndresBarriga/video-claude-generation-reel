@@ -13,7 +13,7 @@
 ## Esta semana (orientativa; decide Andrés)
 - mié 9 ✓ Gobright en Potrero Chico.
 - **En producción: «Catorce dominadas… y al suelo»** (E98, bloque, chico/chica): puerta 1 aprobada, borrador v1 hecho; feedback abierto en `videos/escalada/E98/propuesta.md`.
-- Aprobado para producir: «Tu gato escala mejor que tú» (técnica; sin 7c en voz; guion en el chat del 10-dic: pata trasera en la huella + «¡clonc!», 3 cosas, estudio de mirar la vía, carga en pies, mándaselo al que se le oye pisar).
+- Propuesta lista, **falta el OK explícito de Andrés**: «Tu gato escala mejor que tú» (técnica; sin 7c en voz). Guion en `docs/ideas/gato.md`.
 - Siguientes: Asegurar mirando el móvil · Lo que hace un 7c · Comba en las primeras chapas · Mito: más dominadas (fuera de moldes). Cada uno con un mecanismo de gancho distinto.
 
 ## Cola (en orden; almacén en `docs/ideas/`)
