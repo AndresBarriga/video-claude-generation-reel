@@ -13,12 +13,19 @@ El gancho decide cuánta gente entra; lo que retiene hasta el final (tiempo medi
 | «Te caes dos metros y la cuerda te para en seco…» 23 % | «¿Tu grigri se bloquea cuando van a chapar?…» 38 % |
 | «Venga, un último pegue, que ya sale.» 15 % | «Darte más cuerda no te frena más blando.» 35 % |
 
-## Moldes que funcionan (usar uno)
+## Lo más sólido (tres fuentes coinciden: nuestro skip, Trender 231K reels, Virlo)
+- **Reconocimiento, no instrucción:** el gancho vende una experiencia que el espectador reconoce, no una lección (Trender: 1,18× frente a 0,94× la mediana de la cuenta).
+- **Imagen primero:** el fotograma 0 engancha (acción, consecuencia, algo raro); el texto acompaña. Abrir con texto es de lo que menos funciona (Virlo).
+- **Sonido como gancho** (sin probar en la cuenta): golpe, silencio, notificación, clac del mosquetón.
+
+## Moldes (un menú, no una plantilla)
 1. **Tú + escena en marcha + lo que está en juego:** «Estás [dónde] y [problema concreto]». «Tu compañero va a chapar. Tú estás mirando el móvil.»
 2. **Cifra que choca con algo cotidiano:** 150 €, 2.000 kg, 24 kg más. Cifra concreta, nunca redonda ni técnica (kN solo después).
 3. **Dilema con coste:** «Si no la cortas, caéis los dos.»
 4. **Frase que el escalador dice o piensa:** «Venga, un último pegue.» «Es un quinto.»
 5. **Pregunta-escena** (no de examen): «¿Chapas la segunda con los brazos estirados?» describe lo que estás haciendo; vale. «¿Miedo a caer?» diagnostica; no vale.
+
+**Uno de cada 4 vídeos, fuera de los moldes** (como «180 € para sufrir»), con la **predicción de skip apuntada en la propuesta** antes de publicar. Nunca dos ganchos seguidos con el mismo molde. POV: sin probar y Andrés no lo ve claro; no se usa por defecto.
 
 ## Lo que sube el skip (no abrir así)
 - **Pregunta-diagnóstico** («¿Se te abre la mano?», «¿Chapas bien?»): +7 puntos.
