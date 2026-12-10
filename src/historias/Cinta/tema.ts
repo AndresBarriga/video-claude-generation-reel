@@ -16,6 +16,8 @@ export type Tema = {
     gomaZ: number; gomaAdelanto: number;
     ctaZ: [number, number]; ctaCx: number; lupa: { x: number; y: number; r: number }; bucle: number;
     repasoDesde: 1 | -1; fondoInfo?: string; reencuadreSobrePlano: boolean;
+    /** gancho: fracción de la bajada ya hecha en el fotograma 0, zoom (acercamiento) y titular grande opcional */
+    ganchoTension: number; ganchoZoom: [number, number]; ganchoCy: number; titular?: [string, string];
   };
 };
 
@@ -29,6 +31,7 @@ export const BASE: Tema = {
     gomaZ: 0.98, gomaAdelanto: 0,
     ctaZ: [1.5, 0.002], ctaCx: 520, lupa: { x: 300, y: 1000, r: 240 }, bucle: 6,
     repasoDesde: 1, reencuadreSobrePlano: false,
+    ganchoTension: 0, ganchoZoom: [1.35, 1.7], ganchoCy: 1240,
   },
 };
 
@@ -45,6 +48,7 @@ export const R: Tema = {
     gomaZ: 1.05, gomaAdelanto: -3,
     ctaZ: [1.42, 0.003], ctaCx: 570, lupa: { x: 320, y: 980, r: 250 }, bucle: 8,
     repasoDesde: -1, fondoInfo: "#3B2D5E", reencuadreSobrePlano: true,
+    ganchoTension: 0.5, ganchoZoom: [1.25, 1.9], ganchoCy: 1420, titular: ["CHAPADA…", "Y SE SALE"],
   },
 };
 

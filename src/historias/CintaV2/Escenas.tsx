@@ -6,7 +6,16 @@ import { suave, type P, VIA, TU, ASE, TOP, B6, XASE, VERDE, CintaF, ParedCerca, 
 import { Salta } from "./Salta";
 import { Regla } from "./Regla";
 
-export const Gancho: React.FC<P> = ({ d, pal }) => <Salta fP={0} fS={(pal("sale") ?? 40) - 2} d={d} ok zoom={[1.35, 1.7]} />;
+const Titular: React.FC<{ d: number }> = ({ d }) => {
+  const f = useCurrentFrame(), t = T.cam.titular;
+  if (!t) return null;
+  const k = interpolate(f, [d - 8, d - 2], [1, 0], clamp), s = 1 + 0.04 * Math.sin(Math.min(1, f / 10) * Math.PI);
+  const txt = (x: string, tam: number, color: string) => <div style={{ fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: tam, lineHeight: 1.02, color, WebkitTextStroke: "12px #050B14", paintOrder: "stroke fill", letterSpacing: 1 }}>{x}</div>;
+  return <div style={{ position: "absolute", left: 0, right: 0, top: 410, textAlign: "center", opacity: k, transform: `scale(${s})` }}>{txt(t[0], 92, "#fff")}{txt(t[1], 118, "#FF8E7E")}</div>;
+};
+/** Gancho: la cuerda baja (en la versión R ya va tensa en el fotograma 0), se sale en «sale»; acercamiento de cámara. */
+const PlanoGancho: React.FC<{ d: number; fS: number }> = ({ d, fS }) => <Salta fP={-Math.round(fS * T.cam.ganchoTension)} fS={fS} d={d} ok zoom={T.cam.ganchoZoom} cy={T.cam.ganchoCy} />;
+export const Gancho: React.FC<P> = ({ d, pal }) => <AbsoluteFill><PlanoGancho d={d} fS={(pal("sale") ?? 40) - 2} /><Titular d={d} /></AbsoluteFill>;
 
 export const Giro: React.FC<P> = ({ d, pal }) => {
   const f = useCurrentFrame(), fA = pal("aunque") ?? 6, fS = (pal("salir") ?? 60) - 2;
@@ -30,7 +39,7 @@ export const Puerta: React.FC<P> = (p) => {
 
 export const Cta: React.FC<P> = ({ d, pal }) => {
   const f = useCurrentFrame(), { fps } = useVideoConfig();
-  if (f >= d - T.cam.bucle) return <Salta fP={0} fS={40} d={d} ok zoom={[1.35, 1.7]} />;
+  if (f >= d - T.cam.bucle) return <PlanoGancho d={d} fS={40} />;
   const fG = pal("guárdalo") ?? 2, fM = pal("mándaselo") ?? 30, p = VIA.cadera(B6.y + 96), t = 0.24 + 0.4 * suave(f / 30) + 0.36 * suave((f - 40) / 16);
   const a = accChapar(VIA, p, TOP, t), k = spring({ frame: f - 20, fps, config: { damping: 12, stiffness: 170 } });
   return (
