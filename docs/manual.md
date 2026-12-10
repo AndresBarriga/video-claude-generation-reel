@@ -21,6 +21,8 @@ Tres capas, que no se mezclan:
 ## 2. Cómo se hace un vídeo (puertas y pasos)
 Carpeta: `videos/escalada/<id>/`. Un chat por vídeo.
 
+**De dónde sale la idea:** de Andrés, de la cola de `estado.md` o de Claude, que puede proponer por su cuenta a partir de lo que está funcionando (`maestra.csv`, `teorias.md`), del radar o de una lluvia de ideas sencilla. Claude propone 2–3 con una línea cada una (por qué ahora y qué riesgo); Andrés elige.
+
 **Propuesta (`/propuesta`, puerta 1).** Un mensaje y `propuesta.md`, en este orden:
 1. **Opinión** en 2–3 líneas: ¿es buena?, riesgo principal, qué cambiarías. Si no funciona, «no» y por qué.
 2. **Mensaje** (antes que nada): qué problema tiene el espectador, qué se lleva, cómo le ayuda y en qué situación se reconoce en 1 s. Si no sale, no hay vídeo.
