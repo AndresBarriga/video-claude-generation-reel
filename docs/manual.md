@@ -15,7 +15,7 @@ Tres capas, que no se mezclan:
 4. **Nada duplicado:** no se republica un vídeo ni uno casi igual (Instagram lo frena).
 5. **No rehacer ni subir sin preguntar:** no se re-renderiza un vídeo hecho ni se hace push sin OK de Andrés. Nunca claves en el repo. No se aplaza un vídeo «por tiempo» (uno lleva ~1 h).
 6. **Una fuente de seguidores:** los reales (Muse) en `datos/maestra.csv`. La columna de seguidores de `publicados.csv` es una estimación mala: no se cita.
-7. **El sistema se cambia los lunes:** teorías, manual y estrategia, solo en la revisión semanal. En un chat de vídeo no se cambian reglas; se apuntan como propuesta para el lunes.
+7. **El sistema se cambia los lunes**, salvo que Andrés pida cambiarlo antes: teorías, manual y estrategia, en la revisión semanal o cuando él lo diga. En un chat de vídeo no se cambian reglas; se apuntan como propuesta para el lunes.
 8. **Nombres, no códigos** al hablar con Andrés («el Mosquetón», no E94).
 
 ## 2. Cómo se hace un vídeo (puertas y pasos)

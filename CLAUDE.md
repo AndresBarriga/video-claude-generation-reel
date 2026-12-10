@@ -9,7 +9,7 @@ Reels animados de escalada en español (Instagram principal; TikTok y YouTube Sh
 4. Técnico: `npm install` si falta `node_modules`; `export BROWSER_EXE=$(ls -d /opt/pw-browsers/chromium-*/chrome-linux*/chrome | head -1)`.
 
 ## Las 8 reglas duras (detalle en el manual)
-Tres puertas (sin OK de Andrés no se construye) · verdad con fuente y seguridad estricta · sentido de tres formas · nada duplicado · no re-renderizar ni hacer push sin OK; nunca claves · seguidores solo reales (`maestra.csv`; la columna `seguidores` de `publicados.csv` es una estimación mala) · **el sistema (manual, teorías, estrategia) solo se cambia en la revisión de los lunes**; en un chat de vídeo, lo nuevo se apunta como propuesta · nombres, no códigos, al hablar con Andrés.
+Tres puertas (sin OK de Andrés no se construye) · verdad con fuente y seguridad estricta · sentido de tres formas · nada duplicado · no re-renderizar ni hacer push sin OK; nunca claves · seguidores solo reales (`maestra.csv`; la columna `seguidores` de `publicados.csv` es una estimación mala) · **el sistema (manual, teorías, estrategia) se cambia en la revisión de los lunes, o antes si Andrés lo pide**; en un chat de vídeo, lo nuevo se apunta como propuesta · nombres, no códigos, al hablar con Andrés.
 
 ## Dónde está todo
 | Ruta | Qué |
