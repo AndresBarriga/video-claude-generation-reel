@@ -87,6 +87,7 @@ def gemini_ficha(mp4, modelo_g):
     txt = "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
     try: out = json.loads(txt)
     except Exception: out = {"texto": txt}
+    if isinstance(out, list): out = out[0] if out and isinstance(out[0], dict) else {"items": out}
     out["_modelo"] = modelo_g
     try: urllib.request.urlopen(urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/{f['name']}",
                                 method="DELETE", headers={"x-goog-api-key": GEMINI}))
