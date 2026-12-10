@@ -1,0 +1,69 @@
+{
+ "id": "E103",
+ "titulo": "El gato y los pies (pies en silencio)",
+ "nicho": "escalada",
+ "plantilla": "Michi",
+ "formato": "informacion",
+ "verificado": true,
+ "apertura": "1",
+ "fuentes": [
+  "Paso registrado de los gatos (direct registering): la pata trasera cae casi en la huella de la delantera del mismo lado; menos ruido y apoyo seguro en terreno irregular (divulgación de comportamiento felino: Catster; Medium «How do cats move so stealthily»).",
+  "Mecánica: con un pie en el aire, el resto de apoyos compensa y buena parte de la carga va a las manos (estática básica; no es dato de estudio)."
+ ],
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "gHuellas",
+   "texto": "Este gato camina con más técnica que tú. Mira sus huellas: parece que anda con dos patas. Pero no: pone la pata de atrás justo donde pisó la de delante. Así pisa con precisión y sin hacer ruido.",
+   "claves": [
+    "técnica",
+    "huellas:",
+    "precisión"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "gGiro",
+   "texto": "Los buenos escaladores tienen algo en común con este gato: no desperdician ningún movimiento.",
+   "claves": [
+    "ningún"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "gTantea",
+   "texto": "Tú tanteas el pie tres veces. Ellos lo colocan a la primera y apoyan el peso directamente sobre él.",
+   "claves": [
+    "tres",
+    "primera"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "gCompensa",
+   "texto": "Mientras tú buscas dónde ponerlo, tus otros apoyos tienen que compensar. Y buena parte de ese trabajo acaba en tus brazos. Así se te cargan los antebrazos antes de tiempo.",
+   "claves": [
+    "brazos.",
+    "antebrazos"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "gFuerza",
+   "texto": "Los mejores escaladores no tienen cuatro brazos. Saben usar los pies.",
+   "claves": [
+    "cuatro",
+    "pies."
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "gCierre",
+   "texto": "Pruébalo en tu próximo calentamiento: que no se oiga ningún pie. Y mándaselo a ese amigo al que se le oye pisar desde la recepción.",
+   "claves": [
+    "pie.",
+    "recepción."
+   ]
+  }
+ ]
+}

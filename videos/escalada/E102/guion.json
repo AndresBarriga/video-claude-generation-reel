@@ -1,0 +1,93 @@
+{
+ "id": "E102",
+ "titulo": "Lo que hace un 7c que tú no haces",
+ "nicho": "escalada",
+ "plantilla": "Sietec",
+ "formato": "informacion",
+ "verificado": true,
+ "apertura": "1",
+ "fuentes": [
+  "Sanchez, Lambert, Jones y Llewellyn (2012), Scand J Med Sci Sports: 29 escaladores; con 3 min de inspección previa de la vía, menos paradas y más cortas (no cambió el porcentaje de encadenes).",
+  "Baláš et al. (2014), J Hum Kinet: 5 principiantes y 6 escaladoras de nivel medio; las principiantes cargaban menos los pies y tenían más consumo de oxígeno y pulsaciones.",
+  "Orth, Davids y Seifert (2016/2017) y Seifert et al. (2017, PLOS One): los escaladores con más nivel reducen los movimientos exploratorios (tantear)."
+ ],
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "sGancho",
+   "texto": "Un escalador de 7c no tira más fuerte que tú.",
+   "claves": [
+    "fuerte"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "sTres",
+   "texto": "Hace tres cosas que probablemente tú no haces.",
+   "claves": [
+    "tres"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "sLee",
+   "texto": "Una: lee la vía antes de subir.",
+   "claves": [
+    "lee"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "sEstudio",
+   "texto": "En un estudio con 29 escaladores, observar la ruta durante tres minutos hizo que se parasen menos veces y durante menos tiempo.",
+   "claves": [
+    "menos"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "sPies",
+   "texto": "Dos: carga los pies.",
+   "claves": [
+    "pies."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "sOxigeno",
+   "texto": "Los principiantes apoyaban menos peso en los pies y compensaban tirando más de brazos. ¿El resultado? Gastaban más oxígeno.",
+   "claves": [
+    "oxígeno."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "sPrimera",
+   "texto": "Y tres: coloca el pie a la primera.",
+   "claves": [
+    "primera."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "sTantea",
+   "texto": "Los escaladores más experimentados tantean menos las presas. No necesitan recolocarlo tres veces para encontrar el apoyo.",
+   "claves": [
+    "tantean"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "sPrueba",
+   "texto": "Pruébalo en tu próximo calentamiento: intenta escalar haciendo el menor ruido posible con los pies.",
+   "claves": [
+    "ruido"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "sCierre",
+   "texto": "Guárdalo para tu próxima sesión."
+  }
+ ]
+}

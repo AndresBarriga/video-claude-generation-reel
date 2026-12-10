@@ -64,3 +64,6 @@ Sirve para calibrar: comparar la nota con el resultado real (`docs/registro/resu
 | 2026-12-08 | E97 v4 Partner check de ida y vuelta | propuesta | 13/14 → 14/14 | (oblig.) test GriGri sin fuente «al revés»; «ni el ventral» exagerado → aplicado |
 | 2026-12-08 | E97 Partner check de ida y vuelta | vídeo | — | (oblig.) lupa tapaba «2 · DOS PUNTOS»; (conv.) mano del seguro flotando → aplicado |
 | 2026-12-10 | E98 Catorce dominadas | v1 | promesa de caída no se explicaba ni se repetía | afirmaciones sobre ellas sin fuente; barra a cero engañosa (corregido en v2) |
+| 2026-12-09 | E101 Asegurar mirando el móvil | propuesta | 12/14 | Petzl no dice «recoge al chapar»; «frena» sin mano de freno |
+| 2026-12-09 | E101 El GriGri no frena solo | vídeo | — | (oblig.) mano del entrenador flotando 14–17 s → aplicado |
+| 2026-12-09 | E102 Lo que hace un 7c | vídeo | — | (oblig.) «tirando de brazos» inferido → se mantiene (texto grabado), flecha reducida; flechas movidas |

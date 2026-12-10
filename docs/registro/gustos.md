@@ -122,3 +122,4 @@ Registro acumulativo. **Léelo antes de escribir un guion o enseñar un vídeo.*
 - 2026-12-10 · Escenarios distintos a los últimos vídeos y esfuerzo en la ilustración (Andrés: «esfuérzate en ilustrar»): el rocódromo cálido de E98 le pareció bien.
 - 2026-12-10 · Las cifras se ganan en pantalla (contador que sube mientras hace campus/dominadas), no cifras quietas.
 - 2026-12-10 · Representar estudios con lo que miden (sensores, barras sobre el cuerpo), no con fichas de texto («malísimas»).
+- 2026-12-09 (El GriGri no frena solo, borrador): cuidado con cuerdas dobles (el mismo tramo dibujado dos veces, p. ej. la cuerda del asegurador + la del sistema de caída), cosas volando o flotando. Revisar en la hoja cada tramo de cuerda: uno solo, del aparato a la cinta y al nudo.

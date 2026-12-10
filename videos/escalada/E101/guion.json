@@ -1,0 +1,97 @@
+{
+ "id": "E101",
+ "titulo": "El GriGri no frena solo",
+ "nicho": "escalada",
+ "plantilla": "Movil",
+ "formato": "informacion",
+ "verificado": true,
+ "apertura": "1",
+ "fuentes": [
+  "Petzl, manual GRIGRI/GRIGRI 2/GRIGRI+: frenado asistido; la mano de freno ayuda a que la leva actúe, sujetarla siempre; no exime de estar atento; bloquear la leva o agarrar el aparato anula el frenado.",
+  "Petzl, «Belaying a leader climber: vigilance, anticipation and mobility»: chapar, paso difícil, cansancio o agitación antes de una caída; acercarse a la pared al chapar.",
+  "Caso Sara AlQunaibet (2024, Francia, concentración de entrenamiento): caída de 13 m al suelo asegurada por un entrenador con GriGri; pies y columna rotos (Planet Mountain; GearJunkie; Unofficial Networks: el asegurador estaba hablando y no sujetaba bien el GriGri). Sin la mano de freno en la cuerda: lo vio Andrés en el vídeo publicado por ella (análisis de Hard is Easy). Recreación con otros personajes; sin nombres en voz.",
+  "Escena ilustrativa (no es un caso real)."
+ ],
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "mGancho",
+   "texto": "El GriGri no frena solo. Y tú, mirando el móvil.",
+   "claves": [
+    "solo",
+    "móvil"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "mManual",
+   "texto": "Lo dice Petzl en su manual: es frenado asistido. Frena porque tu mano tira de la cuerda.",
+   "claves": [
+    "asistido",
+    "mano"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "mCaso",
+   "texto": "En dos mil veinticuatro, una escaladora de Copa del Mundo cayó trece metros hasta el suelo. Su entrenador la aseguraba con GriGri… hablando con otro y sin la mano de freno en la cuerda. Se rompió la espalda y los dos pies.",
+   "claves": [
+    "trece",
+    "freno"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "mLazo",
+   "texto": "Y la cuerda que le diste para chapar no la recoge nadie.",
+   "claves": [
+    "nadie"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "mDistrae",
+   "texto": "El fallo no es el aparato: es no mirar.",
+   "claves": [
+    "mirar."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "mUno",
+   "texto": "Mírale en tres momentos. Uno: cuando chapa, acércate a la pared.",
+   "claves": [
+    "chapa,"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "mDos",
+   "texto": "Dos: en el paso difícil, cuerda justa y preparada.",
+   "claves": [
+    "difícil,"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "mTres",
+   "texto": "Tres: cuando le tiemblan las piernas. Ahí viene la caída.",
+   "claves": [
+    "tiemblan"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "mFinal",
+   "texto": "El móvil, cuando baje.",
+   "claves": [
+    "baje."
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "mCierre",
+   "texto": "Mándaselo a quien te asegura mirando el móvil."
+  }
+ ]
+}
