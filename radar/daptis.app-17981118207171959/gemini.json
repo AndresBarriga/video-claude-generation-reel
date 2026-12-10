@@ -1,0 +1,174 @@
+{
+ "fotograma_0": "Pantalla dividida verticalmente con dos jugadores de hockey animados con silueta de neón y estructura ósea esquemática (morado a la izquierda, azul a la derecha) inclinados sobre la pista de hielo. Sobre cada uno hay un gráfico de barras (morado uniforme, azul variable). Texto inferior: 'Two hockey teams'.",
+ "gancho_voz": "Two hockey teams, same talent. (termina en el segundo 00:01)",
+ "gancho_texto": "Two hockey teams same talent",
+ "primeros_3s": "En 0-1s se muestra la comparación en pantalla dividida entre el equipo morado y el azul con sus gráficos de carga. En 1-2s cambia al entrenador morado ordenando 'bag skates' a sus jugadores en fila. En 2-3s se muestra a un jugador morado patinando a máxima intensidad en solitario.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Pantalla dividida con jugador morado y azul frente a frente con gráficos de carga arriba.",
+   "texto_pantalla": "Two hockey teams same talent",
+   "movimiento": "Los patinadores oscilan en postura de salida y las barras parpadean/se iluminan."
+  },
+  {
+   "s": 1,
+   "que_se_ve": "Entrenador morado silbando y jugadores morados patinando en formación.",
+   "texto_pantalla": "skates his players",
+   "movimiento": "El entrenador gesticula con el brazo y los patinadores avanzan."
+  },
+  {
+   "s": 2,
+   "que_se_ve": "Jugador morado patinando con esfuerzo en la pista.",
+   "texto_pantalla": "every single day",
+   "movimiento": "Ciclo de zancada de patinaje rápido sobre el hielo."
+  },
+  {
+   "s": 4,
+   "que_se_ve": "Entrenador azul con tablet monitoreando a los jugadores azules que patinan de fondo.",
+   "texto_pantalla": "The other only can take it",
+   "movimiento": "El entrenador mira la tablet y hace señas tácticas."
+  },
+  {
+   "s": 6,
+   "que_se_ve": "Marcador de 'WEEK 4' con ambos jugadores cara a cara.",
+   "texto_pantalla": "Six weeks later",
+   "movimiento": "Transición de semanas y zoom a las piernas de un jugador."
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Primer plano de las piernas del jugador morado perdiendo fuerza.",
+   "texto_pantalla": "teams has no legs left",
+   "movimiento": "La pierna tiembla y se desvanece en transparencia perdiendo apoyo."
+  },
+  {
+   "s": 9,
+   "que_se_ve": "Entrenador morado exigiendo castigo tras victoria y derrota.",
+   "texto_pantalla": "The first coach believes in work Lines",
+   "movimiento": "Aparecen carteles de 'L' (Lost) y 'W' (Won) mientras los jugadores hacen series ('lines')."
+  },
+  {
+   "s": 13,
+   "que_se_ve": "Gráfico semanal lunes a domingo con barras moradas al máximo.",
+   "texto_pantalla": "Every day they can go",
+   "movimiento": "Se llenan barras moradas al 100% día tras día sin descanso."
+  },
+  {
+   "s": 16,
+   "que_se_ve": "Entrenador azul en el vestuario escaneando biomarcadores de sus jugadores sentados.",
+   "texto_pantalla": "The second coach watches his players Who slept",
+   "movimiento": "Escaneo biométrico tipo HUD mostrando sueño (8h05), dolor muscular (7/10) y FC reposo (+9 bpm)."
+  },
+  {
+   "s": 21,
+   "que_se_ve": "Gráfico semanal con cargas adaptadas (días duros y días suaves).",
+   "texto_pantalla": "they're ready easy days when they're not",
+   "movimiento": "Barras verdes, amarillas y vacías que varían según el día."
+  },
+  {
+   "s": 24,
+   "que_se_ve": "Semana 6, partido: jugador azul vuela hacia la portería y anota; jugador morado exhausto en rojo.",
+   "texto_pantalla": "By week six one team is third period And the team finish a shift that worked the hardest",
+   "movimiento": "El jugador azul patina veloz y tira a gol; el morado se torna rojo y se encorva agotado."
+  },
+  {
+   "s": 30,
+   "que_se_ve": "Diagrama de fibras musculares desgarrándose bajo el patinador morado.",
+   "texto_pantalla": "doesn't make you fitter It breaks you",
+   "movimiento": "Bloques rojos de fibra muscular muestran roturas en negro."
+  },
+  {
+   "s": 33,
+   "que_se_ve": "Fase de descanso y reconstrucción de fibras musculares.",
+   "texto_pantalla": "You get fitter while you recover",
+   "movimiento": "Las zonas rotas se rellenan con conectores verdes 'rebuilding'."
+  },
+  {
+   "s": 35,
+   "que_se_ve": "Entrenamiento prematuro sin haber recuperado.",
+   "texto_pantalla": "Skate again before you've recovered down a body that never finished",
+   "movimiento": "El músculo se vuelve a romper antes de sellar; el jugador parpadea en rojo y la gráfica de condición cae en escalones."
+  },
+  {
+   "s": 39,
+   "que_se_ve": "Gráfica del estudio científico con 18 jugadores ('STUDY · COUTTS 2007 · RUGBY LEAGUE').",
+   "texto_pantalla": "Researchers ran this a semi-pro team The half that week ended up when they started One easy week back up",
+   "movimiento": "Curva de resistencia que decae durante 6 semanas de sobrecarga y se dispara hacia arriba (+7 DAYS) tras una semana de descarga."
+  },
+  {
+   "s": 48,
+   "que_se_ve": "Comparación resumen entre el entrenador 1 (plan fijo) y el entrenador 2 (plan adaptativo).",
+   "texto_pantalla": "The first coach plan The second is",
+   "movimiento": "Aparece barra fija morada vs gráfico variable azul."
+  },
+  {
+   "s": 51,
+   "que_se_ve": "Jugador azul patinando con fluidez con medidor de rendimiento óptimo arriba y llamada a la acción.",
+   "texto_pantalla": "Comment SKATE for the link",
+   "movimiento": "Deslizamiento fluido de patinaje, medidor verde centrado y texto de llamada a la acción parpadeante."
+  }
+ ],
+ "cambios_por_10s": 6,
+ "graficos": [
+  {
+   "s": 0,
+   "tipo": "barra",
+   "que_muestra": "Carga de entrenamiento fija diaria vs variable e individualizada.",
+   "como_se_anima": "Barras que se encienden con resplandor neón sobre cada personaje."
+  },
+  {
+   "s": 13,
+   "tipo": "barra",
+   "que_muestra": "Semana completa (M-T-W-T-F-S-S) con carga máxima todos los días.",
+   "como_se_anima": "Las columnas rectangulares se llenan una tras otra secuencialmente."
+  },
+  {
+   "s": 18,
+   "tipo": "medidor sobre el cuerpo",
+   "que_muestra": "HUD biométrico: horas de sueño (8h 05), dolor muscular (7/10) y pulso (+9 bpm).",
+   "como_se_anima": "Líneas de enfoque tipo escáner médico que se anclan a cabeza, cuádriceps y pecho."
+  },
+  {
+   "s": 29,
+   "tipo": "barra",
+   "que_muestra": "Carga acumulada día a día ('Practice Load Day by Day') en ambos equipos.",
+   "como_se_anima": "Histogramas horizontales densos que contrastan la sobrecarga con la periodización."
+  },
+  {
+   "s": 32,
+   "tipo": "diagrama",
+   "que_muestra": "Microdesgarros y regeneración en fibras musculares del muslo ('Muscle Fibre Thigh').",
+   "como_se_anima": "Bandas segmentadas que se rompen (espacios negros) y luego se reparan con puentes verdes."
+  },
+  {
+   "s": 37,
+   "tipo": "línea",
+   "que_muestra": "Pérdida progresiva de condición física al entrenar sin recuperación.",
+   "como_se_anima": "Línea escalonada descendente con un punto guía trazando la caída."
+  },
+  {
+   "s": 42,
+   "tipo": "línea",
+   "que_muestra": "Curva de test de resistencia del estudio Coutts 2007 (bajada en 6 semanas y rebote supercompensatorio tras 7 días fáciles).",
+   "como_se_anima": "Trazo continuo que cae lentamente y luego sube abruptamente en color verde neón."
+  }
+ ],
+ "estudio_o_cifra": "Cita el estudio 'STUDY · COUTTS 2007 · RUGBY LEAGUE' con 18 jugadores de un equipo semiprofesional sometidos a test de resistencia durante 6 semanas más 7 días de descarga, mostrado con ficha técnica superior y gráfica de coordenadas.",
+ "estructura_retencion": "error→consecuencia→solución",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Dos equipos iguales con dos métodos opuestos; uno de ellos se quedará sin piernas en 6 semanas.",
+   "s_cierra": 27
+  },
+  {
+   "s_abre": 27,
+   "promesa": "Por qué el equipo que más duro entrenó es el que peor rinde.",
+   "s_cierra": 47
+  }
+ ],
+ "cierre_cta": "Muestra al patinador en estado óptimo con una barra de balance en verde y pide comentar una palabra clave: 'Comment SKATE for the link'.",
+ "estilo_visual": "Animación 2D esquemática de estilo futurista/médico con siluetas oscuras, articulaciones anatómicas visibles, bordes en brillo neón (morado, azul celeste, rojo de fatiga y verde de recuperación) sobre fondo de pista de hockey con niebla.",
+ "por_que_funciona": "1) En 00:00 el contraste visual inmediato entre dos filosofías idénticas en talento genera curiosidad instantánea sobre cuál ganará. 2) En 00:27 rompe la creencia intuitiva de 'más trabajo = mejor rendimiento' al mostrar al jugador que más entrenó completamente destrozado. 3) En 00:39 introduce validación científica real con un gráfico claro y concreto (Coutts 2007), convirtiendo una opinión en un principio fisiológico irrefutable.",
+ "replicable_en_animacion": "El gráfico de barras de microdesgarro muscular y regeneración (00:32-00:36), aplicable directamente en escalada para ilustrar la recuperación de tendones o poleas en los dedos frente a sesiones consecutivas de campus board o búlder duro.",
+ "_modelo": "models/gemini-3.8-flash"
+}
