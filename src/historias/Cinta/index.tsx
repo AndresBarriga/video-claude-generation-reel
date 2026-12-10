@@ -5,7 +5,7 @@ import type { Datos } from "../../tipos";
 import { Subtitulos } from "../../Subtitulos";
 import { Grano } from "../../piezas/Grano";
 import { Sonidos } from "../../Sonidos";
-import { C, type P } from "./comun";
+import { C, type P, aplicarTema, BASE } from "./comun";
 import { Gancho } from "./Gancho";
 import { Bien } from "./Bien";
 import { Gira } from "./Gira";
@@ -19,6 +19,7 @@ const ESCENAS: Record<string, React.FC<P>> = { gancho: Gancho, bien: Bien, gira:
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 
 export const Cinta: React.FC<{ datos: Datos }> = ({ datos }) => {
+  aplicarTema(BASE);
   const { fps, durationInFrames } = useVideoConfig();
   const n = datos.escenas.length;
   return (
