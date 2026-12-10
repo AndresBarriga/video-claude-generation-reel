@@ -45,16 +45,16 @@ Pasa `/podar` al texto antes de enseñarlo.
 ## 3. Gancho (los primeros 3 segundos)
 Tres canales a la vez: **imagen** (fotograma 0), **voz** (1.ª frase), **texto** en pantalla. Tiene que entenderse sin sonido.
 - **De dónde salen:** nuestros vídeos que funcionaron · las fichas del radar (`radar/<cuenta-id>/gemini.json` y `analisis.md`: qué hacen los vídeos que multiplican su media) · el banco de inspiración (`docs/evidencia/banco-ganchos.md`, `banco-100-ganchos-2026-12-10.md`). Se copia el mecanismo, no la frase.
-- **Mecanismos (menú, no plantilla):** escena que el espectador ha vivido · consecuencia ya ocurriendo · cifra que choca con algo cotidiano · dilema con coste · comparación lado a lado · frase que el escalador dice o piensa · pregunta que describe lo que estás haciendo · reatribución («no es X: es Y») **encima de la imagen del problema** · imagen sola sin voz al principio.
+- **Mecanismos (ejemplos, no una lista cerrada: vale cualquier otro que encaje con el tema):** escena que el espectador ha vivido · consecuencia ya ocurriendo · cifra que choca con algo cotidiano · dilema con coste · comparación lado a lado · frase que el escalador dice o piensa · pregunta que describe lo que estás haciendo · reatribución («no es X: es Y») **encima de la imagen del problema** · imagen sola sin voz al principio.
 - **Variedad:** 3 aperturas con mecanismos distintos por vídeo; nunca dos vídeos seguidos con el mismo; **uno de cada cuatro, fuera del menú** (como «180 € para sufrir»), con la predicción de skip apuntada.
 - **Los 4 fallos** de la apertura elegida (voz + texto + fotograma 0 juntos): **retraso** (¿en qué palabra sabe un desconocido de qué va?) · **confusión** (¿lo repite alguien cansado que no escala?; sin jerga en la 1.ª frase) · **irrelevancia** (¿le pasa a él?) · **desinterés** (¿hay algo que no sepa ya?).
 - **Fotograma 0:** que pase algo (acción, consecuencia, algo raro); lo importante grande. El texto acompaña, no engancha.
 
 ## 4. Retención (herramientas, cuando encajen)
-- **Estructuras:** error → consecuencia → solución · antes/después · recompensa progresiva (cada tramo da algo nuevo) · demostración → explicación · rebobinado (abrir con la consecuencia y volver atrás) · lista con la más sorprendente al final y anunciada («la tercera casi nadie la sabe»).
+- **Estructuras:** error → consecuencia → solución · antes/después · recompensa progresiva (cada tramo da algo nuevo) · demostración → explicación · rebobinado (abrir con la consecuencia y volver atrás) · lista con la más sorprendente al final y anunciada («la tercera casi nadie la sabe») · preguntas abiertas que el vídeo va contestando · respuesta que abre otra pregunta («vale, pero entonces ¿por qué…?»).
 - **Segundo gancho a mitad:** un estudio con autor y año, un pro (Honnold, Ondra), un «pero…» que cambia lo que creías, «lo que más sorprende…».
 - **Bucle abierto:** un segundo motivo para quedarse antes de cerrar el primero. Se cierra siempre y tiene que valer lo que cuesta.
-- **Capas de información:** medidor sobre el cuerpo, cifra en gráfico que se mueve, diana, lado a lado ✓/✗, contador o progreso visible (1 · 2 · ?), analogía cotidiana dibujada (tendón = caña de pescar).
+- **Capas de información:** medidor sobre el cuerpo, cifra en gráfico que se mueve, diana, lado a lado ✓/✗, contador o progreso visible (1 · 2 · ?), analogía cotidiana o simple que cualquiera entiende, o que tiene gracia, dibujada (tendón = caña de pescar).
 - Primera palabra hablada pronto; nada quieto más de 1 s en el gancho ni 1,5 s después.
 
 ## 5. Revisión sí/no (antes de enseñar la propuesta y el vídeo)
