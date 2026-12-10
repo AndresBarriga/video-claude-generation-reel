@@ -1,4 +1,4 @@
-# E98 · «Catorce dominadas… y al suelo» — propuesta v3 APROBADA (10-dic)
+# E98 · «Catorce dominadas… y al suelo» — propuesta v4 (10-dic, en curso; puerta 1 aprobada, borrador v1 hecho)
 
 ## Opinión
 Buen tema: reconocible en cualquier rocódromo, se entiende sin escalar, da debate y se manda (a la pareja, al compañero que escala a pulso). Riesgo principal: que se lea como «chicas contra chicos» o como verdad absoluta; se evita con «de media», «al empezar» y con un mensaje útil para todos (la fuerza te deja saltarte la técnica). Segundo riesgo: que el vídeo sea más debate que valor; lo sostiene el «qué hacer».
@@ -66,3 +66,32 @@ Sin sonido ✓ (subtítulos, pantalla partida, cifras) · algo en juego en el s 
 
 ## Guías que se saltan
 Ninguna. Es el «uno de cada cuatro» que prueba algo nuevo: primer vídeo de bloque y primer chico/chica.
+
+## ESTADO Y FEEDBACK ABIERTO (para seguir en otra sesión) · 10-dic 15:20
+**Dónde estamos:** puerta 1 aprobada (v3). Borrador v1 sin voz renderizado (`out/E98.mp4`, no va a git; regenerar con `npm run voz -- E98 --simulado && npm run render -- E98`). Plantilla `src/historias/Fuerza/` (comun.tsx = escenario y piezas; posturas.ts = pulso/estirada; Gancho.tsx; Cuerpo.tsx; index.tsx). Escenario nuevo: rocódromo de bloque cálido (contrachapado, ventanal, colchoneta gris con ribete naranja).
+**Siguiente paso:** borrador v2 con el guion v4 de abajo → enseñar a Andrés (puerta 2) → voz de Danny por API → final.
+
+**Feedback de Andrés sobre el borrador v1 (todo aceptado, falta aplicarlo):**
+1. **Ella delgada y fina** (hombros estrechos, brazos finos): contraste fuerte / no fuerte que se vea sin explicarlo. Ahora parece igual de mazada que él. → `CUERPO_ELLA` en comun.tsx (torso, grosor) y quizá `brazos`.
+2. **Escena de los contadores (~0:04):** él hace un par de movimientos de campus y luego dominadas con el contador subiendo 1→14; ella al lado 1→3 apretando los dientes. Nada de cifras quietas.
+3. **Texto «puedes subir de brazos…»:** que diga que al principio las presas son buenas y por eso subes a pulso y te olvidas de los pies.
+4. **El estudio era flojísimo** (ficha de texto «chicos SÍ / chicas sin relación»). Cambiar a **Testa & Debû (1997)**, sensores en las presas con chicos y chicas principiantes: ellos tiraban más de las manos; ellas usaban una estrategia más parecida a la de los expertos. Visual: sensores bajo cada presa y **barras de fuerza en manos (él, rojas) y pies (ella, verdes)**. < 7 s. Fuentes: https://pubmed.ncbi.nlm.nih.gov/9471341/ · https://www.tandfonline.com/doi/abs/10.1076/apab.105.5.496.3290 · apoyo (las niñas miran más dónde ponen el pie): https://pubmed.ncbi.nlm.nih.gov/40665661/ . Hamilton pasa a fuente secundaria (solo pie). Andrés: no hace falta tanta precisión; «chicos y chicas que empezaban», sin venderlo como ley.
+5. **La trampa a largo plazo:** «cuando el bloque se pone difícil, la fuerza ya no compensa… y ya se ha acostumbrado a escalar así». Frase central: **«La fuerza te saca del paso. Pero no te enseña a escalar.»**
+6. **Final con gancho:** «Fíjate en cómo escala ella» (el personaje, no «ellas» en general) + brazos estirados, peso en los pies, primero los pies, pasos cortos (4 puntos con su indicador).
+7. **Gancho:** se queda «Catorce dominadas… y al suelo» y se añade «¿Quién escala mejor?» tras «Ella hace tres» (pide comentarios).
+8. (Claude) Rótulos del lado a lado más grandes (ahora pequeños en móvil). Los textos de Andrés no son literales: buscar ritmo y gancho.
+
+## Guion v4 (voz orientativa; ajustar ritmo al montar)
+| Voz | Imagen |
+|---|---|
+| Catorce dominadas… y al suelo. | Él cae a la colchoneta; ella arriba (como v1). |
+| Ella hace tres. ¿Quién escala mejor? | Él: campus + dominadas, contador 1→14 rápido. Ella (delgada): 1→3 sufriendo. |
+| Al principio las presas son buenas: subes a pulso y te olvidas de los pies. | ◀◀ Él en presas grandes, a pulso, pies colgando, barra roja BRAZOS. |
+| Y funciona. Ese es el problema. | ✗ en sus pies: «PIES SIN USAR». |
+| Midieron con sensores en las presas a chicos y chicas que empezaban. Ellos tiraban más de las manos. Ellas se movían como los expertos. | Sensores bajo cada presa; barras rojas en sus manos; barras verdes en los pies de ella. |
+| Si no puedes tirar de brazos todo el rato, aprendes otra cosa: pies primero y equilibrio. | Ella: diana en los pies, flecha de peso, BRAZOS ESTIRADOS. |
+| Y cuando el bloque se pone difícil, la fuerza ya no compensa… y él ya se ha acostumbrado a escalar así. | Él vuelve a caer; ella sigue subiendo. |
+| La fuerza te saca del paso. Pero no te enseña a escalar. | Lado a lado congelado, rótulos GRANDES (A PULSO / CON LOS PIES). |
+| Fíjate en cómo escala ella: brazos estirados, peso en los pies, primero los pies, pasos cortos. | 1 ✓ 2 ✓ 3 ✓ 4 ✓ sobre ella, cada uno con su indicador. |
+| Mándaselo a quien escala a puro bíceps. | Los dos arriba. |
+Predicción: skip 20–24 % · seguidores 7 d 150–400. Comentario fijado: «¿Quién escala mejor?» + fuentes.

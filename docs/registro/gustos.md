@@ -117,3 +117,8 @@ Registro acumulativo. **Léelo antes de escribir un guion o enseñar un vídeo.*
 - 2026-12-08 (partner check, borrador): asegurador más cerca de la pared con la primera chapa; el tema hay que nombrarlo como lo busca la gente («partner check») en voz y pantalla; las pruebas mecánicas (el tirón) se entienden mejor con los personajes haciéndolo y su consecuencia física (el asegurador se levanta un poco al bloquear) que con un primer plano suelto. El gancho de caída «lo ve muy igual», pero lo acepta.
 - 2026-12-08 (partner check): el tirón de comprobación se hace a pie de vía SIN cinta chapada: cuerda directa del GriGri al nudo; el escalador tira; si está bien, bloquea y arrastra un poco al asegurador hacia él (no lo levanta); si está al revés, solo sale cuerda. Mecánica de seguridad: dibujarla como se hace de verdad.
 - 2026-12-09 (El palo v2): ✗ «Llegaron los dos al suelo»: en una caída a suelo solo llega al suelo quien escala; quien asegura sigue de pie. El texto del gancho tiene que describir exactamente lo que pasa físicamente.
+
+- 2026-12-10 · E98: en comparaciones fuerte/no fuerte, el físico tiene que contar el contraste (ella delgada y fina, él fuerte); no personajes igual de mazados.
+- 2026-12-10 · Escenarios distintos a los últimos vídeos y esfuerzo en la ilustración (Andrés: «esfuérzate en ilustrar»): el rocódromo cálido de E98 le pareció bien.
+- 2026-12-10 · Las cifras se ganan en pantalla (contador que sube mientras hace campus/dominadas), no cifras quietas.
+- 2026-12-10 · Representar estudios con lo que miden (sensores, barras sobre el cuerpo), no con fichas de texto («malísimas»).
