@@ -4,7 +4,8 @@ import { interpolate, useCurrentFrame } from "remotion";
 import { Escalador } from "../../piezas/Escalador";
 import { Polvo } from "../../piezas/kit/Efectos";
 import { Camara, Svg, golpe, Sala, EnPared, Txt, Barra, Cruz, Z, COL, EL, ELLA, PAD, S, CUERPO_EL, CUERPO_ELLA, ik2, type P } from "./comun";
-import { estirada, pulso, piesDe } from "./posturas";
+import { estirada, pulso, piesDe, pulsoPies } from "./posturas";
+import { pared, type Postura } from "./comun";
 
 const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const TOPE = 470, CAE = 980; // presa de ella (arriba) y presa de la que se suelta él
@@ -87,25 +88,55 @@ export const Contadores: React.FC<P> = ({ d }) => {
   );
 };
 
-/** ◀◀ y él a pulso: brazos doblados, pies colgando, barra roja de brazos que se llena. */
-export const Pulso: React.FC<P & { trampa?: boolean }> = ({ d, trampa }) => {
-  const f = useCurrentFrame(), sube = (Math.sin(f / 7) + 1) / 2, rew = !trampa && f < 14;
-  const y = 900, p = pulso(y, Math.sin(f / 5) * 10, sube);
-  const v = trampa ? 0.92 : interpolate(f, [10, d * 0.8], [0.25, 0.95], cl);
-  const z = trampa ? interpolate(f, [0, 20], [1, 1.2], cl) : 1;
+/** «Al principio las presas son buenas: subes a pulso»: él sube tres movimientos SOLO de brazos (pies colgando, balanceando)
+ *  por cantos grandes y acaba con una dominada en el último. La barra BRAZOS se llena con cada movimiento. */
+const JUGS = [1040, 930, 820, 710];
+export const Pulso: React.FC<P> = ({ d }) => {
+  const f = useCurrentFrame(), rew = f < 14, u = f / d;
+  const ease = (a: number, b: number) => { const t = Math.max(0, Math.min(1, (u - a) / (b - a))); return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
+  // mano A: 0→1 (930), luego 2→3 (710); mano B: 0→2 (820)
+  const m1 = ease(0.08, 0.22), m2 = ease(0.28, 0.42), m3 = ease(0.48, 0.62);
+  const yA = m3 > 0 ? JUGS[1] + (JUGS[3] - JUGS[1]) * m3 : JUGS[0] + (JUGS[1] - JUGS[0]) * m1;
+  const yB = JUGS[0] + (JUGS[2] - JUGS[0]) * m2;
+  const lanceA = Math.sin(Math.PI * (m3 > 0 && m3 < 1 ? m3 : m1 > 0 && m1 < 1 ? m1 : 0)), lanceB = Math.sin(Math.PI * (m2 > 0 && m2 < 1 ? m2 : 0));
+  // al final: la mano B se junta en el canto de arriba y hace una dominada
+  const junta = ease(0.66, 0.74), yB2 = yB + (JUGS[3] - yB) * junta;
+  const dom = u > 0.76 ? Math.sin(Math.PI * Math.min(1, (u - 0.76) / 0.2)) : 0;
+  const bloq = Math.max(lanceA, lanceB); // al lanzar una mano, la otra bloquea y el cuerpo sube
+  const yMed = (yA + yB2) / 2, yBaja = Math.max(yA, yB2);
+  const hy = yBaja + 175 - bloq * 55 - dom * 120, hx = pared(yMed) - 66;
+  const p: Postura = { hx, hy, torso: -14, manoA: [pared(yA) - 10 - lanceA * 30, yA], manoB: [pared(yB2) - 14 - lanceB * 30, yB2], cuelga: Math.sin(f / 4.5) * 16 };
+  const v = Math.min(0.97, 0.25 + 0.18 * (m1 + m2 + m3) + 0.2 * junta);
+  const cy = interpolate(u, [0, 1], [JUGS[0] + 60, JUGS[3] + 110], cl);
   return (
-    <Camara d={d} empuje={0.05} entrada={false}>
+    <Camara d={d} empuje={0.03} entrada={false}>
       <Svg>
-        <Z z={1.9 * z} cx={p.hx + 20} cy={trampa ? p.hy + 60 : p.hy - 40}>
-          <Sala presas={[y, 640]} pies={[1180, 1300]} r={44} />
+        <Z z={1.7} cx={pared(cy) - 90} cy={cy}>
+          <Sala presas={JUGS} pies={[1300, 1420]} r={44} />
           <EnPared quien="el" p={p} cara="esfuerzo" />
-          {!trampa && <Barra x={p.hx - 90} y={p.hy - 250} w={130} v={v} col={COL.rojo} t="BRAZOS" />}
-          {trampa && <><Cruz x={p.hx + 6} y={p.hy + 175} k={(f - 6) / 6} /><Txt x={p.hx - 10} y={p.hy + 260} t="PIES SIN USAR" tam={52} col={COL.rojo} o={interpolate(f, [8, 14], [0, 1], cl)} /></>}
+          <Barra x={hx - 120} y={hy - 300} w={140} v={v} col={COL.rojo} t="BRAZOS" />
         </Z>
-        {!trampa && <Txt x={540} y={1450} t="TODO CON LOS BRAZOS" tam={62} col={COL.rojo} o={interpolate(f, [16, 24], [0, 1], cl)} />}
+        <Txt x={540} y={1460} t="TODO CON LOS BRAZOS" tam={62} col={COL.rojo} o={interpolate(f, [16, 24], [0, 1], cl)} />
         {rew && <Txt x={540} y={760} t="◀◀" tam={200} o={1 - f / 14} />}
       </Svg>
     </Camara>
   );
 };
-export const Trampa: React.FC<P> = (p) => <Pulso {...p} trampa />;
+/** «Y funciona. Ese es el problema.»: los pies están puestos, pero apenas cargan (cadera lejos, brazos doblados). */
+export const Trampa: React.FC<P> = ({ d }) => {
+  const f = useCurrentFrame(), y = 900, p = pulsoPies(y), z = interpolate(f, [0, 20], [1.7, 2.0], cl);
+  void d;
+  return (
+    <Camara d={d} empuje={0.04} entrada={false}>
+      <Svg>
+        <Z z={z} cx={p.hx + 20} cy={p.hy + 80}>
+          <Sala presas={[y, 640]} pies={[y + 300, y + 318]} r={44} />
+          <EnPared quien="el" p={p} cara="esfuerzo" />
+          <Barra x={p.hx - 60} y={p.pieA![1] + 70} w={120} v={interpolate(f, [6, 16], [0, 0.18], cl)} col="#9AA3AD" />
+        </Z>
+        <Txt x={540} y={1450} t="PIES A MEDIAS" tam={70} col={COL.rojo} o={interpolate(f, [8, 14], [0, 1], cl)} />
+        <Txt x={540} y={1540} t="CONFÍA EN SUS BRAZOS" tam={56} col={COL.rojo} o={interpolate(f, [2, 8], [0, 1], cl)} />
+      </Svg>
+    </Camara>
+  );
+};

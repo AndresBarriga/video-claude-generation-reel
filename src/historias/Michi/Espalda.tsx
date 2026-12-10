@@ -35,15 +35,16 @@ const miembro = (pts: Pt[], w1: number, w2: number, c: string) => {
 };
 
 /** El escalador de espaldas en la postura dada. Manos y pies van exactamente a MI/MD/PI/PD (si se alcanzan). */
-export const DeEspaldas: React.FC<{ p: Postura; a: Aspecto }> = ({ p, a }) => {
-  const tb = p.tiembla ?? 0, cad = { x: p.cad.x + tb, y: p.cad.y };
+/** `fino` escala hombros, cadera y grosor de brazos y piernas (1 = normal; <1 delgado; >1 ancho). `coleta` = pelo recogido. */
+export const DeEspaldas: React.FC<{ p: Postura; a: Aspecto; fino?: number; coleta?: boolean }> = ({ p, a, fino = 1, coleta }) => {
+  const tb = p.tiembla ?? 0, cad = { x: p.cad.x + tb, y: p.cad.y }, G = fino, KH = K.hombros * (0.75 + 0.25 * fino), KC = K.cadera * (0.8 + 0.2 * fino);
   // el tronco se inclina hacia el lado de la mano más alta y hacia donde está la cadera respecto a las manos
   const medioM = { x: (p.MI.x + p.MD.x) / 2, y: (p.MI.y + p.MD.y) / 2 };
   const ang = Math.atan2(medioM.x - cad.x, cad.y - medioM.y) * 0.55;
   const cue = { x: cad.x + Math.sin(ang) * K.torso, y: cad.y - Math.cos(ang) * K.torso };
   const perp = { x: Math.cos(ang), y: Math.sin(ang) };
-  const hI = { x: cue.x - perp.x * K.hombros, y: cue.y - perp.y * K.hombros + 18 }, hD = { x: cue.x + perp.x * K.hombros, y: cue.y + perp.y * K.hombros + 18 };
-  const cI = { x: cad.x - perp.x * K.cadera, y: cad.y - perp.y * K.cadera }, cD = { x: cad.x + perp.x * K.cadera, y: cad.y + perp.y * K.cadera };
+  const hI = { x: cue.x - perp.x * KH, y: cue.y - perp.y * KH + 18 }, hD = { x: cue.x + perp.x * KH, y: cue.y + perp.y * KH + 18 };
+  const cI = { x: cad.x - perp.x * KC, y: cad.y - perp.y * KC }, cD = { x: cad.x + perp.x * KC, y: cad.y + perp.y * KC };
   const MI = alcanza(hI, p.MI, K.brazo + K.ante - 1), MD = alcanza(hD, p.MD, K.brazo + K.ante - 1);
   const PI = alcanza(cI, p.PI, K.muslo + K.pierna - 1), PD = alcanza(cD, p.PD, K.muslo + K.pierna - 1);
   const coI = ik2(hI, MI, K.brazo, K.ante, -1), coD = ik2(hD, MD, K.brazo, K.ante, 1);
@@ -52,13 +53,13 @@ export const DeEspaldas: React.FC<{ p: Postura; a: Aspecto }> = ({ p, a }) => {
   return (
     <g>
       {/* piernas */}
-      {miembro([cI, roI, PI], 46, 36, a.mallas)}
-      {miembro([cD, roD, PD], 46, 36, a.mallas)}
+      {miembro([cI, roI, PI], 46 * G, 36 * G, a.mallas)}
+      {miembro([cD, roD, PD], 46 * G, 36 * G, a.mallas)}
       {[PI, PD].map((q, i) => <g key={i}><ellipse cx={q.x} cy={q.y + 4} rx={30} ry={17} fill={a.gato} stroke={T} strokeWidth={5} /><path d={`M${q.x - 22} ${q.y + 12} H${q.x + 22}`} stroke="#1A1A1A" strokeWidth={6} /></g>)}
       {/* brazos (detrás de la espalda en los hombros) */}
-      {miembro([hI, coI, MI], 30, 26, a.piel)}
-      {miembro([hD, coD, MD], 30, 26, a.piel)}
-      {[[hI, coI], [hD, coD]].map(([h, c], i) => { const m = { x: h.x + (c.x - h.x) * 0.4, y: h.y + (c.y - h.y) * 0.4 }; return <path key={i} d={`M${h.x} ${h.y} L${m.x} ${m.y}`} stroke={a.camiseta} strokeWidth={40} strokeLinecap="round" />; })}
+      {miembro([hI, coI, MI], 30 * G, 26 * G, a.piel)}
+      {miembro([hD, coD, MD], 30 * G, 26 * G, a.piel)}
+      {[[hI, coI], [hD, coD]].map(([h, c], i) => { const m = { x: h.x + (c.x - h.x) * 0.4, y: h.y + (c.y - h.y) * 0.4 }; return <path key={i} d={`M${h.x} ${h.y} L${m.x} ${m.y}`} stroke={a.camiseta} strokeWidth={40 * G} strokeLinecap="round" />; })}
       {[MI, MD].map((q, i) => <g key={i}><circle cx={q.x} cy={q.y} r={19} fill={a.piel} stroke={T} strokeWidth={5} /><circle cx={q.x} cy={q.y - 4} r={9} fill="#FFFFFF" opacity={0.55} /></g>)}
       {/* espalda */}
       <path d={espalda} fill={a.camiseta} stroke={T} strokeWidth={6} strokeLinejoin="round" />
@@ -72,6 +73,7 @@ export const DeEspaldas: React.FC<{ p: Postura; a: Aspecto }> = ({ p, a }) => {
       <path d={`M${cue.x - 18} ${cue.y - 6} L${cue.x - 16} ${cue.y - 34} L${cue.x + 16} ${cue.y - 34} L${cue.x + 18} ${cue.y - 6} Z`} fill={a.pielS} stroke={T} strokeWidth={5} />
       <ellipse cx={cue.x - 50} cy={cue.y - 70} rx={11} ry={16} fill={a.piel} stroke={T} strokeWidth={4} />
       <ellipse cx={cue.x + 50} cy={cue.y - 70} rx={11} ry={16} fill={a.piel} stroke={T} strokeWidth={4} />
+      {coleta && <path d={`M${cue.x - 10} ${cue.y - 60} q-14 50 6 92 q16 -40 10 -92 Z`} fill={a.pelo} stroke={T} strokeWidth={5} />}
       <circle cx={cue.x} cy={cue.y - 78} r={50} fill={a.pelo} stroke={T} strokeWidth={6} />
       <path d={`M${cue.x - 34} ${cue.y - 40} Q${cue.x} ${cue.y - 26} ${cue.x + 34} ${cue.y - 40}`} stroke={a.pielS} strokeWidth={8} fill="none" />
     </g>

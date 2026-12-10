@@ -6,9 +6,10 @@ import { Subtitulos } from "../../Subtitulos";
 import { Sonidos } from "../../Sonidos";
 import type { P } from "./comun";
 import { Caida, Contadores, Pulso, Trampa } from "./Gancho";
-import { Estudio, Ella, Dificil, Frase, Hazlo, EnvioE } from "./Cuerpo";
+import { Ella, Dificil, Frase, Hazlo, EnvioE } from "./Cuerpo";
+import { Experimento } from "./Experimento";
 
-const ESCENAS: Record<string, React.FC<P>> = { caida: Caida, contadores: Contadores, pulso: Pulso, trampa: Trampa, estudio: Estudio, ella: Ella, dificil: Dificil, frase: Frase, hazlo: Hazlo, envio: EnvioE };
+const ESCENAS: Record<string, React.FC<P>> = { caida: Caida, contadores: Contadores, pulso: Pulso, trampa: Trampa, estudio: Experimento, ella: Ella, dificil: Dificil, frase: Frase, hazlo: Hazlo, envio: EnvioE };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 export const Fuerza: React.FC<{ datos: Datos }> = ({ datos }) => {
   const { fps, durationInFrames } = useVideoConfig(), n = datos.escenas.length;

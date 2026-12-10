@@ -181,7 +181,7 @@ const escenas = guion.escenas.map((e, i) => {
   return { ...e, inicio: i === 0 ? 0 : +tiempos[a].start.toFixed(3), fin: +tiempos[b].end.toFixed(3) };
 });
 const palabras = palabrasGuion.map((w, i) => ({ w, start: +tiempos[i].start.toFixed(3), end: +tiempos[i].end.toFixed(3) }));
-let duracion = +(tiempos[N - 1].end + 0.6).toFixed(2);
+let duracion = +(tiempos[N - 1].end + (guion.cola ?? 0.6)).toFixed(2); // "cola": segundos de imagen tras la última palabra
 const durFile = path.join(raiz, `public/datos/.dur-${id}`);
 if (audioIn && fs.existsSync(durFile)) { duracion = +(Math.max(duracion, parseFloat(fs.readFileSync(durFile, "utf8")))).toFixed(2); fs.unlinkSync(durFile); }
 

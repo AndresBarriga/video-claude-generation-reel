@@ -15,3 +15,6 @@ export const estirada = (y: number, avanza = 0): Postura => {
 };
 /** Presas de pie que usa `estirada` (para dibujarlas). */
 export const piesDe = (y: number) => [y + 318, y + 338];
+
+/** Él con pies puestos pero a pulso: brazos doblados, cadera lejos; los pies apoyan pero apenas cargan. */
+export const pulsoPies = (y: number): Postura => { const p = pulso(y); return { ...p, pieA: [pared(y + 300) - 8, y + 300], pieB: [pared(y + 318) - 8, y + 318] }; };

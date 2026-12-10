@@ -5,7 +5,7 @@
  "plantilla": "Fuerza",
  "verificado": true,
  "fuentes": [
-  "https://pubmed.ncbi.nlm.nih.gov/9471341/ (Testa & Debû 1997: sensores de fuerza en las presas; chicos y chicas principiantes; ellos cargaban más las manos, ellas una estrategia más parecida a la de los expertos)",
+  "https://pubmed.ncbi.nlm.nih.gov/9471341/ (Testa & Debû 1997: 100 principiantes de 10–15 años, 50 chicos y 50 chicas; fuerzas en 3D en cada uno de los 4 apoyos al mover un pie; los chicos tiraban más de las manos; las chicas parecían usar una estrategia más lateral, parecida a la de expertos). Criterio de Andrés 10-dic: en voz «principiantes»; la edad solo en pantalla.",
   "https://www.tandfonline.com/doi/abs/10.1076/apab.105.5.496.3290 (mismo estudio)",
   "https://pubmed.ncbi.nlm.nih.gov/40665661/ (apoyo: las niñas miran más dónde ponen el pie)",
   "https://ojs.ub.uni-konstanz.de/cpa/article/view/2175/2031 (Hamilton; secundaria, solo pie)",
@@ -50,12 +50,12 @@
   },
   {
    "tipo": "texto",
-   "texto": "Pusieron sensores en las presas a chicos y chicas que empezaban. Ellos tiraban más de las manos. Ellas se movían más como los expertos.",
+   "texto": "En un estudio con chicos y chicas que empezaban a escalar, midieron la fuerza que aplicaban en cada presa. Ellos tiraban más de las manos. Ellas usaban una estrategia más parecida a la de los expertos.",
    "visual": "estudio",
    "claves": [
-    "sensores",
-    "manos",
-    "expertos"
+    "fuerza",
+    "manos.",
+    "expertos."
    ]
   },
   {
@@ -94,7 +94,8 @@
     "peso",
     "primero",
     "cortos"
-   ]
+   ],
+   "pausa": 1.5
   },
   {
    "tipo": "cierre",
@@ -104,5 +105,6 @@
     "bíceps"
    ]
   }
- ]
+ ],
+ "cola": 2.8
 }

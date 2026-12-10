@@ -105,3 +105,12 @@ Predicción: skip 20–24 % · seguidores 7 d 150–400. Comentario fijado: «¿
 6. Final: «Fíjate en cómo escala ella» con 4 puntos en lista y su indicador (recta en el brazo, flecha de peso, el pie sube antes que la mano con diana, flecha corta a la presa siguiente).
 7. Gancho con «¿Quién escala mejor?».
 **Siguiente:** puerta 2 (OK de Andrés al borrador) → voz → final.
+
+## Borrador v3 (10-dic 17:20)
+- 0:05 él sube tres movimientos solo de brazos (pies colgando, balanceo) y dominada en el último canto; barra BRAZOS que se llena.
+- Él menos exagerado: pies puestos pero sin cargar → «PIES A MEDIAS» / «CONFÍA EN SUS BRAZOS» (fuera «SIN PIES»).
+- Estudio (criterio de Andrés 10-dic: en voz «principiantes», la edad solo en pantalla): «En un estudio con chicos y chicas que empezaban a escalar, midieron la fuerza que aplicaban en cada presa. Ellos tiraban más de las manos. Ellas usaban una estrategia más parecida a la de los expertos.»
+  Imagen: el experimento, de espaldas (Experimento.tsx): 4 presas que se iluminan según la fuerza; tarea = subir el pie derecho. Él tira de brazos (manos en rojo); ella lleva la cadera sobre el pie de apoyo (estrategia lateral; pie verde) y en «expertos» una silueta de experto hace lo mismo y encaja. Sin gráfico de barras.
+- Escena difícil: ella escala de verdad (pie, pie, cadera, mano, mano).
+- «Fíjate en cómo escala ella»: 1,5 s de pausa y paso corto final.
+- Final: ella sentada arriba del bloque; él sigue con dominadas (15–18), cae y ella se ríe. Cola de 2,8 s (campo nuevo `cola` en guion.json).
