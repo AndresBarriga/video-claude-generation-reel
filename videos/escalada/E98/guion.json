@@ -1,0 +1,24 @@
+{
+  "id": "E98",
+  "titulo": "Catorce dominadas… y al suelo",
+  "nicho": "escalada",
+  "plantilla": "Fuerza",
+  "verificado": true,
+  "fuentes": [
+    "https://ojs.ub.uni-konstanz.de/cpa/article/view/2175/2031 (Hamilton, curso de 8 semanas, 66 principiantes: en los chicos la fuerza del tren superior predecía el éxito; en las chicas, ningún factor físico)",
+    "https://ojs.ub.uni-konstanz.de/cpa/article/view/2123/1981 (Marino & Kelly: en vías fáciles se puede tirar de fuerza; hay que ahorrarla con técnica)",
+    "Somatic and functional profile of sport rock climbers, 2008 (13,8 frente a 3,2 dominadas; solo verosimilitud de personajes)"
+  ],
+  "escenas": [
+    { "tipo": "gancho", "texto": "Catorce dominadas… y al suelo.", "visual": "caida", "claves": ["Catorce", "suelo"] },
+    { "tipo": "texto", "texto": "Ella hace tres. Y llega arriba.", "visual": "contadores", "claves": ["tres", "arriba"] },
+    { "tipo": "texto", "texto": "Al principio, la fuerza es ventaja: puedes subir tirando de brazos sin mirarte los pies.", "visual": "pulso", "claves": ["brazos"] },
+    { "tipo": "texto", "texto": "Esa es la trampa: como funciona, no aprendes a usarlos.", "visual": "trampa", "claves": ["trampa"] },
+    { "tipo": "texto", "texto": "De hecho, en un curso con principiantes, la fuerza de brazos decidía quién subía más entre los chicos. Entre las chicas, no.", "visual": "estudio", "claves": ["chicos", "chicas"] },
+    { "tipo": "texto", "texto": "Quien no puede tirar de brazos todo el rato busca otra solución: pies, equilibrio, piernas.", "visual": "ella", "claves": ["pies", "piernas"] },
+    { "tipo": "texto", "texto": "Y cuando los bloques se ponen difíciles…", "visual": "dificil", "claves": ["difíciles"] },
+    { "tipo": "texto", "texto": "la fuerza puede ayudarte a saltarte la técnica justo cuando más necesitas aprenderla.", "visual": "frase", "claves": ["técnica"] },
+    { "tipo": "texto", "texto": "En tu próxima sesión: brazos estirados, busca los pies, resuelve cada paso con las piernas.", "visual": "hazlo", "claves": ["estirados", "pies", "piernas"] },
+    { "tipo": "cierre", "texto": "Mándaselo a quien escala a puro bíceps.", "visual": "envio", "claves": ["bíceps"] }
+  ]
+}

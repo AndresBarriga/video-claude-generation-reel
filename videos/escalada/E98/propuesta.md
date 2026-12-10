@@ -1,4 +1,4 @@
-# E98 · «Catorce dominadas… y al suelo» — propuesta v2 (10-dic)
+# E98 · «Catorce dominadas… y al suelo» — propuesta v3 APROBADA (10-dic)
 
 ## Opinión
 Buen tema: reconocible en cualquier rocódromo, se entiende sin escalar, da debate y se manda (a la pareja, al compañero que escala a pulso). Riesgo principal: que se lea como «chicas contra chicos» o como verdad absoluta; se evita con «de media», «al empezar» y con un mensaje útil para todos (la fuerza te deja saltarte la técnica). Segundo riesgo: que el vídeo sea más debate que valor; lo sostiene el «qué hacer».
@@ -20,18 +20,23 @@ Buen tema: reconocible en cualquier rocódromo, se entiende sin escalar, da deba
 **4 fallos de la 3:** retraso ✓ (tema en la palabra 2 y en la imagen) · confusión ✓ (dominadas y caída los entiende cualquiera) · irrelevancia ✓ (chicos y chicas: él no queda en ridículo, ella queda bien) · desinterés ✓ (el fuerte es el que cae).
 **Imagen / voz / texto / sonido del 0–3 s:** caída de espaldas, plano cerrado, los dos grandes · «Catorce dominadas… y al suelo» · sin titular tapando (como mucho «14 vs 3» pequeño en una esquina) · «¡pum!» de colchoneta y jadeo de él; ella en silencio.
 
-## Guion (≈ 45 s; un cambio visual cada vez, y muchos)
-| s | Voz | Imagen |
-|---|---|---|
-| 0–2 | Catorce dominadas… y al suelo. | Él cae de espaldas a la colchoneta («¡pum!»), rueda. Arriba, ella toca la última presa. |
-| 2–5 | Ella hace tres. Y está arriba. | Primero aparece el contador de él (**14**); 0,5 s después ella baja de un salto y aparece el suyo (**3**). |
-| 5–8 | En escalada, tirar de tanta fuerza le está frenando. | ◀◀ rebobinado: los dos al pie del mismo bloque, pantalla partida. |
-| 8–15 | De media, al empezar, a él le basta con tirar de brazos. Sube los primeros bloques a pulso… y tarda más en fijarse en los pies. | Él sube a pulso: **medidor rojo en los brazos** que se llena, pies que patalean y resbalan (sonido de goma). |
-| 15–22 | En un curso de ocho semanas con sesenta y seis principiantes, la fuerza de brazos predecía quién subía más en los chicos. En las chicas, ningún factor físico. | Ficha «66 principiantes · 8 semanas». Chicos: barra «fuerza de brazos → éxito» que crece. Chicas: rótulo «sin relación» (no una barra a cero). |
-| 22–28 | Con menos fuerza de brazos, no le queda otra que buscar lo que de verdad sube la pared: los pies. | Ella: brazos estirados, **diana en sus pies**, medidor verde en las piernas. |
-| 28–34 | Y cuando el grado sube, los brazos ya no bastan. | Bloque más difícil: él tira a pulso, pierde los pies y cae igual que al principio («¡pum!»); ella lo pasa. Cierra la promesa del gancho. |
-| 34–42 | En tu próxima sesión: brazos estirados, pies primero, y mira dónde los pones antes de moverte. | 1 · 2 · 3 con iconos sobre ella; él lo intenta y el medidor rojo baja. |
-| 42–45 | Mándaselo a quien escala a pulso. | Los dos arriba; él le choca la mano. |
+## Guion v3 (aprobado por Andrés 10-dic: «dos formas de aprender», no chicos contra chicas)
+Idea central: «La fuerza puede ayudarte a saltarte la técnica justo cuando más necesitas aprenderla».
+Condición de Andrés para el borrador: **cada concepto se entiende sin voz**, sobre todo «brazos estirados», «peso en los pies» y «compensar con los brazos».
+Escenario nuevo (distinto de los últimos): rocódromo de bloque cálido, pared de contrachapado, ventanal con luz de tarde, colchoneta gris con ribete naranja.
+
+| Voz | Imagen |
+|---|---|
+| Catorce dominadas… y al suelo. | Él cae a la colchoneta («¡pum!»); arriba, ella en la última presa. |
+| Ella hace tres. Y llega arriba. | Contadores 14 (rojo) y 3 (verde), uno detrás de otro. |
+| Al principio, la fuerza es ventaja: puedes subir tirando de brazos sin mirarte los pies. | ◀◀ Él a pulso: brazos doblados, pies colgando, barra BRAZOS roja que se llena · «TODO CON LOS BRAZOS». |
+| Esa es la trampa: como funciona, no aprendes a usarlos. | Zoom a sus pies sueltos: ✗ «PIES SIN USAR». |
+| De hecho, en un curso con principiantes, la fuerza de brazos decidía quién subía más entre los chicos. Entre las chicas, no. | Ficha del estudio: chicos «SÍ» (barra); chicas «SIN RELACIÓN». |
+| Quien no puede tirar de brazos todo el rato busca otra solución: pies, equilibrio, piernas. | Ella: línea recta verde en el brazo «BRAZOS ESTIRADOS» · flecha y diana «PESO EN LOS PIES» · barra PIERNAS. |
+| Y cuando los bloques se ponen difíciles… | Pantalla partida: él vuelve a caer; ella sigue subiendo. |
+| …la fuerza puede ayudarte a saltarte la técnica justo cuando más necesitas aprenderla. | Lado a lado congelado: «A PULSO» (brazos doblados, sin pies, barra roja llena) / «CON LOS PIES» (brazos estirados, peso en los pies, barra baja). |
+| En tu próxima sesión: brazos estirados, busca los pies, resuelve cada paso con las piernas. | Ella con 1 ✓ 2 ✓ 3 ✓ a la vez que cada indicador. |
+| Mándaselo a quien escala a puro bíceps. | Los dos arriba · «Mándaselo a quien escala a puro bíceps». |
 
 ## Las 4 preguntas
 1. **Qué frena el dedo:** el fuerte cayendo con un golpe y la débil arriba, en el segundo 0.
