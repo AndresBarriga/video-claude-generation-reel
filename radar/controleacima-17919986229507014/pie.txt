@@ -1,0 +1,3 @@
+Compreenda o comportamento diferente de um absorvedor de energia de acordo com a mudança do fator de queda.
+Mesma massa de 100kg: Se o FQ é menor a ZLQ será menor.
+Ensaio conduzido no CTCA durante capacitação de Instrutores de NR35.

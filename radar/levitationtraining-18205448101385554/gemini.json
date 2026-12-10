@@ -1,0 +1,95 @@
+{
+ "fotograma_0": "Plano medio desde atrás de un hombre haciendo dominadas en un rocódromo con texto en pantalla 'si haces las dominadas'.",
+ "gancho_voz": "Si haces las dominadas así, estás entrenando para el gimnasio, no para escalar. (00:04)",
+ "gancho_texto": "si haces las dominadas para el gimnasio, no para escalar.",
+ "primeros_3s": "0s-1s: Ejecución de dominadas rápidas de espalda. 2s-3s: Cambio de texto subtitulado a 'para el gimnasio' y 'no para escalar'.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Ejecución de dominadas desde atrás.",
+   "texto_pantalla": "si haces las dominadas para el gimnasio, no para escalar.",
+   "movimiento": "Sujeto sube y baja rápido de la barra."
+  },
+  {
+   "s": 5,
+   "que_se_ve": "Hablando a cámara sentado en un rack.",
+   "texto_pantalla": "lo que vemos todos los días...",
+   "movimiento": "Gesticulando con las manos."
+  },
+  {
+   "s": 24,
+   "que_se_ve": "Colgado de la barra hablando a cámara.",
+   "texto_pantalla": "si quieres que tus dominadas...",
+   "movimiento": "Sostenido con los brazos en la barra."
+  },
+  {
+   "s": 30,
+   "que_se_ve": "Demostración de activación escapular.",
+   "texto_pantalla": "EMPIEZA POR LOS HOMBROS",
+   "movimiento": "Retracción de escápulas previa a doblar brazos."
+  },
+  {
+   "s": 45,
+   "que_se_ve": "Demostración de dominadas con lastre.",
+   "texto_pantalla": "POCAS REPETICIONES Y DE CALIDAD",
+   "movimiento": "Ejecución de repetición pesada y consulta de cronómetro."
+  },
+  {
+   "s": 102,
+   "que_se_ve": "Demostración de fase excéntrica controlada.",
+   "texto_pantalla": "CONTROLA LA BAJADA",
+   "movimiento": "Bajada lenta de 2-3 segundos."
+  },
+  {
+   "s": 117,
+   "que_se_ve": "Hablando a cámara en el rocódromo.",
+   "texto_pantalla": "menos dominadas, mejor hechas...",
+   "movimiento": "Gesticulación directa al espectador."
+  }
+ ],
+ "cambios_por_10s": 3,
+ "graficos": [
+  {
+   "s": 36,
+   "tipo": "flechas",
+   "que_muestra": "Dirección de contracción de las escápulas",
+   "como_se_anima": "Flechas rojas aparenciendo y señalando hacia el centro de la espalda"
+  },
+  {
+   "s": 30,
+   "tipo": "encabezado",
+   "que_muestra": "Consejo 1: EMPIEZA POR LOS HOMBROS",
+   "como_se_anima": "Rótulo superior fijo"
+  },
+  {
+   "s": 45,
+   "tipo": "encabezado",
+   "que_muestra": "Consejo 2: POCAS REPETICIONES Y DE CALIDAD",
+   "como_se_anima": "Rótulo superior fijo"
+  },
+  {
+   "s": 102,
+   "tipo": "encabezado",
+   "que_muestra": "Consejo 3: CONTROLA LA BAJADA",
+   "como_se_anima": "Rótulo superior fijo"
+  }
+ ],
+ "estudio_o_cifra": "Recomienda realizar de 3 a 5 repeticiones intensas para ganancia de fuerza específica.",
+ "estructura_retencion": "error→consecuencia→solución",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Aprender a hacer dominadas que realmente ayuden a escalar mejor.",
+   "s_cierra": 117
+  }
+ ],
+ "cierre_cta": "Resumen final 'menos dominadas, mejor hechas' y petición explícita de guardar el vídeo y seguir la cuenta.",
+ "estilo_visual": "Grabación real en rocódromo, estética deportiva, subtítulos dinámicos inferiores y rótulos informativos superiores.",
+ "por_que_funciona": [
+  "00:00 - Plantea un error muy común en escaladores generando curiosidad inmediata.",
+  "00:36 - Usa elementos gráficos explícitos para facilitar la comprensión anatómica del movimiento.",
+  "00:45 - Aporta pautas numéricas concretas (3-5 repeticiones, 2-3s de bajada) fáciles de aplicar."
+ ],
+ "replicable_en_animacion": "Uso de flechas o diagramas animados sobre el cuerpo del personaje para indicar vectores de fuerza y activación muscular.",
+ "_modelo": "models/gemini-3.6-flash"
+}

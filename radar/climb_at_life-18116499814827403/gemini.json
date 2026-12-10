@@ -1,0 +1,204 @@
+{
+ "fotograma_0": "Plano frontal de un muñeco articulado blanco (estilo maniquí) colgado de dos presas amarillas en un rocódromo con presas de colores sobre fondo oscuro. En la parte superior texto en amarillo y blanco: '■ DEATH GRIP / YOU'RE NOT TOO WEAK.'",
+ "gancho_voz": "You're not too weak to hang on. (termina en el segundo 00:02)",
+ "gancho_texto": "DEATH GRIP / YOU'RE NOT TOO WEAK. / YOU'RE SQUEEZING TOO HARD.",
+ "primeros_3s": "En 0-1 s se muestra al escalador colgado con el texto 'YOU'RE NOT TOO WEAK'. En 1-2 s el texto cambia a 'YOU'RE SQUEEZING TOO HARD' y aparece un resplandor rojo de sobreesfuerzo en sus muñecas y manos. En 2-3 s la cámara pasa a vista de perfil mostrando al escalador doblando los brazos y pegándose a la pared mientras se lee 'YOU SQUEEZE EVERY HOLD,'.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Vista frontal del maniquí colgado en el muro de escalada.",
+   "texto_pantalla": "■ DEATH GRIP\nYOU'RE NOT TOO WEAK.",
+   "movimiento": "El personaje cuelga estático mientras el texto introduce la premisa."
+  },
+  {
+   "s": 1,
+   "que_se_ve": "Mismo plano frontal, zoom ligero con auras rojas en manos y antebrazos.",
+   "texto_pantalla": "■ DEATH GRIP\nYOU'RE SQUEEZING TOO HARD.",
+   "movimiento": "Pulso de luz roja de tensión en las muñecas."
+  },
+  {
+   "s": 3,
+   "que_se_ve": "Vista lateral del escalador tirando fuertemente de brazos pegado a la pared.",
+   "texto_pantalla": "■ DEATH GRIP\nYOU SQUEEZE EVERY HOLD,\nBEND YOUR ARMS AND PULL.",
+   "movimiento": "El personaje flexiona codos, tensión roja en la mano, pies en las presas."
+  },
+  {
+   "s": 7,
+   "que_se_ve": "La pared se transforma en una barra de dominadas.",
+   "texto_pantalla": "■ DEATH GRIP\nTHAT'S NOT CLIMBING.\nTHAT'S A PULL-UP.",
+   "movimiento": "Desaparece el muro y queda una barra horizontal aislada."
+  },
+  {
+   "s": 8,
+   "que_se_ve": "Vuelve la pared de perfil; las manos se abren por fatiga y el escalador cae a la colchoneta.",
+   "texto_pantalla": "■ DEATH GRIP\n30 SECONDS IN, FINGERS OPEN.",
+   "movimiento": "Las manos pierden fricción, caída vertical y recepción en la colchoneta."
+  },
+  {
+   "s": 11,
+   "que_se_ve": "Silueta de El Capitán con un punto diminuto escalando y contador vertical de altura.",
+   "texto_pantalla": "■ 2017 · EL CAPITAN\nIN 2017, ALEX HONNOLD.\n2,900 FEET. NO ROPE.",
+   "movimiento": "El contador sube rápidamente hasta 2,900 FT."
+  },
+  {
+   "s": 16,
+   "que_se_ve": "Primer plano de Honnold escalando la roca con temporizador en pantalla.",
+   "texto_pantalla": "■ 2017 · EL CAPITAN\nSTILL CLIMBING AFTER 3 HOURS.",
+   "movimiento": "El cronómetro avanza de 0:00:04 a 3:00:00 con efecto de flash fotográfico."
+  },
+  {
+   "s": 19,
+   "que_se_ve": "Vista lateral de Honnold apoyando el peso en los pies, con piernas en verde y manos en rosa suave.",
+   "texto_pantalla": "■ 2017 · EL CAPITAN\nNOT SQUEEZING THE WALL.\nSTANDING ON IT.",
+   "movimiento": "Se ilumina el tren inferior en verde indicando apoyo y el tren superior apenas roza la pared."
+  },
+  {
+   "s": 22,
+   "que_se_ve": "Pregunta de transición en pantalla sobre el mismo plano lateral.",
+   "texto_pantalla": "■ THE QUESTION\nHANG ON WITHOUT SQUEEZING?",
+   "movimiento": "Cámara fija con leve balanceo del cuerpo."
+  },
+  {
+   "s": 24,
+   "que_se_ve": "Muro oscuro con una presa iluminada conectada por un cable de datos sensorizado.",
+   "texto_pantalla": "■ FRANZ FUSS · SPORTS ENGINEER\nA WORLD CUP HOLD, WIRED WITH SENSORS.",
+   "movimiento": "Líneas de conexión y marco de sensor '2 × 3-D FORCE SENSORS'."
+  },
+  {
+   "s": 29,
+   "que_se_ve": "Comparativa de 3 siluetas de escaladores con gráficos de barras de fuerza y tiempo de contacto.",
+   "texto_pantalla": "■ FRANZ FUSS · SPORTS ENGINEER\nBETTER CLIMBER, LIGHTER PRESS.\nAND THEY LET GO SOONER.",
+   "movimiento": "Las barras de 'CONTACT FORCE' y 'CONTACT TIME' se llenan comparando principiantes vs expertos."
+  },
+  {
+   "s": 33,
+   "que_se_ve": "Vista de escaneo biomecánico con retícula y logotipo de la app Climbr.",
+   "texto_pantalla": "■ CLIMBR · BREAKDOWN\nLET'S ASK THE CLIMBR APP.\n• TRACKING ARMS",
+   "movimiento": "Aparece la interfaz de tracking de articulaciones con líneas cian."
+  },
+  {
+   "s": 35,
+   "que_se_ve": "Primer plano esquemático de los tendones de la mano agarrando una presa plana.",
+   "texto_pantalla": "■ CLIMBR · BREAKDOWN\n1. YOUR FINGERS ARE HOOKS.\nSQUEEZE UNTIL YOU STOP SLIPPING.",
+   "movimiento": "Flechas rojas de fricción cambian a verde cuando se ajusta la fuerza justa."
+  },
+  {
+   "s": 40,
+   "que_se_ve": "Vista esquemática del brazo transformándose en eslabones de cadena.",
+   "texto_pantalla": "■ CLIMBR · BREAKDOWN\n2. YOUR ARMS ARE CHAINS.\nKEEP THEM STRAIGHT, BONES TAKE THE WEIGHT.",
+   "movimiento": "El brazo se bloquea recto y los huesos soportan la carga sin esfuerzo muscular innecesario."
+  },
+  {
+   "s": 44,
+   "que_se_ve": "Vista esquemática de la pierna convirtiéndose en un resorte helicoidal.",
+   "texto_pantalla": "■ CLIMBR · BREAKDOWN\n3. YOUR LEGS ARE SPRINGS.\nHIPS TO THE WALL, THEN PUSH.",
+   "movimiento": "El resorte se comprime y extiende empujando la cadera hacia el muro."
+  },
+  {
+   "s": 48,
+   "que_se_ve": "Fusión de los 3 conceptos visuales sobre el maniquí completo: gancho, cadena y muelle.",
+   "texto_pantalla": "HOOK, CHAIN, SPRING.",
+   "movimiento": "Los iconos gráficos se integran simultáneamente en el cuerpo del escalador."
+  },
+  {
+   "s": 51,
+   "que_se_ve": "Demostración de la detección de la app: brazos rectos marcados en verde vs brazos doblados en rojo.",
+   "texto_pantalla": "■ CLIMBR · BREAKDOWN\nIT WATCHES YOUR ARMS.\nLONG ARMS, LIGHT HANDS.\nBENT TOO LONG, IT TELLS YOU.",
+   "movimiento": "Etiquetas dinámicas alternan: '✓ ARMS LONG' (verde) a '✗ BENT TOO LONG' (rojo)."
+  },
+  {
+   "s": 56,
+   "que_se_ve": "Silueta de Honnold subiendo en placa tumbada (slab) con poca inclinación.",
+   "texto_pantalla": "■ HONNOLD · THE SLAB\nWATCH HONNOLD ON THE SLAB.\nHIPS IN, ARMS LONG, HANDS BARELY TOUCH.",
+   "movimiento": "El escalador avanza suavemente con pasos precisos de pies y manos abiertas."
+  },
+  {
+   "s": 61,
+   "que_se_ve": "Comparación final: error inicial con brazos doblados frente a postura correcta con brazos estirados.",
+   "texto_pantalla": "■ DEATH GRIP\nDON'T SQUEEZE THE WALL.\nSTAND ON IT.",
+   "movimiento": "Transición de la postura fatigada (rojo) a la postura colgada eficiente (verde)."
+  },
+  {
+   "s": 64,
+   "que_se_ve": "Pantalla de promoción de la app CLIMBR con botón interactivo.",
+   "texto_pantalla": "CLIMBR\nCOMING SOON\nJOIN THE WAITLIST",
+   "movimiento": "Aparición del icono de la app y botón azul parpadeante."
+  },
+  {
+   "s": 67,
+   "que_se_ve": "Pantalla final con pregunta directa de debate para comentarios.",
+   "texto_pantalla": "CRIMPS OR SLOPERS?\nCOMMENT IT.",
+   "movimiento": "Texto en amarillo/blanco pulsando sobre fondo negro."
+  }
+ ],
+ "cambios_por_10s": 7,
+ "graficos": [
+  {
+   "s": 2,
+   "tipo": "medidor sobre el cuerpo",
+   "que_muestra": "Resplandor rojo de tensión en antebrazos y muñecas indicando agarre excesivo.",
+   "como_se_anima": "Gradiente radial rojo que parpadea y aumenta de opacidad."
+  },
+  {
+   "s": 13,
+   "que_se_ve": "contador / línea de cota",
+   "que_muestra": "Elevación vertical alcanzada en El Capitán (de 0 a 2,900 FT).",
+   "como_se_anima": "Línea discontinua que asciende verticalmente con dígitos numéricos sumando en tiempo real."
+  },
+  {
+   "s": 17,
+   "que_se_ve": "contador de tiempo",
+   "que_muestra": "Tiempo de escalada en pared sin cuerda de Honnold.",
+   "como_se_anima": "Cronómetro digital corriendo velozmente de 0:00:04 hasta 3:00:00."
+  },
+  {
+   "s": 29,
+   "que_se_ve": "gráfico de barras comparativo",
+   "que_muestra": "Contact Force y Contact Time entre Climber 1 (menos exp.), Climber 2 y Climber 3 (más exp.).",
+   "como_se_anima": "Barras horizontales de progreso que se llenan de derecha a izquierda con códigos de color de saturación."
+  },
+  {
+   "s": 36,
+   "que_se_ve": "diagrama anatómico",
+   "que_muestra": "Tendones flexores y vector de fricción en los dedos funcionando como gancho.",
+   "como_se_anima": "Líneas de tendones coloreadas y vectores de fuerza que cambian de rojo a verde cuando deja de patinar."
+  },
+  {
+   "s": 41,
+   "que_se_ve": "metáfora visual / diagrama esquelético",
+   "que_muestra": "Los brazos representados literalmente como eslabones de cadena articulada.",
+   "como_se_anima": "Transformación de los vectores del brazo en eslabones metálicos conectados que se tensan."
+  },
+  {
+   "s": 45,
+   "que_se_ve": "metáfora visual",
+   "que_muestra": "La pierna representada como un muelle helicoidal.",
+   "como_se_anima": "Compresión elástica del muelle y liberación de fuerza ascendente hacia la pared."
+  },
+  {
+   "s": 53,
+   "que_se_ve": "indicador HUD con ✗/✓",
+   "que_muestra": "Feedback en tiempo real de postura correcta ('✓ ARMS LONG') vs postura fatigante ('✗ BENT TOO LONG').",
+   "como_se_anima": "Píldoras redondeadas de UI que cambian de color verde a rojo con microanimación de escala."
+  }
+ ],
+ "estudio_o_cifra": "1) Cita la gesta de Alex Honnold en 2017 en El Capitán: 2,900 pies sin cuerda y más de 3 horas continuas escalando; presentado mediante contadores de cota y cronómetro digital. 2) Cita la investigación del ingeniero deportivo Franz Fuss, quien colocó 2 sensores de fuerza 3D en una presa de Copa del Mundo; presentado mediante gráficos de barras horizontales comparando la fuerza de contacto y el tiempo de agarre entre escaladores principiantes y de élite.",
+ "estructura_retencion": "error→consecuencia→solución: Empieza desmontando una creencia errónea ('no te caes por falta de fuerza, sino por apretar de más / hacer dominadas en vez de escalar'), muestra la consecuencia fatal (abrir manos a los 30 s y caer), introduce el contraejemplo maestro y la ciencia (Honnold y el estudio de sensores) y finalmente detalla la solución biomecánica estructurada en 3 pasos mnemotécnicos (dedos ganchos, brazos cadenas, piernas resortes).",
+ "bucles": [
+  {
+   "s_abre": 23,
+   "promesa": "¿Cómo sostenerse en la pared sin apretar las presas con fuerza bruta?",
+   "s_cierra": 49
+  },
+  {
+   "s_abre": 34,
+   "promesa": "Descubrir la regla técnica de tres partes para no cansarse escalando.",
+   "s_cierra": 50
+  }
+ ],
+ "cierre_cta": "Finaliza con un doble CTA: primero presenta la app 'CLIMBR' con el mensaje 'Coming Soon - Join the waitlist in my bio', seguido inmediatamente de una pantalla de interacción comunitaria que lanza un debate polarizante: 'CRIMPS OR SLOPERS? COMMENT IT.'",
+ "estilo_visual": "Animación 2D minimalista basada en motion graphics y diseño de personajes tipo maniquí de dibujo/articulado sin rostro. Paleta de colores sobria y oscura (fondo azul noche/grafito, blanco hueso para el cuerpo) con acentos de alto contraste: cian/azul para la tecnología, amarillo neón para datos clave y texto destacado, verde para eficiencia/éxito y rojo/coral para tensión excesiva y fallo.",
+ "por_que_funciona": "1) Segundo 00:01: Destruye el sesgo del espectador de inmediato ('no eres débil, aprietas demasiado'); valida la frustración de quien se cansa rápido escalando. 2) Segundo 00:27: Introduce autoridad científica real (Franz Fuss y sensores 3D) en vez de consejos abstractos, demostrando visualmente que los profesionales aplican menos fuerza que los novatos. 3) Segundo 00:49: Reduce una técnica biomecánica compleja a una regla nemotécnica memorable de 3 palabras ilustradas ('Hook, Chain, Spring'), facilitando que el usuario quiera guardarlo y aplicarlo en su próxima sesión.",
+ "replicable_en_animacion": "Transformar partes de la anatomía del personaje en metáforas mecánicas literales (brazo = eslabones de cadena, pierna = resorte, dedos = ganchos) con transiciones limpias y etiquetas HUD tipo interfaz de escaneo, simplificando conceptos de física corporal en gráficos autoexplicativos.",
+ "_modelo": "models/gemini-3.8-flash"
+}

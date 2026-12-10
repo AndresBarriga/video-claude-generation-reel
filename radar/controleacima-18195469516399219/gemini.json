@@ -1,0 +1,28 @@
+{
+ "fotograma_0": "Plano medio de camilla de rescate con arnés, cuerdas azules y mosquetones. Logo 'Controle acimA' en naranja y blanco a la izquierda.",
+ "gancho_voz": null,
+ "gancho_texto": "Controle acimA contenido • resgate • segurança",
+ "primeros_3s": "0-1s: Vista estática de la camilla y el sistema de cuerdas. 1-2s: El rescatista aproxima la mano. 2-3s: Empieza a manipular y tensionar el sistema de cuerdas.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Demostración continua de ajuste de sistema de cuerdas y regulador en camilla de rescate.",
+   "texto_pantalla": "Controle acimA contenido • resgate • segurança",
+   "movimiento": "Manos con guantes ajustando y cambiando el paso de la cuerda por los mosquetones."
+  }
+ ],
+ "cambios_por_10s": 0,
+ "graficos": [],
+ "estudio_o_cifra": null,
+ "estructura_retencion": "demostración→explicación",
+ "bucles": [],
+ "cierre_cta": "El operador hace un gesto de 'pulgar arriba' a los 27s indicando que el sistema está correcto.",
+ "estilo_visual": "Grabación en vivo tipo POV/plano detalle en taller de rescate técnico. Tonos azules, naranjas y metálicos.",
+ "por_que_funciona": [
+  "0s: Claridad visual inmediata del equipo técnico que atrae a especialistas de rescate.",
+  "12s: Demostración fluida y metódica paso a paso que mantiene la atención.",
+  "27s: Cierre satisfactorio con el gesto de validación técnica."
+ ],
+ "replicable_en_animacion": "Animar en primer plano el paso a paso de un nudo o maniobra técnica de cuerdas con alta precisión visual.",
+ "_modelo": "models/gemini-3.6-flash"
+}

@@ -1,0 +1,166 @@
+{
+ "fotograma_0": "Plano general de la plataforma de lanzamiento de SpaceX a lo lejos. Texto: 'I'M 4.20 MILES AWAY'. Cielos despejados, tonos azules y verdes.",
+ "gancho_voz": null,
+ "gancho_texto": "I'M 4.20 MILES AWAY",
+ "primeros_3s": "0s: Encendido de motores con gran nube de humo. 1s: El humo se expande lateralmente. 2s: Fuego visible en la base y vítores del público.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Plano lejano del despegue del cohete.",
+   "texto_pantalla": "I'M 4.20 MILES AWAY",
+   "movimiento": "Nube de humo y llamas expandiéndose."
+  },
+  {
+   "s": 6,
+   "que_se_ve": "Zoom al cohete elevándose de la torre.",
+   "texto_pantalla": "",
+   "movimiento": "Cohete ascendiendo verticalmente."
+  },
+  {
+   "s": 9,
+   "que_se_ve": "Plano general del ascenso con estela de humo.",
+   "texto_pantalla": "",
+   "movimiento": "Ascenso del cohete hacia el cielo."
+  },
+  {
+   "s": 15,
+   "que_se_ve": "Cohete en el cielo esperando la llegada del sonido.",
+   "texto_pantalla": "WAIT FOR THE SOUND",
+   "movimiento": "Ascenso continuo."
+  },
+  {
+   "s": 19,
+   "que_se_ve": "Llegada de la onda sonora de los motores.",
+   "texto_pantalla": "NOT SONIC BOOMS JUST THE ENGINES",
+   "movimiento": "Cohete alejándose."
+  },
+  {
+   "s": 23,
+   "que_se_ve": "Cohete a gran altura.",
+   "texto_pantalla": "IT WAS SHAKING THE WINDOWS AND IT HURT MY CHEST/EARS",
+   "movimiento": "Trayectoria ascendente."
+  },
+  {
+   "s": 26,
+   "que_se_ve": "Ingeniero jefe observando desde la terraza.",
+   "texto_pantalla": "SHIP'S LEAD ENGINEER",
+   "movimiento": "Panorámica hacia el ingeniero."
+  },
+  {
+   "s": 29,
+   "que_se_ve": "Separación de etapas en el cielo.",
+   "texto_pantalla": "SEPARATION WENT WELL SHIP IS IN GOOD CONDITION",
+   "movimiento": "Descenso del propulsor."
+  },
+  {
+   "s": 33,
+   "que_se_ve": "Regreso del propulsor hacia el agua.",
+   "texto_pantalla": "BOOSTER DIDN'T MAKE IT BACK TO TOWER",
+   "movimiento": "Descenso controlado."
+  },
+  {
+   "s": 37,
+   "que_se_ve": "Propulsor cerca de la superficie.",
+   "texto_pantalla": "IT HAS C4 TO \"FTS\" IT FLIGHT TERMINATION SYSTEM",
+   "movimiento": "Descenso vertical."
+  },
+  {
+   "s": 41,
+   "que_se_ve": "Propulsor sobre el agua.",
+   "texto_pantalla": "WAIT FOR THE BOOM",
+   "movimiento": "Detención sobre el agua."
+  },
+  {
+   "s": 52,
+   "que_se_ve": "Explosión del propulsor (FTS).",
+   "texto_pantalla": "WAIT FOR THE BOOM",
+   "movimiento": "Bola de fuego y explosión."
+  },
+  {
+   "s": 58,
+   "que_se_ve": "Reacción del público en la terraza.",
+   "texto_pantalla": "",
+   "movimiento": "Gente mirando al cielo y conversando."
+  },
+  {
+   "s": 104,
+   "que_se_ve": "Aterrizaje/captura de la nave al día siguiente.",
+   "texto_pantalla": "THE NEXT DAY 22 HRS AND 14 LAPS AROUND THE EARTH",
+   "movimiento": "Nave maniobrando hacia la torre."
+  },
+  {
+   "s": 116,
+   "que_se_ve": "Captura con los brazos mecánicos de la torre.",
+   "texto_pantalla": "MAJOR MILESTONE IN SPACE FLIGHT",
+   "movimiento": "Encaje exacto de la nave en la torre."
+  },
+  {
+   "s": 126,
+   "que_se_ve": "Celebración eufórica en la terraza.",
+   "texto_pantalla": "WILL IS STOKED!!!",
+   "movimiento": "Saltos, abrazos y vítores."
+  },
+  {
+   "s": 139,
+   "que_se_ve": "Discurso del ingeniero rodeado de amigos.",
+   "texto_pantalla": "HE STARTED AT SPACE X 8 YEARS AGO...",
+   "movimiento": "Ingeniero hablando con copa en mano."
+  },
+  {
+   "s": 221,
+   "que_se_ve": "Brindis final del grupo.",
+   "texto_pantalla": "CONGRATULATIONS SPACE X TEAM!",
+   "movimiento": "Elevación de copas hacia la cámara."
+  }
+ ],
+ "cambios_por_10s": 4,
+ "graficos": [
+  {
+   "s": 0,
+   "tipo": "texto",
+   "que_muestra": "Distancia al evento: 4.20 miles away",
+   "como_se_anima": "Texto estático centrado"
+  },
+  {
+   "s": 15,
+   "tipo": "texto",
+   "que_muestra": "Aviso de llegada de sonido",
+   "como_se_anima": "Aparición de texto amarillo/blanco"
+  },
+  {
+   "s": 41,
+   "tipo": "texto",
+   "que_muestra": "Anticipación de la onda expansiva/sonido",
+   "como_se_anima": "Texto amarillo destacado"
+  },
+  {
+   "s": 104,
+   "tipo": "texto",
+   "que_muestra": "Datos de órbita y tiempo",
+   "como_se_anima": "Aparición en bloque"
+  }
+ ],
+ "estudio_o_cifra": "Menciona '4.20 miles away', '22 hrs and 14 laps around the earth' y '8 years ago' presentados como superposiciones de texto.",
+ "estructura_retencion": "historia",
+ "bucles": [
+  {
+   "s_abre": 15,
+   "promesa": "Escuchar el sonido real de los motores a kilómetros de distancia.",
+   "s_cierra": 19
+  },
+  {
+   "s_abre": 41,
+   "promesa": "Ver y escuchar la explosión del propulsor.",
+   "s_cierra": 55
+  }
+ ],
+ "cierre_cta": "Finaliza con un brindis grupal y el texto 'CONGRATULATIONS SPACE X TEAM!'. No incluye CTA explícito.",
+ "estilo_visual": "Grabación tipo documental/vlog con teléfono móvil, iluminación natural exterior y texto en tipografía sans-serif de alto contraste.",
+ "por_que_funciona": [
+  "00:00 - La promesa de distancia e impacto directo genera curiosidad inmediata.",
+  "00:19 - La demora realista entre la imagen y la llegada del sonido masivo mantiene la tensión.",
+  "01:16 - El clímax visual histórico del atrapamiento de la nave recompensa la espera del espectador."
+ ],
+ "replicable_en_animacion": "Crear expectación mediante pausas temporales entre la acción visual y el impacto sonoro/resultado final.",
+ "_modelo": "models/gemini-3.6-flash"
+}

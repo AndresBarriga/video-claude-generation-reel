@@ -1,0 +1,124 @@
+{
+ "fotograma_0": "Plano medio-corto animado sobre fondo oscuro. Monigote de palitos colgando de una pared de escalada inclinada. Texto amarillo y blanco arriba: 'STEEP WALLS / FEET DANGLING, ARMS PULLING.'",
+ "gancho_voz": "You hang there with your feet dangling. (0:02)",
+ "gancho_texto": "STEEP WALLS\nFEET DANGLING,\nARMS PULLING.",
+ "primeros_3s": "0s: Monigote cuelga con barra 'ARMS DOING' al 83%. 1s: Aumenta al 95%. 2s-3s: Llega al 100% mientras la voz explica que colgar y tirar de brazos no es escalar.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Monigote intentando escalar en pared desplomada usando solo brazos.",
+   "texto_pantalla": "STEEP WALLS\nFEET DANGLING,\nARMS PULLING.",
+   "movimiento": "Animación de flexión de brazos y medidor llenándose."
+  },
+  {
+   "s": 4,
+   "que_se_ve": "Monigote haciendo dominadas en la pared con contador de repeticiones.",
+   "texto_pantalla": "THAT'S NOT CLIMBING.\nTHAT'S A PULL-UP.",
+   "movimiento": "Conteo de repeticiones de dominada (1 a 3)."
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Temporizador contando hasta la caída del escalador.",
+   "texto_pantalla": "10 SECONDS IN,\nYOU'RE OFF.",
+   "movimiento": "Reloj de tiempo hasta que el personaje cae a los 10s."
+  },
+  {
+   "s": 10,
+   "que_se_ve": "Caso real de Adam Ondra en la vía 'Silence' (9c).",
+   "texto_pantalla": "ADAM ONDRA. SILENCE.\nTHE FIRST 9C IN HISTORY.",
+   "movimiento": "El personaje avanza por el techo de la cueva."
+  },
+  {
+   "s": 20,
+   "que_se_ve": "Demostración de reposo empotrando rodilla en la roca boca abajo.",
+   "texto_pantalla": "HE SAT DOWN.\nKNEES JAMMED IN THE ROCK.",
+   "movimiento": "Resaltado visual del reposo con rodilla."
+  },
+  {
+   "s": 26,
+   "que_se_ve": "Planteamiento de la pregunta clave con signo de interrogación.",
+   "texto_pantalla": "STEEP WALLS WITHOUT YOUR ARMS GIVING UP?",
+   "movimiento": "Aparición de signo de interrogación y transición."
+  },
+  {
+   "s": 29,
+   "que_se_ve": "Contador de días de entrenamiento y demostración estilo murciélago.",
+   "texto_pantalla": "40 DAYS. OVER 2 YEARS.\nHE TRAINED UPSIDE DOWN.",
+   "movimiento": "Incremento de días hasta 40 y balanceo invertido."
+  },
+  {
+   "s": 38,
+   "que_se_ve": "Análisis biomecánico en 3 pasos con la app Climbr.",
+   "texto_pantalla": "LET'S ASK THE CLIMBR APP.\n1. YOUR HEELS ARE HANDS.",
+   "movimiento": "Líneas de seguimiento e indicadores de técnica sobre el personaje."
+  },
+  {
+   "s": 110,
+   "que_se_ve": "Interfaz de la app registrando sesión y pantalla final de marca.",
+   "texto_pantalla": "HIT START WE LOG IT\nCLIMBR\nHEEL HOOK OR DROP KNEE? COMMENT IT.",
+   "movimiento": "Tiempo de sesión corriendo e interfaz de teléfono."
+  }
+ ],
+ "cambios_por_10s": 5,
+ "graficos": [
+  {
+   "s": 0,
+   "tipo": "medidor sobre el cuerpo",
+   "que_muestra": "Porcentaje de esfuerzo en brazos (ARMS DOING).",
+   "como_se_anima": "Barra horizontal que se llena progresivamente de 83% a 100%."
+  },
+  {
+   "s": 4,
+   "tipo": "contador",
+   "que_muestra": "Número de repeticiones (REPS).",
+   "como_se_anima": "Número digital que sube de 1 a 3."
+  },
+  {
+   "s": 7,
+   "tipo": "contador",
+   "que_muestra": "Tiempo colgado antes de caer (TIME).",
+   "como_se_anima": "Reloj digital que avanza hasta 0:10."
+  },
+  {
+   "s": 10,
+   "tipo": "diagrama",
+   "que_muestra": "Perfil de la cueva Hanshelleren y progreso en metros.",
+   "como_se_anima": "Icono que recorre la curva del gráfico conforme sube metros (3M a 45M)."
+  },
+  {
+   "s": 29,
+   "tipo": "contador",
+   "que_muestra": "Días de intento en la vía.",
+   "como_se_anima": "Contador rápido del 01 al 40 con cuadrícula llenándose."
+  },
+  {
+   "s": 38,
+   "tipo": "diagrama",
+   "que_muestra": "Vector de fuerza, ángulos articulares y centro de gravedad.",
+   "como_se_anima": "Líneas, arcos de grado y puntos de seguimiento que se acoplan al monigote."
+  }
+ ],
+ "estudio_o_cifra": "Hito histórico de escalada: vía 'Silence' 9c por Adam Ondra (45 metros, 40 días repartidos en 2 años).",
+ "estructura_retencion": "demostración→explicación",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Explicar por qué los brazos fallan al escalar techos inclinados.",
+   "s_cierra": 37
+  },
+  {
+   "s_abre": 26,
+   "promesa": "Enseñar la técnica para escalar paredes desplomadas sin fatiga armando las piernas.",
+   "s_cierra": 57
+  }
+ ],
+ "cierre_cta": "Muestra la pantalla final de la app Climbr con un prompt de comentarios interactivo: 'HEEL HOOK OR DROP KNEE? COMMENT IT.'",
+ "estilo_visual": "Animación 2D minimalista tipo 'stickman' con articulaciones visibles sobre fondo oscuro, con tipografía en amarillo y blanco e indicadores biomecánicos vectoriales.",
+ "por_que_funciona": [
+  "Minuto 0:02: Identificación inmediata con un error común de los principiantes (escalar tirando solo de brazos).",
+  "Minuto 0:14: Uso de una historia real e icónica de la escalada (Adam Ondra en Silence 9c) para generar autoridad.",
+  "Minuto 0:40: Desglose educativo de biomecánica claro y visualmente atractivo usando gráficos tipo app."
+ ],
+ "replicable_en_animacion": "El uso de monigotes articulados vectoriales combinados con barras de porcentaje/esfuerzo sobrepuestas en las extremidades para ilustrar conceptos físicos o deportivos de forma gráfica.",
+ "_modelo": "models/gemini-3.6-flash"
+}

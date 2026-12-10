@@ -1,0 +1,47 @@
+{
+ "fotograma_0": "Plano general de un centro de entrenamiento de seguridad en altura. Aparece una carga suspendida y el texto 'massa = 100kg FQ < 1'. Colores industriales (naranja, negro, amarillo).",
+ "gancho_voz": null,
+ "gancho_texto": "massa = 100kg FQ < 1",
+ "primeros_3s": "0s: Presentación de la carga con FQ < 1. 1s-3s: Caída de la carga y absorción del impacto por el equipo.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Prueba de caída con Factor de Caída menor a 1.",
+   "texto_pantalla": "massa = 100kg FQ < 1",
+   "movimiento": "La masa cae y se frena suavemente."
+  },
+  {
+   "s": 8,
+   "que_se_ve": "Prueba de caída con Factor de Caída cercano a 2.",
+   "texto_pantalla": "Massa = 100kg FQ quase 2",
+   "movimiento": "La carga cae desde más arriba generando un fuerte impacto."
+  }
+ ],
+ "cambios_por_10s": 2,
+ "graficos": [
+  {
+   "s": 0,
+   "tipo": "texto superpuesto",
+   "que_muestra": "Masa de prueba y Factor de Caída (FQ)",
+   "como_se_anima": "Texto fijo en pantalla"
+  }
+ ],
+ "estudio_o_cifra": "Muestra los parámetros técnicos '100kg', 'FQ < 1' y 'FQ quase 2' como datos comparativos de la prueba física.",
+ "estructura_retencion": "demostración→explicación",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Comparar la fuerza de impacto entre dos factores de caída distintos.",
+   "s_cierra": 16
+  }
+ ],
+ "cierre_cta": null,
+ "estilo_visual": "Grabación en vivo de pruebas en taller de rescate e instalaciones de seguridad industrial. Paleta de tonos vivos e industriales.",
+ "por_que_funciona": [
+  "En 00:04, la demostración práctica e inmediata del primer impacto capta la atención.",
+  "En 00:09, el cambio de parámetro a 'FQ casi 2' genera expectativa sobre el nivel de violencia del impacto.",
+  "En 00:12, la fuerza del choque visual y sonoro satisface la curiosidad del espectador."
+ ],
+ "replicable_en_animacion": "Recrear una comparativa visual animada entre dos fuerzas de impacto cambiando variables dinámicas como el Factor de Caída.",
+ "_modelo": "models/gemini-3.6-flash"
+}

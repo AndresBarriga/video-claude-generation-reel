@@ -1,0 +1,128 @@
+{
+ "fotograma_0": "Plano detalle de mano animada sobre regleta en muro azul. Texto: '¿Qué le pasa'. Fondo oscuro con partículas.",
+ "gancho_voz": "«¿Qué le pasa a tus dedos cuando te cuelgas de una regleta?» (termina en 00:03)",
+ "gancho_texto": "«¿Qué le pasa cuando te cuelgas regleta?»",
+ "primeros_3s": "0-1s: La mano sostiene la presa rosa mientras aparece el texto inicial. 1-2s: Aparecen efectos de tensión y la palabra 'cuelgas'. 2-3s: Zoom ligero a la mano y surge la palabra 'regleta?' con destello en la articulación.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Mano agarrando regleta en muro de escalada",
+   "texto_pantalla": "¿Qué le pasa cuando te cuelgas regleta?",
+   "movimiento": "Mano aplica fuerza sobre la presa rosa"
+  },
+  {
+   "s": 3,
+   "que_se_ve": "Corte transparente de la estructura interna del dedo",
+   "texto_pantalla": "Hay una pieza que aguanta casi todo el tirón, se rompe con un chasquido.",
+   "movimiento": "Iluminación roja en la polea A2 y animación de rotura"
+  },
+  {
+   "s": 8,
+   "que_se_ve": "Anatomía interna del dedo con tendón y poleas A2/A4",
+   "texto_pantalla": "Por dentro del dedo, tendón, y unas anillas pegan al hueso: las poleas. A4 A2",
+   "movimiento": "Aparición de las anillas amarillas y etiquetas de nombre"
+  },
+  {
+   "s": 14,
+   "que_se_ve": "Caña de pescar flexionada al atardecer",
+   "texto_pantalla": "Son como las anillas de caña de pescar: sin ellas, el hilo se separaría de la caña.",
+   "movimiento": "Desprendimiento del hilo de la caña al quitar las anillas"
+  },
+  {
+   "s": 19,
+   "que_se_ve": "Dedo en posición de arqueo sobre regleta",
+   "texto_pantalla": "Cuando coges la regleta arqueo... tira hacia fuera como cuerda de un arco. Y ese tirón la polea A2...",
+   "movimiento": "El dedo se arquea y genera tensión triangular en la polea A2"
+  },
+  {
+   "s": 30,
+   "que_se_ve": "Detalle de polea A2 recibiendo carga multiplicada",
+   "texto_pantalla": "unas tres veces la fuerza que haces con la yema. x3",
+   "movimiento": "Tres flechas rojas de fuerza se expanden"
+  },
+  {
+   "s": 33,
+   "que_se_ve": "Comparativa entre agarre en arqueo y abierto",
+   "texto_pantalla": "En abierto, la misma regleta carga la A2 treinta y seis veces menos. ÷36",
+   "movimiento": "Barras comparativas de carga se ajustan"
+  },
+  {
+   "s": 38,
+   "que_se_ve": "Rejilla con 5 agarres/lesiones destacando 1 de 5",
+   "texto_pantalla": "Por eso es la lesión más común: uno de cada cinco escaladores lesionados tenía. 1 de 5",
+   "movimiento": "Encuadre naranja sobre la casilla afectada"
+  },
+  {
+   "s": 43,
+   "que_se_ve": "Modelo completo de antebrazo a dedo mostrando la polea A2",
+   "texto_pantalla": "Así que en la regleta te sujeta el músculo: te sujeta una anilla del dedo.",
+   "movimiento": "Transición desde el músculo hasta el destello en la polea"
+  },
+  {
+   "s": 48,
+   "que_se_ve": "Mano en regleta con llamada a la acción en bocadillo",
+   "texto_pantalla": "Comenta DEDOS calentamiento.",
+   "movimiento": "Aparece la etiqueta interactiva 'DEDOS'"
+  }
+ ],
+ "cambios_por_10s": 3,
+ "graficos": [
+  {
+   "s": 13,
+   "tipo": "etiqueta",
+   "que_muestra": "Ubicación de poleas A2 y A4 en el dedo",
+   "como_se_anima": "Aparecen cuadros indicadores iluminados"
+  },
+  {
+   "s": 25,
+   "tipo": "diagrama",
+   "que_muestra": "Vector de fuerza en arco sobre el tendón",
+   "como_se_anima": "Se traza un triángulo de tensión amarillo"
+  },
+  {
+   "s": 30,
+   "tipo": "flecha",
+   "que_muestra": "Multiplicación de fuerza x3 en la polea A2",
+   "como_se_anima": "Tres flechas rojas se extienden"
+  },
+  {
+   "s": 35,
+   "tipo": "barra",
+   "que_muestra": "Reducción de carga en agarre abierto (÷36)",
+   "como_se_anima": "Dos barras verticales cambian de tamaño"
+  },
+  {
+   "s": 40,
+   "tipo": "contador",
+   "que_muestra": "Estadística de lesión en escaladores (1 de 5)",
+   "como_se_anima": "Se resalta una de las cinco tarjetas en rojo"
+  }
+ ],
+ "estudio_o_cifra": "Cita que la polea A2 sufre 3 veces la fuerza de la yema en arqueo, 36 veces menos carga en abierto, y que afecta a 1 de cada 5 escaladores lesionados. Se presentan con gráficos interactivos y texto en pantalla.",
+ "estructura_retencion": "demostración→explicación",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Descubrir qué causa la lesión y el chasquido en los dedos al escalar",
+   "s_cierra": 47
+  }
+ ],
+ "cierre_cta": "Finaliza mostrando la mano animada sobre la regleta y pide comentar la palabra 'DEDOS' para enviar una rutina de calentamiento.",
+ "estilo_visual": "Animación 2D biomecánica explicativa con estética limpia, paleta de colores azul oscuro, dorado y rojo, e ilustraciones transparentes.",
+ "por_que_funciona": [
+  {
+   "s": 3,
+   "hipotesis": "El impacto visual y sonoro de la rotura de la polea genera tensión e interés inmediato en escaladores."
+  },
+  {
+   "s": 14,
+   "hipotesis": "La analogía visual de la caña de pescar simplifica un concepto anatómico abstracto y retiene la atención."
+  },
+  {
+   "s": 35,
+   "hipotesis": "El gráfico comparativo ofrece un dato claro y práctico sobre la prevención de lesiones."
+  }
+ ],
+ "replicable_en_animacion": "Uso de analogías visuales cotidianas para explicar conceptos físicos o anatómicos complejos en animaciones educativas.",
+ "_modelo": "models/gemini-3.6-flash"
+}
