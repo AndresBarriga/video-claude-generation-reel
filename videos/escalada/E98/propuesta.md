@@ -95,3 +95,13 @@ Ninguna. Es el «uno de cada cuatro» que prueba algo nuevo: primer vídeo de bl
 | Fíjate en cómo escala ella: brazos estirados, peso en los pies, primero los pies, pasos cortos. | 1 ✓ 2 ✓ 3 ✓ 4 ✓ sobre ella, cada uno con su indicador. |
 | Mándaselo a quien escala a puro bíceps. | Los dos arriba. |
 Predicción: skip 20–24 % · seguidores 7 d 150–400. Comentario fijado: «¿Quién escala mejor?» + fuentes.
+
+## Borrador v2 (10-dic 16:20) · feedback aplicado
+1. Ella delgada (torso 36, brazos y piernas finos) frente a él ancho (torso 70, grosor 1,32).
+2. Contadores en marcha: él, dos lances de campus y dominadas rápidas con el contador 1→14; ella al lado, 1→3 apretando, la tercera temblando.
+3. «Al principio las presas son buenas…» con presas grandes en la escena a pulso.
+4. Estudio cambiado a Testa & Debû: pantalla partida ELLOS / ELLAS, sensor bajo cada presa, barra roja grande en las manos de él, verde grande en los pies de ella, «COMO LOS EXPERTOS». Hamilton pasa al pie.
+5. Frase central: «La fuerza te saca del paso. Pero no te enseña a escalar.» (lado a lado, rótulos grandes en pantalla).
+6. Final: «Fíjate en cómo escala ella» con 4 puntos en lista y su indicador (recta en el brazo, flecha de peso, el pie sube antes que la mano con diana, flecha corta a la presa siguiente).
+7. Gancho con «¿Quién escala mejor?».
+**Siguiente:** puerta 2 (OK de Andrés al borrador) → voz → final.

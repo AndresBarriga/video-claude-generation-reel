@@ -17,10 +17,11 @@ const rad = (g: number) => (g * Math.PI) / 180, deg = (r: number) => (r * 180) /
 
 export const EL: Aspecto = { chaqueta: "#C8402E", chaquetaSombra: "#8E2A1F", pantalon: "#2B3442", piel: "#E3AD86", pielSombra: "#C08A63", casco: null, pelo: "#2A1E16", peinado: "corto", barba: "#2A1E16", arnes: false, manos: "piel" } as Aspecto;
 export const ELLA: Aspecto = { chaqueta: "#2FB3A0", chaquetaSombra: "#1F8273", pantalon: "#2B3442", piel: "#B9825A", pielSombra: "#94613E", casco: null, pelo: "#1E140E", peinado: "coleta", arnes: false, manos: "piel" } as Aspecto;
-const CUERPO_EL = { torso: 62, grosor: 1.18 }, CUERPO_ELLA = { torso: 50, grosor: 0.95 };
+/** Contraste de complexión que se ve sin explicarlo: él ancho y mazado; ella delgada, hombros estrechos, brazos finos. */
+export const CUERPO_EL = { torso: 70, grosor: 1.32, manos: 14 }, CUERPO_ELLA = { torso: 36, grosor: 0.68, manos: 11 };
 
 /** IK de dos segmentos (sistema de Escalador: 0 = abajo, 90 = hacia la pared). codo = +1 dobla hacia la pared, −1 hacia fuera. */
-const ik2 = (ox: number, oy: number, tx: number, ty: number, l1: number, l2: number, s: number, codo: 1 | -1): [number, number] => {
+export const ik2 = (ox: number, oy: number, tx: number, ty: number, l1: number, l2: number, s: number, codo: 1 | -1): [number, number] => {
   const dx = (tx - ox) / s, dy = (ty - oy) / s, D = Math.max(1, Math.min(Math.hypot(dx, dy), l1 + l2 - 0.5));
   const th = Math.atan2(dx, dy), al = Math.acos(Math.max(-1, Math.min(1, (l1 * l1 + D * D - l2 * l2) / (2 * l1 * D))));
   const a1 = th + codo * al, kx = Math.sin(a1) * l1, ky = Math.cos(a1) * l1;
@@ -37,7 +38,7 @@ export const EnPared: React.FC<{ quien: "el" | "ella"; p: Postura; cara?: Cara; 
   const sw = p.cuelga ?? 0;
   const piernaA = p.pieA ? ik2(p.hx, p.hy, p.pieA[0], p.pieA[1], 66, 64, S, 1) : [8 + sw, -4 + sw * 0.5] as [number, number];
   const piernaB = p.pieB ? ik2(p.hx, p.hy, p.pieB[0], p.pieB[1], 66, 64, S, 1) : [-6 + sw * 0.8, -10 + sw * 0.3] as [number, number];
-  return <Escalador quien={quien === "el" ? "joe" : "simon"} aspecto={quien === "el" ? EL : ELLA} cuerpo={{ ...(quien === "el" ? CUERPO_EL : CUERPO_ELLA), brazos: k }} x={p.hx} y={p.hy} s={S} rot={rot} cara={cara} pies="#3A3F4B" bolsa="#E0A526"
+  return <Escalador quien={quien === "el" ? "joe" : "simon"} aspecto={quien === "el" ? EL : ELLA} cuerpo={{ ...(quien === "el" ? CUERPO_EL : CUERPO_ELLA), brazos: k }} mira={1} x={p.hx} y={p.hy} s={S} rot={rot} cara={cara} pies="#3A3F4B" bolsa="#E0A526"
     angulos={{ torso: p.torso, cabeza: -24, brazoA, brazoB, piernaA, piernaB }} />;
 };
 
@@ -50,7 +51,7 @@ export const Presa: React.FC<{ y: number; c?: string; r?: number; dx?: number }>
  *  volúmenes, presas de colores con cinta y magnesio, ventanal con luz de tarde, lámparas, otra pared al fondo y colchoneta gris
  *  con ribete naranja. `presas` = alturas de presas de mano usadas (grandes, con magnesio); `pies` = presas de pie. */
 const RES = ["#FF6A1F", "#FFC93C", "#3CC9B0", "#8E5BD9", "#EE4B4B", "#2F6FD6", "#F2F2F2"];
-export const Sala: React.FC<{ presas?: number[]; pies?: number[]; hundido?: number }> = ({ presas = [], pies = [], hundido = 0 }) => (
+export const Sala: React.FC<{ presas?: number[]; pies?: number[]; hundido?: number; r?: number }> = ({ presas = [], pies = [], hundido = 0, r = 26 }) => (
   <g>
     {/* nave: pared del fondo clara, ventanal con luz de tarde, lámparas */}
     <rect x={-300} y={-300} width={1680} height={2500} fill="#EADBC4" />
@@ -75,7 +76,7 @@ export const Sala: React.FC<{ presas?: number[]; pies?: number[]; hundido?: numb
       return <g key={i}><ellipse cx={x} cy={y} rx={16 + random(`hr${i}`) * 10} ry={11 + random(`hs${i}`) * 6} fill={c} stroke="#0B1624" strokeWidth={3} /><path d={`M${x - 14} ${y + 26} h28`} stroke={c} strokeWidth={6} /></g>; })}
     <path d={`M${pared(-300)} -300 L${pared(SUELO)} ${SUELO}`} stroke="#8F6A3E" strokeWidth={12} />
     {pies.map((y, i) => <Presa key={`p${i}`} y={y} r={15} c="#6E6670" />)}
-    {presas.map((y, i) => <g key={`m${i}`}><Presa y={y} c={["#FFC93C", "#FF6A1F", "#3CC9B0"][i % 3]} /><ellipse cx={pared(y) - 6} cy={y - 18} rx={20} ry={9} fill="#fff" opacity={0.55} /></g>)}
+    {presas.map((y, i) => <g key={`m${i}`}><Presa y={y} r={r} c={["#FFC93C", "#FF6A1F", "#3CC9B0"][i % 3]} /><ellipse cx={pared(y) - 6} cy={y - 18} rx={20} ry={9} fill="#fff" opacity={0.55} /></g>)}
     {/* suelo y colchoneta */}
     <rect x={-300} y={SUELO} width={1700} height={700} fill="#6B6F78" />
     <rect x={-60} y={PAD + hundido} width={1100} height={SUELO - PAD - hundido + 10} rx={20} fill="#5B6676" stroke="#FF6A1F" strokeWidth={10} />

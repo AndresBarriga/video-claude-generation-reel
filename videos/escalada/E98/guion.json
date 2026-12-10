@@ -1,24 +1,108 @@
 {
-  "id": "E98",
-  "titulo": "Catorce dominadas… y al suelo",
-  "nicho": "escalada",
-  "plantilla": "Fuerza",
-  "verificado": true,
-  "fuentes": [
-    "https://ojs.ub.uni-konstanz.de/cpa/article/view/2175/2031 (Hamilton, curso de 8 semanas, 66 principiantes: en los chicos la fuerza del tren superior predecía el éxito; en las chicas, ningún factor físico)",
-    "https://ojs.ub.uni-konstanz.de/cpa/article/view/2123/1981 (Marino & Kelly: en vías fáciles se puede tirar de fuerza; hay que ahorrarla con técnica)",
-    "Somatic and functional profile of sport rock climbers, 2008 (13,8 frente a 3,2 dominadas; solo verosimilitud de personajes)"
-  ],
-  "escenas": [
-    { "tipo": "gancho", "texto": "Catorce dominadas… y al suelo.", "visual": "caida", "claves": ["Catorce", "suelo"] },
-    { "tipo": "texto", "texto": "Ella hace tres. Y llega arriba.", "visual": "contadores", "claves": ["tres", "arriba"] },
-    { "tipo": "texto", "texto": "Al principio, la fuerza es ventaja: puedes subir tirando de brazos sin mirarte los pies.", "visual": "pulso", "claves": ["brazos"] },
-    { "tipo": "texto", "texto": "Esa es la trampa: como funciona, no aprendes a usarlos.", "visual": "trampa", "claves": ["trampa"] },
-    { "tipo": "texto", "texto": "De hecho, en un curso con principiantes, la fuerza de brazos decidía quién subía más entre los chicos. Entre las chicas, no.", "visual": "estudio", "claves": ["chicos", "chicas"] },
-    { "tipo": "texto", "texto": "Quien no puede tirar de brazos todo el rato busca otra solución: pies, equilibrio, piernas.", "visual": "ella", "claves": ["pies", "piernas"] },
-    { "tipo": "texto", "texto": "Y cuando los bloques se ponen difíciles…", "visual": "dificil", "claves": ["difíciles"] },
-    { "tipo": "texto", "texto": "la fuerza puede ayudarte a saltarte la técnica justo cuando más necesitas aprenderla.", "visual": "frase", "claves": ["técnica"] },
-    { "tipo": "texto", "texto": "En tu próxima sesión: brazos estirados, busca los pies, resuelve cada paso con las piernas.", "visual": "hazlo", "claves": ["estirados", "pies", "piernas"] },
-    { "tipo": "cierre", "texto": "Mándaselo a quien escala a puro bíceps.", "visual": "envio", "claves": ["bíceps"] }
-  ]
+ "id": "E98",
+ "titulo": "Catorce dominadas… y al suelo",
+ "nicho": "escalada",
+ "plantilla": "Fuerza",
+ "verificado": true,
+ "fuentes": [
+  "https://pubmed.ncbi.nlm.nih.gov/9471341/ (Testa & Debû 1997: sensores de fuerza en las presas; chicos y chicas principiantes; ellos cargaban más las manos, ellas una estrategia más parecida a la de los expertos)",
+  "https://www.tandfonline.com/doi/abs/10.1076/apab.105.5.496.3290 (mismo estudio)",
+  "https://pubmed.ncbi.nlm.nih.gov/40665661/ (apoyo: las niñas miran más dónde ponen el pie)",
+  "https://ojs.ub.uni-konstanz.de/cpa/article/view/2175/2031 (Hamilton; secundaria, solo pie)",
+  "https://ojs.ub.uni-konstanz.de/cpa/article/view/2123/1981 (Marino & Kelly: en vías fáciles se puede tirar de fuerza)",
+  "Somatic and functional profile of sport rock climbers, 2008 (13,8 frente a 3,2 dominadas; solo verosimilitud de personajes)"
+ ],
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Catorce dominadas… y al suelo.",
+   "visual": "caida",
+   "claves": [
+    "Catorce",
+    "suelo"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "texto": "Ella hace tres. ¿Quién escala mejor?",
+   "visual": "contadores",
+   "claves": [
+    "tres",
+    "mejor"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "texto": "Al principio las presas son buenas: subes a pulso y te olvidas de los pies.",
+   "visual": "pulso",
+   "claves": [
+    "pulso",
+    "pies"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "texto": "Y funciona. Ese es el problema.",
+   "visual": "trampa",
+   "claves": [
+    "problema"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "texto": "Pusieron sensores en las presas a chicos y chicas que empezaban. Ellos tiraban más de las manos. Ellas se movían más como los expertos.",
+   "visual": "estudio",
+   "claves": [
+    "sensores",
+    "manos",
+    "expertos"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "texto": "Si no puedes tirar de brazos todo el rato, aprendes otra cosa: pies primero y equilibrio.",
+   "visual": "ella",
+   "claves": [
+    "pies",
+    "equilibrio"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "texto": "Y cuando el bloque se pone difícil, la fuerza ya no compensa… y él ya se ha acostumbrado a escalar así.",
+   "visual": "dificil",
+   "claves": [
+    "difícil",
+    "acostumbrado"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "texto": "La fuerza te saca del paso. Pero no te enseña a escalar.",
+   "visual": "frase",
+   "claves": [
+    "paso",
+    "escalar"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "texto": "Fíjate en cómo escala ella: brazos estirados, peso en los pies, primero los pies, pasos cortos.",
+   "visual": "hazlo",
+   "claves": [
+    "estirados",
+    "peso",
+    "primero",
+    "cortos"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Mándaselo a quien escala a puro bíceps.",
+   "visual": "envio",
+   "claves": [
+    "bíceps"
+   ]
+  }
+ ]
 }
