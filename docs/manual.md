@@ -11,7 +11,7 @@ Tres capas, que no se mezclan:
 ## 1. Reglas duras
 1. **Tres puertas:** propuesta ◆ borrador sin voz ◆ vídeo final. Sin OK explícito de Andrés en la puerta 1 no se construye nada; decir que una idea es buena no es un OK. Entre puertas, se trabaja sin pedir permiso.
 2. **Verdad:** ningún hecho sin fuente (en la propuesta y la ficha); mecánica de seguridad estricta; si no está claro, fuera. Nada inventado sobre personas reales.
-3. **Sentido de tres formas** en cada escena: física (nada flota, escala real, manos y pies en contacto), historia (se entiende sin sonido), visual (un cambio cada vez).
+3. **Sentido de tres formas** en cada escena: física (nada flota, escala real, manos y pies en contacto), historia (se entiende sin sonido), visual (un cambio cada vez: en cada momento aparece, se mueve o cambia **una sola cosa** que el espectador tiene que mirar —un rótulo, una flecha, un personaje que actúa—, nunca dos compitiendo a la vez; la siguiente entra cuando la anterior ya se ha leído, ~0,5–1 s después, y cerca de donde ya está mirando el ojo. El fondo, el subtítulo y el movimiento ambiental no cuentan).
 4. **Nada duplicado:** no se republica un vídeo ni uno casi igual (Instagram lo frena).
 5. **No rehacer ni subir sin preguntar:** no se re-renderiza un vídeo hecho ni se hace push sin OK de Andrés. Nunca claves en el repo. No se aplaza un vídeo «por tiempo» (uno lleva ~1 h).
 6. **Una fuente de seguidores:** los reales (Muse) en `datos/maestra.csv`. La columna de seguidores de `publicados.csv` es una estimación mala: no se cita.
