@@ -21,4 +21,4 @@ Claude no ve el vídeo desde el enlace. Entrada: grabación de pantalla de Andr�
 5. **¿Se puede repetir?** Descartar si lo explica el tamaño de la cuenta, un momento puntual, la suerte o un CTA de sorteo. Un viral suelto es anécdota: buscar el mismo motor en ≥2 cuentas.
 6. **Principio en una línea → aplicado a nuestro tema** con el ciclo normal (`archivo/docs-2026-12-07/proceso.md`, `docs/evidencia/viralidad.md`).
 **Qué se copia (25-nov, Andrés: «copia igual no, subliminal sí»):** sí el tema, el patrón de gancho, el orden de bloques, el ritmo, la composición de planos y la metáfora visual; no el texto literal, sus personajes ni una secuencia plano a plano reconocible. Riesgo: Instagram reparte menos alcance al contenido que detecta como no original.
-Guardar cada desmontaje en `docs/evidencia/referencias.md` y los motores que se repiten como hipótesis en `docs/registro/hipotesis.md`.
+Guardar cada desmontaje en `docs/evidencia/referencias.md` y los motores que se repiten, como propuesta de teoría para la revisión del lunes (`docs/teorias.md`).

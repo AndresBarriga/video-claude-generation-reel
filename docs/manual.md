@@ -1,0 +1,113 @@
+# Manual de @ultimo.pegue (lo único que hay que leer para hacer un vídeo)
+
+Reels animados de escalada en español. Instagram principal; TikTok y YouTube Shorts con el mismo archivo. Objetivo: **seguidores**. Experimento de tiempo libre, sin carga fija.
+**Andrés decide; Claude propone, produce, mide y cuestiona.** Si algo es flojo o erróneo (aunque sea de Andrés o esté aprobado), se dice y se propone el arreglo.
+
+Tres capas, que no se mezclan:
+1. **Reglas duras** (abajo): no se discuten.
+2. **Oficio** (este manual): cómo se hace un vídeo bueno. Herramientas, no fórmulas; sin cifras.
+3. **Teorías** (`docs/teorias.md`): lo que dicen los datos, con su evidencia. Solo cambian en la revisión de los lunes.
+
+## 1. Reglas duras
+1. **Tres puertas:** propuesta ◆ borrador sin voz ◆ vídeo final. Sin OK explícito de Andrés en la puerta 1 no se construye nada; decir que una idea es buena no es un OK. Entre puertas, se trabaja sin pedir permiso.
+2. **Verdad:** ningún hecho sin fuente (en la propuesta y la ficha); mecánica de seguridad estricta; si no está claro, fuera. Nada inventado sobre personas reales.
+3. **Sentido de tres formas** en cada escena: física (nada flota, escala real, manos y pies en contacto), historia (se entiende sin sonido), visual (un cambio cada vez).
+4. **Nada duplicado:** no se republica un vídeo ni uno casi igual (Instagram lo frena).
+5. **No rehacer ni subir sin preguntar:** no se re-renderiza un vídeo hecho ni se hace push sin OK de Andrés. Nunca claves en el repo. No se aplaza un vídeo «por tiempo» (uno lleva ~1 h).
+6. **Una fuente de seguidores:** los reales (Muse) en `datos/maestra.csv`. La columna de seguidores de `publicados.csv` es una estimación mala: no se cita.
+7. **El sistema se cambia los lunes:** teorías, manual y estrategia, solo en la revisión semanal. En un chat de vídeo no se cambian reglas; se apuntan como propuesta para el lunes.
+8. **Nombres, no códigos** al hablar con Andrés («el Mosquetón», no E94).
+
+## 2. Cómo se hace un vídeo (puertas y pasos)
+Carpeta: `videos/escalada/<id>/`. Un chat por vídeo.
+
+**Propuesta (`/propuesta`, puerta 1).** Un mensaje y `propuesta.md`, en este orden:
+1. **Opinión** en 2–3 líneas: ¿es buena?, riesgo principal, qué cambiarías. Si no funciona, «no» y por qué.
+2. **Mensaje** (antes que nada): qué problema tiene el espectador, qué se lleva, cómo le ayuda y en qué situación se reconoce en 1 s. Si no sale, no hay vídeo.
+3. **Gancho:** 3 aperturas con mecanismos distintos (sección 3) y la elegida, con imagen del fotograma 0 y sonido. Si es el «uno de cada cuatro» fuera de moldes, dilo.
+4. **Guion** escena a escena: qué se dice · qué se ve (la imagen más impactante posible, no ilustrar la frase). Duración estimada.
+5. **Las 4 preguntas:** qué frena el dedo en 3 s · segundo gancho (cuándo y cuál) · qué retiene hasta el final · qué sabe o busca ya la gente.
+6. **Revisión sí/no** (sección 5) y nota del **crítico** (sección 6).
+7. **Fuentes** de cada hecho.
+8. **Predicción** antes de publicar: skip y seguidores a 7 días (se apuntan en `maestra.csv`).
+Pasa `/podar` al texto antes de enseñarlo.
+
+**Borrador (puerta 2).** `guion.json` → `npm run texto -- <id>` → voz simulada → escenas en `src/historias/<Nombre>/` (una por archivo, < 150 líneas; kit de `src/piezas/kit` antes de dibujar de cero) → `npm run sonido` → `npm run qa` → `npm run hoja -- <id>` → máx. 2 rondas → render del borrador. Andrés lo ve sin voz y da el texto por bueno.
+
+**Final (puerta 3).** Voz por API: `pedir-voz.json` (`{}` voz de Danny; `{"prueba": true}` voz de prueba) → commit + push → la Action deja `voz-api.mp3` → `npm run voz -- <id> --audio <ruta>` → `python3 tools/alinear-fw.py <id>` → `npm run render` → `npm run qa-final` → agente `revisor` → arreglos → ficha. Andrés aprueba y publica.
+
+**Hecho =** `qa` y `qa-final` sin fallos · revisor sin «obligatorio» abierto · ficha · consejos en `docs/conocimiento/` · fila en `datos/maestra.csv` con tema, molde, primeras palabras, duración y predicción · preview · commit (push con OK).
+
+**Después de publicar:** el enlace del reel a `datos/ig-map.json`. Métricas solas cada mañana. Lectura a 48 h y a 7 días en la ficha (con la curva de retención si hay captura: dónde cae y qué había en ese segundo). Seguidores reales: Muse, cada lunes.
+
+## 3. Gancho (los primeros 3 segundos)
+Tres canales a la vez: **imagen** (fotograma 0), **voz** (1.ª frase), **texto** en pantalla. Tiene que entenderse sin sonido.
+- **De dónde salen:** nuestros vídeos que funcionaron · las fichas del radar (`radar/<cuenta-id>/gemini.json` y `analisis.md`: qué hacen los vídeos que multiplican su media) · el banco de inspiración (`docs/evidencia/banco-ganchos.md`, `banco-100-ganchos-2026-12-10.md`). Se copia el mecanismo, no la frase.
+- **Mecanismos (menú, no plantilla):** escena que el espectador ha vivido · consecuencia ya ocurriendo · cifra que choca con algo cotidiano · dilema con coste · comparación lado a lado · frase que el escalador dice o piensa · pregunta que describe lo que estás haciendo · reatribución («no es X: es Y») **encima de la imagen del problema** · imagen sola sin voz al principio.
+- **Variedad:** 3 aperturas con mecanismos distintos por vídeo; nunca dos vídeos seguidos con el mismo; **uno de cada cuatro, fuera del menú** (como «180 € para sufrir»), con la predicción de skip apuntada.
+- **Los 4 fallos** de la apertura elegida (voz + texto + fotograma 0 juntos): **retraso** (¿en qué palabra sabe un desconocido de qué va?) · **confusión** (¿lo repite alguien cansado que no escala?; sin jerga en la 1.ª frase) · **irrelevancia** (¿le pasa a él?) · **desinterés** (¿hay algo que no sepa ya?).
+- **Fotograma 0:** que pase algo (acción, consecuencia, algo raro); lo importante grande. El texto acompaña, no engancha.
+
+## 4. Retención (herramientas, cuando encajen)
+- **Estructuras:** error → consecuencia → solución · antes/después · recompensa progresiva (cada tramo da algo nuevo) · demostración → explicación · rebobinado (abrir con la consecuencia y volver atrás) · lista con la más sorprendente al final y anunciada («la tercera casi nadie la sabe»).
+- **Segundo gancho a mitad:** un estudio con autor y año, un pro (Honnold, Ondra), un «pero…» que cambia lo que creías, «lo que más sorprende…».
+- **Bucle abierto:** un segundo motivo para quedarse antes de cerrar el primero. Se cierra siempre y tiene que valer lo que cuesta.
+- **Capas de información:** medidor sobre el cuerpo, cifra en gráfico que se mueve, diana, lado a lado ✓/✗, contador o progreso visible (1 · 2 · ?), analogía cotidiana dibujada (tendón = caña de pescar).
+- Primera palabra hablada pronto; nada quieto más de 1 s en el gancho ni 1,5 s después.
+
+## 5. Revisión sí/no (antes de enseñar la propuesta y el vídeo)
+¿Se entiende sin sonido? · ¿Algo en juego en el segundo 1? · ¿Un solo mensaje? · ¿Se cumple lo que promete el gancho? · ¿Hay un motivo para mandarlo a alguien concreto o guardarlo? · ¿Física y seguridad bien? · ¿Se parece demasiado a los últimos vídeos? Un «no» se arregla o se explica.
+
+## 6. Críticos (agentes que no han hecho el vídeo)
+- **`critico`** (propuesta): hechos y seguridad, claridad, revisión sí/no. Máx. 3 notas **obligatorio / conviene / detalle** con el arreglo escrito. Como un editor: no pone nota ni frena; decide Andrés.
+- **`revisor`** (vídeo): primero números (`qa`, `qa-final`), luego la hoja de contacto con sentido de tres formas y prohibidos. 1–2 notas con el segundo exacto.
+
+## 7. Contenido
+- **Útil:** en información, el espectador hace algo distinto en su próxima sesión (y se dice qué es lo bueno, no solo «esto no»). En historia, se queda con una pregunta sobre sí mismo o una lección corta.
+- **Un tema y un formato por vídeo;** no dos seguidos del mismo tema.
+- **Tono:** relajado y directo, sin humor forzado. Español de España, entendible en Latinoamérica. Público mayoritariamente hombre: cierres y envíos pensando en él. Ejemplos que sirvan en rocódromo y con grigri.
+- **Tipos** (guía, no plantilla):
+  - *Información:* problema visible → por qué pasa, visto (por dentro, lado a lado o analogía) → 1–3 cifras en gráfico → giro a mitad → qué hacer (1-2-3, la menos conocida al final) → cierre.
+  - *Historia real:* fotograma 0 = el peor momento → rebobinar → contexto en una frase → causa visible, escena a escena → desenlace sin heroizar ni culpar → lección corta y útil → cierre. Rigor: fuentes serias, una atribución en voz.
+  - *Juego:* reto en el fotograma 0 → rondas crecientes (máx. 3) → revelación con diana y consecuencia → resumen accionable.
+- **Series:** solo marca suave; una «parte 2» solo si la primera fue muy por encima de la mediana, y nunca al día siguiente.
+
+## 8. Estilo (dibujo, animación, sonido)
+Referencias que le gustan a Andrés: E11 (pierna de Elvis), E56 ferrata (luz que avanza), E72 (medidor de miedo), E64 (candados 1-2-3), el laboratorio del Mosquetón y @betaclimblab (ilustración plana cuidada, diana, lado a lado).
+- **Personajes con cara y expresión**, reparto distinto en cada vídeo (género, edad, piel, pelo, ropa); las mujeres se leen como mujeres; en casos reales, el aspecto de la persona real.
+- **Cuerda naranja `#FF6A1F`** (único naranja intenso). Fríos de montaña + naranja; verde bien, rojo mal, amarillo atención.
+- **Tipos:** Bricolage Grotesque 800 y Figtree 700, locales. **Subtítulos arriba**, karaoke, palabra clave en recuadro, 2–5 palabras.
+- **Escenario** constante dentro del vídeo y distinto entre vídeos (un filtro no cuenta). Cerca → abierto: primer plano al principio, plano general como revelación.
+- **Cifras como objetos:** barras + la carga colgando (coche, vaca); contraste de tamaño en las paradojas.
+- **Animación:** sincronía con la palabra (± 2 fotogramas), ease-out con rebote leve, una acción principal a la vez, cámara que se mueve porque algo pasa, sacudida solo en impactos. Zona segura: nada clave en los 250 px de arriba ni los 350 de abajo; lo esencial dentro del recorte 3:4.
+- **Kit de cuerda** (`docs/kit.md`) para todo vídeo con cuerda; gestos técnicos en la perspectiva del manual del fabricante; nudo de ocho con `OchoReal`.
+- **Sonido:** ambiente desde el fotograma 0, música baja continua, sonido-firma en el momento clave, silencio corto antes del clímax; −14 LUFS, pico ≤ −1 dB (`docs/sonido.md`). Texto escrito como se habla; sin silencios largos.
+
+**Prohibidos** (de las correcciones de Andrés; detalle en `docs/registro/gustos.md`):
+- *Personas:* flotando, sentadas con los pies hacia atrás o andando hacia atrás · escalador alto sin arnés ni cuerda · manos como salchichas o de perfil cerrando regleta · brazos o dedos que se estiran · palitos sin cara · asegurador sin la mano de freno en la cuerda.
+- *Material:* escala falsa · nudos que parecen el número 8 o un churro · cinta que se desclipa sin girar · mosquetón de la cuerda con la nariz hacia arriba · cuerda que «se sale sola» sin causa · chapa flotando sin roca · madeja como un donut.
+- *Escenas:* pared de canto recto y liso · mismo plano o escenario varias escenas seguidas · repetir escenario, personajes y piezas de los últimos vídeos · objetos que no se entienden · metáforas literales · gestos a medias.
+- *Gancho:* plano tranquilo o general con figuras pequeñas · imagen fija > 1 s · caída que no impresiona · consecuencia blanda · arranque en rayos X o sala oscura abstracta.
+- *Texto y cierre:* texto + emojis como visual · rótulos que la voz no dice · cierre «¿sí o no?» obvio · CTA sin destinatario · voz y subtítulos distintos · frase cortada en un corte de audio.
+- *Sonido:* tintineo de mosquetones como ambiente.
+- *Guion:* humor forzado · pedir una prueba física · lección abstracta en vídeos de identidad · casos concretos en vídeos de consejo · temas de seguridad poco comunes · temas machacados · «las N fases de…» por defecto.
+
+## 9. Cierre y publicación
+- **Cierre con mecanismo** (≤ 3 s): mandar a alguien concreto («mándaselo a quien te asegura»); en información, también guardar. Pregunta genuina en el comentario fijado.
+- **Pie:** primera línea = gancho + palabra buscable; luego lo que el vídeo no dice; una sola llamada a la acción; 3–5 hashtags (#escalada + 2–3 del tema + #ultimopegue). Recursos con «Comenta PALABRA» (LinkDM) dicho en el vídeo, si hay uno ligado.
+- **Portada** con titular legible en el recorte 3:4. Siempre original, sin marca de agua.
+- **Reels de prueba:** en pausa (`teorias.md`).
+
+## 10. Dónde se apunta cada cosa
+| Pasa esto | Se apunta en |
+|---|---|
+| Andrés corrige o elogia | `docs/registro/gustos.md` (una línea); si vale para todos, aquí (prohibidos o estilo) el lunes |
+| Se decide algo | `docs/registro/decisiones.md`; si cambia lo vigente, `docs/estado.md` |
+| Datos de un vídeo | `datos/maestra.csv` (lo manual antes de publicar) y la ficha |
+| Algo que parece funcionar | propuesta de teoría para el lunes (`docs/teorias.md`) |
+| Consejos de un vídeo | `docs/conocimiento/<tema>.md` |
+| Lo que hacen otras cuentas | lo hace solo el radar (lunes): `docs/radar.md`, `radar/`, `docs/evidencia/radar-analisis.md` |
+
+**Revisión de los lunes** (brief automático en `docs/registro/briefs/`): Muse → seguidores reales en `maestra.csv` · lectura de la semana contra las predicciones · radar · cambios en `teorias.md`, este manual y `estado.md` (solo aquí).
+
+Guías técnicas: `docs/kit.md`, `docs/sonido.md`, `docs/metricas-api.md`, `docs/radar-metodo.md`, `docs/colaborar.md`. Herramientas: `npm run texto|voz|qa|render|qa-final|hoja|fotograma|sonido|dashboard|medir -- <id>` · `python3 tools/alinear-fw.py <id>` · `python3 tools/maestra.py`. Remotion 4.0.539, 1080×1920, 30 fps. Chromium: `export BROWSER_EXE=$(ls -d /opt/pw-browsers/chromium-*/chrome-linux*/chrome | head -1)`.

@@ -1,19 +1,11 @@
 ---
-description: Propuesta de vídeo nuevo (puerta 1): mensaje, gancho con rúbrica, guion, 4 preguntas, fuentes y crítico
+description: Propuesta de vídeo nuevo (puerta 1): opinión, mensaje, 3 aperturas, guion, 4 preguntas, revisión sí/no, crítico, fuentes y predicción
 argument-hint: "<idea o id>"
 ---
-Propuesta para `$ARGUMENTS`. Lee antes `docs/manual/normas.md`, `docs/manual/gancho.md`, `docs/manual/tipos.md` y `docs/manual/estilo.md` (prohibidos); si es una idea de la cola, su línea en `docs/estado.md` y en `docs/ideas/`. Mira en `docs/conocimiento/` si la lección ya se contó.
+Propuesta para `$ARGUMENTS`. Lee `docs/manual.md` (secciones 1–7) y la línea de la idea en `docs/estado.md`. Mira en `docs/conocimiento/` si la lección ya se contó y, para el gancho, el banco (`docs/evidencia/banco-ganchos.md`, `banco-100-ganchos-2026-12-10.md`) y las fichas del radar (`radar/*/gemini.json`) que encajen con el tema. Mira en `datos/maestra.csv` el molde de gancho de los últimos vídeos para no repetirlo.
 
-Comprueba los hechos que sostienen el vídeo antes de escribir (fuente en la propuesta). Sin render: es barata.
+Comprueba los hechos antes de escribir. Sin render: es barata.
 
-Escribe `videos/escalada/<id>/propuesta.md` (id nuevo = siguiente E libre) y entrega en un solo mensaje, en este orden:
-1. **Opinión** (2–3 líneas): ¿es buena?, riesgo principal, qué cambiarías. Si no funciona, «no» directo y por qué.
-2. **Tipo** (información / historia / juego) y si es **prueba** (algo nuevo a propósito o reel de prueba, N16).
-3. **Mensaje** en 5 líneas (N1) y **contraste** en una («la gente cree A; el vídeo enseña B»).
-4. **Gancho:** tipo, 5 aperturas con 2–3 tipos distintos (una «mago»), la elegida, los 4 fallos y la rúbrica n/14 con la fila más débil. Titular del fotograma 0.
-5. **Guion** escena a escena: qué se dice · qué se ve (la imagen más impactante, no ilustrar). Duración estimada.
-6. **Las 4 preguntas** (gancho, segundo gancho, qué retiene, qué sabe ya la gente).
-7. **Fuentes** de cada hecho.
-8. **Guías que se saltan** y por qué (si alguna).
+Escribe `videos/escalada/<id>/propuesta.md` (id nuevo = siguiente E libre) y entrega en un solo mensaje, en el orden de la sección 2 del manual: opinión · mensaje · 3 aperturas con mecanismos distintos y la elegida (imagen del fotograma 0, voz, texto, sonido; los 4 fallos) · guion escena a escena con duración · las 4 preguntas · revisión sí/no · fuentes · predicción de skip y de seguidores a 7 días.
 
-Pasa `/podar` al texto y después el agente `critico` (una vez). Aplica sus notas con razón, añade su línea de envío y su línea a `docs/registro/criticas.md`. Termina pidiendo el OK de Andrés (puerta 1). No construyas escenas ni renderices hasta tener ese OK explícito.
+Pasa `/podar` al texto y después el agente `critico` (una vez); aplica sus notas con razón. Termina pidiendo el OK de Andrés (puerta 1). No construyas escenas ni renderices sin ese OK. No cambies reglas del manual ni teorías desde aquí: si algo te parece que debería cambiar, apúntalo como propuesta para el lunes en `docs/registro/decisiones.md`.

@@ -1,77 +1,34 @@
-# Estado (qué toca ahora; se reescribe, no se acumula · 9-dic)
+# Estado (qué toca ahora · se reescribe los lunes · 10-dic)
 
 ## La cuenta
-- @ultimo.pegue · «Último pegue · escalada segura». 6.879 seguidores (8-dic). Instagram principal; TikTok y YouTube Shorts con el mismo archivo (1–5 % del alcance de IG).
-- Objetivo: seguidores. Experimento de tiempo libre, sin carga fija. Audiencia: escaladores de cuerda (79 %), nivel medio, mayoría hombres, muchos de Chile/Latinoamérica.
-- Ritmo: ~+1.670 seguidores la semana 24-nov→1-dic y ~+1.060 la de 1→8-dic (−37 %). Desde el 20-nov ningún reel pasa de 100K.
-- **Qué funciona (seguidores reales, Muse, 25 reels):** convierte un **problema que el espectador siente escalando**: chapar, caer, pump, frenada (5–7,6 seg./1k). Convierten poco el procedimiento (grigri 1,9; partner check 1,2), la reunión, el rapel, el material y los accidentes ajenos (0,9–3,3), y la identidad y los dilemas (0,5–1,6), aunque estos dan alcance (180 €: 409K vistas, 0,8). Medianas: 102 seguidores, 3,0 seg./1k, 37K vistas, skip 29 %, guardados 6/1k.
+@ultimo.pegue · «Último pegue · escalada segura» · 6.879 seguidores (8-dic). Objetivo: **seguidores en total** (los seg./1k solo diagnostican). Audiencia: escaladores de cuerda, nivel medio, mayoría hombres, mucha Latinoamérica. Ritmo: ~+1.670 la semana 24-nov→1-dic, ~+1.060 la de 1→8-dic. Lo que dicen los datos: `docs/teorias.md`.
 
-## Estrategia vigente (9-dic)
-1. **Vídeos:** la base es «problema que sientes escalando», filtrado por los 3 «sí» (le pasa a todo el mundo · consecuencia brutal, o promesa clara en progresión · se ve en un fotograma). Historia real con peligro: ~1 por semana (convierten menos en relativo, pero con alcance alto suman en absoluto: Kalymnos 184, rapel 349, por encima de la mediana de 102). Identidad y debate solo como empujón de alcance. **Lo que cuenta son los seguidores absolutos; seg./1k sirve para diagnosticar.** Máx. 1 reel al día; nunca dos del mismo tema seguidos.
-2. **Recursos gratis:** el recurso amplía el problema de un vídeo que convierte y lo quiere casi todo el mundo (DEDOS de @diariodeescalada_: 1.141 comentarios). REUNION y ROCA trajeron pocos comentarios (nicho): se quedan en la web, sin más vídeos. Orden: 1) **test de chapaje**, ya existe, **sin email**, con el CTA dicho dentro de un vídeo de chapar; 2) **plan de 4 sesiones para perder el miedo a caer**, con un vídeo nuevo.
-3. Historias de Instagram para conocer a la audiencia (preguntar → resultados → vídeo), sin calendario fijo.
-4. Marcas y producto propio: abiertos, más adelante.
+## Estrategia vigente
+1. **Vídeos:** la base es el problema que el espectador siente escalando (T2). Una historia real con peligro por semana (alcance; T4). Material, identidad y debate solo como empujón de alcance. Máx. 1 reel al día, 20–21 h; nunca dos del mismo tema ni del mismo molde de gancho seguidos; uno de cada cuatro prueba algo nuevo.
+2. **Aprender:** cada vídeo deja su fila en `datos/maestra.csv` con predicción **antes** de publicar. Nada de pruebas de 3 vídeos: se acumula y se compara cuando haya muestra (~20 por grupo). Una vez por semana, copiar con método un vídeo del radar que multiplique su media (mecanismo y recurso visual, con tema nuestro).
+3. **Kit visual pendiente** (lo que hacen las cuentas animadas que multiplican, T12): medidor sobre el cuerpo · gráfico de estudio que se mueve · rebobinado ✗/✓.
+4. **Recursos gratis:** el recurso amplía un vídeo que convierte y lo quiere casi todo el mundo. 1) test de chapaje (existe; sin email; CTA dicho en un vídeo de chapar); 2) plan de 4 sesiones para el miedo a caer. REUNION y ROCA se quedan en la web.
+5. Historias de Instagram para conocer a la audiencia, sin calendario. Marcas y producto propio, más adelante.
 
-## Calendario hasta el dom 13 (9-dic; 1 reel al día, 20–21 h; temas alternos)
-- mié 9 · **Gobright en Potrero Chico** (historia de la semana).
-- jue 10 · **Asegurar mirando el móvil** (prueba 1 · seguridad; + mito «el asegurador solo da cuerda y frena»).
-- vie 11 · **Lo que hace un 7c que tú no haces. Y no es tirar más** (prueba 2 · progresión/técnica).
-- sáb 12 · **Comba en las primeras chapas** (seguridad; fuera de la prueba).
-- dom 13 · **Mito: más dominadas / una a un brazo** (prueba 3 · mito/fuerza; el 7c va de técnica para no pisarse).
+## Esta semana (orientativa; decide Andrés)
+- mié 9 ✓ Gobright en Potrero Chico.
+- Siguientes: Asegurar mirando el móvil · Lo que hace un 7c · Comba en las primeras chapas · Mito: más dominadas (fuera de moldes). Cada uno con un mecanismo de gancho distinto.
 
-## Prioridad después (orden de Andrés, 9-dic)
-1. Mano de freno suelta (+ mito grigri) · 2. Miedo a caer + plan · 3. Desplomes: tus pies aguantan >60 % (verificar) · 4. Altos vs bajos · 5. Z-clip + CTA TEST · 6. Pies en roca · después: Llevas 2 años en 6b (se pisa con el 7c: decidir tras sus datos) · Cómo coger cada agarre · Mito: después de los 40 · Factor de caída (ángulo nuevo) · Mito: campus · Los seguros de la vía · Mito: roca en el roco · Mito: magnesio (verificar) · Mito: pies de gato.
-
-## Cola (máx. 10, en orden; el almacén está en `docs/ideas/`)
-**Prueba de categorías (ver abajo):**
-1. **Asegurar mirando el móvil** (seguridad; se envía al asegurador).
-2. **Lo que hace un 7c** (progresión/técnica).
-3. **Mito: más dominadas / una a un brazo** (mito/fuerza).
-
-**Después (elegidas por Andrés 9-dic; filtro: 3 «sí» + gancho fuerte):**
-4. **Comba en las primeras chapas**: «Esta comba te lleva al suelo» (el gancho visual es la comba; distinto de La segunda chapa).
-5. **Z-clip**: «Has chapado… y no estás asegurado» (pasa poco, gancho de los mejores; lleva el CTA del TEST).
-6. **Mano de freno suelta**: «Tu asegurador lleva años asegurándote mal y ninguno lo sabe» (el error, no la maniobra del grigri).
-7. **Lo que hace un 7c que tú no haces. Y no es tirar más** (progresión, aspiracional).
-8. Técnica concreta, una sola idea distinta de Fermín/puerta y de «aprietas demasiado»: candidata **desplomes: «tus pies aguantan más del 60 % de tu peso… si los usas»** (estudio de Grenoble citado por @climb_at_life, 25,7×: verificar).
-9. Debate **altos vs bajos** (tema sonado; alcance y comentarios).
-10. Gobright (historia de la semana) · Factor de caída con ángulo nuevo · Miedo a caer + plan · Los seguros de la vía · Pies en roca · Mitos (ver abajo).
-- **Mitos elegidos (9-dic, uno por vídeo):** «Para escalar mejor, más dominadas / tienes que hacer una a un brazo» · «Si haces campus, mejorarás más rápido» (no para todos los niveles) · «Después de los 40 ya no progresas» · «Para mejorar en roca tienes que escalar en roca» · «Magnesio, cuanto más mejor» (verificar) · «Los pies de gato tienen que doler» (solo si queda distinto de 180 €). Unidos a ideas existentes: «Con grigri no puedo cometer un error grave» → Mano de freno suelta (6); «El asegurador solo da cuerda y frena» → Asegurar mirando el móvil (1). Todos con fuente.
-- Dudas: «Haces 6c en el roco y te caes en un 6a de placa» (tiene que quedar distinto de Rocódromo vs roca).
-- Unificado: «Llevas 2 años en 6b. No es fuerza» = gancho de «Por qué no pasas de 6b».
-- Aparcados: Brazos estirados (distinto del pump), Alargar cintas, estirar antes de escalar (mito poco sonado).
-- Fuera: «Un 6a de Siurana no es un 6a de tu roco» (casi el mismo tema que Rocódromo vs roca), tercera chapa (poco riesgo real), Reuniones E93 (solo recurso).
-
-## Prueba de categorías (9-dic)
-**Pregunta:** ¿qué tipo de vídeo trae más seguidores? 3 vídeos de 3 categorías (seguridad · progresión · mito). Marca una dirección; no demuestra nada.
-
-**Igual en los 3 (si no, no se comparan):** reel normal (no de prueba) · 1 al día, 20–21 h, temas alternos · 30–45 s · voz de Danny · titular en el fotograma 0 · cierre «mándaselo a…» sin CTA de recurso · misma puerta de calidad.
-
-**Métricas (Muse, a 7 días):** seguidores (objetivo) · seg./1k (el tema) · vistas (alcance) · skip (el gancho) · guardados/1k a 24 h (aviso temprano).
-
-**Reglas:**
-- Pasa: **≥ 102 seguidores a 7 días (mediana)** y skip ≤ 33 %. Seg./1k ≥ 4 indica que el tema convierte; con < 4 y muchas vistas también vale (más seguidores en absoluto).
-- Skip > 33 %: el gancho falló y no se juzga el tema.
-- Una categoría gana si pasa con margen (cuartil alto: ≥ 280 seguidores): 2 vídeos más de ese tipo para confirmar.
-- Ninguno pasa con un skip correcto: la hipótesis es falsa y se replantea.
-- A las 24 h, guardados ≥ 7/1k avisa de que convertirá; no se decide nada a las 24 h.
-
-**Cajas:** vistas altas + conversión alta = repetir · vistas altas + baja = solo alcance · vistas bajas + alta = buen tema, rehacer el gancho · las dos bajas = descartar.
-
-| Vídeo | Categoría | Publicado | Vistas 7 d | Seguidores 7 d | Seg./1k | Skip | Guard./1k 24 h | Caja |
-|---|---|---|---|---|---|---|---|---|
-| Asegurar mirando el móvil | Seguridad | | | | | | | |
-| Lo que hace un 7c | Progresión | | | | | | | |
-| Mito: más dominadas | Mito | | | | | | | |
-
-## Otras pruebas
-- Rúbrica del gancho: nota frente a skip real (¿predice?). Sigue, sin esfuerzo extra.
-- Titular en el fotograma 0 (N7): **en pausa** mientras dura la prueba de categorías (los 3 lo llevan siempre).
-- **Reels de prueba: se deciden con los resultados de las pruebas del 8–9-dic (palo y Escalador→Español):** si ninguna pasa el criterio (skip ≤ 30 % y visto medio ≥ mediana) ni trae seguidores, se pausan. 6 hechos (144–5.626 vistas, 0–10 seguidores), ninguno compartido después con todos; el plan del 7-dic decía decidir tras 3–4. No se usan en la prueba de categorías.
-- Muse (Meta) como fuente de datos: seguidores reales por reel; no ve envíos ni DMs. Método en `docs/evidencia/muse-prueba-2026-12-09.md`.
+## Cola (en orden; almacén en `docs/ideas/`)
+1. Asegurar mirando el móvil (+ mito «el asegurador solo da cuerda y frena»)
+2. Lo que hace un 7c que tú no haces (progresión)
+3. Comba en las primeras chapas
+4. Mito: más dominadas / una a un brazo
+5. Mano de freno suelta (+ mito «con grigri no puedo fallar»)
+6. Miedo a caer + plan (recurso 2)
+7. Desplomes: tus pies aguantan más de lo que crees (verificar el estudio)
+8. Altos vs bajos (debate)
+9. Z-clip + CTA del test de chapaje
+10. Pies en roca: «solo miras arriba»
+Después: Llevas 2 años en 6b · Cómo coger cada agarre · Mito: después de los 40 · Factor de caída (ángulo nuevo) · Mito: campus · Los seguros de la vía · Mito: roca en el roco · Mito: magnesio · Mito: pies de gato. Aparcados: Brazos estirados, Alargar cintas, placa. Fuera: tercera chapa, Siurana vs roco, Reuniones E93 (solo recurso).
 
 ## Pendientes
-- Cada lunes: pedir a Muse la tabla de seguidores por reel y rellenar la tabla de la prueba (lo lee la revisión semanal).
+- Lunes 14: primera revisión con el sistema nuevo. Pedir a Muse los seguidores por reel → `maestra.csv`. Codificar a ciegas `tema`, `molde_gancho`, `f0`, `titular_f0` y `cta` de los vídeos ya publicados.
 - Test de chapaje: quitar el paso del email.
-- Dashboard: que lea la cola de aquí (ahora usa `datos/plan.json`, desfasado).
-- Revisión semanal automática: lunes 10:23 (primera, 14-dic); contestar el brief.
+- Comparar 5 vídeos nuestros con las fichas de Gemini (hacen falta los `final.mp4`).
+- Dashboard: desfasado (lee `datos/claves.json`, `criterios.json`, `plan.json`, `pruebas.json`); no usar para decidir hasta adaptarlo a `maestra.csv` y `teorias.md`.
