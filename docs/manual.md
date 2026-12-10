@@ -65,13 +65,17 @@ Tres canales a la vez: **imagen** (fotograma 0), **voz** (1.ª frase), **texto**
 - **`revisor`** (vídeo): primero números (`qa`, `qa-final`), luego la hoja de contacto con sentido de tres formas y prohibidos. 1–2 notas con el segundo exacto.
 
 ## 7. Contenido
-- **Útil:** en información, el espectador hace algo distinto en su próxima sesión (y se dice qué es lo bueno, no solo «esto no»). En historia, se queda con una pregunta sobre sí mismo o una lección corta.
+- **Que deje algo, según la intención del vídeo** (no es obligatorio en todos): en información, que el espectador haga algo distinto en su próxima sesión (y se diga qué es lo bueno, no solo «esto no»); en historia, una pregunta sobre sí mismo o una lección corta, si encaja; en un vídeo de alcance o de identidad puede bastar con que se reconozca, se ría o lo mande.
 - **Un tema y un formato por vídeo;** no dos seguidos del mismo tema.
-- **Tono:** relajado y directo, sin humor forzado. Español de España, entendible en Latinoamérica. Público mayoritariamente hombre: cierres y envíos pensando en él. Ejemplos que sirvan en rocódromo y con grigri.
-- **Tipos** (guía, no plantilla):
-  - *Información:* problema visible → por qué pasa, visto (por dentro, lado a lado o analogía) → 1–3 cifras en gráfico → giro a mitad → qué hacer (1-2-3, la menos conocida al final) → cierre.
-  - *Historia real:* fotograma 0 = el peor momento → rebobinar → contexto en una frase → causa visible, escena a escena → desenlace sin heroizar ni culpar → lección corta y útil → cierre. Rigor: fuentes serias, una atribución en voz.
-  - *Juego:* reto en el fotograma 0 → rondas crecientes (máx. 3) → revelación con diana y consecuencia → resumen accionable.
+- **Tono:** relajado y directo, sin humor forzado. Español de España, entendible en Latinoamérica. Público mayoritariamente hombre, pero no solo: las mujeres que nos ven también dan buenos datos y no hay que cerrarse a un nicho aún más pequeño. Ejemplos, personajes y cierres que valgan para cualquiera; si el envío tiene destinatario, que no excluya. Ejemplos que sirvan en rocódromo y con grigri.
+- **Tipos** (guía, no plantilla; un vídeo elige uno según su intención y se pueden inventar otros):
+  - *Información de seguridad:* problema visible → por qué pasa, visto (por dentro, lado a lado o analogía) → 1–3 cifras en gráfico → giro a mitad → qué hacer (1-2-3, la menos conocida al final) → cierre.
+  - *Técnica y progresión:* el fallo que te frena (lo que te pasa en la pared) → qué cambia en el cuerpo, comparado lado a lado → el ajuste concreto → cómo practicarlo en la próxima sesión.
+  - *Cuerpo:* lo que sientes (pump, dedos, miedo) → qué pasa por dentro, con analogía → qué hacer.
+  - *Mito:* la creencia que todos repiten → la imagen que la pone en duda → qué dicen los datos o un pro → qué hacer en su lugar.
+  - *Historia real:* fotograma 0 = el peor momento → rebobinar → contexto en una frase → causa visible, escena a escena → desenlace sin heroizar ni culpar → lección corta si encaja → cierre. Rigor: fuentes serias, una atribución en voz.
+  - *Exploratorio / público general:* para alcance fuera del nicho (cifras, curiosidades, «¿qué pasaría si…?», identidad o humor que se entiende sin escalar). Se mide sobre todo en vistas; convierte menos.
+  - *Juego* (opcional, sin datos): reto en el fotograma 0 → rondas crecientes → revelación con consecuencia → resumen accionable.
 - **Series:** solo marca suave; una «parte 2» solo si la primera fue muy por encima de la mediana, y nunca al día siguiente.
 
 ## 8. Estilo (dibujo, animación, sonido)
