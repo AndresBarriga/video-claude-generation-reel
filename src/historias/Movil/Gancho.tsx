@@ -1,8 +1,8 @@
 // E101 · gancho (Iker resbala chapando la 6.ª; en primer plano, el móvil de quien asegura; rebobina) y el GriGri por dentro.
 import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame, Easing } from "remotion";
-import { Persona, Soga, Agarre, Sello, Chip, accChapar, sogaChapar, sistemaCaida, lento } from "../../piezas/kit";
-import { Gym, MovilGrande, Fondo, Grigri, Rotulo, VIA, XA, ap, IKER, NEREA, ROJO, VERDE, AMA, T, F, cl, type P } from "./comun";
+import { Persona, Soga, Agarre, Sello, Chip, Bocadillo, Lupa, accChapar, sogaChapar, sistemaCaida, lento } from "../../piezas/kit";
+import { Gym, MovilGrande, Fondo, Grigri, Rotulo, Nerea, VIA, XA, ap, IKER, NEREA, ROJO, VERDE, AMA, T, F, cl, type P } from "./comun";
 
 const P6 = VIA.cadera(VIA.mos(5).y + 150);
 
@@ -14,34 +14,55 @@ export const Resbalon: React.FC<{ tChapa: number; k: number; comba: number; saca
   return <g><Soga pts={c.pts} /><Persona p={c.p} ang={c.ang} rot={c.rot} aspecto={IKER} cara={c.cara} /></g>;
 };
 
+/** Gancho (se entiende en el fotograma 0, sin sonido): plano vertical entero. Arriba, Iker a punto de chapar la 4.ª,
+ *  mira abajo y pide «¡CUERDA!»; abajo, Nerea con la cabeza en el móvil (la pantalla le ilumina la cara). Una sola cuerda:
+ *  del GriGri a las cintas y al nudo. Al final del plano Iker tira de la cuerda y no le llega. */
+const P4 = VIA.cadera(VIA.mos(3).y + 150);
 export const MGancho: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), fS = 26, fR = d - 14;
-  const fl = f < fR ? lento(f, fS, 200, 0.45) : interpolate(f, [fR, d], [lento(fR, fS, 200, 0.45), 0], cl);
-  const k = Math.max(0, fl - fS), t = interpolate(fl, [0, fS], [0.5, 0.62], cl), rebob = f >= fR;
-  const zz = interpolate(fl, [0, 60], [2.3, 1.9], cl), cy = P6.y - 40 + k * 7;
+  const f = useCurrentFrame(), fM = pal("móvil") ?? Math.round(d * 0.8);
+  const t = interpolate(f, [0, d], [0.42, 0.5], cl), a = accChapar(VIA, P4, 3, t);
+  const zz = interpolate(f, [0, d], [0.9, 0.97], cl), cy = (VIA.suelo + P4.y) / 2 + 20;
+  const n = ap(XA), brillo = 0.75 + 0.25 * Math.sin(f / 3);
   return (
     <AbsoluteFill>
-      <Gym cx={P6.x - 60} cy={cy} z={zz} filtro={rebob ? "grayscale(0.8) contrast(1.1)" : undefined}>
-        <Resbalon tChapa={t} k={k} comba={1.4} sacada={1.4} />
+      <Gym cx={760} cy={cy} z={zz}>
+        <Nerea x={XA} movil={1} comba={0.1} cara="normal" cuerda={false} />
+        <Soga pts={sogaChapar(VIA, n, 3, P4, a)} />
+        <Persona p={P4} ang={a.ang} aspecto={IKER} cara="miedo" />
+        {/* la luz de la pantalla en la cara de Nerea */}
+        <circle cx={XA + 40} cy={VIA.pie - 130} r={120} fill="#9FD3FF" opacity={0.28 * brillo} />
+        <circle cx={XA + 40} cy={VIA.pie - 130} r={60} fill="#CFEAFF" opacity={0.35 * brillo} />
       </Gym>
-      {/* primer plano: el móvil de quien asegura (tú) */}
-      <div style={{ filter: rebob ? "grayscale(0.8)" : undefined }}>
-        <MovilGrande x={300} y={1700} s={0.72} rot={-9} scroll={fl * 9} />
-        <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
-          <Agarre x={220} y={1880} s={1.05} rot={-62} cierra={0.55} piel={NEREA.piel} pielS={NEREA.pielSombra} manga={NEREA.chaqueta} />
-        </svg>
-      </div>
-      {f < 4 && <AbsoluteFill style={{ background: ROJO, opacity: 0.25 * (1 - f / 4) }} />}
-      <Rotulo t="EL GRIGRI" top={430} k={f + 6} c="#fff" tam={104} />
-      <Rotulo t="NO FRENA SOLO" top={545} k={f + 6} c={AMA} tam={104} />
-      {rebob && <div style={{ position: "absolute", top: 900, width: 1080, textAlign: "center", fontFamily: F, fontWeight: 900, fontSize: 200, color: "#fff", WebkitTextStroke: `12px ${T}`, paintOrder: "stroke" }}>◀◀</div>}
-      {void pal}
+      <Bocadillo x={640} y={590} texto="¡CUERDA!" s={1} cola="abajo" />
+      {/* lupa sobre quien asegura: cabeza abajo, el móvil en la mano y la pantalla iluminándole la cara */}
+      <Lupa x={320} y={1010} r={250} fondo="#56606B">
+        <g transform={`scale(2.7) translate(${-(XA + 30)} ${-(VIA.pie - 115)})`}>
+          <circle cx={XA + 40} cy={VIA.pie - 130} r={60} fill="#9FD3FF" opacity={0.3 * brillo} />
+          <Nerea x={XA} movil={1} comba={0.1} cara="normal" cuerda={false} />
+          <circle cx={XA + 40} cy={VIA.pie - 128} r={26} fill="#CFEAFF" opacity={0.3 * brillo} />
+        </g>
+      </Lupa>
+      <Rotulo t="¿Y TÚ, MIRANDO" top={1420} k={20} c="#fff" tam={90} />
+      <Rotulo t="EL MÓVIL?" top={1525} k={20} c={AMA} tam={110} />
+      {f >= fM - 2 && <div style={{ position: "absolute", left: 0, right: 0, top: 0, bottom: 0, boxShadow: `inset 0 0 ${interpolate(f, [fM - 2, fM + 6], [0, 160], cl)}px rgba(229,72,59,.55)` }} />}
     </AbsoluteFill>
   );
 };
 
+/** «El GriGri no frena solo.»: el aparato en grande, sin mano en la cuerda de freno; la cuerda corre. */
+export const MTitulo: React.FC<P> = ({ d }) => {
+  const f = useCurrentFrame();
+  return (
+    <Fondo>
+      <GrigriPlano tira={0} muerde={0} agarra={0} corre={f * 26} mal={interpolate(f, [d * 0.5, d * 0.5 + 6], [0, 1], cl)} sinMano />
+      <Rotulo t="EL GRIGRI" top={420} k={f + 6} c="#fff" tam={110} />
+      <Rotulo t="NO FRENA SOLO" top={540} k={f + 2} c={AMA} tam={110} />
+    </Fondo>
+  );
+};
+
 /** El GriGri en grande con la mano de freno. `tira` 0–1 = la mano tira hacia abajo · `muerde` 0–1 = la leva pellizca (verde). */
-const GrigriPlano: React.FC<{ tira: number; muerde: number; agarra?: number; corre?: number; mal?: number }> = ({ tira, muerde, agarra = 0, corre = 0, mal = 0 }) => {
+const GrigriPlano: React.FC<{ tira: number; muerde: number; agarra?: number; corre?: number; mal?: number; sinMano?: boolean }> = ({ tira, muerde, agarra = 0, corre = 0, mal = 0, sinMano }) => {
   const s = 1.15, cx = 540, cy = 1080, by = cy + 400 * s + 40 * tira;
   return (
     <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
@@ -51,7 +72,7 @@ const GrigriPlano: React.FC<{ tira: number; muerde: number; agarra?: number; cor
       {muerde > 0 && <circle cx={cx - 20 * s} cy={cy - 150 * s} r={70} fill="none" stroke={VERDE} strokeWidth={12} opacity={muerde} />}
       {mal > 0 && <circle cx={cx - 20 * s} cy={cy - 150 * s} r={70} fill="none" stroke={ROJO} strokeWidth={14} opacity={mal} />}
       {/* mano de freno en la cuerda (abajo) */}
-      {agarra < 1 && <g opacity={1 - agarra}><Agarre x={cx + 78 * s} y={by} s={0.8} rot={90} cierra={1} piel={NEREA.piel} pielS={NEREA.pielSombra} manga={NEREA.chaqueta} /></g>}
+      {agarra < 1 && !sinMano && <g opacity={1 - agarra}><Agarre x={cx + 78 * s} y={by} s={0.8} rot={90} cierra={1} piel={NEREA.piel} pielS={NEREA.pielSombra} manga={NEREA.chaqueta} /></g>}
       {tira > 0.05 && agarra < 0.5 && <g opacity={tira}><path d={`M${cx + 230} ${by - 60} v150`} stroke={T} strokeWidth={30} strokeLinecap="round" /><path d={`M${cx + 230} ${by - 60} v150`} stroke={AMA} strokeWidth={16} strokeLinecap="round" /><path d={`M${cx + 190} ${by + 70} l40 50 l40 -50`} fill="none" stroke={AMA} strokeWidth={16} strokeLinecap="round" strokeLinejoin="round" /></g>}
       {/* la mano que agarra el aparato entero */}
       {agarra > 0 && <g opacity={Math.min(1, agarra * 2)} transform={`translate(0 ${(1 - agarra) * 120})`}><Agarre x={cx - 20} y={cy - 10} s={1.6} rot={-8} cierra={0.85} piel={NEREA.piel} pielS={NEREA.pielSombra} manga={NEREA.chaqueta} /></g>}
@@ -60,7 +81,7 @@ const GrigriPlano: React.FC<{ tira: number; muerde: number; agarra?: number; cor
 };
 
 export const MManual: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), fM = pal("manual:") ?? 18, fA = pal("asistido.") ?? Math.round(d * 0.4), fT = pal("tira") ?? Math.round(d * 0.75);
+  const f = useCurrentFrame(), fM = 2, fA = pal("asistido.") ?? Math.round(d * 0.4), fT = pal("tira") ?? Math.round(d * 0.75);
   const kM = interpolate(f, [fM - 4, fM + 6], [0, 1], { ...cl, easing: Easing.out(Easing.back(2)) });
   const tira = interpolate(f, [fT - 4, fT + 6], [0, 1], cl), muerde = interpolate(f, [fT + 4, fT + 10], [0, 1], cl);
   return (
@@ -68,7 +89,7 @@ export const MManual: React.FC<P> = ({ pal, d }) => {
       <GrigriPlano tira={tira} muerde={muerde} />
       {/* el manual: tarjeta con la frase clave */}
       <div style={{ position: "absolute", top: 560, left: 140, right: 140, transform: `scale(${kM}) rotate(-2deg)`, opacity: Math.min(1, kM * 2), background: "#F7F4EE", border: `8px solid ${T}`, borderRadius: 24, padding: "22px 34px", boxShadow: "0 18px 0 rgba(0,0,0,.25)" }}>
-        <div style={{ fontFamily: F, fontWeight: 800, fontSize: 40, color: "#6B7280", letterSpacing: 4 }}>MANUAL DEL GRIGRI</div>
+        <div style={{ fontFamily: F, fontWeight: 800, fontSize: 40, color: "#6B7280", letterSpacing: 4 }}>MANUAL DE PETZL · GRIGRI</div>
         <div style={{ fontFamily: F, fontWeight: 900, fontSize: 70, color: T, marginTop: 6, background: f >= fA ? AMA : "transparent", display: "inline-block", padding: "0 10px", borderRadius: 10 }}>FRENADO ASISTIDO</div>
         <div style={{ fontFamily: F, fontWeight: 800, fontSize: 44, color: ROJO, marginTop: 8, opacity: interpolate(f, [fA + 6, fA + 12], [0, 1], cl) }}>no automático</div>
       </div>

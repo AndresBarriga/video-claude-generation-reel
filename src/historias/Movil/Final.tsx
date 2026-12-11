@@ -53,8 +53,9 @@ export const MTres: React.FC<P> = ({ pal, d }) => {
   const tiembla = f >= fT - 4 ? Math.sin(f * 2.3) * 7 : 0, zz = interpolate(f, [0, d], [2.0, 2.25], cl);
   return (
     <AbsoluteFill>
-      <Gym cx={p.x + 40} cy={p.y + 210} z={zz}>
-        <Soga pts={porChapas(VIA, ap(XA), 6, p, { comba: 6 })} />
+      <Gym cx={interpolate(f, [fC - 26, fC - 4], [p.x + 40, 820], { ...cl, easing: Easing.inOut(Easing.quad) })} cy={interpolate(f, [fC - 26, fC - 4], [p.y + 210, (VIA.suelo + p.y) / 2 + 150], { ...cl, easing: Easing.inOut(Easing.quad) })} z={interpolate(f, [fC - 26, fC - 4], [zz, 0.9], cl)}>
+        <Nerea x={XA - 30} comba={0.08} alza={1} dy={18} cara="serio" cuerda={false} />
+        <Soga pts={porChapas(VIA, ap(XA - 30, 18), 6, p, { comba: 6 })} />
         <Persona p={p} ang={a.ang} aspecto={IKER} cara={f >= fT ? "miedo" : "esfuerzo"} tiembla={tiembla} />
         {f >= fT && [0, 1, 2].map((i) => <path key={i} d={`M${p.x + 90 + i * 22} ${p.y + 120 + i * 40} q14 -14 0 -28 q-14 -14 0 -28`} stroke={AMA} strokeWidth={8} fill="none" opacity={(Math.floor(f / 4) + i) % 2 ? 1 : 0.4} />)}
       </Gym>
@@ -95,7 +96,8 @@ export const MCierre: React.FC<P> = ({ d }) => {
         <Soga pts={porChapas(VIA, VIA.mos(0), 6, e.p, { comba: 6 })} />
         <Persona p={e.p} ang={e.ang} aspecto={IKER} cara="normal" />
       </Gym>
-      <Chip texto="Mándaselo a quien te asegura mirando el móvil" tam={38} k={interpolate(f, [2, 10], [0, 1], cl)} top={1560} />
+      <Chip texto="Mándaselo a quien te asegura" tam={56} k={interpolate(f, [2, 10], [0, 1], cl)} top={1500} />
+      <Chip texto="mirando el móvil 📱" tam={56} k={interpolate(f, [4, 12], [0, 1], cl)} top={1600} />
     </AbsoluteFill>
   );
 };

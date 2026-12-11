@@ -5,12 +5,12 @@ import type { Datos } from "../../tipos";
 import { Subtitulos } from "../../Subtitulos";
 import { Sonidos } from "../../Sonidos";
 import type { P } from "./comun";
-import { MGancho, MManual } from "./Gancho";
+import { MGancho, MTitulo, MManual } from "./Gancho";
 import { MCaso } from "./Caso";
 import { MLazo, MDistrae } from "./Medio";
 import { MUno, MDos, MTres, MFinal, MCierre } from "./Final";
 
-const ESCENAS: Record<string, React.FC<P>> = { mGancho: MGancho, mManual: MManual, mCaso: MCaso, mLazo: MLazo, mDistrae: MDistrae, mUno: MUno, mDos: MDos, mTres: MTres, mFinal: MFinal, mCierre: MCierre };
+const ESCENAS: Record<string, React.FC<P>> = { mGancho: MGancho, mTitulo: MTitulo, mManual: MManual, mCaso: MCaso, mLazo: MLazo, mDistrae: MDistrae, mUno: MUno, mDos: MDos, mTres: MTres, mFinal: MFinal, mCierre: MCierre };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 
 export const Movil: React.FC<{ datos: Datos }> = ({ datos }) => {

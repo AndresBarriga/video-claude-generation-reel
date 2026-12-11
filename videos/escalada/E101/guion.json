@@ -16,19 +16,18 @@
   {
    "tipo": "gancho",
    "visual": "mGancho",
-   "texto": "El GriGri no frena solo. Y tú, mirando el móvil.",
+   "texto": "Tu compañero va a chapar. Y tú, mirando el móvil.",
    "claves": [
-    "solo",
+    "chapar",
     "móvil"
    ]
   },
   {
    "tipo": "texto",
-   "visual": "mManual",
-   "texto": "Lo dice Petzl en su manual: es frenado asistido. Frena porque tu mano tira de la cuerda.",
+   "visual": "mTitulo",
+   "texto": "El GriGri no frena solo.",
    "claves": [
-    "asistido",
-    "mano"
+    "solo"
    ]
   },
   {
@@ -42,10 +41,11 @@
   },
   {
    "tipo": "texto",
-   "visual": "mLazo",
-   "texto": "Y la cuerda que le diste para chapar no la recoge nadie.",
+   "visual": "mManual",
+   "texto": "Es frenado asistido: frena porque tu mano tira de la cuerda.",
    "claves": [
-    "nadie"
+    "asistido",
+    "tira"
    ]
   },
   {

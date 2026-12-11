@@ -1,0 +1,10 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  { "nombre": "musica", "inicio": { "escena": 0 }, "fin": { "escena": "mCierre", "final": true }, "volumen": 0.1, "bucle": true, "fundido": [0.05, 0.8] },
+  { "nombre": "vibra", "inicio": { "escena": 0, "mas": 0.1 }, "duracion": 0.5, "volumen": 0.5 },
+  { "nombre": "zas", "inicio": { "escena": "mTitulo", "mas": 0.0 }, "duracion": 0.5, "volumen": 0.45 },
+  { "nombre": "golpe", "inicio": { "escena": "mCaso", "palabra": "suelo.", "mas": 0.1 }, "duracion": 0.5, "volumen": 0.8 },
+  { "nombre": "clic", "inicio": { "escena": "mDistrae", "palabra": "mirar.", "mas": 0.0 }, "duracion": 0.3, "volumen": 0.5 }
+ ]
+}

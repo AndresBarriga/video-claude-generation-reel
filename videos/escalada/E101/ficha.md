@@ -1,6 +1,8 @@
 # E101 · El GriGri no frena solo (asegurar mirando el móvil)
 
-- **Estado:** vídeo final (9-dic), 43,2 s, voz de Danny generada por Andrés en ElevenLabs (silencios apretados −7 s, sincronía con faster-whisper 124/132 palabras). qa-final −14,6 LUFS, pico −1,1 dBTP; aviso de negro 18,8–19,4 s intencional (rótulo «AL SUELO» sobre fondo oscuro tras cortar la caída). Pendiente: OK de Andrés (puerta 3) y push.
+- **Estado:** v2 tras auditoría (11-dic), 39,9 s, qa-final OK (−14,9 LUFS, −1,3 dBTP; negro 15,1–15,6 s intencional: «AL SUELO»). Primera frase nueva grabada por Andrés; el resto, la voz anterior reordenada.
+- **Cambios v2:** gancho sin caída ni lección (fotograma 0: escalador pide «¡CUERDA!» y quien asegura mira el móvil, con lupa; rótulo «¿Y TÚ, MIRANDO EL MÓVIL?») · historia antes que el manual («Es frenado asistido…» tras el caso; Petzl en la tarjeta) · fuera «la cuerda que le diste para chapar…» · «el fallo es no mirar» sobre el móvil tachado · en el 3.º momento se ve a quien asegura preparado · fondo de día (no el atardecer de siempre) · rótulo final más grande.
+- **Predicción (método nuevo: media de la cuenta ≈31 % y ajuste):** skip 26–30 % · seguidores 7 d 60–150.
 - **Tipo:** información · **prueba de categorías 1 (seguridad)**. Reel normal, voz de Danny, titular en el fotograma 0, cierre «mándaselo a…» sin CTA de recurso.
 - **Mensaje:** el GriGri es de frenado asistido, no automático: frena porque tu mano tira de la cuerda; la cuerda de más no la recoge nadie si no miras.
 - **Gancho:** contraste + peligro en marcha (móvil en primer plano, él resbala chapando la 6.ª). Rúbrica 13/14 (claridad 1 por «GriGri»). **Titular en el fotograma 0:** sí, «EL GRIGRI NO FRENA SOLO».

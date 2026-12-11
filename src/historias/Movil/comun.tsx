@@ -27,18 +27,18 @@ const FondoAtardecer: React.FC<{ cx: number; cy: number; z: number }> = ({ cx, c
   const px = (cx - 600) * 0.22, py = (cy - 1500) * 0.15, s = 1 + (z - 1) * 0.22;
   return (
     <g>
-      <rect x={-300} y={-300} width={1700} height={2600} fill="#3A2F38" />
+      <rect x={-300} y={-300} width={1700} height={2600} fill="#4A5560" />
       <g transform={`translate(540 960) scale(${s}) translate(${-540 - px} ${-960 - py})`}>
-        <defs><linearGradient id="e98-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#5D6FA3" /><stop offset="0.55" stopColor="#E9956A" /><stop offset="1" stopColor="#F7C978" /></linearGradient></defs>
+        <defs><linearGradient id="e98-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#7FB3E0" /><stop offset="0.6" stopColor="#BFDDF2" /><stop offset="1" stopColor="#E8F3FA" /></linearGradient></defs>
         {[0, 1, 2, 3].map((i) => <g key={i}>
           <rect x={-260 + i * 330} y={260} width={250} height={820} fill="url(#e98-cielo)" />
-          <circle cx={-90 + i * 330} cy={900} r={i === 1 ? 70 : 0} fill="#FFE0A0" />
-          <path d={`M${-260 + i * 330} 900 Q${-160 + i * 330} 860 ${-10 + i * 330} 920 L${-10 + i * 330} 1080 L${-260 + i * 330} 1080 Z`} fill="#6B4A5A" opacity={0.8} />
+          <circle cx={-90 + i * 330} cy={900} r={0} fill="#FFE0A0" />
+          <path d={`M${-260 + i * 330} 900 Q${-160 + i * 330} 860 ${-10 + i * 330} 920 L${-10 + i * 330} 1080 L${-260 + i * 330} 1080 Z`} fill="#8FA7B8" opacity={0.8} />
           <path d={`M${-135 + i * 330} 260 v820 M${-260 + i * 330} 670 h250`} stroke="#2A2228" strokeWidth={14} />
           <rect x={-260 + i * 330} y={260} width={250} height={820} fill="none" stroke="#2A2228" strokeWidth={18} />
         </g>)}
         <path d="M-300 200 H1400" stroke="#221B21" strokeWidth={30} />
-        <path d="M-300 1080 L1400 1080 L1400 2600 L-300 2600 Z" fill="#4A3E4A" />
+        <path d="M-300 1080 L1400 1080 L1400 2600 L-300 2600 Z" fill="#56606B" />
         {Array.from({ length: 36 }).map((_, i) => <ellipse key={i} cx={-280 + random(`mx${i}`) * 1600} cy={1120 + random(`my${i}`) * 800} rx={10 + random(`mr${i}`) * 10} ry={7} fill={["#D9B44A", "#C2553F", "#5FA37A", "#B77FC4"][i % 4]} opacity={0.4} />)}
       </g>
     </g>
@@ -47,7 +47,7 @@ const FondoAtardecer: React.FC<{ cx: number; cy: number; z: number }> = ({ cx, c
 /** Haces de luz de atardecer por encima de todo (cálidos, suaves). */
 const Haces: React.FC = () => (
   <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0, mixBlendMode: "screen", pointerEvents: "none" }}>
-    {[0, 1, 2].map((i) => <path key={i} d={`M${-200 + i * 420} 0 L${80 + i * 420} 0 L${560 + i * 420} 1920 L${180 + i * 420} 1920 Z`} fill="#FFB36B" opacity={0.08} />)}
+    {[0, 1, 2].map((i) => <path key={i} d={`M${-200 + i * 420} 0 L${80 + i * 420} 0 L${560 + i * 420} 1920 L${180 + i * 420} 1920 Z`} fill="#FFFFFF" opacity={0.05} />)}
   </svg>
 );
 /** Plano del rocódromo con la vía azul. `filtro` para el rebobinado. */

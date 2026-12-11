@@ -2,7 +2,7 @@
 import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame, Easing } from "remotion";
 import { Persona, Soga, Chip, accChapar, sogaChapar, distCaida, nudo } from "../../piezas/kit";
-import { Gym, Nerea, Fondo, Rotulo, VIA, XA, ap, IKER, ROJO, VERDE, AMA, T, F, cl, pop, type P } from "./comun";
+import { Gym, Nerea, Fondo, Rotulo, MovilGrande, VIA, XA, ap, IKER, ROJO, VERDE, AMA, T, F, cl, pop, type P } from "./comun";
 
 const P6 = VIA.cadera(VIA.mos(5).y + 150);
 
@@ -64,12 +64,12 @@ export const MDistrae: React.FC<P> = ({ pal, d }) => {
   const tacha = interpolate(f, [fM - 2, fM + 8], [0, 1], cl);
   return (
     <Fondo>
-      <AbsoluteFill style={{ filter: "blur(10px) brightness(0.55)" }}><Gym cx={560} cy={2000} z={0.8} /></AbsoluteFill>
+      <MovilGrande x={540} y={1000} s={0.82} rot={-4} scroll={f * 9} />
       <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
-        <g transform="translate(-320 0)"><Icono tipo={2} x={860} k={f - fM + 10} tacha={tacha} /></g>
+        {tacha > 0 && <g><path d={`M260 620 L${260 + 560 * tacha} ${620 + 760 * tacha}`} stroke={T} strokeWidth={60} strokeLinecap="round" /><path d={`M260 620 L${260 + 560 * tacha} ${620 + 760 * tacha}`} stroke={ROJO} strokeWidth={38} strokeLinecap="round" /></g>}
       </svg>
-      <Chip texto="EL APARATO ✓" top={700} k={interpolate(f, [fA - 2, fA + 6], [0, 1], cl)} tam={60} color="rgba(47,179,107,.95)" />
-      <Rotulo t="EL FALLO: NO MIRAR" top={1240} k={f - fM + 3} c={ROJO} tam={92} />
+      <Chip texto="EL APARATO ✓" top={460} k={interpolate(f, [fA - 2, fA + 6], [0, 1], cl)} tam={60} color="rgba(47,179,107,.95)" />
+      <Rotulo t="EL FALLO: NO MIRAR" top={1560} k={f - fM + 3} c={ROJO} tam={92} />
     </Fondo>
   );
 };
