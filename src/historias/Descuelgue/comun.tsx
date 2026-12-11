@@ -2,7 +2,7 @@
 // que corre hacia el grigri. Roca de día (formato §7: nada oscuro en el arranque). Irene baja, Dani asegura (reparto de E79–E81).
 import React from "react";
 import { crearVia, PERFILES, Plano, Persona, Asegurador, Soga, Reunion, aparato, nudo, accDescolgar, PM, type Via } from "../../piezas/kit";
-import { IRENE, DANI, COL, F, pop, cl, c01, Grande, golpe, Svg, type P } from "../Frenada/comun";
+import { IRENE_BASE as IRENE, DANI_BASE as DANI, COL, F, pop, cl, c01, Grande, golpe, Svg, type P } from "../Frenada/comun";
 export { IRENE, DANI, COL, F, pop, cl, c01, Grande, golpe, Svg, type P };
 
 export const ROJO = "#E5483B", NAR = "#FF6A1F", T = "#050B14";

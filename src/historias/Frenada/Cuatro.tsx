@@ -3,7 +3,7 @@
 import React from "react";
 import { useCurrentFrame } from "remotion";
 import { Persona, Asegurador, Soga, POSE, type Via } from "../../piezas/kit";
-import { Pared, VD, VV, VP, IRENE, DANI, caer, Repisa, Contador, Grande, COL, F, pop, type P } from "./comun";
+import { Pared, VD, VV, VP, IRENE, DANI, caer, Repisa, Contador, Grande, COL, F, pop, V, type P } from "./comun";
 import { PR, REP } from "./Vertical";
 
 type V = { via: Via; xa: number; i: number; dy: number; rep?: boolean; t: string; cx: number; cy: number };
@@ -30,17 +30,19 @@ export const Cuatro: React.FC<P> = ({ d }) => {
   const f = useCurrentFrame();
   return (
     <>
-      <div style={{ position: "absolute", inset: 0, background: "#E8F2FC" }} />
+      <div style={{ position: "absolute", inset: 0, background: V.fondo }} />
       {VIÑ.map((v, i) => {
-        const e = pop(f - i * 4), x = 65 + (i % 2) * (W + 40), y = 300 + Math.floor(i / 2) * (H + 40);
+        // Polaroid (versión R): marco crema ancho abajo, giro leve alterno y aparición en diagonal (1, 4, 2, 3)
+        const orden = V.polaroid ? [0, 2, 3, 1][i] : i, e = pop(f - orden * 4), x = 65 + (i % 2) * (W + 40), y = V.polaroid ? 345 + Math.floor(i / 2) * (H + 70) : 300 + Math.floor(i / 2) * (H + 40);
+        const pol = V.polaroid, giro = pol ? [-2.5, 2, 1.5, -2][i] : 0;
         return e > 0 && (
-          <div key={v.t} style={{ position: "absolute", left: x, top: y, width: W, height: H, transform: `scale(${e})`, borderRadius: 34, overflow: "hidden", border: `8px solid ${COL.tinta}`, boxShadow: "0 12px 0 rgba(20,33,58,.25)" }}>
-            <div style={{ position: "absolute", left: 0, top: -(1920 * S - H) / 2, width: 1080, height: 1920, transform: `scale(${S})`, transformOrigin: "0 0" }}><Mini v={v} k={f - 10 - i * 18} /></div>
-            <div style={{ position: "absolute", left: 0, right: 0, bottom: 14, textAlign: "center" }}><span style={{ fontFamily: F, fontWeight: 900, fontSize: 46, color: COL.tinta, background: COL.crema, border: `5px solid ${COL.tinta}`, borderRadius: 22, padding: "2px 18px" }}>{v.t}</span></div>
+          <div key={v.t} style={{ position: "absolute", left: x, top: y, width: W, height: pol ? H - 50 : H, transform: `rotate(${giro}deg) scale(${e})`, borderRadius: pol ? 10 : 34, overflow: pol ? "visible" : "hidden", border: pol ? `14px solid ${COL.crema}` : `8px solid ${COL.tinta}`, borderBottomWidth: pol ? 70 : 8, boxShadow: pol ? "0 0 0 5px #14213A, 0 16px 24px rgba(20,33,58,.3)" : "0 12px 0 rgba(20,33,58,.25)" }}>
+            <div style={{ position: "absolute", inset: 0, overflow: "hidden" }}><div style={{ position: "absolute", left: 0, top: -(1920 * S - H) / 2, width: 1080, height: 1920, transform: `scale(${S})`, transformOrigin: "0 0" }}><Mini v={v} k={f - 10 - orden * 18} /></div></div>
+            {pol ? <div style={{ position: "absolute", left: 0, right: 0, bottom: -64, textAlign: "center", fontFamily: F, fontWeight: 900, fontSize: 46, color: COL.tinta }}>{v.t}</div> : <div style={{ position: "absolute", left: 0, right: 0, bottom: 14, textAlign: "center" }}><span style={{ fontFamily: F, fontWeight: 900, fontSize: 46, color: COL.tinta, background: COL.crema, border: `5px solid ${COL.tinta}`, borderRadius: 22, padding: "2px 18px" }}>{v.t}</span></div>}
           </div>
         );
       })}
-      <Contador n={1} k={f - d + 22} />
+      {!V.polaroid && <Contador n={1} k={f - d + 22} />}
     </>
   );
 };
@@ -54,8 +56,8 @@ export const Tarjeta: React.FC<P> = () => {
   const f = useCurrentFrame();
   return (
     <>
-      <div style={{ position: "absolute", inset: 0, background: "#E8F2FC" }} />
-      <div style={{ position: "absolute", left: 60, right: 60, top: 330, bottom: 470, background: COL.crema, border: `9px solid ${COL.tinta}`, borderRadius: 48, boxShadow: "0 18px 0 rgba(20,33,58,.25)", transform: `scale(${pop(f)})`, padding: "44px 48px", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
+      <div style={{ position: "absolute", inset: 0, background: V.fondo }} />
+      <div style={{ position: "absolute", left: 60, right: 60, top: 330, bottom: 470, background: COL.crema, border: `9px solid ${COL.tinta}`, borderRadius: 48, boxShadow: "0 18px 0 rgba(20,33,58,.25)", transform: `rotate(${V.tarjetaGiro}deg) scale(${pop(f)})`, padding: "44px 48px", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
         <div style={{ fontFamily: F, fontWeight: 900, fontSize: 92, color: COL.tinta, textAlign: "center", lineHeight: 1 }}>¿CÓMO TE FRENAN?<div style={{ fontFamily: "Figtree", fontWeight: 700, fontSize: 40, color: "#5A6478", marginTop: 12 }}>Díselo antes de empezar la vía</div></div>
                 {FILAS.map(([a, b, c, col], i) => (
           <div key={a} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", borderTop: i ? "4px dashed #D8CFC1" : "none", paddingTop: i ? 30 : 0, opacity: pop(f - 3 - i * 3) > 0 ? 1 : 0 }}>

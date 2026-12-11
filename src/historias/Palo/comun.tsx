@@ -4,7 +4,7 @@
 import React from "react";
 import { AbsoluteFill, random } from "remotion";
 import { crearVia, PERFILES, Plano, aparato, ExpresGrande, Destello, type Via } from "../../piezas/kit";
-import { COL, F, pop, cl, c01, Grande, IRENE, DANI, type P } from "../Frenada/comun";
+import { COL, F, pop, cl, c01, Grande, IRENE_BASE as IRENE, DANI_BASE as DANI, type P } from "../Frenada/comun";
 import { Pill } from "../Maniobra/comun";
 export { COL, F, pop, cl, c01, Grande, IRENE, DANI, Pill, type P };
 
