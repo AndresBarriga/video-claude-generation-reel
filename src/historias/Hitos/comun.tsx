@@ -2,6 +2,7 @@
 // (y de noche para la bajada con frontales). Reparto: Iker y Nerea con mochilas de cuerda; un gnomo de jardín (cómplice de
 // los que hacen torres de piedras para la foto); una lagartija que vive bajo una piedra.
 import React from "react";
+import { HitoR, Roca } from "./rocas";
 import { AbsoluteFill, interpolate, random } from "remotion";
 import { Escalador, type Cara } from "../../piezas/Escalador";
 import type { Aspecto } from "../../piezas/Rasgos";
@@ -31,7 +32,7 @@ export const Paisaje: React.FC<{ cx: number; noche?: number; ancho?: number }> =
       </g>
       <path d={`M-1000 ${SUELO(-1000)} ${pts.map((x) => `L${x} ${SUELO(x)}`).join(" ")} L${ancho + 1000} 2600 L-1000 2600 Z`} fill={noche > 0.5 ? "#3A3F4E" : "#A89F92"} />
       <path d={`M-1000 ${SUELO(-1000) + 40} ${pts.map((x) => `L${x} ${SUELO(x) + 40}`).join(" ")}`} stroke={noche > 0.5 ? "#2E3240" : "#958B7D"} strokeWidth={10} fill="none" />
-      {Array.from({ length: 140 }, (_, i) => { const x = -800 + random(`bx${i}`) * (ancho + 1400), y = SUELO(x) + 30 + random(`by${i}`) * 560, r = 14 + random(`br${i}`) * 34; return <ellipse key={i} cx={x} cy={y} rx={r * 1.4} ry={r} fill={noche > 0.5 ? "#4A4F60" : ["#B9B0A2", "#8F8678", "#C8C0B3"][i % 3]} stroke={noche > 0.5 ? "#2A2E3A" : "#6E665B"} strokeWidth={4} />; })}
+      {Array.from({ length: 140 }, (_, i) => { const x = -800 + random(`bx${i}`) * (ancho + 1400), y = SUELO(x) + 30 + random(`by${i}`) * 560, r = 14 + random(`br${i}`) * 34; return noche > 0.5 ? <ellipse key={i} cx={x} cy={y} rx={r * 1.4} ry={r} fill="#4A4F60" stroke="#2A2E3A" strokeWidth={4} /> : <g key={i} transform={`translate(${x} ${y})`} opacity={0.8}><Roca rx={r * 1.4} ry={r} seed={`s${i}`} tono={(["caliza", "gris", "ocre"] as const)[i % 3]} trazo={4} liquen={false} detalle={false} /></g>; })}
     </g>
   );
 };
@@ -39,18 +40,10 @@ export const Paisaje: React.FC<{ cx: number; noche?: number; ancho?: number }> =
 /** Hito: 4–5 piedras apiladas (estable, ancho de base). `alto` en px; `torre` = torre de selfi (alta, fina, inestable). */
 export const Hito: React.FC<{ x: number; y?: number; s?: number; torre?: boolean; marca?: number; caida?: number; extra?: number }> = ({ x, y, s = 1, torre, marca = 0, caida = 0, extra = 0 }) => {
   const yb = y ?? SUELO(x);
-  const piedras = torre
-    ? [[0, 0, 26, 12], [4, -22, 18, 9], [-3, -40, 15, 8], [5, -56, 13, 7], [-2, -70, 11, 6], [3, -82, 9, 5], [0, -92, 7, 4]]
-    : [[0, 0, 46, 20], [-4, -34, 38, 16], [5, -62, 30, 13], [-2, -84, 22, 10], [2, -100, 14, 7]];
   return (
-    <g transform={`translate(${x} ${yb}) scale(${s})`}>
-      {marca > 0 && <circle cx={0} cy={-50} r={110} fill="none" stroke={VERDE} strokeWidth={14} opacity={Math.min(1, marca)} />}
-      <ellipse cx={0} cy={6} rx={torre ? 34 : 58} ry={9} fill="#000" opacity={0.18} />
-      {piedras.map(([dx, dy, rx, ry], i) => {
-        const fall = caida > 0 && i >= piedras.length - 2 ? caida : 0;
-        return <ellipse key={i} cx={dx + fall * 60 * (i % 2 ? 1 : -1)} cy={dy - ry + fall * (40 + i * 20)} rx={rx} ry={ry} fill={["#9C948A", "#B5ADA2", "#8C857B", "#ABA398", "#C2BBB1", "#968F86", "#B0A99F"][i % 7]} stroke={T} strokeWidth={5 / Math.sqrt(s)} transform={`rotate(${fall * 40 * (i % 2 ? 1 : -1)} ${dx} ${dy})`} />;
-      })}
-      {extra > 0 && <ellipse cx={8} cy={(torre ? -96 : -114) - 60 * (1 - extra)} rx={13} ry={7} fill="#7E776D" stroke={T} strokeWidth={5} />}
+    <g>
+      {marca > 0 && <circle cx={x} cy={yb - 50 * s} r={110 * s} fill="none" stroke={VERDE} strokeWidth={14 * Math.sqrt(s)} opacity={Math.min(1, marca)} />}
+      <HitoR x={x} y={yb} s={s} torre={torre} extra={extra} patada={caida > 0 ? caida * 30 : -1} seed={String(Math.round(x))} />
     </g>
   );
 };

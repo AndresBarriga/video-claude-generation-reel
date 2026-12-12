@@ -1,0 +1,311 @@
+// E104 v6 «¿Le pones piedra o no?». Divulgativo con estructura viral: patadón de gancho → pregunta que la gente ya tiene
+// (¿se le pone piedra?) → qué es y cómo se sigue → guiño escalador (aproximación) → tradiciones (Escocia, Andes, Cruz de
+// Ferro) → respuesta con matiz → bichos → CTA en pregunta.
+import React from "react";
+import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig, Easing, spring, random } from "remotion";
+import { Chip } from "../../piezas/kit";
+import { Escalador } from "../../piezas/Escalador";
+import { Paisaje, Andando, SUELO, IKER, NEREA, VERDE, AMA, ROJO, T, F, cl, type P } from "./comun";
+import { Pegatina } from "./piezas";
+import { HitoR, Roca, PiernaBota, TOPE_H } from "./rocas";
+import { DVasBien } from "./Explica";
+
+const HX = 1200;
+const GY = SUELO(HX);
+const Cam: React.FC<{ cx: number; cy: number; z: number; children: React.ReactNode; dx?: number; dy?: number }> = ({ cx, cy, z, children, dx = 0, dy = 0 }) => (
+  <AbsoluteFill><svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}><g transform={`translate(${540 + dx} ${960 + dy}) scale(${z}) translate(${-cx} ${-cy})`}>{children}</g></svg></AbsoluteFill>
+);
+const Stamp: React.FC<{ t: string; k: number; fps: number; top?: number; c?: string; tam?: number }> = ({ t, k, fps, top = 1420, c = ROJO, tam = 110 }) => {
+  if (k < 0) return null;
+  const s = spring({ frame: k, fps, config: { damping: 10, stiffness: 170 } });
+  return <div style={{ position: "absolute", top, width: 1080, textAlign: "center", transform: `scale(${1.6 - 0.6 * s}) rotate(-4deg)`, opacity: Math.min(1, (k + 1) / 2) }}>
+    <span style={{ fontFamily: F, fontWeight: 900, fontSize: tam, color: "#fff", background: c, border: `10px solid ${T}`, borderRadius: 26, padding: "4px 34px", boxShadow: `8px 10px 0 ${T}` }}>{t}</span>
+  </div>;
+};
+const Rot: React.FC<{ t: string; k: number; c?: string; top?: number; tam?: number }> = ({ t, k, c = "#fff", top = 1440, tam = 96 }) => k < 0 ? null : (
+  <div style={{ position: "absolute", top, width: 1080, textAlign: "center", fontFamily: F, fontWeight: 900, fontSize: tam, lineHeight: 1.05, color: c, WebkitTextStroke: `10px ${T}`, paintOrder: "stroke", transform: `scale(${interpolate(k, [0, 4], [0.7, 1], cl)})` }}>{t}</div>
+);
+
+/** Persona de cuerpo entero que coloca una piedra: el brazo delantero llega a `obj` (mundo) con cinemática inversa
+ *  (hombro → codo → mano, largos reales) y la mano agarra la piedra. `suelta` 0–1: la deja en `obj` y recoge el brazo. */
+const L1 = 52, L2 = 50, rad = (g: number) => (g * Math.PI) / 180, deg = (r: number) => (r * 180) / Math.PI;
+const Colocador: React.FC<{ x: number; yb: number; obj: [number, number]; aspecto: any; quien?: "joe" | "simon"; s?: number; suelta?: number; inclina?: number; cara?: any; mochila?: string; mira?: 1 | -1 }> = ({ x, yb, obj, aspecto, quien = "joe", s = 1.25, suelta = 0, inclina = 18, cara = "normal", mochila, mira = 1 }) => {
+  const hip = yb - 128 * s;
+  const hom: [number, number] = [Math.sin(rad(180 - inclina)) * 88, Math.cos(rad(180 - inclina)) * 88];
+  // objetivo de la mano en coordenadas del personaje (sin escala, mirando a +x); en reposo, colgando junto a la cadera
+  const tgt: [number, number] = [((obj[0] - x) / s) * mira, (obj[1] - 20 * s - hip) / s];
+  const reposo: [number, number] = [hom[0] + 20, hom[1] + 96];
+  const k = Easing.inOut(Easing.cubic)(Math.min(1, suelta));
+  const t: [number, number] = [tgt[0] + (reposo[0] - tgt[0]) * k, tgt[1] + (reposo[1] - tgt[1]) * k];
+  const dx = t[0] - hom[0], dy = t[1] - hom[1], dd = Math.min(L1 + L2 - 0.5, Math.hypot(dx, dy));
+  const phi = deg(Math.atan2(dx, dy)), alfa = deg(Math.acos(Math.max(-1, Math.min(1, (L1 * L1 + dd * dd - L2 * L2) / (2 * L1 * dd)))));
+  const a1 = phi + alfa; // codo hacia abajo/afuera
+  const e: [number, number] = [hom[0] + Math.sin(rad(a1)) * L1, hom[1] + Math.cos(rad(a1)) * L1];
+  const a2 = deg(Math.atan2(hom[0] + (dx / Math.hypot(dx, dy)) * dd - e[0], hom[1] + (dy / Math.hypot(dx, dy)) * dd - e[1]));
+  const m: [number, number] = [e[0] + Math.sin(rad(a2)) * L2, e[1] + Math.cos(rad(a2)) * L2];
+  const W = (p: [number, number]): [number, number] => [x + p[0] * s * mira, hip + p[1] * s];
+  const mw = W(m), sk = aspecto.piel ?? "#E6B58F";
+  return (
+    <g>
+      <Escalador x={x} y={hip} s={s} quien={quien} aspecto={aspecto} mira={mira} cara={cara} mochila={mochila}
+        angulos={{ torso: inclina, cabeza: 18, brazoA: [a1, a2], brazoB: [-8, 4], piernaA: [12, 2], piernaB: [-6, 0] }} />
+      {suelta < 1 && k < 0.05 && <g transform={`translate(${mw[0] + 2 * s * mira} ${mw[1] + 17 * s})`}><Roca rx={27 * s} ry={14 * s} seed="mano" tono="ocre" trazo={4} liquen={false} /></g>}
+      {/* mano que agarra: palma por encima, pulgar delante */}
+      <g transform={`translate(${mw[0]} ${mw[1]}) scale(${s * mira} ${s})`}>
+        <path d="M-14 -8 Q-12 -20 2 -20 Q16 -19 16 -6 L15 8 Q11 12 8 7 L7 12 Q3 15 0 10 L-1 13 Q-5 15 -7 10 L-8 6 Q-15 4 -14 -8 Z" fill={sk} stroke={T} strokeWidth={3.5} strokeLinejoin="round" />
+        <path d="M10 -6 Q20 -4 18 6" stroke={T} strokeWidth={3} fill="none" strokeLinecap="round" />
+      </g>
+    </g>
+  );
+};
+const EXC = { chaqueta: "#C8402E", chaquetaSombra: "#962E20", pantalon: "#3C4A5E", casco: null, pelo: "#6B4A2A", peinado: "corto", piel: "#E6B58F", pielSombra: "#C99570", manos: "piel" };
+
+/** Montón grande de piedras (cumbre, apacheta, Cruz de Ferro). Origen = centro de la base. */
+const Monton: React.FC<{ x: number; y: number; w: number; h: number; seed: string; tz?: number; tonos?: ("gris" | "caliza" | "oscura" | "ocre")[] }> = ({ x, y, w, h, seed, tz = 4, tonos = ["gris", "caliza", "oscura", "ocre"] }) => {
+  const filas = 6, out: React.ReactNode[] = [];
+  for (let r = 0; r < filas; r++) {
+    const k = 1 - r / filas, ancho = w * (0.15 + 0.85 * k), n = Math.max(1, Math.round(7 * k + 1)), yy = y - (r / filas) * h - 10;
+    for (let i = 0; i < n; i++) {
+      const rr = (q: string) => random(`${seed}${r}-${i}${q}`);
+      const xx = x - ancho / 2 + (ancho * (i + 0.5)) / n + (rr("x") - 0.5) * 16, rx = (w / 9) * (0.75 + rr("r") * 0.5) * (0.6 + 0.4 * k);
+      out.push(<g key={`${r}-${i}`} transform={`translate(${xx} ${yy - rr("y") * 10}) rotate(${(rr("a") - 0.5) * 20})`}><Roca rx={rx} ry={rx * 0.55} seed={`${seed}${r}${i}`} tono={tonos[Math.floor(rr("t") * tonos.length)]} trazo={tz} /></g>);
+    }
+  }
+  return <g><ellipse cx={x} cy={y + 6} rx={w * 0.58} ry={18} fill="#000" opacity={0.2} />{out}</g>;
+};
+
+/** Barra fija con las tres tradiciones: la activa crece y las pasadas llevan ✓. */
+const Tradiciones: React.FC<{ activa: number; k: number }> = ({ activa, k }) => {
+  const L = ["ESCOCIA", "ANDES", "CAMINO DE SANTIAGO"];
+  return <div style={{ position: "absolute", top: 420, width: 1080, display: "flex", justifyContent: "center", gap: 14, flexWrap: "wrap" }}>
+    {L.map((t, i) => <div key={i} style={{ fontFamily: F, fontWeight: 900, fontSize: i === activa ? 50 : 38, padding: "8px 18px", borderRadius: 18, border: `6px solid ${T}`, background: i < activa ? VERDE : i === activa ? AMA : "#F6F1E7", color: i < activa ? "#fff" : T, opacity: i > activa ? 0.6 : 1, transform: `scale(${i === activa ? interpolate(k, [0, 6], [0.8, 1], cl) : 1})`, boxShadow: `5px 6px 0 ${T}` }}>{i < activa ? "✓ " : ""}{t}</div>)}
+  </div>;
+};
+
+/** Fondo de pantalla (coordenadas de pantalla). */
+const Fondo: React.FC<{ cielo: [string, string]; montes: string; nieve?: boolean; suelo: string; linea?: number; children?: React.ReactNode }> = ({ cielo, montes, nieve, suelo, linea = 1250, children }) => (
+  <AbsoluteFill><svg viewBox="0 0 1080 1920" width={1080} height={1920}>
+    <defs><linearGradient id="fcielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={cielo[0]} /><stop offset="1" stopColor={cielo[1]} /></linearGradient></defs>
+    <rect width={1080} height={1920} fill="url(#fcielo)" />
+    <path d={`M-50 ${linea - 120} L180 ${linea - 480} L360 ${linea - 260} L560 ${linea - 560} L780 ${linea - 280} L960 ${linea - 430} L1130 ${linea - 200} L1130 ${linea} L-50 ${linea} Z`} fill={montes} />
+    {nieve && <path d={`M180 ${linea - 480} L235 ${linea - 410} L200 ${linea - 400} L130 ${linea - 410} Z M560 ${linea - 560} L630 ${linea - 470} L585 ${linea - 480} L540 ${linea - 455} L495 ${linea - 480} Z`} fill="#F4F8FB" />}
+    <path d={`M-50 ${linea - 30} Q540 ${linea - 90} 1130 ${linea - 20} L1130 1920 L-50 1920 Z`} fill={suelo} />
+    {children}
+  </svg></AbsoluteFill>
+);
+
+// 1 · «Esto en la montaña no se hace.» Frame 0 = impacto de la patada: piedras saltando, polvo, temblor.
+export const KGancho: React.FC<P> = () => {
+  const { fps } = useVideoConfig(), f = useCurrentFrame(), t = f + 3;
+  const ang = 24 + 26 * (1 - Math.exp(-t / 5)), sh = 16 * Math.exp(-f / 5);
+  return (
+    <AbsoluteFill>
+      <Cam cx={HX + 60} cy={GY - 160} z={2.3} dx={sh * Math.sin(f * 2.3)} dy={sh * Math.cos(f * 1.7)}>
+        <Paisaje cx={HX} />
+        <HitoR x={HX} y={GY} s={1.6} patada={t} seed="k" />
+        {/* polvo */}
+        {Array.from({ length: 9 }, (_, i) => { const a = -Math.PI * (0.1 + 0.8 * (i / 8)), u = t / 18; return <circle key={i} cx={HX + Math.cos(a) * 140 * u * 1.6 + 20} cy={GY - 6 + Math.sin(a) * 50 * u} r={(18 + i % 3 * 8) * (0.6 + u)} fill="#E8DFD0" opacity={Math.max(0, 0.75 - u * 0.6)} />; })}
+        {/* estallido del golpe */}
+        {f < 7 && <path d={Array.from({ length: 16 }, (_, i) => { const a = (i / 16) * Math.PI * 2, r = i % 2 ? 40 : 95; return `${i ? "L" : "M"}${HX - 40 + Math.cos(a) * r * (1 + f * 0.12)} ${GY - 140 + Math.sin(a) * r * (1 + f * 0.12)}`; }).join(" ") + " Z"} fill="#FFE16A" stroke={T} strokeWidth={5} opacity={1 - f / 7} />}
+        <PiernaBota hx={HX - 560} hy={GY - 900} largo={830} ang={ang} s={0.72} estela={Math.exp(-f / 5)} />
+      </Cam>
+      <Stamp t="✗ ESTO NO" k={f + 6} fps={fps} />
+    </AbsoluteFill>
+  );
+};
+
+// 2 · «¿Pero ponerle una piedra encima? Mucha gente lo hace. ¿Está bien o no? Te lo explico, y tiene más historia de lo que crees.»
+export const KPregunta: React.FC<P> = ({ d, pal }) => {
+  const { fps } = useVideoConfig(), f = useCurrentFrame(), fE = pal("bien") ?? Math.round(d * 0.45), fX = pal("explico,") ?? Math.round(d * 0.65);
+  const baja = interpolate(f, [2, 22], [0, 1], { ...cl, easing: Easing.out(Easing.cubic) });
+  const H = HitoR, PY = GY + TOPE_H * 1.6 - 15;
+  return (
+    <AbsoluteFill>
+      <Cam cx={HX - 40} cy={GY - 230} z={interpolate(f, [0, d], [1.75, 1.95], cl)}>
+        <Paisaje cx={HX} />
+        <H x={HX} y={GY} s={1.6} seed="k" />
+        <Colocador x={HX - 190} yb={GY} obj={[HX + 6, PY - 90 * (1 - baja)]} aspecto={EXC} mochila="#5B6B3A" />
+      </Cam>
+      <Pegatina t="¿PIEDRA ENCIMA?" x={540} y={1250} k={f - 6} fps={fps} tam={76} rot={-4} />
+      <Pegatina t="¿SÍ O NO?" x={540} y={1470} k={f - fE} fps={fps} fondo={AMA} tam={110} rot={3} />
+      {f > fX && <Chip texto="📜 tiene historia" tam={52} k={interpolate(f, [fX, fX + 8], [0, 1], cl)} top={1660} />}
+    </AbsoluteFill>
+  );
+};
+
+// 3 · «Esto es un hito. Marca caminos que casi no se ven: cuando dudas, ves uno… y sabes que vas bien.»
+export const KEs: React.FC<P> = (p) => {
+  const { fps } = useVideoConfig(), f = useCurrentFrame();
+  return <AbsoluteFill><DVasBien {...p} />{f < p.d * 0.35 && <Pegatina t="ESTO ES UN HITO" x={540} y={760} k={f - 1} fps={fps} tam={80} rot={-3} />}</AbsoluteFill>;
+};
+
+// 6 · Re-gancho «¿Y lo de la piedra? Aquí viene lo curioso.»
+export const KRe: React.FC<P> = ({ d }) => {
+  const { fps } = useVideoConfig(), f = useCurrentFrame();
+  return (
+    <AbsoluteFill>
+      <Cam cx={HX - 50} cy={GY - 260} z={interpolate(f, [0, d], [1.9, 2.2], cl)}>
+        <Paisaje cx={HX} />
+        <HitoR x={HX} y={GY} s={1.6} seed="k" />
+        <Colocador x={HX - 190} yb={GY} obj={[HX + 6, GY + TOPE_H * 1.6 - 70 - 6 * Math.sin(f / 4)]} aspecto={EXC} mochila="#5B6B3A" />
+      </Cam>
+      <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 50%, rgba(0,0,0,0) 35%, rgba(10,14,24,.55) 90%)" }} />
+      <Pegatina t="¿Y LA PIEDRA?" x={540} y={1420} k={f - 1} fps={fps} fondo={AMA} tam={100} rot={-3} />
+      <Pegatina t="LO CURIOSO 👀" x={540} y={1600} k={f - Math.round(d * 0.45)} fps={fps} fondo="#fff" tam={60} rot={4} />
+    </AbsoluteFill>
+  );
+};
+
+// 7 · Escocia: cumbre con su montón; una mano sube su piedra; tarjeta con la bendición en gaélico.
+export const KEscocia: React.FC<P> = ({ d, pal }) => {
+  const { fps } = useVideoConfig(), f = useCurrentFrame(), fB = pal("bendición") ?? Math.round(d * 0.3);
+  const z = interpolate(f, [0, d], [1, 1.06], cl), baja = interpolate(f, [6, 30], [0, 1], { ...cl, easing: Easing.out(Easing.cubic) }), suelta = interpolate(f, [32, 44], [0, 1], cl);
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill style={{ transform: `scale(${z})` }}>
+        <Fondo cielo={["#8FA9BF", "#D7E1E8"]} montes="#6F8A6A" suelo="#7E8C5A" linea={1300}>
+          {/* brezo */}
+          {Array.from({ length: 40 }, (_, i) => <circle key={i} cx={random(`bx${i}`) * 1080} cy={1300 + random(`by${i}`) * 600} r={10 + random(`br${i}`) * 16} fill={i % 2 ? "#8C5A8C" : "#6E7F45"} opacity={0.8} />)}
+          <path d="M690 1120 V880" stroke={T} strokeWidth={8} />
+          <g transform="translate(690 880)"><rect width={130} height={86} fill="#1F5DAA" stroke={T} strokeWidth={6} /><path d="M0 0 L130 86 M130 0 L0 86" stroke="#fff" strokeWidth={14} /><rect width={130} height={86} fill="none" stroke={T} strokeWidth={6} /></g>
+          <Monton x={640} y={1340} w={400} h={230} seed="esc" tonos={["gris", "oscura", "caliza"]} />
+          {suelta > 0 && <g transform={`translate(${600} ${1340 - 230 - 12})`}><Roca rx={27 * 1.9} ry={14 * 1.9} seed="mano" tono="ocre" trazo={4} liquen={false} /></g>}
+          <Colocador x={360} yb={1350} s={1.9} obj={[600, 1340 - 230 - 6 - 80 * (1 - baja)]} suelta={suelta} aspecto={{ ...EXC, chaqueta: "#2F5C8F", chaquetaSombra: "#1F4068", pelo: "#C9832E" }} mochila="#3A4656" />
+        </Fondo>
+      </AbsoluteFill>
+      <Tradiciones activa={0} k={f} />
+      {f >= fB && <div style={{ position: "absolute", left: 90, top: 1430, width: 900, background: "#F7F4EE", border: `10px solid ${T}`, borderRadius: 26, padding: "22px 30px", boxShadow: `8px 10px 0 ${T}`, fontFamily: F, color: T, transform: `rotate(-2deg) scale(${spring({ frame: f - fB, fps, config: { damping: 12 } })})` }}>
+        <div style={{ fontWeight: 700, fontStyle: "italic", fontSize: 40 }}>«Cuiridh mi clach air do chàrn»</div>
+        <div style={{ fontWeight: 900, fontSize: 50, marginTop: 8 }}>«Pondré una piedra en tu montón»</div>
+      </div>}
+    </AbsoluteFill>
+  );
+};
+
+/** Llama sencilla de perfil, mirando a +x. */
+const Llama: React.FC<{ x: number; y: number; s?: number; t?: number }> = ({ x, y, s = 1, t = 0 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    {[-40, -14, 22, 46].map((lx, i) => <rect key={i} x={lx} y={-70} width={14} height={70 + (i % 2 ? Math.sin(t / 4) * 3 : 0)} rx={5} fill="#EDE3D2" stroke={T} strokeWidth={5} />)}
+    <ellipse cx={4} cy={-90} rx={70} ry={40} fill="#F3EADB" stroke={T} strokeWidth={6} />
+    <path d="M50 -110 Q62 -170 66 -210 L96 -210 Q92 -160 78 -100 Z" fill="#F3EADB" stroke={T} strokeWidth={6} strokeLinejoin="round" />
+    <ellipse cx={92} cy={-214} rx={34} ry={20} fill="#F3EADB" stroke={T} strokeWidth={6} />
+    <path d="M72 -228 l-6 -30 l14 22 M86 -230 l2 -30 l8 26" fill="#F3EADB" stroke={T} strokeWidth={5} strokeLinejoin="round" />
+    <circle cx={100} cy={-218} r={4} fill={T} />
+    {/* borlas de colores */}
+    <circle cx={74} cy={-244} r={8} fill="#D9493A" stroke={T} strokeWidth={3} /><circle cx={90} cy={-246} r={8} fill="#3A7BD5" stroke={T} strokeWidth={3} />
+  </g>
+);
+
+// 8 · Andes: apacheta en un paso alto, ofrenda de coca; un viajero añade su piedra; una llama mirando.
+export const KAndes: React.FC<P> = ({ d, pal }) => {
+  const { fps } = useVideoConfig(), f = useCurrentFrame(), fO = pal("ofrenda") ?? Math.round(d * 0.6), fA = pal("apacheta,") ?? Math.round(d * 0.35);
+  const baja = interpolate(f, [4, 26], [0, 1], { ...cl, easing: Easing.out(Easing.cubic) }), suelta = interpolate(f, [28, 40], [0, 1], cl);
+  return (
+    <AbsoluteFill>
+      <Fondo cielo={["#4E8FD8", "#BFDDF5"]} montes="#9C7A5C" nieve suelo="#C2A578" linea={1300}>
+        {Array.from({ length: 26 }, (_, i) => <path key={i} d={`M${random(`ix${i}`) * 1080} ${1320 + random(`iy${i}`) * 560} l-8 -40 m8 40 l4 -46 m-4 46 l12 -38`} stroke="#B49A4A" strokeWidth={5} />)}
+        <Monton x={600} y={1350} w={420} h={250} seed="apa" tonos={["ocre", "gris", "caliza", "oscura"]} />
+        {/* hojas de coca */}
+        {f > fO - 4 && [[-60, -40], [30, -20], [90, -70], [-20, -110]].map(([dx, dy], i) => <ellipse key={i} cx={560 + dx} cy={1350 - 250 + 50 + dy * 0.3} rx={16} ry={8} transform={`rotate(${i * 40} ${560 + dx} ${1350 - 250 + 50 + dy * 0.3})`} fill="#4E8A32" stroke={T} strokeWidth={3} opacity={interpolate(f, [fO - 4 + i * 2, fO + i * 2], [0, 1], cl)} />)}
+        {suelta > 0 && <g transform={`translate(${570} ${1350 - 250 - 12})`}><Roca rx={27 * 1.9} ry={14 * 1.9} seed="mano" tono="ocre" trazo={4} liquen={false} /></g>}
+        <Colocador x={330} yb={1360} s={1.9} obj={[570, 1350 - 250 - 6 - 80 * (1 - baja)]} suelta={suelta} aspecto={{ ...EXC, chaqueta: "#B5332A", chaquetaSombra: "#7E2019", pelo: "#1E1A16", piel: "#B98058", pielSombra: "#94603D" }} mochila="#C8A23A" />
+        <Llama x={880} y={1520} s={1.15} t={f} />
+      </Fondo>
+      <Tradiciones activa={1} k={f} />
+      <Pegatina t="APACHETA" x={540} y={680} k={f - fA} fps={fps} tam={90} rot={-3} />
+      <Pegatina t="OFRENDA A LA PACHAMAMA" x={540} y={1700} k={f - fO} fps={fps} fondo={AMA} tam={56} rot={2} />
+    </AbsoluteFill>
+  );
+};
+
+// 9 · Cruz de Ferro: poste alto con la cruz de hierro sobre un gran montón; un peregrino lanza su piedra traída de casa.
+export const KFerro: React.FC<P> = ({ d, pal }) => {
+  const { fps } = useVideoConfig(), f = useCurrentFrame(), fC = pal("casa.") ?? Math.round(d * 0.8), fF = pal("ferro,") ?? Math.round(d * 0.4);
+  const u = interpolate(f, [fC - 14, fC + 4], [0, 1], cl), px = lerpN(300, 560, u), py = 1150 - Math.sin(u * Math.PI) * 220 + u * (1060 - 1150);
+  return (
+    <AbsoluteFill>
+      <Fondo cielo={["#F2A65A", "#FCE3B8"]} montes="#7A6A80" suelo="#8D8A5E" linea={1330}>
+        <Monton x={600} y={1360} w={640} h={300} seed="fer" />
+        <rect x={588} y={760} width={24} height={340} fill="#7A4A2A" stroke={T} strokeWidth={6} />
+        <g transform="translate(600 760)"><path d="M-6 -110 H6 V-60 H50 V-48 H6 V20 H-6 V-48 H-50 V-60 H-6 Z" fill="#3A3A40" stroke={T} strokeWidth={6} strokeLinejoin="round" /></g>
+        {/* peregrino de espaldas (guiño: Nerea con la concha) */}
+        <g transform={`translate(${230 - 1000} ${1490 - SUELO(1000)})`}><Andando x={1000} aspecto={NEREA} quien="simon" paso={0} quieto mira={1} mochila="#5B6B3A" /><g transform={`translate(${1000 - 70} ${SUELO(1000) - 190})`}><path d="M0 0 q20 -34 40 0 q-20 12 -40 0 Z" fill="#F2D38A" stroke={T} strokeWidth={4} /></g></g>
+        {u > 0 && u < 1 && <g transform={`translate(${px} ${py}) rotate(${u * 400})`}><Roca rx={20} ry={11} seed="casa" tono="ocre" trazo={4} liquen={false} /></g>}
+        {u >= 1 && <g transform="translate(560 1060)"><Roca rx={20} ry={11} seed="casa" tono="ocre" trazo={4} liquen={false} /></g>}
+      </Fondo>
+      <Tradiciones activa={2} k={f} />
+      <Pegatina t="CRUZ DE FERRO · LEÓN" x={540} y={1620} k={f - fF} fps={fps} tam={62} rot={-3} />
+      <Pegatina t="🏠 → PIEDRA DE CASA" x={540} y={1780} k={f - fC + 6} fps={fps} fondo={AMA} tam={60} rot={2} />
+    </AbsoluteFill>
+  );
+};
+const lerpN = (a: number, b: number, t: number) => a + (b - a) * t;
+
+// 10 · «Entonces, ¿se la pones o no?»
+export const KEntonces: React.FC<P> = () => {
+  const { fps } = useVideoConfig(), f = useCurrentFrame();
+  return (
+    <AbsoluteFill>
+      <Cam cx={HX - 50} cy={GY - 230} z={1.85}>
+        <Paisaje cx={HX} />
+        <HitoR x={HX} y={GY} s={1.6} seed="k" />
+        <Colocador x={HX - 190} yb={GY} obj={[HX + 6, GY + TOPE_H * 1.6 - 70 - 6 * Math.sin(f / 4)]} aspecto={EXC} mochila="#5B6B3A" />
+      </Cam>
+      <Pegatina t="¿SÍ O NO?" x={540} y={1440} k={f - 1} fps={fps} fondo={AMA} tam={130} rot={-3} />
+    </AbsoluteFill>
+  );
+};
+
+// 11 · «Así que añadir una piedra a uno que ya existe… es tradición. Lo que no: moverlos, tirarlos o hacer torres nuevas,
+//      porque el siguiente que pase puede seguirlas.»
+export const KRespuesta: React.FC<P> = ({ d, pal }) => {
+  const { fps } = useVideoConfig(), f = useCurrentFrame();
+  const fT = pal("tradición.") ?? Math.round(d * 0.25), fN = pal("no:") ?? Math.round(d * 0.35);
+  const f1 = pal("moverlos,") ?? fN + 8, f2 = pal("tirarlos") ?? f1 + 10, f3 = pal("torres") ?? f2 + 10, fS = pal("siguiente") ?? Math.round(d * 0.8);
+  const ext = interpolate(f, [4, fT], [0, 1], cl);
+  const Item: React.FC<{ t: string; k: number; y: number }> = ({ t, k, y }) => k < 0 ? null : <text x={330} y={y} fontFamily={F} fontWeight={900} fontSize={56} fill={T} opacity={Math.min(1, k / 4)}>✗ {t}</text>;
+  return (
+    <AbsoluteFill style={{ background: "#2E3A48" }}>
+      <div style={{ position: "absolute", left: 90, top: 330, width: 900, height: 560, background: "#F6F1E7", border: `10px solid ${T}`, borderRadius: 36, boxShadow: `10px 12px 0 ${T}`, overflow: "hidden" }}>
+        <svg viewBox="0 0 900 560" width={880} height={540}>
+          <rect y={430} width={900} height={130} fill="#C9BFAE" />
+          <HitoR x={200} y={440} s={1.9} extra={ext} seed="r" />
+          <text x={400} y={130} fontFamily={F} fontWeight={900} fontSize={64} fill={T}>+1 PIEDRA</text>
+          <text x={400} y={210} fontFamily={F} fontWeight={900} fontSize={50} fill={T}>a uno que</text>
+          <text x={400} y={270} fontFamily={F} fontWeight={900} fontSize={50} fill={T}>ya existe</text>
+          {f >= fT && <text x={400} y={390} fontFamily={F} fontWeight={900} fontSize={66} fill={VERDE}>✓ TRADICIÓN</text>}
+        </svg>
+      </div>
+      {f >= fN - 2 && <div style={{ position: "absolute", left: 90, top: 960, width: 900, height: 620, background: "#F6F1E7", border: `10px solid ${T}`, borderRadius: 36, boxShadow: `10px 12px 0 ${T}`, overflow: "hidden", transform: `scale(${spring({ frame: f - fN + 2, fps, config: { damping: 12 } })})` }}>
+        <svg viewBox="0 0 900 620" width={880} height={600}>
+          <text x={40} y={90} fontFamily={F} fontWeight={900} fontSize={60} fill={ROJO}>LO QUE NO:</text>
+          <Item t="MOVERLOS" k={f - f1} y={220} />
+          <Item t="TIRARLOS" k={f - f2} y={330} />
+          <Item t="TORRES NUEVAS" k={f - f3} y={440} />
+          <g transform="translate(160 520)"><HitoR x={0} y={0} s={2.6} torre seed="rt" /></g>
+          {f >= fS && <text x={330} y={560} fontFamily={F} fontWeight={900} fontSize={48} fill={ROJO}>→ otros las siguen</text>}
+        </svg>
+      </div>}
+    </AbsoluteFill>
+  );
+};
+
+// 13 · CTA: Iker y Nerea en la cima de la vía junto al hito; Iker con su piedra en alto. «¿Tú le pones piedra?»
+export const KCta: React.FC<P> = ({ d }) => {
+  const { fps } = useVideoConfig(), f = useCurrentFrame();
+  return (
+    <AbsoluteFill>
+      <Cam cx={HX + 60} cy={GY - 250} z={1.7}>
+        <Paisaje cx={HX} />
+        <HitoR x={HX} y={GY} s={1.4} seed="k" />
+        <Colocador x={HX - 175} yb={GY} obj={[HX + 4, GY + TOPE_H * 1.4 - 70 - 8 * Math.sin(f / 4)]} aspecto={IKER} />
+        <Andando x={HX + 260} aspecto={NEREA} quien="simon" paso={0} quieto mira={-1} />
+        
+      </Cam>
+      <Pegatina t="¿TÚ LE PONES PIEDRA?" x={540} y={560} k={f - 1} fps={fps} fondo={AMA} tam={74} rot={-3} />
+      <Pegatina t="SÍ 🪨" x={330} y={1460} k={f - 8} fps={fps} fondo={VERDE} c="#fff" tam={90} rot={-5} />
+      <Pegatina t="NO 🙅" x={750} y={1460} k={f - 12} fps={fps} fondo={ROJO} c="#fff" tam={90} rot={5} />
+      <Chip texto="Dímelo en comentarios 👇" tam={54} k={interpolate(f, [Math.round(d * 0.4), Math.round(d * 0.4) + 8], [0, 1], cl)} top={1640} />
+    </AbsoluteFill>
+  );
+};

@@ -1,6 +1,6 @@
 {
  "id": "E104",
- "titulo": "Si ves esto en la montaña, no lo toques",
+ "titulo": "¿Le pones piedra o no?",
  "nicho": "escalada",
  "plantilla": "Hitos",
  "formato": "divulgativo",
@@ -12,31 +12,37 @@
   "USFS (manual de senderos): los hitos deben estar tan cerca que, con niebla densa, desde cualquiera se vea el siguiente → «busca el siguiente».",
   "trailhiking.com.au: si no ves la marca anterior, puede que ya estés fuera de línea → «mira atrás».",
   "Reseñas españolas de descenso («señalizada con algún hito», MACMA) y de aproximación («fijarse en los hitos… para encontrar el inicio», Wikiloc).",
-  "CSIC/IMEDEA 2020: las piedras sueltas crean microclimas y refugio para insectos, caracoles, arañas y lagartijas."
+  "CSIC/IMEDEA 2020: las piedras sueltas crean microclimas y refugio para insectos, caracoles, arañas y lagartijas.",
+  "Escocia: tradición de subir una piedra y dejarla en el montón de la cima; bendición gaélica «Cuiridh mi clach air do chàrn», «pondré una piedra en tu montón» (Wikipedia Cairn; scotland.com).",
+  "Andes: las apachetas crecen porque cada viajero deposita una piedra; altar/ofrenda a la Pachamama (La Nación; Ambrosetti 1895; Hyslop 1992).",
+  "Cruz de Ferro (Monte Irago, León): tradición de dejar una piedra traída de casa (alberguescaminosantiago.com; caminoways)."
  ],
  "escenas": [
   {
    "tipo": "gancho",
-   "visual": "dGancho",
-   "texto": "Si ves esto en la montaña, no lo toques.",
+   "visual": "kGancho",
+   "texto": "Esto en la montaña no se hace.",
    "claves": [
-    "toques."
+    "no",
+    "hace."
    ]
   },
   {
    "tipo": "texto",
-   "visual": "dEs",
-   "texto": "Es un hito. Alguien lo dejó ahí para que tú no te pierdas.",
+   "visual": "kPregunta",
+   "texto": "¿Pero ponerle una piedra encima? Mucha gente lo hace. ¿Está bien o no? Tiene más historia de lo que crees.",
+   "claves": [
+    "piedra",
+    "bien",
+    "historia"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kEs",
+   "texto": "Esto es un hito. Marca caminos que casi no se ven: cuando dudas, ves uno… y sabes que vas bien.",
    "claves": [
     "hito.",
-    "alguien"
-   ]
-  },
-  {
-   "tipo": "texto",
-   "visual": "dVasBien",
-   "texto": "Marcan caminos que casi no se ven: cuando dudas, ves uno… y sabes que vas bien.",
-   "claves": [
     "dudas,",
     "bien."
    ]
@@ -44,45 +50,75 @@
   {
    "tipo": "texto",
    "visual": "dSeLeen",
-   "texto": "Y se leen así: al llegar a uno, busca el siguiente antes de avanzar. Y de vez en cuando, mira atrás: si ya no ves el anterior, te has salido.",
+   "texto": "Se leen así: desde uno, busca el siguiente. Y si miras atrás y ya no ves el anterior, te has salido.",
    "claves": [
     "busca",
-    "atrás:",
+    "atrás",
     "salido."
    ]
   },
   {
    "tipo": "texto",
    "visual": "dAprox",
-   "texto": "En escalada te los encuentras en la aproximación: sales del parking, el camino se difumina… y un hito te dice que vas bien hacia el sector.",
+   "texto": "En escalada te salvan en la aproximación: el camino se difumina… y un hito te dice que vas bien hacia el sector.",
    "claves": [
-    "parking,",
+    "difumina…",
     "hito"
    ]
   },
   {
    "tipo": "texto",
-   "visual": "dBajada",
-   "texto": "Y muchas guías los usan de referencia para la bajada, cuando ya no ves nada.",
+   "visual": "kRe",
+   "texto": "¿Y lo de la piedra? Aquí viene lo curioso.",
    "claves": [
-    "bajada,"
+    "piedra?",
+    "curioso."
    ]
   },
   {
    "tipo": "texto",
-   "visual": "dPero",
-   "texto": "Por eso hay algo que no deberías hacer.",
+   "visual": "kEscocia",
+   "texto": "En Escocia hay una bendición antigua: «pondré una piedra en tu montón».",
    "claves": [
-    "hacer."
+    "Escocia",
+    "bendición"
    ]
   },
   {
    "tipo": "texto",
-   "visual": "dApilar",
-   "texto": "Apilar piedras por diversión. Parece arte zen, pero el siguiente que pase puede pensar que es un hito… y seguirlo.",
+   "visual": "kAndes",
+   "texto": "En los Andes, cada viajero deja una piedra en la apacheta, como ofrenda a la Pachamama.",
    "claves": [
-    "zen,",
-    "siguiente"
+    "apacheta,",
+    "Pachamama."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kFerro",
+   "texto": "Y en el Camino de Santiago, en la Cruz de Ferro, los peregrinos dejan una piedra traída de casa.",
+   "claves": [
+    "Ferro,",
+    "casa."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kEntonces",
+   "texto": "Entonces, ¿se la pones o no?",
+   "claves": [
+    "pones"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kRespuesta",
+   "texto": "Añadir una piedra a uno que ya existe… es tradición. Lo que no: moverlos, tirarlos o hacer torres nuevas, porque el siguiente que pase puede seguirlas.",
+   "claves": [
+    "tradición.",
+    "moverlos,",
+    "tirarlos",
+    "torres"
    ]
   },
   {
@@ -96,23 +132,13 @@
    ]
   },
   {
-   "tipo": "texto",
-   "visual": "dFinal",
-   "texto": "Los hitos, respétalos. Y los tuyos, mejor no.",
-   "claves": [
-    "respétalos.",
-    "tuyos,"
-   ]
-  },
-  {
    "tipo": "cierre",
-   "visual": "dCta",
-   "texto": "Mándaselo a tu compañero de monte. Y ya sabes: si ves esto en la montaña…",
+   "visual": "kCta",
+   "texto": "¿Tú le pones piedra? Dímelo en comentarios.",
    "claves": [
-    "monte.",
-    "sabes:"
+    "comentarios."
    ]
   }
  ],
- "cola": 0.3
+ "cola": 1.2
 }
