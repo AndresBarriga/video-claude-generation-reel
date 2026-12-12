@@ -466,7 +466,7 @@ Material o cuerpo (alcance, menos seguidores): pies de gato con juanetes o pie a
 - Gancho: «Llegaron a la cima. El problema fue bajar.» Vía larga, la sombra sube por la pared, rapel con la última luz.
 - Qué deja: hora de vuelta fijada antes de salir, frontal siempre en la mochila, nudos en los extremos de la cuerda al rapelar.
 - Cierre: «Mándaselo a quien siempre dice "nos da tiempo"».
-- Pendiente: verificar datos (accidentes en rapel/descenso nocturno) y pasar las 3 puertas.
+- Andrés: es útil porque pasa en general; no hace falta cifra de accidentes. Solo verificar los consejos concretos (nudos, hora de vuelta, frontal) y pasar las 3 puertas.
 
 ## 12-dic · Colaboración @sistemacima (Dominguer): botas que se deshacen sin usar
 - Propuesta enviada (pendiente de su respuesta): Dominguer sube y se le despega la suela. «Estaban nuevas. Nunca las había usado.» Voz en off: hidrólisis de entresuelas de PU (cuanto menos se usan, antes se estropean) + prueba de la uña antes de salir. Giro final: nuestro escalador mira su arnés de 2012 sin estrenar (textiles, vida máx. 10 años; el metal no caduca).
