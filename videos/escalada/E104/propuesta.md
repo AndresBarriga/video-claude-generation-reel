@@ -1,4 +1,4 @@
-# E104 · «Misma mochila. Mismo peso.» — propuesta v2 (12-dic; trucos añadidos; puerta 1 pendiente de OK de Andrés)
+# E104 · «Misma mochila. Mismo peso.» — propuesta v2 (12-dic; trucos añadidos; **puerta 1 aprobada por Andrés 12-dic: producir pronto**)
 
 ## Opinión
 Útil y aplicable ya, y sirve a público adyacente (montaña, senderismo), así que el gancho es general y la escalada entra como giro a mitad. Es la primera prueba del **formato divulgativo** (sin caída ni consecuencia grave): engancha por contraste visual + un consejo o dato cada 3-5 s, cada frase con su imagen. Riesgo principal: que se sienta tutorial de tienda; se evita abriendo con el contraste y no con «cómo ajustar tu mochila». Segundo riesgo: decir «la correa de la cadera» como novedad (todo el mundo la conoce; muchas mochilas de escalada ni la llevan). El valor está en **dónde va de verdad** (hueso, no barriga), el **orden** y **dónde meter lo pesado**.
@@ -64,6 +64,5 @@ Rehook nuevo (~s 25): «Pero el truco que nadie usa está abajo» → mantiene h
 - Ojo: muchas mochilas pequeñas de escalada no tienen cinta de cadera; la voz habla de «la cinta» sin decir que todas la tienen.
 
 ## Pendiente
-- OK de Andrés a la propuesta (puerta 1) antes de escenas o render.
 - Elegir escenario nuevo (aproximación por sendero con roca al fondo; distinto de los últimos rocódromos).
 - Posible versión para 2.ª colaboración con @sistemacima (aproximación invernal).
