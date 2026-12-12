@@ -1,107 +1,109 @@
 {
  "id": "E104",
- "titulo": "¿Cuál sigues? Los hitos de piedra",
+ "titulo": "¿A o B? Cómo leer los hitos",
  "nicho": "escalada",
  "plantilla": "Hitos",
  "formato": "informacion",
  "verificado": true,
  "apertura": "1",
  "fuentes": [
-  "CREAF (Carles Castell): los montones de piedras se usaban tradicionalmente para señalar senderos o desvíos poco visibles; la moda de apilarlas daña (impacto pequeño con uno, grande multiplicado).",
-  "CSIC/IMEDEA 2020 (Human-Wildlife Interactions): montículos incluso en los PN del Teide y Cabrera; las piedras crean microclimas para insectos, caracoles, arañas y lagartijas.",
-  "Normas del PN del Teide (Gobierno de Canarias): uno de los paisajes más frágiles; cada piedra, planta y ser vivo tiene un papel en el equilibrio ecológico.",
-  "NPS (EE. UU.): no tocar/derribar/añadir a los hitos; uno falso o modificado puede desorientar o perder a otros. USFS: los hitos se colocan para ver el siguiente; trailhiking.com.au: no seguir un hito que contradiga mapa o terreno."
+  "USFS (manual de senderos): los hitos deben estar tan cerca que, con niebla densa, desde cualquiera se vea el siguiente.",
+  "Nature World News: las torres «recreativas» aparecen a menudo en grupos, junto a puntos de interés o zonas de descanso.",
+  "trailhiking.com.au: nunca sigas un hito que contradiga tu mapa, rumbo o la lógica del terreno.",
+  "CREAF: los montones de piedras se usaban para señalar senderos o desvíos poco visibles; la moda de apilarlas daña. CSIC/IMEDEA 2020: las piedras sueltas son refugio y microclima de insectos, caracoles, arañas y lagartijas.",
+  "NPS: no tocar/derribar/añadir a los hitos; uno falso puede desorientar a otros."
  ],
  "escenas": [
   {
    "tipo": "gancho",
-   "visual": "hGancho",
-   "texto": "Esto no es una casa de gnomos.",
+   "visual": "aGancho",
+   "texto": "Vas a escalar y el camino se parte. ¿A o B?",
    "claves": [
-    "gnomos."
+    "parte.",
+    "B?"
    ]
   },
   {
    "tipo": "texto",
-   "visual": "hDuda",
-   "texto": "Es un hito. Te lleva al sector… o te pierde. ¿Cuál de estos dos seguirías?",
+   "visual": "aGnomo",
+   "texto": "No, B no es la casa de un gnomo. Es un hito. Y solo uno marca el camino.",
    "claves": [
     "hito.",
-    "seguirías?"
+    "solo"
    ]
   },
   {
    "tipo": "texto",
-   "visual": "hPromesa",
-   "texto": "Saber leerlos te puede ahorrar horas perdido.",
+   "visual": "aPistas",
+   "texto": "Con dos pistas lo sabrás leer en cualquier monte.",
    "claves": [
-    "horas"
+    "pistas"
    ]
   },
   {
    "tipo": "texto",
-   "visual": "hMigas",
-   "texto": "Los hitos son señales de piedra que ayudan a encontrar el camino, sobre todo donde no hay otras marcas. Uno detrás de otro, como migas de pan.",
+   "visual": "aMigas",
+   "texto": "Los hitos marcan el camino donde casi no se ve: uno tras otro, como migas de pan.",
    "claves": [
-    "piedra",
     "migas"
    ]
   },
   {
    "tipo": "texto",
-   "visual": "hTrampa",
-   "texto": "Pero hay una trampa.",
+   "visual": "aPista1",
+   "texto": "Pista uno: desde un hito bien puesto ves el siguiente, incluso con niebla.",
    "claves": [
-    "trampa."
+    "siguiente,",
+    "niebla."
    ]
   },
   {
    "tipo": "texto",
-   "visual": "hFoto",
-   "texto": "¿Quién ha hecho el otro? Alguien, para la foto.",
+   "visual": "aOjo",
+   "texto": "Pero ojo: desde B también se ven más.",
    "claves": [
-    "foto."
+    "ojo:"
    ]
   },
   {
    "tipo": "texto",
-   "visual": "hTeide",
-   "texto": "Y en lugares como el Teide, eso puede dañar un ecosistema muy frágil: debajo de cada piedra que mueves puede haber un animal viviendo.",
+   "visual": "aPista2",
+   "texto": "Pista dos: mira dónde está. Las torres para la foto suelen salir en grupo, junto a miradores y zonas de descanso.",
    "claves": [
-    "Teide,",
-    "animal"
+    "grupo,",
+    "miradores"
    ]
   },
   {
    "tipo": "texto",
-   "visual": "hBueno",
-   "texto": "El bueno es el que sigue la ruta: comprueba que va por donde dice tu croquis o tu mapa. Y si dudas, vuelve al último punto que tengas claro.",
+   "visual": "aResultado",
+   "texto": "Así que A. Y aun así: si un hito no cuadra con tu croquis, no lo sigas.",
    "claves": [
-    "ruta:",
-    "vuelve"
+    "croquis,"
    ]
   },
   {
    "tipo": "texto",
-   "visual": "hRegla",
-   "texto": "Así que no construyas tus propias torres y no modifiques los hitos que encuentres.",
+   "visual": "aBichos",
+   "texto": "Y no hagas torres: las piedras sueltas son refugio de insectos, caracoles y lagartijas.",
    "claves": [
-    "construyas",
-    "modifiques"
+    "insectos,",
+    "caracoles",
+    "lagartijas."
    ]
   },
   {
    "tipo": "texto",
-   "visual": "hNoche",
-   "texto": "Porque cuando bajes de la vía de noche, te alegrarás de que nadie los haya tocado.",
+   "visual": "aNoche",
+   "texto": "Cuando bajes de la vía con frontal, te alegrarás de que nadie los haya tocado.",
    "claves": [
-    "noche,"
+    "frontal,"
    ]
   },
   {
    "tipo": "cierre",
-   "visual": "hCierre",
-   "texto": "Mándaselo a quien hace torres de piedras en cada excursión.",
+   "visual": "aCierre",
+   "texto": "Mándaselo a quien hace torres en cada excursión.",
    "claves": [
     "torres"
    ]

@@ -48,7 +48,7 @@ export const Hito: React.FC<{ x: number; y?: number; s?: number; torre?: boolean
       <ellipse cx={0} cy={6} rx={torre ? 34 : 58} ry={9} fill="#000" opacity={0.18} />
       {piedras.map(([dx, dy, rx, ry], i) => {
         const fall = caida > 0 && i >= piedras.length - 2 ? caida : 0;
-        return <ellipse key={i} cx={dx + fall * 60 * (i % 2 ? 1 : -1)} cy={dy - ry + fall * (40 + i * 20)} rx={rx} ry={ry} fill={["#9C948A", "#B5ADA2", "#8C857B", "#ABA398", "#C2BBB1", "#968F86", "#B0A99F"][i % 7]} stroke={T} strokeWidth={5} transform={`rotate(${fall * 40 * (i % 2 ? 1 : -1)} ${dx} ${dy})`} />;
+        return <ellipse key={i} cx={dx + fall * 60 * (i % 2 ? 1 : -1)} cy={dy - ry + fall * (40 + i * 20)} rx={rx} ry={ry} fill={["#9C948A", "#B5ADA2", "#8C857B", "#ABA398", "#C2BBB1", "#968F86", "#B0A99F"][i % 7]} stroke={T} strokeWidth={5 / Math.sqrt(s)} transform={`rotate(${fall * 40 * (i % 2 ? 1 : -1)} ${dx} ${dy})`} />;
       })}
       {extra > 0 && <ellipse cx={8} cy={(torre ? -96 : -114) - 60 * (1 - extra)} rx={13} ry={7} fill="#7E776D" stroke={T} strokeWidth={5} />}
     </g>
@@ -56,7 +56,7 @@ export const Hito: React.FC<{ x: number; y?: number; s?: number; torre?: boolean
 };
 
 /** Gnomo de jardín (gorro rojo, barba blanca, camisa azul, botas). Mira a +x. `pose`: sentado | pie | selfi | carga | saluda | brazos */
-export const Gnomo: React.FC<{ x: number; y?: number; s?: number; pose?: "sentado" | "pie" | "selfi" | "carga" | "saluda" | "brazos" | "pena"; t?: number; mira?: 1 | -1 }> = ({ x, y, s = 1, pose = "pie", t = 0, mira = 1 }) => {
+export const Gnomo: React.FC<{ x: number; y?: number; s?: number; pose?: "sentado" | "pie" | "selfi" | "carga" | "saluda" | "brazos" | "pena"; t?: number; mira?: 1 | -1; piedra?: boolean }> = ({ x, y, s = 1, pose = "pie", t = 0, mira = 1, piedra = true }) => {
   const yb = y ?? SUELO(x), sen = pose === "sentado";
   const br = pose === "saluda" ? `M10 -62 L40 -${100 + Math.sin(t / 3) * 14}` : pose === "selfi" ? "M10 -62 L60 -110" : pose === "carga" ? "M10 -62 L30 -100" : pose === "brazos" ? "M10 -62 L-14 -56" : "M10 -62 L28 -40";
   return (
@@ -72,7 +72,7 @@ export const Gnomo: React.FC<{ x: number; y?: number; s?: number; pose?: "sentad
       <path d={br} stroke="#3A7BD5" strokeWidth={14} strokeLinecap="round" />
       <path d={br} stroke={T} strokeWidth={0} />
       {pose === "selfi" && <g><path d="M60 -110 L92 -160" stroke="#333" strokeWidth={6} /><rect x={84} y={-186} width={22} height={34} rx={4} fill="#141B26" stroke={T} strokeWidth={3} transform="rotate(-20 95 -170)" /></g>}
-      {pose === "carga" && <ellipse cx={34} cy={-112} rx={26} ry={14} fill="#9C948A" stroke={T} strokeWidth={5} />}
+      {pose === "carga" && piedra && <ellipse cx={34} cy={-112} rx={26} ry={14} fill="#9C948A" stroke={T} strokeWidth={5} />}
       {/* cara y barba */}
       <circle cx={0} cy={-92} r={18} fill="#F2C8A4" stroke={T} strokeWidth={4} />
       <circle cx={10} cy={-90} r={6} fill="#E89A8A" />
