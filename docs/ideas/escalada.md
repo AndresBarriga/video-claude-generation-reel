@@ -461,3 +461,15 @@ Con cuerda (lo que más seguidores trae, ≈6 por 1.000 vistas):
 - **La tercera chapa / la segunda lejos**: secuela de La segunda chapa, el reel con más comentarios (39).
 - **Puerta del mosquetón: parabolt frente a químico**: discusión en Cómo chapar. ⚠ Lo de «se rompen en químicos» está sin comprobar; antes, fabricante o FEDME.
 Material o cuerpo (alcance, menos seguidores): pies de gato con juanetes o pie ancho, piel frente a sintético · pies en bloque · dedos (crimp frente a agarre abierto) · calentamiento · leer la vía.
+
+## 12-dic · «Nos da tiempo» — se hace de noche rapelando (Andrés: guardar para nosotros, no para la colaboración)
+- Gancho: «Llegaron a la cima. El problema fue bajar.» Vía larga, la sombra sube por la pared, rapel con la última luz.
+- Qué deja: hora de vuelta fijada antes de salir, frontal siempre en la mochila, nudos en los extremos de la cuerda al rapelar.
+- Cierre: «Mándaselo a quien siempre dice "nos da tiempo"».
+- Pendiente: verificar datos (accidentes en rapel/descenso nocturno) y pasar las 3 puertas.
+
+## 12-dic · Colaboración @sistemacima (Dominguer): botas que se deshacen sin usar
+- Propuesta enviada (pendiente de su respuesta): Dominguer sube y se le despega la suela. «Estaban nuevas. Nunca las había usado.» Voz en off: hidrólisis de entresuelas de PU (cuanto menos se usan, antes se estropean) + prueba de la uña antes de salir. Giro final: nuestro escalador mira su arnés de 2012 sin estrenar (textiles, vida máx. 10 años; el metal no caduca).
+- Nosotros guion + verificación + animación; él repasa y quizá pone la voz. Pedida imagen de referencia de Dominguer y confirmar que es un personaje novato.
+- Fuentes a verificar antes del guion: Hanwag (hidrólisis a partir de 6-7 años de fabricación), BÄR y LOWA (daño por almacenamiento), Petzl (textiles 10 años). Decir «muchas botas», no «todas» (EVA/cosidas van distinto).
+- Otra idea para otra colaboración: crampones («No resbaló. Se enganchó con su propio crampón.»).
