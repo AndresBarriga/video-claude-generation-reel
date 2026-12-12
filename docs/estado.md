@@ -18,19 +18,18 @@
 
 ## Cola (en orden; almacén en `docs/ideas/`)
 0. **PRODUCIR PRONTO — «Misma mochila. Mismo peso.»** (E104, cuerpo/divulgativo, primera prueba del formato): guion v2 aprobado por Andrés 12-dic → `videos/escalada/E104/propuesta.md`. Falta escenario nuevo, escenas y render.
-1. Asegurar mirando el móvil (+ mito «el asegurador solo da cuerda y frena»)
-2. Lo que hace un 7c que tú no haces (progresión)
-3. Comba en las primeras chapas
-4. Mito: más dominadas / una a un brazo
-5. Mano de freno suelta (+ mito «con grigri no puedo fallar»)
-6. Miedo a caer + plan (recurso 2)
-7. Desplomes: tus pies aguantan más de lo que crees (verificar el estudio)
-8. Altos vs bajos (debate)
-9. Z-clip + CTA del test de chapaje
-10. Pies en roca: «solo miras arriba»
+1. Comba en las primeras chapas
+2. Mito: más dominadas / una a un brazo
+3. Mano de freno suelta (+ mito «con grigri no puedo fallar»)
+4. Miedo a caer + plan (recurso 2)
+5. Desplomes: tus pies aguantan más de lo que crees (verificar el estudio)
+6. Altos vs bajos (debate)
+7. Z-clip + CTA del test de chapaje
+8. Pies en roca: «solo miras arriba»
 Después: Llevas 2 años en 6b · Cómo coger cada agarre · Mito: después de los 40 · Factor de caída (ángulo nuevo) · Mito: campus · Los seguros de la vía · Mito: roca en el roco · Mito: magnesio · Mito: pies de gato. Aparcados: Brazos estirados, Alargar cintas, placa. Fuera: tercera chapa, Siurana vs roco, Reuniones E93 (solo recurso).
 
 ## Pendientes
+- Publicados y por debajo de lo esperado (Andrés, 12-dic): «Asegurar mirando el móvil» (E101) y «Lo que hace un 7c» (E102). Andrés actualizará el repo con datos; analizar con Muse antes de repetir esos temas.
 - Lunes 14: primera revisión con el sistema nuevo. Pedir a Muse los seguidores por reel → `maestra.csv`. Codificar a ciegas `tema`, `molde_gancho`, `f0`, `titular_f0` y `cta` de los vídeos ya publicados.
 - Test de chapaje: quitar el paso del email.
 - Comparar 5 vídeos nuestros con las fichas de Gemini (hacen falta los `final.mp4`).
