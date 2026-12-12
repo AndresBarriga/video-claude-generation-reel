@@ -473,3 +473,15 @@ Material o cuerpo (alcance, menos seguidores): pies de gato con juanetes o pie a
 - Nosotros guion + verificación + animación; él repasa y quizá pone la voz. Pedida imagen de referencia de Dominguer y confirmar que es un personaje novato.
 - Fuentes a verificar antes del guion: Hanwag (hidrólisis a partir de 6-7 años de fabricación), BÄR y LOWA (daño por almacenamiento), Petzl (textiles 10 años). Decir «muchas botas», no «todas» (EVA/cosidas van distinto).
 - Otra idea para otra colaboración: crampones («No resbaló. Se enganchó con su propio crampón.»).
+
+## 12-dic · Mochila: cómo llevar el peso (Andrés) — formato divulgativo, sin caída
+- Dirección del gancho (Andrés): «llevas la mochila mal y no lo sabes». Opciones:
+  1. «Te duelen los hombros. Y la culpa es de una correa que llevas suelta.»
+  2. «Esa correa de la cintura no es decorativa.»
+  3. «Llevas la mochila mal. Y tus hombros lo saben.»
+- Rehook: misma mochila, mismo peso, dos escaladores: uno llega reventado, otro fresco.
+- Contenido (verificar con guías de fabricantes/clubes; sin cifra «80 %» salvo fuente sólida): cinta de cadera sobre el hueso de la cadera (no la barriga) → hombreras → tensores de carga → lo pesado (cuerda, cintas) pegado a la espalda y a media altura. Giro de escalada: cómo cargar cuerda o crash pad.
+- Formato: dato o consejo cada 3-5 s, cada frase con su imagen (flecha de peso que baja de hombros a cadera, hueso que se ilumina, correa que se aprieta). Nada de texto solo.
+- Es prueba del formato divulgativo (hipótesis a añadir a teorias.md el lunes): comparar seguidores reales (Muse) con la media de los de error + consecuencia.
+- Pendiente: elegir 3-5 cuentas divulgativas hechas con IA (no de escalada) para el radar y analizar ritmo de cambio visual, apertura y texto en pantalla.
+- Posible 2.ª colaboración con @sistemacima (aproximación).
