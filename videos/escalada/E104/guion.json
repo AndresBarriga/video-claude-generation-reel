@@ -1,47 +1,41 @@
 {
  "id": "E104",
- "titulo": "La bajada por hitos",
+ "titulo": "Si ves esto en la montaña, no lo toques",
  "nicho": "escalada",
  "plantilla": "Hitos",
- "formato": "informacion",
+ "formato": "divulgativo",
  "verificado": true,
  "apertura": "1",
  "fuentes": [
-  "Definición (Andrés): el hito te confirma que vas bien o te ayuda a reencontrar un camino que casi no se ve. CREAF: los montones de piedras señalaban senderos o desvíos poco visibles. Reseñas españolas de descenso «señalizada con algún hito» (MACMA).",
-  "USFS (manual de senderos): los hitos deben estar tan cerca que, con niebla densa, desde cualquiera se vea el siguiente → «busca el siguiente; uno bien puesto deja ver el siguiente».",
-  "trailhiking.com.au: si no ves la marca anterior, puede que ya estés fuera de línea → «mira atrás»; nunca sigas un hito que contradiga mapa, rumbo o terreno; para y replantea → «para y replantéatelo».",
-  "NPS: un hito no autorizado o manipulado puede desorientar o perder a otros → «al siguiente le cambias el camino»."
+  "NPS (EE. UU.): si encuentras un hito, no lo toques; uno no autorizado o manipulado puede desorientar o perder a otros.",
+  "CREAF (Carles Castell, 3Cat): los montones de piedras se usaban tradicionalmente para señalar senderos o desvíos poco visibles; hay desconocimiento del impacto real de apilarlas. Definición de Andrés: el hito te confirma que vas bien.",
+  "USFS (manual de senderos): los hitos deben estar tan cerca que, con niebla densa, desde cualquiera se vea el siguiente → «busca el siguiente».",
+  "trailhiking.com.au: si no ves la marca anterior, puede que ya estés fuera de línea → «mira atrás».",
+  "Reseñas españolas de descenso («señalizada con algún hito», MACMA) y de aproximación («fijarse en los hitos… para encontrar el inicio», Wikiloc).",
+  "CSIC/IMEDEA 2020: las piedras sueltas crean microclimas y refugio para insectos, caracoles, arañas y lagartijas."
  ],
  "escenas": [
   {
    "tipo": "gancho",
-   "visual": "bGancho",
-   "texto": "Acabáis la vía, se va el sol… y el croquis dice: «bajada por hitos».",
+   "visual": "dGancho",
+   "texto": "Si ves esto en la montaña, no lo toques.",
    "claves": [
-    "sol…",
-    "croquis"
+    "toques."
    ]
   },
   {
    "tipo": "texto",
-   "visual": "bVuelta",
-   "texto": "¿Y eso cómo se sigue?",
+   "visual": "dEs",
+   "texto": "Es un hito. Alguien lo dejó ahí para que tú no te pierdas.",
    "claves": [
-    "sigue?"
+    "hito.",
+    "alguien"
    ]
   },
   {
    "tipo": "texto",
-   "visual": "bPromesa",
-   "texto": "Si sabes leerlos, llegas abajo antes de que sea de noche.",
-   "claves": [
-    "noche."
-   ]
-  },
-  {
-   "tipo": "texto",
-   "visual": "bQue",
-   "texto": "Un hito es un montón de piedras que marca un camino que casi no se ve. Cuando dudas, lo ves… y sabes que vas bien.",
+   "visual": "dVasBien",
+   "texto": "Marcan caminos que casi no se ven: cuando dudas, ves uno… y sabes que vas bien.",
    "claves": [
     "dudas,",
     "bien."
@@ -49,56 +43,76 @@
   },
   {
    "tipo": "texto",
-   "visual": "bRegla1",
-   "texto": "Al llegar a uno, no sigas a ciegas: busca el siguiente antes de dar un paso. Uno bien puesto deja ver el siguiente.",
+   "visual": "dSeLeen",
+   "texto": "Y se leen así: al llegar a uno, busca el siguiente antes de avanzar. Y de vez en cuando, mira atrás: si ya no ves el anterior, te has salido.",
    "claves": [
     "busca",
-    "siguiente."
-   ]
-  },
-  {
-   "tipo": "texto",
-   "visual": "bTrampa",
-   "texto": "¿Y si el que ves no es un hito?",
-   "claves": [
-    "hito?"
-   ]
-  },
-  {
-   "tipo": "texto",
-   "visual": "bRegla2",
-   "texto": "Mira atrás de vez en cuando. Si ya no ves el anterior, te has salido.",
-   "claves": [
-    "atrás",
+    "atrás:",
     "salido."
    ]
   },
   {
    "tipo": "texto",
-   "visual": "bRegla3",
-   "texto": "Y si no cuadra con el croquis, para y replantéatelo antes de seguir.",
+   "visual": "dAprox",
+   "texto": "En escalada te los encuentras en la aproximación: sales del parking, el camino se difumina… y un hito te dice que vas bien hacia el sector.",
    "claves": [
-    "croquis,",
-    "replantéatelo"
+    "parking,",
+    "hito"
    ]
   },
   {
    "tipo": "texto",
-   "visual": "bTorres",
-   "texto": "Por eso no se hacen torres por diversión: al siguiente le cambias el camino.",
+   "visual": "dBajada",
+   "texto": "Y muchas guías los usan de referencia para la bajada, cuando ya no ves nada.",
    "claves": [
-    "torres",
-    "camino."
+    "bajada,"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "dPero",
+   "texto": "Por eso hay algo que no deberías hacer.",
+   "claves": [
+    "hacer."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "dApilar",
+   "texto": "Apilar piedras por diversión. Parece arte zen, pero el siguiente que pase puede pensar que es un hito… y seguirlo.",
+   "claves": [
+    "zen,",
+    "siguiente"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "dBichos",
+   "texto": "Y debajo de las piedras sueltas viven insectos, caracoles y lagartijas.",
+   "claves": [
+    "insectos,",
+    "caracoles",
+    "lagartijas."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "dFinal",
+   "texto": "Los hitos, respétalos. Y los tuyos, mejor no.",
+   "claves": [
+    "respétalos.",
+    "tuyos,"
    ]
   },
   {
    "tipo": "cierre",
-   "visual": "bCierre",
-   "texto": "Mándaselo a tu compañero de cordada.",
+   "visual": "dCta",
+   "texto": "Mándaselo a tu compañero de monte. Y ya sabes: si ves esto en la montaña…",
    "claves": [
-    "cordada."
+    "monte.",
+    "sabes:"
    ]
   }
  ],
- "cola": 2.0
+ "cola": 0.3
 }
