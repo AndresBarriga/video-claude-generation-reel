@@ -32,7 +32,7 @@ solo_gemini = solo_gemini[:GEMINI_MAX]
 if not pendientes and not solo_gemini:
     print("Radar media: nada nuevo"); sys.exit(0)
 
-FICHA = """Eres analista de vídeos cortos. Este reel de escalada superó de 3 a 100 veces las vistas medias de su cuenta.
+FICHA = """Eres analista de vídeos cortos. Este reel (puede ser de escalada o de otro tema) superó de 3 a 100 veces las vistas medias de su cuenta.
 Analiza el vídeo entero (imagen y audio) y devuelve SOLO un JSON con estas claves, en español:
 - "fotograma_0": qué se ve exactamente en el primer fotograma (plano, sujeto, texto, colores).
 - "gancho_voz": la primera frase hablada literal y en qué segundo termina.
@@ -48,6 +48,7 @@ Analiza el vídeo entero (imagen y audio) y devuelve SOLO un JSON con estas clav
 - "estilo_visual": tipo de animación o grabación, paleta, personajes.
 - "por_que_funciona": 3 hipótesis concretas, cada una ligada a un segundo del vídeo.
 - "replicable_en_animacion": qué recurso concreto podría copiar una cuenta de escalada animada (sin copiar el tema).
+- "metodo_viral": la fórmula del vídeo en 1-2 frases, independiente del tema (tipo de gancho + estructura + ritmo visual + cierre), y un ejemplo de cómo aplicarla a un reel animado de escalada o montaña.
 No inventes: si algo no se ve o no se oye, pon null."""
 
 MODELOS = []
