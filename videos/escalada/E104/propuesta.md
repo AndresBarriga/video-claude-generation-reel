@@ -1,4 +1,4 @@
-# E104 · «Misma mochila. Mismo peso.» — propuesta v1 (12-dic; puerta 1 pendiente de OK de Andrés)
+# E104 · «Misma mochila. Mismo peso.» — propuesta v2 (12-dic; trucos añadidos; puerta 1 pendiente de OK de Andrés)
 
 ## Opinión
 Útil y aplicable ya, y sirve a público adyacente (montaña, senderismo), así que el gancho es general y la escalada entra como giro a mitad. Es la primera prueba del **formato divulgativo** (sin caída ni consecuencia grave): engancha por contraste visual + un consejo o dato cada 3-5 s, cada frase con su imagen. Riesgo principal: que se sienta tutorial de tienda; se evita abriendo con el contraste y no con «cómo ajustar tu mochila». Segundo riesgo: decir «la correa de la cadera» como novedad (todo el mundo la conoce; muchas mochilas de escalada ni la llevan). El valor está en **dónde va de verdad** (hueso, no barriga), el **orden** y **dónde meter lo pesado**.
@@ -26,21 +26,36 @@
 - **Qué mantiene hasta el final:** una flecha de peso que va bajando de los hombros a la cadera paso a paso; el espectador quiere ver al de la izquierda convertirse en el de la derecha. Giro de escalada (lo que cuelga) a mitad.
 - **Qué sabe ya la gente:** que existe la cinta de cadera y que hay que «ajustarse la mochila». No sabe dónde va exactamente, el orden, ni que lo que cuelga fuera desequilibra.
 
-## Guion v1 (~35-40 s; cada frase con su imagen, nada de texto solo)
+## Trucos que la gente no sabe (investigados 12-dic) — elegidos para el vídeo
+1. **Un kilo en los pies cansa como unos cinco en la espalda.** Ejército de EE. UU. (Jones/Soule y Goldman, 1984): el peso en el calzado cuesta 4,7-6,4 veces más energía que en el torso. → «Si el camino lo permite, aproximación con zapatillas ligeras, no con botas.» Es el dato más sorprendente: va como clímax. (Ojo: es coste energético medido andando; hay críticas a generalizarlo → decir «hasta unas cinco veces», no «exactamente».)
+2. **Inclínate un poco hacia delante antes de cerrar la cinta de cadera** y luego ponte recto (Salewa). Así asienta sobre el hueso y no se escurre.
+3. **Primero afloja todo, luego aprieta en orden:** cadera → hombreras → pecho (Salomon, Deuter: las hombreras no deben llevar la carga principal).
+4. **Lo pesado pegado a la espalda:** cuanto más cerca del centro de masa, menos gasto y más erguido (revisión militar, Mil Med 2004).
+5. **Bastones al bajar:** reducen un 12-25 % las fuerzas en la rodilla en bajada (Schwameder 1999, 8 sujetos). → Truco extra / posible otro vídeo.
+6. **Nada colgando fuera** (pies de gato, cintas): desequilibra en trepadas (práctica de escaladores, no estudio).
+Descartado para voz: tensores de carga (muchas mochilas de escalada no los tienen).
+
+## Guion v2 (~40 s; cada frase con su imagen)
 | Voz | Imagen |
 |---|---|
 | Misma mochila. Mismo peso. Uno llega reventado. | Pantalla partida, «12 kg» en las dos; izquierda encorvado con mano al hombro, derecha erguido. |
 | Y probablemente tú eres el de la izquierda. | Zoom a la izquierda: flecha de peso roja y gruesa saliendo de los hombros. |
-| No es la mochila. Es quién carga el peso: tus hombros o tu cadera. | Silueta con dos zonas: hombros (rojo, cargado) / cadera (gris, vacía). |
-| La cinta va sobre el hueso de la cadera, no en la barriga. | Se ilumina el hueso (cresta ilíaca) bajo la ropa; la cinta baja de la barriga al hueso; flecha de peso pasa de hombros a cadera y cambia de color. |
-| Primero cadera. Luego hombros. | 1 ✓ cinta se aprieta · 2 ✓ hombreras se ajustan, flecha de hombros adelgaza. |
-| Lo pesado, pegado a la espalda y a media altura: la cuerda, las cintas. | Corte de la mochila: cuerda y cintas se mueven del fondo/fuera al centro pegado a la espalda; el centro de gravedad (punto) se acerca al cuerpo. |
-| Y en escalada, el clásico: pies de gato y cintas colgando por fuera. | Mochila con pies de gato y cintas balanceándose; cada paso, un tirón lateral (flecha que oscila). |
-| Cada paso te tiran hacia un lado. En una trepada, es lo último que quieres. | Escalador en paso de trepada, el bamboleo le desequilibra; se guardan dentro, la flecha se queda quieta. |
-| Mismo peso. Ahora sí. | Vuelta a la pantalla partida: el de la izquierda se endereza y queda igual que el de la derecha. |
+| No es la correa. Es dónde la llevas. | Cinta de cadera floja sobre la barriga; se ilumina el hueso de la cadera más arriba. |
+| Truco: inclínate un poco, cierra la cinta sobre el hueso y ponte recto. | Escalador se inclina, la cinta asienta en el hueso, se endereza; la flecha de peso baja de hombros a cadera y se vuelve verde. |
+| Las hombreras van después. Solo sujetan; no cargan. | 1 ✓ cadera · 2 ✓ hombreras; flecha de hombros adelgaza hasta una línea fina. |
+| Lo pesado, pegado a la espalda: la cuerda, las cintas. | Corte de la mochila: la cuerda pasa del fondo al centro pegado a la espalda; el punto de centro de gravedad se acerca al cuerpo y el escalador se endereza un poco más. |
+| Y nada colgando: los pies de gato tirándote a cada paso. | Pies de gato balanceándose fuera, flecha que oscila; se meten dentro y la flecha se queda quieta. |
+| Pero el truco que nadie usa está abajo. | Cámara baja a las botas pesadas. |
+| Un kilo en los pies te cansa como hasta cinco en la espalda. | Balanza: 1 kg en una bota frente a 5 kg en la mochila, equilibradas. Fuente pequeña: «Ejército de EE. UU., 1984». |
+| Si el camino lo permite, aproximación con zapatillas ligeras. | Cambia las botas por zapatillas; el de la izquierda se endereza y queda como el de la derecha. |
 | Mándaselo a quien siempre llega quejándose de la espalda. | Los dos llegan a pie de vía y dejan la mochila. |
 
+Rehook nuevo (~s 25): «Pero el truco que nadie usa está abajo» → mantiene hasta el final y abre bucle hacia el dato más fuerte.
+
 ## Verificación (hecha 12-dic; tono sin precisión de paper)
+- Peso en los pies: Jones/Soule y Goldman, USARIEM 1984, 4,7-6,4× más energía (citado por Military Times y HowStuffWorks); debate sobre generalizarlo (Gearskeptic) → «hasta unas cinco veces».
+- Inclinarse al cerrar la cinta: Salewa. Orden y hombreras que no cargan: Salomon, Deuter, REI.
+- Bastones en bajada: Schwameder et al. 1999 (J Sports Sci), 12-25 %.
 - Cinta sobre la cresta ilíaca (parte superior del hueso de la cadera): REI, SectionHiker, Alpkit, Decathlon.
 - La cinta bien puesta pasa la mayor parte del peso a la cadera: Alpkit dice 60-80 %; EMS «hasta un 80 %» con cargas pesadas. → **No poner cifra**; decir «la mayor parte».
 - Orden: primero cadera, luego hombros (Alpkit, Outside: «tightening the hip straps first»), luego tensores de carga (Switchback/SectionHiker; solo si la mochila los tiene → no se mencionan en voz para no excluir mochilas que no los llevan).
