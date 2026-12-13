@@ -123,3 +123,16 @@ Las dos investigaciones miran cosas distintas: esta, **virales de muchas cuentas
 | Etiqueta / cota con cifra (240 m, precio, nombre y edad) | 5 | Pop con rebote pegada al objeto | Sí: `Cota`, `Cifra` |
 | Círculo rojo pulsante, corchetes de encuadre, garabato a mano, línea de distancia | 8 | Señalar dónde mirar | Parcial: `Foco`, `Lupa`; faltan corchetes, garabato y círculo pulsante |
 **Conclusión:** casi todo existe ya en el kit; **lo que falta es usarlo más y de forma continua** (indicador fijo que cambia) y 4 piezas pequeñas: pulso/electro, barra de vida fija, cuenta atrás que corre y señaladores (círculo pulsante, corchetes, garabato).
+
+## Curvas de retención (grabación de Andrés, 13-dic; lectura a ojo de la gráfica de la app)
+| Reel | Skip | Punto leído | Forma |
+|---|---|---|---|
+| 150 € en unos zapatos | 17 % | 79 % en 0:11 | Caída suave desde el s 0; casi recta |
+| Rapel «QUEDAN 12 m» | 22 % | 81 % en 0:07 | Suave; contador grande en pantalla todo el gancho |
+| Fase 5 («Miedo te engaña dos») | 25 % | — | Suave y lineal |
+| La segunda chapa | 29 % | 56 % en 0:19 | Caída marcada en los 3 primeros s, luego plana |
+| Seguros rotos | 26 % | 44 % en 0:25 | Caída marcada al principio |
+| ¿Y tú, mirando el móvil? | 35 % | **63 % en 0:04** | Se va un tercio en 4 s, luego plana |
+| No eres débil / antebrazos | 34 % | — | Cae a ~55 % en los primeros ~5 s, luego plana |
+| ¿Miedo a caer? | 39 % | — | Cae a ~50 % en los primeros ~5-8 s, luego plana |
+**Lectura:** en todos, después de los primeros ~5 s la curva baja casi igual (paralela). **La diferencia entre buenos y malos está entera en los 0-5 s**; el cuerpo no se hunde a mitad en ninguno. Los buenos abren con **fondo oscuro y un objeto o cifra grande** (zapato en primer plano con «150 €»; «QUEDAN 12 m» en rojo sobre el escalador colgado); los malos con **escena clara y cargada** (banderines, presas de colores, personaje entero, pregunta escrita grande, círculo con el móvil). Confirma el punto 2 del método (0 s = primer plano + cifra/objeto) y el indicador fijo («QUEDAN 12 m» es exactamente eso). Límite: 8 vídeos, lectura a ojo.
