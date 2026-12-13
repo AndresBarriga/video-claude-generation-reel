@@ -6,6 +6,6 @@ Propuesta para `$ARGUMENTS`. Lee `docs/manual.md` (secciones 1–7) y la línea 
 
 Comprueba los hechos antes de escribir. Sin render: es barata.
 
-Escribe `videos/escalada/<id>/propuesta.md` (id nuevo = siguiente E libre) y entrega en un solo mensaje, en el orden de la sección 2 del manual: opinión · mensaje · 3 aperturas con mecanismos distintos y la elegida (imagen del fotograma 0, voz, texto, sonido; los 4 fallos) · guion escena a escena con duración · las 4 preguntas · revisión sí/no · fuentes · predicción de skip y de seguidores a 7 días.
+Escribe `videos/escalada/<id>/propuesta.md` (id nuevo = siguiente E libre) y entrega en un solo mensaje, en el orden de la sección 2 del manual: opinión · **por qué se pararía** (momento vivido · creencia equivocada · qué se juega · qué hará distinto; si falla una, se dice y se cambia de tema o de ángulo antes de seguir) · mensaje · 3 aperturas con mecanismos distintos y la elegida (imagen del fotograma 0, voz, texto, sonido; los 4 fallos) · guion escena a escena con duración · las 4 preguntas · revisión sí/no · fuentes · predicción de skip y de seguidores a 7 días.
 
 Pasa `/podar` al texto y después el agente `critico` (una vez); aplica sus notas con razón. Termina pidiendo el OK de Andrés (puerta 1). No construyas escenas ni renderices sin ese OK. No cambies reglas del manual ni teorías desde aquí: si algo te parece que debería cambiar, apúntalo como propuesta para el lunes en `docs/registro/decisiones.md`.
