@@ -22,21 +22,22 @@
  "escenas": [
   {
    "visual": "kApertura",
-   "texto": "No le pongas una piedra. Ese montón le dice al siguiente por dónde bajar.",
+   "texto": "No le pongas una piedra. Ni le quites una. Ese montón le dice al siguiente por dónde bajar.",
    "claves": [
     "piedra.",
+    "quites",
     "bajar."
    ],
    "tipo": "gancho"
   },
   {
    "tipo": "texto",
-   "visual": "kEs",
-   "texto": "Esto que ves es un hito. Marca caminos que casi no se ven: cuando dudas, ves uno… y sabes que vas bien.",
+   "visual": "kEs7",
+   "texto": "Marca caminos que casi no se ven. Cuando dudas, ves uno… y sabes que vas bien. Eso es un hito.",
    "claves": [
-    "hito.",
     "dudas,",
-    "bien."
+    "bien.",
+    "hito."
    ]
   },
   {
@@ -96,7 +97,7 @@
   {
    "tipo": "texto",
    "visual": "kEntonces",
-   "texto": "Pero eso son montones rituales. Los hitos que te guían no se tocan.",
+   "texto": "Pero eso son montones rituales. Los hitos que te guían no se tocan. Ni poner ni quitar.",
    "claves": [
     "rituales.",
     "tocan."

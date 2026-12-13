@@ -28,7 +28,7 @@
   {
    "nombre": "zas",
    "inicio": {
-    "escena": "kEs"
+    "escena": "kEs7"
    },
    "duracion": 0.4,
    "volumen": 0.35
@@ -36,7 +36,7 @@
   {
    "nombre": "clic",
    "inicio": {
-    "escena": "kEs",
+    "escena": "kEs7",
     "palabra": "bien."
    },
    "duracion": 0.4,

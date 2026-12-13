@@ -1,6 +1,6 @@
 # E107 · Hitos v7: «No la pongas» — gancho y cierre nuevos sobre E104 (13-dic)
 **Para qué:** aplicar el informe del 13-dic a «¿Le pones piedra o no?»: apertura de palanca de alcance y un solo mensaje. Tema de alcance (montaña/senderismo), no de nicho: se espera más vistas y pocos seguidores por vista.
-**Publicar:** como reel de prueba si E104 ya está publicado (no se parece: otra apertura, otro orden, otro cierre, voz de prueba); si E104 no se ha publicado, elegir **uno** de los dos para publicar normal.
+**Publicar:** vídeo del día (normal, voz de Danny), decidido por Andrés el 13-dic. Sustituye a E104, que no se publica.
 
 ## Qué cambia respecto a E104 v6
 - **Apertura:** primer plano de la mano con la piedra sobre el hito, resto oscurecido, «NO LA PONGAS» + ✗ (antes: patadón y «Esto en la montaña no se hace»).
@@ -9,10 +9,10 @@
 - **Rituales como segundo gancho:** «Y aun así, en tres sitios del mundo se hace a propósito.»
 - **Bucle:** el que sigue el hito modificado acaba en el camino equivocado (cierra la promesa de la frase 1).
 - **Cierre con envío:** «Mándaselo a quien siempre le añade una piedra.» (antes: pregunta en comentarios).
-- Voz de prueba. ~54 s (largo: recortar kEs o dSeLeen si se quiere < 48 s).
+- v2 (13-dic, comentarios de Andrés): apertura en 3 tiempos (NO LA PONGAS → NI LA QUITES → zoom atrás: el siguiente viene siguiendo los hitos); «Eso es un hito» solo cuando el hito ya se ve; llama más grande; insignia dorada «RITUALES»; el cortado se ve al final; mensaje «ni poner ni quitar». Voz de Danny. ~55 s (largo: recortar kEs o dSeLeen si se quiere < 48 s).
 
 ## Pie propuesto
-No le pongas una piedra a ese montón 🪨
+Ni le pongas ni le quites piedras a ese montón 🪨
 Es un hito: le dice al siguiente por dónde bajar cuando el camino casi no se ve. Si lo cambias, puede seguir un camino equivocado.
 Ojo: en Escocia, los Andes y la Cruz de Ferro sí se deja piedra… pero son montones rituales.
 Mándaselo a quien siempre añade una piedra 👇

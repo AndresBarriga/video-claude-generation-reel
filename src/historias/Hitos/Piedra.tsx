@@ -221,7 +221,7 @@ export const KAndes: React.FC<P> = ({ d, pal }) => {
         {f > fO - 4 && [[-60, -40], [30, -20], [90, -70], [-20, -110]].map(([dx, dy], i) => <ellipse key={i} cx={560 + dx} cy={1350 - 250 + 50 + dy * 0.3} rx={16} ry={8} transform={`rotate(${i * 40} ${560 + dx} ${1350 - 250 + 50 + dy * 0.3})`} fill="#4E8A32" stroke={T} strokeWidth={3} opacity={interpolate(f, [fO - 4 + i * 2, fO + i * 2], [0, 1], cl)} />)}
         {suelta > 0 && <g transform={`translate(${570} ${1350 - 250 - 12})`}><Roca rx={27 * 1.9} ry={14 * 1.9} seed="mano" tono="ocre" trazo={4} liquen={false} /></g>}
         <Colocador x={330} yb={1360} s={1.9} obj={[570, 1350 - 250 - 6 - 80 * (1 - baja)]} suelta={suelta} aspecto={{ ...EXC, chaqueta: "#B5332A", chaquetaSombra: "#7E2019", pelo: "#1E1A16", piel: "#B98058", pielSombra: "#94603D" }} mochila="#C8A23A" />
-        <Llama x={880} y={1520} s={1.15} t={f} />
+        <Llama x={850} y={1560} s={2.0} t={f} />
       </Fondo>
       <Tradiciones activa={1} k={f} />
       <Pegatina t="APACHETA" x={540} y={680} k={f - fA} fps={fps} tam={90} rot={-3} />
@@ -261,7 +261,9 @@ export const KEntonces: React.FC<P> = ({ d, pal }) => {
     <AbsoluteFill style={{ background: "#2E3A48" }}>
       <Tradiciones activa={3} k={f} />
       {[["ESCOCIA", "⛰️"], ["ANDES", "🦙"], ["CRUZ DE FERRO", "✝️"]].map(([t, e], i) => <Pegatina key={i} t={`${e} ${t}`} x={540} y={760 + i * 170} k={f - i * 3} fps={fps} fondo="#F6F1E7" tam={64} rot={i % 2 ? 3 : -3} />)}
-      <Stamp t="RITUALES" k={f - 10} fps={fps} c={VERDE} top={1350} />
+      {f >= 10 && <div style={{ position: "absolute", top: 1310, width: 1080, textAlign: "center", transform: `scale(${(1.5 - 0.5 * spring({ frame: f - 10, fps, config: { damping: 9, stiffness: 170 } })) * (1 + 0.03 * Math.sin(f / 3))}) rotate(-5deg)` }}>
+        <span style={{ fontFamily: F, fontWeight: 900, fontSize: 118, color: T, background: "linear-gradient(#FFE27A, #F2B233)", border: `10px solid ${T}`, borderRadius: 999, padding: "10px 60px", boxShadow: `0 0 60px #FFD54A, 8px 10px 0 ${T}` }}>✨ RITUALES ✨</span>
+      </div>}
     </AbsoluteFill>
   );
   const g = f - fH + 3;
@@ -286,20 +288,29 @@ const Senda: React.FC<{ x0: number; x1: number; a?: number }> = ({ x0, x1, a = 1
 
 // v7 (E107) · APERTURA nueva (palanca de alcance, informe 13-dic): primer plano cerrado de la mano con la piedra encima del hito,
 // el resto oscurecido (un solo sujeto, sin ruido) y «NO LA PONGAS» grande desde el fotograma 0. La mano baja despacio: no llega.
-export const KApertura: React.FC<P> = ({ d }) => {
+export const KApertura: React.FC<P> = ({ d, pal }) => {
   const { fps } = useVideoConfig(), f = useCurrentFrame();
-  const z = interpolate(f, [0, d], [3.0, 2.6], cl);
+  const fQ = pal("quites") ?? Math.round(d * 0.3), fS = pal("siguiente") ?? Math.round(d * 0.6);
+  const atras = Easing.inOut(Easing.cubic)(interpolate(f, [fS - 6, fS + 18], [0, 1], cl));
+  const z = 3.0 - 0.25 * Math.min(1, f / Math.max(1, fS)) - 1.55 * atras, cx = HX - 20 + 520 * atras, cy = GY - 150 - 60 * atras;
+  const sube = interpolate(f, [fQ - 2, fQ + 8], [0, 1], cl); // al decir «quites», la mano se aparta con la piedra
+  const viene = interpolate(f, [fS, d], [HX + 980, HX + 760], cl);
+  const vela = 1 - atras * 0.85;
   return (
     <AbsoluteFill>
-      <Cam cx={HX - 20} cy={GY - 150} z={z}>
-        <Paisaje cx={HX} />
-        <Senda x0={HX - 900} x1={HX + 900} />
+      <Cam cx={cx} cy={cy} z={z}>
+        <Paisaje cx={HX + 400} />
+        <Senda x0={HX - 900} x1={HX + 1500} />
         <HitoR x={HX} y={GY} s={1.6} seed="k" />
-        <Colocador x={HX - 190} yb={GY} obj={[HX + 6, GY + TOPE_H * 1.6 - 70 - 6 * Math.sin(f / 4) + 10 * Math.min(1, f / d)]} aspecto={EXC} mochila="#5B6B3A" />
+        <HitoR x={HX + 520} y={SUELO(HX + 520) + 30} s={1.1} seed="k2" />
+        <HitoR x={HX + 900} y={SUELO(HX + 900) + 30} s={0.9} seed="k3" />
+        <Colocador x={HX - 190} yb={GY} obj={[HX + 6 - 40 * sube, GY + TOPE_H * 1.6 - 70 - 6 * Math.sin(f / 4) - 90 * sube]} aspecto={EXC} mochila="#5B6B3A" />
+        {atras > 0 && <Andando x={viene} aspecto={NEREA} quien="simon" paso={f * 0.42} mira={-1} mochila="#5B6B3A" />}
       </Cam>
-      <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 45%, rgba(10,14,24,0) 28%, rgba(10,14,24,.88) 62%)" }} />
-      <div style={{ position: "absolute", left: 0, right: 0, top: 1290, textAlign: "center", fontFamily: F, fontWeight: 900, fontSize: 116, lineHeight: 1, color: "#fff", WebkitTextStroke: "8px #0A0E18", paintOrder: "stroke fill" }}>NO LA PONGAS</div>
-      <Stamp t="✗" k={f - 2} fps={fps} top={1440} tam={90} />
+      <div style={{ position: "absolute", inset: 0, opacity: vela, background: "radial-gradient(circle at 50% 45%, rgba(10,14,24,0) 28%, rgba(10,14,24,.88) 62%)" }} />
+      <div style={{ position: "absolute", left: 0, right: 0, top: 1290, textAlign: "center", fontFamily: F, fontWeight: 900, fontSize: 116, lineHeight: 1, color: "#fff", WebkitTextStroke: "8px #0A0E18", paintOrder: "stroke fill" }}>{f < fQ ? "NO LA PONGAS" : "NI LA QUITES"}</div>
+      {f >= fS && <Pegatina t="EL SIGUIENTE VA POR AQUÍ →" x={540} y={1490} k={f - fS} fps={fps} fondo={AMA} tam={58} rot={-2} />}
+      {f < fS && <Stamp t="✗" k={f < fQ ? f - 2 : f - fQ} fps={fps} top={1440} tam={90} />}
     </AbsoluteFill>
   );
 };
@@ -311,7 +322,7 @@ export const KLia: React.FC<P> = ({ d, pal }) => {
   const { fps } = useVideoConfig(), f = useCurrentFrame(), fC = pal("confundir") ?? Math.round(d * 0.25), fE = pal("equivocado") ?? Math.round(d * 0.6);
   const mod = interpolate(f, [2, fC], [0, 1], cl);
   const u = Easing.inOut(Easing.quad)(interpolate(f, [fC + 4, d - 6], [0, 1], cl));
-  const xN = HX - 520 + u * 1250, cx = HX + 120 + u * 320;
+  const xN = HX - 520 + u * 1400, cx = HX + 120 + u * 620;
   return (
     <AbsoluteFill>
       <Cam cx={cx} cy={GY - 220} z={1.35}>
@@ -328,6 +339,7 @@ export const KLia: React.FC<P> = ({ d, pal }) => {
       </Cam>
       <Pegatina t="MODIFICADO" x={540} y={600} k={f - 4} fps={fps} fondo="#fff" tam={70} rot={-4} />
       {f >= fE && <Stamp t="✗ CAMINO EQUIVOCADO" k={f - fE} fps={fps} top={1420} tam={80} />}
+      {u > 0.85 && <Pegatina t="⚠ CORTADO" x={800} y={740} k={Math.round((u - 0.85) * 60)} fps={fps} fondo={ROJO} c="#fff" tam={64} rot={4} />}
     </AbsoluteFill>
   );
 };
@@ -413,8 +425,14 @@ export const KCta7: React.FC<P> = ({ d }) => {
         <Colocador x={HX - 175} yb={GY} obj={[HX + 4, GY + TOPE_H * 1.4 - 70 - 8 * Math.sin(f / 4)]} aspecto={IKER} />
         <Colocador x={HX + 175} yb={GY} mira={-1} quien="simon" piedra={false} inclina={14} obj={[HX + 34, GY + TOPE_H * 1.4 - 50 - 8 * Math.sin(f / 4)]} aspecto={NEREA} mochila="#5B6B3A" />
       </Cam>
-      <Pegatina t="✗ NO LA PONGAS" x={540} y={560} k={f - 1} fps={fps} fondo={ROJO} c="#fff" tam={80} rot={-3} />
+      <Pegatina t="✗ NI PONER NI QUITAR" x={540} y={560} k={f - 1} fps={fps} fondo={ROJO} c="#fff" tam={80} rot={-3} />
       <Chip texto="Mándaselo a quien siempre añade una piedra" tam={40} k={interpolate(f, [4, 12], [0, 1], cl)} top={1520} />
     </AbsoluteFill>
   );
+};
+
+// v7 (E107) · «Marca caminos que casi no se ven…» con la etiqueta «ESTO ES UN HITO» solo cuando el hito ya está en pantalla.
+export const KEs7: React.FC<P> = (p) => {
+  const { fps } = useVideoConfig(), f = useCurrentFrame(), fH = p.pal("hito.") ?? Math.round(p.d * 0.85);
+  return <AbsoluteFill><DVasBien {...p} />{f >= fH - 2 && <Pegatina t="ESTO ES UN HITO" x={540} y={760} k={f - fH + 2} fps={fps} tam={80} rot={-3} />}</AbsoluteFill>;
 };
