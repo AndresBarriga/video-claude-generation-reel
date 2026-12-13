@@ -492,3 +492,5 @@ Material o cuerpo (alcance, menos seguidores): pies de gato con juanetes o pie a
 
 - **«Pon la mano plana: no puedes»** (Andrés, 13-dic): reto al espectador escalador; la mano se cierra sola (dedos que no se estiran del todo tras años de regletas). Verificar antes: qué es (acortamiento de flexores o contractura en flexión de los dedos en escaladores veteranos, estudios de manos de escaladores) y si es normal o señal de algo. Formato reto, como E108.
 - **Longevidad:** Andrés tiene datos reales de escaladores mayores; preparar con él.
+
+- **Nudo al final de la cuerda, por la puerta rocódromo/roca** (Andrés, 13-dic, visto en @betaclimblab «¿Te llega la cuerda?»): «en el rocódromo te sobra, en la roca no te llega». Ojo: «la cuerda se acaba» trajo 1,5 seg/1K; entrar por la comparación, no por el accidente. Estilo de @betaclimblab (luz de atardecer, capas, cifras pegadas a la cuerda) descartado por ahora: encarece el proceso (Andrés).

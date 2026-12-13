@@ -16,14 +16,15 @@
 ## Esta semana (14–20 dic · propuesta, decide Andrés)
 **Un vídeo nuevo cada día; las republicaciones y pruebas son extra y no cuentan** (Andrés, 13-dic).
 - **Dom 13**: Hitos «Ni la pongas ni la quites» (E107) vídeo del día (alcance, a sabiendas). Antebrazos «No es fuerza» (E106) como prueba vs E82: leer el miércoles a 72 h (skip, guardados, envíos).
-Temas elegidos de `docs/ideas/evaluacion-2026-12-13.md` (todas las ideas abiertas pasadas por «¿le importa? ¿no lo sabe ya?»):
-- **Lun 14 · compañero** — «La palabra que te puede tirar al suelo» (malentendido al bajar; comandos España/Latinoamérica).
-- **Mar 15 · cuerpo** — «Tus músculos ya pueden. Tus dedos todavía no» (tendón vs músculo, poleas).
-- **Mié 16 · compañero** — «En polea también llegas al suelo» (+ lectura de Antebrazos).
-- **Jue 17 · alcance (1 de 4)** — «Misma mochila. Mismo peso.» (E105, aprobado).
-- **Vie 18 · técnica** — «Desplome: te cuelgan las caderas».
-- **Sáb 19 · cuerpo** — «Mito: después de los 40».
-- **Dom 20 · compañero** — «Dónde se pone el asegurador en las primeras chapas».
+Replanificada con Andrés el 13-dic por la noche: **semana para sorprender** tras una semana mala y temas repetidos (caídas); más alcance de lo normal a sabiendas, medido por guardados y envíos. Si traen vistas y no seguidores, el lunes 21 se vuelve a seguridad.
+- **Lun 14 · cuerpo/reto** — «¿Tienes el físico de un escalador?» (E108, hecho; copia de @elprofefibra).
+- **Mar 15 · compañero** — «Dónde te pones al asegurar» (E109, propuesta: 3 momentos de la vía + desplome; clase que comparten monitores).
+- **Mié 16 · cuerpo/reto** — «Pon la mano plana: no puedes» (verificar qué es antes). + lectura de Antebrazos.
+- **Jue 17 · alcance** — «Tiene 80 años y escala más duro que tú» (longevidad; caso real verificado + estudios de fuerza, agarre, equilibrio y caídas en mayores; después del de agarre).
+- **Vie 18 · alcance** — «Misma mochila. Mismo peso.» (E105, aprobado).
+- **Sáb 19 · cuerpo** — Codo del escalador (primero de la serie de dolores).
+- **Dom 20 · compañero** — «La palabra que te puede tirar al suelo» (AAC: Bishop, Hearn, Virginia; respaldo comprobado).
+Reserva: nudo al final de la cuerda por la puerta rocódromo/roca («en el rocódromo te sobra, en la roca no te llega», visto en @betaclimblab) · tus músculos ya pueden, tus dedos no · en polea también llegas al suelo · desplome: te cuelgan las caderas.
 Siguientes: leer la vía · factor de caída · llegas al nudo y no tocas el suelo.
 Cada uno con un mecanismo de gancho distinto y su `molde_gancho` en `maestra.csv`.
 
