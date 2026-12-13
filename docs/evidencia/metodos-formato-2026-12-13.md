@@ -57,3 +57,19 @@ Fuente: radar del 13-dic en modo solo-cuentas (`datos/radar.json`, `radar/`). 9 
 - Ritmo: contar cambios visuales cada 10 s en nuestros 10 últimos y en los próximos (T12).
 - Probar el molde «orden contra el instinto + N reglas» en 2-3 vídeos y comparar skip y seguidores/1K con la mediana (29 % · 3,0).
 - Falta vídeo de 22 virales: si Andrés graba la pantalla de 3-4 (curiosotactico, yanoloverasigual, pordentro.origen), se analizan igual.
+
+## Avance 13-dic 11:20 · nuestros guiones: mejor tercio de skip vs peor tercio (41 guiones, skip a 7 días)
+| | Mejor tercio (n=13) | Peor tercio (n=14) |
+|---|---|---|
+| Skip mediano | 24,0 % | 35,0 % |
+| Duración | 44 s | 43,5 s |
+| Escenas | 9 | 9 |
+| s por frase | 2,8 | 3,1 |
+| Palabras por segundo | 2,6 | 2,7 |
+| Número en la 1.ª frase | 3/13 | 0/14 |
+| Pregunta en la 1.ª frase | 0/13 | 2/14 (39-41 %) |
+- **El ritmo del guion no explica el skip:** duración, escenas y segundos por frase son casi iguales. Lo que cambia es **qué dice y qué se ve en la primera frase**.
+- Mejores aperturas: escena concreta con algo en juego que entiende cualquiera (150 € en zapatos que duelen; tu mejor amigo cuelga de tu cuerda; la acusaron de dejar morir a su novia; te caes dos metros y te para en seco; sin cuerda…).
+- Peores: pregunta (¿Miedo a caer?, ¿Se te abre la mano?), procedimiento o detalle técnico (le estás dando cuerda; tu grigri se bloquea; arqueas una regleta y… polea), onomatopeya abstracta («Crac.»), contexto de historia en tercera persona («Veían una punta de la cuerda…»).
+- Jerga en la 1.ª frase: sin efecto claro (28,4 vs 29,0 %), pero «cuerda» está en casi todas; no concluyente.
+- Coincide con los virales de fuera: abren con lo que está en juego para ti en una frase y nunca con una pregunta de examen. Falta comparar lo **visual** (fotograma 0, cambios por 10 s), que llega con la ejecución de nuestros 20 reels.
