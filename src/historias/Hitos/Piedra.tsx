@@ -96,39 +96,51 @@ const Fondo: React.FC<{ cielo: [string, string]; montes: string; nieve?: boolean
 
 // 1 · «Esto en la montaña no se hace.» Frame 0 = impacto de la patada: piedras saltando, polvo, temblor.
 export const KGancho: React.FC<P> = () => {
-  const { fps } = useVideoConfig(), f = useCurrentFrame(), t = f + 3;
-  const ang = 24 + 26 * (1 - Math.exp(-t / 5)), sh = 16 * Math.exp(-f / 5);
+  const { fps } = useVideoConfig(), f = useCurrentFrame(), IMP = 9, t = f - IMP + 2; // fotogramas 0–8: hito entero y la pierna cogiendo carrerilla
+  const pre = Math.min(1, f / IMP), ang = f < IMP ? 9 + 15 * Math.pow(pre, 2.2) : 24 + 26 * (1 - Math.exp(-t / 5));
+  const g = f - IMP, sh = g >= 0 ? 16 * Math.exp(-g / 5) : 0;
+  const snap = interpolate(g, [0, 3], [0, 1], cl);
   return (
     <AbsoluteFill>
-      <Cam cx={HX + 60} cy={GY - 160} z={2.3} dx={sh * Math.sin(f * 2.3)} dy={sh * Math.cos(f * 1.7)}>
+      <Cam cx={lerpN(HX - 120, HX + 60, snap)} cy={GY - 160} z={lerpN(1.75, 2.3, snap) + (g < 0 ? f * 0.01 : 0)} dx={sh * Math.sin(f * 2.3)} dy={sh * Math.cos(f * 1.7)}>
         <Paisaje cx={HX} />
         <HitoR x={HX} y={GY} s={1.6} patada={t} seed="k" />
-        {/* polvo */}
-        {Array.from({ length: 9 }, (_, i) => { const a = -Math.PI * (0.1 + 0.8 * (i / 8)), u = t / 18; return <circle key={i} cx={HX + Math.cos(a) * 140 * u * 1.6 + 20} cy={GY - 6 + Math.sin(a) * 50 * u} r={(18 + i % 3 * 8) * (0.6 + u)} fill="#E8DFD0" opacity={Math.max(0, 0.75 - u * 0.6)} />; })}
-        {/* estallido del golpe */}
-        {f < 7 && <path d={Array.from({ length: 16 }, (_, i) => { const a = (i / 16) * Math.PI * 2, r = i % 2 ? 40 : 95; return `${i ? "L" : "M"}${HX - 40 + Math.cos(a) * r * (1 + f * 0.12)} ${GY - 140 + Math.sin(a) * r * (1 + f * 0.12)}`; }).join(" ") + " Z"} fill="#FFE16A" stroke={T} strokeWidth={5} opacity={1 - f / 7} />}
-        <PiernaBota hx={HX - 560} hy={GY - 900} largo={830} ang={ang} s={0.72} estela={Math.exp(-f / 5)} />
+        {g >= 0 && Array.from({ length: 9 }, (_, i) => { const a = -Math.PI * (0.1 + 0.8 * (i / 8)), u = t / 18; return <circle key={i} cx={HX + Math.cos(a) * 140 * u * 1.6 + 20} cy={GY - 6 + Math.sin(a) * 50 * u} r={(18 + i % 3 * 8) * (0.6 + u)} fill="#E8DFD0" opacity={Math.max(0, 0.75 - u * 0.6)} />; })}
+        {g >= 0 && g < 7 && <path d={Array.from({ length: 16 }, (_, i) => { const a = (i / 16) * Math.PI * 2, r = i % 2 ? 40 : 95; return `${i ? "L" : "M"}${HX - 40 + Math.cos(a) * r * (1 + g * 0.12)} ${GY - 140 + Math.sin(a) * r * (1 + g * 0.12)}`; }).join(" ") + " Z"} fill="#FFE16A" stroke={T} strokeWidth={5} opacity={1 - g / 7} />}
+        <PiernaBota hx={HX - 560} hy={GY - 900} largo={830} ang={ang} s={0.72} estela={g < 0 ? pre * 0.8 : Math.exp(-g / 5)} />
       </Cam>
-      <Stamp t="✗ ESTO NO" k={f + 6} fps={fps} />
+      {g < 0 && <Pegatina t="HITO" x={760} y={700} k={f + 4} fps={fps} fondo="#fff" tam={70} rot={5} />}
+      <Stamp t="✗ ESTO NO" k={g + 1} fps={fps} />
     </AbsoluteFill>
   );
 };
 
 // 2 · «¿Pero ponerle una piedra encima? Mucha gente lo hace. ¿Está bien o no? Te lo explico, y tiene más historia de lo que crees.»
 export const KPregunta: React.FC<P> = ({ d, pal }) => {
-  const { fps } = useVideoConfig(), f = useCurrentFrame(), fE = pal("bien") ?? Math.round(d * 0.45), fX = pal("explico,") ?? Math.round(d * 0.65);
-  const baja = interpolate(f, [2, 22], [0, 1], { ...cl, easing: Easing.out(Easing.cubic) });
-  const H = HitoR, PY = GY + TOPE_H * 1.6 - 15;
+  const { fps } = useVideoConfig(), f = useCurrentFrame();
+  const fG = pal("gente") ?? Math.round(d * 0.3), fE = pal("bien") ?? Math.round(d * 0.45), fX = pal("historia") ?? Math.round(d * 0.75);
+  const baja = interpolate(f, [2, 20], [0, 1], { ...cl, easing: Easing.out(Easing.cubic) }), suelta = interpolate(f, [fG - 4, fG + 8], [0, 1], cl);
+  const PY = GY + TOPE_H * 1.6 - 15, s = 1.25;
+  // «mucha gente»: tras soltar la suya, entran más piedras de otros (manos fuera de cuadro no: caen desde la mano del que pasa, en cortes rápidos)
+  const otros: number[] = [];
+  const flip = f >= fE && f < fX ? Math.floor((f - fE) / 5) % 2 : -1;
   return (
     <AbsoluteFill>
-      <Cam cx={HX - 40} cy={GY - 230} z={interpolate(f, [0, d], [1.75, 1.95], cl)}>
+      <Cam cx={HX - 40 + interpolate(f, [fG, fX], [0, 60], cl)} cy={GY - 230} z={interpolate(f, [0, d], [1.75, 2.05], cl)}>
         <Paisaje cx={HX} />
-        <H x={HX} y={GY} s={1.6} seed="k" />
-        <Colocador x={HX - 190} yb={GY} obj={[HX + 6, PY - 90 * (1 - baja)]} aspecto={EXC} mochila="#5B6B3A" />
+        <HitoR x={HX} y={GY} s={1.6} seed="k" />
+        {suelta > 0 && <g transform={`translate(${HX + 6 + 2 * s} ${PY - 3 * s})`}><Roca rx={27 * s} ry={14 * s} seed="mano" tono="ocre" trazo={4} liquen={false} /></g>}
+        {otros.map((k, i) => k > 0 ? <g key={i} transform={`translate(${HX + [-14, 18, 2][i]} ${PY - 3 * s - 26 - i * 22 - 80 * (1 - k)})`}><Roca rx={[22, 18, 14][i]} ry={[11, 10, 8][i]} seed={`otro${i}`} tono={(["gris", "caliza", "oscura"] as const)[i]} trazo={4} /></g> : null)}
+        <Colocador x={HX - 190} yb={GY} obj={[HX + 6, PY - 90 * (1 - baja)]} suelta={suelta} aspecto={EXC} mochila="#5B6B3A" />
       </Cam>
       <Pegatina t="¿PIEDRA ENCIMA?" x={540} y={1250} k={f - 6} fps={fps} tam={76} rot={-4} />
-      <Pegatina t="¿SÍ O NO?" x={540} y={1470} k={f - fE} fps={fps} fondo={AMA} tam={110} rot={3} />
-      {f > fX && <Chip texto="📜 tiene historia" tam={52} k={interpolate(f, [fX, fX + 8], [0, 1], cl)} top={1660} />}
+      {otros.map((k, i) => k > 0 && f < fE + 4 ? <Pegatina key={i} t="+1" x={[700, 820, 760][i]} y={[760, 680, 600][i]} k={f - fG - 8 - i * 7} fps={fps} fondo="#fff" tam={60} rot={[6, -6, 3][i]} /> : null)}
+      {f >= fG && f < fE && <Pegatina t="MUCHA GENTE" x={300} y={680} k={f - fG} fps={fps} fondo="#fff" tam={58} rot={-6} />}
+      {flip >= 0 && <Stamp t={flip ? "✗ ¿MAL?" : "✓ ¿BIEN?"} k={2 + ((f - fE) % 5)} fps={fps} c={flip ? ROJO : VERDE} top={1430} />}
+      {f >= fX && <div style={{ position: "absolute", top: 1420, width: 1080, display: "flex", justifyContent: "center", gap: 18 }}>
+        {[["⛰️", "ESCOCIA"], ["🦙", "ANDES"], ["✝️", "SANTIAGO"]].map(([e, t], i) => { const k = spring({ frame: f - fX - i * 4, fps, config: { damping: 10 } }); return <div key={i} style={{ transform: `scale(${k}) rotate(${(i - 1) * 4}deg)`, background: "#F6F1E7", border: `7px solid ${T}`, borderRadius: 22, padding: "10px 16px", boxShadow: `6px 7px 0 ${T}`, textAlign: "center", fontFamily: F, fontWeight: 900, color: T }}><div style={{ fontSize: 70 }}>{e}</div><div style={{ fontSize: 30 }}>{t}</div></div>; })}
+      </div>}
+      {f >= fX && <Chip texto="📜 tiene historia" tam={50} k={interpolate(f, [fX, fX + 8], [0, 1], cl)} top={1690} />}
     </AbsoluteFill>
   );
 };
@@ -244,7 +256,7 @@ const lerpN = (a: number, b: number, t: number) => a + (b - a) * t;
 // 10 · «Pero eso son montones rituales. ¿Y en un hito de camino? Ni una.»: primero las tres tradiciones agrupadas como
 //      RITUALES; luego el excursionista con la piedra en alto sobre un hito de camino y el sello «NI UNA ✗».
 export const KEntonces: React.FC<P> = ({ d, pal }) => {
-  const { fps } = useVideoConfig(), f = useCurrentFrame(), fH = pal("hito") ?? Math.round(d * 0.45), fN = pal("ni") ?? Math.round(d * 0.8);
+  const { fps } = useVideoConfig(), f = useCurrentFrame(), fH = pal("hitos") ?? Math.round(d * 0.5), fN = pal("tocan.") ?? Math.round(d * 0.85);
   if (f < fH - 3) return (
     <AbsoluteFill style={{ background: "#2E3A48" }}>
       <Tradiciones activa={3} k={f} />
@@ -262,7 +274,7 @@ export const KEntonces: React.FC<P> = ({ d, pal }) => {
         <Colocador x={HX - 190} yb={GY} obj={[HX + 6, GY + TOPE_H * 1.6 - 70 - 6 * Math.sin(f / 4)]} aspecto={EXC} mochila="#5B6B3A" />
       </Cam>
       <Pegatina t="HITO DE CAMINO" x={540} y={600} k={g} fps={fps} fondo="#fff" tam={70} rot={-3} />
-      <Stamp t="✗ NI UNA" k={f - fN} fps={fps} top={1400} />
+      <Stamp t="✗ NO SE TOCAN" k={f - fN} fps={fps} top={1400} />
     </AbsoluteFill>
   );
 };
@@ -345,7 +357,7 @@ export const KCta: React.FC<P> = ({ d }) => {
         <Colocador x={HX + 175} yb={GY} mira={-1} quien="simon" piedra={false} inclina={14} obj={[HX + 34, GY + TOPE_H * 1.4 - 50 - 8 * Math.sin(f / 4)]} aspecto={NEREA} mochila="#5B6B3A" />
         
       </Cam>
-      <Pegatina t="¿TÚ LE PONÍAS PIEDRA?" x={540} y={560} k={f - 1} fps={fps} fondo={AMA} tam={74} rot={-3} />
+      <Pegatina t="¿AÑADÍAS PIEDRAS" x={540} y={520} k={f - 1} fps={fps} fondo={AMA} tam={72} rot={-3} /><Pegatina t="SIN SABERLO?" x={540} y={640} k={f - 4} fps={fps} fondo={AMA} tam={72} rot={2} />
       <Pegatina t="SÍ 🪨" x={330} y={1460} k={f - 8} fps={fps} fondo={VERDE} c="#fff" tam={90} rot={-5} />
       <Pegatina t="NO 🙅" x={750} y={1460} k={f - 12} fps={fps} fondo={ROJO} c="#fff" tam={90} rot={5} />
       <Chip texto="Dímelo en comentarios 👇" tam={54} k={interpolate(f, [Math.round(d * 0.4), Math.round(d * 0.4) + 8], [0, 1], cl)} top={1640} />

@@ -33,7 +33,7 @@
    "visual": "kPregunta",
    "texto": "¿Pero ponerle una piedra encima? Mucha gente lo hace. ¿Está bien o no? Tiene más historia de lo que crees.",
    "claves": [
-    "piedra",
+    "gente",
     "bien",
     "historia"
    ]
@@ -41,7 +41,7 @@
   {
    "tipo": "texto",
    "visual": "kEs",
-   "texto": "Esto es un hito. Marca caminos que casi no se ven: cuando dudas, ves uno… y sabes que vas bien.",
+   "texto": "Esto que ves es un hito. Marca caminos que casi no se ven: cuando dudas, ves uno… y sabes que vas bien.",
    "claves": [
     "hito.",
     "dudas,",
@@ -51,11 +51,11 @@
   {
    "tipo": "texto",
    "visual": "dSeLeen",
-   "texto": "Se leen así: desde uno, busca el siguiente. Y si miras atrás y ya no ves el anterior, puede que te hayas salido.",
+   "texto": "Se leen así: desde uno, busca el siguiente. Y si dejas de encontrar hitos, puede que te hayas salido del camino.",
    "claves": [
     "busca",
-    "atrás",
-    "salido."
+    "dejas",
+    "salido"
    ]
   },
   {
@@ -106,17 +106,17 @@
   {
    "tipo": "texto",
    "visual": "kEntonces",
-   "texto": "Pero eso son montones rituales. ¿Y en un hito de camino? Ni una.",
+   "texto": "Pero ojo: una cosa son los montones rituales y otra los hitos que te guían por la montaña. Esos no se tocan.",
    "claves": [
-    "rituales.",
-    "hito",
-    "una."
+    "rituales",
+    "hitos",
+    "tocan."
    ]
   },
   {
    "tipo": "texto",
    "visual": "kLia",
-   "texto": "Si lo modificas, puedes confundir a quien venga detrás: puede seguir un camino equivocado pensando que está siguiendo una señal.",
+   "texto": "Si los modificas, puedes confundir a quien venga detrás: puede seguir un camino equivocado pensando que está siguiendo una señal.",
    "claves": [
     "confundir",
     "equivocado"
@@ -135,9 +135,9 @@
   {
    "tipo": "cierre",
    "visual": "kCta",
-   "texto": "¿Tú le ponías piedra? Dímelo en comentarios.",
+   "texto": "¿Y tú? ¿Eras de los que añadían piedras sin saberlo?",
    "claves": [
-    "comentarios."
+    "saberlo?"
    ]
   }
  ],

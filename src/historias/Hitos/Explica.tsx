@@ -5,6 +5,7 @@ import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig, Easing, spring } from "remotion";
 import { Chip } from "../../piezas/kit";
 import { Paisaje, Hito, Gnomo, Lagartija, Andando, SUELO, IKER, NEREA, VERDE, AMA, ROJO, T, F, cl, lerp, ease, type P } from "./comun";
+import { HitoR } from "./rocas";
 import { Pegatina, Caracol, Escarabajo, Mirada, ParedSector, SECTOR } from "./piezas";
 
 const HX = 1200; // el hito protagonista
@@ -111,9 +112,9 @@ export const DVasBien: React.FC<P> = ({ d, pal }) => {
 // 4 · «Y se leen así: al llegar a uno, busca el siguiente antes de avanzar. Y de vez en cuando, mira atrás: si ya no ves el
 //     anterior, te has salido.»: tarjeta con dos reglas e iconos que se marcan.
 export const DSeLeen: React.FC<P> = ({ d, pal }) => {
-  const { fps } = useVideoConfig(), f = useCurrentFrame(), f1 = pal("busca") ?? Math.round(d * 0.25), f2 = pal("atrás:") ?? Math.round(d * 0.6), f3 = pal("salido.") ?? Math.round(d * 0.9);
+  const { fps } = useVideoConfig(), f = useCurrentFrame(), f1 = pal("busca") ?? Math.round(d * 0.25), f2 = pal("dejas") ?? Math.round(d * 0.6), f3 = pal("salido") ?? Math.round(d * 0.85);
   const v1 = interpolate(f, [f1, f1 + 14], [0, 1], cl), v2 = interpolate(f, [f2, f2 + 14], [0, 1], cl);
-  const H = (x: number, y: number, s = 1, o = 1) => <g opacity={o} transform={`translate(${x} ${y}) scale(${s})`}>{[[0, 0, 40, 16], [-3, -28, 32, 13], [4, -50, 24, 10], [-1, -66, 16, 7]].map(([a, b, rx, ry], i) => <ellipse key={i} cx={a} cy={b} rx={rx} ry={ry} fill={["#9C948A", "#B5ADA2", "#8C857B", "#C2BBB1"][i]} stroke={T} strokeWidth={5} />)}</g>;
+  const H = (x: number, y: number, s = 1, o = 1) => <g opacity={o}><HitoR x={x} y={y + 16} s={0.62 * s} seed={`sl${x}`} /></g>;
   return (
     <AbsoluteFill style={{ background: "#2E3A48" }}>
       <Rot t="SE LEEN ASÍ" k={f + 4} top={330} tam={96} c={AMA} />
@@ -124,9 +125,10 @@ export const DSeLeen: React.FC<P> = ({ d, pal }) => {
         {v1 >= 1 && <text x={760} y={120} fontFamily={F} fontWeight={900} fontSize={90} fill={VERDE}>✓</text>}
       </Tarjeta>
       <Tarjeta k={f - f2 + 4} fps={fps} y={1290} h={430}>
-        <text x={40} y={70} fontFamily={F} fontWeight={900} fontSize={46} fill={T}>2 · MIRA ATRÁS</text>
-        {H(700, 330)}{H(160, 300, 0.85, f > f3 - 4 ? 0.15 : 1)}
-        <Mirada a={[660, 240]} b={[170, 250]} k={v2} c={f > f3 - 4 ? ROJO : VERDE} />
+        <text x={40} y={70} fontFamily={F} fontWeight={900} fontSize={46} fill={T}>2 · ¿YA NO ENCUENTRAS MÁS?</text>
+        {H(160, 330)}
+        <Mirada a={[200, 240]} b={[690, 250]} k={v2} c={ROJO} />
+        {v2 > 0.6 && <text x={700} y={300} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={130} fill="#B9B1A3" transform={`rotate(${Math.sin(f / 4) * 8} 700 260)`}>?</text>}
         {f > f3 - 4 && <text x={450} y={392} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={38} fill={ROJO}>¿NO LO VES? PUEDE QUE TE HAYAS SALIDO</text>}
       </Tarjeta>
     </AbsoluteFill>
@@ -151,9 +153,27 @@ export const DAprox: React.FC<P> = ({ d, pal }) => {
         <Andando x={xI + 130} aspecto={NEREA} quien="simon" paso={f * 0.42 + 1.4} mira={-1} />
       </Cam>
       <Pegatina t="APROXIMACIÓN" x={540} y={560} k={f - 2} fps={fps} tam={70} />
-      <Pegatina t="VAS BIEN AL SECTOR ✓" x={540} y={1470} k={f - fH + 2} fps={fps} fondo={VERDE} c="#fff" tam={66} rot={-3} />
+      <Guia k={f - 10} fps={fps} marca={interpolate(f, [fH - 10, fH + 4], [0, 1], cl)} />
+      <Pegatina t="VAS BIEN AL SECTOR ✓" x={700} y={1420} k={f - fH + 2} fps={fps} fondo={VERDE} c="#fff" tam={66} rot={-3} />
     </AbsoluteFill>
   );
+};
+
+/** Página de guía de escalada (genérica, inventada): croquis del sector y la aproximación con «sigue los hitos» subrayado. */
+const Guia: React.FC<{ k: number; fps: number; marca: number }> = ({ k, fps, marca }) => {
+  if (k < 0) return null;
+  const s = spring({ frame: k, fps, config: { damping: 12 } });
+  return <div style={{ position: "absolute", left: 70, top: 1560, width: 440, background: "#F7F4EE", border: `8px solid ${T}`, borderRadius: 18, padding: "14px 18px", boxShadow: `7px 8px 0 ${T}`, fontFamily: F, color: T, transform: `rotate(-3deg) scale(${s})`, transformOrigin: "bottom left" }}>
+    <div style={{ fontWeight: 900, fontSize: 26, letterSpacing: 1.5, color: "#8A8274" }}>GUÍA · SECTOR</div>
+    <svg viewBox="0 0 400 150" width={400} height={150}>
+      <rect x={0} y={0} width={400} height={150} fill="#ECE6DA" rx={8} />
+      <path d="M20 135 Q80 120 120 100 T220 70 T330 30" stroke={T} strokeWidth={4} strokeDasharray="10 8" fill="none" />
+      {[[120, 100], [220, 70]].map(([x, y], i) => <path key={i} d={`M${x - 10} ${y} L${x} ${y - 18} L${x + 10} ${y} Z`} fill="#8A8274" stroke={T} strokeWidth={3} />)}
+      <rect x={20} y={124} width={26} height={18} fill="#3A7BD5" stroke={T} strokeWidth={3} /><text x={33} y={139} textAnchor="middle" fontSize={14} fontWeight={900} fill="#fff" fontFamily={F}>P</text>
+      <path d="M320 10 L390 10 L390 60 L330 60 Z" fill="#C9B79A" stroke={T} strokeWidth={3} />
+    </svg>
+    <div style={{ fontWeight: 700, fontSize: 28, marginTop: 6, lineHeight: 1.25 }}>Aprox. 20 min. Cuando se pierda el sendero, <span style={{ background: `linear-gradient(transparent 55%, ${AMA} 55%)`, backgroundSize: `${marca * 100}% 100%`, backgroundRepeat: "no-repeat", fontWeight: 900 }}>sigue los hitos</span>.</div>
+  </div>;
 };
 
 // 6 · «Y muchas guías los usan de referencia para la bajada, cuando ya no ves nada.»: página de reseña con la referencia
