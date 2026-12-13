@@ -118,3 +118,9 @@ Lo vigente está resumido en `docs/estado.md`.
 - 2026-12-10 (Andrés) · Ganchos: los moldes son menú, no plantilla; 1 de cada 4 fuera de moldes con predicción de skip apuntada; nunca dos seguidos con el mismo molde. Reconocimiento > instrucción, imagen primero, sonido como gancho a probar. POV no por defecto. Fondo oscuro: secundario, no prioridad.
 - 2026-12-10 (Andrés) · Limpieza del sistema tras auditoría independiente (docs/evidencia/auditoria-2026-12-10.md): manual único docs/manual.md (reglas duras + oficio, sin cifras), docs/teorias.md (lo que dicen los datos, con estado), datos/maestra.csv (una fila por reel, seguidores reales). Archivados en archivo/docs-2026-12-10/: manual antiguo, hipótesis, resultados y análisis con seguidores estimados. Sin rúbrica; crítico como editor. El sistema solo se cambia en la revisión de los lunes. La prueba de 3 categorías se sustituye por acumular y comparar con muestra.
 - 2026-12-10 (Andrés) · Crítico relajado: práctico, no pedante; «obligatorio» solo para errores reales de hecho o seguridad; máx. 2 notas.
+
+## 13-dic · Revisión de estrategia adelantada (sustituye a la del lunes 14)
+- Andrés: la revisión se hace hoy; la automática del lunes 14 no se ejecuta.
+- Entran en `teorias.md`: T2 y T11 pasan a sólidas (tema que se guarda/envía; guardados/1K como métrica semanal), T10 reescrita (republicar ganadores una vez), T7 sube (molde repetido), T12/T14 actualizadas, T15 audiencia, T16 fondo oscuro descartado.
+- Manual: solo cambios de proceso (preguntar «¿a quién se lo manda y qué guarda?», no repetir molde ni tema sin otra puerta, fotograma 0 como probable, pruebas para republicar/comparar, medir guardados y envíos, pie con «Guárdalo», vocabulario para Latinoamérica). Andrés: «las normas no son absolutas» → van con su nivel de confianza.
+- Corrección de Andrés: el skip no tiene número objetivo; se baja todo lo posible dentro de un tema que se envíe.

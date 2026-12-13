@@ -46,9 +46,10 @@ Pasa `/podar` al texto antes de enseñarlo.
 Tres canales a la vez: **imagen** (fotograma 0), **voz** (1.ª frase), **texto** en pantalla. Tiene que entenderse sin sonido.
 - **De dónde salen:** nuestros vídeos que funcionaron · las fichas del radar (`radar/<cuenta-id>/gemini.json` y `analisis.md`: qué hacen los vídeos que multiplican su media) · el banco de inspiración (`docs/evidencia/banco-ganchos.md`, `banco-100-ganchos-2026-12-10.md`). Se copia el mecanismo, no la frase.
 - **Mecanismos (ejemplos, no una lista cerrada: vale cualquier otro que encaje con el tema):** escena que el espectador ha vivido · consecuencia ya ocurriendo · cifra que choca con algo cotidiano · dilema con coste · comparación lado a lado · frase que el escalador dice o piensa · pregunta que describe lo que estás haciendo · reatribución («no es X: es Y») **encima de la imagen del problema** · imagen sola sin voz al principio.
-- **Variedad:** 3 aperturas con mecanismos distintos por vídeo; nunca dos vídeos seguidos con el mismo; **uno de cada cuatro, fuera del menú** (como «180 € para sufrir»), con la predicción de skip apuntada.
+- **Variedad:** 3 aperturas con mecanismos distintos por vídeo; nunca dos vídeos seguidos con el mismo (se apunta `molde_gancho` en `maestra.csv` antes de publicar: el «¿pregunta? No es X» repetido ~8 veces a finales de noviembre dio los peores skips, T7); **uno de cada cuatro, fuera del menú** (como «180 € para sufrir»), con la predicción de skip apuntada.
 - **Los 4 fallos** de la apertura elegida (voz + texto + fotograma 0 juntos): **retraso** (¿en qué palabra sabe un desconocido de qué va?) · **confusión** (¿lo repite alguien cansado que no escala?; sin jerga en la 1.ª frase) · **irrelevancia** (¿le pasa a él?) · **desinterés** (¿hay algo que no sepa ya?).
 - **Fotograma 0:** que pase algo (acción, consecuencia, algo raro); lo importante grande. El texto acompaña, no engancha.
+- **Fotograma 0, lo que mejor ha funcionado en lo nuestro** (T14, probable, prueba en curso): **un solo sujeto grande** con algo en juego (la mano, el pie, la cuerda, el escalador colgado) + **una cifra o 2–4 palabras** grandes; contraste y nada de decorado alrededor; movimiento desde el fotograma 0. Lo que peor: escena clara llena, personaje pequeño entero, pregunta o cita escrita como gancho.
 
 ## 4. Retención (herramientas, cuando encajen)
 - **Estructuras:** error → consecuencia → solución · antes/después · recompensa progresiva (cada tramo da algo nuevo) · demostración → explicación · rebobinado (abrir con la consecuencia y volver atrás) · lista con la más sorprendente al final y anunciada («la tercera casi nadie la sabe») · preguntas abiertas que el vídeo va contestando · respuesta que abre otra pregunta («vale, pero entonces ¿por qué…?»).
@@ -66,8 +67,10 @@ Tres canales a la vez: **imagen** (fotograma 0), **voz** (1.ª frase), **texto**
 
 ## 7. Contenido
 - **Que deje algo, según la intención del vídeo** (no es obligatorio en todos): en información, que el espectador haga algo distinto en su próxima sesión (y se diga qué es lo bueno, no solo «esto no»); en historia, una pregunta sobre sí mismo o una lección corta, si encaja; en un vídeo de alcance o de identidad puede bastar con que se reconozca, se ría o lo mande.
-- **Un tema y un formato por vídeo;** no dos seguidos del mismo tema.
-- **Tono:** relajado y directo, sin humor forzado. Español de España, entendible en Latinoamérica. Público mayoritariamente hombre, pero no solo: las mujeres que nos ven también dan buenos datos y no hay que cerrarse a un nicho aún más pequeño. Ejemplos, personajes y cierres que valgan para cualquiera; si el envío tiene destinatario, que no excluya. Ejemplos que sirvan en rocódromo y con grigri.
+- **Antes de escribir: ¿a quién se lo manda y qué se guarda?** Lo que convierte se guarda (una regla para la próxima sesión) y se envía (implica al compañero) (T11). Si no hay respuesta, es un vídeo de alcance y se hace sabiéndolo (máx. 1 de cada 4).
+- **Qué convierte** (T2, T4): técnica/cuerpo (lo más fiable) y seguridad con el compañero (lo que más seguidores ha traído). Historias y casos ajenos: solo como alcance, no como base.
+- **Un tema y un formato por vídeo;** no dos seguidos del mismo tema. Un tema que ya salió en las últimas 4 semanas solo vuelve **por otra puerta** (otra situación, otro gancho, otro mecanismo).
+- **Tono:** relajado y directo, sin humor forzado. Español de España, entendible en Latinoamérica (el 55 % del público no es de España, T15: aclarar regionalismos —rocódromo, chapar, cinta, pie de gato— la primera vez o usar la palabra común). Público mayoritariamente hombre, pero no solo: las mujeres que nos ven también dan buenos datos y no hay que cerrarse a un nicho aún más pequeño. Ejemplos, personajes y cierres que valgan para cualquiera; si el envío tiene destinatario, que no excluya. Ejemplos que sirvan en rocódromo y con grigri.
 - **Tipos** (guía, no plantilla; un vídeo elige uno según su intención y se pueden inventar otros):
   - *Información de seguridad:* problema visible → por qué pasa, visto (por dentro, lado a lado o analogía) → 1–3 cifras en gráfico → giro a mitad → qué hacer (1-2-3, la menos conocida al final) → cierre.
   - *Técnica y progresión:* el fallo que te frena (lo que te pasa en la pared) → qué cambia en el cuerpo, comparado lado a lado → el ajuste concreto → cómo practicarlo en la próxima sesión.
@@ -100,9 +103,10 @@ Referencias que le gustan a Andrés: E11 (pierna de Elvis), E56 ferrata (luz que
 
 ## 9. Cierre y publicación
 - **Cierre con mecanismo** (≤ 3 s): mandar a alguien concreto («mándaselo a quien te asegura»); en información, también guardar. Pregunta genuina en el comentario fijado.
-- **Pie:** primera línea = gancho + palabra buscable; luego lo que el vídeo no dice; una sola llamada a la acción; 3–5 hashtags (#escalada + 2–3 del tema + #ultimopegue). Recursos con «Comenta PALABRA» (LinkDM) dicho en el vídeo, si hay uno ligado.
+- **Pie:** primera línea = gancho + palabra buscable; luego lo que el vídeo no dice; en información, una lista corta «Guárdalo» con la regla; una sola llamada a la acción; 3–5 hashtags (#escalada + 2–3 del tema + #ultimopegue). Recursos con «Comenta PALABRA» (LinkDM) dicho en el vídeo, si hay uno ligado.
 - **Portada** con titular legible en el recorte 3:4. Siempre original, sin marca de agua.
-- **Reels de prueba:** en pausa (`teorias.md`).
+- **Reels de prueba** (T10): nunca para estrenar. Sí para (a) **republicar un ganador una sola vez**, cambiado de verdad (apertura, orden, cierre y voz) para que no cuente como duplicado; (b) comparar dos aperturas del mismo vídeo. **Un cambio por prueba** cuando se quiera saber qué funciona.
+- **Medir a 7 días** (T11): **guardados/1K** y envíos/1K son lo que va con los seguidores; el skip se baja todo lo posible dentro del tema, sin número objetivo; nunca se cambia a un tema universal para bajarlo.
 
 ## 10. Dónde se apunta cada cosa
 | Pasa esto | Se apunta en |
