@@ -1,0 +1,120 @@
+{
+ "fotograma_0": "Plano medio animado de escalador en pared beige con texto 'Este mosquetón' y '20 kN ≈ 2.000 KG'.",
+ "gancho_voz": "Este mosquetón aguanta 2000 kilos, un coche, y se acaba de partir en una caída de nada.",
+ "gancho_texto": "20 kN ≈ 2.000 KG / CAÍDA DE MEDIO METRO",
+ "primeros_3s": "0-1s: Escalador colgado con datos de resistencia. 1-2s: Texto tachado por 'CAÍDA DE MEDIO METRO' y el mosquetón se fractura. 2-3s: El escalador cae.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Escalador en pared beige colgado de seguro.",
+   "texto_pantalla": "Este mosquetón / 20 kN ≈ 2.000 KG",
+   "movimiento": "Personaje estático con texto superpuesto."
+  },
+  {
+   "s": 1,
+   "que_se_ve": "Zoom a mosquetón enganchado por la nariz rompiéndose.",
+   "texto_pantalla": "CAÍDA DE MEDIO METRO",
+   "movimiento": "Línea tachada y rotura de mosquetón."
+  },
+  {
+   "s": 2,
+   "que_se_ve": "Escalador cayendo al vacío.",
+   "texto_pantalla": "CAÍDA DE MEDIO METRO",
+   "movimiento": "Desplazamiento vertical hacia abajo del escalador."
+  },
+  {
+   "s": 6,
+   "que_se_ve": "Primer plano del mosquetón en chapa mostrando punto de tensión.",
+   "texto_pantalla": "NO ES EL PESO",
+   "movimiento": "Círculos concéntricos pulsantes en la punta."
+  },
+  {
+   "s": 11,
+   "que_se_ve": "Diagrama de partes del mosquetón (lomo, nariz, gatillo).",
+   "texto_pantalla": "LOMO / NARIZ / GATILLO",
+   "movimiento": "Aparición de etiquetas señalando componentes."
+  },
+  {
+   "s": 15,
+   "que_se_ve": "Comparativa lado a lado: colocación correcta vs incorrecta.",
+   "texto_pantalla": "BIEN ✓ / NARIZ ✗ / TIRA DEL LOMO / TIRA DE LA PUNTA",
+   "movimiento": "Flechas de fuerza tirando hacia abajo."
+  },
+  {
+   "s": 18,
+   "que_se_ve": "Gráfico de barras comparando resistencia según carga/posición.",
+   "texto_pantalla": "BIEN 2.000 kg / DE TRAVÉS 700 kg / NARIZ <200 kg",
+   "movimiento": "Crecimiento animado de las 3 barras con iconos (coche, vaca, carro)."
+  },
+  {
+   "s": 28,
+   "que_se_ve": "Escenarios donde ocurre el fallo (prisa, techos/repisas).",
+   "texto_pantalla": "1· CON PRISA / 2· TECHOS Y REPISAS",
+   "movimiento": "Mano chapando y cuerda tirando en ángulo."
+  },
+  {
+   "s": 34,
+   "que_se_ve": "Lista de comprobación visual en 2 puntos.",
+   "texto_pantalla": "MIRA ARRIBA / 1· PUNTA SIN TOCAR LA CHAPA / 2· GATILLO CERRADO, SIN ROCA",
+   "movimiento": "Aparición secuencial de puntos 1 y 2 con círculos verdes."
+  },
+  {
+   "s": 45,
+   "que_se_ve": "Coche colgado del mosquetón correcto.",
+   "texto_pantalla": "20 kN ✓ SI CUELGA BIEN / Mándaselo a quien chapa sin mirar",
+   "movimiento": "Coche balanceándose levemente."
+  }
+ ],
+ "cambios_por_10s": 7,
+ "graficos": [
+  {
+   "s": 6,
+   "tipo": "círculos concéntricos",
+   "que_muestra": "Punto crítico de tensión en la nariz del mosquetón.",
+   "como_se_anima": "Pulsación roja."
+  },
+  {
+   "s": 11,
+   "tipo": "diagrama de partes",
+   "que_muestra": "Anatomía del mosquetón.",
+   "como_se_anima": "Líneas indicadoras con etiquetas de texto."
+  },
+  {
+   "s": 15,
+   "tipo": "comparativa ✗/✓",
+   "que_muestra": "Vector de fuerza correcto vs incorrecto.",
+   "como_se_anima": "Flechas animadas apuntando hacia abajo."
+  },
+  {
+   "s": 18,
+   "tipo": "gráfico de barras",
+   "que_muestra": "Resistencia en kg según posicionamiento.",
+   "como_se_anima": "Barras subiendo con iconos representativos arriba."
+  },
+  {
+   "s": 36,
+   "tipo": "indicadores numéricos",
+   "que_muestra": "Puntos clave de verificación técnica.",
+   "como_se_anima": "Círculos verdes numerados emergiendo."
+  }
+ ],
+ "estudio_o_cifra": "Cifras de resistencia: 2.000 kg (correcto), 700 kg (transversal), <200 kg (nariz). Presentadas con un gráfico de barras animado comparando un coche, una vaca y un carro infantil.",
+ "estructura_retencion": "error→consecuencia→solución",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Entender por qué se rompe un mosquetón que aguanta 2.000 kg en una caída pequeña.",
+   "s_cierra": 45
+  }
+ ],
+ "cierre_cta": "Muestra un coche suspendido por el mosquetón bien puesto con el texto y audio 'Mándaselo a quien chapa sin mirar'.",
+ "estilo_visual": "Animación 2D plana (flat vector), paleta beige, naranja, azul y gris con caracteres estilizados simples.",
+ "por_que_funciona": [
+  "0:01 - Gancho impactante con rotura visual inmediata y contraste de datos (2000 kg vs caída corta).",
+  "0:18 - Uso de metáforas visuales claras (coche, vaca) en gráfico de barras para simplificar física de materiales.",
+  "0:36 - Lista de verificación simplificada en 2 pasos de fácil memorización."
+ ],
+ "replicable_en_animacion": "Gráficos de barras animados con iconos de peso cotidiano para ilustrar resistencias físicas de material de montaña.",
+ "metodo_viral": "Presentar un fallo catastrófico e counter-intuitivo, explicar la causa física con comparativas visuales sencillas y ofrecer un checklist práctico en 2 pasos. Ejemplo: Animación de un nudo que parece seguro rompiéndose a baja carga, gráfico comparativo de fricción y paso a paso para peinarlo bien.",
+ "_modelo": "models/gemini-3.6-flash"
+}

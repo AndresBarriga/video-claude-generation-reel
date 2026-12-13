@@ -1,0 +1,138 @@
+{
+ "fotograma_0": "Primer plano cenital/inclinado de una mano con guante negro y manga verde azulada empuñando una navaja junto a una cuerda naranja tensa doblada sobre un abismo helado; texto superior '¿Cortas?' y texto inferior 'Tu mejor amigo cuelga'; tonos fríos (gris, azul pizarra) con contraste en naranja brillante.",
+ "gancho_voz": "Tu mejor amigo cuelga de tu cuerda. Si no la cortas, caéis los dos. (termina en 00:04)",
+ "gancho_texto": "¿Cortas? / Tu mejor amigo cuelga de tu cuerda. Si no la cortas, caéis los dos.",
+ "primeros_3s": "0s: plano tenso de la mano armada temblando frente a la cuerda; 1s: subtítulo avanza a 'de tu cuerda' mientras el cuchillo amaga el corte; 2s: subtítulo cambia a 'Si no la cortas'; 3s: subtítulo a 'caéis los dos' manteniendo la expectación visual antes de cambiar de plano.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Mano con cuchillo frente a cuerda tensa sobre un precipicio de nieve.",
+   "texto_pantalla": "¿Cortas? / Tu mejor amigo cuelga de tu cuerda. Si no la cortas, caéis los dos.",
+   "movimiento": "Ligero temblor de la mano y nieve cayendo de fondo."
+  },
+  {
+   "s": 4,
+   "que_se_ve": "Dos alpinistas unidos por cuerda en una cumbre nevada con rótulo de lugar y año.",
+   "texto_pantalla": "1985 / PERÚ · SIULA GRANDE / SIMON / JOE / A Simon Yates le pasó de verdad. Cortó. Y lo que pasó después parece imposible.",
+   "movimiento": "Contador de años descendente de 2014 a 1985; la cuerda se corta en el centro con un destello."
+  },
+  {
+   "s": 11,
+   "que_se_ve": "Joe se golpea contra una pared vertical de hielo y cae agarrándose la pierna.",
+   "texto_pantalla": "Joe se había destrozado la rodilla.",
+   "movimiento": "Caída del personaje y gesto de dolor flexionando la rodilla."
+  },
+  {
+   "s": 13,
+   "que_se_ve": "Simon sentado en una pendiente de nieve tirando y descolgando a Joe cuesta abajo.",
+   "texto_pantalla": "Simon le bajaba él solo, sin dónde anclarse: el único freno era él, sentado en un hoyo en la nieve.",
+   "movimiento": "Deslizamiento progresivo de ambos ladera abajo sobre la nieve."
+  },
+  {
+   "s": 20,
+   "que_se_ve": "Escena nocturna donde la ladera termina en un cortado vertical; Simon ilumina con linterna y Joe queda suspendido en el vacío.",
+   "texto_pantalla": "De noche, la ladera acabó en un cortado que no vieron. Joe, colgando.",
+   "movimiento": "Haz de luz móvil de la linterna; Joe desciende al vacío y queda oscilando."
+  },
+  {
+   "s": 25,
+   "que_se_ve": "Simon en el borde cediendo con un reloj digital en pantalla; Joe cuelga en el abismo.",
+   "texto_pantalla": "0:00 h -> 1:30 h / Hora y media. El hoyo cedía.",
+   "movimiento": "Contador de tiempo digital avanzando rápidamente de 0 a 1:30 h mientras Simon resbala poco a poco hacia el borde."
+  },
+  {
+   "s": 28,
+   "que_se_ve": "Primer plano de la navaja cortando definitivamente la cuerda.",
+   "texto_pantalla": "¿Cortas? / Cortó.",
+   "movimiento": "Corte tajante de la cuerda tensa; el extremo se desprende hacia el vacío."
+  },
+  {
+   "s": 30,
+   "que_se_ve": "Joe cae por el interior de una grieta oscura y profunda hasta un puente de nieve.",
+   "texto_pantalla": "-5 m -> -60 m / Joe cayó a una grieta. Tenía que estar muerto.",
+   "movimiento": "Caída vertical rápida con medidor de metros en negativo incrementándose hasta -60 m."
+  },
+  {
+   "s": 34,
+   "que_se_ve": "Joe arrastrándose por el suelo rocoso morrénico con la pierna inmóvil.",
+   "texto_pantalla": "DÍA 1 -> DÍA 3 / 1,2 / 8 km -> 7,3 / 8 km / Encontró una salida y se arrastró tres días con la pierna rota.",
+   "movimiento": "Animación de gateo dificultoso; contadores de día y kilómetros avanzando."
+  },
+  {
+   "s": 38,
+   "que_se_ve": "Joe llega al campamento arrastrándose frente a una tienda de campaña; Simon le enfoca atónito con su linterna.",
+   "texto_pantalla": "Llegó al campamento horas antes de que Simon se fuera.",
+   "movimiento": "Aparición de Joe en la oscuridad y apertura del cono de luz de Simon con gesto de sorpresa."
+  },
+  {
+   "s": 42,
+   "que_se_ve": "Ambos alpinistas sonrientes abrazándose; abajo los dos trozos de cuerda rota se unen mediante un eslabón.",
+   "texto_pantalla": "Y lo increíble: ese corte no mató a Joe. Les salvó la vida a los dos. Joe siempre le defendió.",
+   "movimiento": "Abrazo de los personajes y unión mecánica de la cuerda seccionada en la parte inferior."
+  },
+  {
+   "s": 49,
+   "que_se_ve": "Regreso al plano inicial de la mano sujetando el cuchillo frente a la cuerda sobre el precipicio.",
+   "texto_pantalla": "¿Cortas? / Ahora piensa en tu compañero de cordada. ¿Te cortaría? Mándaselo y pregúntale.",
+   "movimiento": "Tensión vibratoria de la mano sobre el abismo."
+  }
+ ],
+ "cambios_por_10s": 4,
+ "graficos": [
+  {
+   "s": 4,
+   "tipo": "contador",
+   "que_muestra": "Retroceso temporal de años históricos desde 2014 hasta 1985.",
+   "como_se_anima": "Cifras numéricas rotando a gran velocidad de forma descendente."
+  },
+  {
+   "s": 25,
+   "tipo": "contador",
+   "que_muestra": "Tiempo que aguantó Simon sosteniendo a Joe en el vacío (1 hora y media).",
+   "como_se_anima": "Dígitos de cronómetro '0:00 h' subiendo hasta '1:30 h'."
+  },
+  {
+   "s": 30,
+   "tipo": "medidor sobre el cuerpo",
+   "que_muestra": "Profundidad de la caída libre en la grieta (-60 m).",
+   "como_se_anima": "Número en negativo que desciende rápidamente acompañando la caída del personaje."
+  },
+  {
+   "s": 34,
+   "tipo": "contador",
+   "que_muestra": "Progreso de supervivencia: días transcurridos y distancia recorrida arrastrándose (Día 1 a 3; 1,2 a 7,3 de 8 km).",
+   "como_se_anima": "Dígitos de día y barra de progreso métrico aumentando por tramos."
+  },
+  {
+   "s": 43,
+   "tipo": "diagrama",
+   "que_muestra": "Reconciliación y justificación del corte de cuerda.",
+   "como_se_anima": "Los extremos rotos se aproximan y un clip circular naranja los conecta cerrando el circuito."
+  }
+ ],
+ "estudio_o_cifra": "Expedición Siula Grande en 1985; 1:30 h resistiendo el peso; caída de 60 metros al vacío (-60 m); 3 días y 8 km arrastrándose con la pierna rota. Se presentan integrados en la acción mediante contadores numéricos superpuestos y animaciones de progreso.",
+ "estructura_retencion": "historia",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "¿Cortarías la cuerda? 'Y lo que pasó después parece imposible'",
+   "s_cierra": 44
+  },
+  {
+   "s_abre": 33,
+   "promesa": "'Tenía que estar muerto'",
+   "s_cierra": 39
+  }
+ ],
+ "cierre_cta": "Cierra volviendo al plano del dilema inicial (cuchillo y cuerda) y lanza una llamada a la acción de interacción social directa: 'Ahora piensa en tu compañero de cordada. ¿Te cortaría? Mándaselo y pregúntale.'",
+ "estilo_visual": "Animación 2D plana (flat vector motion graphics), personajes esquemáticos tipo stickman con proporciones estilizadas y cascos/mochilas de montaña; paleta dominada por azules fríos, blanco nieve y gris oscuro, con el naranja fluorescente reservado para cuerdas, ropa y puntos de atención.",
+ "por_que_funciona": [
+  "00:00 - Plantea de inmediato un dilema moral extremo e irrevocable en primera persona ('¿Cortas? Tu mejor amigo cuelga...'), atrapando al espectador antes de cualquier contexto.",
+  "00:26 - Emplea contadores cuantitativos hiperconcretos (1:30 h, -60 m, 3 días / 8 km) que materializan la agonía y hacen visualmente comprensible la escala de la hazaña sin ralentizar el ritmo.",
+  "00:50 - El CTA transfiere la historia directamente a la relación personal del usuario ('¿Te cortaría? Mándaselo y pregúntale'), incentivando activamente el envío por mensaje privado entre parejas de escaladores."
+ ],
+ "replicable_en_animacion": "Dramatizar momentos críticos de montaña superponiendo micro-contadores numéricos animados (altitud, temperatura bajo cero, metros de caída o tiempo en tensión) sincronizados con la narración para transmitir esfuerzo extremo de forma gráfica.",
+ "metodo_viral": "Dilema moral visceral de apertura + condensación de una hazaña histórica real con métricas visuales dinámicas + cierre circular con CTA de debate que obliga a compartir con un amigo. En escalada animada: abrir con '¿Abandonarías a tu compañero en una tormenta?', relatar el rescate extremo de una cordada histórica mostrando contadores de grados bajo cero y metros de descenso, y cerrar preguntando '¿Quién de tus amigos te esperaría ahí arriba? Mándaselo'.",
+ "por_que_funciona_detalles": null,
+ "_modelo": "models/gemini-3.8-flash"
+}

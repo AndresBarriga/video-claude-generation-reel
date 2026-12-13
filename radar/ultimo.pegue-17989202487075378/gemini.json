@@ -1,0 +1,191 @@
+{
+ "fotograma_0": "Plano detalle cenital de una mano animada (piel clara, esparadrapo blanco en el índice y rozaduras rojas en corazón y anular) extendiéndose hacia una regleta horizontal de roca en un entorno nocturno con luz de linterna. Texto inferior en blanco: 'Venga, un último pegue,'. Paleta de colores: azul noche profundo, gris roca, blanco tiza y manga verde oliva.",
+ "gancho_voz": "Venga, un último pegue, que ya sale. (termina en 00:02)",
+ "gancho_texto": "Venga, un último pegue, que ya sale. / PEGUE 23 / ÚLTIMO DÍA · ALBARRACÍN / 1%",
+ "primeros_3s": "En 0-1 s la mano alcanza el agarre en la oscuridad mientras aparecen los marcadores de intento 23 y batería al 1%; en 1-2 s la mano aprieta la regleta desprendiendo polvo de magnesio y corta a plano medio del escalador; en 2-3 s pasa a plano general nocturno donde el escalador resbala y cae a la colchoneta mientras dos compañeros le portean con linternas.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Plano detalle de la mano vendada estirándose hacia la regleta de roca.",
+   "texto_pantalla": "Venga, un último pegue,",
+   "movimiento": "La mano sube verticalmente hacia la presa."
+  },
+  {
+   "s": 2,
+   "que_se_ve": "Plano medio lateral del escalador de noche con frontal alcanzando la presa.",
+   "texto_pantalla": "que ya sale.",
+   "movimiento": "El escalador se balancea estirando el brazo."
+  },
+  {
+   "s": 3,
+   "que_se_ve": "Plano general nocturno; dos amigos con crash pads y focos mientras el escalador cae.",
+   "texto_pantalla": "Tus colegas ya lo han encadenado",
+   "movimiento": "El escalador cae a la colchoneta; los porteadores gesticulan."
+  },
+  {
+   "s": 5,
+   "que_se_ve": "Encuadre de pantalla de móvil vertical grabando al escalador de noche.",
+   "texto_pantalla": "El coche sale mañana a las ocho.",
+   "movimiento": "Luz de frontal oscilando mientras el escalador trepa."
+  },
+  {
+   "s": 8,
+   "que_se_ve": "Icono de rebobinado rápido (<<) y transición a plano diurno soleado con el escalador colgado.",
+   "texto_pantalla": "Lo vas a encadenar. Y aún así no cuenta.",
+   "movimiento": "Transición rápida de luz nocturna a luz solar."
+  },
+  {
+   "s": 10,
+   "que_se_ve": "Plano general de día; amigos celebrando mientras el escalador se prepara.",
+   "texto_pantalla": "Pegue nueve: el último. / «El último»",
+   "movimiento": "Amigos levantan los brazos animando."
+  },
+  {
+   "s": 12,
+   "que_se_ve": "Plano detalle de un cepillo limpiando de magnesio una regleta.",
+   "texto_pantalla": "Soplas, cepillas...",
+   "movimiento": "El cepillo frota vigorosamente el canto de roca."
+  },
+  {
+   "s": 14,
+   "que_se_ve": "Plano medio del escalador cayendo de espaldas sobre el crash pad con gesto de frustración.",
+   "texto_pantalla": "y fuera en el mismo paso",
+   "movimiento": "Caída brusca con efecto de polvo de tiza."
+  },
+  {
+   "s": 16,
+   "que_se_ve": "Primer plano de un dedo con vendaje blanco impoluto.",
+   "texto_pantalla": "Doce: solo para mirar los pies / «Solo para mirar los pies»",
+   "movimiento": "Fijo centrado en el dedo vendado."
+  },
+  {
+   "s": 18,
+   "que_se_ve": "El escalador resbala de pies en la roca mientras los amigos portean.",
+   "texto_pantalla": "Ya me los sé.",
+   "movimiento": "Los pies resbalan y el escalador cae."
+  },
+  {
+   "s": 19,
+   "que_se_ve": "Amiga entregando una bolsa con un plátano al escalador.",
+   "texto_pantalla": "Catorce: plátano y nueces, que eso es energía. / «Esto es energía»",
+   "movimiento": "Paso de la comida de mano a mano."
+  },
+  {
+   "s": 21,
+   "que_se_ve": "Escalador comiendo el plátano con expresión intensa y ceño fruncido.",
+   "texto_pantalla": "eso es energía.",
+   "movimiento": "El escalador se lleva el plátano a la boca."
+  },
+  {
+   "s": 23,
+   "que_se_ve": "Escalador empezando desde mitad del bloque y saliendo por arriba.",
+   "texto_pantalla": "Quince: desde el paso, que no cuenta. Y sale. / «Desde el paso, que no cuenta»",
+   "movimiento": "Tracción fluida hasta montar la parte superior del bloque."
+  },
+  {
+   "s": 26,
+   "que_se_ve": "Amigos sentados exhaustos en la colchoneta mirando hacia arriba.",
+   "texto_pantalla": "Ya es mío.",
+   "movimiento": "Amigos estáticos en pose de cansancio."
+  },
+  {
+   "s": 27,
+   "que_se_ve": "Pegue al atardecer; el escalador forcejea en la presa.",
+   "texto_pantalla": "Diecinueve: ya estoy caliente. / «Ya estoy caliente»",
+   "movimiento": "Movimiento forzado del cuerpo intentando sujetar el canto."
+  },
+  {
+   "s": 29,
+   "que_se_ve": "Primer plano del dedo con ampolla roja abierta y piel colgando.",
+   "texto_pantalla": "Ahora sí.",
+   "movimiento": "Un pellejo de piel se desprende del lateral de la yema."
+  },
+  {
+   "s": 30,
+   "que_se_ve": "Plano detalle de un antebrazo apretando la roca con venas azules palpitantes.",
+   "texto_pantalla": "Veintiuno: mejor con la bomba, / «Mejor con la bomba»",
+   "movimiento": "La vena azul se hincha y pulsa rítmicamente."
+  },
+  {
+   "s": 32,
+   "que_se_ve": "Los tres amigos sentados derrotados sobre la colchoneta bajo el cielo naranja del anochecer.",
+   "texto_pantalla": "así no aprieto de más.",
+   "movimiento": "Escalador gesticula con la cabeza ladeada."
+  },
+  {
+   "s": 34,
+   "que_se_ve": "Noche cerrada; el escalador sentado mirando su móvil mientras los amigos sostienen linternas.",
+   "texto_pantalla": "Veintidós: el de despedida. / «El de despedida»",
+   "movimiento": "Luz tenue del móvil iluminando su cara."
+  },
+  {
+   "s": 36,
+   "que_se_ve": "Primer plano de la mano ensangrentada y vendada agarrando la regleta con determinación.",
+   "texto_pantalla": "Y en el veintitrés...",
+   "movimiento": "Cierre firme de los dedos sobre la regleta."
+  },
+  {
+   "s": 38,
+   "que_se_ve": "Encuadre de pantalla de móvil grabando: el escalador de pie en lo alto del bloque alzando los brazos en victoria.",
+   "texto_pantalla": "lo encadenas.",
+   "movimiento": "El personaje levanta ambos puños al cielo nocturno."
+  },
+  {
+   "s": 40,
+   "que_se_ve": "Pantalla en negro momentánea; aparece el amigo cámara con frontal sonriendo con picardía.",
+   "texto_pantalla": "¿Otro, para el vídeo? / «¿Otro, para el vídeo?»",
+   "movimiento": "El amigo sostiene el teléfono apuntando hacia la cámara."
+  }
+ ],
+ "cambios_por_10s": 7,
+ "graficos": [
+  {
+   "s": 1,
+   "tipo": "contador",
+   "que_muestra": "Contador de intento ('PEGUE 23') y nivel de batería ('1%') en la parte superior.",
+   "como_se_anima": "Aparece con tipografía fija y va variando de valor según el salto temporal del vídeo."
+  },
+  {
+   "s": 8,
+   "tipo": "flecha",
+   "que_muestra": "Icono de rebobinado rápido '<<' en la esquina inferior izquierda.",
+   "como_se_anima": "Parpadea brevemente para señalizar el flashback."
+  },
+  {
+   "s": 10,
+   "tipo": "diagrama",
+   "que_muestra": "Carteles entrecomillados superiores con los autoengaños de cada pegue («El último», «Esto es energía», etc.).",
+   "como_se_anima": "Aparecen centrados arriba como rótulos de escena en cada corte."
+  },
+  {
+   "s": 30,
+   "tipo": "medidor sobre el cuerpo",
+   "que_muestra": "Vena azul abultada en el antebrazo indicando congestión muscular ('bomba').",
+   "como_se_anima": "Pulso rítmico que ensancha la línea de la vena simulando latidos."
+  }
+ ],
+ "estudio_o_cifra": "No cita estudios científicos; utiliza cifras cotidianas de escalada como hilo conductor: número de intentos ('Pegue 9, 12, 14, 15, 19, 21, 22, 23'), nivel de batería del móvil ('40% a 1%') y la hora límite de partida ('El coche sale mañana a las ocho').",
+ "estructura_retencion": "escalada",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "¿Logrará encadenar en el último intento desesperado antes de tener que marcharse?",
+   "s_cierra": 38
+  },
+  {
+   "s_abre": 39,
+   "promesa": "¿Termina por fin la agonía tras lograr el objetivo?",
+   "s_cierra": 41
+  }
+ ],
+ "cierre_cta": "Remate cómico sin llamada a la acción explícita. El amigo cámara rompe la épica del encadene preguntando '¿Otro, para el vídeo?', invitando de forma natural a comentar y compartir entre compañeros de escalada.",
+ "estilo_visual": "Animación 2D flat design vectorial con trazos limpios, iluminación contrastada (luz directa de frontales sobre fondos nocturnos azul oscuro), paleta dominada por verdes oliva, ocres, grises y naranjas de atardecer, con personajes estilizados y expresivos.",
+ "por_que_funciona": [
+  "En 00:01 establece al instante una situación límite hiperreconocible (último día, batería al 1%, pegue 23), generando empatía y curiosidad por ver el desenlace.",
+  "Entre 00:10 y 00:32 utiliza un ritmo trepidante de gags basados en las excusas reales y absurdas que todo escalador dice ('solo para mirar los pies', 'desde el paso no cuenta', 'con la bomba aprieto menos'), multiplicando la retención mediante humor de identificación.",
+  "En 00:40 ejecuta un remate anticlimático perfecto ('¿Otro, para el vídeo?') que destruye la épica del triunfo y activa el instinto de compartir el reel a amigos que siempre piden repetir la toma."
+ ],
+ "replicable_en_animacion": "El uso de un contador superior sincronizado (intentos + porcentaje de batería) combinado con un 'efecto rayos X' en el cuerpo (como la vena pulsante para ilustrar la congestión muscular) para visibilizar el desgaste físico de forma cómica.",
+ "metodo_viral": "Apertura in media res en una situación agónica y relatable, seguida de un flashback estructurado como catálogo de excusas universales de un nicho a ritmo de corte cada 1,5 segundos, con resolución épica truncada por un remate cómico en la última frase. En escalada/montaña: empezar a 5 metros de una cumbre nevada congelándose al anochecer, rebobinar a las 6:00 AM mostrando las típicas mentiras de progresión ('a la vuelta paramos', 'solo es esa loma', 'un trago de té y como nuevos'), coronar entre niebla espesa y cerrar con el compañero diciendo: '¿Esperamos a que despeje para la foto de Instagram?'.",
+ "_modelo": "models/gemini-3.8-flash"
+}

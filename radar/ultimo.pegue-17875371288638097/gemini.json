@@ -1,0 +1,117 @@
+{
+ "fotograma_0": "Plano medio de escaladora animada en pared gris con texto superior: 'LAS 5 FASES DEL Miedo a las alturas'.",
+ "gancho_voz": {
+  "texto": "Las cinco fases de la pierna de Elvis.",
+  "fin_s": 2
+ },
+ "gancho_texto": "LAS 5 FASES DEL Miedo a las alturas",
+ "primeros_3s": "0-2s: Escaladora tiembla en la pared con títulos superiores e inferiores. 2-3s: Zoom a la escaladora iniciando la Fase 1.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Escaladora en pared de roca",
+   "texto_pantalla": "LAS 5 FASES DEL Miedo a las alturas",
+   "movimiento": "Animación de temblor en pierna"
+  },
+  {
+   "s": 3,
+   "que_se_ve": "Fase 1: Escaladora sonriendo con leve temblor",
+   "texto_pantalla": "FASE 1: Temblorcito",
+   "movimiento": "Vibración suave"
+  },
+  {
+   "s": 6,
+   "que_se_ve": "Fase 2: Zoom a mosquetón y cinta",
+   "texto_pantalla": "FASE 2: La cinta hace música",
+   "movimiento": "Vibración rápida del material"
+  },
+  {
+   "s": 10,
+   "que_se_ve": "Fase 3: Asegurador desde el suelo",
+   "texto_pantalla": "FASE 3: «¡Confía en los pies!»",
+   "movimiento": "Asegurador tirando de la cuerda"
+  },
+  {
+   "s": 14,
+   "que_se_ve": "Fase 4: Escaladora asustada pegada a la pared",
+   "texto_pantalla": "FASE 4: Promesas a la roca",
+   "movimiento": "Efecto de latido de corazón"
+  },
+  {
+   "s": 18,
+   "que_se_ve": "Fase 5: Caída corta de la escaladora",
+   "texto_pantalla": "FASE 5: ¡PILLA! / 20 cm",
+   "movimiento": "Caída y aparición de gráfico de medición"
+  },
+  {
+   "s": 22,
+   "que_se_ve": "Pantalla dividida: percepción vs realidad",
+   "texto_pantalla": "ENGAÑO 1 · LA DISTANCIA / Stefanucci y Proffitt, 2009",
+   "movimiento": "Comparativa de escala de distancia"
+  },
+  {
+   "s": 27,
+   "que_se_ve": "Lupa anatómica en la pierna",
+   "texto_pantalla": "ENGAÑO 2 · EL REFLEJO",
+   "movimiento": "Músculo del gemelo vibrando"
+  },
+  {
+   "s": 32,
+   "que_se_ve": "Escaladora aplicando la solución",
+   "texto_pantalla": "EL TRUCO: 1 Talón abajo, 2 Suelta el aire",
+   "movimiento": "Aparición de puntos 1 y 2"
+  },
+  {
+   "s": 39,
+   "que_se_ve": "Resumen en lista sobre la escaladora",
+   "texto_pantalla": "¿En qué fase te quedas tú?",
+   "movimiento": "Despliegue de lista interactiva"
+  }
+ ],
+ "cambios_por_10s": 3,
+ "graficos": [
+  {
+   "s": 20,
+   "tipo": "Medidor / Esquema",
+   "que_muestra": "Distancia real de caída (20 cm) frente a la chapa",
+   "como_se_anima": "Aparición de cotas amarillas y texto explicativo"
+  },
+  {
+   "s": 22,
+   "tipo": "Pantalla dividida",
+   "que_muestra": "Percepción 'En tu cabeza' vs 'En realidad'",
+   "como_se_anima": "División vertical con etiquetas explicativas"
+  },
+  {
+   "s": 28,
+   "tipo": "Diagrama anatómico",
+   "que_muestra": "Reflejo miotático en el músculo gemelo",
+   "como_se_anima": "Lupa de aumento con músculo resaltado en rojo"
+  }
+ ],
+ "estudio_o_cifra": "Menciona 'Stefanucci y Proffitt, 2009' en texto superpuesto para respaldar la alteración de la percepción de altura.",
+ "estructura_retencion": "lista",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Mostrar las 5 fases humorísticas del miedo",
+   "s_cierra": 21
+  },
+  {
+   "s_abre": 22,
+   "promesa": "Explicar la causa fisiológica y el truco para solucionarlo",
+   "s_cierra": 38
+  }
+ ],
+ "cierre_cta": "Muestra un resumen numerado de las 5 fases e incita comentarios con la pregunta: '¿En qué fase te quedas tú?'.",
+ "estilo_visual": "Animación 2D plana estilo vectorial con tonos fríos/cálidos equilibrados y diseño fluido de personajes.",
+ "por_que_funciona": [
+  "Seg 0: Conexión humorística e inmediata con un fenómeno cotidiano del nicho.",
+  "Seg 22: Validación científica que aporta valor y credibilidad al contenido.",
+  "Seg 32: Solución práctica, sencilla y aplicable de inmediato."
+ ],
+ "replicable_en_animacion": "Uso de lupas anatómicas animadas para explicar síntomas físicos durante la práctica deportiva.",
+ "metodo_viral": "Lista humorística inicial + explicación científica exprés + solución práctica en 2 pasos + pregunta final para comentarios. Ejemplo: Animación de las 5 fases de quedarte sin fuerza en los antebrazos con un truco de estiramiento al final.",
+ "analisis_narrativo": null,
+ "_modelo": "models/gemini-3.6-flash"
+}

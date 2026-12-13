@@ -1,0 +1,115 @@
+{
+ "fotograma_0": "Primer plano animado de cara con gorro azul, ojos cegados, nieve cayendo, bocadillo 'No te veo.' y subtítulo 'Acabas de hacer cumbre'.",
+ "gancho_voz": "Acabas de hacer cumbre con tu compañero.",
+ "gancho_texto": "No te veo. Acabas de hacer cumbre con tu compañero.",
+ "primeros_3s": "0s: Cara animada con bocadillo 'No te veo' -> 1s: Subtítulo 'con tu compañero' -> 2s: Texto cambia a 'Y te dice: «No te veo. No veo nada»'.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Primer plano de escalador ciego en la nieve.",
+   "texto_pantalla": "No te veo. / Acabas de hacer cumbre con tu compañero.",
+   "movimiento": "Partículas de nieve cayendo."
+  },
+  {
+   "s": 5,
+   "que_se_ve": "Dos escaladores en la cima nocturna.",
+   "texto_pantalla": "¿SIGUES CON ÉL?",
+   "movimiento": "Personajes tambaleándose ligeramente."
+  },
+  {
+   "s": 12,
+   "que_se_ve": "Dos alpinistas en grieta helada con medidor de altitud.",
+   "texto_pantalla": "NANGA PARBAT • 2018",
+   "movimiento": "Contador de horas subiendo."
+  },
+  {
+   "s": 22,
+   "que_se_ve": "Elisabeth trepando fuera de la grieta.",
+   "texto_pantalla": "LO ANCLA Y BAJA A POR AYUDA",
+   "movimiento": "Personaje escalando hacia arriba."
+  },
+  {
+   "s": 28,
+   "que_se_ve": "Elisabeth sola en grieta de noche.",
+   "texto_pantalla": "OTRA NOCHE • SOLA",
+   "movimiento": "Haz de linterna frontal moviéndose."
+  },
+  {
+   "s": 30,
+   "que_se_ve": "Diagrama de picos Nanga Parbat y K2 con ruta de rescate.",
+   "texto_pantalla": "DEJAN EL K2",
+   "movimiento": "Helicóptero volando entre picos."
+  },
+  {
+   "s": 36,
+   "que_se_ve": "Ascenso nocturno por la pared de la montaña.",
+   "texto_pantalla": "CIMA 8.126",
+   "movimiento": "Puntos de luz subiendo rápido y reloj avanzando."
+  },
+  {
+   "s": 40,
+   "que_se_ve": "Rescatador llamando en la oscuridad.",
+   "texto_pantalla": "¡ELISABETH!",
+   "movimiento": "Boca animada gritando."
+  },
+  {
+   "s": 46,
+   "que_se_ve": "Rescatadores junto a Elisabeth.",
+   "texto_pantalla": "¡LA ENCUENTRAN!",
+   "movimiento": "Luces de linterna enfundando la escena."
+  },
+  {
+   "s": 53,
+   "que_se_ve": "Vista lejana de la montaña en la noche.",
+   "texto_pantalla": "CIMA 8.126",
+   "movimiento": "Puntos de rescate descendiendo."
+  },
+  {
+   "s": 55,
+   "que_se_ve": "Dos escaladores en la cima de nuevo.",
+   "texto_pantalla": "MÁNDASELO A TU COMPAÑERO / ¿Tu compañero subiría a por ti?",
+   "movimiento": "Estático con ligera nieve."
+  }
+ ],
+ "cambios_por_10s": 3,
+ "graficos": [
+  {
+   "s": 12,
+   "tipo": "medidor sobre el cuerpo",
+   "que_muestra": "Altitud (7.280 m) y tiempo transcurrido en horas.",
+   "como_se_anima": "La etiqueta sube progresivamente en horas."
+  },
+  {
+   "s": 30,
+   "tipo": "diagrama",
+   "que_muestra": "Posición de Nanga Parbat y K2 con trayectoria de rescate.",
+   "como_se_anima": "Línea de puntos con icono de helicóptero."
+  },
+  {
+   "s": 36,
+   "tipo": "contador",
+   "que_muestra": "Reloj nocturno y metros ascendidos.",
+   "como_se_anima": "Números del reloj y desnivel incrementando rápidamente."
+  }
+ ],
+ "estudio_o_cifra": "Datos reales del rescate Nanga Parbat 2018: 7.280 m de altitud y 1.100 m ascendidos de noche en <9 h, mostrados con contadores animados.",
+ "estructura_retencion": "historia",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Dilema de qué hacer si tu compañero queda ciego a 7.000m.",
+   "s_cierra": 53
+  },
+  {
+   "s_abre": 50,
+   "promesa": "Arriesgar la vida para rescatar a Tomek o salvar a Elisabeth.",
+   "s_cierra": 53
+  }
+ ],
+ "cierre_cta": "Cierra planteando la pregunta '¿Tu compañero subiría a por ti?' e incitando a enviárselo a un amigo.",
+ "estilo_visual": "Animación 2D Flat Art vectorial, paleta de azules/morados nocturnos, personajes minimalistas sin detalle facial.",
+ "por_que_funciona": "0s: Inicia con dilema moral directo en 2ª persona. 30s: Introduce una hazaña de rescate épica con infografía animada. 50s: Plantea una decisión crítica final de vida o muerte.",
+ "replicable_en_animacion": "Indicadores laterales animados de tiempo/altitud para generar tensión en ascensos extremos.",
+ "metodo_viral": "Dilema moral en 2ª persona + reconstrucción infográfica de historia real + CTA de compartir con amigos. Ejemplo: Reel animado sobre qué hacer atrapado en tormenta eléctrica en una cresta, usando medidor de tiempo y pidiendo etiquetar a tu compañero de cordada.",
+ "_modelo": "models/gemini-3.6-flash"
+}

@@ -1,0 +1,91 @@
+{
+ "fotograma_0": "Animación 2D de un escalador en un acantilado gris con fondo verde y cielo soleado. Texto centrado: 'SIN CUERDA'.",
+ "gancho_voz": "Sin cuerda y con un paracaídas a la espalda. ¿Te da tiempo a abrirlo? (00:04)",
+ "gancho_texto": "SIN CUERDA\nCON PARACAÍDAS\n¿TE DA TIEMPO?",
+ "primeros_3s": "0s: Escalador colgado de la pared. 1s: Suelta la pared y empieza a caer; aparece círculo resaltando la mochila. 2s: Cae libremente y aparece el texto con pregunta y temporizador.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Escalador animado cae de la pared rocosa.",
+   "texto_pantalla": "SIN CUERDA / CON PARACAÍDAS",
+   "movimiento": "El personaje pierde el agarre y cae."
+  },
+  {
+   "s": 3,
+   "que_se_ve": "Diagrama de mochila de paracaídas y caída libre.",
+   "texto_pantalla": "¿TE DA TIEMPO? / VELA PLEGADA / EXTRACTOR",
+   "movimiento": "Zoom al esquema del mecanismo y contador aumentando."
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Despliegue exitoso del paracaídas.",
+   "texto_pantalla": "2,3 s",
+   "movimiento": "El paracaídas se abre y frena la caída."
+  },
+  {
+   "s": 11,
+   "que_se_ve": "Esquema vertical con franjas de riesgo según la altura.",
+   "texto_pantalla": "DA TIEMPO A ABRIR / LA CAÍDA YA MATA... Y NO DA TIEMPO",
+   "movimiento": "Desplazamiento vertical mostrando las tres zonas de peligro."
+  },
+  {
+   "s": 16,
+   "que_se_ve": "Secuencia de fotografías reales de Dean Potter.",
+   "texto_pantalla": "DEAN POTTER / EIGER 2008",
+   "movimiento": "Transición entre fotos históricas de salto y escalada."
+  },
+  {
+   "s": 22,
+   "que_se_ve": "Animación del escalador iniciando desde una repisa y simulación de impacto.",
+   "texto_pantalla": "POR LA REPISA / SIN TIEMPO",
+   "movimiento": "El personaje camina y simula una caída desde altura insuficiente."
+  },
+  {
+   "s": 30,
+   "que_se_ve": "Escalador continuando la vía desde zona segura.",
+   "texto_pantalla": "",
+   "movimiento": "Ascenso animado por la pared superior."
+  }
+ ],
+ "cambios_por_10s": 6,
+ "graficos": [
+  {
+   "s": 3,
+   "tipo": "diagrama",
+   "que_muestra": "Componentes del paracaídas (vela y extractor).",
+   "como_se_anima": "Aparece un círculo de enfoque con el esquema interno."
+  },
+  {
+   "s": 4,
+   "tipo": "contador",
+   "que_muestra": "Tiempo de caída en segundos.",
+   "como_se_anima": "Incremento de 0,3s a 2,3s en tiempo real."
+  },
+  {
+   "s": 11,
+   "tipo": "diagrama",
+   "que_muestra": "Zonas de altura letal vs. apertura segura.",
+   "como_se_anima": "Franjas de colores divididas horizontalmente."
+  }
+ ],
+ "estudio_o_cifra": "Cifra de 2,3 segundos necesarios para desplegar el paracaídas y hito histórico de Dean Potter en el Eiger (2008).",
+ "estructura_retencion": "demostración→explicación",
+ "bucles": [
+  {
+   "s_abre": 3,
+   "promesa": "Saber si da tiempo a abrir el paracaídas antes del impacto.",
+   "s_cierra": 7
+  },
+  {
+   "s_abre": 11,
+   "promesa": "Descubrir cómo resolvió Dean Potter la zona mortal sin tiempo de apertura.",
+   "s_cierra": 24
+  }
+ ],
+ "cierre_cta": "Finaliza con el personaje escalando y lanza una pregunta reflexiva al espectador sin llamado explícito a seguir.",
+ "estilo_visual": "Animación 2D plana con paleta de colores contrastados (verde, azul, gris), combinada con imágenes reales históricas.",
+ "por_que_funciona": "00:03 plantea un dilema extremo de supervivencia de inmediato; 00:11 aclara con gráficos intuitivos el riesgo de la franja mortal; 00:16 introduce la historia real de un mito del deporte para dar credibilidad.",
+ "replicable_en_animacion": "Uso de diagramas con colores (verde/rojo) overlayed sobre la pared para explicar conceptos de física/riesgo en escalada.",
+ "metodo_viral": "Pregunta dilema + explicación gráfica interactiva + caso histórico real + pregunta de cierre. Ejemplo: Explicar las fuerzas G en una caída con cuerda mostrando diagramas animados y el caso real de una rotura histórica.",
+ "_modelo": "models/gemini-3.6-flash"
+}

@@ -1,0 +1,130 @@
+{
+ "fotograma_0": {
+  "plano": "Plano general de dos montañeros animados en una cresta nevada de noche",
+  "sujeto": "Dos personajes estilo monigote con casco y frontal; la mujer sentada sobre una roca y el hombre de pie mirándola con expresión de sorpresa",
+  "texto": "A 50 METROS\n-20 ºC\n50 m\nLo acusaron de dejar",
+  "colores": "Azul marino oscuro de cielo estrellado, blanco de nieve, gris oscuro de roca, toques de amarillo y morado en ropa"
+ },
+ "gancho_voz": "Lo acusaron de dejar morir a su novia a cincuenta metros de la cumbre. (segundo 3)",
+ "gancho_texto": "A 50 METROS / Lo acusaron de dejar morir a su novia a cincuenta metros de la cumbre.",
+ "primeros_3s": "En el segundo 0 se presenta el escenario de noche con los datos '-20 ºC' y '50 m' mientras los haces de luz de las linternas iluminan la roca. En el segundo 1 los subtítulos avanzan con la frase impactante ('morir a su novia'). En el segundo 2-3 la cámara fija mantiene la tensión visual mientras concluye la acusación y se prepara la transición al juicio.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Cresta nocturna con dos montañeros en apuros a 50 metros de la cima",
+   "texto_pantalla": "A 50 METROS\n-20 ºC\n50 m\nLo acusaron de dejar morir a su novia a cincuenta metros de la cumbre.",
+   "movimiento": "Haces de luz de frontales iluminando, parpadeo de personajes"
+  },
+  {
+   "s": 4,
+   "que_se_ve": "Sala de tribunal con juez golpeando el mazo, policía y acusado",
+   "texto_pantalla": "Condenado en 1.ª instancia · recurrido\nPRUEBA\nLo condenaron por homicidio imprudente. Él dice que es inocente.",
+   "movimiento": "El juez golpea con el mazo repetidamente"
+  },
+  {
+   "s": 8,
+   "que_se_ve": "Pantalla de rebobinado con silueta de montaña y líneas de cinta VHS",
+   "texto_pantalla": "16:17 REBOBINANDO\n09:09 REBOBINANDO\n¿Te quedas?\nRebobina. Ahora decides tú.",
+   "movimiento": "Líneas horizontales de rebobinado pasando en bucle y contador de tiempo hacia atrás"
+  },
+  {
+   "s": 11,
+   "que_se_ve": "Silueta de la cumbre Grossglockner con interfaz de cámara de vídeo",
+   "texto_pantalla": "REC • GROSSGLOCKNER 02:03:30\nHace unos veinte bajo cero y tu novia no puede dar un paso más.",
+   "movimiento": "Contador de segundos avanzando y punto de grabación parpadeando"
+  },
+  {
+   "s": 15,
+   "que_se_ve": "Cresta nocturna con reloj digital y un helicóptero de rescate sobrevolando con foco",
+   "texto_pantalla": "22:50\nA las once menos diez, un helicóptero de rescate da varias vueltas sobre vosotros...",
+   "movimiento": "El helicóptero vuela de izquierda a derecha con su foco iluminando a la pareja"
+  },
+  {
+   "s": 25,
+   "que_se_ve": "Smartphone flotando en el cielo nocturno con llamada entrante mientras el helicóptero se aleja",
+   "texto_pantalla": "Llamando...\nTe escriben: «¿Necesitáis ayuda ahora o no? ¿Qué contestas?»",
+   "movimiento": "El móvil vibra y emite ondas de llamada"
+  },
+  {
+   "s": 30,
+   "que_se_ve": "El helicóptero apaga el foco y se retira sobre la cresta",
+   "texto_pantalla": "22:50\nÉl no contestó. Dice que aún no estaban en apuros.",
+   "movimiento": "El haz de luz desaparece y el helicóptero se aleja"
+  },
+  {
+   "s": 34,
+   "que_se_ve": "El hombre camina alejándose hacia la izquierda, dejando a la mujer sola en la roca",
+   "texto_pantalla": "Horas después\nHoras después, él la deja sola para ir a buscar ayuda.",
+   "movimiento": "El hombre camina saliendo del plano mientras la mujer tiembla de frío"
+  },
+  {
+   "s": 38,
+   "que_se_ve": "Plano cercano de la montañera congelada, cubierta de escarcha en la roca con la cruz de la cumbre al fondo",
+   "texto_pantalla": "A la mañana siguiente, la encuentran muerta. A cincuenta metros de la cumbre.",
+   "movimiento": "Nevada continua cayendo sobre el cuerpo inmóvil"
+  },
+  {
+   "s": 43,
+   "que_se_ve": "Regreso a la escena inicial del dilema en la cresta a -20 ºC",
+   "texto_pantalla": "¿Te quedas?\n-20 ºC\n50 m\nY ahora dime: ¿te quedas o bajas?",
+   "movimiento": "Luz del frontal oscilando levemente sobre la escena"
+  }
+ ],
+ "cambios_por_10s": 3,
+ "graficos": [
+  {
+   "s": 0,
+   "tipo": "medidor sobre el cuerpo / cota",
+   "que_muestra": "Cota de distancia restante a la cima (50 m) con línea discontinua y temperatura extrema (-20 ºC)",
+   "como_se_anima": "Texto estático con línea vertical discontinua hacia la cruz de la cumbre"
+  },
+  {
+   "s": 8,
+   "tipo": "contador",
+   "que_muestra": "Efecto de rebobinado de cinta con código de tiempo descendente (16:17 a 09:09)",
+   "como_se_anima": "Los números cambian en reversa con franjas transparentes simulando distorsión VHS"
+  },
+  {
+   "s": 11,
+   "tipo": "contador",
+   "que_muestra": "Interfaz de grabación REC en Grossglockner con minutero",
+   "como_se_anima": "El minutero corre hacia adelante y el punto REC parpadea"
+  },
+  {
+   "s": 15,
+   "tipo": "contador",
+   "que_muestra": "Reloj digital con la hora clave del rescate (22:50)",
+   "como_se_anima": "Aparece fijo en la parte superior centrado"
+  },
+  {
+   "s": 25,
+   "tipo": "diagrama",
+   "que_muestra": "Pantalla de smartphone con aviso de llamada entrante",
+   "como_se_anima": "Animación de vibración y pulso del icono de llamada"
+  }
+ ],
+ "estudio_o_cifra": "Cifras del caso real: 50 metros de la cumbre, -20 ºC de temperatura, 22:50 hora de paso del helicóptero; presentadas como rótulos integrados y contadores temporales.",
+ "estructura_retencion": "historia",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Explicar por qué condenaron a un montañero por dejar morir a su novia a solo 50 metros de la cumbre",
+   "s_cierra": 41
+  },
+  {
+   "s_abre": 9,
+   "promesa": "Poner al espectador en los zapatos del acusado para que decida qué habría hecho él",
+   "s_cierra": 45
+  }
+ ],
+ "cierre_cta": "Cierra repitiendo la escena crítica y lanzando una pregunta binaria provocadora: '¿te quedas o bajas?', invitando a comentar la decisión en el vídeo.",
+ "estilo_visual": "Animación 2D minimalista con personajes planos tipo stickman vectorizados, paleta nocturna en tonos azul marino, blanco nieve y acentos amarillos, con estética de caso policial / infografía interactiva.",
+ "por_que_funciona": [
+  "Segundo 1: Gancho con carga moral y jurídica altísima ('Lo acusaron de dejar morir a su novia') que detiene inmediatamente el scroll.",
+  "Segundo 9: Ruptura interactiva ('Rebobina. Ahora decides tú') que transforma un relato pasivo en un juego de rol mental de toma de decisiones.",
+  "Segundo 44: Pregunta de cierre directa y polarizante ('¿te quedas o bajas?') que desata discusiones en comentarios sobre protocolos de montaña vs. lealtad sentimental."
+ ],
+ "replicable_en_animacion": "Recrear un caso real de montaña mediante personajes 2D sencillos, pausar en el momento exacto del error o decisión crítica, y pedir a la comunidad que elija entre dos opciones de supervivencia.",
+ "metodo_viral": "Gancho de acusación moral o juicio real + recreación cronológica con datos objetivos (hora, temperatura, distancia) + cierre con dilema binario extremo para forzar comentarios. Aplicación en escalada: 'Lo acusaron de cortar la cuerda de su compañero en el Siula Grande. A 6.000 m y con una pierna rota: ¿cortas la cuerda o caes con él?'",
+ "_modelo": "models/gemini-3.7-flash"
+}

@@ -1,0 +1,179 @@
+{
+ "fotograma_0": "Plano de perfil en animación 2D que muestra una sección transversal (radiografía) de un pie con huesos visibles dentro de un pie de gato apretado sobre una repisa de madera. En el talón cuelga una etiqueta con '150 €'. Fondo de tienda de escalada con estantes desenfocados. Subtítulo superior: 'Te gastas'. Paleta en tonos azul oscuro, beige óseo, amarillo y negro.",
+ "gancho_voz": "Te gastas ciento cincuenta euros en unos zapatos que sabes que te van a doler.",
+ "gancho_texto": "150 €\nTU PIE 43 · EL GATO 40\n(o 60 en rebajas 😂)",
+ "primeros_3s": "En 0:00 aparece la radiografía del pie en el zapato con el texto 'Te gastas'. En 0:01 entra el gráfico central destacando '150 €' y la diferencia de talla ('TU PIE 43 · EL GATO 40'). En 0:02 se añade el comentario entre paréntesis '(o 60 en rebajas 😂)' mientras los dedos se flexionan forzadamente y la puntera se tiñe de rojo brillante indicando dolor extremo.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Radiografía de pie en pie de gato dentro de tienda con etiqueta de precio.",
+   "texto_pantalla": "150 € / TU PIE 43 · EL GATO 40 / (o 60 en rebajas 😂)",
+   "movimiento": "El pie apoya el peso, los dedos se doblan en garra y se iluminan de rojo por la presión."
+  },
+  {
+   "s": 5,
+   "que_se_ve": "Fondo espacial azul con la palabra MASOQUISMO tachada.",
+   "texto_pantalla": "MASOQUISMO",
+   "movimiento": "Aparece un icono rojo de ✗ y una línea roja tacha la palabra."
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Detalle de la puntera ajustada al milímetro contra la roca.",
+   "texto_pantalla": "0 mm DE AIRE DENTRO DEL GATO",
+   "movimiento": "Cifra verde '0 mm' emerge con rebote."
+  },
+  {
+   "s": 9,
+   "que_se_ve": "Pantalla dividida comparando apoyo 'CON HUECO' vs 'SIN HUECO'.",
+   "texto_pantalla": "CON HUECO / SIN HUECO / FUERZA / UNA SOLA PIEZA",
+   "movimiento": "En el recuadro superior el pie se deforma al pisar; en el inferior se mantiene rígido y sube una barra medidora de FUERZA."
+  },
+  {
+   "s": 16,
+   "que_se_ve": "Pie descalzo con chancla gigante intentando subir un escalón de hormigón.",
+   "texto_pantalla": "+5 NÚMEROS DE MÁS / EL PIE RESBALA DENTRO",
+   "movimiento": "La chancla se dobla hacia abajo, el pie patina hacia atrás y sale una ✗ roja."
+  },
+  {
+   "s": 19,
+   "que_se_ve": "Primer plano de la puntera sobre una presa minúscula de roca.",
+   "texto_pantalla": "PUNTA DEL DEDO GORDO / MÍRALO HASTA QUE ESTÉ PUESTO",
+   "movimiento": "Aparece un check verde en el dedo gordo y una caja inferior con icono de ojo."
+  },
+  {
+   "s": 24,
+   "que_se_ve": "Matriz de 56 iconos de personas sobre fondo oscuro.",
+   "texto_pantalla": "ESTUDIO · 56 ESCALADORES / 55 DE 56: DEMASIADO APRETADOS",
+   "movimiento": "Los muñecos se colorean de rojo uno a uno hasta dejar solo uno en gris."
+  },
+  {
+   "s": 30,
+   "que_se_ve": "Gráfico de estadística a pantalla completa.",
+   "texto_pantalla": "91 % CON DOLOR DE PIES AL ESCALAR",
+   "movimiento": "El número '91 %' entra con escala y pulso rojo."
+  },
+  {
+   "s": 33,
+   "que_se_ve": "Escalador en plena vía con expresión de pánico y medidor sobre la cabeza.",
+   "texto_pantalla": "AJUSTADO / DOLOR / MACHACADO",
+   "movimiento": "La aguja del dial se dispara a 'DOLOR', el muñeco tiembla, apoya mal y suelta el pie resbalando."
+  },
+  {
+   "s": 39,
+   "que_se_ve": "Pantalla de transición para las recomendaciones.",
+   "texto_pantalla": "3 REGLAS",
+   "movimiento": "Aparece una barra superior con tres pasos numerados con candados."
+  },
+  {
+   "s": 41,
+   "que_se_ve": "Regla 1: puntera transparente mostrando dedos arqueados.",
+   "texto_pantalla": "DEDOS UN POCO DOBLADOS, NO EN PUÑO",
+   "movimiento": "Se desbloquea el paso 1; los dedos adoptan una curvatura suave y correcta."
+  },
+  {
+   "s": 43,
+   "que_se_ve": "Regla 2: texto de espacio en talón.",
+   "texto_pantalla": "0 mm DE AIRE EN EL TALÓN",
+   "movimiento": "El paso 2 se marca con check verde y '0 mm' destaca en grande."
+  },
+  {
+   "s": 45,
+   "que_se_ve": "Regla 3: cronómetro regresivo.",
+   "texto_pantalla": "MINUTOS DE PIE EN LA TIENDA / SON PEQUEÑOS",
+   "movimiento": "El temporizador hace cuenta atrás acelerada de 10:00 a 0:00 y salta un aviso rojo con ✗."
+  },
+  {
+   "s": 50,
+   "que_se_ve": "Dos escaladores en la base de la pared con animación de guardar y compartir de Instagram.",
+   "texto_pantalla": "GUÁRDALO / Al que dice «ya darán de sí» / Enviar / Enviado / ¿DARÁN DE SÍ? PIEL: UN POCO · SINTÉTICO: CASI NADA",
+   "movimiento": "El escalador sentado se masajea el pie; aparece el icono de bookmark y se selecciona un contacto en el modal emergente."
+  }
+ ],
+ "cambios_por_10s": 5,
+ "graficos": [
+  {
+   "s": 1,
+   "tipo": "medidor sobre el cuerpo",
+   "que_muestra": "Precio y diferencia de tallas entre pie de calle y gato.",
+   "como_se_anima": "Texto tipográfico blanco centrado que emerge sobre el pie."
+  },
+  {
+   "s": 5,
+   "tipo": "✗/✓",
+   "que_muestra": "Descarte de la idea de masoquismo.",
+   "como_se_anima": "Línea roja que tacha la palabra en diagonal junto a icono ✗."
+  },
+  {
+   "s": 9,
+   "tipo": "diagrama",
+   "que_muestra": "Comparativa dividida Con Hueco vs Sin Hueco.",
+   "como_se_anima": "Dos cajas horizontales simultáneas mostrando la deformación del pie vs rigidez."
+  },
+  {
+   "s": 12,
+   "tipo": "barra",
+   "que_muestra": "Nivel de fuerza transferida a la roca.",
+   "como_se_anima": "Barra vertical que se llena hacia arriba hasta alcanzar un check verde."
+  },
+  {
+   "s": 21,
+   "tipo": "flecha",
+   "que_muestra": "Punto exacto de contacto en la puntera.",
+   "como_se_anima": "Check verde circular que pulsa en la punta del dedo gordo."
+  },
+  {
+   "s": 25,
+   "tipo": "contador",
+   "que_muestra": "55 de 56 escaladores con calzado demasiado apretado.",
+   "como_se_anima": "Cuadrícula de 56 pictogramas humanos que se tiñen progresivamente a rojo."
+  },
+  {
+   "s": 31,
+   "tipo": "contador",
+   "que_muestra": "91% de escaladores sufren dolor de pies.",
+   "como_se_anima": "Aparición con escala y brillo del número 91 %."
+  },
+  {
+   "s": 34,
+   "tipo": "medidor sobre el cuerpo",
+   "que_muestra": "Dial semicircular de nivel de ajuste/dolor.",
+   "como_se_anima": "Aguja móvil que se desplaza de la zona verde (ajustado) a la roja (dolor)."
+  },
+  {
+   "s": 40,
+   "tipo": "barra",
+   "que_muestra": "Progreso de las 3 reglas para elegir talla.",
+   "como_se_anima": "Línea con tres círculos que cambian de candado cerrado a número activo y check verde."
+  },
+  {
+   "s": 46,
+   "tipo": "contador",
+   "que_muestra": "Cuenta atrás de tiempo de prueba en tienda.",
+   "como_se_anima": "Números de reloj digital corriendo rápidamente de 10:00 a 0:00."
+  }
+ ],
+ "estudio_o_cifra": "Cita un estudio real en 0:25 ('En un estudio, 55 de 56 escaladores los llevaban demasiado apretados') y en 0:31 ('9 de cada 10 [91 %] tenían dolor de pies al escalar'). Lo presenta visualmente mediante una matriz de 56 iconos que cambian a color rojo y un porcentaje gigante con texto de apoyo.",
+ "estructura_retencion": "error→consecuencia→solución: Plantea la paradoja universal de comprar gatos dolorosos (error/costumbre), explica visualmente qué pasa por pasarse de apretados (consecuencia: dolor, desconfianza del pie y resbalones), y entrega una guía de compra en 3 pasos medibles (solución).",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Entender por qué nos gastamos 150 € en zapatos que duelen sin ser masoquismo.",
+   "s_cierra": 15
+  },
+  {
+   "s_abre": 24,
+   "promesa": "Descubrir por qué 'nos pasamos' apretando y cómo evitar arruinar la escalada.",
+   "s_cierra": 49
+  }
+ ],
+ "cierre_cta": "CTA doble (guardar y compartir) totalmente integrado en el contexto del vídeo: pide guardarlo para la próxima visita a la tienda y enviárselo al típico compañero de cordada que siempre insiste con que 'ya darán de sí', ilustrado con la interfaz de Instagram y una ficha resumen final sobre materiales (piel vs sintético).",
+ "estilo_visual": "Motion graphics 2D plano (flat vector animation), estética moderna y minimalista con paleta oscura (navy blue) de fondo, contrastes vibrantes en amarillo, blanco y rojo alerta, con personajes esquemáticos muy expresivos.",
+ "por_que_funciona": [
+  "0:01 - Ataque frontal a un debate/meme universal de la comunidad de escalada (la tortura voluntaria de bajar números de pie de gato), generando retención por identificación inmediata.",
+  "0:25 - Inclusión de datos empíricos presentados con infografía visual muy limpia que derriba el mito popular con evidencia en lugar de simple opinión.",
+  "0:41 - Estructura de checklist ('3 reglas') con micro-recompensas visuales (candados que se abren, checks verdes, temporizador) que incentiva ver hasta el final y pulsar guardar para aplicarlo en el futuro."
+ ],
+ "replicable_en_animacion": "La vista de 'radiografía' o corte anatómico transparente superpuesto al equipo deportivo, combinada con barras de nivel y medidores flotantes tipo HUD de videojuego para explicar conceptos biomecánicos complejos de forma intuitiva.",
+ "metodo_viral": "Fórmula: Humor/identificación con un dolor común del nicho + explicación biomecánica clara con analogía visual cotidiana + validación con estudio estadístico + checklist accionable de 3 pasos + CTA contextualizado al arquetipo del grupo. Ejemplo para escalada: analizar por qué la gente abusa del magnesio ('gastas 15 € en polvo blanco que te hace resbalar más'), mostrar la piel del dedo en sección microscópica colapsada de humedad/polvo, citar estudio de fricción y cerrar con las 3 reglas para magnesiar correctamente en pared.",
+ "_modelo": "models/gemini-3.8-flash"
+}
