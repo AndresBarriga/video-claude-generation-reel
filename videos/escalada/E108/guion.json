@@ -1,0 +1,28 @@
+{
+ "id": "E108",
+ "titulo": "¿Tienes el físico de un escalador? (réplica de @elprofefibra)",
+ "nicho": "escalada",
+ "plantilla": "Fisico",
+ "formato": "reto",
+ "verificado": true,
+ "apertura": "1",
+ "fuentes": [
+  "Estructura copiada casi literal de @elprofefibra «¿Tienes el físico de un escalador?» (13-dic: 4.492 me gusta, 1.410 envíos), como Fermín copió a @boldr.climbing.",
+  "Circuito (10 dominadas, 20 elevaciones de rodillas, 30 flexiones, 40 supermans, 1 min colgado, 3 rondas = 300 repeticiones): es el reto del vídeo original, no un dato.",
+  "Leong et al., The Lancet 2015, estudio PURE (PubMed 25982160): casi 140.000 adultos de 17 países, seguimiento medio de 4 años; por cada 5 kg menos de fuerza de agarre, riesgo de muerte por cualquier causa ×1,16 (IC 95 % 1,13–1,20). Es asociación: el autor principal pide más estudios para saber si ganar fuerza baja el riesgo → «se asociaba»."
+ ],
+ "cola": 1.2,
+ "escenas": [
+  { "tipo": "gancho", "visual": "apertura", "texto": "Si aguantas 10 dominadas, 20 elevaciones de rodillas, 30 flexiones, 40 supermans y un minuto colgado de la barra… y lo repites tres rondas, te estás haciendo un físico de escalador.", "claves": ["dominadas,", "supermans", "colgado", "escalador."] },
+  { "tipo": "texto", "visual": "dominadas", "texto": "Dominadas: agarras la barra y tiras hasta que la barbilla pase por encima.", "claves": ["Dominadas:", "barbilla"] },
+  { "tipo": "texto", "visual": "rodillas", "texto": "Elevaciones de rodillas: colgado, subes las rodillas al pecho sin balancearte.", "claves": ["rodillas:", "balancearte."] },
+  { "tipo": "texto", "visual": "flexiones", "texto": "Flexiones: bajas con el cuerpo recto hasta que el pecho casi roce el suelo.", "claves": ["Flexiones:", "recto"] },
+  { "tipo": "texto", "visual": "superman", "texto": "Supermans: boca abajo, despegas brazos y piernas del suelo y aguantas un segundo arriba.", "claves": ["Supermans:", "despegas"] },
+  { "tipo": "texto", "visual": "colgado", "texto": "Y el minuto colgado: brazos estirados, aprietas la barra hasta que te ardan los antebrazos.", "claves": ["colgado:", "ardan"] },
+  { "tipo": "texto", "visual": "rondas", "texto": "Un minuto de descanso y otra ronda. Al acabar la tercera, llevas 300 repeticiones.", "claves": ["descanso", "300"] },
+  { "tipo": "texto", "visual": "agarre", "texto": "Y el agarre no es solo para escalar.", "claves": ["agarre"] },
+  { "tipo": "cifra", "visual": "estudio", "texto": "En un estudio con casi 140.000 personas de 17 países, tener poca fuerza de agarre se asociaba con morir antes.", "claves": ["140.000", "morir"], "fuente": "Leong et al., The Lancet 2015 (PURE)" },
+  { "tipo": "cifra", "visual": "riesgo", "texto": "Por cada 5 kilos menos de fuerza al apretar, el riesgo subía un 16 %.", "claves": ["5", "16"], "fuente": "Leong et al., The Lancet 2015 (PURE)" },
+  { "tipo": "cierre", "visual": "cta", "texto": "Mándaselo a ese amigo que dice que va a empezar a escalar.", "claves": ["Mándaselo", "escalar."] }
+ ]
+}
