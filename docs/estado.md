@@ -16,13 +16,15 @@
 ## Esta semana (14–20 dic · propuesta, decide Andrés)
 **Un vídeo nuevo cada día; las republicaciones y pruebas son extra y no cuentan** (Andrés, 13-dic).
 - **Dom 13**: Hitos «Ni la pongas ni la quites» (E107) vídeo del día (alcance, a sabiendas). Antebrazos «No es fuerza» (E106) como prueba vs E82: leer el miércoles a 72 h (skip, guardados, envíos).
-- **Lun 14 · técnica** — «Pies en roca: solo miras arriba» (nueva puerta en técnica; apertura: el pie resbalando en primer plano).
-- **Mar 15 · compañero** — «La mano de freno: el segundo en que todos la sueltan» (dar cuerda rápido al chapar; Petzl lo pone entre las malas técnicas). Riesgo: «mirando el móvil» (asegurar) convirtió muy poco; entra por la consecuencia para el que escala, no por el procedimiento.
-- **Mié 16 · vídeo nuevo** (tema por decidir) + lectura de Antebrazos: si la apertura nueva gana (menos skip, mismos guardados/envíos), entra en el manual y Fermin se republica como prueba (extra, no cuenta como vídeo del día).
+Temas elegidos de `docs/ideas/evaluacion-2026-12-13.md` (todas las ideas abiertas pasadas por «¿le importa? ¿no lo sabe ya?»):
+- **Lun 14 · compañero** — «La palabra que te puede tirar al suelo» (malentendido al bajar; comandos España/Latinoamérica).
+- **Mar 15 · cuerpo** — «Tus músculos ya pueden. Tus dedos todavía no» (tendón vs músculo, poleas).
+- **Mié 16 · compañero** — «En polea también llegas al suelo» (+ lectura de Antebrazos).
 - **Jue 17 · alcance (1 de 4)** — «Misma mochila. Mismo peso.» (E105, aprobado).
-- **Vie 18 · compañero** — «Lo que gritas a tu asegurador» (comandos; ojo: cambian entre España y Latinoamérica → verificar y aprovecharlo en el pie).
-- **Sáb 19 · cuerpo** — tema nuevo de cuerpo (calentamiento o dedos por otra puerta; verificar).
-- **Dom 20** — libre según datos.
+- **Vie 18 · técnica** — «Desplome: te cuelgan las caderas».
+- **Sáb 19 · cuerpo** — «Mito: después de los 40».
+- **Dom 20 · compañero** — «Dónde se pone el asegurador en las primeras chapas».
+Siguientes: leer la vía · factor de caída · llegas al nudo y no tocas el suelo.
 Cada uno con un mecanismo de gancho distinto y su `molde_gancho` en `maestra.csv`.
 
 ## Cola (en orden; almacén en `docs/ideas/`)
