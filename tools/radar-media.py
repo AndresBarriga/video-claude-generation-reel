@@ -7,7 +7,10 @@ Si el dueño desactivó descargas, la API no da el vídeo: queda meta.json con "
 """
 import json, os, subprocess, sys, time, urllib.request
 
-MAX, RATIO = 8, 3
+MAX, RATIO = int(os.environ.get("RADAR_MAX", "8")), 3
+# RADAR_CUENTAS="a,b": procesa los RADAR_TOP mejores reels de esas cuentas aunque no lleguen a 3× (cuentas de formato con vistas siempre altas)
+SOLO = [x.strip().lstrip("@").lower() for x in os.environ.get("RADAR_CUENTAS", "").split(",") if x.strip()]
+TOP_N = int(os.environ.get("RADAR_TOP", "3"))
 # RADAR_IDS="id1,id2" (o códigos de reel como DfNQfA0NE1o): procesa esos reels aunque no entren en los 8 mejores
 PEDIDOS = [x.strip() for x in os.environ.get("RADAR_IDS", "").split(",") if x.strip()]
 GEMINI = os.environ.get("GEMINI_API_KEY", "")
@@ -18,8 +21,11 @@ for c in radar["cuentas"]:
     for t in c["top"]:
         d = f"radar/{c['user']}-{t['id']}"
         if os.path.exists(f"{d}/meta.json"):
-            if GEMINI and t.get("video") and not os.path.exists(f"{d}/gemini.json") and t.get("ratio") and t["ratio"] >= RATIO:
+            if GEMINI and t.get("video") and not os.path.exists(f"{d}/gemini.json") and (c["user"].lower() in SOLO if SOLO else t.get("ratio") and t["ratio"] >= RATIO):
                 solo_gemini.append((d, c, t))
+            continue
+        if SOLO:
+            if c["user"].lower() in SOLO and c["top"].index(t) < TOP_N: pedidos.append((d, c, t))
             continue
         if any(p == t["id"] or p in t.get("url", "") for p in PEDIDOS):
             pedidos.append((d, c, t))

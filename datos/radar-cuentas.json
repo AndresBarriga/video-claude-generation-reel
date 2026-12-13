@@ -156,7 +156,8 @@
     },
     {
       "user": "bastion.zero",
-      "nota": "de Andrés (12-dic) · usuario escrito «Bastión.zero»: confirmar en el próximo radar"
+      "nota": "de Andrés (12-dic) · usuario escrito «Bastión.zero»: confirmar en el próximo radar",
+      "tipo": "formato"
     },
     {
       "user": "caving.stories",
@@ -176,6 +177,31 @@
     {
       "user": "curiosotactico",
       "nota": "de Andrés (12-dic) · animación de entrenamiento/anatomía: músculo visible bajo la piel, anillo que resalta, subtítulos palabra a palabra; gancho «¿Haces X? Así no te va a crecer NUNCA»; 1.095 envíos con 7,2K likes",
+      "tipo": "formato"
+    },
+    {
+      "user": "datosmotion",
+      "nota": "de Andrés (13-dic) · datos animados: sacar el método de sus virales",
+      "tipo": "formato"
+    },
+    {
+      "user": "oscarboix.ia",
+      "nota": "de Andrés (13-dic) · vídeos con IA (web oscarboix.es): sacar el método de sus virales",
+      "tipo": "formato"
+    },
+    {
+      "user": "peloderana3d",
+      "nota": "de Andrés (13-dic) · animación 3D: sacar el método de sus virales",
+      "tipo": "formato"
+    },
+    {
+      "user": "yanoloverasigual",
+      "nota": "de Andrés (13-dic) · varios virales de millones: sacar el método de sus virales",
+      "tipo": "formato"
+    },
+    {
+      "user": "pordentro.origen",
+      "nota": "de Andrés (13-dic) · divulgación «por dentro»: sacar el método de sus virales",
       "tipo": "formato"
     }
   ]

@@ -9,6 +9,10 @@ on:
         description: 'Reels concretos a bajar (códigos de URL, p. ej. DfNQfA0NE1o,DfW9qUitXVN). Vacío = los 8 mejores'
         required: false
         default: ''
+      cuentas:
+        description: 'Solo estas cuentas (separadas por comas): lee solo esas en la API y analiza sus 3 mejores reels aunque no lleguen a 3×'
+        required: false
+        default: ''
       solo_gemini:
         description: 'Solo fichas de Gemini con los enlaces ya guardados (no llama a la API de Instagram: evita su límite)'
         type: boolean
@@ -19,7 +23,7 @@ concurrency: ig-metricas
 jobs:
   radar:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -34,6 +38,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           RADAR_IDS: ${{ github.event.inputs.ids }}
+          RADAR_CUENTAS: ${{ github.event.inputs.cuentas }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           git config user.name "metricas-bot"

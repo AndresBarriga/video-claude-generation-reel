@@ -55,9 +55,13 @@ async function cuenta(user, formato) {
     ...(posts ? { posts: reels.map((r) => ({ url: r.permalink, fecha: r.timestamp.slice(0, 10), tipo: r.media_type, likes: r.like_count, comentarios: r.comments_count, imagen: r.imagen || null, pie: r.caption || '' })) } : {}) };
 }
 
-const lista = leer('datos/radar-cuentas.json', { cuentas: [] }).cuentas;
+const todas = leer('datos/radar-cuentas.json', { cuentas: [] }).cuentas;
+// RADAR_CUENTAS="a,b": solo lee esas cuentas (menos llamadas a la API); las demás conservan su último dato
+const SOLO = (process.env.RADAR_CUENTAS || '').split(',').map((x) => x.trim().replace(/^@/, '').toLowerCase()).filter(Boolean);
+const lista = SOLO.length ? todas.filter((c) => SOLO.includes((c.user || c).replace(/^@/, '').toLowerCase())) : todas;
 const ok = [], fallos = [];
 const previo = leer('datos/radar.json', { cuentas: [] }).cuentas;
+if (SOLO.length) for (const v of previo) if (!SOLO.includes(v.user.toLowerCase())) ok.push(v);
 for (const c of lista) {
   const user = (c.user || c).replace(/^@/, '');
   try { const r = await cuenta(user, c.formato); ok.push({ ...r, nota: c.nota || '', tipo: c.tipo || 'nicho' }); console.log(`@${user}: ${r.seguidores} seg · ${r.reels} reels · mediana ${r.mediana} · ${r.outliers} outliers`); }
@@ -69,7 +73,7 @@ for (const c of lista) {
   }
 }
 // Cuentas nuevas: las que mencionan las referencias (colaboraciones, citas). Se prueban y se proponen, no se añaden solas.
-const conocidas = new Set([...lista.map((c) => (c.user || c).replace(/^@/, '').toLowerCase()), 'ultimo.pegue']);
+const conocidas = new Set([...todas.map((c) => (c.user || c).replace(/^@/, '').toLowerCase()), 'ultimo.pegue']);
 const cuenta_m = {};
 for (const c of ok) for (const m of new Set(c.menciones)) if (!conocidas.has(m)) cuenta_m[m] = (cuenta_m[m] || 0) + 1;
 const candidatas = [];
