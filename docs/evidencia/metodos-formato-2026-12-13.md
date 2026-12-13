@@ -81,3 +81,33 @@ Fuente: radar del 13-dic en modo solo-cuentas (`datos/radar.json`, `radar/`). 9 
 - **Personajes sí, pero como actores sencillos de una escena** (curiosotactico, yanoloverasigual): 1 personaje, gesto claro, y la información va en los gráficos encima. Cuando el tema lo permite, objetos en 3D o mesa (45segundos, datosmotion, oscarboix).
 - **Primera frase:** 13/26 en «tú»; 8/26 número; 8/26 pregunta (todas de curiosidad o situación —«¿Qué le pasa a tu barriga si…?», «¿Cómo bajan la grúa…?»— no de examen tipo «¿Miedo a caer?»); 15/26 citan cifra o estudio.
 - Falta: la misma medida en nuestros 20 reels (en marcha).
+
+## Síntesis con `virales-vs-normales-2026-12-13.md` (otra sesión, Muse 30 reels)
+Las dos investigaciones miran cosas distintas: esta, **virales de muchas cuentas + nuestros mejores vs peores**; aquella, **virales vs normales de la misma cuenta** (contraste limpio solo en diariodeescalada_, 3 vs 3). Se complementan.
+
+**Coinciden**
+- El ritmo (cambio de imagen cada 1-2 s, ~7 cambios/10 s) y nuestro ritmo de guion **no separan** lo bueno de lo malo: es el mínimo para entrar, no lo que hace el viral.
+- Preguntas: mal la de examen («¿Miedo a caer?», «¿sabías…?»); bien la de curiosidad sobre tu cuerpo o mecanismo («¿Qué le pasa a tus dedos…?»).
+- Segundo gancho a mitad anunciando lo más fuerte («lo que casi nadie tiene»).
+- La palabra clave en el cierre da comentarios, no alcance.
+
+**Parece que chocan, pero no**
+- Aquí: «la primera frase decide» (nuestros mejores vs peores). Allí: «la fórmula del gancho no separa virales de normales» (yanoloverasigual abre igual en todos). Lectura conjunta: **la fórmula del gancho es la entrada** (sin ella, skip alto: nuestros peores), pero **dentro de una cuenta que ya la usa siempre, lo que hace el viral está después**: contradicción en s 3-5, analogía, segundo gancho, cierre.
+- Aquí: «escena sencilla con capas de información». Allí: «primer plano del objeto en peligro vs personaje en escena». Es lo mismo visto en dos momentos: **fotograma 0 = primer plano del objeto en peligro**; el resto = escena sencilla con capas (barras, contadores, ✗/✓, cifras). Encaja con las zapatillas y con lo que dice Andrés.
+
+**Lo que añade aquella** (no estaba aquí): frase que **contradice la creencia en s 3-5**; **analogía física** («como pisar una manguera»); **cierre con frase que da la vuelta** antes del envío; **30-50 s** (los cortos no tienen sitio para el segundo gancho); **los envíos mantienen la distribución, no el skip** (Escalador→Español: 19 % de skip y se paró por 3,7 envíos/1K).
+
+**Lo que añade esta**: capas de gráficos encima (4-5 por vídeo) e **indicador fijo** todo el vídeo; fondo oscuro con rojo/verde; promesa con número en la 1.ª frase (8/26); cifra o estudio en 15/26; **el tema decide los seguidores** (problema que sientes escalando 4-8/1K vs universal/historia/material 0,5-1); pruebas: republicar ganadores una sola vez.
+
+## Método unificado (propuesta; Andrés decide si entra hoy en el manual)
+1. **Tema:** un problema que el espectador siente escalando (convierte). Lo universal solo como puente.
+2. **0 s:** primer plano del objeto o la parte del cuerpo en peligro; voz desde el s 0.
+3. **Frase 1:** lo que está en juego para ti, contra tu instinto o con número («Si te pasa X, no hagas Y», «tres reglas»). Pregunta solo de curiosidad sobre tu cuerpo, nunca de examen.
+4. **s 3-5:** frase que contradice la creencia («no es fuerza: es…»).
+5. **Mecanismo:** una analogía física + escena sencilla con capas de información que cambian (barra, contador, ✗/✓, cifra como etiqueta), ~7 cambios/10 s, un indicador fijo si encaja; fondo oscuro, rojo mal / verde bien.
+6. **Mitad:** segundo gancho anunciando lo más fuerte.
+7. **Regla práctica** (lo que haces en tu próxima sesión).
+8. **Cierre:** frase que da la vuelta + envío a una persona concreta. 30-50 s. Pie con la lista completa.
+**Medir:** skip (gancho), tiempo medio (cuerpo), **envíos/1K** (distribución) y seguidores/1K (tema).
+
+**Límites:** contraste virales/normales n = 3 vs 3; virales de fuera solo los mejores; falta lo visual de nuestros 20 (en marcha).
