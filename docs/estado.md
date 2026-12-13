@@ -18,7 +18,7 @@
 
 ## Pruebas hechas el 13-dic (Claude, con permiso de Andrés para producir sin aprobación)
 - **E106 Antebrazos «No es fuerza»**: prueba de apertura sobre E82 (misma historia, apertura nueva). Publicar como **reel de prueba**; comparar skip, retención a 3-5 s y envíos con E82. Ficha y pie en `videos/escalada/E106/ficha.md`.
-- **E107 Hitos v7 «No la pongas»**: gancho y cierre nuevos sobre E104. Ficha y pie en `videos/escalada/E107/ficha.md`.
+- **E107 Hitos «Ni la pongas ni la quites»**: vídeo del día (voz de Danny), sustituye a E104. Ficha y pie en `videos/escalada/E107/ficha.md`.
 - Base: `docs/evidencia/informe-metodo-2026-12-13.md` y `palancas-2026-12-13.md`.
 
 ## Cola (en orden; almacén en `docs/ideas/`)
