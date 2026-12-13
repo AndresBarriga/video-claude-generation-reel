@@ -29,7 +29,7 @@ const Rot: React.FC<{ t: string; k: number; c?: string; top?: number; tam?: numb
 /** Persona de cuerpo entero que coloca una piedra: el brazo delantero llega a `obj` (mundo) con cinemática inversa
  *  (hombro → codo → mano, largos reales) y la mano agarra la piedra. `suelta` 0–1: la deja en `obj` y recoge el brazo. */
 const L1 = 52, L2 = 50, rad = (g: number) => (g * Math.PI) / 180, deg = (r: number) => (r * 180) / Math.PI;
-const Colocador: React.FC<{ x: number; yb: number; obj: [number, number]; aspecto: any; quien?: "joe" | "simon"; s?: number; suelta?: number; inclina?: number; cara?: any; mochila?: string; mira?: 1 | -1 }> = ({ x, yb, obj, aspecto, quien = "joe", s = 1.25, suelta = 0, inclina = 18, cara = "normal", mochila, mira = 1 }) => {
+const Colocador: React.FC<{ x: number; yb: number; obj: [number, number]; aspecto: any; quien?: "joe" | "simon"; s?: number; suelta?: number; inclina?: number; cara?: any; mochila?: string; mira?: 1 | -1; piedra?: boolean }> = ({ x, yb, obj, aspecto, quien = "joe", s = 1.25, suelta = 0, inclina = 18, cara = "normal", mochila, mira = 1, piedra = true }) => {
   const hip = yb - 128 * s;
   const hom: [number, number] = [Math.sin(rad(180 - inclina)) * 88, Math.cos(rad(180 - inclina)) * 88];
   // objetivo de la mano en coordenadas del personaje (sin escala, mirando a +x); en reposo, colgando junto a la cadera
@@ -49,7 +49,7 @@ const Colocador: React.FC<{ x: number; yb: number; obj: [number, number]; aspect
     <g>
       <Escalador x={x} y={hip} s={s} quien={quien} aspecto={aspecto} mira={mira} cara={cara} mochila={mochila}
         angulos={{ torso: inclina, cabeza: 18, brazoA: [a1, a2], brazoB: [-8, 4], piernaA: [12, 2], piernaB: [-6, 0] }} />
-      {suelta < 1 && k < 0.05 && <g transform={`translate(${mw[0] + 2 * s * mira} ${mw[1] + 17 * s})`}><Roca rx={27 * s} ry={14 * s} seed="mano" tono="ocre" trazo={4} liquen={false} /></g>}
+      {piedra && suelta < 1 && k < 0.05 && <g transform={`translate(${mw[0] + 2 * s * mira} ${mw[1] + 17 * s})`}><Roca rx={27 * s} ry={14 * s} seed="mano" tono="ocre" trazo={4} liquen={false} /></g>}
       {/* mano que agarra: palma por encima, pulgar delante */}
       <g transform={`translate(${mw[0]} ${mw[1]}) scale(${s * mira} ${s})`}>
         <path d="M-14 -8 Q-12 -20 2 -20 Q16 -19 16 -6 L15 8 Q11 12 8 7 L7 12 Q3 15 0 10 L-1 13 Q-5 15 -7 10 L-8 6 Q-15 4 -14 -8 Z" fill={sk} stroke={T} strokeWidth={3.5} strokeLinejoin="round" />
@@ -241,17 +241,60 @@ export const KFerro: React.FC<P> = ({ d, pal }) => {
 };
 const lerpN = (a: number, b: number, t: number) => a + (b - a) * t;
 
-// 10 · «Entonces, ¿se la pones o no?»
-export const KEntonces: React.FC<P> = () => {
-  const { fps } = useVideoConfig(), f = useCurrentFrame();
+// 10 · «Pero eso son montones rituales. ¿Y en un hito de camino? Ni una.»: primero las tres tradiciones agrupadas como
+//      RITUALES; luego el excursionista con la piedra en alto sobre un hito de camino y el sello «NI UNA ✗».
+export const KEntonces: React.FC<P> = ({ d, pal }) => {
+  const { fps } = useVideoConfig(), f = useCurrentFrame(), fH = pal("hito") ?? Math.round(d * 0.45), fN = pal("ni") ?? Math.round(d * 0.8);
+  if (f < fH - 3) return (
+    <AbsoluteFill style={{ background: "#2E3A48" }}>
+      <Tradiciones activa={3} k={f} />
+      {[["ESCOCIA", "⛰️"], ["ANDES", "🦙"], ["CRUZ DE FERRO", "✝️"]].map(([t, e], i) => <Pegatina key={i} t={`${e} ${t}`} x={540} y={760 + i * 170} k={f - i * 3} fps={fps} fondo="#F6F1E7" tam={64} rot={i % 2 ? 3 : -3} />)}
+      <Stamp t="RITUALES" k={f - 10} fps={fps} c={VERDE} top={1350} />
+    </AbsoluteFill>
+  );
+  const g = f - fH + 3;
   return (
     <AbsoluteFill>
-      <Cam cx={HX - 50} cy={GY - 230} z={1.85}>
+      <Cam cx={HX - 50} cy={GY - 230} z={interpolate(g, [0, d - fH], [1.75, 1.95], cl)}>
         <Paisaje cx={HX} />
+        <Senda x0={HX - 900} x1={HX + 900} />
         <HitoR x={HX} y={GY} s={1.6} seed="k" />
         <Colocador x={HX - 190} yb={GY} obj={[HX + 6, GY + TOPE_H * 1.6 - 70 - 6 * Math.sin(f / 4)]} aspecto={EXC} mochila="#5B6B3A" />
       </Cam>
-      <Pegatina t="¿SÍ O NO?" x={540} y={1440} k={f - 1} fps={fps} fondo={AMA} tam={130} rot={-3} />
+      <Pegatina t="HITO DE CAMINO" x={540} y={600} k={g} fps={fps} fondo="#fff" tam={70} rot={-3} />
+      <Stamp t="✗ NI UNA" k={f - fN} fps={fps} top={1400} />
+    </AbsoluteFill>
+  );
+};
+const Senda: React.FC<{ x0: number; x1: number; a?: number }> = ({ x0, x1, a = 1 }) => {
+  const n = 24, pts = Array.from({ length: n }, (_, i) => x0 + (x1 - x0) * i / (n - 1));
+  return <path d={`M${pts.map((x) => `${x} ${SUELO(x) + 30}`).join(" L")}`} stroke="#DDD4C4" strokeWidth={50} strokeLinecap="round" fill="none" opacity={a} />;
+};
+
+// 10b · «Si lo modificas, puedes confundir a quien venga detrás: puede seguir un camino equivocado pensando que está
+//       siguiendo una señal.» El hito cambia de forma (piedras añadidas que lo ladean y apuntan fuera del camino); luego
+//       una excursionista llega, lo «lee» y se va por donde no es, hacia un cortado.
+export const KLia: React.FC<P> = ({ d, pal }) => {
+  const { fps } = useVideoConfig(), f = useCurrentFrame(), fC = pal("confundir") ?? Math.round(d * 0.25), fE = pal("equivocado") ?? Math.round(d * 0.6);
+  const mod = interpolate(f, [2, fC], [0, 1], cl);
+  const u = Easing.inOut(Easing.quad)(interpolate(f, [fC + 4, d - 6], [0, 1], cl));
+  const xN = HX - 520 + u * 1250, cx = HX + 120 + u * 320;
+  return (
+    <AbsoluteFill>
+      <Cam cx={cx} cy={GY - 220} z={1.35}>
+        <Paisaje cx={HX + 300} />
+        {/* el camino bueno sigue a la izquierda-abajo; a la derecha, un cortado */}
+        <Senda x0={HX - 1100} x1={HX + 200} />
+        <path d={`M${HX + 200} ${SUELO(HX + 200) + 30} Q${HX + 500} ${SUELO(HX + 500) + 140} ${HX + 900} ${SUELO(HX + 900) + 260}`} stroke="#DDD4C4" strokeWidth={50} strokeLinecap="round" fill="none" />
+        <path d={`M${HX + 980} ${SUELO(HX + 980) - 10} L${HX + 1000} 2600 L${HX + 2600} 2600 L${HX + 2600} ${SUELO(HX + 980) - 10} Z`} fill="#8FA7B8" />
+        <HitoR x={HX} y={GY} s={1.6} seed="k" />
+        {/* piedras añadidas: el hito «apunta» ahora hacia la derecha */}
+        {/* piedras puestas en el suelo en fila desde el hito hacia el ramal malo: ahora «señala» fuera del camino */}
+        {[130, 220, 310, 400].map((dx, i) => { const t0 = 0.1 + i * 0.2, k = Math.max(0, Math.min(1, (mod - t0) * 6)); const x = HX + dx, y = SUELO(x) + 30 + dx * 0.12; return mod > t0 ? <g key={i} transform={`translate(${x} ${y - 14 - 60 * (1 - k) * (1 - k)})`}><Roca rx={36} ry={18} seed={`mod${i}`} tono="caliza" /></g> : null; })}
+        <Andando x={xN} aspecto={NEREA} quien="simon" paso={f * 0.42} quieto={u >= 1} cara={u >= 1 ? "miedo" : "normal"} mochila="#5B6B3A" />
+      </Cam>
+      <Pegatina t="MODIFICADO" x={540} y={600} k={f - 4} fps={fps} fondo="#fff" tam={70} rot={-4} />
+      {f >= fE && <Stamp t="✗ CAMINO EQUIVOCADO" k={f - fE} fps={fps} top={1420} tam={80} />}
     </AbsoluteFill>
   );
 };
@@ -299,10 +342,10 @@ export const KCta: React.FC<P> = ({ d }) => {
         <Paisaje cx={HX} />
         <HitoR x={HX} y={GY} s={1.4} seed="k" />
         <Colocador x={HX - 175} yb={GY} obj={[HX + 4, GY + TOPE_H * 1.4 - 70 - 8 * Math.sin(f / 4)]} aspecto={IKER} />
-        <Andando x={HX + 260} aspecto={NEREA} quien="simon" paso={0} quieto mira={-1} />
+        <Colocador x={HX + 175} yb={GY} mira={-1} quien="simon" piedra={false} inclina={14} obj={[HX + 34, GY + TOPE_H * 1.4 - 50 - 8 * Math.sin(f / 4)]} aspecto={NEREA} mochila="#5B6B3A" />
         
       </Cam>
-      <Pegatina t="¿TÚ LE PONES PIEDRA?" x={540} y={560} k={f - 1} fps={fps} fondo={AMA} tam={74} rot={-3} />
+      <Pegatina t="¿TÚ LE PONÍAS PIEDRA?" x={540} y={560} k={f - 1} fps={fps} fondo={AMA} tam={74} rot={-3} />
       <Pegatina t="SÍ 🪨" x={330} y={1460} k={f - 8} fps={fps} fondo={VERDE} c="#fff" tam={90} rot={-5} />
       <Pegatina t="NO 🙅" x={750} y={1460} k={f - 12} fps={fps} fondo={ROJO} c="#fff" tam={90} rot={5} />
       <Chip texto="Dímelo en comentarios 👇" tam={54} k={interpolate(f, [Math.round(d * 0.4), Math.round(d * 0.4) + 8], [0, 1], cl)} top={1640} />

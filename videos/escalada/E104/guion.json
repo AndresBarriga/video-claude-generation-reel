@@ -15,7 +15,8 @@
   "CSIC/IMEDEA 2020: las piedras sueltas crean microclimas y refugio para insectos, caracoles, arañas y lagartijas.",
   "Escocia: tradición de subir una piedra y dejarla en el montón de la cima; bendición gaélica «Cuiridh mi clach air do chàrn», «pondré una piedra en tu montón» (Wikipedia Cairn; scotland.com).",
   "Andes: las apachetas crecen porque cada viajero deposita una piedra; altar/ofrenda a la Pachamama (La Nación; Ambrosetti 1895; Hyslop 1992).",
-  "Cruz de Ferro (Monte Irago, León): tradición de dejar una piedra traída de casa (alberguescaminosantiago.com; caminoways)."
+  "Cruz de Ferro (Monte Irago, León): tradición de dejar una piedra traída de casa (alberguescaminosantiago.com; caminoways).",
+  "NPS (rockcairns): no tires ni añadas piedras a un hito; Leave No Trace: deja los hitos como los encuentres, alterarlos puede hacer que otros se pierdan."
  ],
  "escenas": [
   {
@@ -50,7 +51,7 @@
   {
    "tipo": "texto",
    "visual": "dSeLeen",
-   "texto": "Se leen así: desde uno, busca el siguiente. Y si miras atrás y ya no ves el anterior, te has salido.",
+   "texto": "Se leen así: desde uno, busca el siguiente. Y si miras atrás y ya no ves el anterior, puede que te hayas salido.",
    "claves": [
     "busca",
     "atrás",
@@ -105,20 +106,20 @@
   {
    "tipo": "texto",
    "visual": "kEntonces",
-   "texto": "Entonces, ¿se la pones o no?",
+   "texto": "Pero eso son montones rituales. ¿Y en un hito de camino? Ni una.",
    "claves": [
-    "pones"
+    "rituales.",
+    "hito",
+    "una."
    ]
   },
   {
    "tipo": "texto",
-   "visual": "kRespuesta",
-   "texto": "Añadir una piedra a uno que ya existe… es tradición. Lo que no: moverlos, tirarlos o hacer torres nuevas, porque el siguiente que pase puede seguirlas.",
+   "visual": "kLia",
+   "texto": "Si lo modificas, puedes confundir a quien venga detrás: puede seguir un camino equivocado pensando que está siguiendo una señal.",
    "claves": [
-    "tradición.",
-    "moverlos,",
-    "tirarlos",
-    "torres"
+    "confundir",
+    "equivocado"
    ]
   },
   {
@@ -134,7 +135,7 @@
   {
    "tipo": "cierre",
    "visual": "kCta",
-   "texto": "¿Tú le pones piedra? Dímelo en comentarios.",
+   "texto": "¿Tú le ponías piedra? Dímelo en comentarios.",
    "claves": [
     "comentarios."
    ]

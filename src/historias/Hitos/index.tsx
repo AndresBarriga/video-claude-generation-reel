@@ -7,9 +7,9 @@ import { Sonidos } from "../../Sonidos";
 import type { P } from "./comun";
 import { DGancho, DEs, DVasBien, DSeLeen, DAprox, DBajada, DPero, DApilar, DBichos, DFinal, DCta } from "./Explica";
 
-import { KGancho, KPregunta, KEs, KRe, KEscocia, KAndes, KFerro, KEntonces, KRespuesta, KCta } from "./Piedra";
+import { KGancho, KPregunta, KEs, KRe, KEscocia, KAndes, KFerro, KEntonces, KLia, KRespuesta, KCta } from "./Piedra";
 
-const ESCENAS: Record<string, React.FC<any>> = { kGancho: KGancho, kPregunta: KPregunta, kEs: KEs, kRe: KRe, kEscocia: KEscocia, kAndes: KAndes, kFerro: KFerro, kEntonces: KEntonces, kRespuesta: KRespuesta, kCta: KCta, dGancho: DGancho, dEs: DEs, dVasBien: DVasBien, dSeLeen: DSeLeen, dAprox: DAprox, dBajada: DBajada, dPero: DPero, dApilar: DApilar, dBichos: DBichos, dFinal: DFinal, dCta: DCta };
+const ESCENAS: Record<string, React.FC<any>> = { kGancho: KGancho, kPregunta: KPregunta, kEs: KEs, kRe: KRe, kEscocia: KEscocia, kAndes: KAndes, kFerro: KFerro, kEntonces: KEntonces, kLia: KLia, kRespuesta: KRespuesta, kCta: KCta, dGancho: DGancho, dEs: DEs, dVasBien: DVasBien, dSeLeen: DSeLeen, dAprox: DAprox, dBajada: DBajada, dPero: DPero, dApilar: DApilar, dBichos: DBichos, dFinal: DFinal, dCta: DCta };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 
 export const Hitos: React.FC<{ datos: Datos }> = ({ datos }) => {

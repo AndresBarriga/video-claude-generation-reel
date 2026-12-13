@@ -127,7 +127,7 @@ export const DSeLeen: React.FC<P> = ({ d, pal }) => {
         <text x={40} y={70} fontFamily={F} fontWeight={900} fontSize={46} fill={T}>2 · MIRA ATRÁS</text>
         {H(700, 330)}{H(160, 300, 0.85, f > f3 - 4 ? 0.15 : 1)}
         <Mirada a={[660, 240]} b={[170, 250]} k={v2} c={f > f3 - 4 ? ROJO : VERDE} />
-        {f > f3 - 4 && <text x={360} y={390} fontFamily={F} fontWeight={900} fontSize={44} fill={ROJO}>¿NO LO VES? TE HAS SALIDO</text>}
+        {f > f3 - 4 && <text x={450} y={392} textAnchor="middle" fontFamily={F} fontWeight={900} fontSize={38} fill={ROJO}>¿NO LO VES? PUEDE QUE TE HAYAS SALIDO</text>}
       </Tarjeta>
     </AbsoluteFill>
   );
