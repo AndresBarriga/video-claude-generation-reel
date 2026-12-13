@@ -139,3 +139,19 @@ Las dos investigaciones miran cosas distintas: esta, **virales de muchas cuentas
 
 - **Fondo oscuro vs claro: no demostrado.** Va mezclado con objeto/cifra grande y escena simple; lo probable es que lo que importa sea **contraste y un solo sujeto que destaca**, y el oscuro lo facilita. Se puede probar con dos pruebas del mismo vídeo cambiando solo el fondo.
 - **Retener hasta el final ≠ skip:** lo que mantiene la curva plana parece un **bucle visible que se resuelve al final** (contador que baja, pregunta abierta en pantalla). Medir en los próximos: retención al final, no solo skip.
+
+## Fondo oscuro en virales de otras cuentas (brillo medio de los fotogramas 0-4 s, 62 virales del radar)
+- Cuentas de formato (fuera de escalada): **19 de 26 oscuros**, 2 claros.
+- Cuentas de escalada: **9 de 29 oscuros, 12 claros** (boldr, climb_at_life: fondo claro y virales igual).
+- Conclusión: el oscuro es el estilo de esas cuentas, **no una condición para el viral**; en escalada los virales claros son frecuentes. Sin sus vídeos normales no se puede aislar. Queda en «contraste y un solo sujeto que destaca».
+
+## Envíos (de la grabación de Andrés: barra bajo el post)
+| Reel | Envíos | Envíos/1K | Skip | Seg./1K |
+|---|---|---|---|---|
+| ¿Miedo a caer? | 515 / 29,1K | 17,7 | 39 % | 3,5 |
+| La segunda chapa | 5.874 / 355K | 16,5 | 29 % | 6,2 |
+| Antebrazos / no eres débil | 985 / 64,4K | 15,3 | 34 % | 5,4 |
+| Seguros rotos | 635 / 90,4K | 7,0 | 26 % | 2,4 |
+| ¿Y tú, mirando el móvil? | 80 / 11,7K | 6,8 | 35 % | 0,4 |
+| Rapel «QUEDAN 12 m» | 455 / 107K | 4,3 | 22 % | 3,3 |
+- Los envíos van con los seguidores más que el skip: «¿Miedo a caer?» tiene el peor skip y de los mejores envíos y seguidores. El rapel retiene mucho y se envía poco. **Tres medidas distintas: skip = gancho; retención al final = bucle; envíos = «esto le pasa a mi amigo» → seguidores.** n = 6.
