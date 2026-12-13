@@ -1,6 +1,8 @@
 // E108 · el atleta haciendo cada ejercicio con el vaivén v (0–1). Lo usan la apertura y las escenas de cada ejercicio.
 import React from "react";
-import { Atleta, barra, flexion, superman, enPie, DE_PIE, POSA, COL, S } from "./comun";
+import { Atleta, barra, flexion, superman, COL, S, BARRA, SUELO } from "./comun";
+import { Frontal, type Musculo } from "./Frontal";
+import { Rayos } from "./Rayos";
 
 export type Ejer = "dominadas" | "rodillas" | "flexiones" | "superman" | "colgado" | "descanso" | "posa";
 export const ETIQUETA: Record<Ejer, string> = { dominadas: "DOMINADAS", rodillas: "ELEVACIONES", flexiones: "FLEXIONES", superman: "SUPERMANS", colgado: "COLGADO", descanso: "DESCANSO", posa: "ESCALADOR" };
@@ -14,18 +16,25 @@ const Arde: React.FC<{ x: number; y: number; k: number; f: number }> = ({ x, y, 
   </g>
 );
 
-/** Dibuja el ejercicio. v = fase del movimiento; extra: balanceo (rodillas), ardor (colgado). */
+/** Atleta de frente colgado de la barra: sube 0 = brazos estirados, 1 = barbilla por encima. */
+const FrenteBarra: React.FC<{ x: number; sube: number; f: number; cara: string; rojo: Musculo[]; tiembla?: number }> = ({ x, sube, f, cara, rojo, tiembla = 0 }) => {
+  const y = BARRA + (178 - 76 * sube) * S, by = BARRA + 4;
+  return <Frontal x={x} y={y} s={S} mi={{ x: x - 110 * S, y: by }} md={{ x: x + 110 * S, y: by }} cara={cara} rojo={rojo} f={f} tiembla={tiembla} />;
+};
+
+/** Dibuja el ejercicio. v = fase del movimiento; arde = antebrazos que queman (colgado). Rojo latiendo = músculo que trabaja. */
 export const Mover: React.FC<{ e: Ejer; v: number; f: number; x?: number; arde?: number; cara?: "esfuerzo" | "normal" | "dolor" | "risa" | "alivio" | "miedo" }> = ({ e, v, f, x = 540, arde = 0, cara }) => {
-  if (e === "dominadas") { const b = barra(x, v); return <Atleta detras p={b.p} a={b.a} cara={cara ?? (v > 0.5 ? "esfuerzo" : "normal")} tiembla={v > 0.6 ? Math.sin(f * 2.2) * 2 : 0} />; }
-  if (e === "rodillas") { const b = barra(x, 0.05, v); return <Atleta detras p={b.p} a={b.a} cara={cara ?? "esfuerzo"} />; }
-  if (e === "colgado") {
-    const b = barra(x, 0.02 * Math.sin(f * 0.3)), ab = { x: b.p.x + 10, y: 700 };
-    return <g><Arde x={ab.x} y={ab.y} k={arde} f={f} /><Atleta detras p={b.p} a={b.a} cara={cara ?? (arde > 0.5 ? "dolor" : "esfuerzo")} tiembla={arde * Math.sin(f * 2.6) * 3} /></g>;
-  }
-  if (e === "flexiones") { const fl = flexion(x - 40, v); return <Atleta p={fl.p} a={fl.a} rot={fl.r} cara={cara ?? "esfuerzo"} />; }
-  if (e === "superman") { const sm = superman(x - 100, v); return <Atleta detras p={sm.p} a={sm.a} rot={sm.r} cara={cara ?? (v > 0.5 ? "esfuerzo" : "normal")} />; }
-  if (e === "posa") return <Atleta p={enPie(x)} a={POSA} cara={cara ?? "risa"} />;
-  return <Atleta p={enPie(x)} a={DE_PIE} cara={cara ?? "alivio"} />;
+  if (e === "dominadas") return <FrenteBarra x={x} sube={v} f={f} cara={cara ?? (v > 0.5 ? "esfuerzo" : "normal")} rojo={["dorsal", "biceps"]} tiembla={v > 0.6 ? Math.sin(f * 2.2) * 2 : 0} />;
+  if (e === "colgado") return <g>
+    <FrenteBarra x={x} sube={0.02 * Math.sin(f * 0.3)} f={f} cara={cara ?? (arde > 0.5 ? "dolor" : "esfuerzo")} rojo={["antebrazo"]} tiembla={arde * Math.sin(f * 2.6) * 3} />
+    {[-1, 1].map((l) => <Arde key={l} x={x + l * 96 * S} y={BARRA + 60} k={arde} f={f + l * 7} />)}
+  </g>;
+  if (e === "rodillas") { const b = barra(x, 0.05, v); return <g><Atleta detras p={b.p} a={b.a} cara={cara ?? "esfuerzo"} /><Rayos p={b.p} a={b.a} zonas={["abdomen", "muslo"]} f={f} /></g>; }
+  if (e === "flexiones") { const fl = flexion(x - 40, v); return <g><Atleta p={fl.p} a={fl.a} rot={fl.r} cara={cara ?? "esfuerzo"} /><Rayos p={fl.p} a={fl.a} rot={fl.r} zonas={["pecho", "brazo"]} f={f} /></g>; }
+  if (e === "superman") { const sm = superman(x - 100, v); return <g><Atleta detras p={sm.p} a={sm.a} rot={sm.r} cara={cara ?? (v > 0.5 ? "esfuerzo" : "normal")} /><Rayos p={sm.p} a={sm.a} rot={sm.r} zonas={["espalda", "muslo"]} f={f} /></g>; }
+  const y = SUELO - 140 * S;
+  if (e === "posa") return <Frontal x={x} y={y} s={S} mi={{ x: x - 96 * S, y: y - 158 * S }} md={{ x: x + 96 * S, y: y - 158 * S }} cara={cara ?? "risa"} rojo={["biceps", "hombro", "dorsal", "abdomen", "pecho"]} f={f} />;
+  return <Frontal x={x} y={y} s={S} mi={{ x: x - 62 * S, y: y - 8 * S }} md={{ x: x + 62 * S, y: y - 8 * S }} cara={cara ?? "alivio"} f={f} />;
 };
 
 /** Cámara: los ejercicios en el suelo se ven más grandes (zoom sobre el suelo). */
