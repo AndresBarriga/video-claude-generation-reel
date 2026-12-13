@@ -1,0 +1,59 @@
+# Métodos de cuentas virales fuera de la escalada vs los nuestros (13-dic)
+Fuente: radar del 13-dic en modo solo-cuentas (`datos/radar.json`, `radar/`). 9 cuentas leídas (schokkvisual: usuario inválido). Top 5 reels de cada una (pie y cifras). **Vídeo + transcripción + ficha de Gemini solo en 5 reels** (bastion.zero ×2, datosmotion ×3, uno sin ficha por 503): las demás cuentas no dejan bajar el vídeo (música con derechos o descargas cerradas). oscarboix.es bloquea la lectura automática. Confianza: media en patrones de gancho y tema (45 pies), baja en ritmo visual (5 vídeos).
+
+## Las cuentas
+| Cuenta | Seg. | Mediana | Mejor reel | Qué hace |
+|---|---|---|---|---|
+| datosmotion | 97K | 15K | 15,2M (1.011×) bomba nuclear | Infografía animada cinematográfica, supervivencia/geopolítica |
+| yanoloverasigual | 40K | 95K | 7,0M (73×) rehenes ONU | «Si te pasa X, haz Y»: supervivencia cotidiana |
+| curiosotactico | 241K | 278K | 7,7M (28×) flexiones diamante | Fitness animado: músculo visible, «¿qué le pasa a tu X si haces Y 30 días?» |
+| 45segundosdeciencia | 113K | 97K | 7,1M (74×) grúas | Curiosidad de ingeniería/ciencia, escala absurda |
+| pordentro.origen | 176K | 34K | 5,1M (152×) si el Sol se apagara | «¿Qué pasaría si…?», estudios en «tú» |
+| bastion.zero | 23K | 35K | 4,9M (139×) walkie | Preparacionismo: guías de reglas, ilustración de manual de campo |
+| caving.stories | 32K | 17K | 6,0M (352×) | Grabación real POV de espeleología (no replicable) |
+| oscarboix.ia | 15K | 17K | 0,9M (54×) | IA para negocio; lista + «comenta y te lo mando» (15 com./1K) |
+| peloderana3d | 146 | 60K | 345K | Historias reales en 3D; **cierra con «Mándaselo a quien…» y hizo el Siula Grande**: nos copia el molde |
+
+## Lo que tienen en común (el método)
+1. **Situación universal con algo en juego para ti**, no un tema de nicho: apagón, bomba, corriente de resaca, multitud, atragantarte, tiburón, tu barriga, tu codo. Cualquiera se ve dentro en 1 s.
+2. **Gancho contraintuitivo contra el instinto o la creencia:** «no te salva un búnker: te salva una mochila y 3 reglas» · «lo que te pide el cuerpo es lo que más te cansa» · «NO te agaches» · «no huyas nadando» · «cambio y corto no tiene sentido» · «no es para limpiarte los zapatos». Es nuestro «error propio + consecuencia», pero dicho como **orden que contradice lo que harías**.
+3. **Promesa numerada en la primera frase** («una mochila y 3 reglas», «9 pasos», «30 días») → el espectador sabe cuánto falta.
+4. **Lista o reglas de 2-4 s cada una, cada frase con un objeto o imagen nueva** (~7 cambios cada 10 s en los 4 vídeos medidos). bastion: una regla cada ~3 s durante 50 s.
+5. **Objetos antes que personas:** inventario en mesa vista desde arriba (knolling) donde cada cosa cae al decirla, un objeto grande por plano, iluminación cuidada; personas como siluetas. Menos errores de física que nuestros escaladores y más legible.
+6. **Microbucle antes del último elemento:** «y lo más importante, lo que casi nadie tiene» (3 s de espera) → radio. Ya está en nuestro manual («la más sorprendente al final y anunciada»), pero lo usamos poco.
+7. **Cifras oficiales como etiquetas/sellos** (72 h, 9 L, 10 min, 4 h), no gráficos complejos.
+8. **Cierre sin pedir like:** gag identificable (papel higiénico), conclusión que desmonta el mito, o envío afectivo («mándaselo a la persona con la que te reunirías»).
+9. **El pie repite la lista entera** con emojis (guardable sin ver el vídeo).
+10. **Duración 48-72 s**: más largos que los nuestros; aguantan porque cada 3 s entregan algo.
+
+## En qué nos diferenciamos
+| | Ellos | Nosotros |
+|---|---|---|
+| Tema | Universal o adyacente con riesgo personal | Nicho escalada de cuerda |
+| Gancho | Orden contra el instinto + promesa numerada | Escena vivida / consecuencia; promesa numerada rara |
+| Visual | Objetos y escenarios cinematográficos, 1 objeto por plano, knolling | Escaladores en pared (caro y con errores de física), medidores, flechas |
+| Ritmo | ~7 cambios/10 s, frase de 2-4 s | Sin medir (T12 sin datos); guiones con frases de 3-6 s |
+| Subtítulos | Karaoke con palabra en recuadro (igual que los nuestros) | Igual: **no es lo que nos diferencia** |
+| Cierre | Gag, mito desmontado o envío afectivo | «Mándaselo a quien…» (lo copia peloderana3d) |
+| Resultado | Millones de vistas; cuentas de 23-240K | 10-100K vistas; mejor conversión por vista en temas de nicho |
+
+**Ojo (trade-off):** su alcance viene del tema universal, y eso convierte poco por vista (yanoloverasigual: 40K seguidores con reels de 2-7M; nuestra T4/T5: alcance sin seguidores). Copiar el **método** sí; copiar el **tema universal** solo como puente.
+
+## Frente a la otra teoría (Hook System v1, `banco-100-ganchos-2026-12-10.md`)
+- **Coincide:** «universalizar la emoción, no borrar el contexto»; núcleo 60-70 % + puente 20-30 %; mecanismos de riesgo, contradicción y dato-paradoja.
+- **Lo que estas cuentas añaden y el Hook System no tiene:** (a) la **promesa numerada** en la primera frase; (b) el **inventario de objetos** como recurso visual principal; (c) **ritmo de 2-4 s por idea** como regla de guion, no solo de animación; (d) el **pie con la lista completa**.
+- **Donde chocan:** el Hook System pide ponderar con rúbrica; estas cuentas repiten 1-2 fórmulas una y otra vez y les va bien (datosmotion y bastion son el mismo molde en todos sus virales). Nuestra regla «1 de cada 4 fuera de moldes» sigue teniendo sentido por la fatiga de nuestra audiencia pequeña, pero el molde «orden contra el instinto + N reglas» merece ser uno de los fijos.
+- **Nuestro manual prohíbe «arranque en rayos X»**; curiosotactico usa el músculo por dentro, pero **no en el fotograma 0** (primero el gesto, luego se ve por dentro). Compatible.
+
+## Cómo aplicarlo a escalada (ideas, sin aprobar; verificar todo antes)
+1. **Mochila (aprobado):** pasar la parte de «qué llevar y dónde» a **knolling** (objetos que caen sobre una mesa vista desde arriba) y añadir microbucle «lo que casi nadie hace».
+2. **«Así se habla con tu asegurador sin hacer el ridículo»** (método bastion): comandos claros, 1 regla cada 3 s, mito final (gritar «¡pilla!» a pleno pulmón no sirve si no se ha acordado antes). Núcleo.
+3. **«Si te pilla la noche/tormenta en la montaña, NO hagas lo que te pide el cuerpo»** (método yanoloverasigual/datosmotion): orden contra el instinto + 3 reglas. Puente hacia montaña/senderismo (encaja con «Nos da tiempo» y con @sistemacima).
+4. **«¿Qué le pasa a tus antebrazos si…?» / «Te duele el codo al bloquear: es por un detalle»** (método curiosotactico): gesto → músculo/tendón visible → el detalle → plan. Núcleo y convierte (cuerpo).
+5. **Escala absurda** (45segundos): «una cinta exprés aguanta un coche colgado… si está bien puesta» (ya lo hacemos; mantener).
+6. **Pie con la lista completa** en todos los vídeos de información.
+
+## Qué medir para saber si vale
+- Ritmo: contar cambios visuales cada 10 s en nuestros 10 últimos y en los próximos (T12).
+- Probar el molde «orden contra el instinto + N reglas» en 2-3 vídeos y comparar skip y seguidores/1K con la mediana (29 % · 3,0).
+- Falta vídeo de 22 virales: si Andrés graba la pantalla de 3-4 (curiosotactico, yanoloverasigual, pordentro.origen), se analizan igual.
