@@ -20,3 +20,6 @@ Mándaselo a quien siempre añade una piedra 👇
 
 ## Fuentes
 Las de E104 menos el estudio de las piedras y los bichos (`videos/escalada/E107/guion.json`).
+
+## Comentario fijado
+¿Cómo los llamáis donde escaláis: hitos, mojones, apachetas, cairns…? 👇 (y si alguno os sacó de un buen lío, contadlo)
