@@ -485,3 +485,7 @@ Material o cuerpo (alcance, menos seguidores): pies de gato con juanetes o pie a
 - Es prueba del formato divulgativo (hipótesis a añadir a teorias.md el lunes): comparar seguidores reales (Muse) con la media de los de error + consecuencia.
 - Pendiente: elegir 3-5 cuentas divulgativas hechas con IA (no de escalada) para el radar y analizar ritmo de cambio visual, apertura y texto en pantalla.
 - Posible 2.ª colaboración con @sistemacima (aproximación).
+
+- **Serie «dolores de escalador»** (Andrés, 13-dic): codo del escalador primero; luego dedos/polea, hombro, muñeca. Un dolor por vídeo (que se reconozca en 1 s), no todos juntos. Familia cuerpo (la más fiable, T2). Salud: fuente médica en cada uno, sin diagnosticar; cómo reconocerlo y cuándo parar o ir al fisio. Pendiente: propuesta del codo.
+
+- **Longevidad: viejos que escalan duro** (Andrés, 13-dic): ejemplos reales de escaladores mayores en grado alto frente a una persona media de su edad (movilidad, caídas, agarre). Engancha con E108 (agarre y mortalidad). Verificar casos y datos (edad, grado, fuente) antes de proponer; cuidado con fotos de personas reales (dibujarlas, no copiarlas).

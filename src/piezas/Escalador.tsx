@@ -122,7 +122,7 @@ export type PropsEscalador = {
   /** Frontal encendido en el casco (luz hacia donde mira) */ frontal?: boolean;
   /** Reparto variado: colores, pelo, gorro, gafas, barba, sin casco/arnés (ver Rasgos.tsx) */ aspecto?: Aspecto;
   /** Objeto en la mano delantera */ objeto?: Objeto;
-  /** Complexión: ancho del torso (px), largo de brazos (factor), radio de manos, grosor de brazos/piernas. */ cuerpo?: { torso?: number; brazos?: number; manos?: number; grosor?: number };
+  /** Complexión: ancho del torso (px), largo de brazos (factor), radio de manos, grosor de brazos/piernas. */ cuerpo?: { torso?: number; brazos?: number; manos?: number; grosor?: number; /** color de los brazos (camiseta sin mangas = piel) */ mangas?: string; mangasSombra?: string; /** brazo delantero dibujado detrás de la cabeza y el torso (barra, superman: no tapa la cara) */ brazoDetras?: boolean };
   /** Pies de gato (zapatilla ajustada en punta, color) en vez de bota. */ pies?: string;
   /** Bolsa de magnesio a la cintura (color). */ bolsa?: string;
   /** Prismáticos: se dibujan entre los ojos y la mano delantera (siguen a la pose). */ prismaticos?: boolean;
@@ -156,8 +156,9 @@ export const Escalador: React.FC<PropsEscalador> = ({ x, y, quien, pose = "pie",
         {/* detrás */}
         <path d={lin([[0, 0], pB.r, pB.p])} {...st(30 * GR, "#1D2532")} />
         {bota(pB, "#0F141C")}
-        <path d={lin([hombro, bB.e, bB.m])} {...st(24 * GR, c.chaquetaSombra)} />
+        <path d={lin([hombro, bB.e, bB.m])} {...st(24 * GR, cuerpo.mangasSombra ?? c.chaquetaSombra)} />
         <circle cx={bB.m[0]} cy={bB.m[1]} r={RM - 1} fill={aspecto.manos === "piel" ? pielS : "#0F141C"} />
+        {cuerpo.brazoDetras && <><path d={lin([hombro, bA.e, bA.m])} {...st(24 * GR, cuerpo.mangas ?? c.chaqueta)} /><circle cx={bA.m[0]} cy={bA.m[1]} r={RM} fill={mano} /></>}
         {mochila && <rect x={-50} y={-100} width={36} height={74} rx={12} fill={typeof mochila === "string" ? mochila : "#3A4656"} transform={`rotate(${a.torso})`} />}
         {/* torso: chaqueta, pantalón y arnés en un mismo bloque girado */}
         <g transform={`rotate(${a.torso})`}>
@@ -207,8 +208,8 @@ export const Escalador: React.FC<PropsEscalador> = ({ x, y, quien, pose = "pie",
             </g>
           );
         })()}
-        <path d={lin([hombro, bA.e, bA.m])} {...st(24 * GR, c.chaqueta)} />
-        <circle cx={bA.m[0]} cy={bA.m[1]} r={RM} fill={mano} />
+        {!cuerpo.brazoDetras && <><path d={lin([hombro, bA.e, bA.m])} {...st(24 * GR, cuerpo.mangas ?? c.chaqueta)} />
+        <circle cx={bA.m[0]} cy={bA.m[1]} r={RM} fill={mano} /></>}
         {objeto && <g transform={`translate(${bA.m[0]} ${bA.m[1]}) rotate(0)`}><ObjetoMano o={objeto} /></g>}
         {navaja && (
           <g transform={`translate(${bA.m[0]} ${bA.m[1]}) rotate(${a.brazoA[1] - 90})`}>

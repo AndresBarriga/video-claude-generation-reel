@@ -1,0 +1,96 @@
+// E108 «¿Tienes el físico de un escalador?» (réplica de estructura de @elprofefibra). Sala de entreno clara, un atleta
+// grande de perfil, etiqueta del ejercicio arriba a la izquierda y contador arriba a la derecha todo el vídeo.
+import React from "react";
+import { interpolate } from "remotion";
+import { Escalador, type Cara } from "../../piezas/Escalador";
+import type { Aspecto } from "../../piezas/Rasgos";
+import { conMano, conManoB, mix, type Angulos } from "../../piezas/kit";
+export { Svg, type P } from "../Pegue/comun";
+export { cl, c01, sale, pop, F } from "../Miedo/comun";
+import { pop, F, cl } from "../Miedo/comun";
+
+export const COL = { fondo: "#EEF1F5", pared: "#E3E8EF", suelo: "#C9D1DC", tinta: "#14213A", rojo: "#E5484D", verde: "#2FB36B", acero: "#3A4454", chip: "#D9542B", crema: "#FFFFFF" };
+export const SUELO = 1500, BARRA = 640, S = 2.3;
+
+/** El atleta: camiseta azul, piel morena, pies de zapatilla blanca. Sin casco ni arnés (gimnasio). */
+export const ATLETA: Aspecto = { chaqueta: "#2F6FD6", chaquetaSombra: "#1F4E9E", pantalon: "#1B2230", casco: null, pelo: "#17110D", peinado: "rapado", piel: "#A86B45", pielSombra: "#85502F", manos: "piel", arnes: false, barba: "#17110D" };
+const CUERPO = { torso: 64, grosor: 1.18, manos: 14, mangas: "#A86B45", mangasSombra: "#85502F" };
+type Pt = { x: number; y: number };
+
+/** Dibuja al atleta con la cadera en p (mundo). */
+export const Atleta: React.FC<{ p: Pt; a: Angulos; cara?: Cara; rot?: number; s?: number; tiembla?: number; detras?: boolean }> = ({ p, a, cara = "esfuerzo", rot = 0, s = S, tiembla = 0, detras }) =>
+  <Escalador x={p.x + tiembla} y={p.y} quien="joe" angulos={a} cara={cara} aspecto={ATLETA} cuerpo={{ ...CUERPO, brazoDetras: detras }} pies="#F4F6F9" s={s} rot={rot} />;
+
+/** Sala: pared, zócalo, suelo y (opcional) la barra de dominadas con sus postes. */
+export const Sala: React.FC<{ barra?: boolean; x?: number }> = ({ barra = true, x = 540 }) => (
+  <g>
+    <rect width={1080} height={1920} fill={COL.fondo} />
+    {[180, 420, 660, 900].map((cx) => <rect key={cx} x={cx - 70} y={300} width={140} height={1100} rx={20} fill={COL.pared} />)}
+    <rect y={SUELO} width={1080} height={420} fill={COL.suelo} />
+    <rect y={SUELO} width={1080} height={14} fill="#B3BDCA" />
+    {barra && <g>
+      <rect x={x - 330} y={BARRA - 20} width={26} height={SUELO - BARRA + 20} rx={8} fill={COL.acero} />
+      <rect x={x + 304} y={BARRA - 20} width={26} height={SUELO - BARRA + 20} rx={8} fill={COL.acero} />
+      <rect x={x - 340} y={BARRA - 10} width={680} height={22} rx={11} fill="#5A6578" />
+      <rect x={x - 340} y={BARRA - 8} width={680} height={6} rx={3} fill="#fff" opacity={0.3} />
+    </g>}
+  </g>
+);
+
+const HANG: Angulos = { torso: 0, cabeza: -8, brazoA: [178, 180], brazoB: [176, 180], piernaA: [8, -6], piernaB: [-4, -10] };
+/** Colgado de la barra (x del agarre = bx). sube 0 = brazos estirados, 1 = barbilla por encima. rod 0–1 = rodillas al pecho. */
+export const barra = (bx: number, sube: number, rod = 0, bal = 0) => {
+  const dy = interpolate(sube, [0, 1], [-188, -112]), hy = BARRA + 4;
+  const p = { x: bx + 12 * S + bal, y: hy - dy * S };
+  let a = mix(HANG, { ...HANG, torso: -10, cabeza: -4, piernaA: [118, 26], piernaB: [106, 16] }, rod);
+  a = conManoB(conMano(a, (bx + 8 - p.x) / S, (hy - p.y) / S, true), (bx - 4 - p.x) / S, (hy - p.y) / S, true);
+  return { p, a };
+};
+
+/** Gira (dx, dy) de mundo al marco del cuerpo girado r grados. */
+const aLocal = (dx: number, dy: number, r: number) => { const t = (-r * Math.PI) / 180; return [(dx * Math.cos(t) - dy * Math.sin(t)) / S, (dx * Math.sin(t) + dy * Math.cos(t)) / S]; };
+const RECTO: Angulos = { torso: 0, cabeza: -22, brazoA: [90, 90], brazoB: [90, 90], piernaA: [2, 0], piernaB: [-2, 0] };
+/** Flexión: b 0 = arriba (brazos estirados), 1 = abajo (pecho casi en el suelo). Cabeza a la derecha. */
+export const flexion = (x: number, b: number) => {
+  const r = interpolate(b, [0, 1], [66, 85]), rr = (r * Math.PI) / 180;
+  const p = { x, y: SUELO - 136 * Math.cos(rr) * S - 12 * S };
+  const hom = { x: p.x + 88 * Math.sin(rr) * S, y: p.y - 88 * Math.cos(rr) * S };
+  const [lx, ly] = aLocal(hom.x + 8 - p.x, SUELO - 14 * S - p.y, r), [mx, my] = aLocal(hom.x - 6 - p.x, SUELO - 14 * S - p.y, r);
+  return { p, r, a: conManoB(conMano(RECTO, lx, ly, false), mx, my, false) };
+};
+/** Superman: boca abajo, l 0 = en el suelo, 1 = brazos y piernas despegados. */
+export const superman = (x: number, l: number) => {
+  const up = 30 * l;
+  return { p: { x, y: SUELO - (30 + 10 * l) * S }, r: 90 - 9 * l, a: { torso: 0, cabeza: -18 - 10 * l, brazoA: [196 + up, 192 + up], brazoB: [194 + up, 190 + up], piernaA: [-up, -up], piernaB: [2 - up, 2 - up] } as Angulos };
+};
+/** De pie (descanso, posar). */
+export const DE_PIE: Angulos = { torso: 0, cabeza: 0, brazoA: [24, -30], brazoB: [-24, 30], piernaA: [8, 0], piernaB: [-8, 0] };
+export const POSA: Angulos = { torso: 0, cabeza: -6, brazoA: [96, 172], brazoB: [-96, -172], piernaA: [8, 0], piernaB: [-8, 0] };
+export const enPie = (x: number) => ({ x, y: SUELO - 140 * S });
+
+/** Movimiento de vaivén 0→1→0 por repetición, con n repeticiones en [f0, f1]. */
+export const rep = (f: number, f0: number, f1: number, n: number) => {
+  const u = interpolate(f, [f0, f1], [0, n], cl), t = u - Math.floor(u);
+  return { v: 0.5 - 0.5 * Math.cos(t * 2 * Math.PI), n: Math.floor(u) };
+};
+
+/* ---------------- interfaz (HTML encima del SVG) ---------------- */
+const sombra = "0 8px 24px rgba(20,33,58,.18)";
+/** Etiqueta del ejercicio (arriba a la izquierda). */
+export const Chip: React.FC<{ texto: string; k: number; color?: string }> = ({ texto, k, color = COL.chip }) => k <= 0 ? null : (
+  <div style={{ position: "absolute", left: 60, top: 560, transform: `scale(${pop(k)})`, transformOrigin: "left center", fontFamily: F, fontWeight: 800, fontSize: 52, color: "#fff", background: color, borderRadius: 40, padding: "6px 34px 10px", boxShadow: sombra, letterSpacing: 1 }}>{texto}</div>
+);
+/** Contador «×N» (arriba a la derecha) que late cuando cambia. */
+export const Contador: React.FC<{ n: number; k: number; dk?: number; color?: string; texto?: string }> = ({ n, k, dk = 99, color = COL.tinta, texto }) => k <= 0 ? null : (
+  <div style={{ position: "absolute", right: 60, top: 530, transform: `scale(${pop(k) * (1 + 0.14 * Math.max(0, 1 - dk / 5))})`, transformOrigin: "right center", fontFamily: F, fontWeight: 800, fontSize: 104, lineHeight: 1, color, background: COL.crema, borderRadius: 30, padding: "8px 30px 16px", boxShadow: sombra }}>{texto ?? `×${n}`}</div>
+);
+/** Insignia verde con ✓ (abajo, sobre la figura). */
+export const Check: React.FC<{ texto: string; k: number; top?: number; color?: string; icono?: string }> = ({ texto, k, top = 1580, color = COL.verde, icono = "✓" }) => k <= 0 ? null : (
+  <div style={{ position: "absolute", left: 0, right: 0, top, display: "flex", justifyContent: "center", transform: `scale(${pop(k)})` }}>
+    <div style={{ display: "flex", alignItems: "center", gap: 18, fontFamily: F, fontWeight: 800, fontSize: 60, color: "#fff", background: color, borderRadius: 50, padding: "8px 40px 12px 14px", boxShadow: sombra }}>
+      <span style={{ width: 78, height: 78, borderRadius: 40, background: "#fff", color, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 54 }}>{icono}</span>{texto}
+    </div>
+  </div>
+);
+/** «0:59» en el contador. */
+export const reloj = (s: number) => `⏱ ${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;

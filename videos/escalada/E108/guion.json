@@ -21,8 +21,8 @@
   { "tipo": "texto", "visual": "colgado", "texto": "Y el minuto colgado: brazos estirados, aprietas la barra hasta que te ardan los antebrazos.", "claves": ["colgado:", "ardan"] },
   { "tipo": "texto", "visual": "rondas", "texto": "Un minuto de descanso y otra ronda. Al acabar la tercera, llevas 300 repeticiones.", "claves": ["descanso", "300"] },
   { "tipo": "texto", "visual": "agarre", "texto": "Y el agarre no es solo para escalar.", "claves": ["agarre"] },
-  { "tipo": "cifra", "visual": "estudio", "texto": "En un estudio con casi 140.000 personas de 17 países, tener poca fuerza de agarre se asociaba con morir antes.", "claves": ["140.000", "morir"], "fuente": "Leong et al., The Lancet 2015 (PURE)" },
-  { "tipo": "cifra", "visual": "riesgo", "texto": "Por cada 5 kilos menos de fuerza al apretar, el riesgo subía un 16 %.", "claves": ["5", "16"], "fuente": "Leong et al., The Lancet 2015 (PURE)" },
+  { "tipo": "texto", "visual": "estudio", "texto": "En un estudio con casi 140.000 personas de 17 países, tener poca fuerza de agarre se asociaba con morir antes.", "claves": ["140.000", "morir"], "fuente": "Leong et al., The Lancet 2015 (PURE)" },
+  { "tipo": "texto", "visual": "riesgo", "texto": "Por cada 5 kilos menos de fuerza al apretar, el riesgo subía un 16 %.", "claves": ["5", "16"], "fuente": "Leong et al., The Lancet 2015 (PURE)" },
   { "tipo": "cierre", "visual": "cta", "texto": "Mándaselo a ese amigo que dice que va a empezar a escalar.", "claves": ["Mándaselo", "escalar."] }
  ]
 }

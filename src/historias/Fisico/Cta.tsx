@@ -1,0 +1,27 @@
+// E108 · cierre: el atleta saluda y señala; bocadillo «¡A ESCALAR!» (el amigo que dice que va a empezar) y «MÁNDASELO».
+// Vuelve a la barra en los últimos fotogramas para que el bucle enlace con la primera dominada.
+import React from "react";
+import { interpolate, useCurrentFrame } from "remotion";
+import { Svg, Sala, Atleta, enPie, cl, pop, F, COL, POSA, type P } from "./comun";
+
+export const Cta: React.FC<P> = ({ d, pal }) => {
+  const f = useCurrentFrame(), fE = pal("escalar") ?? d - 30;
+  const ola = Math.sin(f * 0.35) * 14;
+  const a = { ...POSA, brazoA: [84, 70] as [number, number], brazoB: [-158 + ola, -172 + ola] as [number, number] };
+  const k = f - fE + 2;
+  return (
+    <>
+      <Svg>
+        <Sala barra />
+        <Atleta p={enPie(500)} a={a} cara="risa" />
+      </Svg>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 560, display: "flex", justifyContent: "center", transform: `scale(${pop(f + 1)})` }}>
+        <div style={{ fontFamily: F, fontWeight: 800, fontSize: 88, color: "#fff", background: COL.tinta, borderRadius: 50, padding: "10px 48px 16px", display: "flex", alignItems: "center", gap: 22 }}>MÁNDASELO <span style={{ fontSize: 80 }}>➤</span></div>
+      </div>
+      {k > 0 && <div style={{ position: "absolute", left: 430, top: 820, transform: `scale(${pop(k)})`, transformOrigin: "left bottom" }}>
+        <div style={{ fontFamily: F, fontWeight: 800, fontSize: 62, color: COL.chip, background: "#fff", border: `6px solid ${COL.tinta}`, borderRadius: 40, padding: "8px 34px 14px" }}>¡A ESCALAR!</div>
+      </div>}
+      <div style={{ position: "absolute", inset: 0, background: "#EEF1F5", opacity: interpolate(f, [d - 8, d], [0, 0.0], cl) }} />
+    </>
+  );
+};

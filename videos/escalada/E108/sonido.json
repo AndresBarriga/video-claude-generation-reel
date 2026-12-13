@@ -1,0 +1,26 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  { "nombre": "musica", "inicio": { "escena": 0 }, "fin": { "escena": "cta", "final": true }, "volumen": 0.12, "bucle": true, "fundido": [0.05, 0.8] },
+  { "nombre": "roce", "inicio": { "escena": 0 }, "duracion": 0.6, "volumen": 0.4 },
+  { "nombre": "zas", "inicio": { "escena": 0, "palabra": "elevaciones" }, "duracion": 0.4, "volumen": 0.3 },
+  { "nombre": "zas", "inicio": { "escena": 0, "palabra": "flexiones" }, "duracion": 0.4, "volumen": 0.3 },
+  { "nombre": "zas", "inicio": { "escena": 0, "palabra": "supermans" }, "duracion": 0.4, "volumen": 0.3 },
+  { "nombre": "zas", "inicio": { "escena": 0, "palabra": "minuto" }, "duracion": 0.4, "volumen": 0.3 },
+  { "nombre": "zas", "inicio": { "escena": 0, "palabra": "repites" }, "duracion": 0.4, "volumen": 0.3 },
+  { "nombre": "golpe", "inicio": { "escena": 0, "palabra": "escalador.", "mas": -0.05 }, "duracion": 0.8, "volumen": 0.5 },
+  { "nombre": "clic", "inicio": { "escena": "dominadas", "palabra": "barbilla" }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "clic", "inicio": { "escena": "rodillas", "palabra": "balancearte." }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "clic", "inicio": { "escena": "flexiones", "palabra": "roce" }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "clic", "inicio": { "escena": "superman", "palabra": "segundo" }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "vibra", "inicio": { "escena": "colgado", "palabra": "ardan" }, "duracion": 1.2, "volumen": 0.4 },
+  { "nombre": "golpe", "inicio": { "escena": "rondas", "palabra": "300", "mas": -0.05 }, "duracion": 0.8, "volumen": 0.55 },
+  { "silencio": true, "inicio": { "escena": "agarre", "mas": -0.35 }, "duracion": 0.6 },
+  { "nombre": "zas", "inicio": { "escena": "agarre" }, "duracion": 0.4, "volumen": 0.4, "ignoraSilencio": true },
+  { "nombre": "clic", "inicio": { "escena": "estudio", "palabra": "países," }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "roce", "inicio": { "escena": "estudio", "palabra": "personas" }, "duracion": 0.9, "volumen": 0.35 },
+  { "nombre": "vibra", "inicio": { "escena": "estudio", "palabra": "poca" }, "duracion": 0.8, "volumen": 0.35 },
+  { "nombre": "golpe", "inicio": { "escena": "riesgo", "palabra": "16", "mas": -0.05 }, "duracion": 0.8, "volumen": 0.55 },
+  { "nombre": "zas", "inicio": { "escena": "cta", "final": true, "mas": -0.6 }, "duracion": 0.4, "volumen": 0.35 }
+ ]
+}
