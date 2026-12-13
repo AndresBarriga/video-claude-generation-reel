@@ -73,3 +73,11 @@ Fuente: radar del 13-dic en modo solo-cuentas (`datos/radar.json`, `radar/`). 9 
 - Peores: pregunta (¿Miedo a caer?, ¿Se te abre la mano?), procedimiento o detalle técnico (le estás dando cuerda; tu grigri se bloquea; arqueas una regleta y… polea), onomatopeya abstracta («Crac.»), contexto de historia en tercera persona («Veían una punta de la cuerda…»).
 - Jerga en la 1.ª frase: sin efecto claro (28,4 vs 29,0 %), pero «cuerda» está en casi todas; no concluyente.
 - Coincide con los virales de fuera: abren con lo que está en juego para ti en una frase y nunca con una pregunta de examen. Falta comparar lo **visual** (fotograma 0, cambios por 10 s), que llega con la ejecución de nuestros 20 reels.
+
+## Avance 13-dic 12:30 · 26 virales de fuera con vídeo (yt-dlp), 21 con ficha de Gemini
+- **Ritmo:** 7 cambios visuales cada 10 s (mediana; rango 4-14); 2 planos nuevos cada 10 s; el resto son elementos que aparecen dentro del plano. 3 palabras/s; una frase cada ~3,6 s. Voz desde el segundo 0 en los 26.
+- **Gráficos encima de la escena:** mediana 4,5 por vídeo (hasta 9): medidor o barra de energía sobre el cuerpo, contador/cronómetro, ✗/✓, flechas, etiquetas con cifra. Varios llevan **un indicador fijo todo el vídeo** (barra de vida, contador, termómetro) que va cambiando.
+- **Fondo oscuro o nocturno** en la mayoría (espacio, noche, celda, concierto, negro mate); acentos rojo/verde para mal/bien.
+- **Personajes sí, pero como actores sencillos de una escena** (curiosotactico, yanoloverasigual): 1 personaje, gesto claro, y la información va en los gráficos encima. Cuando el tema lo permite, objetos en 3D o mesa (45segundos, datosmotion, oscarboix).
+- **Primera frase:** 13/26 en «tú»; 8/26 número; 8/26 pregunta (todas de curiosidad o situación —«¿Qué le pasa a tu barriga si…?», «¿Cómo bajan la grúa…?»— no de examen tipo «¿Miedo a caer?»); 15/26 citan cifra o estudio.
+- Falta: la misma medida en nuestros 20 reels (en marcha).
