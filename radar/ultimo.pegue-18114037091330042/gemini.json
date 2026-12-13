@@ -1,0 +1,122 @@
+{
+ "fotograma_0": "Pantalla dividida verticalmente en dos mitades (izquierda día, derecha noche/cueva). A la izquierda, dos escaladores con casco en una pared vertical gris ('TÚ'). A la derecha, un escalador y su asegurador en desplome ('TU COMPAÑERO'). Texto superior en blanco y azul: 'TÚ / TU COMPAÑERO / ¿CUÁL DUELE MÁS?'. Subtítulo inferior: 'Te caes dos metros'.",
+ "gancho_voz": "Te caes dos metros y la cuerda te para en seco.",
+ "gancho_texto": "TÚ / TU COMPAÑERO / ¿CUÁL DUELE MÁS? / 2 M / 10 M",
+ "primeros_3s": "En el segundo 0 se plantea la pregunta con ambos escaladores en reposo. En el segundo 1 el escalador de la izquierda cae en seco 2 metros sufriendo un tirón brusco. En el segundo 2-3 cae el escalador de la derecha recorriendo 10 metros en caída libre.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Pantalla dividida comparando dos situaciones de escalada.",
+   "texto_pantalla": "TÚ / TU COMPAÑERO / ¿CUÁL DUELE MÁS?",
+   "movimiento": "Los personajes están en la pared."
+  },
+  {
+   "s": 1,
+   "que_se_ve": "Caída del escalador izquierdo (2 m) y parada en seco.",
+   "texto_pantalla": "2 M",
+   "movimiento": "El muñeco cae bruscamente hacia abajo y rebota rígido."
+  },
+  {
+   "s": 3,
+   "que_se_ve": "Caída del escalador derecho (10 m) y frenado dinámico.",
+   "texto_pantalla": "10 M / DINAMIZA ↑ / ¿Cómo puede ser?",
+   "movimiento": "Caída larga suave; el asegurador vuela un poco hacia arriba dinamizando."
+  },
+  {
+   "s": 6,
+   "que_se_ve": "Comparativa de contexto: vía larga saliendo de reunión vs vía deportiva.",
+   "texto_pantalla": "VÍA LARGA / REUNIÓN / SIN SEGURO / DEPORTIVA / ÚLTIMA CHAPA",
+   "movimiento": "Aparición de cartelas y líneas indicadoras sobre los seguros y la cuerda."
+  },
+  {
+   "s": 14,
+   "que_se_ve": "Medición de cuerda activa disponible para frenar.",
+   "texto_pantalla": "1 M DE CUERDA / 20 M",
+   "movimiento": "Líneas de cota y medidas animadas sobre las cuerdas."
+  },
+  {
+   "s": 19,
+   "que_se_ve": "Analogía visual de la cuerda como un muelle elástico.",
+   "texto_pantalla": "1 M DE CUERDA / 20 M DE CUERDA / SECO / SUAVE",
+   "movimiento": "Dos resortes/muelles se estiran; el corto casi no cede, el largo absorbe con elasticidad."
+  },
+  {
+   "s": 24,
+   "que_se_ve": "Fórmula matemática del factor de caída con diagrama y medidor.",
+   "texto_pantalla": "FACTOR DE CAÍDA / 2 ÷ 1 = 2 / 10 ÷ 20 = 0,5",
+   "movimiento": "Cálculo en pantalla, líneas de altura vs cuerda y barra de nivel de 0 a 2."
+  },
+  {
+   "s": 30,
+   "que_se_ve": "Zoom en la salida de reunión destacando el primer seguro.",
+   "texto_pantalla": "PRIMER SEGURO",
+   "movimiento": "Un círculo amarillo resalta la chapa inmediatamente superior."
+  },
+  {
+   "s": 35,
+   "que_se_ve": "Escena en rocódromo mostrando el riesgo de caída al suelo.",
+   "texto_pantalla": "ROCÓDROMO / FACTOR BAJO",
+   "movimiento": "El escalador cae cerca del suelo y choca con el asegurador."
+  },
+  {
+   "s": 39,
+   "que_se_ve": "Retorno a la comparativa inicial con llamada a la acción.",
+   "texto_pantalla": "MÁNDASELO A TU CORDADA / ¿Cuál ha sido la caída más seca que te has llevado?",
+   "movimiento": "Reaparición del split screen inicial con texto CTA."
+  }
+ ],
+ "cambios_por_10s": 7,
+ "graficos": [
+  {
+   "s": 2,
+   "tipo": "contador",
+   "que_muestra": "Distancia de caída (2 M vs 10 M)",
+   "como_se_anima": "Aparece el número sobreimpreso junto a la línea de caída"
+  },
+  {
+   "s": 4,
+   "tipo": "flecha",
+   "que_muestra": "Dinamización del asegurador",
+   "como_se_anima": "Flecha naranja que apunta hacia arriba con texto 'DINAMIZA ↑'"
+  },
+  {
+   "s": 14,
+   "tipo": "línea",
+   "que_muestra": "Longitud de cuerda activa en el sistema",
+   "como_se_anima": "Línea de cota horizontal y vertical con etiquetas de metros"
+  },
+  {
+   "s": 19,
+   "tipo": "diagrama",
+   "que_muestra": "Metáfora del muelle para explicar la elongación elástica",
+   "como_se_anima": "Muelles vectoriales que se comprimen y estiran con personajes colgando"
+  },
+  {
+   "s": 24,
+   "tipo": "barra",
+   "que_muestra": "Escala de factor de caída de 0 a 2",
+   "como_se_anima": "Gradiente de color verde a rojo con icono de cara asustada que se desliza hasta el 2"
+  },
+  {
+   "s": 33,
+   "tipo": "diagrama",
+   "que_muestra": "Atención sobre el seguro clave",
+   "como_se_anima": "Círculo pulsante amarillo sobre el primer anclaje"
+  }
+ ],
+ "estudio_o_cifra": "Presenta el concepto de física 'Factor de caída' mediante la fórmula matemática 'Metros de caída ÷ Metros de cuerda activa' (2 ÷ 1 = 2 frente a 10 ÷ 20 = 0,5), mostrando visualmente que el factor 2 es el límite teórico máximo y más peligroso en escalada.",
+ "estructura_retencion": "demostración→explicación",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "¿Cuál caída duele más y por qué caer 2m es peor que 10m?",
+   "s_cierra": 28
+  }
+ ],
+ "cierre_cta": "Pregunta conversacional en texto/audio ('¿Cuál ha sido la caída más seca que te has llevado?') combinada con CTA de compartición directa en pantalla ('MÁNDASELO A TU CORDADA').",
+ "estilo_visual": "Animación 2D plana estilo infográfico vectorial simplificado, personajes geométricos tipo 'peg doll' con casco y arnés, fondos limpios con paleta azul pizarra, roca gris y acentos naranja de alta visibilidad.",
+ "por_que_funciona": "1. Segundo 1-3: Plantea una paradoja contraintuitiva inmediata (caer 2 metros duele más que caer 10 metros), desafiando el sentido común.\n2. Segundo 19: Usa una analogía visual elemental (el muelle) que hace instantáneamente comprensible un concepto técnico de física de cuerdas.\n3. Segundo 40: El CTA no pide seguir la cuenta, sino enviar el clip a tu compañero de cordada ('Mándaselo a tu cordada'), activando la viralidad por utilidad compartida dentro del nicho.",
+ "replicable_en_animacion": "Pantalla dividida con animación en paralelo de dos casos opuestos (ejecución incorrecta/peligrosa vs correcta/segura) acompañada de métricas y metáforas visuales mecánicas (muelles, palancas o flechas de fuerza).",
+ "metodo_viral": "Gancho de paradoja contraintuitiva + desglose didáctico con metáfora visual + CTA de nicho orientado a compartir con el compañero habitual. Ejemplo para escalada: contrastar '¿Por qué chapar más alto te hace caer más metros?' mostrando en pantalla dividida chapar a la altura del pecho vs estirando el brazo al máximo.",
+ "_modelo": "models/gemini-3.8-flash"
+}

@@ -1,0 +1,146 @@
+{
+ "fotograma_0": "Plano cenital/picado vertical con fondo verde punteado a la izquierda y pared de roca marrón a la derecha. En primer plano, una cuerda naranja con un nudo en ocho animado con ojos, línea de cota con texto '25 M', cuadro superior '¿DESATARTE A 25 M?', widget superior derecho 'QUÉ TE SUJETA: CABO / CUERDA' y subtítulo 'Estás a veinticinco'.",
+ "gancho_voz": "Estás a veinticinco metros y vas a desatarte.",
+ "gancho_texto": "¿DESATARTE A 25 M? / Estás a veinticinco metros y vas a desatarte. / QUÉ TE SUJETA: CABO / CUERDA / 25 M",
+ "primeros_3s": "En 0-1s la cámara realiza un rápido paneo vertical ascendente desde el nudo en ocho por la cuerda naranja hasta la reunión en la cima. En 1-2s aparece la escaladora asegurada a la cadena con la cuerda y un cabo, mientras el cartel de 25m sube a la izquierda. En 2-3s el texto inferior cambia a 'Casi todos lo aprendimos así...' y la escaladora permanece colgada en tensión.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Vista del nudo en ocho y línea de cota de altura con widget de seguridad.",
+   "texto_pantalla": "Estás a veinticinco / ¿DESATARTE A 25 M? / QUÉ TE SUJETA: CABO CUERDA / 25 M",
+   "movimiento": "Paneo vertical rápido hacia arriba siguiendo la cuerda."
+  },
+  {
+   "s": 1,
+   "que_se_ve": "Escaladora colgada de la reunión en pared vertical con paisaje desértico de fondo.",
+   "texto_pantalla": "¿DESATARTE A 25 M? / Casi todos lo aprendimos así...",
+   "movimiento": "Cámara fija con leve balanceo de la escaladora."
+  },
+  {
+   "s": 5,
+   "que_se_ve": "Zoom hacia la escaladora y la reunión con etiqueta de peligro.",
+   "texto_pantalla": "NO HACE FALTA / EL CAMBIO / ✗ UN FALLO → NADA TE SUJETA",
+   "movimiento": "Zoom in continuo; el indicador lateral cambia de verde a rojo cuando se desconecta el cabo."
+  },
+  {
+   "s": 11,
+   "que_se_ve": "Cartel central con la regla de oro y la escaladora con aureola de ángel.",
+   "texto_pantalla": "NUNCA TE QUEDES SIN NADA QUE TE SUJETE / ✓ NO SUELTES NUNCA LA CUERDA",
+   "movimiento": "Aparece un cartel en ventana emergente y halo brillante sobre el personaje."
+  },
+  {
+   "s": 16,
+   "que_se_ve": "Paso 1: la escaladora se ancla y aparece un círculo lupa comparando anillo ventral y portamaterial.",
+   "texto_pantalla": "●○○○ 1/4 · ÁNCLATE / ✓ CORTO · SEGURO CERRADO / ✓ AL ANILLO DEL ARNÉS / ✗ AL PORTAMATERIAL / ✗ SE ROMPE AL CARGARLO",
+   "movimiento": "Aparición de círculo zoom interactivo con elementos en rojo y verde."
+  },
+  {
+   "s": 24,
+   "que_se_ve": "Paso 2: paso del bucle de cuerda por el anillo de la reunión y ejemplo de error común.",
+   "texto_pantalla": "●●○○ 2/4 · BUCLE POR LAS ANILLAS / ✓ POR DENTRO / ✓ CHAPADO AL ARNÉS... / ✗ NO PASABA POR LAS ANILLAS",
+   "movimiento": "Círculo zoom animando el paso correcto del bucle y luego la escaladora cometiendo el fallo."
+  },
+  {
+   "s": 31,
+   "que_se_ve": "Paso 3: confección de nudo en ocho sobre el bucle y conexión con mosquetón al arnés.",
+   "texto_pantalla": "●●●○ 3/4 · NUDO AL ARNÉS / ✓ AL ARNÉS, CON SEGURO / 🗣️ DILO EN VOZ ALTA / «Bucle... nudo... chapado»",
+   "movimiento": "Detalle del mosquetón cerrándose y aparición de tarjeta de comunicación verbal."
+  },
+  {
+   "s": 39,
+   "que_se_ve": "Paso 4: comunicación con el asegurador, transferencia de peso y desatado del nudo original.",
+   "texto_pantalla": "●●●● 4/4 · CARGA Y SUELTA / ¡PILLA! / ¡TE TENGO! / ✓ NOTA QUE TE AGUANTA / QUITAS EL CABO / DESHACES TU NUDO",
+   "movimiento": "Bocadillos de diálogo tipo cómic; la cuerda se tensa y el cabo de anclaje se retira."
+  },
+  {
+   "s": 47,
+   "que_se_ve": "Pantalla dividida comparando el método tradicional frente a la maniobra del bucle.",
+   "texto_pantalla": "VOLVER A ATARTE / NUDO EN EL BUCLE / ✓ NUNCA HAS ESTADO SIN CUERDA",
+   "movimiento": "Transición limpia a dos tarjetas con indicadores de estado luminoso."
+  },
+  {
+   "s": 49,
+   "que_se_ve": "Escaladora en el suelo practicando la maniobra en un anclaje a la altura de la cintura.",
+   "texto_pantalla": "¿GENTE CON EXPERIENCIA? / POCAS VECES / ARRIBA / CANSADO / ×6",
+   "movimiento": "El personaje gesticula y manipula la cuerda a pie de vía."
+  },
+  {
+   "s": 56,
+   "que_se_ve": "Ficha resumen final con la checklist de los 4 pasos y llamada a la acción.",
+   "texto_pantalla": "BAJAR SIN DESATARTE / 1 Ánclate corto... / 2 Bucle POR DENTRO... / 3 Nudo en el bucle... / 4 ¡Pilla!... / ✗ Nunca al portamaterial / Mándaselo a quien te asegura",
+   "movimiento": "Tarjeta fija tipo captura de pantalla con botón inferior animado."
+  }
+ ],
+ "cambios_por_10s": 7,
+ "graficos": [
+  {
+   "s": 0,
+   "tipo": "línea",
+   "que_muestra": "Cota vertical de altura de 25 metros desde el suelo hasta la reunión.",
+   "como_se_animada": "Se desplaza verticalmente en sincronía con el paneo."
+  },
+  {
+   "s": 0,
+   "tipo": "diagrama",
+   "que_muestra": "Widget en esquina 'QUÉ TE SUJETA' con luces testigo para CABO y CUERDA.",
+   "como_se_animada": "Cambia de verde a rojo para mostrar el momento en que nada sujeta al escalador."
+  },
+  {
+   "s": 16,
+   "tipo": "contador",
+   "que_muestra": "Barra de progreso de pasos '1/4' a '4/4' con círculos de estado.",
+   "como_se_animada": "Los puntos se rellenan de verde consecutivamente con cada nuevo paso."
+  },
+  {
+   "s": 17,
+   "tipo": "✗/✓",
+   "que_muestra": "Lupa circular comparativa entre engancharse al anillo ventral (correcto) vs portamaterial (fatal).",
+   "como_se_animada": "Aparece un pop-up circular con etiquetas verde '✓' y roja '✗'."
+  },
+  {
+   "s": 47,
+   "tipo": "diagrama",
+   "que_muestra": "Cuadro comparativo A/B de 'la otra forma' vs 'nudo en el bucle'.",
+   "como_se_animada": "Se enciende un piloto verde brillante destacando la opción segura."
+  },
+  {
+   "s": 56,
+   "tipo": "diagrama",
+   "que_muestra": "Tarjeta checklist numerada con los 4 pasos para guardar en el móvil.",
+   "como_se_animada": "Aparece estática lista para captura, con botón inferior que palpita."
+  }
+ ],
+ "estudio_o_cifra": "Cita '25 M' de altura para evidenciar el riesgo letal, '1/4 a 4/4' para estructurar la técnica en 4 pasos rigurosos, y '×6' como recomendación de repeticiones de práctica en el suelo.",
+ "estructura_retencion": "error→consecuencia→solución",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "¿Desatarte a 25 m? No hace falta: hay una forma de no quedarte nunca sin cuerda.",
+   "s_cierra": 48
+  },
+  {
+   "s_abre": 49,
+   "promesa": "¿Por qué comete este fallo mortal gente con experiencia?",
+   "s_cierra": 54
+  }
+ ],
+ "cierre_cta": "Presenta una 'cheat sheet' o tarjeta de resumen visual ('BAJAR SIN DESATARTE') optimizada para captura de pantalla y pide por voz y texto: 'Guárdalo... y mándaselo a quien te asegura'.",
+ "estilo_visual": "Animación 2D vectorial flat design minimalista con personajes estilizados tipo stickman moderno con casco. Paleta en tonos ocres, arena y roca con alto contraste funcional en cuerda naranja y señalética UI verde/rojo.",
+ "por_que_funciona": [
+  {
+   "segundo": 0,
+   "hipotesis": "Plantea un dilema de seguridad universal ('desatarte a 25m') cuestionando una práctica ampliamente extendida ('casi todos lo aprendimos así y no hace falta'), generando disonancia cognitiva inmediata."
+  },
+  {
+   "segundo": 16,
+   "hipotesis": "Estructura la solución técnica en una barra de progreso 1/4 a 4/4 apoyada en lupas visuales con semáforos verde/rojo que advierten sobre errores fatales documentados, maximizando la retención."
+  },
+  {
+   "segundo": 56,
+   "hipotesis": "El CTA apela directamente a la seguridad del equipo de escalada ('mándaselo a quien te asegura') con una plantilla resumen estática, disparando la tasa de compartidos y guardados de la publicación."
+  }
+ ],
+ "replicable_en_animacion": "El widget HUD lateral continuo ('QUÉ TE SUJETA: elemento A / elemento B') que cambia de verde a rojo según el estado de seguridad en tiempo real, junto con lupas circulares que contrastan la acción correcta con el error fatal común.",
+ "metodo_viral": "Dilema de riesgo vital sobre un hábito extendido + tutorial estructurado en 4 pasos con validación binaria (✓/✗) + tarjeta resumen final con llamada a compartir por seguridad de cordada. Ejemplo para escalada: cuestionar el método habitual de asegurar al segundo desde la reunión ('¿Asegurar al arnés o al punto central?'), mostrando con indicadores HUD por qué un tirón imprevisto saca al asegurador de su posición si no triangula bien.",
+ "_modelo": "models/gemini-3.8-flash"
+}
