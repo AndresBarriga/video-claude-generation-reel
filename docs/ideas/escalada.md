@@ -474,7 +474,7 @@ Material o cuerpo (alcance, menos seguidores): pies de gato con juanetes o pie a
 - Fuentes a verificar antes del guion: Hanwag (hidrólisis a partir de 6-7 años de fabricación), BÄR y LOWA (daño por almacenamiento), Petzl (textiles 10 años). Decir «muchas botas», no «todas» (EVA/cosidas van distinto).
 - Otra idea para otra colaboración: crampones («No resbaló. Se enganchó con su propio crampón.»).
 
-## 12-dic · Mochila: cómo llevar el peso (Andrés) — formato divulgativo, sin caída → propuesta en `videos/escalada/E104/propuesta.md`
+## 12-dic · Mochila: cómo llevar el peso (Andrés) — formato divulgativo, sin caída → propuesta en `videos/escalada/E105/propuesta.md`
 - Dirección del gancho (Andrés): «llevas la mochila mal y no lo sabes». Opciones:
   1. «Te duelen los hombros. Y la culpa es de una correa que llevas suelta.»
   2. «Esa correa de la cintura no es decorativa.»

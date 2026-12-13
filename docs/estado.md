@@ -17,7 +17,7 @@
 - Siguientes: Asegurar mirando el móvil · Lo que hace un 7c · Comba en las primeras chapas · Mito: más dominadas (fuera de moldes). Cada uno con un mecanismo de gancho distinto.
 
 ## Cola (en orden; almacén en `docs/ideas/`)
-0. **PRODUCIR PRONTO — «Misma mochila. Mismo peso.»** (E104, cuerpo/divulgativo, primera prueba del formato): guion v2 aprobado por Andrés 12-dic → `videos/escalada/E104/propuesta.md`. Falta escenario nuevo, escenas y render.
+0. **PRODUCIR PRONTO — «Misma mochila. Mismo peso.»** (E105, cuerpo/divulgativo, primera prueba del formato): guion v2 aprobado por Andrés 12-dic → `videos/escalada/E105/propuesta.md`. Falta escenario nuevo, escenas y render.
 1. Comba en las primeras chapas
 2. Mito: más dominadas / una a un brazo
 3. Mano de freno suelta (+ mito «con grigri no puedo fallar»)
