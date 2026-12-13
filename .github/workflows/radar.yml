@@ -13,6 +13,10 @@ on:
         description: 'Solo estas cuentas (separadas por comas): lee solo esas en la API y analiza sus 3 mejores reels aunque no lleguen a 3×'
         required: false
         default: ''
+      propios:
+        description: 'Desmontar nuestros reels de datos/propios-muestra.json con la misma ficha (no lee otras cuentas)'
+        type: boolean
+        default: false
       solo_gemini:
         description: 'Solo fichas de Gemini con los enlaces ya guardados (no llama a la API de Instagram: evita su límite)'
         type: boolean
@@ -43,8 +47,14 @@ jobs:
         run: |
           git config user.name "metricas-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ "${{ github.event.inputs.solo_gemini }}" != "true" ]; then node tools/radar.mjs; fi
-          python3 tools/radar-media.py
+          if [ "${{ github.event.inputs.propios }}" = "true" ]; then
+            python3 tools/propios.py
+            RADAR_JSON=datos/radar-propios.json RADAR_CUENTAS=ultimo.pegue RADAR_TOP=40 python3 tools/radar-media.py
+            git add datos/radar-propios.json
+          else
+            if [ "${{ github.event.inputs.solo_gemini }}" != "true" ]; then node tools/radar.mjs; fi
+            python3 tools/radar-media.py
+          fi
           git add datos/radar.json docs/radar.md radar
           git diff --cached --quiet && exit 0
           git commit -qm "Radar de virales $(TZ=Europe/Berlin date '+%Y-%m-%d')"

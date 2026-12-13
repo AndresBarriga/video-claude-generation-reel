@@ -1,0 +1,145 @@
+{
+ "_uso": "Nuestros reels a desmontar con la misma ficha que el radar (tools/propios.py). Elegidos 13-dic: 10 de menor y 10 de mayor skip (Muse 12-dic, ≥70 h).",
+ "reels": [
+  {
+   "fecha": "2026-10-28",
+   "empieza": "Último día en Albarracín.",
+   "skip": 16.9,
+   "vistas": 11674,
+   "grupo": "mejor_skip"
+  },
+  {
+   "fecha": "2026-11-20",
+   "empieza": "150 € en unos zapatos que",
+   "skip": 17.3,
+   "vistas": 436725,
+   "grupo": "mejor_skip"
+  },
+  {
+   "fecha": "2026-10-28",
+   "empieza": "Perú, 1985. Simon Yates t",
+   "skip": 19.8,
+   "vistas": 307838,
+   "grupo": "mejor_skip"
+  },
+  {
+   "fecha": "2026-10-31",
+   "empieza": "Decisiones límite #2. Lo ",
+   "skip": 21.2,
+   "vistas": 47007,
+   "grupo": "mejor_skip"
+  },
+  {
+   "fecha": "2026-11-05",
+   "empieza": "Antes de bajar en rapel: ",
+   "skip": 21.6,
+   "vistas": 107088,
+   "grupo": "mejor_skip"
+  },
+  {
+   "fecha": "2026-11-11",
+   "empieza": "Sin cuerda. Con un paraca",
+   "skip": 23.4,
+   "vistas": 28855,
+   "grupo": "mejor_skip"
+  },
+  {
+   "fecha": "2026-11-09",
+   "empieza": "Tu compañero se ha quedad",
+   "skip": 23.9,
+   "vistas": 62529,
+   "grupo": "mejor_skip"
+  },
+  {
+   "fecha": "2026-11-13",
+   "empieza": "Te caes dos metros y te p",
+   "skip": 24.6,
+   "vistas": 48389,
+   "grupo": "mejor_skip"
+  },
+  {
+   "fecha": "2026-12-07",
+   "empieza": "Un mosquetón aguanta unos",
+   "skip": 25.2,
+   "vistas": 38640,
+   "grupo": "mejor_skip"
+  },
+  {
+   "fecha": "2026-10-29",
+   "empieza": "Fase 5 y caes veinte cent",
+   "skip": 25.4,
+   "vistas": 102645,
+   "grupo": "mejor_skip"
+  },
+  {
+   "fecha": "2026-11-08",
+   "empieza": "Si la cuerda queda detrás",
+   "skip": 31.1,
+   "vistas": 22869,
+   "grupo": "peor_skip"
+  },
+  {
+   "fecha": "2026-12-06",
+   "empieza": "Lynn Hill cayó más de 20 ",
+   "skip": 32.5,
+   "vistas": 22859,
+   "grupo": "peor_skip"
+  },
+  {
+   "fecha": "2026-11-26",
+   "empieza": "¿Se te cargan los antebra",
+   "skip": 33.5,
+   "vistas": 63698,
+   "grupo": "peor_skip"
+  },
+  {
+   "fecha": "2026-12-02",
+   "empieza": "Cómo bajar de la reunión ",
+   "skip": 33.8,
+   "vistas": 14121,
+   "grupo": "peor_skip"
+  },
+  {
+   "fecha": "2026-11-27",
+   "empieza": "¿Chapas bien? Tengo un te",
+   "skip": 35.3,
+   "vistas": 25969,
+   "grupo": "peor_skip"
+  },
+  {
+   "fecha": "2026-10-30",
+   "empieza": "Los escaladores más pobre",
+   "skip": 36.8,
+   "vistas": 12495,
+   "grupo": "peor_skip"
+  },
+  {
+   "fecha": "2026-12-09",
+   "empieza": "Veían una punta de la cue",
+   "skip": 37.6,
+   "vistas": 9001,
+   "grupo": "peor_skip"
+  },
+  {
+   "fecha": "2026-11-21",
+   "empieza": "Las 5 fases de todo escal",
+   "skip": 37.7,
+   "vistas": 12022,
+   "grupo": "peor_skip"
+  },
+  {
+   "fecha": "2026-11-29",
+   "empieza": "Tu compañero va a chapar ",
+   "skip": 38.0,
+   "vistas": 16992,
+   "grupo": "peor_skip"
+  },
+  {
+   "fecha": "2026-11-21",
+   "empieza": "¿Miedo a caer? No se quit",
+   "skip": 39.1,
+   "vistas": 29120,
+   "grupo": "peor_skip"
+  }
+ ]
+}
