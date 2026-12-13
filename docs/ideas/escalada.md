@@ -489,3 +489,6 @@ Material o cuerpo (alcance, menos seguidores): pies de gato con juanetes o pie a
 - **Serie «dolores de escalador»** (Andrés, 13-dic): codo del escalador primero; luego dedos/polea, hombro, muñeca. Un dolor por vídeo (que se reconozca en 1 s), no todos juntos. Familia cuerpo (la más fiable, T2). Salud: fuente médica en cada uno, sin diagnosticar; cómo reconocerlo y cuándo parar o ir al fisio. Pendiente: propuesta del codo.
 
 - **Longevidad: viejos que escalan duro** (Andrés, 13-dic): ejemplos reales de escaladores mayores en grado alto frente a una persona media de su edad (movilidad, caídas, agarre). Engancha con E108 (agarre y mortalidad). Verificar casos y datos (edad, grado, fuente) antes de proponer; cuidado con fotos de personas reales (dibujarlas, no copiarlas).
+
+- **«Pon la mano plana: no puedes»** (Andrés, 13-dic): reto al espectador escalador; la mano se cierra sola (dedos que no se estiran del todo tras años de regletas). Verificar antes: qué es (acortamiento de flexores o contractura en flexión de los dedos en escaladores veteranos, estudios de manos de escaladores) y si es normal o señal de algo. Formato reto, como E108.
+- **Longevidad:** Andrés tiene datos reales de escaladores mayores; preparar con él.

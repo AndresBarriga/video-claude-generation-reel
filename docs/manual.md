@@ -100,7 +100,7 @@ Referencias que le gustan a Andrés: E11 (pierna de Elvis), E56 ferrata (luz que
 - *Gancho:* plano tranquilo o general con figuras pequeñas · imagen fija > 1 s · caída que no impresiona · consecuencia blanda · arranque en rayos X o sala oscura abstracta.
 - *Texto y cierre:* texto + emojis como visual · rótulos que la voz no dice · cierre «¿sí o no?» obvio · CTA sin destinatario · voz y subtítulos distintos · frase cortada en un corte de audio.
 - *Sonido:* demasiado sonido de mosquetones (tintineo de fondo o repetido en cada acción).
-- *Guion:* humor forzado · pedir una prueba física · lección abstracta en vídeos de identidad · casos concretos en vídeos de consejo · temas de seguridad poco comunes · temas machacados · «las N fases de…» por defecto.
+- *Guion:* humor forzado · lección abstracta en vídeos de identidad · casos concretos en vídeos de consejo · temas de seguridad poco comunes · temas machacados · «las N fases de…» por defecto.
 
 ## 9. Cierre y publicación
 - **Cierre con mecanismo** (≤ 3 s): mandar a alguien concreto («mándaselo a quien te asegura»); en información, también guardar. Pregunta genuina en el comentario fijado.

@@ -18,7 +18,7 @@ Registro acumulativo. **Léelo antes de escribir un guion o enseñar un vídeo.*
 - 2026-10-27 · Metáforas literales que confunden (dibujar la toalla de «tirar la toalla»).
 - 2026-10-27 · (E11 v1) Pared con canto recto y liso: parece una torre, no una montaña. Canto irregular, estratos, vegetación y cordillera detrás.
 - 2026-10-27 · (E11 v1) Vídeo de cuerpo que se queda en explicación: necesita conflicto o humor (en E11, el asegurador que se ríe desde abajo).
-- 2026-10-28 · (E11) Pedir al espectador que haga una prueba física: en la cama nadie la hace. Y la experiencia de Andrés: no le funcionó.
+- ~~2026-10-28 · (E11) Pedir al espectador que haga una prueba física: en la cama nadie la hace. Y la experiencia de Andrés: no le funcionó.~~ Retirada por Andrés el 13-dic (E108 mide al espectador con un reto).
 - 2026-10-28 · (E11 v2) Experimento en laboratorio con plataforma elevadora: no se entendía.
 - 2026-10-28 · (E14) CTA tipo «para el vídeo en el metro en que te bajarías»: no hay a quién mandárselo ni nada especial.
 - 2026-10-28 · (E14) «Tú sudas en un tercer piso»: a mucha gente un tercer piso no le da miedo; el punto de partida debe ser universal (escalera de mano).

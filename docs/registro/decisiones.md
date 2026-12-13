@@ -124,3 +124,7 @@ Lo vigente está resumido en `docs/estado.md`.
 - Entran en `teorias.md`: T2 y T11 pasan a sólidas (tema que se guarda/envía; guardados/1K como métrica semanal), T10 reescrita (republicar ganadores una vez), T7 sube (molde repetido), T12/T14 actualizadas, T15 audiencia, T16 fondo oscuro descartado.
 - Manual: solo cambios de proceso (preguntar «¿a quién se lo manda y qué guarda?», no repetir molde ni tema sin otra puerta, fotograma 0 como probable, pruebas para republicar/comparar, medir guardados y envíos, pie con «Guárdalo», vocabulario para Latinoamérica). Andrés: «las normas no son absolutas» → van con su nivel de confianza.
 - Corrección de Andrés: el skip no tiene número objetivo; se baja todo lo posible dentro de un tema que se envíe.
+
+## 2026-12-13 · E108 y prohibido de la prueba física
+- E108 «¿Tienes el físico de un escalador?»: copia casi literal de @elprofefibra (como Fermín con @boldr). Andrés: «copia casi todo, lo hace todo el mundo». Sustituye a «La palabra» el lunes 14.
+- Andrés retira el prohibido «pedir una prueba física» (E11): se puede retar al espectador.
