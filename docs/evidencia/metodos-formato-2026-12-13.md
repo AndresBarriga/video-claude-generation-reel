@@ -111,3 +111,15 @@ Las dos investigaciones miran cosas distintas: esta, **virales de muchas cuentas
 **Medir:** skip (gancho), tiempo medio (cuerpo), **envíos/1K** (distribución) y seguidores/1K (tema).
 
 **Límites:** contraste virales/normales n = 3 vs 3; virales de fuera solo los mejores; falta lo visual de nuestros 20 (en marcha).
+
+## Catálogo de recursos visuales (21 fichas de virales de fuera, 113 gráficos)
+| Recurso | Veces | Cómo lo usan | ¿Lo tenemos en `src/piezas/kit`? |
+|---|---|---|---|
+| Diagrama / tarjeta de regla («1 ENTRA», corte del edificio, notificación de móvil) | 28 | Número grande + palabra clave en el centro; cortes transversales | Sí: `Pasos`, `Tarjeta` (falta la regla numerada a pantalla completa) |
+| Medidor sobre el cuerpo (ondas de alarma en la cabeza, pulso en pulmones, electro con lpm, barra de vida) | 26 | **Pulsa o cambia todo el rato**; muchas veces fijo durante el vídeo | Parcial: `Medidor`, `Barra`, `Manometro` (falta pulso/electro y barra de vida fija) |
+| Contador / cronómetro / cuenta atrás (72:00:00, 07:38 → 0, 0 → 24 h) | 22 | Números que corren, tipografía digital | Parcial: `Cronos` (compara dos tiempos), `Cifra`; falta cuenta atrás/reloj corriendo |
+| ✗ / ✓ (cruz roja que tiembla, tachar la idea de película) | 13 | Pop con temblor sobre la acción mala | Sí: `Sello` |
+| Flecha de fuerza o dirección (empujón, ola de la multitud) | 9 | Se dibuja o se expande | Sí (flechas en plantillas; `FlechaPeso` en Fuerza) |
+| Etiqueta / cota con cifra (240 m, precio, nombre y edad) | 5 | Pop con rebote pegada al objeto | Sí: `Cota`, `Cifra` |
+| Círculo rojo pulsante, corchetes de encuadre, garabato a mano, línea de distancia | 8 | Señalar dónde mirar | Parcial: `Foco`, `Lupa`; faltan corchetes, garabato y círculo pulsante |
+**Conclusión:** casi todo existe ya en el kit; **lo que falta es usarlo más y de forma continua** (indicador fijo que cambia) y 4 piezas pequeñas: pulso/electro, barra de vida fija, cuenta atrás que corre y señaladores (círculo pulsante, corchetes, garabato).
