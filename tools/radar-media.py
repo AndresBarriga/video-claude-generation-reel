@@ -103,7 +103,7 @@ def gemini_ficha(mp4, modelo_g):
               "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}
     req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/{modelo_g}:generateContent", method="POST",
         headers={"x-goog-api-key": GEMINI, "Content-Type": "application/json"}, data=json.dumps(cuerpo).encode())
-    r = json.load(urllib.request.urlopen(req, timeout=600))
+    r = json.load(urllib.request.urlopen(req, timeout=150))
     txt = "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
     try: out = json.loads(txt)
     except Exception: out = {"texto": txt}
@@ -117,7 +117,7 @@ def gemini_ficha(mp4, modelo_g):
 def con_gemini(d, mp4):
     if not GEMINI: return
     # 503 = modelo saturado: se prueba el siguiente modelo flash; 429 = límite: una espera y otro intento
-    intentos = [(m, w) for m in gemini_modelos() for w in (0, 20)]
+    intentos = [(m, w) for m in gemini_modelos()[:2] for w in (0,)]  # máx. 2 intentos: si Gemini está saturado, se rellena luego con solo_gemini
     for i, (m, espera) in enumerate(intentos):
         time.sleep(espera)
         try:
