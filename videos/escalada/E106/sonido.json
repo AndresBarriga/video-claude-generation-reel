@@ -26,6 +26,16 @@
    "volumen": 0.35
   },
   {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": 0,
+    "palabra": "fuerza.",
+    "mas": -0.1
+   },
+   "volumen": 0.5,
+   "duracion": 0.6
+  },
+  {
    "nombre": "roce",
    "inicio": {
     "escena": "apertura",

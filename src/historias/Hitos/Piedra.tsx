@@ -339,6 +339,16 @@ export const KLia: React.FC<P> = ({ d, pal }) => {
       </Cam>
       <Pegatina t="MODIFICADO" x={540} y={600} k={f - 4} fps={fps} fondo="#fff" tam={70} rot={-4} />
       {f >= fE && <Stamp t="✗ CAMINO EQUIVOCADO" k={f - fE} fps={fps} top={1420} tam={80} />}
+      {/* El cortado, dibujado en pantalla para que se lea: el suelo se acaba a la derecha y debajo, vacío y árboles diminutos. */}
+      {u > 0.55 && (() => { const a = interpolate(u, [0.55, 0.8], [0, 1], cl), tr = (1 - a) * 300; return (
+        <svg width={1080} height={1920} style={{ position: "absolute", left: 0, top: 0, transform: `translateX(${tr}px)` }}>
+          <defs><linearGradient id="abismo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#9DB4C6" /><stop offset="1" stopColor="#4C6275" /></linearGradient></defs>
+          <path d="M772 1345 L1080 1345 L1080 1920 L772 1920 Z" fill="url(#abismo)" />
+          {[840, 880, 930, 985, 1040].map((x, i) => <path key={i} d={`M${x} 1870 l-10 24 h20 Z`} fill="#3E5A3A" opacity={0.8} />)}
+          <path d="M740 1345 L776 1345 L790 1400 L770 1470 L796 1560 L778 1660 L800 1780 L784 1920 L740 1920 Z" fill="#7A6A58" stroke={T} strokeWidth={8} strokeLinejoin="round" />
+          {[0, 1, 2].map((i) => { const y = 1360 + ((f * 9 + i * 170) % 520); return <circle key={i} cx={815 + i * 14} cy={y} r={7 - i * 2} fill="#8C7A66" opacity={0.85} />; })}
+          
+        </svg>); })()}
       {u > 0.85 && <Pegatina t="⚠ CORTADO" x={800} y={740} k={Math.round((u - 0.85) * 60)} fps={fps} fondo={ROJO} c="#fff" tam={64} rot={4} />}
     </AbsoluteFill>
   );
