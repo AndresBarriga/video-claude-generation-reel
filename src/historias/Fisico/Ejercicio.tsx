@@ -5,14 +5,23 @@ import { interpolate, useCurrentFrame } from "remotion";
 import { Svg, Sala, Chip, Contador, Check, rep, reloj, cl, sale, COL, BARRA, SUELO, type P } from "./comun";
 import { Mover, Camara, ETIQUETA, conBarra, type Ejer } from "./Mover";
 
-type Conf = { e: Ejer; de: number; a: number; w: string; ok: string; periodo: number };
+type Conf = { e: Ejer; de: number; a: number; w: string; ok: string; periodo: number; m: string[] };
 const CONF: Record<string, Conf> = {
-  dominadas: { e: "dominadas", de: 8, a: 10, w: "barbilla", ok: "BARBILLA ARRIBA", periodo: 34 },
-  rodillas: { e: "rodillas", de: 18, a: 20, w: "balancearte", ok: "SIN BALANCEO", periodo: 34 },
-  flexiones: { e: "flexiones", de: 28, a: 30, w: "roce", ok: "CASI AL SUELO", periodo: 30 },
-  superman: { e: "superman", de: 38, a: 40, w: "segundo", ok: "1 SEGUNDO ARRIBA", periodo: 44 },
-  colgado: { e: "colgado", de: 0, a: 59, w: "ardan", ok: "", periodo: 1 },
+  dominadas: { e: "dominadas", de: 8, a: 10, w: "barbilla", ok: "BARBILLA ARRIBA", periodo: 34 , m: ["ESPALDA", "BÍCEPS"] },
+  rodillas: { e: "rodillas", de: 18, a: 20, w: "balancearte", ok: "SIN BALANCEO", periodo: 34 , m: ["ABDOMINALES"] },
+  flexiones: { e: "flexiones", de: 28, a: 30, w: "roce", ok: "CASI AL SUELO", periodo: 30 , m: ["PECHO", "TRÍCEPS"] },
+  superman: { e: "superman", de: 38, a: 40, w: "segundo", ok: "1 SEGUNDO ARRIBA", periodo: 44 , m: ["LUMBARES", "GLÚTEOS"] },
+  colgado: { e: "colgado", de: 0, a: 59, w: "ardan", ok: "", periodo: 1 , m: ["ANTEBRAZOS"] },
 };
+
+/** Músculos que trabajan (debajo de la etiqueta), con el punto rojo que late como el músculo. */
+const Musculos: React.FC<{ nombres: string[]; k: number; f: number }> = ({ nombres, k, f }) => k <= 0 ? null : (
+  <div style={{ position: "absolute", left: 60, top: 650, display: "flex", flexDirection: "column", gap: 10 }}>
+    {nombres.map((n, i) => <div key={n} style={{ display: "flex", alignItems: "center", gap: 12, transform: `translateX(${-40 * (1 - sale((k - i * 4) / 8))}px)`, opacity: sale((k - i * 4) / 6), fontFamily: "Figtree", fontWeight: 800, fontSize: 46, color: COL.tinta, background: "rgba(255,255,255,.92)", borderRadius: 24, padding: "4px 22px 6px 14px", width: "fit-content" }}>
+      <span style={{ width: 26, height: 26, borderRadius: 13, background: COL.rojo, opacity: 0.6 + 0.4 * Math.sin(f * 0.32) }} />{n}
+    </div>)}
+  </div>
+);
 
 /** Guía verde sobre el gesto. */
 const Guia: React.FC<{ e: Ejer; k: number }> = ({ e, k }) => {
@@ -45,6 +54,7 @@ export const Ejercicio: React.FC<P> = ({ e, d, pal }) => {
         <Guia e={c.e} k={f - fw + 2} /></Camara>
       </Svg>
       <Chip texto={ETIQUETA[c.e]} k={12} />
+      <Musculos nombres={c.m} k={f - 6} f={f} />
       <Contador n={n} texto={txt} k={12} dk={dk} color={c.e === "colgado" && arde > 0.5 ? COL.rojo : n >= c.a ? COL.verde : COL.tinta} />
       {c.ok && <Check texto={c.ok} k={f - fw + 2} />}
       {c.e === "colgado" && <Check texto="ARDEN" k={f - fw - 2} color={COL.rojo} icono="!" />}
