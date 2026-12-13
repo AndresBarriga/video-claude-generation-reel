@@ -1,0 +1,22 @@
+# E107 · Hitos v7: «No la pongas» — gancho y cierre nuevos sobre E104 (13-dic)
+**Para qué:** aplicar el informe del 13-dic a «¿Le pones piedra o no?»: apertura de palanca de alcance y un solo mensaje. Tema de alcance (montaña/senderismo), no de nicho: se espera más vistas y pocos seguidores por vista.
+**Publicar:** como reel de prueba si E104 ya está publicado (no se parece: otra apertura, otro orden, otro cierre, voz de prueba); si E104 no se ha publicado, elegir **uno** de los dos para publicar normal.
+
+## Qué cambia respecto a E104 v6
+- **Apertura:** primer plano de la mano con la piedra sobre el hito, resto oscurecido, «NO LA PONGAS» + ✗ (antes: patadón y «Esto en la montaña no se hace»).
+- **Frase 1:** «No le pongas una piedra. Ese montón le dice al siguiente por dónde bajar.» (lo que está en juego para otro; antes, norma + pregunta-examen).
+- **Un solo mensaje:** fuera la pregunta «¿Está bien o no?» y los bichos (un solo estudio).
+- **Rituales como segundo gancho:** «Y aun así, en tres sitios del mundo se hace a propósito.»
+- **Bucle:** el que sigue el hito modificado acaba en el camino equivocado (cierra la promesa de la frase 1).
+- **Cierre con envío:** «Mándaselo a quien siempre le añade una piedra.» (antes: pregunta en comentarios).
+- Voz de prueba. ~54 s (largo: recortar kEs o dSeLeen si se quiere < 48 s).
+
+## Pie propuesto
+No le pongas una piedra a ese montón 🪨
+Es un hito: le dice al siguiente por dónde bajar cuando el camino casi no se ve. Si lo cambias, puede seguir un camino equivocado.
+Ojo: en Escocia, los Andes y la Cruz de Ferro sí se deja piedra… pero son montones rituales.
+Mándaselo a quien siempre añade una piedra 👇
+#montaña #senderismo #escalada #hitos #ultimopegue
+
+## Fuentes
+Las de E104 menos el estudio de las piedras y los bichos (`videos/escalada/E107/guion.json`).

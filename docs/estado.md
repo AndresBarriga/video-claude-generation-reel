@@ -16,6 +16,11 @@
 - Propuesta lista, **falta el OK explícito de Andrés**: «Tu gato escala mejor que tú» (técnica; sin 7c en voz). Guion en `docs/ideas/gato.md`.
 - Siguientes: Asegurar mirando el móvil · Lo que hace un 7c · Comba en las primeras chapas · Mito: más dominadas (fuera de moldes). Cada uno con un mecanismo de gancho distinto.
 
+## Pruebas hechas el 13-dic (Claude, con permiso de Andrés para producir sin aprobación)
+- **E106 Antebrazos «No es fuerza»**: prueba de apertura sobre E82 (misma historia, apertura nueva). Publicar como **reel de prueba**; comparar skip, retención a 3-5 s y envíos con E82. Ficha y pie en `videos/escalada/E106/ficha.md`.
+- **E107 Hitos v7 «No la pongas»**: gancho y cierre nuevos sobre E104. Ficha y pie en `videos/escalada/E107/ficha.md`.
+- Base: `docs/evidencia/informe-metodo-2026-12-13.md` y `palancas-2026-12-13.md`.
+
 ## Cola (en orden; almacén en `docs/ideas/`)
 0. **PRODUCIR PRONTO — «Misma mochila. Mismo peso.»** (E105, cuerpo/divulgativo, primera prueba del formato): guion v2 aprobado por Andrés 12-dic → `videos/escalada/E105/propuesta.md`. Falta escenario nuevo, escenas y render.
 1. Comba en las primeras chapas
