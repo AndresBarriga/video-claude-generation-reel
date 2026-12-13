@@ -1,0 +1,113 @@
+{
+ "nicho": "escalada",
+ "formato": "fijo",
+ "verificado": true,
+ "fuentes": [
+  "Honnold, Freerider (El Capitán), 3-jun-2017: 884 m en 3 h 56 min, sin cuerda (National Geographic, Climbing, Guinness).",
+  "Placas de Freerider subidas con la fricción de los pies (Alpinist).",
+  "Fuss y Niegl 2008: presa instrumentada en la Copa del Mundo de 2002 (Singapur); los más experimentados aplican menos fuerza y menos tiempo de contacto (resumido en Frontiers in Psychology 2020). Sin cifra en pantalla.",
+  "«Brazos estirados cuando no te mueves = carga el esqueleto»: consejo técnico estándar, sin estudio."
+ ],
+ "id": "E106",
+ "titulo": "Antebrazos: no es fuerza (prueba de apertura nueva sobre E82)",
+ "plantilla": "AprietasV2",
+ "prueba": {
+  "de": "E82",
+  "que_cambia": "apertura oscura con un sujeto grande + «NO ES FUERZA» + barra del antebrazo desde el s 0; frase 1 nueva; sin titular fijo; sin Honnold; estudio antes; bucle anunciado («el tercero casi nadie lo usa»); cierre nuevo; voz de prueba"
+ },
+ "escenas": [
+  {
+   "visual": "apertura",
+   "texto": "Se te cargan los antebrazos a mitad de vía. Y no es que te falte fuerza.",
+   "claves": [
+    "antebrazos",
+    "fuerza."
+   ],
+   "tipo": "gancho"
+  },
+  {
+   "tipo": "texto",
+   "visual": "dominada",
+   "bloque": "reencuadre",
+   "texto": "Es que aprietas cada presa, doblas los brazos y tiras. Eso no es escalar: es una dominada.",
+   "claves": [
+    "aprietas",
+    "dominada."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "caida",
+   "bloque": "consecuencia",
+   "texto": "Y a mitad de vía, se te abren los dedos.",
+   "claves": [
+    "dedos."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "estudio",
+   "bloque": "estudio",
+   "texto": "Un ingeniero llenó de sensores una presa de la Copa del Mundo. Cuanto mejor era el escalador, menos la apretaba, y antes pasaba a la siguiente.",
+   "claves": [
+    "sensores",
+    "menos",
+    "siguiente."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "pregunta",
+   "bloque": "pregunta",
+   "texto": "¿Y cómo se aguanta sin apretar? Tres trucos. El tercero casi nadie lo usa.",
+   "claves": [
+    "tercero"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "lista",
+   "bloque": "analogia",
+   "texto": "Uno: tus dedos son ganchos. Aprieta hasta que dejas de resbalar, ni un poco más. Dos: tus brazos son cadenas. Cuando no te mueves, estirados, que cuelgue el hueso. Tres: tus piernas son muelles. Cadera a la pared, y empuja.",
+   "claves": [
+    "ganchos.",
+    "resbalar,",
+    "cadenas.",
+    "hueso.",
+    "muelles.",
+    "empuja."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "resumen",
+   "bloque": "resumen",
+   "texto": "Gancho, cadena, muelle.",
+   "claves": [
+    "Gancho,",
+    "cadena,",
+    "muelle."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "vuelta",
+   "bloque": "remate",
+   "texto": "No te cuelgues de la pared. Ponte de pie en ella.",
+   "claves": [
+    "cuelgues",
+    "pie"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cta",
+   "bloque": "cta",
+   "texto": "Mándaselo a quien se queda sin antebrazos a mitad de vía.",
+   "claves": [
+    "Mándaselo",
+    "antebrazos"
+   ]
+  }
+ ]
+}

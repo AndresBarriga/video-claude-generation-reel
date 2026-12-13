@@ -283,6 +283,27 @@ const Senda: React.FC<{ x0: number; x1: number; a?: number }> = ({ x0, x1, a = 1
   return <path d={`M${pts.map((x) => `${x} ${SUELO(x) + 30}`).join(" L")}`} stroke="#DDD4C4" strokeWidth={50} strokeLinecap="round" fill="none" opacity={a} />;
 };
 
+
+// v7 (E107) · APERTURA nueva (palanca de alcance, informe 13-dic): primer plano cerrado de la mano con la piedra encima del hito,
+// el resto oscurecido (un solo sujeto, sin ruido) y «NO LA PONGAS» grande desde el fotograma 0. La mano baja despacio: no llega.
+export const KApertura: React.FC<P> = ({ d }) => {
+  const { fps } = useVideoConfig(), f = useCurrentFrame();
+  const z = interpolate(f, [0, d], [3.0, 2.6], cl);
+  return (
+    <AbsoluteFill>
+      <Cam cx={HX - 20} cy={GY - 150} z={z}>
+        <Paisaje cx={HX} />
+        <Senda x0={HX - 900} x1={HX + 900} />
+        <HitoR x={HX} y={GY} s={1.6} seed="k" />
+        <Colocador x={HX - 190} yb={GY} obj={[HX + 6, GY + TOPE_H * 1.6 - 70 - 6 * Math.sin(f / 4) + 10 * Math.min(1, f / d)]} aspecto={EXC} mochila="#5B6B3A" />
+      </Cam>
+      <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 45%, rgba(10,14,24,0) 28%, rgba(10,14,24,.88) 62%)" }} />
+      <div style={{ position: "absolute", left: 0, right: 0, top: 1290, textAlign: "center", fontFamily: F, fontWeight: 900, fontSize: 116, lineHeight: 1, color: "#fff", WebkitTextStroke: "8px #0A0E18", paintOrder: "stroke fill" }}>NO LA PONGAS</div>
+      <Stamp t="✗" k={f - 2} fps={fps} top={1440} tam={90} />
+    </AbsoluteFill>
+  );
+};
+
 // 10b · «Si lo modificas, puedes confundir a quien venga detrás: puede seguir un camino equivocado pensando que está
 //       siguiendo una señal.» El hito cambia de forma (piedras añadidas que lo ladean y apuntan fuera del camino); luego
 //       una excursionista llega, lo «lee» y se va por donde no es, hacia un cortado.
@@ -361,6 +382,39 @@ export const KCta: React.FC<P> = ({ d }) => {
       <Pegatina t="SÍ 🪨" x={330} y={1460} k={f - 8} fps={fps} fondo={VERDE} c="#fff" tam={90} rot={-5} />
       <Pegatina t="NO 🙅" x={750} y={1460} k={f - 12} fps={fps} fondo={ROJO} c="#fff" tam={90} rot={5} />
       <Chip texto="Dímelo en comentarios 👇" tam={54} k={interpolate(f, [Math.round(d * 0.4), Math.round(d * 0.4) + 8], [0, 1], cl)} top={1640} />
+    </AbsoluteFill>
+  );
+};
+
+// v7 (E107) · re-gancho a mitad: «Y aun así, en tres sitios del mundo se hace a propósito.» Mismo plano que KRe.
+export const KRe7: React.FC<P> = ({ d }) => {
+  const { fps } = useVideoConfig(), f = useCurrentFrame();
+  return (
+    <AbsoluteFill>
+      <Cam cx={HX - 50} cy={GY - 260} z={interpolate(f, [0, d], [1.9, 2.2], cl)}>
+        <Paisaje cx={HX} />
+        <HitoR x={HX} y={GY} s={1.6} seed="k" />
+        <Colocador x={HX - 190} yb={GY} obj={[HX + 6, GY + TOPE_H * 1.6 - 70 - 6 * Math.sin(f / 4)]} aspecto={EXC} mochila="#5B6B3A" />
+      </Cam>
+      <AbsoluteFill style={{ background: "radial-gradient(circle at 50% 50%, rgba(0,0,0,0) 35%, rgba(10,14,24,.55) 90%)" }} />
+      <Pegatina t="3 SITIOS DEL MUNDO" x={540} y={1420} k={f - 1} fps={fps} fondo={AMA} tam={88} rot={-3} />
+      <Pegatina t="A PROPÓSITO 👀" x={540} y={1590} k={f - Math.round(d * 0.5)} fps={fps} fondo="#fff" tam={64} rot={4} />
+    </AbsoluteFill>
+  );
+};
+// v7 (E107) · cierre con envío: Iker con su piedra en alto, Nerea le para la mano; «Mándaselo a quien siempre le añade una piedra.»
+export const KCta7: React.FC<P> = ({ d }) => {
+  const { fps } = useVideoConfig(), f = useCurrentFrame();
+  return (
+    <AbsoluteFill>
+      <Cam cx={HX + 60} cy={GY - 250} z={1.7}>
+        <Paisaje cx={HX} />
+        <HitoR x={HX} y={GY} s={1.4} seed="k" />
+        <Colocador x={HX - 175} yb={GY} obj={[HX + 4, GY + TOPE_H * 1.4 - 70 - 8 * Math.sin(f / 4)]} aspecto={IKER} />
+        <Colocador x={HX + 175} yb={GY} mira={-1} quien="simon" piedra={false} inclina={14} obj={[HX + 34, GY + TOPE_H * 1.4 - 50 - 8 * Math.sin(f / 4)]} aspecto={NEREA} mochila="#5B6B3A" />
+      </Cam>
+      <Pegatina t="✗ NO LA PONGAS" x={540} y={560} k={f - 1} fps={fps} fondo={ROJO} c="#fff" tam={80} rot={-3} />
+      <Chip texto="Mándaselo a quien siempre añade una piedra" tam={40} k={interpolate(f, [4, 12], [0, 1], cl)} top={1520} />
     </AbsoluteFill>
   );
 };

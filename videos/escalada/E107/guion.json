@@ -1,0 +1,124 @@
+{
+ "id": "E107",
+ "titulo": "Hitos v7: «No la pongas» (gancho y cierre nuevos sobre E104)",
+ "nicho": "escalada",
+ "plantilla": "Hitos",
+ "formato": "divulgativo",
+ "verificado": true,
+ "apertura": "1",
+ "fuentes": [
+  "NPS (EE. UU.): si encuentras un hito, no lo toques; uno no autorizado o manipulado puede desorientar o perder a otros.",
+  "CREAF (Carles Castell, 3Cat): los montones de piedras se usaban tradicionalmente para señalar senderos o desvíos poco visibles; hay desconocimiento del impacto real de apilarlas. Definición de Andrés: el hito te confirma que vas bien.",
+  "USFS (manual de senderos): los hitos deben estar tan cerca que, con niebla densa, desde cualquiera se vea el siguiente → «busca el siguiente».",
+  "trailhiking.com.au: si no ves la marca anterior, puede que ya estés fuera de línea → «mira atrás».",
+  "Reseñas españolas de descenso («señalizada con algún hito», MACMA) y de aproximación («fijarse en los hitos… para encontrar el inicio», Wikiloc).",
+  "Escocia: tradición de subir una piedra y dejarla en el montón de la cima; bendición gaélica «Cuiridh mi clach air do chàrn», «pondré una piedra en tu montón» (Wikipedia Cairn; scotland.com).",
+  "Andes: las apachetas crecen porque cada viajero deposita una piedra; altar/ofrenda a la Pachamama (La Nación; Ambrosetti 1895; Hyslop 1992).",
+  "Cruz de Ferro (Monte Irago, León): tradición de dejar una piedra traída de casa (alberguescaminosantiago.com; caminoways).",
+  "NPS (rockcairns): no tires ni añadas piedras a un hito; Leave No Trace: deja los hitos como los encuentres, alterarlos puede hacer que otros se pierdan."
+ ],
+ "cola": 1.2,
+ "cambios": "Apertura nueva (mano con la piedra sobre el hito en primer plano, resto oscurecido, «NO LA PONGAS»); frase 1 con lo que está en juego para el siguiente; un solo mensaje; rituales como segundo gancho; fuera la pregunta-examen, el patadón y los bichos; cierre con envío.",
+ "escenas": [
+  {
+   "visual": "kApertura",
+   "texto": "No le pongas una piedra. Ese montón le dice al siguiente por dónde bajar.",
+   "claves": [
+    "piedra.",
+    "bajar."
+   ],
+   "tipo": "gancho"
+  },
+  {
+   "tipo": "texto",
+   "visual": "kEs",
+   "texto": "Esto que ves es un hito. Marca caminos que casi no se ven: cuando dudas, ves uno… y sabes que vas bien.",
+   "claves": [
+    "hito.",
+    "dudas,",
+    "bien."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "dSeLeen",
+   "texto": "Se leen así: desde uno, busca el siguiente. Y si dejas de encontrar hitos, puede que te hayas salido del camino.",
+   "claves": [
+    "busca",
+    "dejas",
+    "salido"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "dAprox",
+   "texto": "En escalada te salvan en la aproximación: el camino se difumina… y un hito te dice que vas bien hacia el sector.",
+   "claves": [
+    "difumina…",
+    "hito"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kRe7",
+   "texto": "Y aun así, en tres sitios del mundo se hace a propósito.",
+   "claves": [
+    "propósito."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kEscocia",
+   "texto": "En Escocia hay una bendición antigua: «pondré una piedra en tu montón».",
+   "claves": [
+    "Escocia",
+    "bendición"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kAndes",
+   "texto": "En los Andes, cada viajero deja una piedra en la apacheta, como ofrenda a la Pachamama.",
+   "claves": [
+    "apacheta,",
+    "Pachamama."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kFerro",
+   "texto": "Y en el Camino de Santiago, en la Cruz de Ferro, los peregrinos dejan una piedra traída de casa.",
+   "claves": [
+    "Ferro,",
+    "casa."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kEntonces",
+   "texto": "Pero eso son montones rituales. Los hitos que te guían no se tocan.",
+   "claves": [
+    "rituales.",
+    "tocan."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "kLia",
+   "texto": "Si los modificas, puedes confundir a quien venga detrás: puede seguir un camino equivocado pensando que está siguiendo una señal.",
+   "claves": [
+    "confundir",
+    "equivocado"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "kCta7",
+   "texto": "Mándaselo a quien siempre le añade una piedra.",
+   "claves": [
+    "Mándaselo",
+    "piedra."
+   ]
+  }
+ ]
+}

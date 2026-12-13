@@ -1,0 +1,185 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "kCta7",
+    "final": true
+   },
+   "volumen": 0.11,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.8
+   ]
+  },
+  {
+   "nombre": "viento",
+   "inicio": {
+    "escena": 0
+   },
+   "duracion": 3,
+   "volumen": 0.25
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "kEs"
+   },
+   "duracion": 0.4,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "kEs",
+    "palabra": "bien."
+   },
+   "duracion": 0.4,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "dSeLeen",
+    "palabra": "busca",
+    "mas": 0.4
+   },
+   "duracion": 0.4,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "vibra",
+   "inicio": {
+    "escena": "dSeLeen",
+    "palabra": "salido"
+   },
+   "duracion": 0.4,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "dAprox"
+   },
+   "duracion": 0.4,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "dAprox",
+    "palabra": "hito"
+   },
+   "duracion": 0.4,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "kRe7"
+   },
+   "duracion": 0.4,
+   "volumen": 0.4
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "kEscocia"
+   },
+   "duracion": 0.4,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "kEscocia",
+    "palabra": "bendición"
+   },
+   "duracion": 0.4,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "kAndes"
+   },
+   "duracion": 0.4,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "kAndes",
+    "palabra": "ofrenda"
+   },
+   "duracion": 0.4,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "kFerro"
+   },
+   "duracion": 0.4,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "kFerro",
+    "palabra": "casa."
+   },
+   "duracion": 0.4,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "kEntonces",
+    "palabra": "rituales"
+   },
+   "duracion": 0.4,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "kEntonces",
+    "palabra": "tocan."
+   },
+   "duracion": 0.4,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "kLia",
+    "palabra": "confundir"
+   },
+   "duracion": 0.4,
+   "volumen": 0.4
+  },
+  {
+   "nombre": "vibra",
+   "inicio": {
+    "escena": "kLia",
+    "palabra": "equivocado"
+   },
+   "duracion": 0.4,
+   "volumen": 0.4
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "kCta7"
+   },
+   "duracion": 0.4,
+   "volumen": 0.4
+  }
+ ]
+}
