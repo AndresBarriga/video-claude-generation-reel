@@ -7,17 +7,18 @@
 1. **Tema = lo que se guarda y se envía** (T2, T11): técnica/cuerpo (lo más fiable) y seguridad con el compañero (lo que más seguidores ha traído). Antes de escribir: «¿a quién se lo manda y qué guarda?».
 2. **Historias, casos ajenos, material y temas universales: solo como alcance**, máx. 1 de cada 4 (T4: pierden vistas y conversión). Diciembre bajó por esto.
 3. **Apertura**: un sujeto grande con algo en juego + cifra o 2–4 palabras, movimiento desde el fotograma 0 (T14, en prueba). **Nunca el mismo molde dos vídeos seguidos**; fuera el «¿pregunta? No es X» (T7).
-4. **No repetir tema** de las últimas 4 semanas salvo por otra puerta (mano/antebrazos, segunda chapa y miedo ya salieron 3–4 veces).
+4. **No repetir tema concreto** de las últimas 4 semanas salvo por otra puerta (mano/antebrazos, segunda chapa y miedo ya salieron 3–4 veces). **Las familias que convierten (asegurar, chapar, caer, cuerpo) no se aparcan**: son la base; lo que no se repite es el mismo problema con la misma entrada.
 5. **Medir a 7 días**: guardados/1K (Muse) y envíos/1K (barra del post) mandan; el skip se baja todo lo posible dentro del tema, sin objetivo.
 6. **Reels de prueba**: republicar cada ganador una vez (cambiado de verdad) y comparar aperturas; nunca estrenar.
 7. **Audiencia**: 55 % Latinoamérica (vocabulario entendible allí), 25–44 años, 27 % mujeres (los temas que ven más mujeres convierten más, T15).
 8. Recursos: guía gratis con lo que la gente guarda → pendiente de decidir (primer paso de monetización).
 
 ## Esta semana (14–20 dic · propuesta, decide Andrés)
+**Un vídeo nuevo cada día; las republicaciones y pruebas son extra y no cuentan** (Andrés, 13-dic).
 - **Dom 13**: Hitos «Ni la pongas ni la quites» (E107) vídeo del día (alcance, a sabiendas). Antebrazos «No es fuerza» (E106) como prueba vs E82: leer el miércoles a 72 h (skip, guardados, envíos).
 - **Lun 14 · técnica** — «Pies en roca: solo miras arriba» (nueva puerta en técnica; apertura: el pie resbalando en primer plano).
 - **Mar 15 · compañero** — «La mano de freno: el segundo en que todos la sueltan» (dar cuerda rápido al chapar; Petzl lo pone entre las malas técnicas). Riesgo: «mirando el móvil» (asegurar) convirtió muy poco; entra por la consecuencia para el que escala, no por el procedimiento.
-- **Mié 16 · lectura de Antebrazos** → si la apertura nueva gana (menos skip, mismos guardados/envíos), se republica **Fermin** con apertura nueva el jueves y la apertura entra en el manual.
+- **Mié 16 · vídeo nuevo** (tema por decidir) + lectura de Antebrazos: si la apertura nueva gana (menos skip, mismos guardados/envíos), entra en el manual y Fermin se republica como prueba (extra, no cuenta como vídeo del día).
 - **Jue 17 · alcance (1 de 4)** — «Misma mochila. Mismo peso.» (E105, aprobado).
 - **Vie 18 · compañero** — «Lo que gritas a tu asegurador» (comandos; ojo: cambian entre España y Latinoamérica → verificar y aprovecharlo en el pie).
 - **Sáb 19 · cuerpo** — tema nuevo de cuerpo (calentamiento o dedos por otra puerta; verificar).
