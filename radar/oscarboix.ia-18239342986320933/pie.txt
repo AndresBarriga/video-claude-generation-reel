@@ -1,0 +1,15 @@
+No vendas tu Android viejo: conviértelo en un panel de botones y widgets junto a tu ordenador 👇
+
+La app se llama PhoneBox. Es gratis y de código abierto, y funciona con Windows, Mac y Linux.
+
+· Más de 120 widgets y 30 páginas hechas: botones de atajos, temporizador para concentrarte, tu calendario y tu música con pasar canción y volumen.
+· Una lista de las apps que te ralentizan el ordenador, y cada una se cierra con un toque.
+· Con Claude Code, el móvil vibra cuando acaba una sesión. Y si activas los permisos, apruebas o deniegas desde el móvil.
+· Por la noche, se queda de reloj.
+
+Necesita Android 5 o posterior y la depuración USB activada, o emparejarlo por Wi-Fi. Claude Code necesita un plan de pago de Claude.
+Las pantallas del móvil son capturas de PhoneBox.
+
+Comenta MÓVIL si quieres el enlace.
+
+#claudecode #ia #android #productividad #herramientasia

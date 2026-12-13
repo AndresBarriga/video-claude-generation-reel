@@ -1,0 +1,212 @@
+{
+ "fotograma_0": "Plano general nocturno de una ciudad iluminada desde las alturas; en el horizonte se alza un hongo nuclear en tonos naranjas y amarillos incandescentes. En el tercio superior, texto blanco centrado: 'Si cae una'.",
+ "gancho_voz": "Si cae una bomba nuclear cerca de ti, no te salva un búnker.",
+ "gancho_texto": "Si cae una bomba nuclear cerca de ti, no te salva un búnker.",
+ "primeros_3s": "0s: Explota el hongo atómico sobre la línea de edificios con texto 'Si cae una'. 1s: La nube de fuego asciende verticalmente haciéndose gigantesca con 'bomba nuclear cerca'. 2s: El humo expansivo empieza a cubrir la pantalla con 'de ti, no'. 3s: Cortinilla de humo denso y ceniza en primer plano mientras se lee 'te salva un búnker.'",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Explosión nuclear sobre horizonte urbano nocturno",
+   "texto_pantalla": "Si cae una bomba nuclear cerca de ti, no te salva un búnker.",
+   "movimiento": "El hongo atómico crece y se eleva verticalmente mientras la cámara vibra levemente"
+  },
+  {
+   "s": 4,
+   "que_se_ve": "Habitación en penumbra con mochila de supervivencia junto a la puerta y ventana humeante",
+   "texto_pantalla": "Te salva una mochila y 3 reglas.",
+   "movimiento": "Aparición progresiva de los números 1, 2, 3 en vertical junto al marco de la puerta"
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Fachada de bloque de apartamentos con ventanas iluminadas",
+   "texto_pantalla": "Europa pide a cada casa aguantar 72 horas sola.",
+   "movimiento": "Aparece un marcador digital de cuenta atrás en el centro"
+  },
+  {
+   "s": 11,
+   "que_se_ve": "Plano cenital sobre suelo de madera con botellas de agua apilándose",
+   "texto_pantalla": "Nueve litros de agua por persona.",
+   "movimiento": "Las 6 botellas de 1,5L entran deslizándose y apilándose una a una"
+  },
+  {
+   "s": 13,
+   "que_se_ve": "Latas de conserva y barritas de cereales en el suelo",
+   "texto_pantalla": "Latas y barritas, nada que cocinar.",
+   "movimiento": "Las latas y barritas caen al plano; una lata se abre mostrando lentejas"
+  },
+  {
+   "s": 16,
+   "que_se_ve": "Linterna proyectando un haz de luz sobre el suelo y una vela encendida",
+   "texto_pantalla": "Una linterna en vez de velas.",
+   "movimiento": "El haz de luz de la linterna se enciende e ilumina la madera; la vela se apaga y desaparece"
+  },
+  {
+   "s": 18,
+   "que_se_ve": "Batería externa con cable, pilas, botiquín de primeros auxilios y pastillas",
+   "texto_pantalla": "Pilas, powerbank, botiquín y tus medicinas.",
+   "movimiento": "Los elementos caen secuencialmente y los LEDs del powerbank se encienden"
+  },
+  {
+   "s": 21,
+   "que_se_ve": "Billetes, monedas de euro y un datáfono apagado",
+   "texto_pantalla": "Efectivo, porque sin luz no hay datáfono.",
+   "movimiento": "El dinero y el datáfono se colocan al lado de la linterna"
+  },
+  {
+   "s": 24,
+   "que_se_ve": "Bolsa impermeable transparente con DNI y pasaporte",
+   "texto_pantalla": "Tus documentos, copiados en una bolsa estanca.",
+   "movimiento": "Los documentos se deslizan dentro de la funda hermética"
+  },
+  {
+   "s": 27,
+   "que_se_ve": "Plano cenital amplio mostrando todo el kit desplegado con un hueco en el centro",
+   "texto_pantalla": "Y lo más importante, lo que casi nadie tiene...",
+   "movimiento": "Zoom sutil hacia el centro vacío del suelo"
+  },
+  {
+   "s": 30,
+   "que_se_ve": "Una radio portátil analógica de pilas se coloca en el centro del kit",
+   "texto_pantalla": "Una radio de pilas.",
+   "movimiento": "La radio cae en el hueco y su dial naranja se ilumina"
+  },
+  {
+   "s": 31,
+   "que_se_ve": "Teléfono móvil con pantalla de bloqueo 'Sin servicio / Sin conexión' y la radio al lado",
+   "texto_pantalla": "En el apagón de abril, sin cobertura, la radio lo contó todo.",
+   "movimiento": "La pantalla del móvil parpadea con aviso de error de red y se desplaza hacia la izquierda"
+  },
+  {
+   "s": 36,
+   "que_se_ve": "La mochila abierta junto a la puerta recibiendo los objetos que caen dentro",
+   "texto_pantalla": "Todo, en la mochila junto a la puerta.",
+   "movimiento": "Los objetos caen desde arriba dentro del compartimento de la mochila"
+  },
+  {
+   "s": 38,
+   "que_se_ve": "Calle nocturna entre bloques en perspectiva central con el rótulo '1 ENTRA'",
+   "texto_pantalla": "Si pasa lo peor, regla 1: entra.",
+   "movimiento": "Zoom rápido por la calzada hacia el fondo"
+  },
+  {
+   "s": 41,
+   "que_se_ve": "Sombra alargada de una persona proyectada sobre el asfalto en una calle desierta",
+   "texto_pantalla": "En la calle, no mires el destello y tírate al suelo.",
+   "movimiento": "La sombra se alarga bruscamente por el fogonazo de luz trasera"
+  },
+  {
+   "s": 45,
+   "que_se_ve": "Onda expansiva arrasando la calle con polvo y cristales rotos de un coche",
+   "texto_pantalla": "Cuando pase la onda, al edificio de ladrillo más cercano: el coche no sirve.",
+   "movimiento": "Ráfaga de viento y escombros cubren la pantalla; el coche tiembla"
+  },
+  {
+   "s": 49,
+   "que_se_ve": "Vista contrapicada hacia el cielo entre edificios con nube nuclear y contador digital",
+   "texto_pantalla": "Tienes unos diez minutos antes de la lluvia radiactiva.",
+   "movimiento": "La ceniza radiactiva empieza a caer lentamente mientras el reloj desciende a 00:00"
+  },
+  {
+   "s": 53,
+   "que_se_ve": "Corte transversal de un bloque de viviendas con el rótulo '2 QUÉDATE'",
+   "texto_pantalla": "Dos: quédate. En el sótano o en el centro, 24 horas mínimo.",
+   "movimiento": "Zoom in desde la vista exterior del edificio hacia la silueta de una familia en el centro"
+  },
+  {
+   "s": 58,
+   "que_se_ve": "Mano frente a puerta de cristal con lluvia radiactiva cayendo fuera y pantalla de móvil con mensaje",
+   "texto_pantalla": "No salgas a buscar a tu familia: os reunís después.",
+   "movimiento": "Entra un smartphone por la izquierda con un mensaje de chat: 'Mamá: Estamos bien. Luego nos vemos.'"
+  },
+  {
+   "s": 101,
+   "que_se_ve": "Radio en una repisa en zona de búnker/sótano con el rótulo '3 INFÓRMATE'",
+   "texto_pantalla": "Tres: infórmate. Radio encendida y haz lo que digan.",
+   "movimiento": "La antena de la radio se despliega hacia arriba"
+  },
+  {
+   "s": 105,
+   "que_se_ve": "Caja de pastillas de Yoduro potásico con una línea conectada a la radio",
+   "texto_pantalla": "Yodo, solo si te lo indican.",
+   "movimiento": "Aparece un pop-up técnico del medicamento con sello de advertencia médica"
+  },
+  {
+   "s": 108,
+   "que_se_ve": "Mochila junto a la puerta; la puerta se abre revelando una silueta a contraluz",
+   "texto_pantalla": "Guárdalo y mándaselo a la persona con la que te reunirías después.",
+   "movimiento": "La puerta se abre hacia el interior inundando el pasillo de luz blanca cálida"
+  }
+ ],
+ "cambios_por_10s": 7,
+ "graficos": [
+  {
+   "s": 9,
+   "tipo": "contador",
+   "que_muestra": "Temporizador digital de supervivencia europea",
+   "como_se_anima": "Pasa de '72:00:00' a '71:59:59' con tipografía digital luminiscente"
+  },
+  {
+   "s": 40,
+   "tipo": "diagrama",
+   "que_muestra": "Número de regla '1 ENTRA'",
+   "como_se_anima": "Aparece en tipografía bold blanca gigante en el centro de la perspectiva de la calle"
+  },
+  {
+   "s": 50,
+   "tipo": "contador",
+   "que_muestra": "Cuenta atrás de tiempo límite antes del fallout radiactivo",
+   "como_se_anima": "Desciende de '07:38' hasta '00:00' en caja oscura redondeada"
+  },
+  {
+   "s": 54,
+   "tipo": "diagrama",
+   "que_muestra": "Número de regla '2 QUÉDATE'",
+   "como_se_anima": "Texto y número grande superpuestos en el corte transversal del edificio"
+  },
+  {
+   "s": 56,
+   "tipo": "contador",
+   "que_muestra": "Horas de confinamiento recomendadas",
+   "como_se_anima": "Contador que salta de '0 horas' a '23 horas' / '24 horas mínimo'"
+  },
+  {
+   "s": 60,
+   "tipo": "diagrama",
+   "que_muestra": "Notificación de mensaje de mensajería móvil",
+   "como_se_anima": "Desliza en vertical sobre la pantalla del móvil simulando una interfaz de mensajería"
+  },
+  {
+   "s": 102,
+   "tipo": "diagrama",
+   "que_muestra": "Número de regla '3 INFÓRMATE'",
+   "como_se_anima": "Tipografía bold blanca que se fija sobre el plano del refugio"
+  },
+  {
+   "s": 106,
+   "tipo": "flecha",
+   "que_muestra": "Puntero indicador hacia la caja de comprimidos de Yoduro potásico",
+   "como_se_anima": "Línea con punto que surge de la radio hacia la caja de medicina con etiqueta 'SOLO SI LO INDICAN'"
+  }
+ ],
+ "estudio_o_cifra": "Cita la directriz oficial de preparación civil de la Unión Europea de resistir 72 horas de forma autónoma (reloj '72:00:00'); cuantifica 9 litros de agua por individuo mediante 6 botellas de 1,5L; establece un margen crítico de 10 minutos para resguardarse antes de la caída de lluvia radiactiva (con cronómetro descendente); define un tiempo de reclusión obligatoria de al menos 24 horas (contador de horas); y especifica dosis controlada de 65 mg de yoduro potásico sujeta a orden de emergencia.",
+ "estructura_retencion": "error→consecuencia→solución",
+ "bucles": [
+  {
+   "s_abre": 4,
+   "promesa": "Te salva una mochila y 3 reglas para sobrevivir a una catástrofe nuclear",
+   "s_cierra": 107
+  },
+  {
+   "s_abre": 27,
+   "promesa": "Revelar el objeto más crítico de emergencia que 'casi nadie tiene en casa'",
+   "s_cierra": 30
+  }
+ ],
+ "cierre_cta": "Cierre emocional centrado en el reencuentro: la puerta del refugio se abre revelando a contraluz la silueta de un ser querido, pidiendo guardar el vídeo y compartirlo ('mándaselo a la persona con la que te reunirías después').",
+ "estilo_visual": "Animación 2D y 2.5D plana con iluminación volumétrica e hiperdetallada (sombras proyectadas, luces de diales, haces de linterna). Paleta oscura dominada por negro noche, marrones de madera y fogonazos naranjas/amarillos. Figuras humanas simplificadas en siluetas negras anónimas para universalizar la identificación del espectador.",
+ "por_que_funciona": "1) Segundo 0-3: El gancho rompe una creencia popular muy extendida ('no te salva un búnker') emparejada con el estímulo visual más hipnótico y temido: una detonación nuclear animada.\n2) Segundo 27-30: Crea un micro-bucle de curiosidad ('lo que casi nadie tiene...') que obliga al espectador a esperar 3 segundos para ver el objeto central del inventario (la radio a pilas).\n3) Segundo 58-60: Apela al mayor dilema instintivo humano en una catástrofe (salir a buscar a los hijos/pareja) y lo resuelve con una orden contundente y un mensaje reconfortante en pantalla, disparando la necesidad de compartir el vídeo con esa persona exacta.",
+ "replicable_en_animacion": "El inventario desplegado en plano cenital 'knolling' (segundos 11 a 30): animar elemento a elemento cayendo sobre una superficie neutra para mostrar qué meter exactamente en la mochila de pared de escalada para un vivac de emergencia o una noche imprevista en pared, cerrando con 'el elemento que el 90% olvida' antes de guardarlo todo dentro de la mochila.",
+ "metodo_viral": "Fórmula: Gancho contranarrativo sobre una catástrofe extrema ('No hagas X, haz Y') + checklist visual adictivo objeto por objeto + guía cronometrada de 3 pasos para sobrevivir + CTA afectivo ('compártelo con quien quieras salvar'). Ejemplo para escalada: Gancho 'Si te pilla una tormenta eléctrica en mitad de una pared, no te agarres a la reunión. Te salva esta maniobra y 3 reglas' -> animación de los 3 pasos de seguridad en pared con siluetas y cronómetro de tormenta.",
+ "estilo_o_cifra": null,
+ "_modelo": "models/gemini-3.8-flash"
+}

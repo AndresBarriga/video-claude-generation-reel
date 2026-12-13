@@ -1,0 +1,143 @@
+{
+ "fotograma_0": "Ilustración 2D de un walkie-talkie naranja en primer plano sobre un fondo de mapa topográfico en tonos beige y verde oliva. En la pantalla del walkie pone 'CH 8 TX'. Texto superior en blanco con borde negro: 'ASÍ SE HABLA'.",
+ "gancho_voz": "«Así se habla por walkie sin hacer el ridículo» (termina en 0:03).",
+ "gancho_texto": "«ASÍ SE HABLA POR WALKIE SIN HACER EL RIDÍCULO»",
+ "primeros_3s": "En 0:00 aparece 'ASÍ SE HABLA'; en 0:01 cambia a 'POR WALKIE'; en 0:02 cambia a 'SIN HACER EL RIDÍCULO' junto con un garabato rojo circular sobre el walkie; en 0:03 la cámara se aleja mostrando un segundo walkie verde y entra la regla 1 con texto 'ANTES DE HABLAR ESCUCHA'.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Primer plano de walkie naranja sobre mapa topográfico.",
+   "texto_pantalla": "ASÍ SE HABLA / POR WALKIE / SIN HACER EL RIDÍCULO",
+   "movimiento": "El texto cambia palabra por palabra; aparece un garabato rojo."
+  },
+  {
+   "s": 3,
+   "que_se_ve": "Plano general de dos walkies (naranja y verde) emitiendo ondas de radio.",
+   "texto_pantalla": "ANTES DE HABLAR / ESCUCHA / SI DOS PULSAN / A LA VEZ / SE PISAN / Y AL MENOS UNO / NO SE OYE",
+   "movimiento": "Ondas circulares animadas que chocan, aparece un tachón rojo y una X roja sobre la onda cancelada."
+  },
+  {
+   "s": 9,
+   "que_se_ve": "Primer plano del walkie naranja pulsando PTT y contador de tiempo.",
+   "texto_pantalla": "PULSA / CUENTA / UNO Y HABLA / SI NO / LA RADIO / SE COME / TU PRIMERA / PALABRA / BASE, AQUÍ MÓVIL 1",
+   "movimiento": "Aparece un círculo con el número 1, luego etiquetas de texto que simulan el mensaje transmitido."
+  },
+  {
+   "s": 15,
+   "que_se_ve": "Vista cenital tipo mapa con un coche (Móvil 1) transmitiendo con línea discontinua a una tienda de campaña (Base).",
+   "texto_pantalla": "DI PRIMERO / A QUIÉN LLAMAS / Y LUEGO / QUIÉN ERES / «BASE / AQUÍ MÓVIL 1» / QRZ?",
+   "movimiento": "Línea de transmisión parpadea, etiquetas 'BASE' y 'MÓVIL 1' se despliegan con ondas."
+  },
+  {
+   "s": 20,
+   "que_se_ve": "Ilustración de un vúmetro VU y osciloscopio de onda de audio.",
+   "texto_pantalla": "HABLA / DESPACIO / Y SIN GRITAR / GRITANDO / EL MICRO / SATURA / Y SE OYE PEOR",
+   "movimiento": "La aguja del vúmetro sube a la zona roja y la onda inferior se satura y se deforma en rojo."
+  },
+  {
+   "s": 26,
+   "que_se_ve": "Libreta de notas con líneas de ondas tachadas y un lápiz que escribe.",
+   "texto_pantalla": "FRASES CORTAS / PIENSA / LO QUE VAS / A DECIR / ANTES / DE PULSAR / LLEGO EN 10 MIN",
+   "movimiento": "El lápiz escribe la frase corta sobre el papel y entra el walkie deslizándose."
+  },
+  {
+   "s": 30,
+   "que_se_ve": "Tarjetas alfabéticas para deletreo fonético internacional.",
+   "texto_pantalla": "PARA / DELETREAR / NADA DE «EME / DE MADRID» / ALFA / BRAVO / CHARLIE",
+   "movimiento": "Tarjeta 'M de Madrid' tachada con X roja, luego caen consecutivamente cartas A (Alfa), B (Bravo) y C (Charlie)."
+  },
+  {
+   "s": 35,
+   "que_se_ve": "Dos walkies comunicándose, sellos de confirmación.",
+   "texto_pantalla": "SI TE HA / LLEGADO BIEN / «RECIBIDO» / NO «VALE, / VALE» / RECIBIDO / VALE, VALE / QSL",
+   "movimiento": "Sello verde 'RECIBIDO' y sello rojo tachado 'VALE, VALE' se estampan con efecto de vibración."
+  },
+  {
+   "s": 39,
+   "que_se_ve": "Alternancia de luces TX (rojo) y RX (verde) entre ambos aparatos.",
+   "texto_pantalla": "Y CUANDO / ACABAS / Y ESPERAS / RESPUESTA / DICES / «CAMBIO» / Y CUANDO / TERMINAS / DEL TODO / «CORTO» / CORTO / QRT",
+   "movimiento": "Ondas que van de un walkie al otro; aparece el sello 'CORTO' y etiqueta de código radio 'QRT'."
+  },
+  {
+   "s": 46,
+   "que_se_ve": "Flechas curvas contradictorias entre ambos walkies mostrando el error de 'cambio y corto'.",
+   "texto_pantalla": "POR ESO / «CAMBIO / Y CORTO» NO / TIENE SENTIDO / O ESPERAS / RESPUESTA / O TE VAS / 73 · 51",
+   "movimiento": "Flecha naranja hacia la derecha, luego garabato rojo de bloqueo, flecha de vuelta y la pantalla del walkie se apaga mostrando códigos de despedida."
+  }
+ ],
+ "cambios_por_10s": 7,
+ "graficos": [
+  {
+   "s": 2,
+   "tipo": "garabato/círculo",
+   "que_muestra": "Llamada de atención sobre la antena.",
+   "como_se_anima": "Trazo a mano alzada en bucle."
+  },
+  {
+   "s": 7,
+   "tipo": "✗/✓",
+   "que_muestra": "Cancelación de señal por interferencia simultánea.",
+   "como_se_anima": "Aparece una cruz roja sobre la onda de transmisión."
+  },
+  {
+   "s": 10,
+   "tipo": "contador",
+   "que_muestra": "Pausa de 1 segundo antes de hablar.",
+   "como_se_anima": "Círculo emergente con el número 1 tipo pop-up."
+  },
+  {
+   "s": 15,
+   "tipo": "diagrama",
+   "que_muestra": "Dirección de llamada emisor-receptor en un mapa.",
+   "como_se_anima": "Línea discontinua que conecta el coche a la base."
+  },
+  {
+   "s": 21,
+   "tipo": "medidor",
+   "que_muestra": "Vúmetro analógico y visualizador de forma de onda.",
+   "como_se_anima": "Aguja girando hacia la zona roja y onda sinusoidal que se satura a picos planos cuadrados."
+  },
+  {
+   "s": 33,
+   "tipo": "✗/✓",
+   "que_muestra": "Error de deletreo informal.",
+   "como_se_anima": "Cruz roja superpuesta sobre la tarjeta."
+  },
+  {
+   "s": 37,
+   "tipo": "diagrama",
+   "que_muestra": "Sellos de validación de lenguaje estándar.",
+   "como_se_anima": "Efecto de estampillado mecánico sobre la pantalla."
+  },
+  {
+   "s": 47,
+   "tipo": "flecha",
+   "que_muestra": "La contradicción lógica entre esperar respuesta y cortar.",
+   "como_se_anima": "Flechas curvas opuestas con garabato central."
+  }
+ ],
+ "estudio_o_cifra": null,
+ "estructura_retencion": "lista",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Aprender a hablar por walkie 'sin hacer el ridículo'.",
+   "s_cierra": 51
+  },
+  {
+   "s_abre": 46,
+   "promesa": "Explicar por qué la frase más famosa del cine ('cambio y corto') está mal.",
+   "s_cierra": 50
+  }
+ ],
+ "cierre_cta": "Cierra con una conclusión directa desmontando el mito popular de 'cambio y corto' ('o esperas respuesta o te vas') sin pedir likes ni suscripción, dejando que la pantalla del walkie se apague con el código radio '73 51'.",
+ "estilo_visual": "Animación vectorial 2D en estilo cómic / manual técnico de campo. Paleta militar/montañera: verde oliva, beige pergamino, naranja seguridad y toques de rojo y azul.",
+ "por_que_funciona": [
+  "0:01: Gancho emocional de ego/vergüenza social ('sin hacer el ridículo'), atacando directamente la inseguridad de usar jerga técnica en público.",
+  "0:21: Uso de metáforas visuales claras y satisfactorias (el vúmetro que satura y la libreta) para explicar física de audio de forma intuitiva.",
+  "0:46: Desmontar un cliché universal de la cultura popular ('cambio y corto') genera sorpresa inmediata y ganas de compartir el dato curioso."
+ ],
+ "replicable_en_animacion": "El sistema de 'etiquetas/sellos' con códigos técnicos (como los recuadros QRZ, QSL, 73/51 que aparecen flotando): en escalada se pueden añadir etiquetas flotantes con nombres de nudos, tipos de agarre o códigos de graduación mientras se muestra la acción.",
+ "metodo_viral": "Gancho anti-ridículo/ego + guía rápida desglosada en reglas de 5 segundos + remate desmintiendo un mito del cine. Ejemplo escalada: 'Cómo hablarle a tu asegurador sin hacer el ridículo (y por qué gritar ¡PILLA! a pleno pulmón no sirve de nada)' explicando comandos de cuerda precisos.",
+ "_modelo": "models/gemini-3.8-flash"
+}

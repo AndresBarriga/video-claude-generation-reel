@@ -1,0 +1,17 @@
+Tu propio Jarvis en un fin de semana, en nueve pasos:
+
+1. Una casa: un portátil viejo, un Mac mini o un servidor en la nube.
+2. El modelo: Claude, GPT o Gemini. Lo puedes cambiar cuando quieras.
+3. Un agente, como Hermes Agent u OpenClaw.
+4. Quién eres y cómo funciona tu negocio.
+5. Tus herramientas: correo, calendario y navegador.
+6. Memoria, para que se acuerde de todo.
+7. Skills para tareas concretas: presupuestos, informes.
+8. Telegram o WhatsApp, y voz con ElevenLabs.
+9. Una interfaz hecha con Claude Code, conectada a esa voz.
+
+Guárdalo para el fin de semana.
+
+Comenta JARVIS y te mando la guía con el paso a paso.
+
+#claude #inteligenciaartificial #ia #asistente #pymes

@@ -1,4 +1,4 @@
-# Radar de virales · 2026-12-10 (reels de los últimos 60 días)
+# Radar de virales · 2026-12-13 (reels de los últimos 60 días)
 
 Generado por `tools/radar.mjs`; no editar a mano. Método y uso: `docs/radar-metodo.md`.
 
@@ -7,14 +7,22 @@ Generado por `tools/radar.mjs`; no editar a mano. Método y uso: `docs/radar-met
 | @curiouslyshort | nicho | 63 | 27 | 1758 | 27.9 | 5 |
 | @daptis.app | nicho | 542 | 77 | 2347 | 4.33 | 5 |
 | @boldr.climbing | nicho | 3954 | 16 | 14689 | 3.71 | 5 |
+| @yanoloverasigual | formato | 39866 | 61 | 95309 | 2.39 | 5 |
+| @bastion.zero | formato | 23499 | 42 | 35023 | 1.49 | 5 |
+| @curiosotactico | formato | 241063 | 28 | 278234 | 1.15 | 5 |
+| @oscarboix.ia | formato | 14790 | 44 | 17080 | 1.15 | 5 |
+| @45segundosdeciencia | formato | 112617 | 135 | 97055 | 0.86 | 5 |
 | @climb_at_life | nicho | 7605 | 62 | 5743 | 0.76 | 5 |
 | @tuzzo.outdoors | nicho | 12215 | 89 | 9319 | 0.76 | 5 |
 | @paradigm_climbing_coaching | nicho | 218184 | 41 | 121192 | 0.56 | 5 |
+| @caving.stories | formato | 32228 | 86 | 17033 | 0.53 | 5 |
 | @shortguysbetaworks | nicho | 5775 | 59 | 2105 | 0.36 | 5 |
 | @knot.cartoon | nicho | 133490 | 91 | 43160 | 0.32 | 5 |
 | @alexvoit.climb | nicho | 111115 | 27 | 34421 | 0.31 | 5 |
 | @levitationtraining | nicho | 29736 | 57 | 6472 | 0.22 | 5 |
 | @controleacima | nicho | 20117 | 30 | 4507 | 0.22 | 5 |
+| @pordentro.origen | formato | 176144 | 114 | 33730 | 0.19 | 5 |
+| @datosmotion | formato | 97366 | 80 | 15026 | 0.15 | 5 |
 | @diariodeescalada_ | nicho | 6482 | 15 | 26515 | 4.09 | 4 |
 | @filosur.escalada | nicho | 16793 | 12 | 31544 | 1.88 | 4 |
 | @javiguzmanguiadeaventura | nicho | 32871 | 16 | 19169 | 0.58 | 4 |
@@ -23,6 +31,7 @@ Generado por `tools/radar.mjs`; no editar a mano. Método y uso: `docs/radar-met
 | @mieuxgrimper | nicho | 11264 | 14 | 3032 | 0.27 | 3 |
 | @eliasisssa | nicho | 10484 | 15 | 210067 | 20.04 | 2 |
 | @reinodecumbres | nicho | 2289 | 23 | 16041 | 7.01 | 2 |
+| @peloderana3d | formato | 146 | 3 | 59835 | 409.83 | 1 |
 | @betanopedida | nicho | 38 | 19 | 2990 | 78.68 | 1 |
 | @betatwin.app | nicho | 72 | 57 | 1255 | 17.43 | 1 |
 | @olaiaventura | nicho | 12321 | 7 | 14529 | 1.18 | 1 |
@@ -59,6 +68,31 @@ Generado por `tools/radar.mjs`; no editar a mano. Método y uso: `docs/radar-met
 - **7.5×** orgánico · @boldr.climbing · 109887 vistas · 5 com. (0/1k) · 2026-11-01 · [ver](https://www.instagram.com/reel/DfNQfA0NE1o/) — Carl isn’t too weak. Carl is a door. 🚪 Hand and foot on the same side make a hinge, and gravity swings you right off the wall. That’s a barn door. The fix: fla
 - **4.6×** orgánico · @boldr.climbing · 67537 vistas · 3 com. (0/1k) · 2026-11-23 · [ver](https://www.instagram.com/reel/DgGAxN8tIq2/) — Can’t reach the next hold? Before you blame your arm span, check your hips. Next session: find a move that’s just out of reach. Try it square first, then turn y
 - **3×** orgánico · @boldr.climbing · 44318 vistas · 4 com. (0.1/1k) · 2026-11-14 · [ver](https://www.instagram.com/reel/DfvC1FasnAS/) — The hold isn’t bad. Carl is in the wrong place. A sloper has no edge, so only friction keeps you on. And friction needs your weight pressing into the hold. Pull
+- **73×** orgánico · @yanoloverasigual · 6961605 vistas · 741 com. (0.1/1k) · 2026-10-29 · [ver](https://www.instagram.com/reel/DfF60MwBb8i/) — Lo de las películas te puede salir caro. Esto es lo que dice la guía de la ONU para su propio personal si les toman como rehenes. 🧠 Resistirte o no: nadie pued
+- **60.6×** orgánico · @yanoloverasigual · 5774269 vistas · 298 com. (0.1/1k) · 2026-11-03 · [ver](https://www.instagram.com/reel/DfQjCyZhSym/) — Si el mar te arrastra, lo que te pide el cuerpo es lo que más te cansa 🌊 Una corriente de resaca no te hunde: te aleja de la orilla. Y puede ir tan rápido como
+- **51.3×** 🎁 palabra clave · @yanoloverasigual · 4892905 vistas · 796 com. (0.2/1k) · 2026-11-23 · [ver](https://www.instagram.com/reel/DgGFUc-gHk2/) — Si se te cae el móvil en un concierto, NO te agaches. En una multitud apretada, agacharte te deja a la altura de las rodillas: un empujón de detrás y la gente c
+- **29.1×** 🎁 palabra clave · @yanoloverasigual · 2775770 vistas · 1691 com. (0.6/1k) · 2026-11-16 · [ver](https://www.instagram.com/reel/DfyxSXEkZkt/) — Si un tiburón viene hacia ti, no huyas nadando: chapotear y darle la espalda te hace sonar como un pez herido 🦈 Ponte vertical, míralo a la cara y retrocede de
+- **24.5×** orgánico · @yanoloverasigual · 2335739 vistas · 277 com. (0.1/1k) · 2026-11-03 · [ver](https://www.instagram.com/reel/DfSZOJuBLCD/) — Esto no te lo enseñan en el colegio y te puede salvar la vida 🪑 Si te atragantas y no hay nadie, gritar no sirve: sin aire no sale la voz. Lo que sí funciona: 
+- **138.9×** orgánico · @bastion.zero · 4866347 vistas · 461 com. (0.1/1k) · 2026-11-11 · [ver](https://www.instagram.com/reel/Dfm9zA7oRZZ/) — 📻 Si alguna vez has dicho «cambio y corto», este vídeo es para ti. 🎙️ Escucha, cuenta uno, quién llama a quién, frases cortas, Alfa-Bravo-Charlie... y por qué
+- **96.4×** orgánico · @bastion.zero · 3377454 vistas · 1755 com. (0.5/1k) · 2026-10-26 · [ver](https://www.instagram.com/reel/De9zWwloXrr/) — 🔦 ¿Te has preparado para el próximo apagón? Europa recomienda que cada casa pueda aguantar al menos 3 días sin luz. Esto es lo que necesitas 👇 📻 Radio de pil
+- **29.4×** orgánico · @bastion.zero · 1027979 vistas · 334 com. (0.3/1k) · 2026-10-25 · [ver](https://www.instagram.com/reel/De7kMApoKUS/) — 🚽❌💧 ¿Qué haces con la caca si una emergencia te deja sin agua en casa? Tienes una sola descarga. Después, el váter se atasca y se convierte en un foco de enfe
+- **13.1×** orgánico · @bastion.zero · 457859 vistas · 38 com. (0.1/1k) · 2026-10-31 · [ver](https://www.instagram.com/reel/DfK8ZvSI8wE/) — 🌊 Parece agua sucia. Es una trampa. ⚠️ Lo que esconde el agua de una inundación: 🚽 Aguas negras de las alcantarillas, con gasolina 🔪 Cristales, hierros y poz
+- **6.6×** orgánico · @bastion.zero · 230529 vistas · 356 com. (1.5/1k) · 2026-12-03 · [ver](https://www.instagram.com/reel/DgemDJzKFWK/) — 🇪🇺 Misiles en Polonia, cartas a 100.000 exsoldados británicos, fronteras que se cierran... ¿Casualidad? 🤔 📰 Todas las noticias son reales y llevan su fecha.
+- **27.6×** orgánico · @curiosotactico · 7671466 vistas · 180 com. (0/1k) · 2026-11-28 · [ver](https://www.instagram.com/reel/DgS1Y5PxApz/) — ¿Te duele el codo en las flexiones diamante? 💎 Es por un detalle que casi todos hacen mal ¿Qué le pasa a tus brazos si haces 30 al día durante un mes? ➡️ Aquí 
+- **24.1×** orgánico · @curiosotactico · 6709702 vistas · 252 com. (0/1k) · 2026-12-06 · [ver](https://www.instagram.com/reel/DgmvS_0R-CI/) — ¿Qué le pasa a tu barriga si haces plancha un minuto al día durante 30 días? 🔥 Y si te duele la espalda al hacerla, es porque se te cae la cadera. Así se hace 
+- **18.7×** orgánico · @curiosotactico · 5205290 vistas · 558 com. (0.1/1k) · 2026-12-01 · [ver](https://www.instagram.com/reel/DgZ26MbRY9z/) — La rutina de Tom Holland para Spider-Man 🕷️ ¿Cuántas rondas aguantas? 5 dominadas, 10 flexiones y 15 sentadillas, sin parar durante 20 minutos 🔥 ⚠️ Revientas 
+- **12.8×** orgánico · @curiosotactico · 3571846 vistas · 125 com. (0/1k) · 2026-11-24 · [ver](https://www.instagram.com/reel/DgIWEmlxIer/) — ¿Qué le pasa a tu cuerpo si haces sentadillas con salto durante 30 días? 🔥 Y lo que pasa en tus rodillas no es lo que crees 👇🏼 ✅ Técnica: bajas como en una s
+- **5.4×** orgánico · @curiosotactico · 1501857 vistas · 71 com. (0/1k) · 2026-11-10 · [ver](https://www.instagram.com/reel/DfkpHP6RlU-/) — ¿Qué le pasa a tu pecho si haces 50 flexiones al día durante 30 días? Cómo hacerlas para que cuenten: ✅ Manos algo más abiertas que los hombros y el cuerpo como
+- **54×** 🎁 te lo mando · @oscarboix.ia · 923006 vistas · 14672 com. (15.9/1k) · 2026-11-13 · [ver](https://www.instagram.com/reel/DfsK-BuFCjk/) — Tu propio Jarvis en un fin de semana, en nueve pasos: 1. Una casa: un portátil viejo, un Mac mini o un servidor en la nube. 2. El modelo: Claude, GPT o Gemini. 
+- **50.2×** orgánico (promo) · @oscarboix.ia · 857794 vistas · 13020 com. (15.2/1k) · 2026-11-27 · [ver](https://www.instagram.com/reel/DgQOGPRtZ1X/) — No vendas tu Android viejo: conviértelo en un panel de botones y widgets junto a tu ordenador 👇 La app se llama PhoneBox. Es gratis y de código abierto, y func
+- **25×** orgánico · @oscarboix.ia · 427576 vistas · 1838 com. (4.3/1k) · 2026-11-30 · [ver](https://www.instagram.com/reel/DgYJ-M2g_KU/) — NVIDIA ha sacado una IA gratis que cabe en un pendrive de 8 GB 👇 Se llama Nemotron 3.5 Bolt y funciona en tu ordenador sin internet, así que tus chats no salen
+- **19.8×** orgánico (promo) · @oscarboix.ia · 337503 vistas · 31 com. (0.1/1k) · 2026-12-08 · [ver](https://www.instagram.com/reel/Dgs4A3tO56w/) — Cada enlace de GitHub esconde un truco 👇 1. En la dirección de cualquier proyecto, cambia «hub» por «diagram»: te sale un mapa interactivo de todo el proyecto 
+- **12.5×** 🎁 te lo mando · @oscarboix.ia · 212941 vistas · 745 com. (3.5/1k) · 2026-12-01 · [ver](https://www.instagram.com/reel/DgakZ0IulV5/) — Tu compañía de internet no te lo va a contar: mucho de lo que te frena el wifi está en tu casa. Claude Code lo mide, te dice qué lo frena y te marca los aparato
+- **73.6×** orgánico · @45segundosdeciencia · 7140411 vistas · 1216 com. (0.2/1k) · 2026-10-22 · [ver](https://www.instagram.com/reel/Dez7JKTNs1t/) — Segunda parte de la grúa: ¿cómo bajan la grúa cuando el rascacielos ya está terminado? Sube una grúa más pequeña que la desmonta, otra más pequeña desmonta esa.
+- **71.6×** orgánico · @45segundosdeciencia · 6946126 vistas · 876 com. (0.1/1k) · 2026-10-25 · [ver](https://www.instagram.com/reel/De6NgRuN8ba/) — El pozo de Kola baja 12.262 metros: si metes el Everest dentro, del revés, todavía sobran más de 3 km. Es tan estrecho que lo tapas con un plato, y abajo hace 1
+- **64.2×** orgánico · @45segundosdeciencia · 6232906 vistas · 478 com. (0.1/1k) · 2026-11-08 · [ver](https://www.instagram.com/reel/DffwHWhxC2a/) — Dentro de esta cueva cabe un rascacielos de 40 pisos, y tiene su propia selva y sus propias nubes. Es Hang Sơn Đoòng, en Vietnam: tan grande que un Boeing 747 p
+- **49.6×** orgánico · @45segundosdeciencia · 4817053 vistas · 649 com. (0.1/1k) · 2026-11-19 · [ver](https://www.instagram.com/reel/Df8IWVFvJ9J/) — A 200 metros, el agua aprieta unas 21 veces más que en la superficie y el gas que respira se le disuelve en la sangre. Si sube deprisa, ese gas sale en burbujas
+- **27.8×** orgánico · @45segundosdeciencia · 2694293 vistas · 169 com. (0.1/1k) · 2026-10-21 · [ver](https://www.instagram.com/reel/DexWqp3NPa0/) — ¿Por qué las escaleras mecánicas tienen cepillos en los lados? No es para limpiarte los zapatos. Entre el escalón y el lateral hay una rendija, y la goma blanda
 - **198.4×** orgánico (promo) · @climb_at_life · 1139478 vistas · 83 com. (0.1/1k) · 2026-10-23 · [ver](https://www.instagram.com/reel/De0eHWWRSf5/) — Learn more climbing tips on Climbr. Coming soon to the App Store 🚀 Join our waitlist to not miss the drop 👉 climbrapp.com #bouldering #climbing
 - **26.4×** orgánico · @climb_at_life · 151389 vistas · 8 com. (0.1/1k) · 2026-11-16 · [ver](https://www.instagram.com/reel/Dfz9VKeha0X/) — Stop hanging from roofs 🦇 A study in Grenoble put 7 climbers on force-sensing holds. On vertical walls their feet carried 57% of the load. On overhangs, 62% we
 - **14.8×** orgánico (promo) · @climb_at_life · 84977 vistas · 11 com. (0.1/1k) · 2026-10-24 · [ver](https://www.instagram.com/reel/De4PMthxXYP/) — Steep incline? Have a leg up during climbs ;) Join the waitlist in bio today to get early access to the Climbr app on launch 🚀 #bouldering #climbing #indoorcli
@@ -74,6 +108,11 @@ Generado por `tools/radar.mjs`; no editar a mano. Método y uso: `docs/radar-met
 - **6.7×** orgánico · @paradigm_climbing_coaching · 812107 vistas · 181 com. (0.2/1k) · 2026-10-12 · [ver](https://www.instagram.com/reel/DeZnMTcuPG9/) — Inside Flag: Episode 2 of “Elite Technique,” my new series made for climbers who want to make hard moves feel easy and look straight up sexy while doing it. The
 - **4.4×** orgánico · @paradigm_climbing_coaching · 533902 vistas · 18 com. (0/1k) · 2026-10-20 · [ver](https://www.instagram.com/reel/DeuRiNkREuu/) — Inside Flag: Episode 2 of “Elite Technique,” my new series for climbers who want hard moves to feel easy and to look straight up sexy in the process. The Inside
 - **4.2×** orgánico · @paradigm_climbing_coaching · 508063 vistas · 44 com. (0.1/1k) · 2026-10-18 · [ver](https://www.instagram.com/reel/DeoxVUMxWz_/) — Weirdest Climbing Technique Ever? The Lemay… Ep. 1 of “Elite Technique,” my new series for climbers who want to make hard moves feel easy and look suave AF doin
+- **351.7×** orgánico · @caving.stories · 5989862 vistas · 91 com. (0/1k) · 2026-11-21 · [ver](https://www.instagram.com/reel/DgAGno_gkYU/) — He found a hidden cave 😱 #caving #adventure #cavingstories #outdoors
+- **98.4×** orgánico · @caving.stories · 1675834 vistas · 558 com. (0.3/1k) · 2026-11-23 · [ver](https://www.instagram.com/reel/DgF_qL4AURl/) — He slid down through a crack then his chest would not fit back up 😱 #cavingstories #tightsqueeze #caving #adventure
+- **52.4×** orgánico · @caving.stories · 892352 vistas · 17 com. (0/1k) · 2026-12-04 · [ver](https://www.instagram.com/reel/Dgi1fgMz2vz/) — A staircase led from the sea cave into a gift shop. 😱 #caving #adventure #cavingstories #outdoors
+- **40.3×** orgánico · @caving.stories · 686002 vistas · 96 com. (0.1/1k) · 2026-10-17 · [ver](https://www.instagram.com/reel/DelKQlTxbA_/) — The final part of the episode features the corkscrew. 😱 #adventure #caving #cavingstories #outdoors #tightsqueeze
+- **15.6×** orgánico · @caving.stories · 266005 vistas · 138 com. (0.5/1k) · 2026-10-23 · [ver](https://www.instagram.com/reel/De2KV2-gJ33/) — The corkscrew highlight version 😱 #caving #adventure #outdoors
 - **10.8×** orgánico · @shortguysbetaworks · 22836 vistas · 2 com. (0.1/1k) · 2026-11-07 · [ver](https://www.instagram.com/reel/Dfcj82xOTc6/) — Check out the link in our bio where our website has the full video and all of our videos! You can also find the full length video, here: https://youtu.be/sXV3B4
 - **6×** orgánico · @shortguysbetaworks · 12711 vistas · 0 com. (0/1k) · 2026-12-03 · [ver](https://www.instagram.com/reel/DgfgmOqOsWb/) — Link in the bio for all our videos! Each new ice climbing season, we see new climbers buying their first rack of ice screws. How do we build up a rack of differ
 - **4.8×** orgánico · @shortguysbetaworks · 10030 vistas · 0 com. (0/1k) · 2026-11-26 · [ver](https://www.instagram.com/reel/DgNfBgsOW1V/) — Link in the bio for all our videos! Each new ice climbing season, we see new climbers (and maybe a few more experienced climbers than we should) misuse third po
@@ -99,6 +138,16 @@ Generado por `tools/radar.mjs`; no editar a mano. Método y uso: `docs/radar-met
 - **14×** orgánico · @controleacima · 63042 vistas · 4 com. (0.1/1k) · 2026-10-29 · [ver](https://www.instagram.com/reel/DfFsR8VNi9C/) — 
 - **13×** orgánico · @controleacima · 58684 vistas · 13 com. (0.2/1k) · 2026-10-19 · [ver](https://www.instagram.com/reel/Derylh1RMyS/) — VEM SER IRATA
 - **8.6×** orgánico · @controleacima · 38784 vistas · 0 com. (0/1k) · 2026-11-19 · [ver](https://www.instagram.com/reel/Df7OIkkx3DS/) — Vem ser IRATA. Busque sua certificação Internacional em acesso por cordas na maior Associação de acesso por cordas do mundo.
+- **152.4×** orgánico · @pordentro.origen · 5141281 vistas · 3126 com. (0.6/1k) · 2026-11-08 · [ver](https://www.instagram.com/reel/Dffi0gcjxY1/) — ¿Qué pasaría si el Sol se apagara ahora mismo? Lo primero, que no te enterarías: durante 8 minutos y 20 segundos seguiría siendo de día, porque su luz tarda eso
+- **110.3×** orgánico · @pordentro.origen · 3720844 vistas · 2447 com. (0.7/1k) · 2026-12-05 · [ver](https://www.instagram.com/reel/DgklXTkAq6X/) — Tu abuela es una rareza de la naturaleza (y por eso estás aquí) Casi ninguna hembra del planeta vive mucho después de dejar de tener crías. Las mujeres, sí: déc
+- **95.8×** orgánico · @pordentro.origen · 3231494 vistas · 3701 com. (1.1/1k) · 2026-10-29 · [ver](https://www.instagram.com/reel/DfFjTTNGS8t/) — El punto más infeliz de tu vida llega a los 47 años. Y después, la felicidad vuelve a subir 📈 El economista David Blanchflower juntó encuestas de 132 países y 
+- **94.6×** orgánico · @pordentro.origen · 3192400 vistas · 962 com. (0.3/1k) · 2026-11-30 · [ver](https://www.instagram.com/reel/DgYQvA-R3Ar/) — ¿Por qué tu pareja es tu pareja? No fue el destino De todas las personas que te has cruzado, elegiste a una. Tú dirás que fue el destino, pero antes de enamorar
+- **76.3×** orgánico · @pordentro.origen · 2572730 vistas · 1297 com. (0.5/1k) · 2026-10-24 · [ver](https://www.instagram.com/reel/De4doMolaGV/) — ¿Qué pasaría si uno solo de tus antepasados no hubiera conocido a quien conoció? No estarías aquí 🧬 Cada persona tiene 2 padres, 4 abuelos, 8 bisabuelos… y el 
+- **1010.7×** orgánico · @datosmotion · 15186922 vistas · 6640 com. (0.4/1k) · 2026-11-03 · [ver](https://www.instagram.com/reel/DfSvSUYR1Iv/) — Si mañana cae una bomba nuclear cerca, ¿sabrías qué hacer en los primeros 10 minutos? La mochila de 72 horas que pide Europa y las tres reglas oficiales: entra,
+- **412.3×** orgánico · @datosmotion · 6194301 vistas · 3124 com. (0.5/1k) · 2026-11-02 · [ver](https://www.instagram.com/reel/DfQMtY6RnCV/) — Europa, Suecia, Alemania, Reino Unido y el Pentágono piden lo mismo: aguantar días sin luz. ¿Es por la IA? Lo que dicen los documentos oficiales, y lo que Españ
+- **122.7×** orgánico · @datosmotion · 1844216 vistas · 4947 com. (2.7/1k) · 2026-12-04 · [ver](https://www.instagram.com/reel/DghK_njp_UE/) — 86 requisitos para ser el hombre ideal… y tu amigo no pasa del primero 😅 ¿Cuántos cumples tú? Envíaselo a ese amigo que sigue soltero. #parejas #humor #dating 
+- **82.4×** orgánico · @datosmotion · 1238009 vistas · 495 com. (0.4/1k) · 2026-10-27 · [ver](https://www.instagram.com/reel/DfAEgg-IDDZ/) — Porque a los malos les sale todo? Reflexión hecha por:juanconsciente manifesting #atraccion #bondad #exito
+- **67.5×** orgánico · @datosmotion · 1014145 vistas · 413 com. (0.4/1k) · 2026-10-25 · [ver](https://www.instagram.com/reel/De7ilmYRZEO/) — Eres como esos patos? Reflexión hecha por: otrocontentcreator Da para reflexionar… #nomina #polonia #patos
 - **14.2×** 🎁 te lo mando · @diariodeescalada_ · 375625 vistas · 1154 com. (3.1/1k) · 2026-11-17 · [ver](https://www.instagram.com/reel/Df2ZMeNxdG6/) — En arqueo, una anilla en la base del dedo aguanta unas tres veces hasta la fuerza que haces con la yema. Comenta DEDOS y te mando el calentamiento para cuidar t
 - **8.8×** orgánico · @diariodeescalada_ · 234116 vistas · 72 com. (0.3/1k) · 2026-11-16 · [ver](https://www.instagram.com/reel/Df0GIEYRxO4/) — ¿Y si el psicólogo te mandara al rocódromo? 🧗🏻 En un ensayo clínico con 156 personas con depresión, escalar funcionó igual de bien que la terapia en grupo. Y 
 - **4.9×** 🎁 te lo mando · @diariodeescalada_ · 129759 vistas · 950 com. (7.3/1k) · 2026-11-18 · [ver](https://www.instagram.com/reel/Df5LX9TR2Me/) — Cuando aprietas una presa, tu antebrazo se corta la sangre a sí mismo. Por eso te cargas 🩸💪🏻 Comenta ANTEBRAZOS y te envío la guía para que no se te carguen 
@@ -124,6 +173,7 @@ Generado por `tools/radar.mjs`; no editar a mano. Método y uso: `docs/radar-met
 - **3.7×** orgánico · @eliasisssa · 781677 vistas · 16 com. (0/1k) · 2026-10-28 · [ver](https://www.instagram.com/reel/DfDSgj5NU31/) — Over 50 years of climbing history! 👀🧗 Meet the CLOG Wales Ascender 🇬🇧 A fascinating piece of vintage climbing equipment from the 1970s era! 🔹 Made in Wales
 - **4×** orgánico · @reinodecumbres · 64800 vistas · 30 com. (0.5/1k) · 2026-12-05 · [ver](https://www.instagram.com/reel/DgkcdfWocm-/) — Hicieron cumbre en el Aconcagua… y la bajada se convirtió en una pesadilla. 🏔️⚠️ (Parte 1) Enero de 2009. Federico Campanini, guía mendocino de 31 años, llegó 
 - **4×** orgánico · @reinodecumbres · 63778 vistas · 12 com. (0.2/1k) · 2026-12-02 · [ver](https://www.instagram.com/reel/Dgc0_EEjX2f/) — ¿Te matan los hombros después de dos horas de caminata? No es la mochila… es cómo la armaste. 🎒 La regla de oro: lo pesado, pegado a la espalda y a la altura d
+- **5.8×** orgánico · @peloderana3d · 344589 vistas · 9 com. (0/1k) · 2026-12-13 · [ver](https://www.instagram.com/reel/Dg3phMpjl89/) — A cuarenta grados bajo cero, cada respiro suelta una nube. Y esa nube lo delataba. Historia real: Simo Häyhä, la Muerte Blanca, Finlandia, 1940. Mándaselo a qui
 - **5.5×** orgánico · @betanopedida · 16409 vistas · 1 com. (0.1/1k) · 2026-11-10 · [ver](https://www.instagram.com/reel/DfkgVoboumr/) — En mi rocódromo subo los amarillos sin despeinarme. En uno nuevo no paso del segundo movimiento, y un niño de diez años me explica que esos son los de calentar.
 - **3.8×** orgánico (promo) · @betatwin.app · 4774 vistas · 0 com. (0/1k) · 2026-12-02 · [ver](https://www.instagram.com/reel/DgdJec6hU1O/) — Same hold. Who reaches it? 📏 The 160 cm climber stretches: fingertips, maybe. The 183 cm climber just stands up and grabs it. That's 23 cm of height and closer
 - **3.4×** orgánico · @olaiaventura · 49190 vistas · 11 com. (0.2/1k) · 2026-10-25 · [ver](https://www.instagram.com/reel/De7VKzuNBjD/) — Cada debilidad necesita un entrenamiento específico. La clave está en saber qué te limita para poder mejorarlo. 🔥 Y para explicártelo, hoy contamos con la ayud
@@ -132,6 +182,4 @@ Generado por `tools/radar.mjs`; no editar a mano. Método y uso: `docs/radar-met
 
 ## No se pudieron leer (cuenta personal, nombre mal escrito o privada)
 
-- @sendsmaster: Invalid user id
-- @sima.k202: Invalid user id
-- @roca_neta: Invalid user id
+- @schokkvisual: Invalid user id

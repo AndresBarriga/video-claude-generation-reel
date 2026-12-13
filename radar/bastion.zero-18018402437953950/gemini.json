@@ -1,0 +1,156 @@
+{
+ "fotograma_0": "Plano general cenital de un mapa estilizado de Europa Occidental y la Península Ibérica de noche con puntos amarillos de luz urbana. Texto centrado en blanco con sombra negra: '¿TE HAS PREPARADO'. Fondo azul marino oscuro y tonos tierra.",
+ "gancho_voz": "¿Te has preparado para el próximo apagón?",
+ "gancho_texto": "¿TE HAS PREPARADO APAGÓN? EUROPA RECOMIENDA",
+ "primeros_3s": "En 0-1s el mapa muestra España apagándose repentinamente mientras aparece el texto del gancho. En 1-2s se corta a un plano transversal de un bloque de viviendas a oscuras. En 2-3s aparecen siluetas de personas asomadas a las ventanas en la penumbra con el texto 'EUROPA RECOMIENDA'.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Mapa de España y Europa de noche con luces urbanas que se apagan súbitamente",
+   "texto_pantalla": "¿TE HAS PREPARADO APAGÓN?",
+   "movimiento": "Las luces amarillas de la península desaparecen simulando un corte de luz masivo"
+  },
+  {
+   "s": 2,
+   "que_se_ve": "Corte transversal de un edificio residencial a oscuras con vecinos en penumbra",
+   "texto_pantalla": "EUROPA RECOMIENDA AL MENOS TRES DÍAS",
+   "movimiento": "Cámara desciende suavemente por las plantas del edificio y cae un cartel con '72 H'"
+  },
+  {
+   "s": 5,
+   "que_se_ve": "Primer plano de una mano sosteniendo un smartphone",
+   "texto_pantalla": "EL MÓVIL SIN COBERTURA EN POCAS HORAS",
+   "movimiento": "El reloj digital avanza acelerado de 12:33 a 20:09, las barras de señal caen a cero y la batería se vacía en rojo"
+  },
+  {
+   "s": 8,
+   "que_se_ve": "Radio analógica portátil sobre fondo de curvas de nivel topográficas",
+   "texto_pantalla": "TEN UNA RADIO DE PILAS CON PILAS DE REPUESTO QUE TE DIRÁ QUÉ ESTÁ PASANDO",
+   "movimiento": "Entran pilas deslizándose en la radio, luego aparece un paquete de repuesto y se expanden ondas sonoras"
+  },
+  {
+   "s": 13,
+   "que_se_ve": "Billetes de euro en efectivo desplegándose en abanico",
+   "texto_pantalla": "TEN EFECTIVO EN BILLETES PEQUEÑOS",
+   "movimiento": "Aparece un billete de 5€ y se despliegan debajo los de 10€ y 20€"
+  },
+  {
+   "s": 16,
+   "que_se_ve": "Datáfono TPV y después un cajero automático tachado",
+   "texto_pantalla": "SIN LUZ NO NI LOS CAJEROS",
+   "movimiento": "El datáfono da paso a un cajero automático sobre el que se estampa una cruz roja ('✗')"
+  },
+  {
+   "s": 20,
+   "que_se_ve": "Fregadero con grifo del que gotea agua y se interrumpe el flujo",
+   "texto_pantalla": "EL AGUA DEL GRIFO PUEDE DEJAR DE SALIR",
+   "movimiento": "El chorro de agua azul se corta a una gota y desaparece"
+  },
+  {
+   "s": 22,
+   "que_se_ve": "Cuatro botellas de agua alineadas junto a una figura humana esquemática",
+   "texto_pantalla": "TEN 4 LITROS POR PERSONA Y DÍA",
+   "movimiento": "Aparecen las 4 botellas en fila y un sello que indica '1 DÍA'"
+  },
+  {
+   "s": 25,
+   "que_se_ve": "Puerta de nevera cerrada con termómetro/reloj y una cruz roja",
+   "texto_pantalla": "NO ABRAS LA NEVERA CERRADA AGUANTA UNAS CUATRO",
+   "movimiento": "Aparece un brazo impidiendo la apertura, la aguja del termómetro sube y sale la etiqueta '4 H'"
+  },
+  {
+   "s": 30,
+   "que_se_ve": "Congelador vertical repleto de alimentos congelados organizados",
+   "texto_pantalla": "Y UN CONGELADOR LLENO UNOS DOS DÍAS",
+   "movimiento": "Se desliza hacia abajo mostrando el interior lleno y cae la etiqueta '2 DÍAS'"
+  },
+  {
+   "s": 32,
+   "que_se_ve": "Pirámide de latas de conserva de atún con apertura abrefácil",
+   "texto_pantalla": "TEN LATAS SIN ABRELATAS SE COMEN FRÍAS Y NO NECESITAN NEVERA",
+   "movimiento": "Una lata se abre sola tirando de la anilla y una cuchara extrae el contenido"
+  },
+  {
+   "s": 38,
+   "que_se_ve": "Figuras humanas con linternas frontales en la cabeza proyectando un haz de luz",
+   "texto_pantalla": "UNA LINTERNA FRONTAL PERSONA MEJOR QUE VELAS",
+   "movimiento": "El haz de luz ilumina en la oscuridad mientras una vela de cera es descartada"
+  },
+  {
+   "s": 41,
+   "que_se_ve": "Batería externa portátil (powerbank) conectada a un móvil",
+   "texto_pantalla": "Y UNA BATERÍA EXTERNA CARGADA",
+   "movimiento": "El cable conecta ambos dispositivos y salta un icono de rayo de carga activa"
+  },
+  {
+   "s": 43,
+   "que_se_ve": "Pirámide de rollos de papel higiénico apilándose",
+   "texto_pantalla": "Y POR SUPUESTO PAPEL HIGIÉNICO SUFICIENTE",
+   "movimiento": "Los rollos van cayendo uno a uno hasta formar una pirámide de nueve rollos"
+  }
+ ],
+ "cambios_por_10s": 7,
+ "graficos": [
+  {
+   "s": 5,
+   "tipo": "contador",
+   "que_muestra": "Insignia de advertencia '72 H'",
+   "como_se_anima": "Cae desde arriba con rebote elástico"
+  },
+  {
+   "s": 6,
+   "tipo": "diagrama",
+   "que_muestra": "Interfaz de teléfono móvil con hora, cobertura y batería",
+   "como_se_anima": "Hora pasa de 12:33 a 20:09 en avance rápido, barras de red bajan a 0 y la batería pasa de verde a vacía en rojo"
+  },
+  {
+   "s": 11,
+   "tipo": "línea",
+   "que_muestra": "Ondas de radiofrecuencia",
+   "como_se_anima": "Arcos concéntricos semitransparentes parpadean a ambos lados de la radio"
+  },
+  {
+   "s": 19,
+   "tipo": "✗/✓",
+   "que_muestra": "Cruz roja de inoperatividad sobre el cajero",
+   "como_se_anima": "Aparece con golpe de escala sobre la pantalla del cajero"
+  },
+  {
+   "s": 24,
+   "tipo": "contador",
+   "que_muestra": "Etiqueta '1 DÍA' asociada a la ración de agua",
+   "como_se_anima": "Aparece en recuadro rojo junto a la figura y las 4 botellas"
+  },
+  {
+   "s": 27,
+   "tipo": "medidor sobre el cuerpo",
+   "que_muestra": "Termómetro/reloj y cruz de prohibido abrir la nevera",
+   "como_se_anima": "La aguja sube hacia la zona roja y aparece la etiqueta '4 H'"
+  },
+  {
+   "s": 31,
+   "tipo": "contador",
+   "que_muestra": "Etiqueta '2 DÍAS' de resistencia térmica del congelador",
+   "como_se_anima": "Etiqueta rectangular roja entra por la esquina inferior derecha"
+  }
+ ],
+ "estudio_o_cifra": "Cita la recomendación de la Unión Europea de autonomía de 72 horas (3 días), la pauta de hidratación de 4 litros por persona/día, el límite térmico de 4 horas para nevera y 2 días para congelador lleno. Todas presentadas con etiquetas gráficas tipo sello rojo ('72 H', '1 DÍA', '4 H', '2 DÍAS') y pictogramas comparativos.",
+ "estructura_retencion": "lista",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Saber si estás preparado y qué elementos necesitas exactamente para superar un apagón general de 3 días",
+   "s_cierra": 47
+  }
+ ],
+ "cierre_cta": "Cierra con un gag cultural y relatable mostrando una pirámide de papel higiénico. No incluye ninguna llamada a la acción verbal ni escrita (sin petición de like, guardado ni comentario).",
+ "estilo_visual": "Animación digital 2D estilo infografía técnica con sombreado de grabado/hatching lineal. Paleta sobria basada en fondo de mapa topográfico beige/verde militar, azul marino oscuro y acentos en rojo de alerta. Personajes esquemáticos tipo manual de emergencias sin rasgos faciales.",
+ "por_que_funciona": [
+  "Segundo 0-1: Apela al sesgo de urgencia y miedo colectivo con una pregunta directa mientras el mapa del país se apaga visualmente, generando retención inmediata.",
+  "Segundo 6-7: La aceleración del tiempo en el móvil quedándose sin batería ni cobertura materializa la pesadilla de desconexión del usuario contemporáneo en menos de 2 segundos.",
+  "Segundo 44: El remate con el papel higiénico introduce un alivio cómico que referencia las compras de pánico de crisis recientes, incitando a compartir el vídeo espontáneamente."
+ ],
+ "replicable_en_animacion": "Utilizar un lienzo base continuo con textura de mapa topográfico donde van entrando los objetos esenciales de un kit de montaña (arva, pala, sonda, manta térmica, frontal) acompañados de etiquetas gráficas de cifras mínimas ('1L/hora', '-5ºC') y animación técnica paso a paso.",
+ "metodo_viral": "Gancho de alerta/vulnerabilidad + checklist rápida de supervivencia con números y tiempos exactos por elemento + remate humorístico identificable sin CTA intrusivo. Ejemplo para escalada: '¿Aguantarías una noche imprevista en pared si la cuerda se atasca? (gancho) -> lista visual de 5 objetos de emergencia en el arnés con etiquetas técnicas ('200 g', '150 lúmenes') -> remate: 'Y una barrita aplastada que sabe a gloria'.'",
+ "_modelo": "models/gemini-3.8-flash"
+}

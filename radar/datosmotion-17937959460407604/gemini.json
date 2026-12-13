@@ -1,0 +1,193 @@
+{
+ "fotograma_0": "Globo terráqueo visto desde el espacio de noche mostrando las luces de las ciudades, con círculos concéntricos rojos de alerta pulsando sobre la costa este de EE. UU. y el texto superior '¿Por qué todos' en blanco sobre fondo negro espacial.",
+ "gancho_voz": "¿Por qué todos los gobiernos te piden a la vez que te prepares para 72 horas sin luz? (termina en 0:05)",
+ "gancho_texto": "¿Por qué todos los gobiernos te piden a la vez que te prepares para 72 horas sin luz",
+ "primeros_3s": "En el segundo 0 se ve la Tierra de noche con pulsos de alerta roja en EE. UU.; en el segundo 1 la Tierra rota hacia Europa y empiezan a multiplicarse círculos rojos sobre varias capitales; en el segundo 2 los pulsos cubren casi todo el continente europeo; en el segundo 3 los círculos se convierten en balizas de alarma y aparece un cronómetro digital en cuenta regresiva roja '71:58:17'.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Globo terráqueo nocturno con pulsos concéntricos rojos de emergencia sobre Norteamérica y Europa.",
+   "texto_pantalla": "¿Por qué todos los gobiernos te piden a la vez que te prepares para 72 horas sin luz",
+   "movimiento": "Rotación de la Tierra y ondas expansivas rojas."
+  },
+  {
+   "s": 5,
+   "que_se_ve": "Perspectiva de pasillo de centro de datos/servidores oscuros con lente roja/cámara frontal al fondo.",
+   "texto_pantalla": "Y en internet hay quien dice que es por la IA",
+   "movimiento": "Cámara avanza hacia la lente central."
+  },
+  {
+   "s": 8,
+   "que_se_ve": "Mapa nocturno de Europa destacando la Unión Europea en azul.",
+   "texto_pantalla": "Europa pide 72 horas. UNIÓN EUROPEA 72h",
+   "movimiento": "Iluminación de fronteras y aparición de etiqueta emergente."
+  },
+  {
+   "s": 11,
+   "que_se_ve": "Suecia resaltada en color amarillo en el mapa europeo.",
+   "texto_pantalla": "Suecia, una semana. SUECIA 1 semana",
+   "movimiento": "Aparición de silueta y badge flotante."
+  },
+  {
+   "s": 12,
+   "que_se_ve": "Alemania resaltada en naranja.",
+   "texto_pantalla": "Alemania diez días. ALEMANIA 10 días",
+   "movimiento": "Aparición de silueta y etiqueta."
+  },
+  {
+   "s": 14,
+   "que_se_ve": "Reino Unido resaltado en magenta.",
+   "texto_pantalla": "Reino Unido se acaba de sumar, otras 72 horas. REINO UNIDO 72h",
+   "movimiento": "Zoom hacia las islas británicas con brillo perimetral."
+  },
+  {
+   "s": 18,
+   "que_se_ve": "Mapa de EE. UU. de noche con nodos militares y el Pentágono marcado.",
+   "texto_pantalla": "Y el Pentágono quiere que sus bases aguanten solas... 90 días. PENTÁGONO 90 días",
+   "movimiento": "Encendido de múltiples puntos de bases militares."
+  },
+  {
+   "s": 22,
+   "que_se_ve": "Pasillo de servidores en alerta roja con un enchufe industrial desconectándose.",
+   "texto_pantalla": "La teoría: que están preparando un apagón para desenchufar una IA descontrolada.",
+   "movimiento": "Animación del enchufe siendo retirado de la toma con chispas de corte."
+  },
+  {
+   "s": 27,
+   "que_se_ve": "Documento con encabezado 'COMUNICADO A LA POBLACIÓN' con líneas censuradas y sello rojo 'CONFIDENCIAL'.",
+   "texto_pantalla": "Y que no lo dicen porque la IA leería el comunicado.",
+   "movimiento": "Escaneo láser rojo bajando por la hoja revelando censura."
+  },
+  {
+   "s": 31,
+   "que_se_ve": "Documentos oficiales reales: guía de catástrofes alemana y directiva de la Comisión Europea.",
+   "texto_pantalla": "Pero los documentos oficiales hablan de otra cosa:",
+   "movimiento": "Los documentos flotan hacia el centro y se abre el texto legal."
+  },
+  {
+   "s": 33,
+   "que_se_ve": "Párrafo del informe de la UE con palabras resaltadas en marcador amarillo y rojo.",
+   "texto_pantalla": "tormentas, ciberataques y guerra.",
+   "movimiento": "Efecto de subrayado automático sobre 'tormentas', 'ciberataques' y 'agresión de Rusia contra Ucrania'."
+  },
+  {
+   "s": 38,
+   "que_se_ve": "Península Ibérica de noche desde el espacio con fecha '28 ABRIL 2025'.",
+   "texto_pantalla": "Y en España ya lo vivimos: el 28 de abril,",
+   "movimiento": "Cámara fija sobre la península iluminada."
+  },
+  {
+   "s": 40,
+   "que_se_ve": "Apagón total de España y Portugal con cronómetro acelerado.",
+   "texto_pantalla": "toda la península se quedó a oscuras en cinco segundos.",
+   "movimiento": "La red eléctrica se apaga progresivamente mientras el contador sube de 0,2s a 5,0s."
+  },
+  {
+   "s": 44,
+   "que_se_ve": "Tres pantallas consecutivas de consecuencias cotidianas del apagón.",
+   "texto_pantalla": "Sin datos en el móvil, sin semáforos y sin poder pagar con tarjeta. SIN DATOS / SIN SEMÁFOROS / SIN TARJETA",
+   "movimiento": "Entran en cascada vertical tres tarjetas animadas con iconos de fallo."
+  },
+  {
+   "s": 48,
+   "que_se_ve": "Radio analógica antigua de madera con vela encendida y pilas cayendo.",
+   "texto_pantalla": "Y para enterarte de algo, solo te quedaba una radio a pilas.",
+   "movimiento": "Ondas de radio expansivas y dos pilas 'AA' caen rebotando."
+  },
+  {
+   "s": 52,
+   "que_se_ve": "Tierra desde el espacio con reaparición de alertas y cuenta atrás.",
+   "texto_pantalla": "La pregunta no es por qué te lo piden. Es por qué todos a la vez... y justo ahora.",
+   "movimiento": "Rotación planetaria y reencendido de puntos de emergencia."
+  },
+  {
+   "s": 58,
+   "que_se_ve": "Composición de kit de emergencia: mochila naranja, agua, botiquín, latas, dinero en efectivo, radio.",
+   "texto_pantalla": "¿Tú tienes kit en casa?",
+   "movimiento": "Los elementos del kit se ensamblan sobre la mesa."
+  },
+  {
+   "s": 60,
+   "que_se_ve": "Fotograma final con el kit completo centrado.",
+   "texto_pantalla": "¿Tú tienes kit en casa?",
+   "movimiento": "Estático."
+  }
+ ],
+ "cambios_por_10s": 5,
+ "graficos": [
+  {
+   "s": 0,
+   "tipo": "diagrama",
+   "que_muestra": "Ondas de radar y puntos de impacto de alerta sobre mapa satelital",
+   "como_se_anima": "Círculos concéntricos pulsantes que se expanden"
+  },
+  {
+   "s": 3,
+   "tipo": "contador",
+   "que_muestra": "Cuenta atrás digital de 72 horas (71:58:17)",
+   "como_se_anima": "Dígitos descendiendo en tiempo real con brillo rojo"
+  },
+  {
+   "s": 8,
+   "tipo": "diagrama",
+   "que_muestra": "Mapas geopolíticos por países con tiempos recomendados de supervivencia",
+   "como_se_anima": "Los países cambian de color (azul, amarillo, naranja, fucsia) y emergen badges con texto"
+  },
+  {
+   "s": 24,
+   "tipo": "diagrama",
+   "que_muestra": "Enchufe industrial gigante desconectándose de una toma de corriente",
+   "como_se_anima": "Movimiento mecánico de retirada y chispas"
+  },
+  {
+   "s": 29,
+   "tipo": "diagrama",
+   "que_muestra": "Escáner láser sobre documento confidencial censurado",
+   "como_se_anima": "Haz rojo horizontal que barre el papel de arriba abajo"
+  },
+  {
+   "s": 34,
+   "tipo": "barra",
+   "que_muestra": "Subrayado de palabras clave en documento PDF oficial",
+   "como_se_anima": "Trazos de rotulador fluorescente amarillo y rojo que cubren el texto"
+  },
+  {
+   "s": 41,
+   "tipo": "contador",
+   "que_muestra": "Tiempo de apagón en segundos (0,2 s a 5,0 s)",
+   "como_se_anima": "Conteo decimal rápido mientras se oscurece el mapa satelital"
+  },
+  {
+   "s": 45,
+   "tipo": "diagrama",
+   "que_muestra": "Tarjetas de interfaz de alertas del sistema (Sin datos, Sin semáforos, Error datáfono)",
+   "como_se_anima": "Desplazamiento vertical y aparición secuencial"
+  }
+ ],
+ "estudio_o_cifra": "Directivas y recomendaciones oficiales de preparación para emergencias: Comisión Europea (72 horas), Suecia (1 semana), Alemania (10 días), Reino Unido (72 horas), Pentágono (90 días); cita informe oficial de la UE sobre riesgos climáticos, ciberataques y conflictos híbridos.",
+ "estructura_retencion": "escalada",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "¿Por qué todos los gobiernos piden 72 horas de aislamiento a la vez?",
+   "s_cierra": 37
+  },
+  {
+   "s_abre": 6,
+   "promesa": "¿Se debe el apagón a una IA descontrolada que quieren desconectar?",
+   "s_cierra": 31
+  },
+  {
+   "s_abre": 53,
+   "promesa": "¿Por qué coincide esta orden mundial justo en este momento exacto?",
+   "s_cierra": 60
+  }
+ ],
+ "cierre_cta": "Muestra un bodegón ilustrado con el kit de emergencia completo y lanza una pregunta de debate para comentarios: '¿Tú tienes kit en casa?'.",
+ "estilo_visual": "Animación de infografía 2D/3D con estética de geopolítica y ciencia ficción oscura; fondos espaciales satelitales nocturnos, luces de alerta rojas, azul cian y tipografía bold blanca con resaltado sincronizado con la voz.",
+ "por_que_funciona": "En 0:02 plantea una amenaza global real pero poco comprendida, sincronizando la intriga con un temporizador rojo que transmite cuenta atrás inminente; en 0:24 engancha con una teoría conspirativa popular muy atractiva (apagar una IA) para luego desmontarla con documentos reales en 0:34; en 0:41 hace tangibles las consecuencias abstractas mostrando el colapso inmediato de la vida diaria en solo 5 segundos.",
+ "replicable_en_animacion": "La técnica del mapa interactivo con países/zonas coloreadas y etiquetas flotantes de cifras ('1 semana', '72h') junto con el contador de tiempo urgente: en escalada animada se puede usar para comparar grados de dificultad de una vía o el tiempo límite de rescate/oxígeno en una pared alpina.",
+ "metodo_viral": "Gancho de paranoia colectiva ('¿Por qué todos hacen X a la vez?') + desmontar mito popular con fuentes oficiales + dramatización gráfica del impacto inmediato en pocos segundos + llamada a la acción con pregunta de preparación personal. Ejemplo para escalada: '¿Por qué los mejores escaladores del mundo están cambiando esta cuerda a la vez? [contador de tiempo]. En foros dicen que es por un fallo de fábrica... pero los informes de homologación dicen otra cosa: microabrasión por polvo mineral. En 2 segundos pierdes el 80% de resistencia. ¿Cada cuánto revisas la tuya?'.",
+ "gancho_visual": null,
+ "_modelo": "models/gemini-3.8-flash"
+}

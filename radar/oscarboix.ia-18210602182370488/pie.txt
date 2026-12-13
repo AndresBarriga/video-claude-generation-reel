@@ -1,0 +1,14 @@
+NVIDIA ha sacado una IA gratis que cabe en un pendrive de 8 GB 👇
+
+Se llama Nemotron 3.5 Bolt y funciona en tu ordenador sin internet, así que tus chats no salen de ahí.
+1️⃣ Nace de Gemma 4, de Google, y NVIDIA la volvió a entrenar
+2️⃣ Tiene 8.000 millones de parámetros, pero trabaja como uno de 4.000
+3️⃣ Entiende español y su licencia deja usarla en tu negocio
+
+Ojo con el nombre: el «4 GB» no es lo que pesa. El archivo son 6,18 GB; lo que NVIDIA midió es la memoria de la gráfica (3,5 GB en un chat corto con una RTX 5070).
+
+La regla: mira los gigas del archivo, no los del nombre.
+
+Comenta BOLT si quieres la guía. Las pantallas del vídeo son recreadas.
+
+#ia #nvidia #ialocal #iagratis #privacidad
