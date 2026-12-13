@@ -1,0 +1,12 @@
+[  0.0–  3.3] Construye tu propio Yardis en un fin de semana, en 9 pasos.
+[  3.3–  7.8] Paso 1, dale una casa, un portátil viejo, un Mac Mini o un servidor en la nube.
+[  7.8– 12.4] Paso 2, elige el modelo, Cloud, GPT o Gemini, no estás atado a ninguno.
+[ 12.4– 18.2] Paso 3, instala a una gente, como Hermes Agent o Open Cloud, que convierte ese modelo en un asistente de verdad.
+[ 18.2– 21.6] Paso 4, enséñale quién eres y cómo funciona tu negocio.
+[ 21.6– 25.5] Paso 5, conectalo a tus herramientas, correo, calendario y navegador.
+[ 25.5– 29.3] Paso 6, dale memoria para que se acuerde de todo con algo como leta.
+[ 29.4– 34.0] Paso 7, añádelo a Skills para tareas concretas, hacer presupuestos, redactar informes.
+[ 34.0– 38.0] Paso 8, háblale por Telegram o WhatsApp y dale voz con 11 Labs.
+[ 38.0– 42.6] Y paso 9, el toque Yardis. Hazle una interfaz con Cloud Code y conectala a esa voz.
+[ 42.6– 48.6] Y el domingo tienes un asistente que conoce tu negocio, usa tus skills y te contesta hablando, como Tony Stark con Yardis.
+[ 48.6– 52.6] Si quieres la guía con el paso a paso, comenta a Yardis y te la mando. Sígueme para más.

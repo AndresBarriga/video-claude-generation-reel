@@ -1,0 +1,118 @@
+{
+ "fotograma_0": "Plano general 3D del interior de una cueva gigante. Se observa un avión Boeing 747 volando y un rascacielos junto a un río. Texto central: 'Esta es la'.",
+ "gancho_voz": "Esta es la cueva más grande del mundo",
+ "gancho_texto": "Esta es la cueva más grande del mundo, y dentro cabe un rascacielos de 40 pisos.",
+ "primeros_3s": "En 0s el avión avanza dentro de la cueva. En 1s aparece el texto 'del mundo'. En 2s pasa junto a un rascacielos 3D y aparece el texto 'y dentro cabe un'. En 3s se muestran cotas de altura (200m / 40 pisos).",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Avión y rascacielos volando dentro de la cueva 3D.",
+   "texto_pantalla": "Esta es la cueva más grande del mundo, y dentro cabe un rascacielos de 40 pisos.",
+   "movimiento": "El avión avanza hacia el fondo mientras la cámara acompaña el trayecto."
+  },
+  {
+   "s": 6,
+   "que_se_ve": "El Boeing 747 atravesando la sección de la cueva.",
+   "texto_pantalla": "Y un Boeing 747 podría cruzarla volando sin rozar las paredes.",
+   "movimiento": "El avión vuela sobre la selva interior con cota de 64m de ancho."
+  },
+  {
+   "s": 13,
+   "que_se_ve": "Selva interior debajo del tragaluz gigante.",
+   "texto_pantalla": "Pero lo más loco es que dentro tiene su propia selva.",
+   "movimiento": "Zoom hacia los árboles con cota vertical de 30m."
+  },
+  {
+   "s": 20,
+   "que_se_ve": "Tragaluz superior y formación de microclima.",
+   "texto_pantalla": "Y hasta tiene su propio clima: el aire caliente baja, toca el río y dentro se forman nubes.",
+   "movimiento": "Flecha naranja descendiendo y formación gráfica de nubes."
+  },
+  {
+   "s": 25,
+   "que_se_ve": "Muro de roca gigante al final de la cueva comparado con edificio.",
+   "texto_pantalla": "Al final la corta un muro más alto que un edificio de 20 pisos. La gran Muralla de Vietnam.",
+   "movimiento": "Desplazamiento vertical mostrando la pared rocosa."
+  },
+  {
+   "s": 31,
+   "que_se_ve": "Entrada de la cueva con silueta humana 2D.",
+   "texto_pantalla": "Un hombre de la zona encontró la entrada en 1990... Le dio miedo entrar, y nadie la exploró hasta 2009.",
+   "movimiento": "Aparece la etiqueta 1990 y luego tres siluetas con linternas etiquetadas 2009."
+  },
+  {
+   "s": 41,
+   "que_se_ve": "Retorno al plano inicial del avión y rascacielos.",
+   "texto_pantalla": "Sígueme para más.",
+   "movimiento": "El avión reanuda el vuelo creando un bucle visual."
+  }
+ ],
+ "cambios_por_10s": 6,
+ "graficos": [
+  {
+   "s": 4,
+   "tipo": "medidor",
+   "que_muestra": "Altura de 200m / 40 pisos.",
+   "como_se_anima": "Líneas de cota azul y amarilla se extienden verticalmente."
+  },
+  {
+   "s": 9,
+   "tipo": "medidor",
+   "que_muestra": "Anchura de 64m.",
+   "como_se_anima": "Línea de cota horizontal amarilla entre las paredes."
+  },
+  {
+   "s": 18,
+   "tipo": "medidor",
+   "que_muestra": "Altura de árboles de 30m.",
+   "como_se_anima": "Línea vertical amarilla junto a los árboles."
+  },
+  {
+   "s": 21,
+   "tipo": "diagrama",
+   "que_muestra": "Flujo de aire y condensación de nubes.",
+   "como_se_anima": "Flecha naranja desciende y despliega masa de vapor blanca."
+  },
+  {
+   "s": 28,
+   "tipo": "medidor",
+   "que_muestra": "Altura de 20 pisos.",
+   "como_se_anima": "Línea de cota ajustada al muro y rascacielos."
+  },
+  {
+   "s": 34,
+   "tipo": "contador",
+   "que_muestra": "Años 1990 y 2009.",
+   "como_se_anima": "Etiquetas de texto con bordes redondeados sobre las siluetas."
+  }
+ ],
+ "estudio_o_cifra": "Cifras de tamaño y tiempo: 40 pisos/200m, 64m de ancho, árboles de 30m, muro de 20 pisos, descubierta en 1990 y explorada en 2009. Se presentan con cotas de medición tridimensionales.",
+ "estructura_retencion": "escalada",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Mostrar las dimensiones insólitas de la cueva más grande del mundo.",
+   "s_cierra": 42
+  }
+ ],
+ "cierre_cta": "El vídeo concluye con el texto 'Sígueme para más' mientras la animación vuelve al plano inicial para reiniciar el bucle.",
+ "estilo_visual": "Animación 3D estilo render geográfico interactivo, cotas gráficas sobrias (amarillo/azul) y siluetas vectoriales 2D.",
+ "por_que_funciona": [
+  {
+   "s": 4,
+   "hipotesis": "La comparación visual directa con un rascacielos y un avión ayuda a asimilar la escala extrema al instante."
+  },
+  {
+   "s": 21,
+   "hipotesis": "El dato del microclima interno (nubes dentro de la cueva) genera asombro y retiene la atención."
+  },
+  {
+   "s": 34,
+   "hipotesis": "Meter un elemento narrativo histórico (miedo a entrar hasta 2009) aporta misterio antes de cerrar."
+  }
+ ],
+ "replicable_en_animacion": "Colocar objetos 3D cotidianos (autobuses, edificios) junto a paredes de escalada reales para ilustrar la altura mediante líneas de cota animadas.",
+ "metodo_viral": "Gancho de escala extrema + datos cuantitativos visualizados con cotas 3D + historia corta de misterio + bucle perfecto. Ejemplo escalada: Animación 3D de El Capitán insertando varios edificios dentro para comparar su altura vertical real.",
+ "gancho_voz_s": 2,
+ "_modelo": "models/gemini-3.6-flash"
+}

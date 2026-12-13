@@ -1,0 +1,102 @@
+{
+ "fotograma_0": "Francotirador animado en una azotea apuntando un rifle hacia una ciudad al atardecer, con el texto 'francotirador' en la parte inferior.",
+ "gancho_voz": "Este francotirador apunta 50 pisos por encima de su objetivo. (0:03)",
+ "gancho_texto": "francotirador cincuenta pisos por encima de su objetivo.",
+ "primeros_3s": "0s: Francotirador apuntando desde el tejado. 1s: Zoom panorámico hacia un edificio iluminado en la ciudad lejana. 2-3s: Detalle del objetivo distante y animación del disparo.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Francotirador en la azotea.",
+   "texto_pantalla": "francotirador",
+   "movimiento": "El personaje ajusta la mira y dispara."
+  },
+  {
+   "s": 2,
+   "que_se_ve": "Vista de la ciudad y objetivo resaltado.",
+   "texto_pantalla": "cincuenta pisos por encima de su objetivo.",
+   "movimiento": "Zoom rápido hacia el rascacielos objetivo."
+  },
+  {
+   "s": 4,
+   "que_se_ve": "Bala volando por el aire con cronómetro.",
+   "texto_pantalla": "¿falló?",
+   "movimiento": "Seguimiento en cámara lenta a la bala."
+  },
+  {
+   "s": 11,
+   "que_se_ve": "Soldados enemigos en un patio urbano.",
+   "texto_pantalla": "un grupo",
+   "movimiento": "Plano estático con personajes parpadeando."
+  },
+  {
+   "s": 14,
+   "que_se_ve": "Silueta de vecina en una ventana.",
+   "texto_pantalla": "pero también los vecinos.",
+   "movimiento": "Proyección de sombra."
+  },
+  {
+   "s": 16,
+   "que_se_ve": "Trayectoria parabólica de la bala sobre la ciudad.",
+   "texto_pantalla": "de subir y empieza a caer.",
+   "movimiento": "Animación de curva balística y desplazamiento del viento."
+  },
+  {
+   "s": 28,
+   "que_se_ve": "Observador junto al francotirador calculando datos.",
+   "texto_pantalla": "Lo calcula el hombre al lado.",
+   "movimiento": "Panorámica mostrando al compañero con la computadora de mano."
+  },
+  {
+   "s": 37,
+   "que_se_ve": "Impacto de la bala en el blanco y resolución.",
+   "texto_pantalla": "llega. El récord",
+   "movimiento": "Transición rápida al objetivo neutralizado."
+  }
+ ],
+ "cambios_por_10s": 12,
+ "graficos": [
+  {
+   "s": 4,
+   "tipo": "cronómetro",
+   "que_muestra": "Tiempo de vuelo de la bala en segundos",
+   "como_se_anima": "Reloj en tiempo real aumentando progresivamente"
+  },
+  {
+   "s": 8,
+   "tipo": "medidor de distancia",
+   "que_muestra": "Distancia a la que se encuentra el objetivo (1 km, 2 km, 3 km)",
+   "como_se_anima": "Líneas horizontales sobre la perspectiva del mapa"
+  },
+  {
+   "s": 19,
+   "tipo": "diagrama de trayectoria",
+   "que_muestra": "Caída parabólica de la bala",
+   "como_se_anima": "Línea punteada amarilla trazando la curva del proyectil"
+  },
+  {
+   "s": 23,
+   "tipo": "medidor objetivo / círculos",
+   "que_muestra": "Desviación por viento (9 m) y rotación de la Tierra (1 m)",
+   "como_se_anima": "Círculos y vectores indicando la desviación lateral"
+  }
+ ],
+ "estudio_o_cifra": "Menciona datos de física táctica: 50 pisos de elevación, 3.5 km de distancia, 10 segundos de vuelo, 9 m de desviación por viento y 1 m por rotación terrestre, mostrados visualmente mediante gráficos dinámicos.",
+ "estructura_retencion": "historia",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Explicar cómo es posible acertar un tiro a casi 4 km de distancia",
+   "s_cierra": 37
+  }
+ ],
+ "cierre_cta": "Muestra el logo del canal con el texto '¿MÁS HISTORIAS IMPOSIBLES?' y una animación del botón de 'SÍGUENOS' haciéndose clic.",
+ "estilo_visual": "Animación 3D estilizada combinada con personajes estilo 2D, paleta de colores cálida de atardecer y elementos de interfaz de usuario de medición táctica.",
+ "por_que_funciona": [
+  "0s: Plantea una cifra inverosímil ('50 pisos por encima') atrapando la atención de inmediato.",
+  "19s: Explica conceptos físicos complejos (parábola, efecto Coriolis) con gráficos visuales muy claros.",
+  "28s: Introduce un giro explicativo atribuyendo el logro al trabajo en equipo del observador ('spotter')."
+ ],
+ "replicable_en_animacion": "Visualización gráfica de la física del movimiento (líneas de trayectoria, fuerzas de impacto en kN, cronómetro de caída) aplicada a movimientos técnicos de escalada.",
+ "metodo_viral": "Fórmula: Planteamiento de un dato o hazaña técnica extrema + explicación con gráficos dinámicos en tiempo real + giro sobre el factor humano + llamada a la acción. Ejemplo en escalada: Explicar la física detrás de la caída más larga amortiguada por una cuerda de escalada, mostrando la curva de la fuerza de choque en kN y la elasticidad de la cuerda con medidores en pantalla.",
+ "_modelo": "models/gemini-3.6-flash"
+}

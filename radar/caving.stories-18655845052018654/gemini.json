@@ -1,0 +1,137 @@
+{
+ "fotograma_0": "Plano general animado 2D de un cavernero atascado verticalmente en una grieta cóncava. Texto 'STEVE YOCHUM'. Colores grises y tonos oscuros.",
+ "gancho_voz": "Steve Yochum squeezed down a crack.",
+ "gancho_texto": "STEVE YOCHUM / DOWN A CRACK / GLAD HE / CLIMB",
+ "primeros_3s": "0s: Steve se desliza por la grieta con su nombre en pantalla. 1s: Aparece 'DOWN A CRACK' y 'GLAD HE'. 2s: Muestra 'CLIMB' mientras intenta aferrarse.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Cavernero descendiendo por una grieta estrecha.",
+   "texto_pantalla": "STEVE YOCHUM / DOWN A CRACK",
+   "movimiento": "Personaje descendiendo en animación 2D."
+  },
+  {
+   "s": 5,
+   "que_se_ve": "Aterriza en una sala pequeña de barro.",
+   "texto_pantalla": "EXPECTED: BIG ROOM / MUD / 4x8 FT",
+   "movimiento": "Líneas de cota indicando las dimensiones 4x8 pies."
+  },
+  {
+   "s": 11,
+   "que_se_ve": "Grita al compañero para que no entre.",
+   "texto_pantalla": "DO NOT COME IN",
+   "movimiento": "Aparece un compañero asomándose en el túnel superior."
+  },
+  {
+   "s": 15,
+   "que_se_ve": "Intenta escalar hacia arriba y queda atascado.",
+   "texto_pantalla": "ONLY HANDHOLD / STOPPED / NO FOOTHOLD",
+   "movimiento": "El personaje se eleva pero su pecho choca contra las paredes."
+  },
+  {
+   "s": 22,
+   "que_se_ve": "El guía intenta alcanzarlo desde arriba sin éxito.",
+   "texto_pantalla": "NOT FAR ENOUGH",
+   "movimiento": "Línea roja indicando la distancia inalcanzable."
+  },
+  {
+   "s": 42,
+   "que_se_ve": "Exposición del contexto histórico y lugar.",
+   "texto_pantalla": "1992 / J-4 CAVE / PLEASANT GAP, PA / 30 FT",
+   "movimiento": "Corte a exterior del cañón y grupo caminando."
+  },
+  {
+   "s": 103,
+   "que_se_ve": "Recreación de cómo tomó el camino equivocado.",
+   "texto_pantalla": "RATHER THIN / MISSED HOLE / A CRACK INSTEAD",
+   "movimiento": "Repertorio de flechas de ruta sobre la cueva."
+  },
+  {
+   "s": 126,
+   "que_se_ve": "Explicación gráfica de la tensión muscular.",
+   "texto_pantalla": "RELAXED / TAUT / MORE ROOM",
+   "movimiento": "Diagrama de tórax que cambia de color y ancho al tensarse."
+  },
+  {
+   "s": 140,
+   "que_se_ve": "Se quita la ropa para ganar espacio e intenta subir.",
+   "texto_pantalla": "NO SWEATER / NO CLOTHES / WORN DOWN",
+   "movimiento": "Iconos de ropa subiendo por la grieta; marcador de intentos."
+  },
+  {
+   "s": 212,
+   "que_se_ve": "Planteamiento del método invertido (pies primero).",
+   "texto_pantalla": "FEET FIRST / FEET UP / NARROWEST POINT",
+   "movimiento": "Líneas punteadas animando la trayectoria invertida."
+  },
+  {
+   "s": 232,
+   "que_se_ve": "Ejecución de la maniobra e intervención del guía.",
+   "texto_pantalla": "RELAXED / TAKEN HOLD / SAME CHEST THROUGH",
+   "movimiento": "Subida cabeza abajo con tracción externa."
+  },
+  {
+   "s": 246,
+   "que_se_ve": "Conclusión y caminata final al exterior.",
+   "texto_pantalla": "IT WORKED / NEVER AGAIN / KEPT CAVING",
+   "movimiento": "Personaje caminando al aire libre."
+  }
+ ],
+ "cambios_por_10s": 7,
+ "graficos": [
+  {
+   "s": 7,
+   "tipo": "medidor sobre la cueva",
+   "que_muestra": "Ancho y largo de la cúpula (4x8 pies).",
+   "como_se_anima": "Línea azul de cota desplegándose horizontalmente."
+  },
+  {
+   "s": 17,
+   "tipo": "diagrama corporal",
+   "que_muestra": "Ancho del tórax bloqueado en la grieta.",
+   "como_se_anima": "Elipse que cambia de color gris a rojo al hacer fuerza."
+  },
+  {
+   "s": 26,
+   "tipo": "línea de distancia",
+   "que_muestra": "Distancia insuperable entre el rescatador y Steve.",
+   "como_se_anima": "Línea roja discontinua que se dibuja horizontalmente."
+  },
+  {
+   "s": 130,
+   "tipo": "diagrama anatómico",
+   "que_muestra": "Diferencia de volumen entre músculo relajado y contraído.",
+   "como_se_anima": "Elipse que se expande hacia los lados presionando paredes."
+  },
+  {
+   "s": 143,
+   "tipo": "contador",
+   "que_muestra": "Número de intentos fallidos.",
+   "como_se_anima": "Líneas tipo tiza tally-marks sumándose progresivamente."
+  }
+ ],
+ "estudio_o_cifra": "Dimensiones de cavidad (4x8 pies), año del incidente (1992), profundidad de entrada (30 pies), 8 caverneros participantes y 5 intentos de escape.",
+ "estructura_retencion": "error→consecuencia→solución",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Ver cómo el cavernero atrapado logra escapar de la cavidad.",
+   "s_cierra": 245
+  },
+  {
+   "s_abre": 40,
+   "promesa": "Entender el motivo técnico por el cual quedó aislado.",
+   "s_cierra": 115
+  }
+ ],
+ "cierre_cta": "Finaliza con la pregunta en pantalla 'Could you?' para apelar al espectador.",
+ "estilo_visual": "Animación 2D plana estilo recorte/puppet con paleta de tonos oscuros y elementos esquemáticos de rescate.",
+ "por_que_funciona": [
+  "s0: Plantea un problema extremo de claustrofobia inmediatamente.",
+  "s127: Ofrece una explicación física/biomecánica muy clara mediante diagramas visuales.",
+  "s212: Presenta una solución contraintuitiva (subir de pies) que genera alta curiosidad."
+ ],
+ "replicable_en_animacion": "Uso de diagramas anatómicos animando la biomecánica corporal para explicar técnicas complejas de escalada.",
+ "metodo_viral": "Gancho de situación extrema + explicación biomecánica con diagramas + solución contraintuitiva. Ejemplo en escalada: 'Por qué no puedes salir de un techo' -> Mostrar cómo la tensión muscular infla la espalda en un empotramiento -> Solución de posicionamiento de cadera.",
+ "_modelo": "models/gemini-3.6-flash"
+}

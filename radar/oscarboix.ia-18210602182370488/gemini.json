@@ -1,0 +1,124 @@
+{
+ "fotograma_0": "Plano medio de un pendrive USB 3.2 negro vertical 3D con conector azul y texto '8 GB', apoyado sobre suelo oscuro con cuadrícula y aro verde neón. Arriba a la izquierda figura el tag '• IA EN TU PC' y el titular 'Una IA en un pendrive y es gratis' en tipografía blanca sobre fondo negro.",
+ "gancho_voz": "NVIDIA ha metido una IA en un pendrive y es gratis (00:03).",
+ "gancho_texto": "Una IA en un pendrive y es gratis",
+ "primeros_3s": "En el segundo 0 se ve el pendrive con el titular del gancho; en el segundo 1 entra la voz y la cámara orbita sutilmente; en el segundo 2 aparece una etiqueta verde neón con la palabra 'GRATIS' pegada al pendrive y el texto superior cambia a 'Nemotron 3.5 Bolt de NVIDIA'.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Pendrive 3D sobre pedestal con rótulos de presentación y etiqueta 'GRATIS'",
+   "texto_pantalla": "Una IA en un pendrive y es gratis / Nemotron 3.5 Bolt de NVIDIA",
+   "movimiento": "Ligero giro 3D, animación de aparición pop de la etiqueta y el banner inferior"
+  },
+  {
+   "s": 6,
+   "que_se_ve": "Mini PC cúbico negro con ventilador verde, pendrive al lado, barra de memoria y caja de cristal de privacidad",
+   "texto_pantalla": "6,18 GB • archivo cabe en uno de 8 / tus chats no salen",
+   "movimiento": "El pendrive se conecta, la barra de gigas se llena, se tacha el wifi y se encierra en una caja transparente con candado"
+  },
+  {
+   "s": 13,
+   "que_se_ve": "Cápsula dividida que se abre revelando un núcleo brillante con la cinta de NVIDIA",
+   "texto_pantalla": "Nace de Gemma 4 reentrenada por NVIDIA",
+   "movimiento": "Apertura mecánica de las dos mitades de la cápsula y rotación de la cinta"
+  },
+  {
+   "s": 16,
+   "que_se_ve": "Bandeja con 8 bloques de parámetros donde 4 se iluminan en verde y flotan",
+   "texto_pantalla": "8 mil millones trabaja como 4",
+   "movimiento": "4 cubos cambian a color verde brillante y levitan sobre la base"
+  },
+  {
+   "s": 20,
+   "que_se_ve": "Archivo .GGUF con cruz roja sobre '4 GB' y tarjeta gráfica que se ilumina al lado",
+   "texto_pantalla": "El «4 GB» no es el peso / Archivo: 6 GB gráfica: 3,5 GB",
+   "movimiento": "Aparición de cruz roja, reducción de tamaño del archivo y entrada deslizante de la tarjeta gráfica"
+  },
+  {
+   "s": 29,
+   "que_se_ve": "Pantalla de ordenador mostrando la interfaz de LM Studio, búsqueda, descarga y chat offline",
+   "texto_pantalla": "LM Studio apaga el wifi / Entiende español y vale para tu negocio",
+   "movimiento": "Escritura automática en barra de búsqueda, barra de progreso al 50%, check de 'Listo' y burbujas de chat apareciendo"
+  },
+  {
+   "s": 38,
+   "que_se_ve": "Comparativa de elementos 3D (pendrive, barra, archivo) y aparición del personaje robot que saluda",
+   "texto_pantalla": "Gigas del archivo, no del nombre / Comenta BOLT y te llega la guía",
+   "movimiento": "Subida y bajada de barras comparativas, el robot verde saluda con la mano hacia la cámara"
+  }
+ ],
+ "cambios_por_10s": 4,
+ "graficos": [
+  {
+   "s": 2,
+   "tipo": "etiqueta",
+   "que_muestra": "Precio/condición gratis",
+   "como_se_anima": "Pop-up elástico con rebote colgado del pendrive"
+  },
+  {
+   "s": 6,
+   "tipo": "barra",
+   "que_muestra": "Uso de memoria (6,18 GB de 8 GB)",
+   "como_se_anima": "Segmentos rectangulares que se llenan de verde consecutivamente"
+  },
+  {
+   "s": 8,
+   "tipo": "✗/✓",
+   "que_muestra": "Ausencia de conexión a internet (modo offline)",
+   "como_se_anima": "Icono de wifi que es tachado por una franja diagonal roja"
+  },
+  {
+   "s": 11,
+   "tipo": "diagrama",
+   "que_muestra": "Privacidad y seguridad local (entorno cerrado)",
+   "como_se_anima": "Una caja cúbica transparente desciende y se bloquea con candado verde"
+  },
+  {
+   "s": 17,
+   "tipo": "contador",
+   "que_muestra": "8.000 millones de parámetros vs 4.000 millones activos",
+   "como_se_anima": "Cuatro de los ocho bloques se tiñen de verde neón y se elevan en el eje Y"
+  },
+  {
+   "s": 23,
+   "tipo": "✗/✓",
+   "que_muestra": "Error en la interpretación del nombre del archivo",
+   "como_se_anima": "Una 'X' roja tacha de golpe el texto '4 GB'"
+  },
+  {
+   "s": 32,
+   "tipo": "barra",
+   "que_muestra": "Progreso de descarga en la aplicación",
+   "como_se_anima": "Barra horizontal que avanza de 0 a 50% y cambia a botón 'Listo ✓'"
+  }
+ ],
+ "estudio_o_cifra": "6,18 GB de peso de archivo (Q4_K_M en Hugging Face), pendrive estándar de 8 GB, 8.000 millones de parámetros con eficiencia de 4.000 millones, y consumo de 3,5 GB de VRAM gráfica medido por NVIDIA en RTX 5070; todos presentados mediante barras segmentadas, chips y etiquetas flotantes.",
+ "estructura_retencion": "demostración→explicación",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Cómo es posible meter un modelo de IA funcional en un pendrive doméstico y usarlo gratis sin conexión",
+   "s_cierra": 12
+  },
+  {
+   "s_abre": 16,
+   "promesa": "Por qué rinde con la potencia de un modelo pesado si consume tan pocos recursos",
+   "s_cierra": 20
+  },
+  {
+   "s_abre": 20,
+   "promesa": "La trampa del número '4 GB' en el nombre del modelo frente a lo que realmente ocupa",
+   "s_cierra": 28
+  }
+ ],
+ "cierre_cta": "El robot corporativo saluda amistosamente mientras se resume la regla de oro ('mira los gigas del archivo, no los del nombre') y pide: 'Comenta BOLT si quieres la guía'.",
+ "estilo_visual": "Render 3D estilizado y limpio (estilo blender/tech minimalista) sobre fondo negro mate con suelo de rejilla tenue. Paleta basada en negro, gris grafito, blanco y verde neón/lima característico de NVIDIA. Mascota robot carismática al final.",
+ "por_que_funciona": [
+  "En 00:01 materializa un concepto intangible y complejo (un modelo LLM) en un objeto físico cotidiano y barato (un pendrive de 8 GB), disparando la curiosidad.",
+  "En 00:10 resuelve la principal barrera psicológica de los usuarios de IA (la privacidad de datos empresariales/personales) mediante la metáfora visual de la urna sellada y el wifi apagado.",
+  "En 00:30 muestra la pantalla de LM Studio con el paso a paso exacto, convirtiendo la curiosidad teórica en una acción gratuita y replicable al instante en el ordenador del espectador."
+ ],
+ "replicable_en_animacion": "Representar especificaciones y resistencias de material (como kilonewtons en mosquetones o peso en gramos del equipo) mediante bloques 3D interactivos que se encienden, se comparan visualmente en una balanza y se someten a fuerzas dentro de un entorno oscuro minimalista.",
+ "metodo_viral": "Gancho de objeto físico paradójico + visualización 3D de datos técnicos simplificados + tutorial de software sin barreras de entrada + llamada a la acción con automatización de comentarios. En escalada: 'Este nudo aguanta 2 toneladas y se deshace con un dedo' (gancho con cuerda 3D y pesos) -> desglose de kN con barras -> paso a paso animado de cómo pasarlo por el arnés -> 'Comenta NUDO y te paso la guía visual'.",
+ "_modelo": "models/gemini-3.8-flash"
+}

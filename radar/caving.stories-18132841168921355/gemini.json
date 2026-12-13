@@ -1,0 +1,240 @@
+{
+ "fotograma_0": "Ilustración 2D en corte transversal que muestra a un hombre con traje de neopreno oscuro bajo el agua siendo arrastrado por una ola blanca hacia una pared rocosa con percebes. En la parte superior izquierda texto: 'LA JOLLA COVE / CALIFORNIA - JANUARY 8, 1995'. Abajo subtítulo: 'LYLE SMITH FELT'. Colores azul turquesa, marrón roca y blanco de espuma.",
+ "gancho_voz": "Lyle Smith felt a huge wave drag him through a hole in the rock underwater. (termina en 0:03)",
+ "gancho_texto": "LA JOLLA COVE CALIFORNIA - JANUARY 8, 1995 / LYLE SMITH FELT A HUGE WAVE UNDER WATER",
+ "primeros_3s": "En 0:00 la ola arrastra al personaje bajo el agua hacia la roca. En 0:01 el surfista es empujado al túnel sumergido entre burbujas. En 0:02 se sumerge completamente en el agua oscura y mira hacia arriba buscando aire. En 0:03 asciende hacia la superficie dentro de la cavidad.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Corte de sección de acantilado y mar: Lyle Smith siendo arrastrado bajo el agua",
+   "texto_pantalla": "LA JOLLA COVE CALIFORNIA - JANUARY 8, 1995",
+   "movimiento": "Personaje desciende impulsado por la ola"
+  },
+  {
+   "s": 4,
+   "que_se_ve": "Primer plano de Lyle sacando la cabeza a una bolsa de aire",
+   "texto_pantalla": "",
+   "movimiento": "Personaje parpadea y mira a su alrededor"
+  },
+  {
+   "s": 6,
+   "que_se_ve": "Vista amplia del interior de la cueva inundada bajo el acantilado",
+   "texto_pantalla": "",
+   "movimiento": "Zoom out mostrando la cavidad y el agujero sumergido resaltado con un círculo rojo"
+  },
+  {
+   "s": 11,
+   "que_se_ve": "Detalle de las manos vendadas/heridas del surfista trepando rocas",
+   "texto_pantalla": "",
+   "movimiento": "Mano apoyándose sobre roca cubierta de percebes"
+  },
+  {
+   "s": 13,
+   "que_se_ve": "Lyle gatea fuera del agua hacia una repisa rocosa oscura",
+   "texto_pantalla": "",
+   "movimiento": "Personaje trepa y se sienta exhausto"
+  },
+  {
+   "s": 16,
+   "que_se_ve": "Corte transversal completo del acantilado con el túnel misterioso",
+   "texto_pantalla": "",
+   "movimiento": "Círculo rojo resalta la boca del túnel en la roca"
+  },
+  {
+   "s": 19,
+   "que_se_ve": "Plano cenital de las manos tanteando en la oscuridad con destello de luz",
+   "texto_pantalla": "",
+   "movimiento": "Manos avanzan tanteando la pared"
+  },
+  {
+   "s": 27,
+   "que_se_ve": "Aparece un rayo de luz que ilumina un pasaje artificial",
+   "texto_pantalla": "",
+   "movimiento": "Haz de luz azul se proyecta por el túnel"
+  },
+  {
+   "s": 29,
+   "que_se_ve": "Lyle gatea cuesta arriba por la rampa excavada",
+   "texto_pantalla": "",
+   "movimiento": "Gateo continuo por pendiente inclinada"
+  },
+  {
+   "s": 38,
+   "que_se_ve": "Ficha de personaje: Lyle Smith, 24 años, surfista veterano",
+   "texto_pantalla": "LYLE SMITH 24 - A VETERAN SURFER",
+   "movimiento": "Aparece banner informativo lateral"
+  },
+  {
+   "s": 41,
+   "que_se_ve": "Lyle surfeando en el mar exterior antes del accidente",
+   "texto_pantalla": "",
+   "movimiento": "Surfea sobre ola gigante"
+  },
+  {
+   "s": 44,
+   "que_se_ve": "Retrospectiva histórica: hombre caminando hacia una casa sobre el acantilado",
+   "texto_pantalla": "GUSTAV SCHULTZ LIVED ON TOP OF THIS CLIFF",
+   "movimiento": "Hombre con sombrero camina hacia su casa"
+  },
+  {
+   "s": 54,
+   "que_se_ve": "Gustav contrata a dos trabajadores chinos",
+   "texto_pantalla": "",
+   "movimiento": "Trabajadores asienten y van a excavar"
+  },
+  {
+   "s": 56,
+   "que_se_ve": "Corte transversal que muestra el progreso del túnel excavado en diagonal",
+   "texto_pantalla": "",
+   "movimiento": "Rayo de luz excava la tierra hacia la cueva"
+  },
+  {
+   "s": 59,
+   "que_se_ve": "Obreros picando y paleando arenisca",
+   "texto_pantalla": "TWO MEN TWO TOOLS TWO YEARS",
+   "movimiento": "Animación de picar con pico y mover pala"
+  },
+  {
+   "s": 106,
+   "que_se_ve": "Evolución de la rampa a escalones de madera",
+   "texto_pantalla": "",
+   "movimiento": "Aparición progresiva de peldaños"
+  },
+  {
+   "s": 109,
+   "que_se_ve": "Turistas de época bajando por la escalera",
+   "texto_pantalla": "",
+   "movimiento": "Dos turistas caminan escaleras abajo"
+  },
+  {
+   "s": 116,
+   "que_se_ve": "Corte transversal de la cueva Sunny Jim abriéndose al mar",
+   "texto_pantalla": "",
+   "movimiento": "Vista de la silueta de perfil humano en la abertura"
+  },
+  {
+   "s": 121,
+   "que_se_ve": "Vista desde el interior: la boca de la cueva forma una cara humana",
+   "texto_pantalla": "SUNNY JIM THE CAVE'S NAME",
+   "movimiento": "Zoom hacia la abertura en forma de rostro"
+  },
+  {
+   "s": 136,
+   "que_se_ve": "Turistas modernos con linternas bajando la escalera",
+   "texto_pantalla": "A TALE NEVER PROVEN",
+   "movimiento": "Caminan alumbrando con linternas"
+  },
+  {
+   "s": 147,
+   "que_se_ve": "Lyle subiendo a gatas y luego de pie por las escaleras",
+   "texto_pantalla": "",
+   "movimiento": "Pasa de gatear a subir peldaños a oscuras"
+  },
+  {
+   "s": 152,
+   "que_se_ve": "Contador de escalones subiendo mientras Lyle asciende",
+   "texto_pantalla": "39 OF 145 STEPS",
+   "movimiento": "Contador numérico animado en esquina superior"
+  },
+  {
+   "s": 157,
+   "que_se_ve": "Lyle llega a una puerta de madera cerrada en la parte superior",
+   "texto_pantalla": "",
+   "movimiento": "Su mano toca la puerta y la empuja sin éxito"
+  },
+  {
+   "s": 207,
+   "que_se_ve": "Lyle golpea con los puños ensangrentados la puerta cerrada",
+   "texto_pantalla": "",
+   "movimiento": "Puños golpeando repetidamente la madera"
+  },
+  {
+   "s": 210,
+   "que_se_ve": "Dentro de la tienda de conchas ('Shell Shop'), el encargado escucha ruidos",
+   "texto_pantalla": "",
+   "movimiento": "Encargado se gira alertado por el sonido del suelo"
+  },
+  {
+   "s": 213,
+   "que_se_ve": "La puerta se abre y Lyle sale herido ante el tendero",
+   "texto_pantalla": "",
+   "movimiento": "Puerta se abre, luz inunda el túnel y se encuentran"
+  },
+  {
+   "s": 219,
+   "que_se_ve": "Manos de Lyle siendo vendadas / atendidas",
+   "texto_pantalla": "",
+   "movimiento": "Dos manos le sujetan y limpian las heridas"
+  },
+  {
+   "s": 222,
+   "que_se_ve": "Titular de periódico histórico recreado",
+   "texto_pantalla": "THE FRONT PAGE / THE LOST SURFER WHO WASHED UP ALIVE IN A SHELL SHOP CAVE",
+   "movimiento": "Texto tipeándose como máquina de escribir"
+  },
+  {
+   "s": 234,
+   "que_se_ve": "Época actual: turistas descendiendo por el túnel iluminado",
+   "texto_pantalla": "",
+   "movimiento": "Turistas bajan y miran hacia el mar"
+  },
+  {
+   "s": 244,
+   "que_se_ve": "Resumen final con cortes transversales y obreros excavando",
+   "texto_pantalla": "",
+   "movimiento": "Montaje rápido de los obreros y Lyle subiendo los 145 escalones"
+  }
+ ],
+ "cambios_por_10s": 7,
+ "graficos": [
+  {
+   "s": 8,
+   "tipo": "círculo",
+   "que_muestra": "El agujero sumergido por el que entró",
+   "como_se_anima": "Círculo rojo pulsante que aparece sobre el agua"
+  },
+  {
+   "s": 17,
+   "tipo": "círculo",
+   "que_muestra": "Entrada al túnel oculto dentro del acantilado",
+   "como_se_anima": "Círculo rojo parpadeante"
+  },
+  {
+   "s": 38,
+   "tipo": "etiqueta/badge",
+   "que_muestra": "Nombre y edad del protagonista",
+   "como_se_anima": "Caja rectangular con texto que entra desde el lateral"
+  },
+  {
+   "s": 152,
+   "tipo": "contador",
+   "que_muestra": "Número de escalones subidos hacia la superficie (hasta 145)",
+   "como_se_anima": "Dígitos numéricos que cambian rápidamente aumentando conforme sube"
+  }
+ ],
+ "estudio_o_cifra": "Cita '145 escalones', '2 años de excavación con 2 hombres y 2 herramientas', '90 años antes' y '24 años de edad del surfista'. Se presentan integrados con badges gráficos y un contador numérico en tiempo real.",
+ "estructura_retencion": "historia",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "¿Sobrevivirá el surfista atrapado dentro de una cueva marina sin salida aparente?",
+   "s_cierra": 215
+  },
+  {
+   "s_abre": 36,
+   "promesa": "¿A dónde lleva el misterioso túnel artificial excavado en la roca?",
+   "s_cierra": 159
+  },
+  {
+   "s_abre": 201,
+   "promesa": "¿Le abrirán la puerta trasera cerrada o morirá atrapado a oscuras?",
+   "s_cierra": 214
+  }
+ ],
+ "cierre_cta": "Cierra con una reflexión épica de contraste ('Dos hombres cavaron ese túnel para bajar turistas al mar; Lyle Smith lo usó en sentido contrario para salvar su vida, 145 escalones arriba en la oscuridad'). No pide like ni suscripción.",
+ "estilo_visual": "Animación 2D esquemática estilo infografía narrativa / cut-out plano con cortes transversales del terreno, iluminación focal con partículas de polvo y paleta de marrones terrosos y azules marinos.",
+ "por_que_funciona": "1) 0:01: Inmersión inmediata en una situación de peligro vital extremo (arrastrado por una ola dentro de una cueva rocosa) sin introducciones lentas.\n2) 0:37: Giro narrativo inesperado con misterio arqueológico ('encontró un túnel hecho por humanos dentro de la roca'), que cambia la historia de mera supervivencia a enigma histórico.\n3) 1:52: Gamificación del suspense con el contador '145 escalones', que cuantifica la tensión física del ascenso metro a metro.",
+ "replicable_en_animacion": "Uso de vista en corte transversal (sección arquitectónica/geológica) para ilustrar una ruta o rescate, combinado con un contador visual de metros/pasos superados para mantener la progresión dramática.",
+ "metodo_viral": "Gancho de supervivencia extrema + historia de misterio arquitectónico revelada en corte transversal + tensión cuantificada paso a paso con desenlace triunfal. En escalada: abrir con un escalador atrapado en una grieta ciega, mostrar la sección de la pared revelando un escape oculto (un túnel o repisa desconocida) y añadir un contador de metros restantes hasta salir a la cima.",
+ "_modelo": "models/gemini-3.8-flash"
+}

@@ -1,0 +1,163 @@
+{
+ "fotograma_0": "Plano general del espacio exterior en tonos azul oscuro y negro estrellado. A la izquierda aparece el Sol como una esfera dorada brillante con halo de luz, y a la derecha el planeta Tierra azul con continentes verdes. Entre ambos viaja un haz de puntos amarillos (fotones). En la parte superior hay un menú interactivo horizontal con capítulos ('8 MINUTOS | ÓRBITA | NOCHE | FRÍO | PLANTAS | COMIDA | MAR | UN AÑO | AIRE | ¿PASARÁ?') y abajo a la derecha la marca de agua 'pordentro.origen'.",
+ "gancho_voz": "¿Qué pasaría si el Sol se apagara ahora mismo? (0:03)",
+ "gancho_texto": "¿y si se apagara?",
+ "primeros_3s": "En el segundo 0 se ve el Sol enviando luz hacia la Tierra. En el segundo 1 aparece el texto amarillo '¿y si se apagara?'. En el segundo 2 el Sol desaparece de golpe dejando solo un círculo discontinuo vacío, mientras los fotones ya emitidos siguen su viaje en línea recta hacia la Tierra.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Esquema Sol-Tierra con haz de luz en el espacio",
+   "texto_pantalla": "¿y si se apagara?",
+   "movimiento": "El Sol se apaga y queda un trazo discontinuo"
+  },
+  {
+   "s": 5,
+   "que_se_ve": "Tierra con un muñeco de palo que mira el móvil ajeno a lo ocurrido",
+   "texto_pantalla": "8 minutos sin enterarte / tú, de día / el Sol ya no está",
+   "movimiento": "El haz de luz restante sigue avanzando hacia la Tierra"
+  },
+  {
+   "s": 15,
+   "que_se_ve": "Menú comparativo de tres candidatos a sobrevivir: plantas, humanos, bacterias",
+   "texto_pantalla": "¿quién aguanta? / plantas / nosotros / bacterias",
+   "movimiento": "Aparecen iconos secuencialmente y se tacha a los humanos con una cruz roja"
+  },
+  {
+   "s": 24,
+   "que_se_ve": "El Sol con termómetro a +15 °C y escala de distancia a la Tierra",
+   "texto_pantalla": "LAS REGLAS / 150 millones de km / más de 1 millón de Tierras",
+   "movimiento": "Cientos de mini Tierras llenan el interior del Sol para mostrar la escala"
+  },
+  {
+   "s": 45,
+   "que_se_ve": "Cuenta atrás numérica gigante 3, 2, 1 y apagado definitivo",
+   "texto_pantalla": "3, 2, 1 / 00:00 min",
+   "movimiento": "El Sol desaparece y el cronómetro de la esquina empieza a correr"
+  },
+  {
+   "s": 65,
+   "que_se_ve": "Diagrama de velocidad de la luz y gravedad viajando en paralelo",
+   "texto_pantalla": "8 min 20 s / la luz: lo más rápido que existe / llegaron a la vez",
+   "movimiento": "Flechas de luz y gravedad avanzan hacia la Tierra sincronizadas"
+  },
+  {
+   "s": 97,
+   "que_se_ve": "La Tierra perdiendo su órbita y saliendo disparada por la tangente",
+   "texto_pantalla": "la luz se va / el tirón del Sol / se suelta: sale recta / 30 km por segundo",
+   "movimiento": "La Tierra se sale de la trayectoria circular y vuela en línea recta como una piedra al soltar la cuerda"
+  },
+  {
+   "s": 142,
+   "que_se_ve": "Vista desde la superficie terrestre hacia el cielo nocturno y la Luna apagándose",
+   "texto_pantalla": "la noche más negra / la Luna se apaga 1 segundo después / Júpiter +1 hora brillando",
+   "movimiento": "La Luna se desvanece; Júpiter permanece un rato como vela y luego la Vía Láctea ilumina el cielo"
+  },
+  {
+   "s": 189,
+   "que_se_ve": "Llegada del frío progresivo en la Tierra con termómetro descendiendo",
+   "texto_pantalla": "empieza el frío / bajo cero / Sevilla / Río de Janeiro / adiós al tiempo que conoces",
+   "movimiento": "Líneas de calor escapando al espacio, congelación de ríos y cese de lluvias"
+  },
+  {
+   "s": 232,
+   "que_se_ve": "Diagrama de fotosíntesis de una planta deteniéndose",
+   "texto_pantalla": "las primeras: las plantas / FOTOSÍNTESIS / azúcar = su comida",
+   "movimiento": "El rayo de luz cesa y el icono del cubo de azúcar parpadea con cruces rojas"
+  },
+  {
+   "s": 279,
+   "que_se_ve": "Diagrama de cadena trófica cayendo como fichas de dominó",
+   "texto_pantalla": "una cadena de dominó / conejo, zorro, lince, águila",
+   "movimiento": "Las fichas caen en cascada de izquierda a derecha tras secarse la hierba"
+  },
+  {
+   "s": 322,
+   "que_se_ve": "Corte transversal del océano congelándose por capas",
+   "texto_pantalla": "el agua de arriba se congela / el hielo, como una manta / chimeneas del fondo del mar",
+   "movimiento": "Capa gruesa de hielo se forma arriba mientras fuentes hidrotermales emiten calor y minerales abajo"
+  },
+  {
+   "s": 412,
+   "que_se_ve": "Planeta a -73 °C tras un año; refugios subterráneos y submarino nuclear",
+   "texto_pantalla": "UN AÑO SIN SOL / -73 °C / Islandia / refugio bajo tierra / submarino nuclear",
+   "movimiento": "Corte de casas con geotermia, invernaderos artificiales y submarino iluminado bajo el hielo"
+  },
+  {
+   "s": 453,
+   "que_se_ve": "Gases de la atmósfera (N2, O2) enfriándose hasta licuarse y nevar",
+   "texto_pantalla": "el oxígeno se vuelve líquido... y después, sólido / lloverían gotas de oxígeno",
+   "movimiento": "Moléculas de gas caen al suelo en forma de gotas y luego nieve sólida a -240 °C"
+  },
+  {
+   "s": 518,
+   "que_se_ve": "Explicación realista del futuro solar: combustión de hidrógeno, gigante roja y enana blanca",
+   "texto_pantalla": "tranquilo: no va a pasar / 5.000 millones de años / una gigante roja / enana blanca",
+   "movimiento": "El Sol se expande devorando planetas interiores y luego colapsa en un núcleo diminuto"
+  },
+  {
+   "s": 548,
+   "que_se_ve": "Regreso al presente, humano mirando el Sol recibiendo luz de 8 minutos",
+   "texto_pantalla": "miras al Sol y ves el pasado / 150 millones de km hasta ti / SUSCRÍBETE",
+   "movimiento": "Línea de fotones conectando el Sol con los ojos del personaje; transición a tarjeta final de suscripción"
+  }
+ ],
+ "cambios_por_10s": 4,
+ "graficos": [
+  {
+   "s": 0,
+   "tipo": "barra de menú / capítulos",
+   "que_muestra": "Fases temáticas de la simulación (8 minutos, órbita, frío, mar, aire...)",
+   "como_se_anima": "Se ilumina el capítulo activo a medida que progresa el relato"
+  },
+  {
+   "s": 24,
+   "tipo": "termómetro digital",
+   "que_muestra": "Temperatura media global del planeta",
+   "como_se_anima": "Columna de mercurio baja gradualmente desde +15 °C hasta -240 °C"
+  },
+  {
+   "s": 46,
+   "tipo": "contador temporal",
+   "que_muestra": "Tiempo transcurrido desde el apagón (minutos, días, meses, 1 año)",
+   "como_se_anima": "Números digitales van sumando tiempo en tiempo real"
+  },
+  {
+   "s": 289,
+   "tipo": "diagrama de dominó / flujo",
+   "que_muestra": "Colapso de las redes alimentarias",
+   "como_se_anima": "Fichas rectangulares caen sucesivamente una sobre otra"
+  },
+  {
+   "s": 331,
+   "tipo": "diagrama de capas",
+   "que_muestra": "Efecto manta del hielo marino y calor geotérmico del núcleo",
+   "como_se_anima": "Capa azul clara de hielo se ensancha arriba mientras flechas naranjas suben desde el manto"
+  }
+ ],
+ "estudio_o_cifra": "Cita el descubrimiento astronómico de 2017 sobre la colisión de estrellas de neutrones para validar que las ondas gravitacionales viajan a la velocidad de la luz; cifras de velocidad terrestre (30 km/s o 100.000 km/h), distancias astronómicas (150M km al Sol, 1.000M km de deriva en 1 año) y temperaturas criogénicas (-73 °C al año, -200 °C licuación de gases, -240 °C final). Se presentan con rótulos minimalistas integrados en la animación y comparaciones cotidianas (como una piedra en una honda, el peor invierno de la Antártida).",
+ "estructura_retencion": "escalada",
+ "bucles": [
+  {
+   "s_abre": 20,
+   "promesa": "¿Quién ganaría la carrera por sobrevivir entre plantas, nosotros y bacterias?",
+   "s_cierra": 411
+  },
+  {
+   "s_abre": 7,
+   "promesa": "Durante 8 minutos no te enterarías de nada: ¿por qué?",
+   "s_cierra": 65
+  },
+  {
+   "s_abre": 309,
+   "promesa": "¿Qué pasará con los océanos y la atmósfera cuando el frío sea total?",
+   "s_cierra": 440
+  }
+ ],
+ "cierre_cta": "Cierra con una reflexión poética ('cada vez que miras al Sol estás viendo el pasado...') y muestra una cartela limpia: 'SUSCRÍBETE / cada día te cuento de dónde viene algo que das por hecho / pordentro.origen'.",
+ "estilo_visual": "Animación gráfica 2D minimalista de estilo 'Kurzgesagt simplificado' sobre fondo espacial azul medianoche estrellado, con muñecos de palo expresivos, tipografía sans-serif redondeada en blanco y amarillo, y transiciones directas sin cortes abruptos.",
+ "por_que_funciona": "1. Minuto 0:05: Rompe la intuición inmediata del espectador al afirmar que durante 8 minutos seguirías en el día mirando el móvil sin enterarte de nada, obligando a ver la explicación física.\n2. Minuto 1:40: La analogía física de la cuerda y la piedra para explicar la pérdida repentina de la gravedad solar transforma un concepto abstracto de astrofísica en algo táctil e intuitivo.\n3. Minuto 5:25: El giro del océano actuando como aislante térmico y las fuentes hidrotermales introduce esperanza científica inesperada dentro de un escenario puramente catastrófico, manteniendo la tensión narrativa viva.",
+ "replicable_en_animacion": "El uso de un contador cronológico/termómetro permanente en la esquina inferior y una barra de progreso capitulada arriba para estructurar visualmente un proceso largo paso a paso (ejemplo: cronómetro de fatiga muscular o medidor de carga en los tendones durante una escalada).",
+ "metodo_viral": "Formula: Gancho de hipótesis límite contraintuitiva + narrativa en escalada cronológica con indicadores visuales constantes (contador/termómetro) + cierre poético reflexivo. Ejemplo para escalada: ¿Qué le pasa a tu cuerpo si te cuelgas de una regleta de 4 mm sin calentar? (0s: no sientes nada -> 5s: deformación del colágeno -> 15s: colapso de la polea A2 -> cronología segundo a segundo con animación interna del dedo y medidor de tensión en Newtons).",
+ "graficos_adicionales": null,
+ "_modelo": "models/gemini-3.8-flash"
+}

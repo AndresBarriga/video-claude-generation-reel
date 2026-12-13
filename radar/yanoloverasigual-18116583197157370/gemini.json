@@ -1,0 +1,162 @@
+{
+ "fotograma_0": "Plano medio de una multitud de dibujos animados en un concierto bajo luces moradas; en el centro, una chica con camiseta amarilla a quien se le resbala el teléfono móvil de la mano; texto superior 'Si se te cae' y subtítulo central 'SE TE CAE EL MÓVIL'.",
+ "gancho_voz": "Si se te cae el móvil en un concierto, no te agaches. (termina en 00:02)",
+ "gancho_texto": "SE TE CAE EL MÓVIL / NO TE AGACHES",
+ "primeros_3s": "En 0s se resbala el móvil de la mano de la chica y cae destellando al suelo; en 1s la gente mira con sorpresa mientras el móvil brilla en el suelo; en 2s la chica se agacha a cogerlo, aparece una cruz roja animada (✗) y el cartel 'NO TE AGACHES'.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Multitud en concierto, a la protagonista se le cae el móvil al suelo",
+   "texto_pantalla": "SE TE CAE EL MÓVIL",
+   "movimiento": "El teléfono cae de la mano al suelo con chispas de impacto"
+  },
+  {
+   "s": 2,
+   "que_se_ve": "La chica se agacha a por el teléfono entre las piernas de la gente",
+   "texto_pantalla": "NO TE AGACHES",
+   "movimiento": "La chica flexiona rodillas hasta el suelo mientras aparece un aspa roja"
+  },
+  {
+   "s": 5,
+   "que_se_ve": "Dos personas detrás son empujadas y caen sobre ella",
+   "texto_pantalla": "¡TE CAEN ENCIMA!",
+   "movimiento": "Flechas rojas señalan a los vecinos que colapsan encima de la chica"
+  },
+  {
+   "s": 8,
+   "que_se_ve": "Plano general de toda la multitud balanceándose como marea",
+   "texto_pantalla": "LA MULTITUD ES UNA OLA",
+   "movimiento": "Toda la fila oscila lateralmente siguiendo una flecha roja horizontal"
+  },
+  {
+   "s": 10,
+   "que_se_ve": "Primer plano de la chica atrapada en el suelo en peligro",
+   "texto_pantalla": "NADIE PUEDE PARAR",
+   "movimiento": "Destellos de alerta roja en su cabeza mientras la multitud la aplasta"
+  },
+  {
+   "s": 12,
+   "que_se_ve": "Línea temporal alternativa: la chica se mantiene de pie",
+   "texto_pantalla": "QUÉDATE DE PIE",
+   "movimiento": "Transición limpia, la chica erguida mirando al frente"
+  },
+  {
+   "s": 14,
+   "que_se_ve": "La chica aparta con las manos a los acompañantes para generar espacio",
+   "texto_pantalla": "PIDE HUECO",
+   "movimiento": "Aparece una flecha bidireccional verde ensanchando el hueco"
+  },
+  {
+   "s": 16,
+   "que_se_ve": "La chica arrastra el móvil hacia sí usando la zapatilla",
+   "texto_pantalla": "ACÉRCALO CON EL PIE",
+   "movimiento": "Círculo verde de puntos delimitando la zona segura mientras mueve el pie"
+  },
+  {
+   "s": 17,
+   "que_se_ve": "La masa vuelve a apretar lateralmente",
+   "texto_pantalla": "SI APRIETA...",
+   "movimiento": "Flechas rojas empujan desde ambos extremos hacia el centro"
+  },
+  {
+   "s": 18,
+   "que_se_ve": "Chica cruza los brazos contra el pecho como defensa",
+   "texto_pantalla": "BRAZOS DE BOXEADOR",
+   "movimiento": "Círculo verde protector resalta la cavidad torácica para asegurar aire"
+  },
+  {
+   "s": 21,
+   "que_se_ve": "La chica decide ignorar el móvil en el suelo si hay mucho caos",
+   "texto_pantalla": "SI NO SE PUEDE, DÉJALO",
+   "movimiento": "Los vecinos saltan y cantan mientras el móvil sigue en el piso"
+  },
+  {
+   "s": 23,
+   "que_se_ve": "La multitud se marcha hacia los lados dejando el recinto vacío",
+   "texto_pantalla": "LO RECOGES AL FINAL",
+   "movimiento": "Las figuras de los lados salen del encuadre y la chica queda a solas con su teléfono"
+  },
+  {
+   "s": 25,
+   "que_se_ve": "El grupo de personajes alza el móvil celebrando",
+   "texto_pantalla": "COMENTA KIT",
+   "movimiento": "Levantan el brazo mostrando el teléfono hacia la cámara"
+  }
+ ],
+ "cambios_por_10s": 7,
+ "graficos": [
+  {
+   "s": 2,
+   "tipo": "✗/✓",
+   "que_muestra": "Cruz roja de prohibición al agacharse",
+   "como_se_anima": "Aparece con efecto pop y tiembla"
+  },
+  {
+   "s": 6,
+   "tipo": "flecha",
+   "que_muestra": "Flechas rojas diagonales indicando empujón desde atrás",
+   "como_se_anima": "Aparecen señalando la dirección de la caída"
+  },
+  {
+   "s": 7,
+   "tipo": "✗/✓",
+   "que_muestra": "Cruz roja inferior cuando quedan sepultados",
+   "como_se_anima": "Aparece fija bajo el montón"
+  },
+  {
+   "s": 8,
+   "tipo": "flecha",
+   "que_muestra": "Flecha roja horizontal larga mostrando movimiento de marea de la multitud",
+   "como_se_anima": "Se expande de izquierda a derecha"
+  },
+  {
+   "s": 10,
+   "tipo": "medidor sobre el cuerpo",
+   "que_muestra": "Ondas concéntricas rojas de alarma en la cabeza de la chica",
+   "como_se_anima": "Pulsación intermitente"
+  },
+  {
+   "s": 14,
+   "tipo": "flecha",
+   "que_muestra": "Flecha bidireccional verde entre hombros",
+   "como_se_anima": "Se estira hacia ambos lados separando a las personas"
+  },
+  {
+   "s": 15,
+   "tipo": "diagrama",
+   "que_muestra": "Círculo de línea discontinua verde en el suelo",
+   "como_se_anima": "Gira suavemente delimitando el espacio seguro de recuperación"
+  },
+  {
+   "s": 17,
+   "tipo": "flecha",
+   "que_muestra": "Flechas rojas laterales comprimiendo al grupo",
+   "como_se_anima": "Presionan hacia el interior"
+  },
+  {
+   "s": 19,
+   "tipo": "medidor sobre el cuerpo",
+   "que_muestra": "Círculo concéntrico verde sobre los pulmones/pecho",
+   "como_se_anima": "Pulso continuo simulando reserva de aire"
+  }
+ ],
+ "estudio_o_cifra": null,
+ "estructura_retencion": "error→consecuencia→solución",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Qué hacer si se te cae el teléfono en una multitud sin morir aplastado",
+   "s_cierra": 24
+  }
+ ],
+ "cierre_cta": "Llamada a la acción directa ofreciendo una plantilla/kit de animación: 'Si quieres hacer vídeos como este, comenta KIT' con la palabra KIT destacada en amarillo.",
+ "estilo_visual": "Animación 2D cutout / rig digital con contornos negros gruesos, fondo nocturno morado con focos de concierto, personajes simplificados y elementos gráficos de advertencia en rojo y verde de alto contraste.",
+ "por_que_funciona": [
+  "00:00: Muestra un miedo universal y cotidiano (perder el móvil en un concierto) en el primer segundo, captando empatía y atención instantánea.",
+  "00:06: La dramatización extrema del error (la chica sepultada y asfixiada) genera impacto visceral y urgencia por conocer la solución.",
+  "00:16: Ofrece instrucciones motrices precisas, insólitas pero lógicas (moverlo con el pie en lugar de agacharse, brazos de boxeador para tener caja torácica protegida)."
+ ],
+ "replicable_en_animacion": "Uso de flechas de fuerza física sobre los personajes (vectores de empuje o tracción) combinadas con halos/círculos de zona segura en el cuerpo o suelo para explicar protocolos de seguridad de forma visual sin necesidad de palabras complejas.",
+ "metodo_viral": "Situación cotidiana de alto riesgo + dramatización de la reacción instintiva errónea + protocolo paso a paso en semáforo (rojo/verde) + CTA con palabra clave automatizada. En escalada: 'Si se te cae la cuerda/asegurador en pared, no te lances a cogerlo' -> mostrar la caída por desequilibrio (rojo) -> protocolo seguro de autobloqueo y reunión (verde) -> 'Comenta ROPE para ver el protocolo de rescate'.",
+ "_modelo": "models/gemini-3.8-flash"
+}

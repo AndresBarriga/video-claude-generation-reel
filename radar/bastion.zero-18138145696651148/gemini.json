@@ -1,0 +1,103 @@
+{
+ "fotograma_0": "Plano frontal animado de un inodoro con una caca cayendo. Texto 'CON' en la parte superior. Estilo cómic en tonos azules y marrones.",
+ "gancho_voz": "¿Qué haces con la caca si una emergencia te deja sin agua en casa? (00:03)",
+ "gancho_texto": "¿QUÉ HACES CON LA CACA SI UNA EMERGENCIA TE DEJA SIN AGUA EN CASA?",
+ "primeros_3s": "0s: Caca cae al inodoro con texto 'CON'. 1s: Inodoro lleno de agua con texto 'UNA EMERGENCIA'. 2s: Texto cambia a 'TE DEJA SIN'. 3s: Vista traslúcida de la cisterna con texto 'EN CASA?'.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Inodoro animado en plano frontal.",
+   "texto_pantalla": "¿QUÉ HACES CON LA CACA SI UNA EMERGENCIA TE DEJA SIN AGUA EN CASA?",
+   "movimiento": "Caída de elementos y cambio dinámico de palabras."
+  },
+  {
+   "s": 3,
+   "que_se_ve": "Corte transversal de cisterna de inodoro.",
+   "texto_pantalla": "TIENES UNA SOLA DESCARGA LA CISTERNA SE VACÍA Y YA NO SE VUELVE A LLENAR",
+   "movimiento": "Mecanismo de vaciado animado y cruz roja de fallo."
+  },
+  {
+   "s": 8,
+   "que_se_ve": "Inodoro desbordado con bacterias y moscas.",
+   "texto_pantalla": "USANDO EL VÁTER Y SE CONVIERTE DE ENFERMEDADES",
+   "movimiento": "Rebose de desecho y animación de moscas y virus."
+  },
+  {
+   "s": 13,
+   "que_se_ve": "Cubo naranja sobre fondo de mapa topográfico.",
+   "texto_pantalla": "LA SOLUCIÓN UN RETRETE SECO UN CUBO O TU VÁTER CON DENTRO",
+   "movimiento": "Aparición del cubo e inserción de bolsas plásticas."
+  },
+  {
+   "s": 19,
+   "que_se_ve": "Vertido de absorbente sobre el cubo.",
+   "texto_pantalla": "CADA VEZ UNA CAPA DE ARENA DE GATO SERRÍN O TIERRA EVITA EL OLOR Y LAS MOSCAS",
+   "movimiento": "Vertido de paquete de arena y eliminación de moscas."
+  },
+  {
+   "s": 25,
+   "que_se_ve": "Bolsa anudada trasladándose a cubo verde con tapa.",
+   "texto_pantalla": "CUANDO ESTÉ A MEDIAS LA CIERRAS A OTRO CUBO CON TAPA",
+   "movimiento": "Cierre de bolsa y desplazamiento hacia el contenedor secundario."
+  },
+  {
+   "s": 30,
+   "que_se_ve": "Casa, pozo, río y camión de basura.",
+   "texto_pantalla": "ESE CUBO FUERA DE CASA Y LEJOS DE O RÍOS HASTA LA LA RECOGIDA DE BASURA",
+   "movimiento": "Líneas de medida de distancia y llegada del camión."
+  },
+  {
+   "s": 35,
+   "que_se_ve": "Botella de plástico junto al cubo.",
+   "texto_pantalla": "¿Y EL PIS? APARTE EN UNA BOTELLA ASÍ EL CUBO APENAS HUELE",
+   "movimiento": "Colocación de botella y reducción de vapores de olor."
+  },
+  {
+   "s": 41,
+   "que_se_ve": "Resumen de materiales necesarios.",
+   "texto_pantalla": "EN UNA CATASTRÓFE EL VÁTER NO TE SALVA TE SALVA UN CUBO UNAS BOLSAS Y ARENA DE GATO",
+   "movimiento": "Tachado del inodoro y presentación de kit de supervivencia."
+  }
+ ],
+ "cambios_por_10s": 9,
+ "graficos": [
+  {
+   "s": 7,
+   "tipo": "✗/✓",
+   "que_muestra": "Fallo en la recarga del mecanismo de la cisterna.",
+   "como_se_anima": "Aparición de una X roja sobre la boya."
+  },
+  {
+   "s": 32,
+   "tipo": "diagrama",
+   "que_muestra": "Distancia de seguridad desde la vivienda a fuentes de agua.",
+   "como_se_anima": "Línea de cotas con flechas indicando separación."
+  },
+  {
+   "s": 43,
+   "tipo": "✗/✓",
+   "que_muestra": "Inutilidad del inodoro convencional en emergencia.",
+   "como_se_anima": "Aparición de una X roja grande sobre el inodoro."
+  }
+ ],
+ "estudio_o_cifra": null,
+ "estructura_retencion": "error→consecuencia→solución",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Saber qué hacer con los residuos higiénicos sin agua corriente",
+   "s_cierra": 14
+  },
+  {
+   "s_abre": 35,
+   "promesa": "Solución para la gestión separada de la orina",
+   "s_cierra": 40
+  }
+ ],
+ "cierre_cta": "Muestra un resumen visual del kit básico de evacuación seca (cubo, bolsas y arena de gato). No solicita acción explícita.",
+ "estilo_visual": "Animación 2D tipo cómic con contornos marcados, sombreados por líneas paralelas y fondo continuo de mapa topográfico.",
+ "por_que_funciona": "00:01 Capta la atención de inmediato planteando un problema escatológico y urgente en una situación de crisis doméstica. 00:10 Genera tensión mostrando visualmente el riesgo biológico de usar un váter atascado. 00:20 Proporciona pasos simples y realizables con materiales cotidianos para resolver el problema.",
+ "replicable_en_animacion": "Diagrama en corte transversal con animaciones explicativas paso a paso de los fallos o mecánicas internas del material técnico.",
+ "metodo_viral": "Pregunta de crisis extrema + demostración de consecuencias catastróficas + solución en pasos sencillos. Ejemplo: animación que muestra qué ocurre si falla un anclaje de escalada, las consecuencias de una mal montaje y el procedimiento correcto de respaldo.",
+ "_modelo": "models/gemini-3.6-flash"
+}

@@ -1,0 +1,110 @@
+{
+ "fotograma_0": "Plano vertical fondo negro con interfaz HUD tecnológica en tonos verde neón y amarillo. Texto principal: 'CONSTRUYE TU PROPIO J.A.R.V.I.S.'. Núcleo esférico luminoso en el centro.",
+ "gancho_voz": "Construye tu propio Jarvis en un fin de semana. (0:02)",
+ "gancho_texto": "CONSTRUYE TU PROPIO J.A.R.V.I.S. en un fin de semana 9 PASOS",
+ "primeros_3s": "0s: Título principal en pantalla. 1s: Aparece subtítulo 'en un fin de semana'. 2s: Aparece etiqueta destacada '9 PASOS' y la voz anuncia la estructura.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Título de portada y esfera central con anillo holográfico.",
+   "texto_pantalla": "CONSTRUYE TU PROPIO J.A.R.V.I.S. en un fin de semana 9 PASOS",
+   "movimiento": "Animación de brillo en el núcleo y aparición de etiquetas de texto."
+  },
+  {
+   "s": 3,
+   "que_se_ve": "Paso 1: Opciones de hardware para alojar al agente.",
+   "texto_pantalla": "PASO 1 / Dale una casa / Portátil viejo / Mac mini / Servidor en la nube",
+   "movimiento": "Aparición secuencial de iconos de hardware."
+  },
+  {
+   "s": 8,
+   "que_se_ve": "Paso 2: Selección de modelos de IA.",
+   "texto_pantalla": "PASO 2 / Elige el modelo / Claude / GPT / Gemini",
+   "movimiento": "Despliegue de tarjetas de modelos de IA."
+  },
+  {
+   "s": 12,
+   "que_se_ve": "Paso 3: Instalación del agente de IA.",
+   "texto_pantalla": "PASO 3 / Instala un agente / Hermes Agent / OpenClaw",
+   "movimiento": "Iconos conectándose al núcleo mediante flechas."
+  },
+  {
+   "s": 18,
+   "que_se_ve": "Paso 4: Archivo de contexto del negocio/usuario.",
+   "texto_pantalla": "PASO 4 / Enséñale quién eres / PERFIL.md",
+   "movimiento": "Checklist marcando opciones en verde."
+  },
+  {
+   "s": 22,
+   "que_se_ve": "Paso 5: Integración de herramientas de trabajo.",
+   "texto_pantalla": "PASO 5 / Tus herramientas / Correo / Calendario / Navegador",
+   "movimiento": "Iconos integrándose en la órbita del sistema."
+  },
+  {
+   "s": 26,
+   "que_se_ve": "Paso 6: Sistema de memoria persistente.",
+   "texto_pantalla": "PASO 6 / Dale memoria",
+   "movimiento": "Etiquetas de contexto flotantes enlazándose al núcleo."
+  },
+  {
+   "s": 29,
+   "que_se_ve": "Paso 7: Habilidades y comandos personalizados.",
+   "texto_pantalla": "PASO 7 / Añádele skills / /presupuesto / /informe",
+   "movimiento": "Comandos tipo consola generando tarjetas de tareas."
+  },
+  {
+   "s": 34,
+   "que_se_ve": "Paso 8: Canales de mensajería y síntesis de voz.",
+   "texto_pantalla": "PASO 8 / Canales y voz / Telegram / WhatsApp / ElevenLabs",
+   "movimiento": "Entrada de aplicaciones de chat y audio."
+  },
+  {
+   "s": 38,
+   "que_se_ve": "Paso 9: Interfaz y acabado estilo Jarvis.",
+   "texto_pantalla": "PASO 9 / El toque Jarvis / Claude Code / EN LÍNEA",
+   "movimiento": "Activación del indicador 'EN LÍNEA' y simulación de chat."
+  },
+  {
+   "s": 49,
+   "que_se_ve": "Pantalla final de llamada a la acción con avatar animado.",
+   "texto_pantalla": "Comenta JARVIS y te mando la guía paso a paso / @oscarboix.ia",
+   "movimiento": "Simulación de escritura de palabra clave en cajetín."
+  }
+ ],
+ "cambios_por_10s": 14,
+ "graficos": [
+  {
+   "s": 2,
+   "tipo": "medidor",
+   "que_muestra": "Barra circular de progreso por pasos y porcentaje.",
+   "como_se_anima": "El arco verde avanza según progresa la numeración (1/9 a 9/9)."
+  },
+  {
+   "s": 19,
+   "tipo": "diagrama",
+   "que_muestra": "Lista de verificación PERFIL.md.",
+   "como_se_anima": "Las casillas se van marcando secuencialmente."
+  },
+  {
+   "s": 22,
+   "tipo": "diagrama",
+   "que_muestra": "Órbita holográfica central con nodos conectados.",
+   "como_se_anima": "Los iconos de apps se incrustan progresivamente alrededor del núcleo."
+  }
+ ],
+ "estudio_o_cifra": null,
+ "estructura_retencion": "lista",
+ "bucles": [
+  {
+   "s_abre": 2,
+   "promesa": "Construir un Jarvis funcional en 9 pasos durante el fin de semana.",
+   "s_cierra": 42
+  }
+ ],
+ "cierre_cta": "Muestra un avatar en caricatura pidiendo comentar la palabra clave 'JARVIS' para enviar la guía paso a paso por mensaje privado, e invita a seguir la cuenta.",
+ "estilo_visual": "Animación gráfica 2D/HUD estilo UI futurista tipo Iron Man. Fondo oscuro (#0A0A0A) con acentos neón verde (#CCFF00) y amarillo.",
+ "por_que_funciona": "0:01 - Gancho directo que promete un resultado complejo (Jarvis) en poco tiempo (fin de semana). 0:03 - Formato de tutorial por pasos muy visual y dinámico que mantiene la atención. 0:43 - Demostración del resultado final funcionando como el personaje de ficción de referencia.",
+ "replicable_en_animacion": "Formato de infografía HUD dinámica con barra circular de progreso y acumulación incremental de elementos gráficos alrededor de un personaje central.",
+ "metodo_viral": "Gancho de deseo aspiracional + lista numerada ultradinámica con componentes que se van sumando + CTA automático por palabra clave. Ejemplo escalada: 'Prepara tu primer viaje de escalada en 5 pasos (equipo, croquis, logística) comentando VIAJE'.",
+ "_modelo": "models/gemini-3.6-flash"
+}

@@ -1,0 +1,182 @@
+{
+ "fotograma_0": "Plano medio de un personaje animado 2D de pelo castaño y camiseta azul sobre una plataforma circular luminosa en un fondo oscuro con cuadrícula técnica. A la derecha, un panel tipo interfaz de videojuego titulado 'CREAR PERSONAJE / Hombre ideal'. Texto en blanco arriba a la izquierda: '¿Sabías'.",
+ "gancho_voz": "¿Sabías que para ser el hombre ideal de una mujer se necesita ser... (termina en el segundo 0:03 con la primera cualidad 'alto')",
+ "gancho_texto": "¿Sabías que para ser el hombre ideal de una mujer se necesita ser...",
+ "primeros_3s": "Segundo 0: aparece el personaje base y el menú de creación. Segundo 1: un cursor interactúa con el menú subiendo el nivel de 'MÚSCULO'. Segundo 2: el personaje cambia instantáneamente de apariencia (gana brazos musculosos, barba y sudor) y el cursor sube 'ALTURA'. Segundo 3: el personaje se estira hacia arriba alcanzando el nivel 'MÁX' y aparece un contador en la esquina inferior izquierda marcando 'REQUISITOS: 1'.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Pantalla de creación de personaje con avatar masculino y deslizadores",
+   "texto_pantalla": "¿Sabías que para ser el hombre ideal de una mujer",
+   "movimiento": "Cursor moviendo barras de ajuste"
+  },
+  {
+   "s": 4,
+   "que_se_ve": "El personaje se estira y crece en altura",
+   "texto_pantalla": "ser alto,",
+   "movimiento": "El personaje se alarga hacia arriba"
+  },
+  {
+   "s": 5,
+   "que_se_ve": "Personaje flexionando bíceps gigantes",
+   "texto_pantalla": "musculoso,",
+   "movimiento": "Bíceps pulsando y personaje sonriendo"
+  },
+  {
+   "s": 6,
+   "que_se_ve": "Personaje abriéndose la camisa mostrando pecho peludo",
+   "texto_pantalla": "pecho peludo,",
+   "movimiento": "Apertura de camisa hacia el espectador"
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Primer plano de la cara con barba tupida y sonrisa brillante",
+   "texto_pantalla": "barba perfecta, sonrisa bonita,",
+   "movimiento": "Destello en los dientes y guiño"
+  },
+  {
+   "s": 9,
+   "que_se_ve": "Personaje cantando con un micrófono antiguo colgante",
+   "texto_pantalla": "voz de locutor,",
+   "movimiento": "Micrófono oscila y el personaje canta"
+  },
+  {
+   "s": 10,
+   "que_se_ve": "Personaje con sombrero de copa y pajarita roja",
+   "texto_pantalla": "elegante,",
+   "movimiento": "Saluda inclinándose ligeramente"
+  },
+  {
+   "s": 11,
+   "que_se_ve": "Personaje peinándose con un ventilador dándole viento",
+   "texto_pantalla": "atractivo,",
+   "movimiento": "Pelo moviéndose con viento y destello"
+  },
+  {
+   "s": 12,
+   "que_se_ve": "Personaje abrazando un osito de peluche rodeado de corazones",
+   "texto_pantalla": "cariñoso,",
+   "movimiento": "Flotan corazones alrededor"
+  },
+  {
+   "s": 13,
+   "que_se_ve": "Personaje haciendo reverencia con bocadillo '¡Usted primero!'",
+   "texto_pantalla": "amable,",
+   "movimiento": "Inclinación de cortesía"
+  },
+  {
+   "s": 17,
+   "que_se_ve": "Personaje asintiendo con bocadillo 'Te entiendo'",
+   "texto_pantalla": "comprensivo,",
+   "movimiento": "Gesto de empatía con la mano"
+  },
+  {
+   "s": 18,
+   "que_se_ve": "Personaje sudando junto a un reloj de pared que avanza rápido",
+   "texto_pantalla": "paciente,",
+   "movimiento": "Manecillas del reloj girando a gran velocidad"
+  },
+  {
+   "s": 19,
+   "que_se_ve": "Personaje con nariz de payaso y confeti cayendo",
+   "texto_pantalla": "divertido,",
+   "movimiento": "Confeti cayendo y salto del personaje"
+  },
+  {
+   "s": 27,
+   "que_se_ve": "Personaje con armadura de caballero medieval y espada",
+   "texto_pantalla": "caballero,",
+   "movimiento": "Alza la espada"
+  },
+  {
+   "s": 28,
+   "que_se_ve": "Ráfaga de profesiones (médico, enfermero, psicólogo, chef, mecánico...)",
+   "texto_pantalla": "médico, enfermero, psicólogo, chef, mecánico, electricista...",
+   "movimiento": "Cambios de ropa y accesorios cada fracción de segundo"
+  },
+  {
+   "s": 56,
+   "que_se_ve": "Personaje transformado en un datáfono/cajero que pide dinero",
+   "texto_pantalla": "cajero automático,",
+   "movimiento": "Pantalla digital parpadea con botones de dinero"
+  },
+  {
+   "s": 100,
+   "que_se_ve": "Personaje pisando una cucaracha con aerosol",
+   "texto_pantalla": "exterminador de cucarachas,",
+   "movimiento": "Acción rápida de pisar"
+  },
+  {
+   "s": 111,
+   "que_se_ve": "Personaje examinando con lupa un bocadillo que dice 'Estoy bien'",
+   "texto_pantalla": "lector de indirectas,",
+   "movimiento": "Lupa moviéndose sobre el texto"
+  },
+  {
+   "s": 112,
+   "que_se_ve": "Personaje con un medidor de humor entre 'BIEN' y 'FATAL'",
+   "texto_pantalla": "detector de cambios de humor,",
+   "movimiento": "Aguja del medidor oscilando bruscamente"
+  },
+  {
+   "s": 127,
+   "que_se_ve": "Personaje intentando domar a una suegra enfurecida con silla y látigo",
+   "texto_pantalla": "domador de suegras,",
+   "movimiento": "La suegra agita el rodillo y el personaje tiembla"
+  },
+  {
+   "s": 136,
+   "que_se_ve": "Personaje con lupa frente a una mujer de brazos cruzados con nube negra",
+   "texto_pantalla": "y, sobre todo, saber exactamente qué le pasa...",
+   "movimiento": "La mujer mira con desprecio mientras el hombre busca pistas"
+  },
+  {
+   "s": 144,
+   "que_se_ve": "Vuelta a la interfaz de creación con un personaje bajo y triste",
+   "texto_pantalla": "Envíaselo a ese amigo que todavía está soltero porque no pasa del primer requisito.",
+   "movimiento": "Aparece un sello rojo de 'REQUISITO 1: ALTO - NO CUMPLE'"
+  }
+ ],
+ "cambios_por_10s": 12,
+ "graficos": [
+  {
+   "s": 1,
+   "tipo": "interfaz/sliders",
+   "que_muestra": "Menú 'CREAR PERSONAJE' con barras de atributos (altura, músculo, etc.)",
+   "como_se_anima": "Un cursor desliza las barras rellenando el nivel"
+  },
+  {
+   "s": 3,
+   "tipo": "contador",
+   "que_muestra": "Caja 'REQUISITOS' con número que sube progresivamente de 1 a 86",
+   "como_se_anima": "El número sube +1 en cada corte visual con una pequeña barra verde progresiva"
+  },
+  {
+   "s": 112,
+   "tipo": "medidor sobre el cuerpo",
+   "que_muestra": "Velocímetro/tacómetro emocional con rango de 'BIEN' a 'FATAL'",
+   "como_se_anima": "La aguja salta de verde a rojo súbitamente"
+  },
+  {
+   "s": 147,
+   "tipo": "✗/✓",
+   "que_muestra": "Cartel rojo con cruz 'REQUISITO 1: ALTO - NO CUMPLE'",
+   "como_se_anima": "Aparece de golpe como un sello de rechazo digital"
+  }
+ ],
+ "estudio_o_cifra": "Contador acumulativo de 1 a 86 requisitos que visualiza la exageración satírica del mensaje.",
+ "estructura_retencion": "escalada",
+ "bucles": [
+  {
+   "s_abre": 1,
+   "promesa": "Descubrir cuántas cosas absurdas se exigen para ser 'el hombre ideal'",
+   "s_cierra": 143
+  }
+ ],
+ "cierre_cta": "Llamada a la acción humorística para compartir: 'Envíaselo a ese amigo que todavía está soltero porque no pasa del primer requisito', reforzado con el sello de fallo en pantalla.",
+ "estilo_visual": "Animación 2D vectorial estilo 'flash' o cómic plano (Puppet animation), con fondos minimalistas (cuadrícula gris y pergamino beige alternados) y múltiples props/disfraces cómicos sobre el mismo personaje.",
+ "por_que_funciona": "1) Ritmo ultrarrápido (segundo 0:28-0:40): la ametralladora de profesiones y cambios cada menos de 1 segundo genera retención hipnótica sin permitir distracciones. 2) Gamificación visual (segundo 0:03): el contador numérico de requisitos activa el sesgo de completismo (el espectador quiere ver hasta qué número absurdo va a llegar). 3) Giro cómico compartible en el CTA (segundo 1:44): transforma una lista satírica de estereotipos en una broma dirigida a amigos ('envíaselo al que no cumple el primer requisito').",
+ "replicable_en_animacion": "Utilizar una interfaz de 'creación de personaje' o 'checklist' con un contador progresivo en pantalla ('Cosas que necesitas para ser un escalador pro / hacer 8a') donde se acumulen de forma exagerada y cómica 50 requisitos ridículos, rematando con que falla en lo más básico.",
+ "metodo_viral": "Gancho de 'lista satírica' estructurado como una escalada cómica de ritmo acelerado (un cambio por segundo) con contador visual progresivo, rematado con un call-to-action dirigido a etiquetar/enviar a un amigo específico. Ejemplo en escalada: '¿Sabías lo que necesitas para encadenar tu primer 7a?' (muestra 40 requisitos absurdos: magnesio importado, 5 pares de pies de gato, dieta cetogénica, grigri de titanio...) y al final: 'Envíaselo a tu colega que no pasa del primer requisito: calentar antes de escalar'.",
+ "_modelo": "models/gemini-3.8-flash"
+}

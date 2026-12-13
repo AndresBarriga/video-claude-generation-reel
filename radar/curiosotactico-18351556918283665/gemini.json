@@ -1,0 +1,132 @@
+{
+ "fotograma_0": "Plano medio-corto animado de un personaje haciendo plancha, con chaleco táctico, texto '¿Qué le pasa a' en parte superior y fondo de habitación nocturna.",
+ "gancho_voz": "¿Qué le pasa a tu barriga si haces plancha 1 minuto al día durante 30 días? (0:04)",
+ "gancho_texto": "¿Qué le pasa a tu barriga si haces plancha 1 minuto al día durante 30 días?",
+ "primeros_3s": "0s: Aparece la pregunta inicial sobre la barriga y la plancha. 1s: Aparece un calendario con el Día 4. 2s: El calendario avanza rápidamente mostrando Día 17 y Día 30 con marcas de progreso.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Personaje haciendo plancha con calendario flotante que avanza días.",
+   "texto_pantalla": "¿Qué le pasa a tu barriga si haces plancha 1 minuto al día durante 30 días?",
+   "movimiento": "El calendario cambia de Día 4 a Día 17 y Día 30."
+  },
+  {
+   "s": 4,
+   "que_se_ve": "Zoom a la zona lumbar del personaje que hace plancha con mala postura.",
+   "texto_pantalla": "Y si te duele la espalda, LUMBAR",
+   "movimiento": "Aparece un círculo rojo vibrante en la lumbar y una flecha roja hacia abajo."
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Personaje en plancha con temporizador de progresión.",
+   "texto_pantalla": "La primera semana 3 × 20 s",
+   "movimiento": "El calendario marca Día 1 a 7 y aparece la fórmula 3x20s."
+  },
+  {
+   "s": 11,
+   "que_se_ve": "Corte anatómico de la pelvis indicando postura correcta e incorrecta.",
+   "texto_pantalla": "3 × 20 s",
+   "movimiento": "Icono ✗ rojo cambia a ✓ verde al bascular la pelvis."
+  },
+  {
+   "s": 14,
+   "que_se_ve": "Personaje temblando y vista esquemática del abdomen.",
+   "texto_pantalla": "",
+   "movimiento": "Líneas de temblor, reloj de alarma animado sobre los abdominales."
+  },
+  {
+   "s": 17,
+   "que_se_ve": "Semana 2 y destaque del músculo transverso.",
+   "texto_pantalla": "2 × 30 s, TRANSVERSO, GRASA ✗",
+   "movimiento": "Músculo transverso se ilumina en rojo con líneas verticales."
+  },
+  {
+   "s": 25,
+   "que_se_ve": "Semana 3 con un gato durmiendo en la espalda del personaje.",
+   "texto_pantalla": "45 s + 15 s",
+   "movimiento": "El gato zozobra suavemente sobre la espalda."
+  },
+  {
+   "s": 30,
+   "que_se_ve": "Semana 4 y escena del personaje levantando el coche en la calle.",
+   "texto_pantalla": "1 MIN",
+   "movimiento": "El personaje camina y levanta la parte trasera de un coche."
+  },
+  {
+   "s": 35,
+   "que_se_ve": "Comparativa de Día 1 vs Día 30 y transformación muscular.",
+   "texto_pantalla": "DÍA 1, DÍA 30, ¿Vas al gimnasio?",
+   "movimiento": "Pantalla dividida, cambio a personaje hipermusculado con destellos."
+  },
+  {
+   "s": 40,
+   "que_se_ve": "Comparativa de presión en la columna entre abdominal clásico y plancha.",
+   "texto_pantalla": "ABDOMINAL CLÁSICO, 340 KG, PLANCHA BAJA, McGill, Universidad de Waterloo",
+   "movimiento": "Bloque de 340 kg cae sobre la columna vs arco verde protector en plancha."
+  },
+  {
+   "s": 46,
+   "que_se_ve": "Personaje musculado saludando y haciendo sentadilla.",
+   "texto_pantalla": "",
+   "movimiento": "Saludo militar y parpadeo de ojos."
+  }
+ ],
+ "cambios_por_10s": 12,
+ "graficos": [
+  {
+   "s": 1,
+   "tipo": "contador/calendario",
+   "que_muestra": "Días del reto (Día 4, 17, 30)",
+   "como_se_anima": "Paso rápido de hojas de calendario."
+  },
+  {
+   "s": 5,
+   "tipo": "flecha y círculo de dolor",
+   "que_muestra": "Dolor lumbar por caída de cadera",
+   "como_se_anima": "Ondas rojas expansivas y flecha que desciende."
+  },
+  {
+   "s": 12,
+   "tipo": "diagrama postural (✗/✓)",
+   "que_muestra": "Alineación correcta de pelvis",
+   "como_se_anima": "Transición de curva roja con ✗ a línea verde con ✓."
+  },
+  {
+   "s": 15,
+   "tipo": "diagrama anatómico",
+   "que_muestra": "Fibras musculares abdominales",
+   "como_se_anima": "Despertador sonando sobre el abdomen con fibras iluminadas."
+  },
+  {
+   "s": 42,
+   "tipo": "medidor de presión",
+   "que_muestra": "Carga de 340 kg en columna",
+   "como_se_anima": "Aguja de manómetro subiendo al máximo en rojo."
+  }
+ ],
+ "estudio_o_cifra": "Cita 'McGill, Universidad de Waterloo' y la cifra de '340 kg' de presión en la columna al hacer un abdominal clásico. Se presenta mediante un manómetro y un peso visual cayendo sobre la columna.",
+ "estructura_retencion": "recompensa progresiva",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Qué le pasa a tu barriga en 30 días",
+   "s_cierra": 35
+  },
+  {
+   "s_abre": 7,
+   "promesa": "Cómo progresar semana a semana sin dolor",
+   "s_cierra": 30
+  }
+ ],
+ "cierre_cta": "El personaje se muestra fuerte y saludable. Pide seguir a 'Curioso Táctico' para conseguir un cuerpo fuerte sin hacerse daño.",
+ "estilo_visual": "Animación 2D plana estilo vectorial/infográfico, paleta con tonos azules, marrones y acentos rojos/verdes de advertencia/éxito. Personaje caricaturesco con chaleco táctico.",
+ "por_que_funciona": "0:04 Plantea un reto claro con temporalidad concreta (30 días). 0:12 Resuelve un dolor común (dolor de espalda) con una corrección visual simple (✗ a ✓). 0:42 Aporta validación científica rápida con un dato impactante (340 kg vs plancha).",
+ "replicable_en_animacion": "El uso de esquemas anatómicos animados con indicadores ✗/✓ para corregir la técnica (ej. postura de hombros en suspensión o uso de pies en escalada).",
+ "metodo_viral": "Pregunta de reto temporal + progresión paso a paso visual + dato científico desmitificador + CTA rápido. Ejemplo en escalada: '¿Qué le pasa a tus dedos si haces multipresa 2 minutos al día durante 30 días?' mostrando semanas de progresión y biomecánica articular.",
+ "que_hacer_para_replicarlo": null,
+ "analisis_gancho": null,
+ "analisis_retencion": null,
+ "analisis_cierre": null,
+ "hashtags_sugeridos": null,
+ "_modelo": "models/gemini-3.6-flash"
+}

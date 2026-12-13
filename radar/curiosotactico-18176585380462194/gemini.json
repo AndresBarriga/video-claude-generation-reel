@@ -1,0 +1,169 @@
+{
+ "fotograma_0": "Plano cenital/frontal picado de un personaje animado 2D en posición de flexión diamante sobre una esterilla gris; lleva camiseta azul y chaleco táctico beige; sus manos forman un triángulo brillante amarillo; fondo marrón oscuro/militar; texto en blanco arriba: '¿Qué le pasa a' y '@curiosotactico'.",
+ "gancho_voz": "¿Qué le pasa a tus brazos si haces 30 flexiones diamante al día durante un mes? (0:03)",
+ "gancho_texto": "¿Qué le pasa a tus brazos si haces 30 flexiones diamante al día durante un mes?",
+ "primeros_3s": "0s: El personaje sostiene la flexión mientras aparece un calendario flotante ('RETO 30 DÍAS - DÍA 3'). 1s: El calendario avanza rápidamente al 'DÍA 18', el personaje empieza a temblar y sudar. 2s: El calendario llega al 'DÍA 30', el personaje colapsa de golpe contra el suelo con expresión de dolor.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Vista frontal picada del personaje haciendo flexiones diamante con calendario flotante que pasa días.",
+   "texto_pantalla": "¿Qué le pasa a tus brazos si haces 30 flexiones diamante al día durante un mes?",
+   "movimiento": "El personaje tiembla y los números del calendario pasan del día 3 al 30 hasta que colapsa."
+  },
+  {
+   "s": 4,
+   "que_se_ve": "Primer plano de perfil del personaje en el suelo; visión de rayos X en la muñeca mostrando daño.",
+   "texto_pantalla": "Pues que casi todos fallan en un detalle",
+   "movimiento": "Zoom a la muñeca con destellos rojos y efecto de dolor articular."
+  },
+  {
+   "s": 6,
+   "que_se_ve": "Visión de rayos X del codo inflamado con ondas rojas de dolor.",
+   "texto_pantalla": "y les duele el codo antes de que crezca el brazo.",
+   "movimiento": "Ondas concéntricas de dolor emanan de la articulación del codo."
+  },
+  {
+   "s": 9,
+   "que_se_ve": "Semana 1: flexiones de rodillas con HUD de repeticiones (3x10) y calendario.",
+   "texto_pantalla": "Semana 1, de rodillas en 3 tandas de 10.",
+   "movimiento": "El personaje realiza flexiones apoyando rodillas al ritmo del contador."
+  },
+  {
+   "s": 12,
+   "que_se_ve": "Vista cenital en primer plano de dos manos sobre la esterilla colocándose en posición diamante.",
+   "texto_pantalla": "pulgares e índices juntos bajo el pecho,",
+   "movimiento": "Las manos se deslizan hacia el centro hasta unir índices y pulgares, formando un triángulo verde."
+  },
+  {
+   "s": 14,
+   "que_se_ve": "Perfil del personaje bajando en 2 segundos con temporizador circular y subiendo con flecha verde.",
+   "texto_pantalla": "bajas en 2 segundos y subes con fuerza.",
+   "movimiento": "El temporizador circular cuenta 2 segundos en el descenso y aparece una flecha vertical verde al subir."
+  },
+  {
+   "s": 17,
+   "que_se_ve": "Semana 2: flexiones inclinadas con manos sobre un cajón de madera 'CT-30'.",
+   "texto_pantalla": "Semana 2, manos en un escalón, otra vez 3 de 10",
+   "movimiento": "El personaje flexiona sobre el escalón mientras el calendario marca día 12."
+  },
+  {
+   "s": 21,
+   "que_se_ve": "Diagrama anatómico aislado del brazo con las 3 cabezas del tríceps y gráfico circular 2/3.",
+   "texto_pantalla": "y el tríceps, casi dos tercios de tu brazo, carga con la mayor parte.",
+   "movimiento": "Aparecen secuencialmente las etiquetas 'LARGA', 'LATERAL' y 'MEDIAL', seguidas de un gráfico de tarta que se llena hasta 2/3."
+  },
+  {
+   "s": 25,
+   "que_se_ve": "Semana 3: flexiones estándar en el suelo (5x6).",
+   "texto_pantalla": "Semana 3, al suelo, en 5 tandas de 6 y aquí está el detalle.",
+   "movimiento": "El personaje ejecuta flexiones completas horizontales."
+  },
+  {
+   "s": 29,
+   "que_se_ve": "Comparativa cenital de técnica correcta (codos pegados, líneas verdes) vs incorrecta (codos abiertos, cruces rojas).",
+   "texto_pantalla": "Codos pegados al cuerpo, nunca abiertos, porque con las manos juntas el codo aguanta más fuerza.",
+   "movimiento": "Los codos se abren mostrando dolor en rojo (icono ✗) y luego se pegan correctamente al torso (icono ✓)."
+  },
+  {
+   "s": 34,
+   "que_se_ve": "Semana 4: flexiones con pausa isométrica de 1 segundo abajo.",
+   "texto_pantalla": "Semana 4, 6 tandas de 5 con un segundo de pausa abajo",
+   "movimiento": "Icono de reloj marcando '1 s' mientras el personaje aguanta en el punto más bajo."
+  },
+  {
+   "s": 38,
+   "que_se_ve": "Corte anatómico del tríceps activándose en el personaje.",
+   "texto_pantalla": "y las fibras del tríceps ganan grosor.",
+   "movimiento": "Las fibras musculares del tríceps laten y se expanden con una etiqueta flotante 'TRÍCEPS'."
+  },
+  {
+   "s": 40,
+   "que_se_ve": "Pantalla dividida comparando flexiones normales vs diamante con barras medidoras de activación electromiográfica y cita científica.",
+   "texto_pantalla": "Un estudio midió que con las manos juntas trabajan más el tríceps y el pecho.",
+   "movimiento": "Las barras de nivel suben; la de flexiones diamante llega al nivel 'MAX' con destellos."
+  },
+  {
+   "s": 44,
+   "que_se_ve": "El personaje se pone de pie de un salto, mostrando unos brazos hipertrofiados.",
+   "texto_pantalla": "Y si quieres que la camiseta te apriete en los brazos,",
+   "movimiento": "El personaje hace una voltereta hacia arriba y aterriza de pie mostrando bíceps y tríceps enormes."
+  },
+  {
+   "s": 46,
+   "que_se_ve": "Plano medio del personaje haciendo una pose de culturismo con guiño y destellos.",
+   "texto_pantalla": "sigue a Curioso Táctico.",
+   "movimiento": "El personaje flexiona el brazo derecho, guiña un ojo y emite destellos de luz."
+  }
+ ],
+ "cambios_por_10s": 7,
+ "graficos": [
+  {
+   "s": 0,
+   "tipo": "contador / calendario",
+   "que_muestra": "Días del reto (Día 3 -> 18 -> 30).",
+   "como_se_anima": "Las hojas del calendario caen rápidamente tachando cruces rojas."
+  },
+  {
+   "s": 4,
+   "tipo": "medidor sobre el cuerpo / rayos X",
+   "que_muestra": "Dolor y sobrecarga en articulación de la muñeca y codo.",
+   "como_se_anima": "Destello esférico rojo y ondas concéntricas animadas que pulsan."
+  },
+  {
+   "s": 9,
+   "tipo": "marcador HUD",
+   "que_muestra": "Esquema de series y repeticiones (3 x 10, NIVEL 1).",
+   "como_se_anima": "Píldora amarilla que aparece en pantalla con barras de nivel que se iluminan."
+  },
+  {
+   "s": 12,
+   "tipo": "diagrama / guía geométrica",
+   "que_muestra": "Posición exacta de los dedos formando un triángulo.",
+   "como_se_anima": "Línea verde que dibuja un triángulo perfecto entre pulgares e índices."
+  },
+  {
+   "s": 14,
+   "tipo": "temporizador y flecha",
+   "que_muestra": "Cadencia del ejercicio (2 s bajada, explosivo subida).",
+   "como_se_anima": "Círculo azul que se vacía con número '2' y flecha verde parpadeante hacia arriba."
+  },
+  {
+   "s": 21,
+   "tipo": "diagrama anatómico y gráfico de tarta",
+   "que_muestra": "Las 3 cabezas del tríceps y proporción (2/3 del brazo).",
+   "como_se_anima": "Las 3 partes del tríceps se ensamblan una a una y un gráfico circular rojo se rellena hasta dos tercios."
+  },
+  {
+   "s": 29,
+   "tipo": "✗ / ✓ y líneas guía",
+   "que_muestra": "Técnica correcta de codos cerrados vs error común de codos abiertos.",
+   "como_se_anima": "Líneas verdes discontinuas paralelas con tick verde cambian a codos saliéndose con puntos rojos y cruz de error."
+  },
+  {
+   "s": 40,
+   "tipo": "barra de nivel comparativa",
+   "que_muestra": "Activación muscular en flexión normal vs diamante según estudio científico.",
+   "como_se_anima": "Dos barras verticales que se llenan con segmentos luminosos hasta alcanzar 'MAX' en la versión diamante."
+  }
+ ],
+ "estudio_o_cifra": "Cita 'Cogley et al., 2005' con gráfico comparativo de barras de activación electromiográfica; cifras de progresión semanal (Semana 1: 3x10 rodillas, Semana 2: 3x10 escalón, Semana 3: 5x6 suelo, Semana 4: 6x5 con pausa de 1s); dato anatómico: el tríceps representa 2/3 del volumen del brazo.",
+ "estructura_retencion": "error→consecuencia→solución: Plantea el reto mensual y el fallo crítico habitual (dolor articular por mala técnica), seguido de una progresión metódica en 4 semanas para lograr el estímulo muscular sin lesionarse.",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "¿Qué le pasa a tus brazos si haces 30 flexiones diamante al día durante un mes?",
+   "s_cierra": 46
+  },
+  {
+   "s_abre": 4,
+   "promesa": "Casi todos fallan en un detalle y les duele el codo antes de que crezca el brazo (revelar el error)",
+   "s_cierra": 33
+  }
+ ],
+ "cierre_cta": "El personaje salta a posición bípeda luciendo brazos masivos, guiña un ojo y la voz llama a la acción: 'Y si quieres que la camiseta te apriete en los brazos, sigue a Curioso Táctico'.",
+ "estilo_visual": "Animación 2D plana estilo vectorial minimalista (estética militar/táctica con chaleco porta-placas), paleta con marrones tierra, azul saturado, piel clara y contrastes en rojo (fallo/dolor) y verde/amarillo (acierto/HUD).",
+ "por_que_funciona": "1) En 0:02 rompe la expectativa típica del 'reto de 30 días' mostrando un colapso en lugar de una transformación mágica, generando intriga sobre por qué falla la gente. 2) En 0:21 desglosa la anatomía con gráficos dinámicos y legibles que justifican científicamente el ejercicio sin aburrir. 3) En 0:40 valida todo el consejo con una referencia académica visual ('Cogley et al., 2005') y medidores de energía tipo videojuego que aportan autoridad inmediata.",
+ "replicable_en_animacion": "El gráfico comparativo con medidores tipo barra HUD (estilo videojuego) para contrastar dos técnicas: por ejemplo, agarre en regleta vs semiarqueo, mostrando la carga en tendones/poleas en rojo vs distribución óptima en verde con cita de un estudio biomecánico.",
+ "metodo_viral": "Pregunta de reto extremo o transformación + desmentir el resultado mágico revelando el fallo lesivo común + desglose estructurado en progresión temporal con apoyos visuales anatómicos y aval científico. Ejemplo en escalada: '¿Qué le pasa a tus dedos si entrenas en multipresa todos los días durante un mes? Casi todos cometen este error y se rompen una polea antes de subir de grado...', seguido de progresión en 4 semanas y biomecánica animada de la mano.",
+ "_modelo": "models/gemini-3.8-flash"
+}

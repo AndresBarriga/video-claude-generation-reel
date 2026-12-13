@@ -1,0 +1,157 @@
+{
+ "fotograma_0": "Plano general de una celda oscura con pared de ladrillo y una bombilla encendida colgada del techo. Un personaje animado minimalista con camiseta naranja y pantalón azul está sentado en una silla de madera. Frente a él, de pie en sombras, un secuestrador vestido de negro con pasamontañas. A la izquierda, una pequeña ventana enrejada. Texto centrado superior: 'Si te secuestran,'. Paleta oscura en marrones, grises y luz cálida puntual.",
+ "gancho_voz": "Si te secuestran, lo que más te puede proteger es hablar de tu familia.",
+ "gancho_texto": "Si te secuestran, lo que más te puede proteger es hablar de tu familia.",
+ "primeros_3s": "En 0-1s se presenta la escena lúgubre del rehén y el captor con el texto de la situación límite. En 1-2s aparece la frase clave sobre protegerse. En 2-3s el rehén abre la boca y brota un bocadillo con la ilustración de una fotografía familiar al atardecer.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Celda con rehén sentado e intruso armado encapuchado bajo bombilla.",
+   "texto_pantalla": "Si te secuestran, lo que más te puede proteger",
+   "movimiento": "Luz tenue que oscila suavemente, cámara fija."
+  },
+  {
+   "s": 2,
+   "que_se_ve": "Aparece un bocadillo de diálogo con foto familiar saliendo del rehén.",
+   "texto_pantalla": "es hablar de tu familia.",
+   "movimiento": "Aparición emergente (pop-up) del bocadillo."
+  },
+  {
+   "s": 4,
+   "que_se_ve": "Marco de fotograma de cine donde el rehén da una patada voladora irreal, tachada con una 'X' roja.",
+   "texto_pantalla": "Y no, no es pelear como en las películas.",
+   "movimiento": "Animación de patada y trazo de aspa roja de negación."
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Cronómetro digital rojo acelerando de 00:00 a 45:00 sobre la escena.",
+   "texto_pantalla": "La ONU avisa: los primeros 15 a 45 minutos son los más peligrosos,",
+   "movimiento": "Conteo digital a gran velocidad hasta fijarse en 45:00."
+  },
+  {
+   "s": 12,
+   "que_se_ve": "Monitores de pulso cardíaco (ECG) superpuestos: rehén y secuestrador a 150 lpm.",
+   "texto_pantalla": "porque ellos están tan nerviosos como tú.",
+   "movimiento": "Ondas cardíacas oscilando en tiempo real."
+  },
+  {
+   "s": 14,
+   "que_se_ve": "Círculo de guía de respiración en el pecho del rehén; su pulso cae a 82 lpm y baja la mirada (línea punteada).",
+   "texto_pantalla": "Así que respira hondo, haz lo que te digan y no te quedes mirándoles.",
+   "movimiento": "Expansión y contracción del círculo de aire; descenso de la línea de visión."
+  },
+  {
+   "s": 19,
+   "que_se_ve": "Detalle del secuestrador enmascarado y rehén agachando la cabeza con signo de exclamación '!'.",
+   "texto_pantalla": "Si se tapan la cara, que nunca se te note que les reconoces.",
+   "movimiento": "El personaje agacha la cabeza y emerge el icono de alerta."
+  },
+  {
+   "s": 23,
+   "que_se_ve": "Rehén haciendo ejercicio en la celda y marcas de conteo de días en la pared.",
+   "texto_pantalla": "Luego, rutina: ejercicio cada día,",
+   "movimiento": "Animación de sentadillas continuas."
+  },
+  {
+   "s": 25,
+   "que_se_ve": "Rehén sosteniendo una bandeja con comida y agua.",
+   "texto_pantalla": "y come aunque no tengas hambre.",
+   "movimiento": "Bandeja entregada que el personaje sostiene."
+  },
+  {
+   "s": 28,
+   "que_se_ve": "Rehén pidiendo medicinas frente a la puerta cerrada con bocadillo de pastillas.",
+   "texto_pantalla": "Pide lo que necesites, como tus medicinas: lo peor que te pueden decir es que no.",
+   "movimiento": "Bocadillo con blíster de medicinas que parpadea."
+  },
+  {
+   "s": 32,
+   "que_se_ve": "Puerta con medidor circular de probabilidad de escape que marca 31%.",
+   "texto_pantalla": "Escapar, solo si estás seguro de que sale bien.",
+   "movimiento": "Relleno del gráfico circular hasta el 31% con parpadeo de advertencia."
+  },
+  {
+   "s": 35,
+   "que_se_ve": "Puerta abierta con luz cegadora y luces policiales; el rehén se arroja al suelo con manos visibles bajo una línea límite.",
+   "texto_pantalla": "Y si entra la policía: al suelo, con las manos a la vista, y no te muevas.",
+   "movimiento": "Caída en plancha al suelo y círculos de tracking sobre las muñecas."
+  },
+  {
+   "s": 40,
+   "que_se_ve": "Retorno a la postura inicial en la silla mostrando la foto familiar; aparecen las etiquetas 'REHÉN' y 'PERSONA'.",
+   "texto_pantalla": "Pero todo ese tiempo, háblales de tus hijos o de tu madre: así dejas de ser un rehén y pasas a ser una persona.",
+   "movimiento": "Transición de la etiqueta tachada de 'REHÉN' hacia 'PERSONA' iluminada."
+  }
+ ],
+ "cambios_por_10s": 6,
+ "graficos": [
+  {
+   "s": 5,
+   "tipo": "✗/✓",
+   "que_muestra": "Cruz roja sobre fotograma cinematográfico de patada heroica.",
+   "como_se_anima": "Aparece de golpe tachando la fantasía hollywoodiense."
+  },
+  {
+   "s": 8,
+   "tipo": "contador",
+   "que_muestra": "Minutero de 00:00 a 45:00.",
+   "como_se_anima": "Pasa rápidamente simulando el intervalo crítico de tiempo."
+  },
+  {
+   "s": 12,
+   "tipo": "medidor sobre el cuerpo",
+   "que_muestra": "Líneas de electrocardiograma y cifras de 150 lpm en ambos personajes.",
+   "como_se_anima": "Pulso continuo con números reactivos."
+  },
+  {
+   "s": 15,
+   "tipo": "diagrama",
+   "que_muestra": "Círculo de tempo de respiración pulmonar en el pecho.",
+   "como_se_anima": "Inhala (se expande) y exhala (se contrae) mientras baja el pulso a 82 lpm."
+  },
+  {
+   "s": 18,
+   "tipo": "línea",
+   "que_muestra": "Cono/vector de contacto visual punteado.",
+   "como_se_anima": "Desciende desde los ojos del captor hacia el suelo."
+  },
+  {
+   "s": 24,
+   "tipo": "contador",
+   "que_muestra": "Marcas de registro de días (tally marks) en el respaldo de la silla.",
+   "como_se_anima": "Aparecen dibujadas en bloque de cinco."
+  },
+  {
+   "s": 34,
+   "tipo": "medidor",
+   "que_muestra": "Gráfico circular de porcentaje de éxito de fuga (31%).",
+   "como_se_anima": "Arco que se completa y parpadea en rojo."
+  },
+  {
+   "s": 38,
+   "tipo": "línea",
+   "que_muestra": "Línea horizontal azul que marca el plano del suelo y dianas sobre las manos.",
+   "como_se_anima": "Se proyecta horizontalmente delimitando la altura del cuerpo."
+  }
+ ],
+ "estudio_o_cifra": "Cita a la 'ONU' indicando que los primeros '15 a 45 minutos' son los más peligrosos, ilustrado con un cronómetro digital rojo que sube velozmente hasta 45:00 y monitores de ritmo cardíaco a 150 lpm. Más adelante muestra una probabilidad de escape del '31%'.",
+ "estructura_retencion": "lista",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Hablar de tu familia es lo que más te protege si te secuestran.",
+   "s_cierra": 40
+  }
+ ],
+ "cierre_cta": "Cierra con una conclusión psicológica contundente ('así dejas de ser un rehén y pasas a ser una persona') sin pedir likes ni suscripciones, dejando el impacto emocional como remate final.",
+ "estilo_visual": "Animación 2.5D con personajes vectoriales estilizados (estilo flat con sombras volumétricas). Iluminación dramática claroscuro con foco cenital. Paleta en tonos tierra, gris y negro con acentos funcionales en rojo (alerta) y azul (calma).",
+ "por_que_funciona": [
+  "0:00 - Plantea un consejo contraintuitivo e intrigante para una situación extrema ('háblales de tu familia'), rompiendo el tópico de la violencia cinematográfica.",
+  "0:12 - Traduce la tensión emocional en métricas biológicas visibles (150 lpm, guía de respiración, línea de mirada), haciendo interactivo y tangible el aprendizaje.",
+  "0:40 - Resuelve el misterio inicial con un giro humanista de psicología criminalística ('dejas de ser un rehén y pasas a ser una persona'), aportando gran valor percibido y satisfacción cognitiva."
+ ],
+ "replicable_en_animacion": "La superposición de medidores fisiológicos interactivos sobre el personaje animado (círculo de inhalación/exhalación para regular pulsaciones por minuto ante una sección difícil o expuesta).",
+ "metodo_viral": "Gancho de supervivencia extrema contraintuitivo + protocolo de pasos ilustrado con métricas biomédicas en pantalla (tiempos, pulsaciones, porcentajes) + resolución psicológica que resignifica el consejo inicial. En escalada: 'Si te entra el pánico en un pegue a 15 metros, lo que te salvará no es apretar más fuerte, es mirar tus talones' -> cronómetro de agarrotamiento por lactato, monitor cardíaco a 160 lpm, guía de respiración diafragmática y cierre sobre cómo bajar el centro de gravedad te devuelve el control mental.",
+ "error": null,
+ "_modelo": "models/gemini-3.7-flash"
+}

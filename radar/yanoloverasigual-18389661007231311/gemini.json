@@ -1,0 +1,131 @@
+{
+ "fotograma_0": "Plano cenital animado en 2D de un mar azul oscuro y orilla de arena beige. En el centro hay un nadador flotando mientras flechas celestes apuntan hacia arriba. Texto blanco arriba: 'Si el mar te'.",
+ "gancho_voz": "Si el mar te arrastra, no nades hacia la orilla.",
+ "gancho_texto": "Si el mar te arrastra, NO nades hacia la orilla.",
+ "primeros_3s": "En el segundo 0 se ve al nadador en la corriente; en el segundo 1 aparece en negrita la palabra 'NO' y el nadador intenta bracear hacia abajo; en el segundo 2 surge una flecha roja hacia la orilla con un reloj/símbolo de prohibición que marca el error; en el segundo 3 el nadador es arrastrado mar adentro.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Nadador en corriente de resaca intentando nadar a la orilla",
+   "texto_pantalla": "Si el mar te arrastra, NO nades hacia la orilla.",
+   "movimiento": "El personaje intenta nadar hacia abajo mientras flechas celestes lo empujan hacia arriba y aparece una flecha roja tachada."
+  },
+  {
+   "s": 3,
+   "que_se_ve": "El nadador siendo alejado mar adentro",
+   "texto_pantalla": "Eso es una corriente de resaca, y no te hunde: te aleja.",
+   "movimiento": "El nadador se desplaza hacia la parte superior y se traza una línea de cota blanca discontinua desde la arena."
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Esquema hidrográfico de la costa explicando la formación de la corriente",
+   "texto_pantalla": "Las olas meten agua en la playa, y esa agua vuelve al mar por un pasillo estrecho.",
+   "movimiento": "Flechas celestes gruesas avanzan hacia la playa por los laterales y convergen en un canal central que sale con fuerza hacia afuera."
+  },
+  {
+   "s": 12,
+   "que_se_ve": "Pantalla dividida: corriente de resaca vs carril de piscina olímpica",
+   "texto_pantalla": "2,4 m/s corriente (máx.) | 2,4 m/s olímpico",
+   "movimiento": "Ambos nadadores avanzan a la misma velocidad en paralelo con velocímetros digitales debajo."
+  },
+  {
+   "s": 15,
+   "que_se_ve": "Nadador luchando contra la corriente con barra de energía agotándose",
+   "texto_pantalla": "FUERZA 100% -> 0%",
+   "movimiento": "Una barra de salud/fuerza tipo videojuego se reduce de 100% a 0% cambiando de verde a rojo, mientras el nadador se cansa sin avanzar."
+  },
+  {
+   "s": 23,
+   "que_se_ve": "Estrategia correcta de escape nadando en paralelo a la playa",
+   "texto_pantalla": "nadar de lado, paralelo a la orilla.",
+   "movimiento": "El nadador rota 90°, sigue una flecha verde hacia la derecha y cruza las líneas delimitadoras del canal de resaca."
+  },
+  {
+   "s": 29,
+   "que_se_ve": "Regreso a la playa en diagonal",
+   "texto_pantalla": "vuelves en diagonal.",
+   "movimiento": "Aparece una flecha verde diagonal hacia la arena y el nadador avanza a salvo hacia la orilla."
+  },
+  {
+   "s": 32,
+   "que_se_ve": "Plan alternativo: posición de flotación pasiva y pedir auxilio",
+   "texto_pantalla": "flota y levanta el brazo.",
+   "movimiento": "El personaje se coloca boca arriba flotando en cruz y levanta un brazo con ondas sonoras/señal de auxilio."
+  },
+  {
+   "s": 36,
+   "que_se_ve": "Detección visual del peligro desde la orilla",
+   "texto_pantalla": "trozo de mar sin olas, que parece más tranquilo. Ese es el que te arrastra.",
+   "movimiento": "Un marco blanco tipo visor de cámara encuadra la zona sin olas en medio de la rompiente, revelando que ahí está la trampa."
+  }
+ ],
+ "cambios_por_10s": 6,
+ "graficos": [
+  {
+   "s": 2,
+   "tipo": "flecha con indicador de error",
+   "que_muestra": "Dirección intuitiva pero incorrecta hacia la arena",
+   "como_se_anima": "Flecha roja descendente que se dibuja con un dial/símbolo de bloqueo."
+  },
+  {
+   "s": 5,
+   "tipo": "línea de cota / medidor",
+   "que_muestra": "Distancia a la que te aleja la corriente de la playa",
+   "como_se_anima": "Línea discontinua blanca que se expande verticalmente siguiendo al nadador."
+  },
+  {
+   "s": 8,
+   "tipo": "diagrama de flujo",
+   "que_muestra": "Mecánica del agua que entra por los lados y sale concentrada por el centro",
+   "como_se_anima": "Líneas celestes curvas que viajan hacia la costa y luego se unen en flechas ascendentes."
+  },
+  {
+   "s": 12,
+   "tipo": "contador y comparativa dividida",
+   "que_muestra": "Velocidad de la corriente frente a un récord olímpico (2,4 m/s)",
+   "como_se_anima": "Pantalla dividida con etiquetas de velocidad fija y natación sincronizada a la misma velocidad."
+  },
+  {
+   "s": 16,
+   "tipo": "barra de energía / medidor HUD",
+   "que_muestra": "Agotamiento muscular del 100% al 0%",
+   "como_se_anima": "Barra horizontal que se vacía progresivamente y vira de color verde a rojo con porcentaje numérico descendente."
+  },
+  {
+   "s": 25,
+   "tipo": "flecha vectorial de escape",
+   "que_muestra": "Vector de nado perpendicular a la corriente y posterior ángulo diagonal",
+   "como_se_anima": "Flechas verdes brillantes que marcan la dirección exacta que debe seguir el personaje."
+  },
+  {
+   "s": 38,
+   "tipo": "retícula / corchetes de enfoque",
+   "que_muestra": "La zona calmada del mar donde realmente se ubica la corriente",
+   "como_se_anima": "Corchetes blancos que parpadean y encuadran el pasillo de agua quieta."
+  }
+ ],
+ "estudio_o_cifra": "Cifra de velocidad: 2,4 m/s de corriente máxima comparada directamente contra los 2,4 m/s de un nadador olímpico, presentada mediante pantalla partida y cajas de datos métricos.",
+ "estructura_retencion": "error→consecuencia→solución",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Si el mar te arrastra, nadar a la orilla es el peor error (¿cómo salvas la vida entonces?)",
+   "s_cierra": 23
+  },
+  {
+   "s_abre": 36,
+   "promesa": "Cómo evitar entrar en la corriente antes de tocar el agua",
+   "s_cierra": 41
+  }
+ ],
+ "cierre_cta": "Cierre con consejo de seguridad visual: revela que la zona de mar sin olas que parece más tranquila es justamente la corriente peligrosa. No pide ninguna acción explícita ni suscripción.",
+ "estilo_visual": "Animación 2D plana (flat vector) con perspectiva cenital minimalista, paleta dominada por azules marinos oscuros, turquesas, blancos y arena clara, complementada con interfaces gráficas estilo videojuego (barras de vida, retículas, flechas vectoriales).",
+ "por_que_funciona": [
+  "En el segundo 1 el gancho rompe el instinto primario de supervivencia ('no nades hacia la orilla'), obligando al espectador a quedarse para resolver la contradicción.",
+  "En el segundo 16 la barra de 'FUERZA' que cae al 0% simplifica visualmente un concepto médico complejo (el ahogamiento por fatiga extrema y ácido láctico), haciéndolo memorable y tangible.",
+  "En el segundo 38 el consejo preventivo final derriba otra falsa creencia ('el agua tranquila es la más segura'), lo que multiplica los compartidos orgánicos entre padres y bañistas."
+ ],
+ "replicable_en_animacion": "Implementar una barra de resistencia muscular tipo videojuego (como la barra de FUERZA que baja del 100% al 0%) sobre un escalador animado: mostrar cómo apretar presas con los brazos doblados vacía la energía del antebrazo en segundos provocando la caída, frente a estirar los brazos y bajar los talones para recargar la barra.",
+ "metodo_viral": "Fórmula: Gancho que prohíbe el instinto natural + animación de barra de desgaste/HUD + solución geométrica en 2 pasos + regla visual contra-intuitiva para prevenir el error. Aplicación a escalada: 'Si sientes que te vas a caer de la pared, NO te pegues a la roca'; animar cómo pegarse carga los gemelos y vacía la barra de fuerza, enseñar con flechas vectoriales a despegar la cadera para ver los pies, y cerrar mostrando cómo la presa que parece más grande a veces te descoloca el centro de gravedad.",
+ "_modelo": "models/gemini-3.8-flash"
+}

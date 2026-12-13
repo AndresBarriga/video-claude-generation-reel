@@ -1,0 +1,103 @@
+{
+ "fotograma_0": "Cima de grúa torre 3D en construcción sobre rascacielos con texto '¿Cómo bajan'.",
+ "gancho_voz": "¿Cómo bajan la grúa cuando el rascacielos ya está terminado? (00:03)",
+ "gancho_texto": "¿Cómo bajan la grúa cuando el rascacielos ya está terminado?",
+ "primeros_3s": "0s: Vista cercana de la cima de la grúa torre. 1s: Zoom alejado mostrando la estructura superior. 2s: Picado hacia la fachada del edificio hasta la cima.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Grúa torre desmantelando tramos de su estructura.",
+   "texto_pantalla": "¿Cómo bajan la grúa cuando el rascacielos ya está terminado?",
+   "movimiento": "Cámara orbita y desciende por la torre."
+  },
+  {
+   "s": 3,
+   "que_se_ve": "Perspectiva en contrapicado desde la calle hacia el rascacielos.",
+   "texto_pantalla": "Desde la calle, ninguna grúa llega hasta aquí arriba.",
+   "movimiento": "Movimiento ascendente rápido de cámara."
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Grúa desmantelando su propia torre en el tejado.",
+   "texto_pantalla": "Primero hace lo de la primera parte al revés.",
+   "movimiento": "Animación de desmonte de tramos."
+  },
+  {
+   "s": 14,
+   "que_se_ve": "Montaje de una grúa roja más pequeña en la azotea.",
+   "texto_pantalla": "Así que sube al tejado a trozos, una grúa más pequeña.",
+   "movimiento": "Sustitución progresiva de piezas."
+  },
+  {
+   "s": 24,
+   "que_se_ve": "Aparición consecutiva de grúas cada vez más pequeñas.",
+   "texto_pantalla": "¿Y ahora, quién baja a la pequeña? Otra grúa todavía más pequeña.",
+   "movimiento": "Aparición de grúas encadenadas."
+  },
+  {
+   "s": 31,
+   "que_se_ve": "Tres grúas alineadas por tamaño en la azotea.",
+   "texto_pantalla": "En un rascacielos de Toronto hicieron falta tres...",
+   "movimiento": "Panorámica sobre las tres grúas."
+  },
+  {
+   "s": 35,
+   "que_se_ve": "La grúa más pequeña desmontada entra en el ascensor de obra.",
+   "texto_pantalla": "hasta que la última cabe en el ascensor.",
+   "movimiento": "Grúa desmontada se introduce en el ascensor."
+  },
+  {
+   "s": 39,
+   "que_se_ve": "Ascensor bajando por la fachada exterior.",
+   "texto_pantalla": "Sígueme para más.",
+   "movimiento": "Descenso del ascensor por el rascacielos."
+  }
+ ],
+ "cambios_por_10s": 6,
+ "graficos": [
+  {
+   "s": 4,
+   "tipo": "etiqueta",
+   "que_muestra": "240 m",
+   "como_se_anima": "Aparece sobre la grúa de suelo."
+  },
+  {
+   "s": 6,
+   "tipo": "etiqueta",
+   "que_muestra": "320 m",
+   "como_se_anima": "Aparece sobre el tejado del edificio."
+  },
+  {
+   "s": 8,
+   "tipo": "etiqueta",
+   "que_muestra": "Parte 1 al revés",
+   "como_se_anima": "Cartel emergente amarillo."
+  },
+  {
+   "s": 32,
+   "tipo": "contador",
+   "que_muestra": "1, 2, 3 y 'casi 1 mes'",
+   "como_se_anima": "Aparecen números sobre cada grúa y texto final."
+  }
+ ],
+ "estudio_o_cifra": "Cita alturas de 240 m y 320 m, uso de 3 grúas y 1 mes de trabajo en Toronto.",
+ "estructura_retencion": "escalada",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Aprender cómo bajan una grúa gigante del tejado.",
+   "s_cierra": 38
+  },
+  {
+   "s_abre": 24,
+   "promesa": "Descubrir cómo bajan la grúa secundaria.",
+   "s_cierra": 38
+  }
+ ],
+ "cierre_cta": "Muestra la última grúa en el ascensor y pide 'Sígueme para más'.",
+ "estilo_visual": "Animación 3D explicativa simplificada con paleta primaria (amarillo, rojo, cian) y entorno urbano.",
+ "por_que_funciona": "00:00: Gancho visual que plantea una duda física cotidiana e intrigante.\n00:15: Solución paradójica (subir otra grúa para quitar la anterior).\n00:26: Efecto 'muñeca rusa' con grúas decrecientes que sostiene el ritmo visual.",
+ "replicable_en_animacion": "Uso de secuencias 3D explicativas tipo matrioska para resolver dudas técnicas complejas de forma visual.",
+ "metodo_viral": "Pregunta curiosa + solución paso a paso por niveles de escala + remate sencillo. Ejemplo: Explicar animación 3D de cómo se rescata a un escalador atrapado usando sistemas de poleas progresivos.",
+ "_modelo": "models/gemini-3.6-flash"
+}
