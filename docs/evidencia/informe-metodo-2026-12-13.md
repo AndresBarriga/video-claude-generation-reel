@@ -40,8 +40,8 @@ Lo que no hay: retención de otras cuentas, seguidores por reel de otras cuentas
 | **Medio** | **29 %** | 39K | **10,2** | **3,4** | **184** |
 | Alto | 34 % | 20K | 10,5 | 2,7 | 51 |
 - Envíos/1K vs skip: **ρ = +0,64**; vistas vs skip: ρ = −0,51. Lo que engancha a todo el mundo (Zapatillas, Joe Simpson, Divorcio) llega lejos pero casi no se manda; lo de nicho se manda mucho pero llega menos.
-- **El punto óptimo es el medio:** gancho que no espante al escalador (bajar del 34 %) sin vaciar el tema de nicho. Ejemplos: La segunda chapa, Tres errores, Frenada, Antebrazos.
-- Consecuencia: **no optimizar el skip a costa del tema.** Mejorar la apertura (imagen + frase) en temas de nicho, no cambiar a temas universales.
+- **Corrección (Andrés, 13-dic): el skip medio no es un objetivo.** Los de skip medio traen más seguidores porque son **temas de nicho que se envían**, no porque un skip del 29 % sea bueno; los de skip bajo eran temas universales. Es el tema lo que manda.
+- Consecuencia: **el tema se elige por envíos; dentro de ese tema, el skip se baja todo lo posible** (apertura: imagen + frase). Si Antebrazos sale con 20 % de skip y los mismos envíos, es mejor. Lo que no se hace es cambiar a un tema universal para bajar el skip.
 
 ### Probables (una fuente o pocos casos)
 - **Retener hasta el final es otra palanca**: el Rapel llega al final con ~45-50 % (contador «QUEDAN 12 m» que baja hasta el final = bucle visible); Zapatillas acaba en ~15-20 %; ¿Miedo a caer? en ~10 %. (8 curvas.)
@@ -67,7 +67,7 @@ Lo que no hay: retención de otras cuentas, seguidores por reel de otras cuentas
 5. **Cuerpo**: escena sencilla + capas que cambian (barra, contador, ✗/✓, cifra como etiqueta), una analogía física, ~1 cambio cada 1-2 s.
 6. **Bucle visible hasta el final** (contador, pregunta en pantalla) y segundo gancho a mitad.
 7. **Regla práctica** y **cierre** con frase que da la vuelta + envío a una persona concreta. 30-50 s. Pie con la lista.
-**Medir cada reel con 4 números**: skip (apertura, objetivo ~25-30 %, no menos a costa del tema), retención al final (bucle), **envíos/1K** (objetivo ≥ 10) y seguidores/1K.
+**Medir cada reel con 4 números**: skip (apertura: lo más bajo posible, sin cambiar de tema), retención al final (bucle), **envíos/1K** (objetivo ≥ 10) y seguidores/1K.
 
 ## 7. Límites y siguientes pasos
 - Grupos de 9-14 reels; correlaciones con 34. Son señales fuertes, no leyes. El cambio de formato del 19-nov y el cambio de temas van juntos.
