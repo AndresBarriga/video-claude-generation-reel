@@ -14,13 +14,26 @@ TOP_N = int(os.environ.get("RADAR_TOP", "3"))
 # RADAR_IDS="id1,id2" (o códigos de reel como DfNQfA0NE1o): procesa esos reels aunque no entren en los 8 mejores
 PEDIDOS = [x.strip() for x in os.environ.get("RADAR_IDS", "").split(",") if x.strip()]
 GEMINI = os.environ.get("GEMINI_API_KEY", "")
+import shutil
+YTDLP = shutil.which("yt-dlp")  # si la API no da el MP4 (música con derechos, descargas cerradas), se baja el reel público con yt-dlp
+
+def bajar(t, mp4):
+    """Baja el MP4: primero media_url de la API; si no hay, yt-dlp con el enlace público."""
+    if t.get("video"):
+        urllib.request.urlretrieve(t["video"], mp4); return True
+    if YTDLP and t.get("url"):
+        r = subprocess.run([YTDLP, "-q", "--no-warnings", "-f", "mp4/best", "-o", mp4, "--force-overwrites", t["url"]], capture_output=True, text=True, timeout=180)
+        if r.returncode == 0 and os.path.exists(mp4): return True
+        print(f"yt-dlp falló {t['url']}: {(r.stderr or '')[-200:]}")
+    return False
 GEMINI_MAX = int(os.environ.get("GEMINI_MAX", "10"))  # vídeos ya procesados a los que añadir la ficha de Gemini por ejecución
 radar = json.load(open("datos/radar.json"))
 pendientes, pedidos, solo_gemini = [], [], []
 for c in radar["cuentas"]:
     for t in c["top"]:
         d = f"radar/{c['user']}-{t['id']}"
-        if os.path.exists(f"{d}/meta.json"):
+        sin_v = os.path.exists(f"{d}/meta.json") and json.load(open(f"{d}/meta.json")).get("sin_video")
+        if os.path.exists(f"{d}/meta.json") and not (sin_v and YTDLP and (not SOLO or c["user"].lower() in SOLO)):
             if GEMINI and t.get("video") and not os.path.exists(f"{d}/gemini.json") and (c["user"].lower() in SOLO if SOLO else t.get("ratio") and t["ratio"] >= RATIO):
                 solo_gemini.append((d, c, t))
             continue
@@ -140,12 +153,13 @@ for d, c, t in pendientes:
     meta = {k: t.get(k) for k in ("url", "fecha", "vistas", "likes", "comentarios", "ratio", "cta", "com_por_mil")}
     meta.update(tipo=c.get("tipo", "nicho"), cuenta=c["user"], seguidores=c["seguidores"], mediana_cuenta=c["mediana"])
     open(f"{d}/pie.txt", "w").write(t.get("pie_completo") or t.get("pie") or "")
-    if not t.get("video"):
+    mp4 = "/tmp/radar.mp4"
+    if not t.get("video") and not YTDLP:
         meta["sin_video"] = True
     else:
-        mp4 = "/tmp/radar.mp4"
         try:
-            urllib.request.urlretrieve(t["video"], mp4)
+            if not bajar(t, mp4):
+                meta["sin_video"] = True; raise RuntimeError("sin vídeo")
             dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp4],
                                        capture_output=True, text=True).stdout or 0)
             meta["duracion_s"] = round(dur, 1)
