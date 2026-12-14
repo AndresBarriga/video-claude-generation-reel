@@ -21,3 +21,8 @@ Regla (Andrés, 14-dic): **cuando un gancho funciona, se guarda aquí como plant
   - **giro** («[Persona] estuvo [atascada] [mucho tiempo]. [Poco tiempo] después: [resultado]»), solo con casos reales (longevidad).
   - Prueba y caso necesitan resultados propios reales: no los tenemos (cuenta anónima). No inventar.
   - El comentario-a-mensaje privado no aplica: no hay nada que mandar, y «comenta TEST» (E80) dio 75 seguidores.
+- **Ganchos sacados de ahí para esta semana (14-dic, sin probar; ninguno elegido todavía):**
+  - Asegurador (E109): «Si empezara a asegurar hoy, esto es lo primero que aprendería: dónde ponerme» (reinicio) · «Dónde ponerte para que tu compañero nunca toque el suelo en la primera chapa» (resultado deseado). Se abre con «si-fallas-ahora».
+  - Longevidad: «Empezó a escalar a los 60. A los 80 escala más duro que tú» (giro). Solo con un caso real verificado.
+  - Mano plana: «Haz esto con la mano y sabrás si tus dedos llevan años de escalada» (resultado deseado). Verificar antes qué significa.
+  - Descartado: el de camino aplicado al codo (promete un resultado médico).
