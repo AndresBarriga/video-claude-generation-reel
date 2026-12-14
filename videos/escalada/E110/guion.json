@@ -13,7 +13,7 @@
  "escenas": [
   {
    "tipo": "gancho",
-   "visual": "bGancho",
+   "visual": "bAbre",
    "texto": "Tus botas están como nuevas…",
    "claves": [
     "nuevas…"
@@ -21,13 +21,95 @@
   },
   {
    "tipo": "texto",
-   "visual": "bDominguer",
-   "texto": "y se deshacen igual. Ni un solo uso, y la suela se despega a mitad de subida.",
+   "visual": "bGancho",
+   "texto": "y se deshacen igual.",
    "claves": [
-    "deshacen",
-    "uso,"
+    "deshacen"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "bUso",
+   "texto": "Ni un solo uso, y la suela se despega a mitad de subida.",
+   "claves": [
+    "uso,",
+    "mitad"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "bPregunta",
+   "texto": "¿Cómo se rompe algo que nunca has usado?",
+   "claves": [
+    "nunca"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "bPromesa",
+   "texto": "Te lo explico, y te digo cómo comprobar las tuyas en diez segundos.",
+   "claves": [
+    "diez",
+    "segundos."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "bCorte",
+   "texto": "La entresuela de muchas botas es de poliuretano, y envejece aunque no las uses.",
+   "claves": [
+    "poliuretano,",
+    "envejece"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "bHumedad",
+   "texto": "La humedad la va deshaciendo por dentro, y un día la suela se suelta. Por fuera, parecen nuevas.",
+   "claves": [
+    "dentro,",
+    "suelta.",
+    "fuera,"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "bAnios",
+   "texto": "Según Hanwag, los primeros signos pueden aparecer hacia los seis o siete años desde que se fabricaron.",
+   "claves": [
+    "seis",
+    "siete"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "bLlave",
+   "texto": "Así que antes de salir, haz esto: aprieta la entresuela con una llave. Si cede y la marca se cierra, bien. Si se queda dura o se desmorona, no salgas con ellas.",
+   "claves": [
+    "llave.",
+    "cede",
+    "dura"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "bArnes",
+   "texto": "Y con el arnés pasa algo parecido: Petzl da como máximo diez años desde la fabricación, aunque esté sin estrenar. La fecha viene en la etiqueta.",
+   "claves": [
+    "arnés",
+    "diez",
+    "etiqueta."
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "bCta",
+   "texto": "Mándaselo a quien tiene el material guardado desde hace años.",
+   "claves": [
+    "guardado"
    ]
   }
  ],
- "cola": 1.0
+ "cola": 1.0,
+ "molde_gancho": "protegido-y-falla"
 }

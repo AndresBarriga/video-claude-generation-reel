@@ -4,9 +4,9 @@ import { AbsoluteFill, Audio, Sequence, staticFile, useVideoConfig } from "remot
 import type { Datos } from "../../tipos";
 import { Subtitulos } from "../../Subtitulos";
 import { Sonidos } from "../../Sonidos";
-import { BGancho, BDominguer } from "./Escenas";
+import { BAbre, BGancho, BDominguer, BUso, BPregunta, BPromesa, BCorte, BHumedad, BAnios, BLlave, BArnes, BCta } from "./Escenas";
 
-const ESCENAS: Record<string, React.FC<any>> = { bGancho: BGancho, bDominguer: BDominguer };
+const ESCENAS: Record<string, React.FC<any>> = { bAbre: BAbre, bGancho: BGancho, bDominguer: BDominguer, bUso: BUso, bPregunta: BPregunta, bPromesa: BPromesa, bCorte: BCorte, bHumedad: BHumedad, bAnios: BAnios, bLlave: BLlave, bArnes: BArnes, bCta: BCta };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 
 export const Botas: React.FC<{ datos: Datos }> = ({ datos }) => {
