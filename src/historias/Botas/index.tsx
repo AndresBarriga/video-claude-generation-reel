@@ -24,7 +24,7 @@ export const Botas: React.FC<{ datos: Datos }> = ({ datos }) => {
         const Comp = ESCENAS[e.visual ?? ""] ?? BDominguer;
         return <Sequence key={i} from={ini} durationInFrames={d}><Comp e={e} d={d} pal={pal} /></Sequence>;
       })}
-      <Subtitulos palabras={datos.palabras} acento="#FFC83D" estilo="arriba" claves={datos.escenas.flatMap((e) => e.claves ?? [])} />
+      <Subtitulos palabras={datos.palabras} acento="#FFC83D" estilo="contorno" claves={datos.escenas.flatMap((e) => e.claves ?? [])} />
     </AbsoluteFill>
   );
 };

@@ -1,0 +1,185 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "bCta",
+    "final": true
+   },
+   "volumen": 0.11,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.8
+   ]
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "bAbre",
+    "mas": 0.5
+   },
+   "duracion": 0.4,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "bGancho"
+   },
+   "duracion": 0.4,
+   "volumen": 0.6,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "bUso"
+   },
+   "duracion": 0.4,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "bUso",
+    "palabra": "mitad"
+   },
+   "duracion": 0.4,
+   "volumen": 0.55
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "bPregunta"
+   },
+   "duracion": 0.4,
+   "volumen": 0.4
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "bPromesa",
+    "palabra": "diez"
+   },
+   "duracion": 0.4,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "bCorte"
+   },
+   "duracion": 0.4,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "bCorte",
+    "palabra": "envejece"
+   },
+   "duracion": 0.4,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "vibra",
+   "inicio": {
+    "escena": "bHumedad",
+    "palabra": "suelta."
+   },
+   "duracion": 0.4,
+   "volumen": 0.4
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "bHumedad",
+    "palabra": "fuera,"
+   },
+   "duracion": 0.4,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "bAnios",
+    "palabra": "seis"
+   },
+   "duracion": 0.4,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "bLlave"
+   },
+   "duracion": 0.4,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "bLlave",
+    "palabra": "cede"
+   },
+   "duracion": 0.4,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "vibra",
+   "inicio": {
+    "escena": "bLlave",
+    "palabra": "dura"
+   },
+   "duracion": 0.4,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "bArnes"
+   },
+   "duracion": 0.4,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "bArnes",
+    "palabra": "cuerda,"
+   },
+   "duracion": 0.4,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "bArnes",
+    "palabra": "diez"
+   },
+   "duracion": 0.4,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "bCta"
+   },
+   "duracion": 0.4,
+   "volumen": 0.4
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "bGancho",
+    "mas": -0.3
+   },
+   "duracion": 0.35
+  }
+ ]
+}
