@@ -8,7 +8,8 @@
  "fuentes": [
   "Hanwag (stories.hanwag.com): hidrólisis de entresuelas de PU; signos hacia los 6-7 años desde la fabricación; prueba de presión con objeto puntiagudo no afilado (llave).",
   "BÄR (baer-shoes.com): la suela debe ceder un poco y la marca cerrarse enseguida; si no, se ha endurecido; cuanto más tiempo sin usar, antes.",
-  "Petzl FAQ: textil y plástico, vida máxima 10 años desde la fecha de fabricación; metal sin límite."
+  "Petzl FAQ: textil y plástico, vida máxima 10 años desde la fecha de fabricación; metal sin límite.",
+  "Petzl FAQ (almacenaje): sitio templado, seco y protegido de UV y productos químicos."
  ],
  "escenas": [
   {
@@ -94,11 +95,12 @@
   {
    "tipo": "texto",
    "visual": "bArnes",
-   "texto": "Y con el arnés pasa algo parecido: Petzl da como máximo diez años desde la fabricación, aunque esté sin estrenar. La fecha viene en la etiqueta.",
+   "texto": "Y con el arnés pasa algo parecido. Es lo que te une a la cuerda, y Petzl le da como máximo diez años desde la fabricación, aunque esté sin estrenar. Mira la fecha en la etiqueta, y guárdalo seco y lejos del sol.",
    "claves": [
-    "arnés",
+    "cuerda,",
     "diez",
-    "etiqueta."
+    "etiqueta,",
+    "sol."
    ]
   },
   {

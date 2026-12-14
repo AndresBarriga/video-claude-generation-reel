@@ -304,7 +304,9 @@ const Arnes: React.FC<{ x: number; y: number; s?: number; etiqueta?: boolean; t?
 const SC = 2.6, HIP = 1720 - 128 * SC;
 const ManoArnes = (x: number) => [x + 101 * SC, HIP - 83 * SC];
 export const BArnes: React.FC<PB> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fP = pal("petzl") ?? Math.round(d * 0.3), fE = pal("etiqueta.") ?? Math.round(d * 0.85), fS = pal("estrenar.") ?? Math.round(d * 0.7);
+  const f = useCurrentFrame(), fP = pal("petzl") ?? Math.round(d * 0.35), fE = pal("etiqueta,") ?? Math.round(d * 0.75), fS = pal("estrenar.") ?? Math.round(d * 0.6);
+  const fC = pal("cuerda,") ?? Math.round(d * 0.2), fG = pal("guardalo") ?? Math.round(d * 0.85);
+  const cuerda = interpolate(f, [fC - 6, fC + 6], [0, 1], cl);
   const anio = Math.floor(interpolate(f, [fP - 4, fP + 30], [2012, 2026], cl));
   const susto = f >= fP + 30;
   const sube = interpolate(f, [0, 12], [80, 0], { ...cl, easing: Easing.out(Easing.back(1.6)) });
@@ -316,15 +318,28 @@ export const BArnes: React.FC<PB> = ({ d, pal }) => {
         <rect x={700} y={760} width={360} height={960} fill="#6B4A32" stroke={T} strokeWidth={10} /><rect x={725} y={785} width={310} height={910} fill="#3B2A1E" />
         <Escalador x={860} y={HIP} s={SC} quien="simon" aspecto={NEREA} mira={-1} cara={susto ? "risa" : "normal"} />
         <Escalador x={250} y={HIP} s={SC} quien="joe" aspecto={IKER} cara={susto ? "miedo" : "normal"} angulos={{ torso: 0, cabeza: 14, brazoA: [80, 95], brazoB: [-10, -4], piernaA: [6, 0], piernaB: [-6, 0] }} />
-        <g transform={`translate(0 ${sube})`}><Arnes x={mx + 30} y={my + 10} s={1.9} etiqueta t={f} /></g>
+        <g transform={`translate(0 ${sube})`}>
+          {/* cuerda atada al arnés (nudo de ocho en el anillo), sube y sale de cuadro: nunca suelta */}
+          {cuerda > 0 && <g opacity={cuerda}>
+            <path d={`M${mx + 30} ${my + 10 + 60 * 1.9} C${mx + 120} ${my - 200} ${mx + 40} ${my - 500} ${mx + 90} -40`} stroke={T} strokeWidth={26} fill="none" strokeDasharray={`${cuerda * 1600} 2000`} />
+            <path d={`M${mx + 30} ${my + 10 + 60 * 1.9} C${mx + 120} ${my - 200} ${mx + 40} ${my - 500} ${mx + 90} -40`} stroke="#F07A2E" strokeWidth={16} fill="none" strokeDasharray={`${cuerda * 1600} 2000`} />
+            <ellipse cx={mx + 30} cy={my + 10 + 60 * 1.9} rx={26} ry={34} fill="#F07A2E" stroke={T} strokeWidth={6} />
+            <path d={`M${mx + 18} ${my - 8 + 60 * 1.9} q12 18 24 0 M${mx + 18} ${my + 26 + 60 * 1.9} q12 -18 24 0`} stroke={T} strokeWidth={4} fill="none" />
+          </g>}
+          <Arnes x={mx + 30} y={my + 10} s={1.9} etiqueta t={f} />
+        </g>
       </Svg>
-      {f > 4 && f < fP + 34 && <div style={{ position: "absolute", left: 300, top: 400, width: 480, transform: `rotate(-4deg) scale(${pop(f, 4)})`, background: "#F7F4EE", border: `10px solid ${T}`, borderRadius: 24, padding: "20px 26px", boxShadow: `8px 10px 0 ${T}`, fontFamily: F, color: T, textAlign: "center" }}>
+      {f >= fC && f < fP - 2 && <Cartel t="TE UNE A LA CUERDA" k={f - fC} top={420} fondo={AMA} tam={72} />}
+      {f >= fP - 2 && f < fP + 34 && <div style={{ position: "absolute", left: 300, top: 400, width: 480, transform: `rotate(-4deg) scale(${pop(f, fP - 2)})`, background: "#F7F4EE", border: `10px solid ${T}`, borderRadius: 24, padding: "20px 26px", boxShadow: `8px 10px 0 ${T}`, fontFamily: F, color: T, textAlign: "center" }}>
         <div style={{ fontWeight: 900, fontSize: 34, letterSpacing: 2, color: "#8A8274" }}>ETIQUETA · FABRICADO</div>
         <div style={{ fontWeight: 900, fontSize: 120, lineHeight: 1.05 }}>{f < fP - 4 ? "03/2012" : anio}</div>
       </div>}
       {susto && <><Cartel t="14 AÑOS" k={f - fP - 30} top={400} fondo={ROJO} c="#fff" tam={110} /><Cartel t="MÁX. 10 · PETZL" k={f - fP - 36} top={580} fondo={AMA} tam={64} rot={3} /></>}
       {f >= fS && f < fE && <Cartel t="AUNQUE ESTÉ SIN ESTRENAR" k={f - fS} top={1760} fondo="#fff" tam={52} />}
-      {f >= fE && <Cartel t="MIRA LA ETIQUETA 🔎" k={f - fE} top={1760} fondo="#fff" tam={60} />}
+      {f >= fE && f < fG && <Cartel t="MIRA LA ETIQUETA 🔎" k={f - fE} top={1760} fondo="#fff" tam={60} />}
+      {f >= fG && <div style={{ position: "absolute", top: 1730, width: 1080, display: "flex", justifyContent: "center", gap: 26 }}>
+        {[["☀️", "SIN SOL"], ["💧", "SECO"]].map(([e, t], i) => <div key={i} style={{ transform: `scale(${pop(f, fG + i * 6)}) rotate(${i ? 3 : -3}deg)`, background: "#fff", border: `8px solid ${T}`, borderRadius: 22, padding: "6px 22px", boxShadow: `6px 7px 0 ${T}`, fontFamily: F, fontWeight: 900, fontSize: 66, color: T, display: "flex", alignItems: "center", gap: 12 }}><span style={{ position: "relative" }}>{e}<span style={{ position: "absolute", left: -6, top: -8, fontSize: 70, color: ROJO }}>✕</span></span>{t}</div>)}
+      </div>}
     </Fondo>
   );
 };
