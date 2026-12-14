@@ -54,7 +54,7 @@ export const PDav: React.FC<P> = ({ d }) => {
     <AbsoluteFill style={{ background: "#1B2430" }}>
       <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
         <circle cx={540} cy={1010} r={280} fill="none" stroke="#3A4656" strokeWidth={90} />
-        <circle cx={540} cy={1010} r={280} fill="none" stroke="#E5483B" strokeWidth={90} strokeDasharray={`${(n / 100) * 1885} 1885`} transform="rotate(-90 540 1010)" />
+        <circle cx={540} cy={1010} r={280} fill="none" stroke="#E5483B" strokeWidth={90} strokeDasharray={`${(n / 100) * 1759} 1759`} transform="rotate(-90 540 1010)" />
         <text x={540} y={1065} textAnchor="middle" fontFamily="Bricolage Grotesque" fontWeight={800} fontSize={160} fill="#fff">{n} %</text>
       </svg>
       <Etiqueta texto="CASI LA MITAD" top={330} tam={100} desde={0} />
