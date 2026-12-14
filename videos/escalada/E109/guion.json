@@ -1,0 +1,97 @@
+{
+ "id": "E109",
+ "titulo": "Dónde te pones al asegurar",
+ "nicho": "escalada",
+ "plantilla": "Posicion",
+ "verificado": false,
+ "molde_gancho": "consecuencia en marcha (empezar al 70 %)",
+ "fuentes": [
+  "Petzl «Spotting and belaying at the start of the route»; Petzl «Stopping a climbing fall».",
+  "Climbing Tech Tips: tres primeras chapas, zona de suelo.",
+  "Cornell (Lindseth): tras la 3.ª-4.ª chapa, bajo la 1.ª.",
+  "DAV Kletterhallen-Unfallstatistik 2022: 39 accidentes con cuerda, 49 % al suelo; DAV Panorama 5/2018: 2 m de la pared, menos grave que la cuerda floja.",
+  "Cálculo propio: 1.ª chapa a 3 m, aparato a ~0,8 m: de 0,5 a 3 m de la pared el tramo crece ~1,4 m."
+ ],
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "gancho",
+   "texto": "Este paso atrás que das para verlo mejor… él lo paga en metros.",
+   "claves": [
+    "metros."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "rebobina",
+   "texto": "Cada paso atrás es cuerda de más. Y en las primeras chapas, lo que sobra es suelo.",
+   "claves": [
+    "cuerda",
+    "suelo."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "partida",
+   "texto": "Es como soltar correa a un perro que ya está corriendo: el tirón llega más tarde… y más abajo.",
+   "claves": [
+    "correa",
+    "abajo."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "pegado",
+   "texto": "¿Y pegado del todo? Tampoco: te cae encima. Un paso al lado.",
+   "claves": [
+    "encima.",
+    "lado."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "para",
+   "texto": "Antes de la primera chapa no se asegura: se para. Manos a la cadera y a la espalda, para que caiga de pie.",
+   "claves": [
+    "para.",
+    "manos"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "dav",
+   "texto": "En los rocódromos alemanes, casi la mitad de los accidentes con cuerda acabaron en el suelo.",
+   "claves": [
+    "mitad",
+    "suelo."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "arriba",
+   "texto": "Cuando ya va alto, ponte bajo la primera chapa: la caída te sube, no te estampa.",
+   "claves": [
+    "primera",
+    "sube,"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "golpe",
+   "texto": "Y si te quedas atrás, el golpe también te lo llevas tú.",
+   "claves": [
+    "golpe",
+    "tú."
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "lamina",
+   "texto": "Mándaselo a quien te asegura.",
+   "claves": [
+    "asegura."
+   ]
+  }
+ ],
+ "cola": 2.6
+}
