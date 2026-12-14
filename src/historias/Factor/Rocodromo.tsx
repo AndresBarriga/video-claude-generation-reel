@@ -2,7 +2,7 @@
 import React from "react";
 import { AbsoluteFill, interpolate, random, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { Resina, RESINA } from "../../piezas/Rocodromo";
-import { Panel, Esc, Dato, Pildora, clamp, golpe, type P, xF, CHAPAS, APARATO, SUELO, Asegura, PC, CAE, CUELGA, AG, TU_CUEVA, C } from "./comun";
+import { Panel, Esc, Dato, Pildora, clamp, golpe, type P, xF, CHAPAS, APARATO, SUELO, Asegura, PC, CAE, CUELGA, AG, TU_CUEVA, C, V } from "./comun";
 
 const Gimnasio: React.FC = () => {
   const ys = Array.from({ length: 40 }, (_, i) => 1000 + i * 50), cara = ys.map((y) => `${xF(y)} ${y}`).join(" L");
@@ -46,6 +46,7 @@ export const Rocodromo: React.FC<P> = ({ pal }) => {
       <Pildora x={540} texto="ROCÓDROMO" />
       {f >= fFa && <Dato x={540} y={470} texto="FACTOR BAJO" tam={84} color="#9FD6B0" s={sp(fFa)} />}
       {f >= fSu && <Dato x={540} y={1300} texto="EL SUELO" tam={92} color={PC.miedo} s={sp(fSu)} />}
+      {V.activa && (() => { const fC = pal("chapas,") ?? pal("primeras") ?? 9999; return f >= fC && <div style={{ position: "absolute", left: 540, top: 600, transform: `translate(-50%,-50%) scale(${sp(fC)})`, fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 56, color: "#fff", background: "#2FA866", borderRadius: 20, padding: "10px 30px", whiteSpace: "nowrap", boxShadow: "0 8px 0 rgba(0,0,0,.25)" }}>PRIMERAS CHAPAS: CORTO</div>; })()}
     </AbsoluteFill>
   );
 };

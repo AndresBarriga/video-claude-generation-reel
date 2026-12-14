@@ -5,7 +5,7 @@ import { Panel, Larga, AseguraL, CuerdaL, Esc, Dato, ik, clamp, type P, xW, REU,
 
 export const Seguro: React.FC<P> = ({ d, pal }) => {
   const f = useCurrentFrame(), { fps } = useVideoConfig();
-  const fC = pal("primer") ?? 50;
+  const fC = pal("primer") ?? pal("chapa") ?? 50;
   const hip = { x: xW(960) - 74, y: 960 }, chapa = { x: xW(1010) + 4, y: 1010 }, mos = { x: chapa.x - 6, y: chapa.y + 54 };
   const reach = interpolate(f, [fC - 14, fC], [0, 1], { ...clamp, easing: Easing.inOut(Easing.cubic) });
   const sh: [number, number] = [Math.sin(((180 - AG.torso) * Math.PI) / 180) * 88, Math.cos(((180 - AG.torso) * Math.PI) / 180) * 88];

@@ -15,7 +15,7 @@ const Resorte: React.FC<{ x: number; y0: number; largo: number; vueltas: number 
 
 export const Muelle: React.FC<P> = ({ pal }) => {
   const f = useCurrentFrame(), { fps } = useVideoConfig();
-  const fE = pal("estira") ?? 70, fSu = pal("suave") ?? 100;
+  const fE = pal("estira") ?? pal("hay,") ?? 70, fSu = pal("suave") ?? 100;
   const k = f - fE;
   // corto: cae 0,6 de su altura y se para en 3 fotogramas
   const cortoL = 150 + (k <= 0 ? 0 : k < 6 ? 40 * (k / 6) ** 2 : 40 + 10 * Math.exp(-(k - 6) / 2.5) * Math.cos((k - 6) * 1.7));

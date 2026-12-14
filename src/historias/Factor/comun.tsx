@@ -2,19 +2,29 @@
 // saliendo de la reunión sin seguro (factor 2); a la DERECHA (tu compañero) la cueva de E47, cinco metros por encima de su última chapa
 // (diez metros de caída, veinte de cuerda: factor 0,5). Quien asegura lleva SIEMPRE la mano de freno en la cuerda.
 import React from "react";
-import { random } from "remotion";
+import { random, useCurrentFrame } from "remotion";
 import { Escalador, type Angulos, type Cara } from "../../piezas/Escalador";
 import type { Aspecto } from "../../piezas/Rasgos";
 import { C } from "../Pegue/comun";
-import { xF, CHAPAS, APARATO } from "../Suelta/comun";
+import { xF, CHAPAS, APARATO, TU as TU_CUEVA0 } from "../Suelta/comun";
 export { C, Etiqueta, clamp, golpe, type P } from "../Pegue/comun";
-export { Fondo, Cueva, Asegura, TU as TU_CUEVA, ASEG as ASEG_CUEVA, ANG_AGARRE, ANG_CAER, ANG_COLGADO, xF, CHAPAS, APARATO, SUELO, PC } from "../Suelta/comun";
+export { Fondo, Cueva, Asegura, ASEG as ASEG_CUEVA, ANG_AGARRE, ANG_CAER, ANG_COLGADO, xF, CHAPAS, APARATO, SUELO, PC } from "../Suelta/comun";
 
 export const PM = 170; // px por metro (Escalador ≈ 1,75 m)
+
+/* ---------------- variante (versión nueva del vídeo, p. ej. E41B). BASE = E41 tal cual; setVariante(id) desde index ---------------- */
+type Var = { activa: boolean; zoom: number; deriva: [number, number][]; calido: number; etiquetasF0: boolean; tarjeta: boolean };
+const BASEV: Var = { activa: false, zoom: 1, deriva: [], calido: 0, etiquetasF0: false, tarjeta: false };
+export let V: Var = BASEV;
+/** Índice de la escena actual (deriva de cámara por escena). */
+export const EscenaCtx = React.createContext(0);
 export const T = "#141B26";
 
 /* ---------------- panel (media pantalla) ---------------- */
-export const Panel: React.FC<{ lado: 0 | 1; cx: number; cy: number; z: number; oscuro?: number; sh?: number; ancho?: number; fondo?: React.ReactNode; children: React.ReactNode }> = ({ lado, cx, cy, z, oscuro = 0, sh = 0, ancho = 540, fondo, children }) => (
+export const Panel: React.FC<{ lado: 0 | 1; cx: number; cy: number; z: number; oscuro?: number; sh?: number; ancho?: number; fondo?: React.ReactNode; children: React.ReactNode }> = ({ lado, cx, cy, z: z0, oscuro = 0, sh = 0, ancho = 540, fondo, children }) => {
+  const f = useCurrentFrame(), esc = React.useContext(EscenaCtx), dv = V.deriva[esc] ?? [0, 0], z = z0 * V.zoom;
+  if (V.activa) { cx -= dv[0] * f / z; cy -= dv[1] * f / z; }
+  return (
   <div style={{ position: "absolute", top: 0, left: lado ? 1080 - ancho : 0, width: ancho, height: 1920, overflow: "hidden" }}>
     <svg viewBox={`0 0 ${ancho} 1920`} width={ancho} height={1920} style={{ position: "absolute", inset: 0, transform: `translate(${sh}px, ${Math.abs(sh) * 0.6}px)` }}>
       {fondo}
@@ -22,7 +32,8 @@ export const Panel: React.FC<{ lado: 0 | 1; cx: number; cy: number; z: number; o
     </svg>
     {oscuro > 0 && <div style={{ position: "absolute", inset: 0, background: "#050B14", opacity: oscuro }} />}
   </div>
-);
+  );
+};
 export const Divisor: React.FC<{ o?: number }> = ({ o = 1 }) => <div style={{ position: "absolute", top: 0, bottom: 0, left: 536, width: 8, background: "#050B14", opacity: o }} />;
 export const Pildora: React.FC<{ x: number; texto: string; color?: string; o?: number; top?: number }> = ({ x, texto, color = "#fff", o = 1, top = 222 }) => (
   <div style={{ position: "absolute", top, left: x, transform: "translateX(-50%)", opacity: o, fontFamily: "Figtree", fontWeight: 700, fontSize: 40, letterSpacing: 2, color, background: "rgba(5,11,20,.78)", borderRadius: 36, padding: "6px 24px", whiteSpace: "nowrap" }}>{texto}</div>
@@ -32,11 +43,24 @@ export const Dato: React.FC<{ x: number; y: number; texto: string; color?: strin
 );
 
 /* ---------------- reparto de la vía larga ---------------- */
-export const TU_L: Aspecto = { chaqueta: "#5E7F3A", chaquetaSombra: "#425A28", pantalon: "#3A3530", casco: "#3E6FB0", pelo: "#2A1B12", peinado: "coleta", piel: "#D9A57C", pielSombra: "#B6835C", manos: "piel" };
-export const ASEG_L: Aspecto = { chaqueta: "#B8452F", chaquetaSombra: "#86301F", pantalon: "#2E3440", casco: "#F2F0EA", pelo: "#3B2A20", barba: "#3B2A20", piel: "#C99068", pielSombra: "#A46F4C", manos: "piel" };
+const TU_L0: Aspecto = { chaqueta: "#5E7F3A", chaquetaSombra: "#425A28", pantalon: "#3A3530", casco: "#3E6FB0", pelo: "#2A1B12", peinado: "coleta", piel: "#D9A57C", pielSombra: "#B6835C", manos: "piel" };
+const ASEG_L0: Aspecto = { chaqueta: "#B8452F", chaquetaSombra: "#86301F", pantalon: "#2E3440", casco: "#F2F0EA", pelo: "#3B2A20", barba: "#3B2A20", piel: "#C99068", pielSombra: "#A46F4C", manos: "piel" };
 
 /* ---------------- mundo de la vía larga ---------------- */
-export const PL = { cieloA: "#2F6CA8", cieloB: "#9CC4E4", nube: "#EEF3F8", nubeS: "#C6D6E6", roca: "#ADA699", rocaS: "#867F73", rocaL: "#CFC9BC", grieta: "#4D4840" };
+const PL0 = { cieloA: "#2F6CA8", cieloB: "#9CC4E4", nube: "#EEF3F8", nubeS: "#C6D6E6", roca: "#ADA699", rocaS: "#867F73", rocaL: "#CFC9BC", grieta: "#4D4840" };
+const PL_TARDE = { cieloA: "#5A6CA8", cieloB: "#F0B48C", nube: "#F8E6DA", nubeS: "#E2C2B4", roca: "#B6A592", rocaS: "#8C7C6B", rocaL: "#D8C8B2", grieta: "#4F4438" };
+export let PL = PL0, TU_L: Aspecto = TU_L0, ASEG_L: Aspecto = ASEG_L0, TU_CUEVA: Aspecto = TU_CUEVA0;
+const VARIANTES: Record<string, () => void> = {
+  // E41B (reel de prueba, 14-dic): tarde en la vía larga y luz cálida en la cueva, otra ropa, cámara ×1,1 con deriva, 2 M / 10 M desde el fotograma 0, tarjeta para guardar
+  E41B: () => {
+    V = { activa: true, zoom: 1.1, deriva: [[0, -0.35], [0.3, 0], [-0.3, -0.2], [0, 0], [0, 0], [0.35, -0.25], [-0.3, 0], [0, -0.2]], calido: 1, etiquetasF0: true, tarjeta: true };
+    PL = PL_TARDE;
+    TU_L = { ...TU_L0, chaqueta: "#C98A2B", chaquetaSombra: "#99661A", casco: "#D8533F", pelo: "#5A3A22" };
+    ASEG_L = { ...ASEG_L0, chaqueta: "#3E6FB0", chaquetaSombra: "#2C5288", casco: "#F2C230" };
+    TU_CUEVA = { ...TU_CUEVA0, chaqueta: "#7A5AB8", chaquetaSombra: "#57408A", casco: "#E9E4D8" };
+  },
+};
+export const setVariante = (id: string) => { V = BASEV; PL = PL0; TU_L = TU_L0; ASEG_L = ASEG_L0; TU_CUEVA = TU_CUEVA0; VARIANTES[id]?.(); };
 export const xW = (y: number) => 470 + (y - 1200) * 0.05 + 9 * Math.sin(y / 90) + 5 * Math.sin(y / 27);
 export const REU = { x: xW(1200) + 34, y: 1200 }; // anillo de la reunión
 export const L_ARRIBA = { x: xW(1030) - 62, y: 1030 }; // tu cadera: un metro por encima de la reunión
@@ -52,7 +76,7 @@ export const Larga: React.FC<{ f: number }> = ({ f }) => {
         <linearGradient id="fl-roca" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor={PL.rocaL} /><stop offset="0.25" stopColor={PL.roca} /><stop offset="1" stopColor="#8E887C" /></linearGradient>
       </defs>
       <rect x={-1200} y={-1500} width={3400} height={5200} fill="url(#fl-cielo)" />
-      <circle cx={-80} cy={300} r={140} fill="#FFF6DC" opacity={0.35} />
+      {V.activa ? <><circle cx={-60} cy={1500} r={230} fill="#FFD48C" opacity={0.3} /><circle cx={-60} cy={1500} r={130} fill="#FFD08A" opacity={0.95} /></> : <circle cx={-80} cy={300} r={140} fill="#FFF6DC" opacity={0.35} />}
       {/* picos lejanos y mar de nubes muy abajo */}
       <path d="M-1200 2050 L-700 1760 L-520 1880 L-300 1700 L-120 1900 L120 1820 L300 2050 Z" fill="#7F9CB8" />
       <path d="M-560 1790 L-520 1880 L-480 1800 Z M-330 1720 L-300 1700 L-260 1760 Z" fill="#F4F7FA" />
