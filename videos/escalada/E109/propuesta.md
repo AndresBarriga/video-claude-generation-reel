@@ -1,36 +1,54 @@
-# E109 · Dónde te pones al asegurar (propuesta, 13-dic)
+# E109 · Dónde te pones al asegurar — propuesta v2 (14-dic, según `encargo-v2.md`)
 
-**Opinión:** buena. Familia que más seguidores trae (seguridad con el compañero: Segunda chapa 2.179, Tres errores 538, Frenada 484). Riesgo: que sea un tutorial largo y se parezca a Frenada. Por eso: **3 momentos de una misma vía, contados por la posición del asegurador** (no por la frenada), un solo escenario y un muñeco que se mueve de sitio. Es una clase general que un monitor puede compartir a sus alumnos («esto es lo que os digo»): envíos y reposts.
+## Opinión
+Tema confirmado. Esta versión deja un **solo mensaje** y **empieza al 70 %**: el escalador ya se está soltando y la cuerda de más brilla en el suelo; el golpe se guarda para el s 34. Fuera la escena de chapar la segunda (era E59 otra vez). Las posiciones no son el tema: son la solución, y salen al final como tres reglas (patrón E63).
 
-**Mensaje:** dónde te pones al asegurar cambia con la chapa. Se reconoce en 1 s: el asegurador plantado a 3 m de la pared «para ver mejor».
-- **¿Le importa?** Asegura cada semana y se juega a su compañero (suelo en las primeras chapas) y su propia cara (contra la pared).
-- **¿No lo sabe ya?** Mucha gente se aleja para ver o se queda siempre en el mismo sitio; casi nadie sabe que antes de la 1.ª chapa no se asegura, se para.
+## Mensaje (uno)
+**Cada paso atrás es cuerda de más, y en las primeras chapas lo que sobra es suelo.**
+- **¿A quién se lo manda?** A quien le asegura (y el asegurador a quien escala con él). Monitores a sus alumnos: es la clase que dan siempre.
+- **¿Qué se guarda?** Las tres reglas finales, para el próximo día de rocódromo.
+- **¿Le importa?** Asegura cada semana; se juega a su compañero (suelo) y su cara (pared).
+- **¿No lo sabe ya?** Mucha gente se aleja «para verlo mejor» creyendo que es más seguro; casi nadie sabe que antes de la 1.ª chapa no se asegura, se para.
+- **Se reconoce en 1 s:** asegurador plantado lejos de la pared con comba en el suelo.
 
-## Gancho (3 opciones)
-1. **Consecuencia (elegida):** asegurador lejos de la pared; su compañero empieza a caer y la cuerda se tensa hacia el asegurador. **Corte antes del golpe** (no enseñar el desenlace antes del s 3, radar 14-dic); el choque contra la pared se ve al volver, como segundo gancho. «Si aseguras desde aquí, la caída de tu compañero te estampa contra la pared.» F0: asegurador grande en primer plano, lejos, la pared al fondo, la cuerda en diagonal tensándose.
-2. **Examen:** «¿Dónde te pones? A, B o C» con tres sombras en el suelo (formato reto de E108).
-3. **Clase:** «Antes de la primera chapa no se asegura.» (creencia equivocada).
+## Rigor: cuánto es «de más» (no inflar)
+Con la 1.ª chapa a ~3 m: pasar de 0,5 m a 3 m de la pared alarga ~1,2 m el tramo asegurador–chapa (√(3²+3²) − 3). Al caer, la cuerda arrastra al asegurador hacia la pared y ese tramo se recupera: **el escalador cae ~1 m más**, más la comba que haya en el suelo. El medidor muestra esas cifras calculadas (no «+1 m por paso»). Matiz DAV (Panorama 5/2018): estar a 2 m es menos grave que llevar cuerda floja en los primeros metros → por eso el mensaje es la cuerda de más, no la distancia en sí.
 
-## Guion (≈ 40 s)
-1. Gancho (arriba).
-2. «Antes de la primera chapa, no asegures: para.» Manos a la pelvis y a la parte alta de la espalda, para que caiga de pie y no de espaldas. Cuerda preparada con holgura para chapar. Etiqueta «1 · SIN CHAPA».
-3. «Hasta la tercera chapa, pegado a la pared y a un lado.» Cuerda justa (suelo cerca), a un lado de la línea para que no te caiga encima. «2 · PRIMERAS CHAPAS».
-4. «Cuando ya va alto, bajo la primera chapa, no lejos.» Si cae, tira de ti hacia arriba, no hacia la pared. «3 · ARRIBA».
-5. **Segundo gancho / desplome:** «Y en desplome, prepárate: te va a llevar contra la pared.» Zona despejada, pies calzados, sin nudos de cuerda en el suelo.
-6. Bucle: vuelve al asegurador lejos del gancho, ahora con una ✗, y se coloca en su sitio.
-7. Cierre: «Mándaselo a quien te asegura.»
+## Gancho (3 opciones; F0 igual en las tres)
+**F0:** escalador ya soltándose en la 3.ª chapa (bajo, suelo cerca), congelado antes del golpe; asegurador lejos, grande en primer plano, comba en el suelo; medidor «CUERDA DE MÁS» brillando sobre la cuerda. Mano de freno siempre en la cuerda.
+1. **(Elegido) Consecuencia:** «Este paso atrás que das para verlo mejor… él lo paga en metros.»
+2. **«No es X, aunque lo parezca» (E63):** «Asegurar lejos de la pared parece más seguro. No lo es.»
+3. **Pregunta:** «¿Desde dónde aseguras tú? Porque desde aquí, él cae más.»
 
-## Por qué se pararía y qué retiene
-- Frena el dedo: un asegurador volando contra la pared (consecuencia física, no lección).
-- Retiene: las tres posiciones numeradas (1-2-3) en la misma vía; el contador de chapas sube.
-- Se guarda: es una chuleta que sirve el próximo día de rocódromo.
+## Analogía (3, elegida la 1)
+1. **(Elegida)** Como soltar correa a un perro que ya está corriendo: el tirón llega más tarde… y más lejos.
+2. Como una goma más larga: estira más antes de parar.
+3. Como un ascensor que frena un piso más abajo.
+
+## Guion (≈ 40 s; gancho real cada 6–10 s; el desenlace no se ve antes del s 3)
+| s | Imagen | Voz | Gancho |
+|---|---|---|---|
+| 0 | F0 (arriba), congelado | «Este paso atrás que das para verlo mejor… él lo paga en metros.» | consecuencia |
+| 4 | ◀◀ rebobina: el asegurador retrocede paso a paso; el medidor sube con cifras reales (+0,2 · +0,5 · +1,2 m) y la comba brilla (bucle de E59) | «Cada paso atrás es cuerda de más. Y en las primeras chapas, lo que sobra es suelo.» | número que sube |
+| 10 | Pantalla partida (E59): misma caída, cerca vs lejos; en el lado lejos, fantasma rojo con los pies bajo el suelo. Analogía dibujada (correa de perro) en una viñeta | «Es como soltar correa a un perro que ya está corriendo: el tirón llega más tarde… y más abajo.» → «¿Y pegado del todo? Tampoco.» | se cierra y abre |
+| 16 | Antes de la 1.ª chapa: no hay cuerda que pare nada; el asegurador para (manos a cadera y espalda alta) | «Antes de la primera chapa no se asegura: se para. Manos a la cadera y a la espalda, para que caiga de pie.» | lo que pocos saben |
+| 22 | «CASI LA MITAD» contándose + «DAV · 39 accidentes» | «En los rocódromos alemanes, casi la mitad de los accidentes con cuerda acabaron en el suelo.» | sorpresa |
+| 28 | Ya alto: asegurador bajo la 1.ª chapa; flecha de tirón hacia arriba ✓ vs contra la pared ✗ | «Cuando ya va alto, ponte bajo la primera chapa: la caída te sube, no te estampa.» | contrario al instinto |
+| 34 | El golpe guardado: el asegurador lejos vuela contra la pared | «Y si te quedas atrás, el golpe también te lo llevas tú.» | se cierra el gancho |
+| 38 | Tres reglas (E63): 1 · sin chapa: para · 2 · primeras chapas: pegado y un paso al lado · 3 · arriba: bajo la 1.ª. El asegurador se recoloca (bucle con F0) | «Guárdalo… y mándaselo a quien te asegura.» | cierre doble |
+
+## Recursos visuales
+- Una sola vía (gris, desplome suave arriba); metros dibujados en la pared (1 m · 2 m · 3 m) y en la comba (E63: medidas a escala).
+- Medidor de cuerda de más que brilla (E59); pantalla partida con la misma caída; fantasma rojo bajo el suelo.
+- Viñeta de la correa del perro (analogía cotidiana dibujada).
+- Cifra que se cuenta con la fuente y la n en pantalla.
+- Asegurador con mano de freno siempre en la cuerda; cuerda siempre atada al arnés; nada flotando.
 
 ## Fuentes
-- Petzl, «Spotting and belaying at the start of the route»: parar hasta la 1.ª chapa, manos a pelvis y espalda alta; pegado para minimizar la cuerda; fuera de la trayectoria del escalador para no chocar; la cuerda no debe estorbar los pies.
-- Cornell (Lindseth): tras la 3.ª-4.ª chapa, ponte justo bajo la 1.ª; así la caída te lleva hacia arriba y no contra la pared.
-- Climbing Tech Tips: las tres primeras chapas son la zona de más riesgo de suelo; el asegurador cerca de la pared y cerca de la 1.ª cinta.
-- Petzl, «Stopping a climbing fall»: con aseguramiento dinámico serás arrastrado contra la pared; zona despejada, calzado, sin nudos.
-- Matiz a cuidar: 8a.nu sugiere alejarse algo con la altura (roce de cuerda); Cornell dice bajo la 1.ª chapa. Decimos «cerca, bajo la primera chapa» y no damos metros.
+- Petzl, «Spotting and belaying at the start of the route»: parar hasta la 1.ª chapa, manos a pelvis y espalda alta; pegado para minimizar cuerda; fuera de la trayectoria. Petzl, «Stopping a climbing fall»: con aseguramiento dinámico serás arrastrado contra la pared.
+- Climbing Tech Tips: las tres primeras chapas, zona de más riesgo de suelo.
+- Cornell (Lindseth): tras la 3.ª–4.ª chapa, bajo la 1.ª; la caída lleva hacia arriba, no contra la pared.
+- DAV Kletterhallen-Unfallstatistik 2022: 39 accidentes con cuerda, 49 % caídas al suelo. DAV Panorama 5/2018: 2 m de la pared, menos grave que la cuerda floja en los primeros metros.
 
 ## Predicción
-Skip 30 %, seguidores 7 d: 250–400.
+Método: mediana de la cuenta (~31 %) ajustada. F0 con consecuencia en marcha y cuerda que brilla (como E59) → **skip 26–30 %**, % visto 50–58 %, **seguidores 7 d: 250–450**.
