@@ -1,0 +1,103 @@
+{
+ "fotograma_0": "Plano general medio desde atrás de un muro de escalada blanco con presas negras. En la base hay dos personajes 3D estilizados agarrados a presas bajas: 'CARL' a la izquierda con camiseta azul y pelo rubio, y 'ZAC' a la derecha con camiseta verde y pelo castaño. Arriba aparece el texto en blanco y naranja: 'CLIMBING TECHNIQUE · DEADPOINT / Touch it, but can't hold it?'. Paleta neutra (blanco, gris) con acentos en azul, verde y naranja.",
+ "gancho_voz": "Carl touches the hold, but can't hold on. Zac sticks it. (termina en el segundo 3).",
+ "gancho_texto": "CLIMBING TECHNIQUE · DEADPOINT\nTouch it, but can't hold it?",
+ "primeros_3s": "En el segundo 0 ambos están agachados; en el segundo 1 Carl salta estirando solo un brazo y toca la presa superior sin poder sujetarse, mientras Zac se prepara; en el segundo 2 Carl cae al suelo mientras Zac salta usando el impulso de las piernas y clava el agarre con ambas manos; en el segundo 3 Zac queda colgado sólidamente y Carl está en el suelo.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Comparativa lado a lado de Carl y Zac en el muro realizando el movimiento.",
+   "texto_pantalla": "CLIMBING TECHNIQUE · DEADPOINT\nTouch it, but can't hold it?",
+   "movimiento": "Carl salta y cae; Zac salta y se queda agarrado."
+  },
+  {
+   "s": 4,
+   "que_se_ve": "Cámara centrada solo en Carl en cámara lenta mostrando el error.",
+   "texto_pantalla": "CLIMBING TECHNIQUE · DEADPOINT\nCarl jumps with his arms. He never gets high enough.\nSLOW MOTION · 0.4x",
+   "movimiento": "Carl tracciona con los brazos y salta sin empuje de piernas."
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Congelado de Carl en el punto máximo de su intento fallido con métricas anatómicas.",
+   "texto_pantalla": "CLIMBING TECHNIQUE · DEADPOINT\nHe only just reaches it, on a straight arm.\nPAUSED",
+   "movimiento": "Imagen congelada; aparecen líneas de referencia de cadera y tarjeta de datos."
+  },
+  {
+   "s": 10,
+   "que_se_ve": "Descongelado y caída de Carl.",
+   "texto_pantalla": "SLOW MOTION · 0.25x",
+   "movimiento": "La mano de Carl resbala de la presa y cae hacia atrás."
+  },
+  {
+   "s": 13,
+   "que_se_ve": "Carl repite el movimiento aplicando la técnica correcta paso a paso.",
+   "texto_pantalla": "CLIMBING TECHNIQUE · DEADPOINT\nDo it like Zac: bounce, sink, then jump past the hold.\nSLOW MOTION · 0.5x",
+   "movimiento": "Carl rebota ('BOUNCE'), baja la cadera ('SINK') y empuja con las piernas ('LEGS PUSH') indicado por flechas."
+  },
+  {
+   "s": 17,
+   "que_se_ve": "Congelado de Carl en el punto muerto (deadpoint) con el cuerpo alto sobre la presa.",
+   "texto_pantalla": "CLIMBING TECHNIQUE · DEADPOINT\nAt the top, his body stops for a moment.\nPAUSED",
+   "movimiento": "Congelado en el ápice; aparecen tarjetas de velocidad cero y comparativa de cadera."
+  },
+  {
+   "s": 20,
+   "que_se_ve": "Carl agarra la presa en el momento exacto de gravedad cero.",
+   "texto_pantalla": "That's the dead point. Grab it there.\nPAUSED",
+   "movimiento": "Extiende los brazos hacia la presa mientras flota en el punto más alto."
+  },
+  {
+   "s": 22,
+   "que_se_ve": "Pantalla dividida resumen: técnica incorrecta (izquierda) vs técnica correcta (derecha).",
+   "texto_pantalla": "Aim higher than the hold. Grab when you stop.",
+   "movimiento": "Comparación estática con tarjetas de métricas debajo de cada escalador."
+  }
+ ],
+ "cambios_por_10s": 7,
+ "graficos": [
+  {
+   "s": 7,
+   "tipo": "línea y medidor sobre el cuerpo",
+   "que_muestra": "Compara la altura de la cadera de Zac (línea azul discontinua) frente a la de Carl (línea roja: ≈30 cm lower, arm straight, off the wall).",
+   "como_se_animan": "Aparece un punto en la cadera con línea horizontal discontinua y una tarjeta emergente de datos."
+  },
+  {
+   "s": 13,
+   "tipo": "etiqueta de texto y flecha",
+   "que_muestra": "Fases del movimiento: 'BOUNCE', 'SINK' y flecha verde ascendente con 'LEGS PUSH'.",
+   "como_se_animan": "Etiquetas de texto que parpadean/aparecen sincronizadas con la acción y flecha direccional dinámica."
+  },
+  {
+   "s": 17,
+   "tipo": "contador/medidor sobre el cuerpo",
+   "que_muestra": "Velocidad de la cadera (0 m/s, ≈30 cm higher) y etiqueta 'DEAD POINT' sobre la cabeza/presa.",
+   "como_se_animan": "Línea roja horizontal de referencia 'HIPS, FIRST TRY' y tarjeta emergente oscura con métricas de física."
+  },
+  {
+   "s": 22,
+   "tipo": "diagrama",
+   "que_muestra": "Dos cajas comparativas: 'JUMP FROM THE ARMS / too low / you only just reach it' frente a 'JUMP FROM THE LEGS / +30 cm / grab at the dead point'.",
+   "como_se_animan": "Tarjetas estáticas redondeadas con tipografía contrastada en rojo y blanco."
+  }
+ ],
+ "estudio_o_cifra": "Métricas biomecánicas cuantitativas en pantalla: '≈30 cm lower' en el fallo, '0 m/s' (velocidad vertical nula en el ápice) y '+30 cm higher' en la ejecución correcta.",
+ "estructura_retencion": "error→consecuencia→solución: Muestra primero el fallo típico (tocar la presa con brazo estirado y caer), analiza el error biomecánico con telemetría (tirar de brazos en vez de piernas) y enseña la solución desglosada en micro-pasos (rebotar, hundir cadera, saltar más alto que la presa para agarrar a 0 m/s).",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Entender por qué tocas una presa pero no logras retenerla.",
+   "s_cierra": 21
+  }
+ ],
+ "cierre_cta": "Cierra con una regla nemotécnica en pantalla ('Aim higher than the hold. Grab when you stop') y un resumen comparativo lado a lado; no pide likes ni follow, favoreciendo el bucle infinito.",
+ "estilo_visual": "Animación 3D minimalista con personajes articulados 'maniquí' sin rostro en un rocódromo estilizado, uso de textos grandes legibles en la parte superior y overlays de interfaz deportiva/analítica (HUD).",
+ "por_que_funciona": [
+  "En 0:00 el gancho formula una frustración universal y ultraespecífica del escalador ('Touch it, but can't hold it?') demostrada visualmente en menos de 2 segundos.",
+  "En 0:07 el uso de pausa ('PAUSED') y telemetría visual (líneas de nivel y '≈30 cm lower') aporta valor técnico objetivo e instantáneo que retiene al espectador.",
+  "En 0:17 desmitifica el concepto de 'dead point' traduciéndolo a física pura y visible ('0 m/s'), convirtiendo un concepto abstracto en una instrucción motora ejecutable."
+ ],
+ "replicable_en_animacion": "Uso de personajes 3D tipo maniquí neutro con 'telemetría visual' superpuesta (líneas de altura de cadera, velocímetro de 0 m/s y flechas direccionales de fuerza) congelando el fotograma clave para explicar biomecánica.",
+ "metodo_viral": "Plantear un fallo frustrante muy común mediante comparativa inmediata (A falla / B acierta), desglosar la biomecánica en cámara lenta con métricas superpuestas y dar una pauta de 2-3 palabras para corregirlo. En escalada/montaña, por ejemplo: comparar cómo meter talón (mal vs bien) midiendo el ángulo de la cadera respecto a la pared y congelando el fotograma exacto de fallo de tensión corporal.",
+ "fuente": "Vídeo analizado directamente del contenido multimedia.",
+ "_modelo": "models/gemini-3.8-flash"
+}

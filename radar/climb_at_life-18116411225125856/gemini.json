@@ -1,0 +1,187 @@
+{
+ "fotograma_0": "Plano general de un muro de escalada en techo inclinado sobre fondo azul oscuro. Un escalador tipo muñeco articulado blanco cuelga de dos presas amarillas con los pies apoyados más abajo. En la esquina superior izquierda se lee '■ ROOFS · THE HANG' y debajo en letras grandes amarillas 'NOT TOO WEAK FOR ROOFS.'. Paleta oscura con contrastes en amarillo, morado y blanco.",
+ "gancho_voz": "It's not that you're too weak for roofs, your hips just hang below your hands.",
+ "gancho_texto": "NOT TOO WEAK FOR ROOFS. / HIPS JUST HANG BELOW YOUR HANDS.",
+ "primeros_3s": "En 0s aparece el escalador colgado del techo con el titular que desafía la falta de fuerza. En 1s la voz refuta la creencia común. En 2s el texto cambia a 'HIPS JUST HANG BELOW YOUR HANDS' y aparece una línea vertical discontinua roja que conecta visualmente las manos con la cadera caída.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Escalador en techo con cadera caída bajo las manos",
+   "texto_pantalla": "NOT TOO WEAK FOR ROOFS. / HIPS JUST HANG BELOW YOUR HANDS.",
+   "movimiento": "Aparición de línea roja vertical discontinua entre manos y cadera"
+  },
+  {
+   "s": 4,
+   "que_se_ve": "Desglose de la mala postura: manos tiran, pies pasivos, cadera hundida",
+   "texto_pantalla": "HANDS PULL. FEET REST. HIPS SAG.",
+   "movimiento": "Textos que van apareciendo secuencialmente y leve oscilación del cuerpo"
+  },
+  {
+   "s": 8,
+   "que_se_ve": "Brazos sobrecargados soportando el peso del cuerpo",
+   "texto_pantalla": "ARMS END UP CARRYING WAY MORE WEIGHT.",
+   "movimiento": "Brillo naranja intermitente en las articulaciones de los brazos"
+  },
+  {
+   "s": 10,
+   "que_se_ve": "El escalador intenta avanzar y los pies se le salen de los apoyos, balanceándose en el aire",
+   "texto_pantalla": "ONE MOVE OUT, FEET SWING OFF.",
+   "movimiento": "La mano avanza a otra presa, los pies se desprenden y el cuerpo se balancea bruscamente"
+  },
+  {
+   "s": 14,
+   "que_se_ve": "Caso de éxito: Indiana Chapman escalando en techo con buena técnica",
+   "texto_pantalla": "INDIANA CHAPMAN IS FIVE FOOT TWO. / AT FOURTEEN, 4TH AT YOUTH WORLDS.",
+   "movimiento": "Animación de ascenso continuo y tags flotantes actualizando altura (4'9\" a 5'2\") y edad"
+  },
+  {
+   "s": 21,
+   "que_se_ve": "Indiana manteniendo la cadera pegada a la pared mediante empuje de pies",
+   "texto_pantalla": "ON ROOFS, SHE DOESN'T JUST HANG. / PUSHES THROUGH HER FEET, KEEPS HER HIPS UP.",
+   "movimiento": "Resaltado brillante verde/cian en piernas y torso mostrando tensión corporal activa"
+  },
+  {
+   "s": 26,
+   "que_se_ve": "Transición con pregunta clave",
+   "texto_pantalla": "WHY DO ROOFS FEEL SO MUCH HARDER?",
+   "movimiento": "El escalador se mantiene en tensión mientras cambia el texto superior"
+  },
+  {
+   "s": 29,
+   "que_se_ve": "Diagrama de estudio científico con presas sensorizadas conectadas por cables",
+   "texto_pantalla": "FRÉDÉRIC NOÉ · GRENOBLE / SEVEN CLIMBERS, FORCE-SENSING HOLDS.",
+   "movimiento": "Presas que se encienden en azul/rojo al ir sumando el contador de 2 a 7 escaladores"
+  },
+  {
+   "s": 34,
+   "que_se_ve": "Gráfica de barras comparando placa vertical vs desplome/techo",
+   "texto_pantalla": "VERTICAL WALLS: FEET SUPPORTED MOST. / OVERHANGS: MORE INTO THEIR HANDS.",
+   "movimiento": "Las barras suben dinámicamente con porcentajes (57% pies en vertical, 62% manos en desplome)"
+  },
+  {
+   "s": 41,
+   "que_se_ve": "Enfoque en el escalador con interfaz de escaneo/app",
+   "texto_pantalla": "SO WHAT DO YOU DO? / LET'S ASK THE CLIMBR APP. / TRACKING HIPS",
+   "movimiento": "Aparece un marco de visor de cámara y un esqueleto biomecánico azul sobre el cuerpo"
+  },
+  {
+   "s": 44,
+   "que_se_ve": "Paso 1: apoyar bien las puntas de los pies",
+   "texto_pantalla": "ONE. PUSH YOUR TOES INTO THE HOLDS. / 01 / 03 TOES / ✕ SAGGING -> ✓ FIXED",
+   "movimiento": "Pies pasan de rojo a verde y la etiqueta conmuta a 'FIXED'"
+  },
+  {
+   "s": 47,
+   "que_se_ve": "Paso 2: apretar abdomen y core",
+   "texto_pantalla": "TWO. SQUEEZE YOUR BELLY. KEEP YOUR BODY TIGHT. / 02 / 03 BELLY / ✕ SAGGING",
+   "movimiento": "La línea de tensión del tronco se ajusta y cambia de rojo a azul"
+  },
+  {
+   "s": 50,
+   "que_se_ve": "Paso 3: elevar la cadera hacia el techo",
+   "texto_pantalla": "THREE. PULL YOUR HIPS UP TOWARD THE ROOF. / 03 / 03 HIPS / ✕ SAGGING",
+   "movimiento": "La cadera sube acercándose a la pared"
+  },
+  {
+   "s": 53,
+   "que_se_ve": "Resumen nemotécnico de la secuencia",
+   "texto_pantalla": "TOES. BELLY. HIPS. / THEN REACH",
+   "movimiento": "El esqueleto biomecánico se ilumina por fases hasta desbloquear el movimiento"
+  },
+  {
+   "s": 56,
+   "que_se_ve": "Aplicación de la técnica completa en el techo de Zúrich",
+   "texto_pantalla": "BACK TO THAT ZÜRICH ROOF. / TOES IN. BODY TIGHT. HIPS UP. / THEN SHE REACHES.",
+   "movimiento": "El personaje se tensa en verde y alcanza la presa siguiente con control perfecto"
+  },
+  {
+   "s": 101,
+   "que_se_ve": "Regla final de fijación del concepto",
+   "texto_pantalla": "DON'T HANG FROM A ROOF. / PUSH WITH YOUR FEET, LIFT YOUR HIPS.",
+   "movimiento": "Comparación visual directa entre la cadera descolgada (rojo) y la cadera arriba (verde)"
+  },
+  {
+   "s": 105,
+   "que_se_ve": "Pantalla de llamada a la acción de la aplicación",
+   "texto_pantalla": "CLIMBR / COMING SOON / JOIN THE WAITLIST",
+   "movimiento": "Icono de cabra animado flotando sobre fondo oscuro"
+  },
+  {
+   "s": 109,
+   "que_se_ve": "Mensaje final de compartición social",
+   "texto_pantalla": "SEND THIS TO THE FRIEND WHO HANGS ON EVERY ROOF.",
+   "movimiento": "Texto estático centrado con énfasis en amarillo"
+  }
+ ],
+ "cambios_por_10s": 6,
+ "graficos": [
+  {
+   "s": 2,
+   "tipo": "línea",
+   "que_muestra": "Distancia y alineación vertical errónea entre manos y cadera",
+   "como_se_anima": "Línea punteada roja que desciende desde las manos hasta la cadera caída"
+  },
+  {
+   "s": 8,
+   "tipo": "medidor sobre el cuerpo",
+   "que_muestra": "Puntos de sobrecarga de peso en hombros y codos",
+   "como_se_anima": "Círculos concéntricos con resplandor naranja parpadeante"
+  },
+  {
+   "s": 15,
+   "tipo": "contador",
+   "que_muestra": "Altura, edad y resultado deportivo de Indiana Chapman",
+   "como_se_anima": "Las cifras de altura cambian de 4'9\" a 5'2\" junto a badges informativos que entran con pop"
+  },
+  {
+   "s": 23,
+   "tipo": "medidor sobre el cuerpo",
+   "que_muestra": "Cadena cinética activa y tensión corporal correcta",
+   "como_se_anima": "Silueta interna que se tiñe de verde esmeralda con partículas brillantes"
+  },
+  {
+   "s": 29,
+   "tipo": "diagrama",
+   "que_muestra": "Configuración del experimento con 7 escaladores y presas de fuerza",
+   "como_se_anima": "Cables y presas rojas que se encienden con halo azul y un contador que avanza hasta 7"
+  },
+  {
+   "s": 34,
+   "tipo": "barra",
+   "que_muestra": "Porcentaje de peso en pies en muro vertical (57%) vs manos en desplome (62%)",
+   "como_se_anima": "Barras verticales que se rellenan progresivamente con un switch inferior que conmuta"
+  },
+  {
+   "s": 42,
+   "tipo": "diagrama",
+   "que_muestra": "Tracking biomecánico tipo app deportiva",
+   "como_se_anima": "Retícula de cámara con esquinas de enfoque y esqueleto articular interactivo sobre el personaje"
+  },
+  {
+   "s": 45,
+   "tipo": "✗/✓",
+   "que_muestra": "Estado de la corrección técnica",
+   "como_se_anima": "Píldora interactiva que conmuta de '✕ SAGGING' en rojo a '✓ FIXED' en verde"
+  }
+ ],
+ "estudio_o_cifra": "Cita el caso real de Indiana Chapman (5'2\", 14 años, 4ª del mundo juvenil) y un estudio biomecánico de Frédéric Noé en Grenoble con 7 escaladores en presas dinamométricas, demostrando con barras animadas que en pared vertical los pies soportan el 57% del peso mientras que en desplome el 62% recae en las manos.",
+ "estructura_retencion": "error→consecuencia→solución",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Demostrar que el problema en techos no es la falta de fuerza sino la caída de cadera",
+   "s_cierra": 25
+  },
+  {
+   "s_abre": 26,
+   "promesa": "Explicar por qué los techos se sienten tan duros y qué hacer para solucionarlo",
+   "s_cierra": 55
+  }
+ ],
+ "cierre_cta": "Promociona la app 'CLIMBR' pidiendo unirse a la lista de espera mediante el enlace de la bio, seguido de un CTA social altamente compartible: 'Send this to the friend who hangs on every roof'.",
+ "estilo_visual": "Motion graphics 2D limpio sobre fondo azul oscuro casi negro. Utiliza personajes esquemáticos blancos articulados, paleta reducida (amarillo para titulares, rojo para errores, verde para técnica correcta) y capas superpuestas estilo UI de app deportiva.",
+ "por_que_funciona": "1) En el segundo 0:01 alivia la frustración del escalador al refutar que sea 'demasiado débil', atribuyendo la causa a un fallo postural concreto. 2) En el segundo 0:34 respalda el argumento con datos biomecánicos y gráficas científicas objetivas en lugar de meros consejos empíricos. 3) En el segundo 0:44 estructura la corrección en un checklist nemotécnico de 3 palabras ('Toes. Belly. Hips.') con feedback visual instantáneo (de rojo a verde).",
+ "replicable_en_animacion": "La superposición de un esqueleto biomecánico (rigging HUD) con etiquetas de estado interactivo ('✕ SAGGING' a '✓ FIXED') para desglosar y resolver un error técnico paso a paso.",
+ "metodo_viral": "Reframe de inseguridad común + evidencia científica/caso real + checklist nemotécnico en 3 pasos con HUD interactivo + CTA de compartir por identificación de un amigo. Ejemplo para escalada: 'No tienes los dedos débiles para regletas: estás abriendo los codos. 1. Bloquea hombro, 2. Cierra codo, 3. Carga el pie. Mándaselo al amigo que no para de abrir puertas en regletas'.",
+ "_modelo": "models/gemini-3.8-flash"
+}

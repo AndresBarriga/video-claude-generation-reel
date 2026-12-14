@@ -1,0 +1,269 @@
+{
+ "fotograma_0": "Plano medio general en un gimnasio de estética digital oscura. Un personaje maniquí biomecánico morado translúcido con huesos blancos visibles está tumbado en un banco haciendo press de banca con una barra de pesas (45 LB / 20.4 KG). Detrás hay dos maniquíes grises como asistentes. Texto de subtítulo abajo: 'jacked guy'. Paleta en tonos azul oscuro, gris y morado con iluminación tenue.",
+ "gancho_voz": "He's the most jacked guy on his football team, benches more than the linemen, and he just lost his starting spot to a receiver half his size.",
+ "gancho_texto": "jacked guy / BIG GUY / team / BENCH MAX - LB / the linemen",
+ "primeros_3s": "En 0:00 el personaje morado levanta la barra en press de banca. En 0:01 pasa a un plano de pie mostrando su tamaño ('BIG GUY') frente a dos compañeros más pequeños mientras hace curl de bíceps. En 0:02 vuelve al press de banca y aparece arriba una tabla de récords 'BENCH MAX - LB' donde el número 88 lidera con 405 lb. En 0:03 aparece la tabla de profundidad ('DEPTH CHART - WR') donde el #88 cae al puesto 2 por detrás del #11.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Maniquí morado levantando barra en press de banca",
+   "texto_pantalla": "jacked guy",
+   "movimiento": "El personaje baja y sube la barra mientras los asistentes la observan"
+  },
+  {
+   "s": 1,
+   "que_se_ve": "El personaje grande de pie entre dos jugadores pequeños",
+   "texto_pantalla": "BIG GUY / team",
+   "movimiento": "Hace curl de bíceps mientras la cámara enfatiza su altura"
+  },
+  {
+   "s": 2,
+   "que_se_ve": "Press de banca con tabla PR BOARD arriba",
+   "texto_pantalla": "BENCH MAX - LB / 88: 405 / 71: 365 / 75: 345 / the linemen",
+   "movimiento": "Sube la barra y se llenan las barras de progreso del marcador"
+  },
+  {
+   "s": 3,
+   "que_se_ve": "Locker room con tabla de DEPTH CHART",
+   "texto_pantalla": "DEPTH CHART - WR / 1: #88 / 2: #11",
+   "movimiento": "El puesto #88 baja al segundo lugar y el #11 sube al primero"
+  },
+  {
+   "s": 4,
+   "que_se_ve": "Campo de fútbol americano, el morado y el azul corriendo lado a lado",
+   "texto_pantalla": "to a receiver / half his size",
+   "movimiento": "Corren en sincronía mostrando la diferencia de masa muscular"
+  },
+  {
+   "s": 6,
+   "que_se_ve": "Ambos en posición de salida en la línea de 40 yardas",
+   "texto_pantalla": "WR - WR / BIG GUY / SKINNY KID / Same position",
+   "movimiento": "Se colocan en stance de receptor"
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Gimnasio con reloj arriba marcando 2 horas",
+   "texto_pantalla": "2 HRS / BIG GUY / SKINNY KID / Same hours in",
+   "movimiento": "Ambos levantan mancuernas al mismo ritmo"
+  },
+  {
+   "s": 8,
+   "que_se_ve": "Ambos de pie en el campo con un signo de interrogación",
+   "texto_pantalla": "? / So what happened?",
+   "movimiento": "Aparece un signo de interrogación amarillo parpadeante sobre sus cabezas"
+  },
+  {
+   "s": 10,
+   "que_se_ve": "Línea temporal de meses (JAN a JUL); el grande caminando",
+   "texto_pantalla": "JAN MAR MAY JUL / BIG GUY / All offseason / bodybuilder",
+   "movimiento": "Avanza por los meses y posa frente a un espejo"
+  },
+  {
+   "s": 12,
+   "que_se_ve": "Entrenamiento de culturista del grande: jalón de tríceps y curl",
+   "texto_pantalla": "Chest day / chasing the pump",
+   "movimiento": "Tira de la polea y luego curl con aura amarilla de congestión y contador '3'"
+  },
+  {
+   "s": 14,
+   "que_se_ve": "Press banca con PR subiendo",
+   "texto_pantalla": "BENCH PR 315 -> 405 LB / a new bench / PR every month",
+   "movimiento": "El contador sube de 315 a 405 con flecha verde"
+  },
+  {
+   "s": 16,
+   "que_se_ve": "El grande señala despectivamente al chico flaco",
+   "texto_pantalla": "Look at this twig",
+   "movimiento": "Señala con el brazo mientras el azul hace sentadillas ligeras"
+  },
+  {
+   "s": 18,
+   "que_se_ve": "Menú de entrenamiento del chico delgado",
+   "texto_pantalla": "SQUAT JUMP SPRINT CUT / SKINNY KID / The skinny kid's",
+   "movimiento": "El botón JUMP se activa y el chico corre"
+  },
+  {
+   "s": 20,
+   "que_se_ve": "Chico delgado haciendo sentadilla explosiva, salto a cajón y cortes",
+   "texto_pantalla": "Squats / then jumps / and hard cuts / all explosive",
+   "movimiento": "Transición rápida entre squat, salto sobre cajón pliométrico y recorte en cono"
+  },
+  {
+   "s": 24,
+   "que_se_ve": "Planificador semanal de fatiga y velocidad",
+   "texto_pantalla": "M T W T F S / FAST / Legs cooked from / It saves the",
+   "movimiento": "Los días se colorean según fatiga; el bloque 'FAST' se mueve al día fresco"
+  },
+  {
+   "s": 27,
+   "que_se_ve": "Comparativa de fuerza: banco vs campo",
+   "texto_pantalla": "GYM STRONG / GAME STRONG / By camp / is game strong",
+   "movimiento": "Pantalla dividida/sucesiva entre el morado en el banco y el azul acelerando"
+  },
+  {
+   "s": 31,
+   "que_se_ve": "Línea de salida en campo: explosión inicial",
+   "texto_pantalla": "line / higher in the air",
+   "movimiento": "El azul despega mucho más rápido y salta a atrapar el balón"
+  },
+  {
+   "s": 33,
+   "que_se_ve": "Tacómetros de velocidad sobre ambos",
+   "texto_pantalla": "SPEED / Here's why / Your body gets",
+   "movimiento": "La aguja del azul se llena al máximo; la del morado se queda en baja velocidad"
+  },
+  {
+   "s": 36,
+   "que_se_ve": "El morado levantando lento con etiqueta explicativa",
+   "texto_pantalla": "STRONG AT SLOW / Lift slow",
+   "movimiento": "Hace curl a velocidad muy baja con aguja en el primer tercio"
+  },
+  {
+   "s": 38,
+   "que_se_ve": "Zoom anatómico a la pantorrilla/tendón de Aquiles del azul al recortar",
+   "texto_pantalla": "GROUND TIME 0.12 S / FORCE / Zoom in / On a cut",
+   "movimiento": "Muestra el músculo en rojo, el tendón estirándose y la curva de fuerza instantánea"
+  },
+  {
+   "s": 42,
+   "que_se_ve": "Mismo zoom en el pie del morado",
+   "texto_pantalla": "GROUND TIME 0.12 S / FORCE / can't get his / fast",
+   "movimiento": "El pie pasa más tiempo apoyado y la curva de fuerza no llega al pico"
+  },
+  {
+   "s": 44,
+   "que_se_ve": "Tendón del azul actuando como muelle",
+   "texto_pantalla": "legs fire like / a spring",
+   "movimiento": "Resorte mecánico superpuesto que se comprime y dispara"
+  },
+  {
+   "s": 46,
+   "que_se_ve": "Evaluación del morado: check verde de fuerza, pero sombra retrasada",
+   "texto_pantalla": "That strength is / trained it to / be fast",
+   "movimiento": "Aparece un tick verde, pero al correr deja una estela pesada"
+  },
+  {
+   "s": 49,
+   "que_se_ve": "El morado frente al espejo viendo su masa como lastre",
+   "texto_pantalla": "muscle is extra",
+   "movimiento": "Su reflejo se vuelve naranja/pesado como masa innecesaria"
+  },
+  {
+   "s": 51,
+   "que_se_ve": "Día 21 de campamento: 1 contra 1 ante el cornerback #24",
+   "texto_pantalla": "DAY 21 / 21 / SKINNY KID / CORNER / Last day of / best corner on",
+   "movimiento": "Enfrentamiento físico en la línea de scrimmage"
+  },
+  {
+   "s": 55,
+   "que_se_ve": "El morado no logra separarse del corner",
+   "texto_pantalla": "can't shake him",
+   "movimiento": "El corner #24 bloquea y persigue al morado sin esfuerzo"
+  },
+  {
+   "s": 56,
+   "que_se_ve": "El azul recorta bruscamente al corner y anota",
+   "texto_pantalla": "cuts / Touchdown",
+   "movimiento": "Finta seca de dirección, deja al defensa atrás y atrapa el balón en la endzone"
+  },
+  {
+   "s": 59,
+   "que_se_ve": "Ambos trotando de vuelta",
+   "texto_pantalla": "BIG GUY / SKINNY KID / Jogging back / took your spot.",
+   "movimiento": "El azul pasa trotando tranquilamente frente al morado cabizbajo"
+  },
+  {
+   "s": 102,
+   "que_se_ve": "Menú adaptativo según deporte",
+   "texto_pantalla": "BODYBUILDER / RECEIVER / PLAN - TOMORROW / SPRINTS / JUMPS / LIFT",
+   "movimiento": "Alterna entre etiquetas de rol y planes de entrenamiento adaptativo"
+  },
+  {
+   "s": 107,
+   "que_se_ve": "Llamada a la acción final con los dos atletas",
+   "texto_pantalla": "COMMENT LIFT / Comment LIFT for / system",
+   "movimiento": "Bocadillo interactivo 'COMMENT LIFT' parpadea en la parte superior"
+  }
+ ],
+ "cambios_por_10s": 7,
+ "graficos": [
+  {
+   "s": 2,
+   "tipo": "barra",
+   "que_muestra": "Ránking de fuerza en press de banca del equipo",
+   "como_se_anima": "Las barras horizontales se rellenan de izquierda a derecha con los valores 405, 365 y 345"
+  },
+  {
+   "s": 3,
+   "tipo": "lista interactiva",
+   "que_muestra": "Profundidad de posición WR intercambiando puestos",
+   "como_se_anima": "El cajetín morado #88 baja y el azul #11 sube dinámicamente"
+  },
+  {
+   "s": 10,
+   "tipo": "línea de tiempo",
+   "que_muestra": "Meses de pretemporada (JAN a JUL)",
+   "como_se_anima": "Puntos que se iluminan secuencialmente a lo largo de una barra horizontal"
+  },
+  {
+   "s": 14,
+   "tipo": "contador",
+   "que_muestra": "Incremento de récord personal de banca de 315 a 405 LB",
+   "como_se_anima": "Cifras que aumentan con icono de flecha verde hacia arriba"
+  },
+  {
+   "s": 24,
+   "tipo": "diagrama de calendario",
+   "que_muestra": "Días de la semana coloreados por fatiga muscular",
+   "como_se_anima": "Casillas cuadradas que cambian a naranja/verde y desplazan el bloque 'FAST'"
+  },
+  {
+   "s": 33,
+   "tipo": "medidor sobre el cuerpo",
+   "que_muestra": "Tacómetros de velocidad angular/muscular",
+   "como_se_anima": "Agujas que oscilan sobre un dial circular estilo velocímetro"
+  },
+  {
+   "s": 38,
+   "tipo": "diagrama anatómico con curva",
+   "que_muestra": "Corte de pierna con músculo sóleo/gemelo y curva Fuerza-Tiempo con tiempo de contacto (0.12 s)",
+   "como_se_anima": "El músculo se ilumina en rojo al impacto y la curva dibuja su pendiente de fuerza"
+  },
+  {
+   "s": 44,
+   "tipo": "diagrama",
+   "que_muestra": "Efecto resorte del tendón",
+   "como_se_anima": "Icono de resorte superpuesto que se comprime y se descomprime elásticamente"
+  },
+  {
+   "s": 107,
+   "tipo": "botón de llamada a la acción",
+   "que_muestra": "Bocadillo con 'COMMENT LIFT'",
+   "como_se_anima": "Aparece con efecto pop sobre los personajes con texto resaltado en amarillo"
+  }
+ ],
+ "estudio_o_cifra": "Cifras de rendimiento y biomecánica: 405 lb de press banca; 0.12 s de tiempo de contacto con el suelo ('GROUND TIME 0.12 S'); microciclo de 21 días de pretemporada ('DAY 21 / 21'). Presentadas mediante marcadores HUD digitales integrados en la escena.",
+ "estructura_retencion": "expectativa→giro",
+ "bucles": [
+  {
+   "s_abre": 3,
+   "promesa": "¿Por qué el tipo más fuerte del equipo perdió su puesto titular ante un chico delgado que entrena las mismas horas?",
+   "s_cierra": 45
+  },
+  {
+   "s_abre": 50,
+   "promesa": "¿Podrá el chico delgado superar al mejor cornerback del equipo en el 1 contra 1 decisivo?",
+   "s_cierra": 58
+  }
+ ],
+ "cierre_cta": "Muestra a los dos atletas juntos y una burbuja flotante estilo interfaz pidiendo 'COMMENT LIFT' para recibir el sistema de entrenamiento adaptativo ('Comment LIFT for our adaptive training system').",
+ "estilo_visual": "Animación 2D plana y biomecánica (estilo rigging de vectores tipo maniquí de laboratorio con articulaciones visibles y huesos esquemáticos). Paleta oscura con contrastes en morado, azul cian, gris y toques de naranja/amarillo neón.",
+ "por_que_funciona": [
+  "0:02 plantea una paradoja deportiva inmediata y contraintuitiva: ser el más fuerte del gimnasio te hace perder la titularidad en el campo, desafiando la creencia popular de que más músculo siempre es mejor.",
+  "0:38 desglosa la explicación científica con un zoom biomecánico comprensible (curva fuerza-tiempo y 0.12 s de contacto con el suelo), validando el argumento con datos técnicos visualmente digeribles.",
+  "0:55 resuelve el conflicto en una situación práctica y emocionante de juego real (test 1v1 en el campo), demostrando la teoría mediante narrativa visual antes de lanzar el CTA."
+ ],
+ "replicable_en_animacion": "El gráfico de 'ventana de tiempo de contacto' (0:38): mostrar una silueta biomecánica de un escalador en un agarre dinámico o salto coordinado, con un cronómetro de milisegundos y un resorte en los tendones del antebrazo/dedos, contrastando 'fuerza máxima estática de dedos' contra 'tasa de desarrollo de fuerza (RFD)' al agarrar una presa al vuelo.",
+ "metodo_viral": "Gancho de paradoja contraintuitiva ('El más fuerte perdió contra el más débil') + desglose biomecánico con gráficos HUD interactivos + prueba empírica en una situación real + CTA directo de palabra clave. En escalada: 'Hace suspensiones con 50 kg de lastre pero no encadena 7A mientras este chico de 50 kg vuela en los bloques: aquí está la diferencia entre fuerza de gimnasio y RFD en roca'.",
+ "_modelo": "models/gemini-3.7-flash"
+}

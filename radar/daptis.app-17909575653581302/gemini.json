@@ -1,0 +1,104 @@
+{
+ "fotograma_0": "Animación 2D minimalista en plano frontal sobre fondo gris claro texturado; arriba una etiqueta adhesiva con el texto '3 WEEKS OFF' en negro con '3' en rojo; debajo dos figuras de palo en bancos de press banca sobre bloques verde ('GROUP 1') y naranja ('GROUP 2') con tablas de calendario debajo.",
+ "gancho_voz": "What if you stopped lifting for three weeks? (termina en 0:02)",
+ "gancho_texto": "3 WEEKS OFF / GROUP 1 / GROUP 2 / What if you / stopped lifting / for three weeks? / Most / people",
+ "primeros_3s": "0s: se muestra la comparativa de los dos grupos con barras vacías en bancos de pesas y el cartel '3 WEEKS OFF'. 1s: los textos de subtítulos cambian rápidamente palabra por palabra ('What if you stopped lifting for three weeks?'). 2s: aparece el texto 'Most people think they'd' mientras el personaje del Grupo 2 deja de levantar la barra.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Comparación de Grupo 1 y Grupo 2 con calendarios y bancos de pesas.",
+   "texto_pantalla": "3 WEEKS OFF / GROUP 1 / GROUP 2 / What if you stopped lifting for three weeks?",
+   "movimiento": "Las figuras de palo levantan las barras con pesas y las etiquetas de subtítulos van cayendo."
+  },
+  {
+   "s": 3,
+   "que_se_ve": "El personaje del Grupo 2 se queda quieto con interrogante rojo.",
+   "texto_pantalla": "lose everything.",
+   "movimiento": "El personaje del Grupo 1 sigue levantando, al Grupo 2 le aparece un signo de interrogación rojo."
+  },
+  {
+   "s": 5,
+   "que_se_ve": "Sobre/documento con la bandera de Japón.",
+   "texto_pantalla": "SOMETHING DIFFERENT / But a study from Japan found very different.",
+   "movimiento": "Cae el cartel superior y se desliza la tarjeta con la bandera de Japón sobre un informe de investigación."
+  },
+  {
+   "s": 8,
+   "que_se_ve": "Figuras de palo haciendo press banca sobre días de la semana (M T W T F S S).",
+   "texto_pantalla": "14 MEN BENCH 3x A WEEK / Fourteen young men trained bench press three times a week.",
+   "movimiento": "Aparecen 14 monigotes y tres de los días (M, W, F) se iluminan en rojo al compás del ejercicio."
+  },
+  {
+   "s": 12,
+   "que_se_ve": "Calendario de semanas pasando de Week 1 a Week 24 para Grupo 1 y Grupo 2.",
+   "texto_pantalla": "GROUP 1: 24 WEEKS NONSTOP / GROUP 2: 6 ON, 3 OFF / WEEK 1...24",
+   "movimiento": "El contador central de semanas va pasando hojas rápidamente del 1 al 24; se alternan bloques de descanso y entrenamiento."
+  },
+  {
+   "s": 20,
+   "que_se_ve": "Grupo 2 vuelve tras el descanso y aumenta de tamaño/ritmo más rápido con flecha roja.",
+   "texto_pantalla": "FASTER AFTER EACH BREAK / they grew faster than the nonstop group.",
+   "movimiento": "Aparece una flecha roja hacia arriba y el personaje del Grupo 2 levanta peso con mayor vigor."
+  },
+  {
+   "s": 27,
+   "que_se_ve": "Signo igual '=' entre Grupo 1 y Grupo 2.",
+   "texto_pantalla": "SAME GAINS 18 VS 24 WEEKS / muscle and strength.",
+   "movimiento": "Aparece el símbolo '=', ambos monigotes se muestran hipertrofiados idénticamente."
+  },
+  {
+   "s": 30,
+   "que_se_ve": "Contadores comparativos de semanas reales entrenadas: 24 vs 18.",
+   "texto_pantalla": "24 weeks trained / 18 weeks trained / One trained for eighteen weeks, the other for twenty-four.",
+   "movimiento": "Se pegan etiquetas con números '24' y '18' sobre los calendarios."
+  },
+  {
+   "s": 34,
+   "que_se_ve": "Cierre en bucle conectando con la pregunta inicial sobre descansos/vacaciones.",
+   "texto_pantalla": "WONDERING? / 3 WEEKS OFF / makes you wonder...",
+   "movimiento": "El cartel superior vuelve a '3 WEEKS OFF' creando un loop continuo perfecto con el inicio."
+  }
+ ],
+ "cambios_por_10s": 12,
+ "graficos": [
+  {
+   "s": 0,
+   "tipo": "diagrama",
+   "que_muestra": "Calendario cuadriculado de 24 semanas para dos grupos con casillas de entrenamiento (verde/naranja) y descanso (gris).",
+   "como_se_anima": "Las casillas se van rellenando o marcando progresivamente."
+  },
+  {
+   "s": 11,
+   "tipo": "contador",
+   "que_muestra": "Calendario de hojas que pasa números de semanas (Week 1 a Week 24).",
+   "como_se_anima": "Efecto de pasar páginas de calendario a gran velocidad."
+  },
+  {
+   "s": 22,
+   "tipo": "flecha",
+   "que_muestra": "Tasa de crecimiento acelerado tras el parón.",
+   "como_se_anima": "Flecha roja ascendente aparece al lado del Grupo 2."
+  },
+  {
+   "s": 27,
+   "tipo": "diagrama",
+   "que_muestra": "Signo de igualdad matemático '=' entre ambos grupos.",
+   "como_se_anima": "Aparece estampado en el centro de la pantalla."
+  }
+ ],
+ "estudio_o_cifra": "Estudio japonés con 14 hombres entrenando press de banca 3 veces por semana durante 24 semanas; compara 24 semanas continuas frente a ciclos de 6 semanas de entreno y 3 de descanso (18 semanas totales de entreno vs 24 con idéntica ganancia). Presentado mediante calendarios animados, etiquetas troqueladas y cifras contrastadas en rojo y negro.",
+ "estructura_retencion": "expectativa→giro",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Descubrir si perderás todo el músculo si dejas de entrenar durante 3 semanas.",
+   "s_cierra": 27
+  }
+ ],
+ "cierre_cta": "Cierre en bucle infinito (seamless loop): la última frase ('makes you wonder... what if you stopped lifting for 3 weeks?') empalma directamente con el primer segundo del vídeo. No hay llamada a la acción verbal ni de suscripción.",
+ "estilo_visual": "Animación cut-out minimalista simulando papel/cartulina recortada y pegatinas adhesivas sobre fondo blanco crema; stick figures sencillos en negro; paleta restringida a verde bosque, naranja rojizo, negro y blanco.",
+ "por_que_funciona": "1) En 0:01 ataca una de las mayores ansiedades del público fitness (perder ganancias al descansar), atrapando de inmediato. 2) En 0:12 el paso rápido de las 24 semanas en un calendario visual mantiene la tensión cognitiva sobre quién ganará la comparativa. 3) En 0:27 el desenlace contraintuitivo (18 semanas igualan a 24 semanas) rompe el mito dominante y genera satisfacción y ganas de compartir el vídeo.",
+ "replicable_en_animacion": "Formato de experimento A/B animado con stick figures sobre cartulinas: comparar 'Grupo 1: entrena dedos en multipresa 3 días fijos' vs 'Grupo 2: escala solo en roca los fines de semana', usando calendarios de bloques que se tachan y contadores de semanas.",
+ "metodo_viral": "Plantear una creencia limitante universal en pregunta directa, contrastar dos métodos mediante una carrera visual acelerada de semanas y resolver con un dato científico contraintuitivo en bucle continuo. Ejemplo escalada: '¿Qué pasa si dejas de escalar un mes entero?' comparando grupo continuo vs grupo con descanso y midiendo la fuerza de agarre al regresar.",
+ "_modelo": "models/gemini-3.7-flash"
+}

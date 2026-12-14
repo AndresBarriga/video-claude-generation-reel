@@ -1,0 +1,183 @@
+{
+ "fotograma_0": "Pantalla dividida verticalmente mostrando dos lanzadores de béisbol como figuras esquemáticas con esqueletos luminosos de neón (púrpura a la izquierda, azul a la derecha) en un campo de noche con focos; arriba a la izquierda un contador '12 / 85' y abajo el subtítulo 'pitchers'.",
+ "gancho_voz": "Two high school pitchers.",
+ "gancho_texto": "pitchers\nsame fastball\nOne coach pulls",
+ "primeros_3s": "En el segundo 0 se ve la pantalla dividida comparando dos lanzadores gemelos (púrpura y azul); en el segundo 1 cambia a una perspectiva 3D desde el bateador hacia el montículo mientras la pelota vuela a 86 MPH; en el segundo 2 pasa a una vista lateral del lanzador púrpura acumulando lanzamientos con un contador dinámico (62/85).",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Pantalla dividida con lanzadores púrpura y azul en animación idéntica",
+   "texto_pantalla": "12 / 85",
+   "movimiento": "Ambos lanzadores cargan el brazo a la vez; el contador numérico avanza"
+  },
+  {
+   "s": 1,
+   "que_se_ve": "Perspectiva longitudinal del campo hacia el montículo",
+   "texto_pantalla": "MPH 86",
+   "movimiento": "Pelota de béisbol vuela hacia la cámara a gran velocidad con líneas cinéticas"
+  },
+  {
+   "s": 2,
+   "que_se_ve": "Lanzador púrpura lanzando al bateador y receptor",
+   "texto_pantalla": "62 / 85",
+   "movimiento": "El lanzador lanza y el contador sube rápidamente"
+  },
+  {
+   "s": 3,
+   "que_se_ve": "Entrenador púrpura en el dugout mirando un cronómetro/contador",
+   "texto_pantalla": "82 / 85",
+   "movimiento": "El contador sube a 85 mientras el entrenador aprieta el pulsador"
+  },
+  {
+   "s": 5,
+   "que_se_ve": "Entrenador azul observando la postura de su lanzador cansado",
+   "texto_pantalla": "",
+   "movimiento": "Línea punteada de visión desde el entrenador hacia el lanzador cabizbajo"
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Pantalla dividida con barras de temporadas llenándose",
+   "texto_pantalla": "SEASON 1 · 2",
+   "movimiento": "Barras de progreso se completan sobre ambos lanzadores"
+  },
+  {
+   "s": 8,
+   "que_se_ve": "Brazo sobre mesa de quirófano bajo foco quirúrgico",
+   "texto_pantalla": "",
+   "movimiento": "Foco se enciende e ilumina un brazo con puntos anatómicos marcados"
+  },
+  {
+   "s": 9,
+   "que_se_ve": "Entrenador púrpura con contador hasta 85 y retirada rígida del lanzador",
+   "texto_pantalla": "64 / 85 -> 85 / 85",
+   "movimiento": "Contador sube a 85, entrenador estrecha la mano del lanzador y lo saca"
+  },
+  {
+   "s": 14,
+   "que_se_ve": "Gráfico de barras moradas de los últimos 7 partidos todos al tope de 85",
+   "texto_pantalla": "LAST 7 GAMES 85",
+   "movimiento": "Barras idénticas al límite mientras el lanzador se encorva de cansancio"
+  },
+  {
+   "s": 16,
+   "que_se_ve": "Lanzador azul analizado biomecánicamente en pleno lanzamiento",
+   "texto_pantalla": "MPH 86 / ELBOW -2°",
+   "movimiento": "Marcador angular del codo baja a -2° y el jugador se sacude el brazo"
+  },
+  {
+   "s": 20,
+   "que_se_ve": "Entrenador azul sustituyendo al lanzador azul con conteos variables",
+   "texto_pantalla": "80 / 85 -> 40 / 85",
+   "movimiento": "Transición entre dos situaciones: retirada a 80 lanzamientos y a 40 lanzamientos"
+  },
+  {
+   "s": 23,
+   "que_se_ve": "Lanzamiento y bateo rápido",
+   "texto_pantalla": "",
+   "movimiento": "Lanzamiento en perspectiva y bateo con impacto"
+  },
+  {
+   "s": 26,
+   "que_se_ve": "Primer plano anatómico del codo: músculos del antebrazo y ligamento",
+   "texto_pantalla": "FOREARM MUSCLES",
+   "movimiento": "Músculos tiran y se contraen con cada lanzamiento"
+  },
+  {
+   "s": 30,
+   "que_se_ve": "Zoom al ligamento colateral medial del codo mientras se fatiga",
+   "texto_pantalla": "LIGAMENT / THROWS 1 -> 4",
+   "movimiento": "Contador de tiros cansados; el ligamento se deshilacha y un martillo lo rompe"
+  },
+  {
+   "s": 37,
+   "que_se_ve": "Iconos de pitchers divididos en operados (rojo) vs no lesionados (verde)",
+   "texto_pantalla": "STUDY · OLSEN 2006 · TEENAGE PITCHERS / 95 HAD SURGERY / 45 NO INJURY",
+   "movimiento": "Contadores suben y se llenan cuadrículas de siluetas de jugadores"
+  },
+  {
+   "s": 41,
+   "que_se_ve": "Comparativa de riesgo: barra amarilla por pasar de 80 lanzamientos",
+   "texto_pantalla": "ODDS OF SURGERY / 80+ / x 4",
+   "movimiento": "Barra amarilla crece hasta x4"
+  },
+  {
+   "s": 43,
+   "que_se_ve": "Barra roja gigante creciendo por lanzar con fatiga",
+   "texto_pantalla": "TIRED / x 1 -> x 36",
+   "movimiento": "Barra roja se dispara verticalmente hasta multiplicarse por 36"
+  },
+  {
+   "s": 47,
+   "que_se_ve": "Contraste conceptual entre plan fijo (barras planas) vs plan adaptativo (barras variables)",
+   "texto_pantalla": "85",
+   "movimiento": "Iconos de barras fijas vs barras orgánicas y adaptativas"
+  },
+  {
+   "s": 50,
+   "que_se_ve": "Lanzador azul preparándose con CTA",
+   "texto_pantalla": "Comment PITCH for the link",
+   "movimiento": "El lanzador realiza el movimiento de lanzar mientras aparece el texto"
+  }
+ ],
+ "cambios_por_10s": 7,
+ "graficos": [
+  {
+   "s": 0,
+   "tipo": "contador",
+   "que_muestra": "Conteo de lanzamientos actual sobre el límite (12 / 85)",
+   "como_se_animan": "Los números incrementan con tipografía digital"
+  },
+  {
+   "s": 1,
+   "tipo": "medidor sobre el cuerpo",
+   "que_muestra": "Velocímetro en MPH de la bola",
+   "como_se_animan": "Aparece con resplandor en la esquina superior izquierda"
+  },
+  {
+   "s": 14,
+   "tipo": "barra",
+   "que_muestra": "Volumen de lanzamientos de los últimos 7 partidos (Last 7 games)",
+   "como_se_animan": "Siete barras púrpuras se rellenan al tope de la línea punteada de 85"
+  },
+  {
+   "s": 17,
+   "tipo": "medidor sobre el cuerpo",
+   "que_muestra": "Ángulo de caída del codo (ELBOW -2°)",
+   "como_se_animan": "Líneas de cota técnicas y texto angular siguen la articulación del codo"
+  },
+  {
+   "s": 27,
+   "tipo": "diagrama",
+   "que_muestra": "Anatomía muscular y ligamentosa del codo trabajando en tensión",
+   "como_se_animan": "Fibras musculares se tensan y luego el ligamento recibe la tensión deshilachándose"
+  },
+  {
+   "s": 37,
+   "tipo": "contador",
+   "que_muestra": "Muestra del estudio (95 con cirugía vs 45 sin lesión)",
+   "como_se_animan": "Matrices de iconos se iluminan en masa mientras los números corren"
+  },
+  {
+   "s": 41,
+   "tipo": "barra",
+   "que_muestra": "Multiplicador de riesgo de cirugía: >80 lanzamientos (x4) vs lanzar fatigado (x36)",
+   "como_se_animan": "La barra amarilla sube a x4 y la barra roja naranja se estira verticalmente con velocidad exponencial hasta x36"
+  }
+ ],
+ "estudio_o_cifra": "Estudio citado textualmente: 'STUDY · OLSEN 2006 · TEENAGE PITCHERS'. Muestra analizada: 95 lanzadores con cirugía vs 45 sin lesión. Riesgo por pasar de 80 lanzamientos: multiplica por 4 las probabilidades (x4). Riesgo por lanzar con el brazo fatigado: multiplica por 36 las probabilidades (x36).",
+ "estructura_retencion": "expectativa→giro",
+ "bucles": [
+  {
+   "s_abre": 7,
+   "promesa": "Dos temporadas después, uno de ellos necesita cirugía: ¿cuál de los dos fue?",
+   "s_cierra": 23
+  }
+ ],
+ "cierre_cta": "Lanzador azul en movimiento de tiro con llamada a la acción en texto: 'Comment PITCH for the link'.",
+ "estilo_visual": "Animación 2D vectorial minimalista 'dark mode', personajes esquemáticos tipo maniquí biomecánico con articulaciones unidas por líneas y auras de neón (azul cian y púrpura), fondo oscuro de estadio nocturno, interfaz de datos tipo HUD futurista.",
+ "por_que_funciona": "En el segundo 0:00-0:07 plantea un experimento A/B perfecto (dos gemelos, dos entrenadores distintos, uno acaba en quirófano), creando curiosidad inmediata por saber quién falló. En el segundo 0:24 revela el giro contraintuitivo: el lesionado fue el que NUNCA superó el límite numérico estricto de lanzamientos, desafiando el sentido común. En el segundo 0:45 visualiza el dato científico con una barra desproporcionada (x36 frente a x4) que genera un impacto visual memorable y valida la lección.",
+ "replicable_en_animacion": "El gráfico comparativo de barras de fatiga (plan fijo rígido vs plan adaptativo) y el zoom biomecánico de poleas articulares/ligamentos rompiéndose por sobrecarga silenciosa, ideal para explicar lesiones de poleas o tendones en dedos de escaladores.",
+ "metodo_viral": "Fórmula: Gancho A/B con dos sujetos idénticos y enfoques opuestos + bucle 'uno de ellos fracasará' + revelación contraintuitiva explicada con biomecánica interna + remate con gráfico de barra exponencial de un estudio científico. Ejemplo en escalada: 'Dos escaladores entrenan suspensión en regleta: uno siempre descansa 3 minutos clavados por cronómetro, el otro para cuando sus dedos pierden medio centímetro de arqueo; dos temporadas después, uno se rompe la polea A2 (y no es el que crees)'.",
+ "por_que_funciona_detalles": null,
+ "_modelo": "models/gemini-3.8-flash"
+}

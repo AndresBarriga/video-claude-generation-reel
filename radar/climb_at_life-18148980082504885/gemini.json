@@ -1,0 +1,215 @@
+{
+ "fotograma_0": "Plano general picado en 3D de un maniquí blanco articulado colgando del labio de un techo de rocódromo con presas de colores sobre fondo oscuro; en la parte superior el texto 'ROOFS • THE LIP' y en grande 'YOU'RE NOT PUMPED AT THE LIP.' en tipografía sans-serif amarilla y blanca.",
+ "gancho_voz": "You're not pumped at the lip.",
+ "gancho_texto": "YOU'RE NOT PUMPED AT THE LIP. YOUR FEET STAYED UNDER.",
+ "primeros_3s": "En 0s el escalador cuelga con brazos flexionados del borde; en 1s se estira verticalmente mientras el borde se ilumina de naranja; en 2s la cámara corta a vista de perfil mostrando cómo sus pies quedaron rezagados en la pared con un resplandor rojo de advertencia; en 3s el escalador aparece en posición horizontal bajo el techo con la etiqueta 'THE LIP'.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Maniquí colgando del labio del techo en perspectiva isométrica",
+   "texto_pantalla": "ROOFS • THE LIP / YOU'RE NOT PUMPED AT THE LIP.",
+   "movimiento": "El maniquí estira los brazos y se descuelga."
+  },
+  {
+   "s": 2,
+   "que_se_ve": "Vista lateral del techo y la pared vertical",
+   "texto_pantalla": "YOUR FEET STAYED UNDER.",
+   "movimiento": "Los pies se marcan en rojo en la pared vertical mientras el torso intenta salir."
+  },
+  {
+   "s": 3,
+   "que_se_ve": "Maniquí horizontal debajo del techo",
+   "texto_pantalla": "THE LIP IS THE ROOF'S EDGE, FROM UNDER IT TO ON TOP.",
+   "movimiento": "Aparece una línea indicadora que señala 'THE LIP' y flechas de desplazamiento horizontal."
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Metáfora visual: maniquí gateando bajo una mesa",
+   "texto_pantalla": "LIKE CRAWLING OUT FROM UNDER A TABLE. OVER ITS EDGE.",
+   "movimiento": "El personaje sale de debajo de la mesa y se incorpora sobre el borde resaltado."
+  },
+  {
+   "s": 10,
+   "que_se_ve": "Regreso al techo de escalada cometiendo el fallo",
+   "texto_pantalla": "HANDS OVER, FEET STILL UNDER, YOU KEEP PULLING.",
+   "movimiento": "El maniquí tira únicamente de brazos mientras sus pies quedan colgando."
+  },
+  {
+   "s": 13,
+   "que_se_ve": "Pérdida de pies y caída al suelo",
+   "texto_pantalla": "YOUR FEET SWING OFF.",
+   "movimiento": "Los pies se sueltan violentamente, el escalador se balancea y aterriza en la colchoneta."
+  },
+  {
+   "s": 15,
+   "que_se_ve": "Hito histórico: Wolfgang Güllich en Separate Reality",
+   "texto_pantalla": "1986 • YOSEMITE / GÜLLICH CLIMBED SEPARATE REALITY, YEAR 1986",
+   "movimiento": "Maniquí suspendido en una gran fisura de techo nocturna en Yosemite."
+  },
+  {
+   "s": 20,
+   "que_se_ve": "Medición de la fisura y del vacío sobre el río",
+   "texto_pantalla": "IN YOSEMITE, NO ROPE. A TWENTY-FOOT ROOF CRACK, ROOF 20 FT / SOME 200 M ABOVE THE RIVER. RIVER ~200 M",
+   "movimiento": "Aparecen cotas métricas y una línea animada que mide la caída libre hacia el río."
+  },
+  {
+   "s": 25,
+   "que_se_ve": "Análisis del crux en el techo",
+   "texto_pantalla": "THE ROOF WASN'T THE END. THE CRUX SITS RIGHT BEFORE THE LIP.",
+   "movimiento": "Línea punteada que conecta pies y manos marcando un punto de rotura con una 'X' roja."
+  },
+  {
+   "s": 29,
+   "que_se_ve": "Visualización de la cadena corporal",
+   "texto_pantalla": "WHAT PUTS YOU ON TOP? NOT JUST AT THE EDGE?",
+   "movimiento": "Una cadena verde tensa une pies, cadera y manos a lo largo de la estructura."
+  },
+  {
+   "s": 32,
+   "que_se_ve": "Primer plano de empotres de mano en la fisura",
+   "texto_pantalla": "THERE, IT'S HAND JAMS IN THE ROOF CRACK. HAND JAMS",
+   "movimiento": "Las manos se resaltan en cian mientras se bloquean dentro de la grieta."
+  },
+  {
+   "s": 35,
+   "que_se_ve": "Güllich de pie sobre el techo",
+   "texto_pantalla": "HE MADE IT OVER: THE ROUTE'S FIRST FREE SOLO. FIVE YEARS LATER, HE CLIMBED WIDELY CONSIDERED THE FIRST 9A.",
+   "movimiento": "El escalador se levanta sobre la plataforma y los años avanzan en un contador numérico (1986 a 1991)."
+  },
+  {
+   "s": 42,
+   "que_se_ve": "Introducción de la app Climbr con análisis HUD",
+   "texto_pantalla": "LET'S ASK THE CLIMBR APP. TRACKING FEET",
+   "movimiento": "Un marco de escaneo enfoca al escalador y superpone un esqueleto biomecánico azul."
+  },
+  {
+   "s": 44,
+   "que_se_ve": "Paso 1: Taloneo sobre el labio",
+   "texto_pantalla": "ONE. HOOK YOUR HEEL OVER THE LIP. 01 / 03 HEEL OVER / ✗ FEET UNDER -> ✓ FIXED",
+   "movimiento": "El talón se engancha en la arista, un círculo resalta la zona y el estado cambia a verde."
+  },
+  {
+   "s": 47,
+   "que_se_ve": "Paso 2: Subida de cadera",
+   "texto_pantalla": "TWO. PULL YOUR HIPS UP TO THE EDGE. 02 / 03 HIPS UP / ✗ HIPS LOW -> ✓ FIXED",
+   "movimiento": "Una flecha vertical verde empuja la pelvis hacia el borde del techo."
+  },
+  {
+   "s": 49,
+   "que_se_ve": "Paso 3: Empuje de manos (mantel)",
+   "texto_pantalla": "THREE. HANDS FLAT ON TOP, PUSH DOWN, CLIMB ON. 03 / 03 PUSH DOWN -> ✓ ON TOP",
+   "movimiento": "Las manos pasan a empujar con las palmas planas y el cuerpo monta sobre la plataforma."
+  },
+  {
+   "s": 53,
+   "que_se_ve": "Repetición fluida de los tres pasos",
+   "texto_pantalla": "HEEL OVER. HIPS UP. PUSH DOWN. HEEL • HIPS • PUSH",
+   "movimiento": "El escalador ejecuta toda la secuencia en un único movimiento continuo iluminado en verde."
+  },
+  {
+   "s": 56,
+   "que_se_ve": "Contraste final Güllich vs escalador aficionado",
+   "texto_pantalla": "NO ROPE FOR GÜLLICH. YOU'VE GOT A MAT: HEEL, HIPS, PUSH. YOU'RE NOT PUMPED. GET YOUR FEET OVER THE LIP.",
+   "movimiento": "Alterna entre Güllich colgado en Yosemite y el escalador aplicando el talón en la colchoneta."
+  },
+  {
+   "s": 104,
+   "que_se_ve": "Pantalla de descarga / CTA de la app Climbr",
+   "texto_pantalla": "CLIMBR COMING SOON / JOIN THE WAITLIST / SEND THIS TO THE FRIEND WHO FALLS AT THE LIP.",
+   "movimiento": "Aparición del logo con una cabra naranja y transición al texto final de compartir."
+  }
+ ],
+ "cambios_por_10s": 9,
+ "graficos": [
+  {
+   "s": 2,
+   "tipo": "resaltado y ✗",
+   "que_muestra": "Pies rezagados en la pared vertical",
+   "como_se_anima": "Un pulso rojo ilumina los tobillos y aparece la etiqueta de error."
+  },
+  {
+   "s": 4,
+   "tipo": "diagrama y flechas",
+   "que_muestra": "Definición del 'Lip' y dirección de avance",
+   "como_se_anima": "Línea naranja con punto que señala la esquina y flechas blancas de avance horizontal."
+  },
+  {
+   "s": 6,
+   "tipo": "arco de trayectoria",
+   "que_muestra": "Curva de salida del cuerpo por encima del labio",
+   "como_se_anima": "Línea curva discontinua cian que se traza sobre el cuerpo."
+  },
+  {
+   "s": 21,
+   "tipo": "línea y medidor",
+   "que_muestra": "Longitud del techo (20 ft) y altura de caída (200 m)",
+   "como_se_anima": "Líneas de cota con flechas que se despliegan horizontal y verticalmente con texto numérico."
+  },
+  {
+   "s": 26,
+   "tipo": "✗ sobre línea de tensión",
+   "que_muestra": "Rotura de la cadena cinética cuando los pies cuelgan",
+   "como_se_anima": "Línea discontinua que parpadea y muestra una 'X' roja en la cadera."
+  },
+  {
+   "s": 29,
+   "tipo": "cadena física",
+   "que_muestra": "Tensión corporal completa",
+   "como_se_anima": "Una cadena verde brillante une tobillos, pelvis y muñecas adaptándose a la pose."
+  },
+  {
+   "s": 43,
+   "tipo": "esqueleto HUD / pose tracking",
+   "que_muestra": "Articulaciones y biomecánica del escalador",
+   "como_se_anima": "Líneas y círculos interconectados estilo escáner cibernético sobre el modelo 3D."
+  },
+  {
+   "s": 44,
+   "tipo": "círculo y badge ✗/✓",
+   "que_muestra": "Paso 1: enganche de talón",
+   "como_se_anima": "Círculo blanco pulsante en el talón; badge cambia de rojo 'FEET UNDER' a verde 'FIXED'."
+  },
+  {
+   "s": 47,
+   "tipo": "flecha direccional y badge",
+   "que_muestra": "Paso 2: elevación de pelvis",
+   "como_se_anima": "Flecha verde que crece verticalmente empujando la cadera."
+  },
+  {
+   "s": 50,
+   "tipo": "flecha descendente y badge",
+   "que_muestra": "Paso 3: empuje hacia abajo con las palmas",
+   "como_se_anima": "Flechas verdes hacia abajo en las manos y badge final '✓ ON TOP'."
+  }
+ ],
+ "estudio_o_cifra": "Cita hitos históricos cuantitativos: la escalada en solo integral de 'Separate Reality' en 1986 por Wolfgang Güllich, especificando '20-foot roof crack' (techo de 6 m) y '200 m above the river', además de su posterior primer 9a mundial en 1991 ('Action Directe'), presentados mediante etiquetas flotantes y líneas de cota métricas.",
+ "estructura_retencion": "error→consecuencia→solución",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Descubrir por qué caes en el labio si la causa real no es que se te abran los antebrazos",
+   "s_cierra": 14
+  },
+  {
+   "s_abre": 15,
+   "promesa": "Cómo solucionó una leyenda histórica el techo más peligroso del mundo sin cuerda",
+   "s_cierra": 37
+  },
+  {
+   "s_abre": 42,
+   "promesa": "Los 3 pasos biomecánicos exactos para pasar el techo sin esfuerzo",
+   "s_cierra": 55
+  }
+ ],
+ "cierre_cta": "Cierra promocionando una lista de espera de la app ('CLIMBR COMING SOON - JOIN THE WAITLIST') y un CTA final en texto para maximizar compartidos: 'SEND THIS TO THE FRIEND WHO FALLS AT THE LIP.'",
+ "estilo_visual": "Animación 3D minimalista con estética técnica/educativa: maniquí articulado neutro blanco sobre entornos oscuros en azul noche/gris pizarra, con acentos en naranja neón y cian, combinado con overlays de interfaz deportiva/HUD (esqueleto cinemático, flechas de fuerza y badges de validación).",
+ "por_que_funciona": [
+  "En 0:00 desmonta de entrada la excusa mental número uno del escalador ('estoy petado de brazos'), generando disonancia cognitiva y curiosidad inmediata.",
+  "En 0:15 rompe el ritmo de tutorial introduciendo una historia legendaria de alto riesgo (Güllich en solo integral a 200 m), lo que aporta épica y autoridad sin aburrir con teoría pura.",
+  "En 0:44 simplifica un problema técnico frustrante en una receta nemotécnica de solo 3 pasos visuales con esqueleto biomecánico ('Heel, Hips, Push'), proporcionando una recompensa de aprendizaje instantánea."
+ ],
+ "replicable_en_animacion": "La representación biomecánica estilo HUD/escáner con esqueleto articulado y badges que cambian de rojo ('✗ ERROR') a verde ('✓ FIXED') con flechas de vector de fuerza, aplicable a cualquier gesto técnico deportivo sin necesidad de grabar a personas reales.",
+ "metodo_viral": "Desmitificación de un error común + storytelling épico con datos reales + solución biomecánica en 3 pasos mnemotécnicos + CTA relacional ('mándaselo a tu amigo que...'). Ejemplo para montaña: 'Tus rodillas no duelen por la pendiente, duelen porque apoyas el talón al bajar' + historia de Kilian Jornet bajando una arista técnica + 3 pasos biomecánicos de apoyo con flechas HUD + 'Envíaselo al amigo que siempre baja destrozado de la montaña'.",
+ "narracion_optimizada": "No te caes al salir del techo porque te falten brazos: te caes porque dejas los pies atrás. Cuando tus manos pasan la arista pero tus pies siguen colgados en la pared vertical, estás intentando levantar todo tu peso muerto a pulso. En 1986, Wolfgang Güllich resolvió Separate Reality —un techo de seis metros sin cuerda a 200 metros sobre el río— sabiendo que el paso clave no es la fuerza, sino mantener el cuerpo conectado. Para superar cualquier labio aplica esta regla de tres pasos: uno, mete el talón por encima de la arista; dos, sube la cadera pegándola al borde; tres, apoya las palmas planas y empuja hacia abajo como si salieras de una piscina. Talón, cadera y empuje. Deja de culpar a tus antebrazos y sube los pies.",
+ "_modelo": "models/gemini-3.8-flash"
+}

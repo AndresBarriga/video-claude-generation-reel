@@ -1,0 +1,48 @@
+{
+ "fotograma_0": "Plano general vertical estático que muestra a un escalador sin camiseta agazapado bajo un techo de roca suspendido sobre un abismo, con la costa, el mar y montañas al fondo bajo un cielo azul despejado; sin texto en pantalla.",
+ "gancho_voz": "Come on! Come on, come on, come on! Come on! (termina en el segundo 3)",
+ "gancho_texto": null,
+ "primeros_3s": "En el segundo 0 el escalador está encajado bajo el techo; en el segundo 1 mira hacia la presa externa ajustando las manos mientras de fondo le gritan ánimos; en el segundo 2 flexiona el cuerpo y toma impulso para el salto.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Escalador concentrándose y preparando la postura bajo el gran bloque desplomado con el océano de fondo",
+   "texto_pantalla": "",
+   "movimiento": "Ajuste de manos en la regleta y balanceo previo"
+  },
+  {
+   "s": 4,
+   "que_se_ve": "El escalador ejecuta un lance dinámico extremo soltando completamente los pies al vacío",
+   "texto_pantalla": "",
+   "movimiento": "Vuelo horizontal explosivo del cuerpo y recepción a dos manos con fuerte campaneo"
+  },
+  {
+   "s": 8,
+   "que_se_ve": "Recuperación de pies sobre la roca y subida al top del bloque",
+   "texto_pantalla": "",
+   "movimiento": "Manto y salida controlada hacia la cima"
+  }
+ ],
+ "cambios_por_10s": 0,
+ "graficos": null,
+ "estudio_o_cifra": null,
+ "estructura_retencion": "escalada",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Descubrir si logrará el salto imposible sobre el precipicio o caerá",
+   "s_cierra": 6
+  }
+ ],
+ "cierre_cta": "El escalador sube a la cima del bloque mientras suena música enérgica; no incluye llamada a la acción.",
+ "estilo_visual": "Grabación real con cámara fija vertical, luz solar natural intensa y composición angular que enfatiza la altura y el paisaje costero.",
+ "por_que_funciona": [
+  "En el segundo 0, el encuadre genera vértigo instantáneo gracias al contraste entre la roca en primer plano y el mar a cientos de metros abajo.",
+  "En el segundo 4-5, el movimiento acrobático donde queda totalmente suspendido en el aire genera una gran descarga de adrenalina.",
+  "En el segundo 6, la entrada de la música justo al clavar el agarre aporta una gratificación inmediata y sensación de triunfo."
+ ],
+ "replicable_en_animacion": "Utilizar perspectiva forzada con un fondo de paisaje lejano en capas (paralaje) y animar un 'dyno' con estiramiento exagerado (squash & stretch) y suspensión en el aire justo antes del agarre.",
+ "metodo_viral": "Gancho de vértigo visual inmediato + clímax explosivo de acción en los primeros 5 segundos + resolución limpia sincronizada con música. En animación: mostrar a un escalador colgando de un dedo sobre el vacío absoluto, generar 2 segundos de tensión y rematar con un salto elástico al límite con caída de cámara sincronizada.",
+ "estudio_cifra": null,
+ "_modelo": "models/gemini-3.8-flash"
+}

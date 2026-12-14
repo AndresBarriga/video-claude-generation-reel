@@ -1,0 +1,115 @@
+{
+ "fotograma_0": "Plano general picado en gran angular de un escalador sentado con arnés y ropa técnica en una hamaca de pared (portaledge) suspendida sobre el vacío de El Capitan (Yosemite). A la derecha la pared de granito vertical, al fondo el valle iluminado y cielo azul despejado. Texto central en mayúsculas blancas con borde negro: 'HOW TO GET SHADE ON EL CAP'.",
+ "gancho_voz": "It's really sunny, it's early morning, we want to eat breakfast, we want to get in some shade (termina en 0:05)",
+ "gancho_texto": "HOW TO GET SHADE ON EL CAP",
+ "primeros_3s": "En el segundo 0 se presenta el contexto extremo con la hamaca suspendida en el vacío y el título gancho. En el segundo 1 el escalador habla a cámara explicando la situación de sol directo matutino mientras se desayuna. En los segundos 2 y 3 continúa la explicación del problema (calor/falta de sombra en una gran pared) preparando la demostración de la solución.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Plano general de la hamaca de pared suspendida en el granito con el escalador sentado explicando la situación.",
+   "texto_pantalla": "HOW TO GET SHADE ON EL CAP",
+   "movimiento": "Cámara estática en gran angular, el escalador habla y gesticula levemente."
+  },
+  {
+   "s": 6,
+   "que_se_ve": "Mismo encuadre; el escalador se prepara para desplegar el toldo mientras explica la solución.",
+   "texto_pantalla": "STEP 1 GET A FREEBIRD MULTIFLY",
+   "movimiento": "El escalador empieza a incorporarse y alzar los brazos."
+  },
+  {
+   "s": 10,
+   "que_se_ve": "El escalador estira el brazo hacia arriba para abrir la bolsa de transporte del toldo colgada del anclaje.",
+   "texto_pantalla": "STEP 2 LET IT OUT",
+   "movimiento": "Movimiento corporal activo abriendo la cremallera y dejando caer la tela."
+  },
+  {
+   "s": 16,
+   "que_se_ve": "Corte a plano medio más cerrado del interior de la tela de camuflaje mientras el escalador la acomoda alrededor de la hamaca.",
+   "texto_pantalla": "YOU CAN SKIP STEP 3",
+   "movimiento": "El escalador manipula la tela y los cierres desde el interior."
+  },
+  {
+   "s": 20,
+   "que_se_ve": "Plano medio con el escalador acomodando las varillas o estructura de la tela sobre la cornisa suspendida.",
+   "texto_pantalla": "OR FIT IT",
+   "movimiento": "Ajuste manual de la funda y apertura de ventilación."
+  },
+  {
+   "s": 22,
+   "que_se_ve": "Plano general lateral que muestra el portaledge con la mitad cubierta por el toldo en sombra y el abismo debajo.",
+   "texto_pantalla": "CHOOSE YOUR OWN ADVENTURE",
+   "movimiento": "Ligero reencuadre mostrando la ventilación y la sombra conseguida."
+  },
+  {
+   "s": 30,
+   "que_se_ve": "Plano medio-corto del escalador relajado y sonriente asomándose desde el interior sombreado de la tienda.",
+   "texto_pantalla": "AVAILABLE AT HOWNOT2.COM",
+   "movimiento": "El escalador se asoma y habla sonriendo a cámara."
+  }
+ ],
+ "cambios_por_10s": 3,
+ "graficos": [
+  {
+   "s": 0,
+   "tipo": "rótulo de texto",
+   "que_muestra": "Título gancho 'HOW TO GET SHADE ON EL CAP'",
+   "como_se_anima": "Aparece estático superpuesto en el tercio inferior con tipografía bold y sombra."
+  },
+  {
+   "s": 6,
+   "tipo": "rótulo de paso",
+   "que_muestra": "Paso 1 del tutorial: 'STEP 1 GET A FREEBIRD MULTIFLY'",
+   "como_se_anima": "Sustituye al texto anterior con corte seco."
+  },
+  {
+   "s": 10,
+   "tipo": "rótulo de paso",
+   "que_muestra": "Paso 2: 'STEP 2 LET IT OUT'",
+   "como_se_anima": "Corte seco sincronizado con la acción de abrir la bolsa."
+  },
+  {
+   "s": 16,
+   "tipo": "rótulo de texto",
+   "que_muestra": "Consejo rápido: 'YOU CAN SKIP STEP 3'",
+   "como_se_anima": "Corte seco."
+  },
+  {
+   "s": 20,
+   "tipo": "rótulo de texto",
+   "que_muestra": "Alternativa de uso: 'OR FIT IT'",
+   "como_se_anima": "Corte seco."
+  },
+  {
+   "s": 22,
+   "tipo": "rótulo de texto",
+   "que_muestra": "Eslogan informal: 'CHOOSE YOUR OWN ADVENTURE'",
+   "como_se_anima": "Corte seco."
+  },
+  {
+   "s": 30,
+   "tipo": "llamada a la acción y logotipo",
+   "que_muestra": "'AVAILABLE AT HOWNOT2.COM' sobre el logo 'HOW NOT 2'",
+   "como_se_anima": "Aparición fija al final del vídeo como cierre promocional."
+  }
+ ],
+ "estudio_o_cifra": null,
+ "estructura_retencion": "demostración→explicación",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Ver cómo alguien resuelve un problema cotidiano (conseguir sombra para desayunar) en una situación tan extrema como estar suspendido a cientos de metros en El Capitan.",
+   "s_cierra": 32
+  }
+ ],
+ "cierre_cta": "El protagonista concluye diciendo 'And this is the multifly' mientras mira a cámara desde la sombra recién creada, con el texto 'AVAILABLE AT HOWNOT2.COM' incitando a visitar la tienda online.",
+ "estilo_visual": "Grabación real con cámara de acción/smartphone en gran angular, aprovechando la luz natural intensa, el contraste entre la sombra de la roca y la exposición del valle, y un entorno vertical vertiginoso real.",
+ "por_que_funciona": [
+  "0:00 - Yuxtaposición cómica y llamativa: plantea un problema trivial doméstico ('hace sol para desayunar') en un contexto aterrador y fuera de lo común (un portaledge flotando en el abismo de Yosemite).",
+  "0:12 - Curiosidad mecánica y de supervivencia: el espectador quiere ver cómo funciona técnicamente el despliegue del equipo en un espacio de apenas dos metros sin caerse.",
+  "0:26 - Alivio y satisfacción visual ('antes vs después'): pasar de estar achicharrándose bajo el sol a crear un espacio habitable con brisa y sombra completa a 800 metros del suelo."
+ ],
+ "replicable_en_animacion": "Plantear problemas mundanos o 'hacks' absurdos/reales de escalada (cómo hacer café en pared, cómo ir al baño en un big wall) resueltos con un paso a paso visual humorístico donde el entorno exagera la dificultad de la acción.",
+ "metodo_viral": "Fórmula: 'Problema doméstico trivial planteado en un escenario extremo' + 'demostración práctica paso a paso en tiempo récord' + 'satisfacción del resultado final funcional'. Ejemplo en animación: Un personaje 2D animado colgado de un techo desplomado que enseña 'Cómo comerse un bocadillo sin que caigan migas al asegurador' en 3 pasos rápidos.",
+ "justificacion_estructura": "El vídeo funciona bajo 'demostración→explicación' porque inicia planteando la necesidad (sombra), ejecuta la acción en vivo desplegando el equipo paso a paso, y concluye mostrando el resultado final funcional junto a la explicación de sus ventajas de ventilación.",
+ "_modelo": "models/gemini-3.7-flash"
+}

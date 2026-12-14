@@ -1,0 +1,104 @@
+{
+ "fotograma_0": "Plano general cenital/frontal de un muro de escalada gris oscuro minimalista. Un maniquí articulado 3D blanco cuelga de una presa central azulada. Arriba a la izquierda, texto blanco y naranja sobre fondo oscuro: '■ THE LACHE — CLIMBR — COMING SOON / YOU DON'T NEED A BIGGER JUMP.' Una flecha curva discontinua roja apunta hacia una presa a la izquierda.",
+ "gancho_voz": "You don't need a bigger jump, you need a bigger backswing. (termina en 00:03)",
+ "gancho_texto": "YOU DON'T NEED A BIGGER JUMP. / YOU NEED A BIGGER BACKSWING.",
+ "primeros_3s": "En 00:00 aparece la frase 'YOU DON'T NEED A BIGGER JUMP' con una flecha roja hacia el objetivo. En 00:01 aparece una cruz roja tachando 'BIGGER JUMP'. En 00:02 el titular cambia a 'YOU NEED A BIGGER BACKSWING' en naranja/blanco, aparece una trayectoria curva amarilla hacia atrás con la etiqueta 'HIGH', y el escalador ejecuta el balanceo hacia atrás para luego atrapar limpiamente la presa en 00:03.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Gancho inicial con maniquí colgado y demostración del fallo/acierto del laché.",
+   "texto_pantalla": "YOU DON'T NEED A BIGGER JUMP. / YOU NEED A BIGGER BACKSWING.",
+   "movimiento": "El maniquí hace un balanceo pronunciado y recepciona el salto."
+  },
+  {
+   "s": 4,
+   "que_se_ve": "Introducción de las 3 reglas con menú selector superior y mención a los Juegos Olímpicos.",
+   "texto_pantalla": "3 RULES TO STICK IT. / 1 AIM YOUR HIPS / 2 SWING BACK BIG / 3 ??? / #3 HOW DUFFY STUCK THE OLYMPIC SWING / PARIS 2024 - ONLY TOP",
+   "movimiento": "El maniquí repite el laché en cámara lenta mientras se despliega la tarjeta de Duffy."
+  },
+  {
+   "s": 10,
+   "que_se_ve": "Regla 1: orientación de cadera en la pared.",
+   "texto_pantalla": "RULE 1 - AIM YOUR HIPS. FACE THE HOLD. BODY FLIES WHERE HIPS POINT. / X OFF LINE / ✓ FACE THE HOLD / ✓ ON TARGET / X MISS",
+   "movimiento": "El maniquí rota la pelvis hacia el objetivo mostrando vectores de trayectoria correcta vs incorrecta."
+  },
+  {
+   "s": 18,
+   "que_se_ve": "Regla 2: amplitud del balanceo trasero y velocidad.",
+   "texto_pantalla": "RULE 2 - SWING BACK BIG. LEGS SWING BACK HIGH. MORE SPEED COMING FORWARD. / ✓ ARMS STRAIGHT / KNEES UP / KICK OUT / HIGH / LOW / SPEED AT THE BOTTOM",
+   "movimiento": "El maniquí flexiona rodillas, patea hacia adelante y extiende el balanceo atrás; se llena una barra de velocidad verde."
+  },
+  {
+   "s": 29,
+   "que_se_ve": "Regla 3: amortiguar y frenar el balanceo al recepcionar.",
+   "texto_pantalla": "RULE 3 - STOP THE SWING. PULL, KICK LEGS THROUGH. FEET FIRST, THEN HIPS IN. THE SWING DIES. / PULL / KICK THROUGH / EYES HERE / ✓ 1 FEET / ✓ 2 HIPS IN / SWING / ✓ STAYED ON",
+   "movimiento": "El maniquí vuela, coloca primero los pies, mete cadera y vacía la barra de inercia 'SWING'."
+  },
+  {
+   "s": 40,
+   "que_se_ve": "Recreación de la hazaña olímpica de Colin Duffy en París 2024.",
+   "texto_pantalla": "PARIS 2024 - BOULDER 4 - CLIMBR - COMING SOON / THAT'S HOW DUFFY STUCK IT IN PARIS. / DUFFY / ✓ ONLY TOP",
+   "movimiento": "El muñeco ejecuta el movimiento completo con solidez."
+  },
+  {
+   "s": 43,
+   "que_se_ve": "Llamada a la acción y demo de la app Climbr en interfaz de smartphone.",
+   "texto_pantalla": "SAVE THIS. / CLIMBR / LESSON 07 The Lache / TRY 1 X / TRY 2 X / TRY 3 ✓ / ✓ TRY 3 LOGGED / COMMENT SWING / EARLY ACCESS",
+   "movimiento": "Transición a pantalla de móvil mostrando el registro del progreso y aparición del logo de la app."
+  }
+ ],
+ "cambios_por_10s": 7,
+ "graficos": [
+  {
+   "s": 1,
+   "tipo": "✗/✓ y flecha",
+   "que_muestra": "Trayectoria errónea tachada 'BIGGER JUMP'",
+   "como_se_anima": "Aparece un círculo rojo con una X y texto emergente."
+  },
+  {
+   "s": 2,
+   "tipo": "arco/flecha",
+   "que_muestra": "Altura del backswing necesaria",
+   "como_se_anima": "Se traza una línea discontinua amarilla con etiqueta 'HIGH'."
+  },
+  {
+   "s": 4,
+   "tipo": "pestañas interactivas",
+   "que_muestra": "Progreso de 3 reglas ('1 AIM YOUR HIPS', '2 SWING BACK BIG', '3 ???')",
+   "como_se_anima": "Botones horizontales que se iluminan según avanza la lección."
+  },
+  {
+   "s": 11,
+   "tipo": "indicador circular y vector",
+   "que_muestra": "Orientación de la cadera 'HIPS'",
+   "como_se_anima": "Círculo discontinuo alrededor de la pelvis con flechas angulares verdes/rojas."
+  },
+  {
+   "s": 25,
+   "tipo": "barra / medidor",
+   "que_muestra": "Velocidad en el punto bajo del péndulo",
+   "como_se_anima": "Barra horizontal 'SPEED AT THE BOTTOM' que se rellena de verde de SLOW a FAST."
+  },
+  {
+   "s": 37,
+   "tipo": "pasos numerados y medidor",
+   "que_muestra": "Secuencia '1 FEET' -> '2 HIPS IN' y barra de inercia 'SWING'",
+   "como_se_anima": "Se marcan ticks verdes secuenciales y la barra roja 'SWING' disminuye hasta cero."
+  }
+ ],
+ "estudio_o_cifra": "Referencia al bloque 4 de boulder masculino en los Juegos Olímpicos de París 2024 ('Paris 2024 - Boulder 4 - Only Top'), citando que Colin Duffy fue el único competidor en completarlo.",
+ "estructura_retencion": "lista",
+ "bucles": [
+  {
+   "s_abre": 6,
+   "promesa": "Regla 3 oculta con '???' revelada como el secreto con el que Colin Duffy logró el único top olímpico en París 2024.",
+   "s_cierra": 29
+  }
+ ],
+ "cierre_cta": "Pide guardar el vídeo ('SAVE THIS') y comentar una palabra clave específica ('COMMENT SWING') para obtener acceso anticipado a la app Climbr.",
+ "estilo_visual": "Animación 3D estilizada y minimalista con fondo oscuro gris carbón. Maniquí blanco articulado neutro con física biomecánica precisa, tipografía bold limpia y acentos visuales en naranja y verde fluorescente.",
+ "por_que_funciona": "1) En 00:00 rompe una creencia común ('no necesitas saltar más, necesitas balancearte más atrás') con un contraste visual directo. 2) En 00:06 genera curiosidad máxima tapando la regla 3 ('???') y asociándola a un evento real de alto impacto (los Juegos Olímpicos de París). 3) En 00:26 y 00:37 utiliza barras de progreso y física simplificada (velocidad, disipación de balanceo) que hacen intuitivo un concepto complejo.",
+ "replicable_en_animacion": "El uso de un maniquí articulado 3D interactuando con barras de telemetría (inercia, velocidad, ángulos corporales) para desglosar la biomecánica de un paso técnico en 3 fases numeradas.",
+ "metodo_viral": "Desmitificar un error técnico común en los primeros 2 segundos + prometer una fórmula de 3 pasos conectada a un caso de éxito de élite (bucle abierto) + desglosar la biomecánica con indicadores visuales de videojuego. Ejemplo: 'No necesitas apretar más la regleta, necesitas bajar el centro de gravedad: las 3 reglas de Janja Garnbret para sostener lo imposible'.",
+ "_modelo": "models/gemini-3.7-flash"
+}

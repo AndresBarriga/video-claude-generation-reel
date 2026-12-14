@@ -1,0 +1,168 @@
+{
+ "fotograma_0": "Plano medio-largo desde atrás de un maniquí 3D ('Carl') colgado en un muro de escalada blanco con presas negras. Lleva camiseta sin mangas azul y pantalón corto negro, con los codos brillantes en rojo anaranjado. En la parte superior hay un badge negro que dice 'CLIMBING TECHNIQUE • 21', debajo el texto en negrita 'CLIMBING ISN'T HARD.' y una barra de vida/estamina que marca 'ARMS 86%'. Abajo en el centro el logo 'Boldr'.",
+ "gancho_voz": "Climbing isn't hard. Carl is pulling.",
+ "gancho_texto": "CLIMBING TECHNIQUE • 21 / CLIMBING ISN'T HARD. / ARMS 86% / CARL IS PULLING. / ARMS 18% / OFF.",
+ "primeros_3s": "En el segundo 0, Carl está tenso con brazos flexionados y la barra en 86%. En el segundo 1, el texto cambia a 'CARL IS PULLING.' y la barra de brazos se desploma a rojo (18%). En el segundo 2-3, Carl pierde el agarre, aparece la palabra roja 'OFF.' y cae hacia abajo fuera de plano.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Carl colgado de brazos en el muro con la barra de resistencia vaciándose",
+   "texto_pantalla": "CLIMBING TECHNIQUE • 21 / CLIMBING ISN'T HARD. / ARMS 86%",
+   "movimiento": "La barra de estamina de brazos desciende rápidamente"
+  },
+  {
+   "s": 2,
+   "que_se_ve": "Carl suelta las presas y cae al suelo",
+   "texto_pantalla": "OFF.",
+   "movimiento": "El personaje cae en vertical hacia el borde inferior de la pantalla"
+  },
+  {
+   "s": 4,
+   "que_se_ve": "Carl reaparece en la pared con indicador de ángulo en el codo doblado",
+   "texto_pantalla": "CLIMBING TECHNIQUE • 21 / Carl climbs on his arms. His feet are decoration.",
+   "movimiento": "Aparece un círculo rojo de ángulo en la articulación del codo marcando 63° y 64°"
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Transición a 'THE FIX': Carl extiende los brazos",
+   "texto_pantalla": "THE FIX / So we taught Carl to stop pulling.",
+   "movimiento": "El ángulo del codo se abre dinámicamente de 63° a 96° y luego 116°"
+  },
+  {
+   "s": 10,
+   "que_se_ve": "Carl sube el pie derecho y se mide la distancia a la cadera",
+   "texto_pantalla": "THE FIX / Feet first. / Set the hips over his foot. / 31 cm",
+   "movimiento": "El pie derecho sube a una presa alta; aparece una cota punteada que indica 31 cm"
+  },
+  {
+   "s": 12,
+   "que_se_ve": "Carl traslada el peso de la cadera directamente sobre el pie",
+   "texto_pantalla": "THE FIX / Set the hips over his foot. / 5 cm",
+   "movimiento": "La cadera se desplaza hacia la derecha acortando la cota a 5 cm con indicador verde"
+  },
+  {
+   "s": 13,
+   "que_se_ve": "Carl empuja con las piernas manteniendo brazos extendidos",
+   "texto_pantalla": "THE FIX / Then move.",
+   "movimiento": "Las piernas se tiñen de verde indicando activación muscular y empuje hacia arriba"
+  },
+  {
+   "s": 15,
+   "que_se_ve": "Carl agarra la siguiente presa con la barra de brazos llena",
+   "texto_pantalla": "THE FIX / ARMS 94% / Legs push. Arms hang. Carl is barely trying.",
+   "movimiento": "Barra verde superior fija en 94% mientras la mano derecha sube relajada"
+  },
+  {
+   "s": 19,
+   "que_se_ve": "Repetición del patrón biomecánico: selección del pie",
+   "texto_pantalla": "THE FIX / Feet.",
+   "movimiento": "Un círculo verde resalta la presa del pie izquierdo al subir"
+  },
+  {
+   "s": 20,
+   "que_se_ve": "Traslado de cadera sobre el pie izquierdo",
+   "texto_pantalla": "THE FIX / Feet. Hips. / 8 cm",
+   "movimiento": "Cota verde mide la aproximación del centro de gravedad al apoyo (8 cm)"
+  },
+  {
+   "s": 21,
+   "que_se_ve": "Extensión y alcance a la presa superior",
+   "texto_pantalla": "THE FIX / Feet. Hips. Move.",
+   "movimiento": "Empuje vertical suave sin flexionar en exceso los brazos"
+  },
+  {
+   "s": 23,
+   "que_se_ve": "Resumen de la regla de oro mientras escala de forma fluida",
+   "texto_pantalla": "THE FIX / Feet -> Hips -> Move / Position first. Move second.",
+   "movimiento": "Carl sigue ascendiendo con técnica correcta y brazos relajados"
+  },
+  {
+   "s": 26,
+   "que_se_ve": "Llamada a la acción humorística y bucle al inicio",
+   "texto_pantalla": "THE FIX / Feet -> Hips -> Move / Save this. Carl already forgot ↓",
+   "movimiento": "El personaje queda posicionado de forma similar al inicio del clip"
+  }
+ ],
+ "cambios_por_10s": 9,
+ "graficos": [
+  {
+   "s": 0,
+   "tipo": "barra",
+   "que_muestra": "Fatiga/energía de los brazos ('ARMS')",
+   "como_se_anima": "Se vacía rápidamente de 86% a 18% tornándose roja"
+  },
+  {
+   "s": 4,
+   "tipo": "medidor sobre el cuerpo",
+   "que_muestra": "Ángulo del codo bloqueado en flexión (63°-64°)",
+   "como_se_anima": "Círculo rojo centrado en la articulación con contador numérico en grados"
+  },
+  {
+   "s": 8,
+   "tipo": "medidor sobre el cuerpo",
+   "que_muestra": "Apertura del codo hacia posición relajada (96° -> 116°)",
+   "como_se_anima": "El arco se ensancha dinámicamente según se estira el brazo"
+  },
+  {
+   "s": 11,
+   "tipo": "diagrama",
+   "que_muestra": "Distancia horizontal cadera-pie antes de bascular (31 cm)",
+   "como_se_anima": "Línea de cota discontinua blanca con etiqueta '31 cm'"
+  },
+  {
+   "s": 12,
+   "tipo": "diagrama",
+   "que_muestra": "Centro de masa alineado sobre el pie (5 cm)",
+   "como_se_anima": "La línea se comprime a 5 cm con pastilla verde destacada"
+  },
+  {
+   "s": 15,
+   "tipo": "barra",
+   "que_muestra": "Conservación de energía en brazos con técnica correcta",
+   "como_se_anima": "Barra horizontal verde estable en 94%"
+  },
+  {
+   "s": 19,
+   "tipo": "medidor sobre el cuerpo",
+   "que_muestra": "Diana de selección de presa de pie",
+   "como_se_anima": "Círculo verde pulsante sobre el pie y la presa"
+  },
+  {
+   "s": 20,
+   "tipo": "diagrama",
+   "que_muestra": "Alineación de cadera en el segundo ciclo (8 cm)",
+   "como_se_anima": "Línea de cota verde desde la pelvis al pie"
+  },
+  {
+   "s": 23,
+   "tipo": "diagrama",
+   "que_muestra": "Secuencia de pasos 'Feet -> Hips -> Move'",
+   "como_se_anima": "Badge superior con flechas secuenciales"
+  }
+ ],
+ "estudio_o_cifra": "No cita estudios académicos, pero introduce telemetría y datos biomecánicos continuos: porcentajes de estamina (86%, 18%, 94%), grados exactos de articulación (63°, 64°, 96°, 116°) y cotas métricas de distancia en centímetros (31 cm, 5 cm, 8 cm).",
+ "estructura_retencion": "error→consecuencia→solución",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Entender por qué escalar parece agotador/imposible y cómo evitar la caída",
+   "s_cierra": 3
+  },
+  {
+   "s_abre": 7,
+   "promesa": "Aprender la corrección exacta ('THE FIX') para escalar sin cansarse",
+   "s_cierra": 22
+  }
+ ],
+ "cierre_cta": "Cierre humorístico con CTA directo: el narrador dice 'Save this. Carl already forgot' mientras aparece la frase y una flecha hacia abajo en pantalla invitando a guardar el reel.",
+ "estilo_visual": "Animación 3D estilizada estilo muñeco/maniquí sobre fondo neutro de rocódromo. Paleta sobria (blanco, gris, negro) con resaltados funcionales de HUD en rojo (error/estrés) y verde (corrección/eficiencia).",
+ "por_que_funciona": [
+  "s 1: La barra de estamina de brazos vaciándose conecta de inmediato con la frustración universal de 'petarse' los antebrazos que sufren todos los escaladores principiantes.",
+  "s 11-12: Convertir una instrucción abstracta ('apoya el peso en los pies') en una métrica visual tangible (reducir la distancia cadera-pie de 31 cm a 5 cm) hace el concepto instantáneamente comprensible.",
+  "s 23: La condensación en un mantra rítmico de 3 palabras ('Feet -> Hips -> Move') ofrece una regla de aplicación inmediata que justifica guardar el vídeo para recordarla en el rocódromo."
+ ],
+ "replicable_en_animacion": "Incorporar telemetría tipo HUD de videojuego (medidores de fatiga, cotas de distancia en centímetros entre centro de masa y apoyos, e indicadores angulares en articulaciones) sobre un maniquí para explicar biomecánica de forma visual y cuantificable.",
+ "metodo_viral": "Fórmula: Gancho con error común + penalización cómica en videojuego (barra vacía + caída) + solución biomecánica cuantificada en HUD + mantra mnemotécnico de 3 pasos con CTA de guardado. Ejemplo para escalada: Mostrar a un maniquí resbalando en placa por tener la cadera pegada a la pared ('Hip-wall: 0 cm -> OFF'), seguido de 'THE FIX: Sag back (25 cm) -> Weight on toes -> Step up'.",
+ "estudio_cifra": null,
+ "_modelo": "models/gemini-3.8-flash"
+}

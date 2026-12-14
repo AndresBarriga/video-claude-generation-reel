@@ -1,0 +1,197 @@
+{
+ "fotograma_0": "Plano medio vertical en animación 3D de un mosquetón naranja de escalada unido a una anilla amarilla superior y a otra plateada inferior, con las especificaciones impresas en el lomo ('20kN 7kN 7kN') sobre una pared gris de bloques; subtítulo blanco con borde negro que dice 'How strong'.",
+ "gancho_voz": "How strong is a carabiner? (termina en 0:02)",
+ "gancho_texto": "How strong is a carabiner?",
+ "primeros_3s": "En el segundo 0 se muestra el mosquetón de escalada naranja con el texto 'How strong'; al segundo 1 la cámara corta a un coche azul colgado de una grúa en un taller ('is a carabiner?'); al segundo 2 cambia a un mosquetón morado endeble con un juego de llaves donde se lee 'NOT FOR CLIMBING' en su lomo ('on your keys / right on the side: not for climbing').",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Mosquetón de escalada naranja con especificaciones técnicas.",
+   "texto_pantalla": "How strong",
+   "movimiento": "Ligero balanceo del mosquetón."
+  },
+  {
+   "s": 1,
+   "que_se_ve": "Taller industrial con coche azul elevado por un polipasto.",
+   "texto_pantalla": "is a carabiner?",
+   "movimiento": "El coche asciende sostenido por cables."
+  },
+  {
+   "s": 2,
+   "que_se_ve": "Mosquetón morado de llavero con llaves colgando.",
+   "texto_pantalla": "on your keys / right on the side: not for climbing",
+   "movimiento": "Zoom al grabado 'NOT FOR CLIMBING'."
+  },
+  {
+   "s": 5,
+   "que_se_ve": "El mosquetón de llavero intentando levantar el coche azul.",
+   "texto_pantalla": "Clip it to a car / and it just unbends.",
+   "movimiento": "El mosquetón se deforma y se abre por completo soltando el coche."
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Primer plano del lomo de un mosquetón naranja con grabado técnico.",
+   "texto_pantalla": "A climbing one has its strength on the spine.",
+   "movimiento": "Paneo lateral siguiendo la tipografía impresa."
+  },
+  {
+   "s": 10,
+   "que_se_ve": "Mosquetón naranja levantando el coche azul verticalmente.",
+   "texto_pantalla": "The long way: 20 kilonewtons. That's over two tons.",
+   "movimiento": "La grúa eleva el coche sin problemas; indicador digital '20 kN'."
+  },
+  {
+   "s": 13,
+   "que_se_ve": "Prueba de carga transversal con coche rojo.",
+   "texto_pantalla": "Sideways: Only 7.",
+   "movimiento": "El mosquetón se deforma transversalmente bajo 7 kN."
+  },
+  {
+   "s": 15,
+   "que_se_ve": "Prueba de carga con gatillo abierto en coche verde.",
+   "texto_pantalla": "and with the gate open: 7 again.",
+   "movimiento": "El mosquetón con gatillo abierto cede a 7 kN."
+  },
+  {
+   "s": 17,
+   "que_se_ve": "Detalle anatómico del cierre del mosquetón.",
+   "texto_pantalla": "Because when it's closed, the gate locks onto the nose",
+   "movimiento": "El gatillo se cierra encajando en el diente o nariz."
+  },
+  {
+   "s": 19,
+   "que_se_ve": "Diagrama de distribución de tensiones con brillo térmico.",
+   "texto_pantalla": "and the whole loop pulls together.",
+   "movimiento": "Toda la estructura brilla en naranja mostrando la distribución de fuerzas."
+  },
+  {
+   "s": 21,
+   "que_se_ve": "Mosquetón abierto con tensión concentrada solo en el lomo.",
+   "texto_pantalla": "Open, only the spine holds, and it bends like a hook.",
+   "movimiento": "El gatillo se abre y el lomo se dobla como un gancho."
+  },
+  {
+   "s": 25,
+   "que_se_ve": "Vista general de los tres coches en los bancos de ensayo.",
+   "texto_pantalla": "would anyone need a carabiner that can hold a car?",
+   "movimiento": "Cámara en retroceso mostrando las 3 estaciones de carga."
+  },
+  {
+   "s": 27,
+   "que_se_ve": "Torre de caída de impacto con pesa cilíndrica de 80 kg.",
+   "texto_pantalla": "Because a fall doesn't just weigh, it yanks.",
+   "movimiento": "La masa de 80 kg cae violentamente por una guía vertical."
+  },
+  {
+   "s": 30,
+   "que_se_ve": "Ensayo dinámico normalizado de cuerda con medidor de impacto.",
+   "texto_pantalla": "In the standard rope test, an 80-kilo weight falls, and the rope can hit it with up to 12 kilonewtons.",
+   "movimiento": "La masa tensa la cuerda y aparece el cartel de '12 kN'."
+  },
+  {
+   "s": 36,
+   "que_se_ve": "Efecto polea en el anclaje superior de la reunión.",
+   "texto_pantalla": "And the carabiner at the top feels both ends of the rope.",
+   "movimiento": "El mosquetón superior se ilumina soportando la fuerza multiplicada de ambos cabos."
+  },
+  {
+   "s": 39,
+   "que_se_ve": "Cinta exprés en pared de roca durante una caída real.",
+   "texto_pantalla": "Now the strange part. In a fall, the gate can open by itself.",
+   "movimiento": "La cuerda se tensa bruscamente al caer el escalador."
+  },
+  {
+   "s": 42,
+   "que_se_ve": "Vibración y choque del mosquetón contra la roca ('gate flutter').",
+   "texto_pantalla": "The rope snaps tight, the carabiner slaps the rock, and the gate can flick open just as the load hits.",
+   "movimiento": "El mosquetón impacta la pared y el gatillo oscila abriéndose por inercia."
+  },
+  {
+   "s": 48,
+   "que_se_ve": "Transición visual del valor de resistencia de 20 kN a 7 kN.",
+   "texto_pantalla": "Now that two-ton carabiner is a 7.",
+   "movimiento": "El mosquetón brilla en rojo indicando reducción crítica de resistencia."
+  },
+  {
+   "s": 51,
+   "que_se_ve": "Mosquetón de gatillo de alambre (wiregate).",
+   "texto_pantalla": "That's why so many gates are just a thin wire: less weight, less bounce.",
+   "movimiento": "Apertura y cierre rápido del gatillo de alambre sin inercia."
+  },
+  {
+   "s": 54,
+   "que_se_ve": "Mosquetón de seguridad con rosca bloqueada para asegurador.",
+   "texto_pantalla": "And the one that holds your belayer has a sleeve you screw shut, so it can't open at all.",
+   "movimiento": "El casquillo roscado azul sube y asegura el cierre del gatillo."
+  },
+  {
+   "s": 58,
+   "que_se_ve": "Vuelta al mosquetón inicial comprobando el cierre del gatillo.",
+   "texto_pantalla": "So check the gate, and next time someone asks you",
+   "movimiento": "El gatillo se cierra con un clic limpio en bucle."
+  }
+ ],
+ "cambios_por_10s": 4,
+ "graficos": [
+  {
+   "s": 11,
+   "tipo": "marcador numérico luminoso",
+   "que_muestra": "Resistencia longitudinal de 20 kN",
+   "como_se_anima": "Aparece flotando en verde sobre el polipasto tras resistir el peso del coche."
+  },
+  {
+   "s": 14,
+   "tipo": "marcador numérico luminoso",
+   "que_muestra": "Carga transversal de 7 kN",
+   "como_se_anima": "Texto '7 kN' iluminado en rojo sobre el soporte antes de que falle el mosquetón."
+  },
+  {
+   "s": 16,
+   "tipo": "marcador numérico luminoso",
+   "que_muestra": "Carga con gatillo abierto de 7 kN",
+   "como_se_anima": "Texto '7 kN' en rojo parpadeante cuando se rompe el mosquetón abierto."
+  },
+  {
+   "s": 20,
+   "tipo": "diagrama de tensión estructural",
+   "que_muestra": "Flujo de carga a lo largo del cuerpo del mosquetón",
+   "como_se_anima": "Efecto de resplandor térmico anaranjado que viaja a lo largo del marco cerrado."
+  },
+  {
+   "s": 22,
+   "tipo": "diagrama de concentración de esfuerzo",
+   "que_muestra": "Esfuerzo crítico concentrado en el lomo cuando el gatillo está abierto",
+   "como_se_anima": "El lomo se ilumina intensamente en rojo/amarillo mientras el resto queda inactivo."
+  },
+  {
+   "s": 35,
+   "tipo": "medidor de fuerza de impacto",
+   "que_muestra": "Fuerza máxima transmitida por la cuerda (12 kN)",
+   "como_se_anima": "Aparece el texto '12 kN' en rojo brillante junto a la masa al detenerse en seco."
+  }
+ ],
+ "estudio_o_cifra": "Cita normas estándar de ensayo (ensayo UIAA/CE de impacto de cuerda): masa de ensayo de 80 kg que genera hasta 12 kN de fuerza de choque, y valores de resistencia estándar grabados en mosquetones (20 kN longitudinal / >2 toneladas, 7 kN transversal y 7 kN gatillo abierto).",
+ "estructura_retencion": "demostración→explicación",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "¿Por qué un mosquetón de escalada necesita aguantar el peso de un coche entero si un humano pesa mucho menos?",
+   "s_cierra": 38
+  },
+  {
+   "s_abre": 39,
+   "promesa": "¿Cómo puede un mosquetón abrirse solo en plena caída de escalada y volverse peligroso?",
+   "s_cierra": 54
+  }
+ ],
+ "cierre_cta": "Cierra con una recomendación de seguridad ('So check the gate...') enlazando de forma continua con la primera frase del vídeo para generar un bucle infinito de reproducción ('next time someone asks you / How strong is a carabiner?'). No pide likes ni suscripciones de forma explícita.",
+ "estilo_visual": "Animación 3D estilizada y física realista (estilo Blender/Cinema 4D), con paleta de colores vivos y contrastados (naranja de seguridad, azul, amarillo industrial, gris hormigón), iluminación con sombras marcadas y efectos de gradiente de calor para ilustrar tensiones mecánicas.",
+ "por_que_funciona": [
+  "En el segundo 0:05 destruye un objeto cotidiano (el mosquetón de llavero doblándose al colgar un coche), activando la satisfacción visual de destrucción mecánica.",
+  "En el segundo 0:28 resuelve la contradicción intuitiva humana: explica por qué un escalador de 80 kg genera fuerzas comparables a levantar un coche de 2 toneladas debido a la desaceleración dinámica y el efecto polea.",
+  "En el segundo 0:42 desvela un peligro contraintuitivo y poco conocido ('gate flutter' o latigazo del gatillo contra la roca), justificando de forma visualmente clara por qué se inventaron los mosquetones de alambre y de rosca."
+ ],
+ "replicable_en_animacion": "Visualizar fuerzas invisibles mediante mapas de calor animados sobre el material (gradiente incandescente que pasa de amarillo a rojo en las zonas de mayor fatiga mecánica), permitiendo entender conceptos de física de forma instantánea sin necesidad de fórmulas matemáticas.",
+ "metodo_viral": "Plantea una pregunta técnica mediante una escala desproporcionada y visualmente atractiva (aguantar un coche), demuestra los límites físicos con pruebas de estrés destructivas en 3D, y remata con un peligro invisible que da sentido a la seguridad. En escalada o montaña, se puede aplicar a '¿Por qué un nudo ocho reduce la fuerza de tu cuerda a la mitad?' mostrando el aplastamiento interno de las fibras en 3D durante una caída extrema.",
+ "_modelo": "models/gemini-3.8-flash"
+}

@@ -1,0 +1,146 @@
+{
+ "fotograma_0": "Plano general de un rocódromo donde un escalador con sudadera verde y pantalones grises pierde los pies en un desplome con presas de colores; en la parte superior hay un rótulo blanco y verde que dice '¿SE TE SALEN LOS PIES EN DESPLOME?', un círculo rojo animado resalta sus pies en el aire y abajo hay subtítulos con 'ME HAN CONTADO'.",
+ "gancho_voz": "Me han contado que cuando escalas en desplome se te suelen resbalar los pies y te cuesta mucho volver a pisarlos y esto provoca que te caigas. (Termina en 0:07)",
+ "gancho_texto": "¿SE TE SALEN LOS PIES EN DESPLOME?",
+ "primeros_3s": "Segundo 0: escalador colgado perdiendo los pies con círculo rojo dinámico sobre sus pies y texto gancho arriba. Segundo 1: el escalador se balancea intentando recolocarse mientras el círculo rojo sigue la zona de los pies. Segundo 2: continúa el balanceo y la pérdida de tensión en desplome, con subtítulos dinámicos palabra por palabra.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Escalador en rocódromo perdiendo los pies en desplome",
+   "texto_pantalla": "¿SE TE SALEN LOS PIES EN DESPLOME?",
+   "movimiento": "El escalador pierde los pies y se balancea; círculo rojo dinámico marcando los pies"
+  },
+  {
+   "s": 6,
+   "que_se_ve": "El escalador cae a la colchoneta",
+   "texto_pantalla": "",
+   "movimiento": "Caída y aterrizaje de pie"
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Presentador en plano medio corto hablando a cámara con sudadera verde",
+   "texto_pantalla": "",
+   "movimiento": "Gesticulación activa con manos y cuerpo"
+  },
+  {
+   "s": 16,
+   "que_se_ve": "Demostración en el suelo del ejercicio Hollow Body completo",
+   "texto_pantalla": "EL MEJOR EJERCICIO DE CORE PARA ESCALAR | HOLLOW BODY",
+   "movimiento": "Mantiene la postura isométrica en tensión"
+  },
+  {
+   "s": 20,
+   "que_se_ve": "Mismo ejercicio en el suelo con superposición de líneas biomecánicas",
+   "texto_pantalla": "CONECTA TODO EL CUERPO | COMO UN BLOQUE",
+   "movimiento": "Se trazan líneas verdes conectando pies, cadera y manos con etiquetas 'PIES' y 'MANOS'"
+  },
+  {
+   "s": 24,
+   "que_se_ve": "Mismo ejercicio mantenido con nuevo rótulo de refuerzo",
+   "texto_pantalla": "QUE NO SE DESCONECTE | EL TREN INFERIOR",
+   "movimiento": "Mantenimiento isométrico"
+  },
+  {
+   "s": 29,
+   "que_se_ve": "Presentador sentado en la colchoneta hablando a cámara",
+   "texto_pantalla": "EJERCICIO DE | ALTA INTENSIDAD",
+   "movimiento": "Gesticula explicando las dificultades"
+  },
+  {
+   "s": 32,
+   "que_se_ve": "Presentador sentado explicando las 3 progresiones",
+   "texto_pantalla": "EMPIEZA POR LO FÁCIL | 3 PROGRESIONES",
+   "movimiento": "Habla y gesticula con las manos"
+  },
+  {
+   "s": 37,
+   "que_se_ve": "Tumbado en el suelo ejecutando la Progresión 1",
+   "texto_pantalla": "PROGRESIÓN 1 · FÁCIL | RODILLAS AL PECHO",
+   "movimiento": "Flexiona rodillas al pecho manteniendo brazos arriba"
+  },
+  {
+   "s": 44,
+   "que_se_ve": "Presentador tumbado mirando a cámara y explicando la siguiente variante",
+   "texto_pantalla": "",
+   "movimiento": "Giro de cabeza y habla a cámara"
+  },
+  {
+   "s": 46,
+   "que_se_ve": "Ejecución de la Progresión 2",
+   "texto_pantalla": "PROGRESIÓN 2 · MEDIA | UNA PIERNA ESTIRADA",
+   "movimiento": "Extiende una pierna mientras mantiene la otra flexionada"
+  },
+  {
+   "s": 52,
+   "que_se_ve": "Ejecución de la Progresión 3",
+   "texto_pantalla": "PROGRESIÓN 3 · DIFÍCIL | HOLLOW ESTRICTO",
+   "movimiento": "Extiende ambas piernas manteniendo el hollow completo"
+  },
+  {
+   "s": 56,
+   "que_se_ve": "Presentador de pie frente a cámara en plano medio",
+   "texto_pantalla": "LO IMPORTANTE | CALIDAD > TIEMPO",
+   "movimiento": "Gesticulación con manos enfatizando calidad sobre tiempo"
+  },
+  {
+   "s": 102,
+   "que_se_ve": "Plano detalle de la cabeza y brazos durante el ejercicio",
+   "texto_pantalla": "TIP EXTRA | BÍCEPS PEGADOS A LAS OREJAS",
+   "movimiento": "Flechas blancas señalando la posición de los bíceps pegados a las orejas"
+  },
+  {
+   "s": 108,
+   "que_se_ve": "Presentador de pie pidiendo interactuar y seguir",
+   "texto_pantalla": "Y HAZLO EN TU RUTINA | GUÁRDALO",
+   "movimiento": "Junta las palmas y gesticula hacia la pantalla"
+  },
+  {
+   "s": 112,
+   "que_se_ve": "Presentador concluyendo llamada a la acción",
+   "texto_pantalla": "PARA MÁS EJERCICIOS DE ESCALADA | SÍGUEME",
+   "movimiento": "Abre los brazos invitando a seguir"
+  }
+ ],
+ "cambios_por_10s": 3,
+ "graficos": [
+  {
+   "s": 0,
+   "tipo": "círculo",
+   "que_muestra": "Resalta los pies del escalador perdiendo contacto en desplome",
+   "como_se_anima": "Aparece con animación de pulso y sigue sutilmente el área de los pies"
+  },
+  {
+   "s": 20,
+   "tipo": "diagrama",
+   "que_muestra": "Línea cinética que conecta pies, cadera y manos formando un solo bloque",
+   "como_se_anima": "Se traza sobre el cuerpo con círculos en articulaciones y etiquetas de texto ('Pies', 'Manos')"
+  },
+  {
+   "s": 103,
+   "tipo": "flecha",
+   "que_muestra": "Alineación de los bíceps junto a las orejas",
+   "como_se_anima": "Dos flechas blancas estáticas/pulsantes apuntan a cada bíceps"
+  }
+ ],
+ "estudio_o_cifra": null,
+ "estructura_retencion": "error→consecuencia→solución",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Cómo evitar que se te salgan los pies en desplome",
+   "s_cierra": 28
+  },
+  {
+   "s_abre": 32,
+   "promesa": "3 progresiones de fácil a difícil para dominar el ejercicio",
+   "s_cierra": 55
+  }
+ ],
+ "cierre_cta": "Pide guardar el ejercicio para incluirlo en la rutina de entrenamiento y seguir la cuenta para más ejercicios de escalada ('Guárdalo' y 'Sígueme').",
+ "estilo_visual": "Grabación real en rocódromo iluminado con colchonetas y presas de colores vivos, vestimenta corporativa verde a juego con títulos gráficos en verde y blanco.",
+ "por_que_funciona": "1) 0:00 Identificación inmediata del dolor: muestra visualmente el error más frustrante en desplome (perder los pies y caer). 2) 0:20 Biomecánica visual: la línea verde conecta visualmente todo el cuerpo explicando el concepto abstracto de 'tensión corporal' de forma instantánea. 3) 0:38 Progresión pedagógica accesible: desglosa un ejercicio muy exigente en 3 niveles (fácil, medio, difícil), haciéndolo aplicable para cualquier nivel de escalador.",
+ "replicable_en_animacion": "Dibujar líneas de tensión y vectores de fuerza sobre el personaje animado para ilustrar cadenas cinéticas musculares y puntos de presión clave.",
+ "metodo_viral": "Gancho visual de error doloroso/común + desglose paso a paso en 3 progresiones de dificultad + tip extra de perfeccionamiento técnico + CTA de guardado para entrenar. En animación de escalada: empezar con un personaje cayéndose de un techo porque se le abre la cadera, mostrar con líneas luminosas la cadena de tensión que falta, y enseñar 3 ejercicios animados progresivos para corregirlo antes de pedir que guarden el reel.",
+ "por_que_este_video": "Superó la media porque ataca un problema técnico universal de escalada que frustra a todos los niveles, ofreciendo una solución física estructurada (progresiones) fácil de guardar para aplicar en el próximo entrenamiento.",
+ "_modelo": "models/gemini-3.8-flash"
+}

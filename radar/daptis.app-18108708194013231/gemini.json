@@ -1,0 +1,222 @@
+{
+ "fotograma_0": "Plano general simétrico dividido por una línea vertical central en un campo de fútbol americano nocturno. Dos jugadores esquemáticos con articulaciones visibles y siluetas de neón se miran frente a frente: el de la izquierda brilla en morado (dorsal 22) y el de la derecha en azul celeste (dorsal 7). Fondo oscuro con focos de estadio. Subtítulo inicial: 'running backs'.",
+ "gancho_voz": "Two high school running backs, same speed.",
+ "gancho_texto": "running backs / same speed / WEEK 1 / 0 - 0 / 12:00 / Week one",
+ "primeros_3s": "En 0s se presentan los dos jugadores frente a frente divididos por la pantalla. En 1s ambos se alinean corriendo hacia la derecha a la misma velocidad mientras se comparan con líneas de referencia. En 2s aparece un marcador superior ('WEEK 1 0-0 12:00') y ambos jugadores vuelven a encararse para iniciar el partido inaugural.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Pantalla dividida con dos corredores de fútbol americano (morado #22 y azul #7) mirándose.",
+   "texto_pantalla": "running backs",
+   "movimiento": "Los personajes se colocan en posición de salida con efecto de respiración/tensión."
+  },
+  {
+   "s": 1,
+   "que_se_ve": "Ambos corredores corriendo en paralelo a la misma velocidad con guías de medición.",
+   "texto_pantalla": "same speed",
+   "movimiento": "Animación de sprint idéntica en ambos personajes."
+  },
+  {
+   "s": 2,
+   "que_se_ve": "Marcador de la Semana 1 en el campo; los dos jugadores se colocan en línea de golpeo.",
+   "texto_pantalla": "WEEK 1 0 0 12:00 / Week one",
+   "movimiento": "El marcador desciende y los jugadores adoptan posición de inicio."
+  },
+  {
+   "s": 3,
+   "que_se_ve": "El jugador morado (#22) celebra en la zona de anotación con el balón en alto.",
+   "texto_pantalla": "The winner",
+   "movimiento": "Levanta el balón celebrando y luego se gira a señalar al rival."
+  },
+  {
+   "s": 5,
+   "que_se_ve": "El jugador azul (#7) en el campo cabizbajo tras perder.",
+   "texto_pantalla": "Y'all even practice?",
+   "movimiento": "Bocadillo/subtítulo con la provocación del ganador."
+  },
+  {
+   "s": 6,
+   "que_se_ve": "El jugador morado frente a su entrenador de vieja escuela con gorra y portapapeles.",
+   "texto_pantalla": "The winner plays for a fixed coach",
+   "movimiento": "El entrenador le muestra el portapapeles con una rutina rígida."
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Primer plano del portapapeles con el plan semanal (lunes a viernes: series de sprints x16).",
+   "texto_pantalla": "SEP 8-12 / MON-FRI x16 / Same plan every week",
+   "movimiento": "Aparición progresiva de las líneas idénticas de entrenamiento."
+  },
+  {
+   "s": 9,
+   "que_se_ve": "Equipo morado corriendo sprints ('gassers') mientras el entrenador pita; ganen o pierdan.",
+   "texto_pantalla": "FINAL 28 14 / Gassers / FINAL 10 24 / Kid pukes? More gassers",
+   "movimiento": "Múltiples corredores morados exhaustos haciendo sprints; uno se dobla vomitando."
+  },
+  {
+   "s": 14,
+   "que_se_ve": "El jugador azul frente a su entrenador moderno que consulta una tablet.",
+   "texto_pantalla": "The loser plays for an adaptive coach",
+   "movimiento": "El entrenador escanea digitalmente el estado del atleta."
+  },
+  {
+   "s": 17,
+   "que_se_ve": "El entrenador evalúa a tres atletas con medidores de color (verde/naranja) en la cabeza.",
+   "texto_pantalla": "and whose legs are heavy, then decides how hard they go",
+   "movimiento": "Se muestran los anillos de estado de fatiga sobre cada jugador."
+  },
+  {
+   "s": 19,
+   "que_se_ve": "Evolución de semanas (semana 2 a 7): el morado se tiñe de fatiga (naranja), el azul se mantiene fresco.",
+   "texto_pantalla": "WEEK 2 -> WEEK 7 / Both train that way all season",
+   "movimiento": "Paso acelerado de semanas bajo lluvia y sol; las piernas del morado cambian a color de sobrecarga."
+  },
+  {
+   "s": 21,
+   "que_se_ve": "Duelo de revancha en cuartos de final estatal, empatados 21-21 a falta de 1:59 en el 4º cuarto.",
+   "texto_pantalla": "STATE QUARTERFINAL Q4 21 21 1:59",
+   "movimiento": "Los dos jugadores se vuelven a encontrar cara a cara."
+  },
+  {
+   "s": 24,
+   "que_se_ve": "El jugador morado rompe la línea y escapa solo hacia la zona de anotación.",
+   "texto_pantalla": "breaks loose grass ahead and his legs quit",
+   "movimiento": "Corre en solitario, pero sus piernas se vuelven rojas/pesadas y un defensor (#54) lo derriba por detrás."
+  },
+  {
+   "s": 29,
+   "que_se_ve": "Última jugada del partido (0:03 restantes). El jugador azul recibe el balón.",
+   "texto_pantalla": "STATE QUARTERFINAL Q4 21 21 0:03 / Last play of the game",
+   "movimiento": "Arranca a toda velocidad hacia la portería contraria."
+  },
+  {
+   "s": 32,
+   "que_se_ve": "El corredor azul avanza 80 yardas imparable y anota touchdown.",
+   "texto_pantalla": "53 YDS / Eighty yards untouched Touchdown",
+   "movimiento": "Contador rápido de yardas (hasta touchdown) y celebración."
+  },
+  {
+   "s": 36,
+   "que_se_ve": "El jugador azul trota pasando al lado del morado, que está doblado por agotamiento extremo.",
+   "texto_pantalla": "Y'all ever rest?",
+   "movimiento": "Pasa caminando y le devuelve la burla de la primera semana."
+  },
+  {
+   "s": 39,
+   "que_se_ve": "Diagrama anatómico del muslo del jugador morado mostrando fibras musculares rotas.",
+   "texto_pantalla": "#22 THIGH / REBUILD DAY 1 DAY 2 DAY 3",
+   "movimiento": "Micro-roturas musculares con chispas de daño que intentan repararse con una barra temporal."
+  },
+  {
+   "s": 44,
+   "que_se_ve": "La barra de reconstrucción del morado se interrumpe en el día 1; su silueta se encorva dolorida.",
+   "texto_pantalla": "got one day / most broken down",
+   "movimiento": "La barra roja indica falta de descanso; el músculo se degrada."
+  },
+  {
+   "s": 48,
+   "que_se_ve": "Diagrama anatómico del jugador azul (#7): fibras recuperadas completamente hasta el día 3 en verde.",
+   "texto_pantalla": "#7 / REBUILD DAY 1 DAY 2 DAY 3 / So every hard day built him up",
+   "movimiento": "La barra verde completa los 3 días de descanso y las fibras se vuelven más gruesas y fuertes."
+  },
+  {
+   "s": 53,
+   "que_se_ve": "Jugador individual en el banquillo autogestionando su entrenamiento.",
+   "texto_pantalla": "You can't pick your coach, but your own workouts are yours",
+   "movimiento": "El jugador se quita el casco y reflexiona."
+  },
+  {
+   "s": 55,
+   "que_se_ve": "Demostración de autorregulación: durmió mal (5h, indicador naranja) -> entrena ligero.",
+   "texto_pantalla": "5h / Slept bad? Go light",
+   "movimiento": "Trote suave de recuperación."
+  },
+  {
+   "s": 57,
+   "que_se_ve": "Durmió bien (8h, indicador verde) -> sentadilla pesada con barra.",
+   "texto_pantalla": "8h / Feel fresh? Go heavy / That's adaptive training",
+   "movimiento": "Levantamiento de sentadilla con discos cargados."
+  },
+  {
+   "s": 100,
+   "que_se_ve": "Dos compañeros sentados en el banquillo mirando el móvil.",
+   "texto_pantalla": "Send to a teammate with dead legs",
+   "movimiento": "Uno le enseña la pantalla al compañero que tiene las piernas fatigadas."
+  },
+  {
+   "s": 102,
+   "que_se_ve": "Pantalla final con CTA y animación de silueta corriendo hacia el usuario.",
+   "texto_pantalla": "Comment LEGS for our adaptive training system",
+   "movimiento": "Texto 'LEGS' en verde neón pulsando con el jugador trotando de frente."
+  }
+ ],
+ "cambios_por_10s": 7,
+ "graficos": [
+  {
+   "s": 1,
+   "tipo": "línea de medición",
+   "que_muestra": "Altura y velocidad idéntica entre ambos atletas.",
+   "como_se_animan": "Líneas de trazos horizontales y verticales que enmarcan las siluetas en carrera."
+  },
+  {
+   "s": 2,
+   "tipo": "marcador",
+   "que_muestra": "Semana 1, cuarto 1, marcador 0-0 y reloj de partido.",
+   "como_se_animan": "Desciende desde la parte superior de la pantalla como una interfaz de videojuego."
+  },
+  {
+   "s": 7,
+   "tipo": "tabla / portapapeles",
+   "que_muestra": "Calendario de entrenamiento rígido con 16 series diarias de lunes a viernes.",
+   "como_se_animan": "Las filas se rellenan en cascada con flechas idénticas y multiplicadores 'x16'."
+  },
+  {
+   "s": 17,
+   "tipo": "medidor sobre el cuerpo",
+   "que_muestra": "Anillos de fatiga/recuperación en los cascos de los jugadores.",
+   "como_se_animan": "Círculos radiales que se cargan en color verde (recuperado) o naranja (fatigado)."
+  },
+  {
+   "s": 34,
+   "tipo": "contador",
+   "que_muestra": "Yardas ganadas en carrera hasta touchdown.",
+   "como_se_animan": "Dígitos ascendentes rápidos (53 YDS...) en la parte superior."
+  },
+  {
+   "s": 40,
+   "tipo": "diagrama anatómico con barra temporal",
+   "que_muestra": "Micro-roturas musculares de los cuádriceps y línea de tiempo de reconstrucción (Día 1, 2 y 3).",
+   "como_se_animan": "Fibras con roturas parpadeantes que se unen con tejido nuevo según avanza la barra de días."
+  },
+  {
+   "s": 55,
+   "tipo": "medidor circular con texto",
+   "que_muestra": "Horas de sueño (5h en naranja vs 8h en verde).",
+   "como_se_animan": "Medidor de arco que se rellena sobre la cabeza del deportista indicando su nivel de descanso."
+  }
+ ],
+ "estudio_o_cifra": "Cita ventanas fisiológicas de recuperación muscular (2 a 3 días necesarios para regenerar fibras tras running intenso, frente a solo 1 día concedido por el sobreentrenamiento) y horas de sueño (5h vs 8h para modular la carga).",
+ "estructura_retencion": "historia",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Ver quién gana la temporada entre dos corredores idénticos con entrenadores opuestos (fijo vs adaptativo).",
+   "s_cierra": 35
+  },
+  {
+   "s_abre": 5,
+   "promesa": "Descubrir si el perdedor humillado logrará vengarse en los playoffs.",
+   "s_cierra": 37
+  },
+  {
+   "s_abre": 39,
+   "promesa": "Entender la ciencia biológica exacta de por qué el corredor más 'duro' colapsó en la jugada decisiva.",
+   "s_cierra": 52
+  }
+ ],
+ "cierre_cta": "Cierre directo de automatización por mensaje directo: pide enviar el vídeo a un compañero con 'piernas muertas' y comentar la palabra 'LEGS' para recibir su sistema de entrenamiento adaptativo.",
+ "estilo_visual": "Animación 2D minimalista estilo 'diagrama esquemático/maniquí biomecánico' con contornos de neón (púrpura y cian), fondo oscuro de estadio con iluminación volumétrica y diagramas anatómicos vectoriales.",
+ "por_que_funciona": "1) En 0:00 establece una comparación directa 'A vs B' con igualdad de condiciones ('same speed'), generando curiosidad instantánea por el desenlace. 2) En 0:24-0:36 utiliza un clímax narrativo dramático de partido donde la fatiga acumulada le cuesta la victoria al atleta sobreentrenado, validando la tesis mediante emoción antes de pasar a la teoría. 3) En 0:40 pasa de la narrativa deportiva a una explicación anatómica visual ultra clara (zoom a las fibras musculares), transformando un relato de entretenimiento en una lección técnica de alto valor educativo.",
+ "replicable_en_animacion": "El recurso de comparar dos atletas idénticos mediante siluetas esquemáticas de neón donde el color corporal cambia según el nivel de fatiga/recuperación (verde = fresco, naranja/rojo = sobreentrenado), seguido de un zoom anatómico con una barra de tiempo de regeneración de fibras tendinosas o de poleas de los dedos.",
+ "metodo_viral": "Fórmula: 'Duelo A vs B con desenlace narrativo + explicación anatómica de causa-efecto + regla práctica aplicable + CTA con palabra clave'. Ejemplo para escalada: Dos escaladores con la misma fuerza de dedos entrenan suspensiones; uno sigue una rutina fija diaria y el otro autorregula según el descanso. En el proyecto del año, al primero se le abre la mano por fatiga y el segundo encadena. Luego se muestran las fibras de los tendones de los dedos regenerándose y se pide comentar 'DEDOS' para recibir la rutina.",
+ "_modelo": "models/gemini-3.7-flash"
+}

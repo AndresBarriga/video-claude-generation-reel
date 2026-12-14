@@ -1,0 +1,157 @@
+{
+ "fotograma_0": "Infografía animada vertical sobre fondo azul marino oscuro estrellado. En la parte superior dice 'pordentro.origen'. En el centro superior hay un nodo dorado rotulado 'Yo' del que descienden dos ramas luminosas de neón (roja y azul) que se bifurcan hacia abajo. A la izquierda hay un eje temporal con años (2026, 1998, 1970, 1942). Abajo se lee el subtítulo '¿Qué pasaría'.",
+ "gancho_voz": "¿Qué pasaría si uno solo de tus antepasados no hubiera conocido a quien conoció? (termina en 0:04)",
+ "gancho_texto": "¿Qué pasaría si uno solo de tus antepasados no hubiera conocido a quien conoció?",
+ "primeros_3s": "En el segundo 0 el árbol muestra pocas ramas familiares; en el segundo 1 la animación desciende a gran velocidad desplegando cientos de ramas densas hasta 1774 mientras se lee 'tus antepasados'; en el segundo 2 un círculo blanco brillante resalta y pulsa sobre un antepasado en 1858; en el segundo 3 el punto queda fijado antes de cortar la línea genealógica.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Árbol genealógico en neón expandiéndose hacia el pasado.",
+   "texto_pantalla": "¿Qué pasaría / tus antepasados / no hubiera conocido a / quien conoció?",
+   "movimiento": "Crecimiento rápido vertical hacia abajo de ramas rojas y azules; círculo blanco marcando un nodo en 1858."
+  },
+  {
+   "s": 4,
+   "que_se_ve": "Una cruz roja corta el nodo de 1858 y la línea ascendente hacia 'Yo' se apaga.",
+   "texto_pantalla": "Que tú no existirías.",
+   "movimiento": "Aparición de 'X' roja, parpadeo y desvanecimiento del nodo 'Yo'."
+  },
+  {
+   "s": 6,
+   "que_se_ve": "Árbol genealógico completo de 300 años iluminado.",
+   "texto_pantalla": "+1.000 personas en 300 años",
+   "movimiento": "Pulso de luz global sobre todas las conexiones del árbol."
+  },
+  {
+   "s": 11,
+   "que_se_ve": "Pantalla limpia con un único nodo 'Yo' y un trazo descendente.",
+   "texto_pantalla": "Yo / 2026 / Un hilo.",
+   "movimiento": "El hilo de luz se dibuja verticalmente hacia abajo."
+  },
+  {
+   "s": 14,
+   "que_se_ve": "Bifurcación en 2 hilos: Mamá y Papá.",
+   "texto_pantalla": "2 padres / Mamá / Papá",
+   "movimiento": "División simétrica en dos ramas luminosas hacia el año 1998."
+  },
+  {
+   "s": 17,
+   "que_se_ve": "Bifurcación en 4 abuelos.",
+   "texto_pantalla": "4 abuelos / Abuela / Abuelo / Abuela / Abuelo",
+   "movimiento": "Aparición de 4 nuevas ramas hacia 1970."
+  },
+  {
+   "s": 19,
+   "que_se_ve": "Bifurcación en 8 bisabuelos.",
+   "texto_pantalla": "8 bisabuelos / Bis",
+   "movimiento": "Las ramas se vuelven a bifurcar hacia 1942."
+  },
+  {
+   "s": 21,
+   "que_se_ve": "Resumen de la regla de duplicación por generación.",
+   "texto_pantalla": "x2 en cada generación (≈ 28 años)",
+   "movimiento": "Aparición de etiqueta explicativa superior."
+  },
+  {
+   "s": 27,
+   "que_se_ve": "Rápida multiplicación de ramas hacia el pasado.",
+   "texto_pantalla": "16 antepasados / 256 / 1.024 antepasados hacia 1700",
+   "movimiento": "Crecimiento fractal acelerado de ramas luminosas."
+  },
+  {
+   "s": 34,
+   "que_se_ve": "Contador exponencial acelerándose hasta una cifra astronómica.",
+   "texto_pantalla": "1.073.741.824 antepasados, 30 generaciones atrás",
+   "movimiento": "Números cambiando a toda velocidad como una ruleta digital."
+  },
+  {
+   "s": 38,
+   "que_se_ve": "Gráfico de barras comparando antepasados calculados vs población real de la Tierra.",
+   "texto_pantalla": "Tus antepasados: 1.073 M / Personas en la Tierra: ~300 M",
+   "movimiento": "Las dos barras horizontales se llenan a diferente escala evidenciando la paradoja."
+  },
+  {
+   "s": 41,
+   "que_se_ve": "Demostración visual del colapso de pedigrí (hilos que se entrecruzan).",
+   "texto_pantalla": "2 caminos / la misma persona",
+   "movimiento": "Dos hilos convergen en un mismo nodo iluminado."
+  },
+  {
+   "s": 47,
+   "que_se_ve": "Dos árboles genealógicos ('Yo' y 'Desconocido') conectados en la base.",
+   "texto_pantalla": "Yo / Desconocido",
+   "movimiento": "Los hilos de ambos árboles convergen hacia un punto común."
+  },
+  {
+   "s": 53,
+   "que_se_ve": "Cuatro árboles de personas distintas convergiendo en una raíz común brillante.",
+   "texto_pantalla": "Yo / Desconocido / Tu vecina / El del bus / hace unos miles de años",
+   "movimiento": "Las 4 estructuras se funden en una sola masa de luz blanca en el fondo."
+  },
+  {
+   "s": 104,
+   "que_se_ve": "Pantalla final con logotipo y propuesta del canal.",
+   "texto_pantalla": "pordentro.origen / DE DÓNDE VIENE TODO",
+   "movimiento": "Animación de entrada del logotipo con resplandor."
+  }
+ ],
+ "cambios_por_10s": 4,
+ "graficos": [
+  {
+   "s": 0,
+   "tipo": "diagrama",
+   "que_muestra": "Árbol genealógico inverso en forma de hilos de luz con eje temporal",
+   "como_se_anima": "Trazado dinámico de líneas vectoriales luminosas hacia abajo"
+  },
+  {
+   "s": 4,
+   "tipo": "✗/✓",
+   "que_muestra": "Corte de línea temporal en 1858 con una 'X' roja",
+   "como_se_anima": "Aparición súbita y parpadeo de desconexión"
+  },
+  {
+   "s": 28,
+   "tipo": "contador",
+   "que_muestra": "Cálculo exponencial de antepasados (16, 256, 1.024... hasta 1.073.741.824)",
+   "como_se_anima": "Rotación rápida de dígitos numéricos en pantalla"
+  },
+  {
+   "s": 38,
+   "tipo": "barra",
+   "que_muestra": "Comparación entre antepasados teóricos (1.073M) y población histórica de la Tierra (~300M)",
+   "como_se_anima": "Barras horizontales que se rellenan mostrando la desproporción"
+  },
+  {
+   "s": 44,
+   "tipo": "diagrama",
+   "que_muestra": "Red de colapso de pedigrí y ancestro común universal entre 4 personas",
+   "como_se_anima": "Hilos independientes que se cruzan y convergen en un único punto incandescente"
+  }
+ ],
+ "estudio_o_cifra": "+1.000 personas en 300 años; duplicación cada ~28 años; 1.024 antepasados en 1700; 1.073.741.824 antepasados en 30 generaciones vs 300 millones de habitantes en la Tierra; cita a 'los genetistas' sobre el ancestro común de toda la humanidad hace unos miles de años.",
+ "estructura_retencion": "escalada",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "¿Qué pasaría si un antepasado tuyo no hubiera conocido a su pareja?",
+   "s_cierra": 5
+  },
+  {
+   "s_abre": 31,
+   "promesa": "La cuenta de antepasados se vuelve matemáticamente imposible (> población mundial)",
+   "s_cierra": 43
+  },
+  {
+   "s_abre": 48,
+   "promesa": "¿Cómo se conecta tu árbol con cualquier desconocido de la calle?",
+   "s_cierra": 59
+  }
+ ],
+ "cierre_cta": "Cierra con una revelación filosófica ('no vienes de una familia, vienes de casi todas') y un llamado a la acción claro y directo: 'Sígueme. Cada día te cuento de dónde viene algo que das por hecho', acompañado del logo animado.",
+ "estilo_visual": "Animación infográfica vectorial 2D oscura ('dark mode') con estética de hilos de fibra óptica / neón brillante (cian, rojo, dorado, violeta), tipografía blanca y limpia sin remates, sin rostros ni personajes figurativos.",
+ "por_que_funciona": "1) En 0:02-0:05 apela directamente a la existencia del espectador con una premisa contrafáctica y la dramática desaparición visual del nodo 'Yo'. 2) En 0:35-0:39 plantea una paradoja matemática contundente (1.000 millones de antepasados vs 300 millones de habitantes) que genera una disonancia cognitiva inmediata. 3) En 0:54-1:02 ofrece una resolución visual y emocionalmente gratificante al unir a desconocidos en un mismo punto de origen universal.",
+ "replicable_en_animacion": "Visualizar una progresión matemática contraintuitiva mediante líneas de luz sobre fondo oscuro: por ejemplo, descomponer cómo un microajuste biomecánico o un error de 2 cm en un pie de gato multiplica exponencialmente la tensión muscular o la probabilidad de caída a lo largo de una vía.",
+ "metodo_viral": "Pregunta contrafáctica personal + escalada a una paradoja numérica absurda + resolución lógica unificadora + CTA de curiosidad diaria. En escalada: '¿Qué pasaría si apoyaras el pie 2 cm más a la izquierda?' -> simular matemáticamente cómo esa pequeña desviación multiplica la carga articular por 4 en cada seguro hasta hacer imposible encadenar, revelando visualmente la micro-biomecánica del pegue.",
+ "analisis_adicional": null,
+ "_modelo": "models/gemini-3.7-flash"
+}

@@ -1,0 +1,104 @@
+{
+ "fotograma_0": "Plano frontal de un muro de escalada gris con tres presas (amarilla, rosa brillante y azul cielo) sobre una colchoneta gris. En la parte superior aparece el texto '¿Sabías que' en blanco con iluminación focal en las presas.",
+ "gancho_voz": "¿Sabías que escalar funciona contra la depresión igual de bien que ir a terapia? (00:04)",
+ "gancho_texto": "¿Sabías que escalar funciona contra la depresión igual de bien que ir a terapia?",
+ "primeros_3s": "En el segundo 0 brotan presas iluminadas sobre la pared gris. En el segundo 1 la pared se expande y se llena de presas de colores variados. Hacia el segundo 2-3 la cámara revela un muro completo con paneles en cuadrícula de tonos azules, grises y crema.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Muro de escalada vacío poblándose progresivamente de presas de colores con brillo.",
+   "texto_pantalla": "¿Sabías que escalar funciona contra la depresión igual de bien que ir a terapia?",
+   "movimiento": "Presas que aparecen con efecto pop y destello de luz mientras la cámara retrocede."
+  },
+  {
+   "s": 4,
+   "que_se_ve": "Muro completo con un sillón de terapia clásico de cuero marrón colocado sobre la colchoneta azul.",
+   "texto_pantalla": "¿Cómo puede un muro de colores hacer lo mismo que un psicólogo?",
+   "movimiento": "El sillón entra deslizándose desde la derecha hacia la colchoneta."
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Pantalla dividida: sala de terapia a la izquierda y rocódromo a la derecha, con un grupo de 156 iconos de personas en el centro dividiéndose.",
+   "texto_pantalla": "En Alemania lo probaron con 156 personas con depresión:",
+   "movimiento": "Los iconos de personas se separan en dos mitades y entran a cada habitación."
+  },
+  {
+   "s": 15,
+   "que_se_ve": "Las dos salas comparadas con un contador superior que indica el tiempo transcurrido y una iluminación vertical dorada en ambas.",
+   "texto_pantalla": "Diez semanas después, los dos grupos habían mejorado igual y un año más tarde seguían bien.",
+   "movimiento": "Cartel superior cambia de '10 semanas' a '1 año después' mientras ambas salas resplandecen."
+  },
+  {
+   "s": 21,
+   "que_se_ve": "Primer plano vertical recorriendo una secuencia de presas rosas iluminadas ('bloque' de búlder).",
+   "texto_pantalla": "¿Por qué? Porque cada bloque es un problema con solución, y cuando llegas arriba lo notas al momento: He podido.",
+   "movimiento": "La cámara asciende siguiendo la línea de presas que se van iluminando."
+  },
+  {
+   "s": 27,
+   "que_se_ve": "Vista en picado cayendo hacia la colchoneta azul desde lo alto del rocódromo.",
+   "texto_pantalla": "Y el miedo a caer lo miras de frente, sabiendo que abajo te espera un colchón.",
+   "movimiento": "Caída rápida de cámara con destello blanco de impacto en la colchoneta."
+  },
+  {
+   "s": 32,
+   "que_se_ve": "Mano articulada de madera agarrando con fuerza una presa rosa sobre un muro azul perforado.",
+   "texto_pantalla": "Además, te pasas el rato colgado de tus manos, y eso importa más de lo que crees.",
+   "movimiento": "Los dedos de madera se cierran firmemente sobre la presa y emiten un brillo."
+  },
+  {
+   "s": 38,
+   "que_se_ve": "Multitud de siluetas de fondo con un dinamómetro mecánico de aguja y luego un tensiómetro.",
+   "texto_pantalla": "En un estudio con 140.000 personas, la fuerza de agarre predijo cuánto iban a vivir mejor que la tensión arterial.",
+   "movimiento": "La aguja del dinamómetro sube hacia la zona verde y un tensiómetro aparece a su lado."
+  },
+  {
+   "s": 45,
+   "que_se_ve": "Vista general de la pared de escalada iluminada con focos y una magnesera morada en la colchoneta.",
+   "texto_pantalla": "Así que no es solo subir una pared: es entrenar la cabeza y las manos a la vez. Envíaselo a ese amigo que siempre dice que va a empezar a escalar.",
+   "movimiento": "Columna de luz que recorre verticalmente la pared y zoom suave hacia la magnesera."
+  }
+ ],
+ "cambios_por_10s": 5,
+ "graficos": [
+  {
+   "s": 8,
+   "tipo": "contador y cuadrícula de iconos",
+   "que_muestra": "156 personas divididas en dos grupos",
+   "como_se_anima": "Un bloque de siluetas humanas se parte en dos y viaja lateralmente a cada sala."
+  },
+  {
+   "s": 16,
+   "tipo": "contador temporal",
+   "que_muestra": "Duración y seguimiento del estudio",
+   "como_se_anima": "Píldora flotante que pasa de '10 semanas' a '1 año después'."
+  },
+  {
+   "s": 39,
+   "tipo": "medidor de aguja (dinamómetro) y contador",
+   "que_muestra": "Estudio de 140.000 personas y fuerza de agarre vs tensión arterial",
+   "como_se_anima": "La aguja sube en arco hacia el rango verde y se acopla un segundo medidor."
+  }
+ ],
+ "estudio_o_cifra": "Dos estudios: 1) Ensayo clínico en Alemania con 156 personas con depresión comparando terapia en sala vs escalada durante 10 semanas y seguimiento a 1 año, presentado mediante split-screen de dos estancias animadas; 2) Estudio epidemiológico de 140.000 personas sobre la fuerza de prensión manual y longevidad/tensión arterial, presentado con un dinamómetro y tensiómetro animados sobre fondo de multitud.",
+ "estructura_retencion": "demostración→explicación",
+ "bucles": [
+  {
+   "s_abre": 4,
+   "promesa": "¿Cómo puede un muro de colores hacer lo mismo que un psicólogo?",
+   "s_cierra": 31
+  },
+  {
+   "s_abre": 33,
+   "promesa": "Estar colgado de las manos importa más de lo que crees",
+   "s_cierra": 44
+  }
+ ],
+ "cierre_cta": "Cierra con una síntesis conceptual ('entrenar la cabeza y las manos a la vez') y una llamada a la acción orientada a compartir: 'Envíaselo a ese amigo que siempre dice que va a empezar a escalar'.",
+ "estilo_visual": "Animación 3D estilizada (shading suave y limpio), iluminación teatral con focos y resplandores en presas, paleta dominada por azules, grises, rosa fucsia y naranja; sin rostros humanos hiperrealistas, usando siluetas esquemáticas y un maniquí de madera.",
+ "por_que_funciona": "1) En 00:00-00:04 plantea una tesis contraintuitiva y de alto impacto emocional (escalada = terapia psicológica), activando curiosidad y debate inmediato; 2) En 00:08-00:20 aporta credibilidad instantánea con datos científicos concretos (156 sujetos, 10 semanas, 1 año) mostrados en split-screen dinámico para disipar el escepticismo; 3) En 00:33-00:44 añade una segunda revelación inesperada basada en longevidad y fuerza de agarre (140.000 personas), evitando que el vídeo decaiga antes del final.",
+ "replicable_en_animacion": "Utilizar una mano articulada de madera tipo maniquí para explicar técnica o fisiología sin tener que modelar anatomía humana realista, junto con salas conceptuales en pantalla dividida (split-screen 3D) para comparar dos ideas o entrenamientos.",
+ "metodo_viral": "Fórmula: Comparación disruptiva de nicho vs solución médica universal + respaldo con estudio científico en split-screen + explicación de mecanismos mentales y físicos + CTA relacional específico para compartir. Ejemplo de aplicación: '¿Sabías que caminar 30 minutos por el bosque repara el cerebro igual que un fármaco para el TDAH?' mostrando en split-screen ciudad gris vs sendero verde con iconos de personas, explicando la atención involuntaria y los fitoncidas, terminando con: 'Mándaselo a ese amigo que no se despega de la pantalla'.",
+ "gancho_cierre": null,
+ "_modelo": "models/gemini-3.8-flash"
+}
