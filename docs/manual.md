@@ -54,6 +54,7 @@ Tres canales a la vez: **imagen** (fotograma 0), **voz** (1.ª frase), **texto**
 - **Fotograma 0, lo que mejor ha funcionado en lo nuestro** (T14, probable, prueba en curso): **un solo sujeto grande** con algo en juego (la mano, el pie, la cuerda, el escalador colgado) + **una cifra o 2–4 palabras** grandes; contraste y nada de decorado alrededor; movimiento desde el fotograma 0. Lo que peor: escena clara llena, personaje pequeño entero, pregunta o cita escrita como gancho.
 
 ## 4. Retención (herramientas, cuando encajen)
+- **Obligatorio (Andrés, 14-dic): enganchar durante todo el vídeo, no solo al principio.** No es una historia lineal: un gancho detrás de otro. Cada 6–10 s algo nuevo que abre o cierra un bucle (pregunta, contador, «pero…», consecuencia, giro). **Empezar al 70 %** (el momento de más tensión primero; luego ◀◀ o «así llegó aquí») y dejar lo mejor anunciado para el final. En la propuesta, el guion marca dónde está cada gancho (s). Objetivo: % visto ≥ 55 % (los de más alcance: Zapatillas 55, Segunda chapa 61, E15 66; Hitos 37 %: skip 25 % y aun así se paró).
 - **Estructuras:** error → consecuencia → solución · antes/después · recompensa progresiva (cada tramo da algo nuevo) · demostración → explicación · rebobinado (abrir con la consecuencia y volver atrás) · lista con la más sorprendente al final y anunciada («la tercera casi nadie la sabe») · preguntas abiertas que el vídeo va contestando · respuesta que abre otra pregunta («vale, pero entonces ¿por qué…?»).
 - **Segundo gancho a mitad:** un estudio con autor y año, un pro (Honnold, Ondra), un «pero…» que cambia lo que creías, «lo que más sorprende…».
 - **Bucle abierto:** un segundo motivo para quedarse antes de cerrar el primero. Se cierra siempre y tiene que valer lo que cuesta.
@@ -61,7 +62,7 @@ Tres canales a la vez: **imagen** (fotograma 0), **voz** (1.ª frase), **texto**
 - Primera palabra hablada pronto; nada quieto más de 1 s en el gancho ni 1,5 s después.
 
 ## 5. Revisión sí/no (antes de enseñar la propuesta y el vídeo)
-¿Se entiende sin sonido? · ¿Algo en juego en el segundo 1? · ¿Un solo mensaje? · ¿Se cumple lo que promete el gancho? · ¿Hay un motivo para mandarlo a alguien concreto o guardarlo? · ¿Física y seguridad bien? · ¿Se parece demasiado a los últimos vídeos? Un «no» se arregla o se explica.
+¿Se entiende sin sonido? · ¿Algo en juego en el segundo 1? · ¿Hay un gancho nuevo cada 6–10 s y nada de exposición lineal? · ¿Un solo mensaje? · ¿Se cumple lo que promete el gancho? · ¿Hay un motivo para mandarlo a alguien concreto o guardarlo? · ¿Física y seguridad bien? · ¿Se parece demasiado a los últimos vídeos? Un «no» se arregla o se explica.
 
 ## 6. Críticos (agentes que no han hecho el vídeo)
 - **`critico`** (propuesta): hechos y seguridad, claridad, revisión sí/no. Máx. 3 notas **obligatorio / conviene / detalle** con el arreglo escrito. Como un editor: no pone nota ni frena; decide Andrés.

@@ -33,3 +33,9 @@ Regla: con menos de ~5 vídeos es una anécdota; para comparar dos grupos de for
 2. ¿Qué baja el skip? Palabras hasta el tema, molde, f0 y titular, con la fecha como covariable; skip a 48–168 h.
 3. ¿Qué sube el tiempo medio? Duración, estructura y tema.
 Antes: codificar `tema`, `molde_gancho`, `f0`, `titular_f0` y `cta` **sin mirar las métricas**.
+
+
+## T17 · El alcance depende de que se vea entero; los seguidores, de guardados y envíos (hipótesis, 14-dic)
+- Datos (`maestra.csv`, reels normales, n = 29, Spearman): vistas ~ % visto +0,27 · vistas ~ skip −0,38 · vistas ~ duración +0,48 (los largos que retienen llegan más). Con seguidores/1K el % visto daba −0,09 (T11): son dos palancas distintas.
+- Caso: Hitos (E107) skip 25 % pero % visto 37 % (21 s de 56) y el alcance se aplanó la primera noche; los de más alcance están en 55–66 %.
+- Regla que sale (manual §4): gancho cada 6–10 s, empezar al 70 %, nada lineal. Se comprueba con los 4 próximos vídeos: % visto ≥ 55 % y alcance a 48 h frente a la mediana.
