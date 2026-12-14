@@ -21,13 +21,27 @@ type Pt = { x: number; y: number };
 export const Atleta: React.FC<{ p: Pt; a: Angulos; cara?: Cara; rot?: number; s?: number; tiembla?: number; detras?: boolean }> = ({ p, a, cara = "esfuerzo", rot = 0, s = S, tiembla = 0, detras }) =>
   <Escalador x={p.x + tiembla} y={p.y} quien="joe" angulos={a} cara={cara} aspecto={ATLETA} cuerpo={{ ...CUERPO, brazoDetras: detras }} pies="#F4F6F9" s={s} rot={rot} />;
 
-/** Sala: pared, zócalo, suelo y (opcional) la barra de dominadas con sus postes. */
+/** Fondo de rocódromo (pálido para que el atleta destaque): paneles con juntas, presas y volúmenes, colchoneta azul. */
+const PRESAS = Array.from({ length: 46 }, (_, i) => ({ x: (i * 197) % 1040 + 20, y: 260 + ((i * 331) % 1180), r: 14 + ((i * 7) % 4) * 6, c: ["#E5484D", "#2FB36B", "#F2C230", "#3D7BE0", "#8E7CC3", "#F08C3A"][i % 6], g: (i * 53) % 360 }));
+const Roco: React.FC = () => (
+  <g>
+    <rect width={1080} height={1920} fill="#E9E4DA" />
+    {[0, 360, 720].map((x) => <rect key={x} x={x} y={0} width={360} height={SUELO} fill="none" stroke="#D6CFC2" strokeWidth={4} />)}
+    {[480, 960].map((y) => <line key={y} x1={0} y1={y} x2={1080} y2={y} stroke="#D6CFC2" strokeWidth={4} />)}
+    {Array.from({ length: 60 }, (_, i) => <circle key={"t" + i} cx={40 + (i % 12) * 90} cy={300 + Math.floor(i / 12) * 240} r={4} fill="#CFC6B6" />)}
+    <path d="M60 820 L240 700 L250 980 Z" fill="#C9D3DE" opacity={0.8} />
+    <path d="M820 380 L1020 300 L980 560 Z" fill="#E8C9A8" opacity={0.8} />
+    <g opacity={0.5}>{PRESAS.map((p, i) => <ellipse key={i} cx={p.x} cy={p.y} rx={p.r} ry={p.r * 0.72} transform={`rotate(${p.g} ${p.x} ${p.y})`} fill={p.c} />)}</g>
+    <rect y={SUELO} width={1080} height={420} fill="#2E5FA8" />
+    <rect y={SUELO} width={1080} height={16} fill="#3A70C2" />
+    {[270, 540, 810].map((x) => <line key={x} x1={x} y1={SUELO + 16} x2={x} y2={1920} stroke="#24508F" strokeWidth={5} />)}
+  </g>
+);
+
+/** Sala: rocódromo y (opcional) la barra de dominadas con sus postes. */
 export const Sala: React.FC<{ barra?: boolean; x?: number }> = ({ barra = true, x = 540 }) => (
   <g>
-    <rect width={1080} height={1920} fill={COL.fondo} />
-    {[180, 420, 660, 900].map((cx) => <rect key={cx} x={cx - 70} y={300} width={140} height={1100} rx={20} fill={COL.pared} />)}
-    <rect y={SUELO} width={1080} height={420} fill={COL.suelo} />
-    <rect y={SUELO} width={1080} height={14} fill="#B3BDCA" />
+    <Roco />
     {barra && <g>
       <rect x={x - 330} y={BARRA - 20} width={26} height={SUELO - BARRA + 20} rx={8} fill={COL.acero} />
       <rect x={x + 304} y={BARRA - 20} width={26} height={SUELO - BARRA + 20} rx={8} fill={COL.acero} />
