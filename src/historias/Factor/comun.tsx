@@ -13,8 +13,8 @@ export { Fondo, Cueva, Asegura, ASEG as ASEG_CUEVA, ANG_AGARRE, ANG_CAER, ANG_CO
 export const PM = 170; // px por metro (Escalador ≈ 1,75 m)
 
 /* ---------------- variante (versión nueva del vídeo, p. ej. E41B). BASE = E41 tal cual; setVariante(id) desde index ---------------- */
-type Var = { activa: boolean; zoom: number; deriva: [number, number][]; calido: number; etiquetasF0: boolean; tarjeta: boolean };
-const BASEV: Var = { activa: false, zoom: 1, deriva: [], calido: 0, etiquetasF0: false, tarjeta: false };
+type Var = { activa: boolean; zoom: number; deriva: [number, number][]; calido: number; etiquetasF0: boolean; tarjeta: boolean; diag: boolean; giro: number; cyOff: number; semilla: string; cuevaFria: boolean; infoFondo?: string; gym?: { pared: string; junta: string; semilla: string }; acento?: string };
+const BASEV: Var = { activa: false, zoom: 1, deriva: [], calido: 0, etiquetasF0: false, tarjeta: false, diag: false, giro: 0, cyOff: 0, semilla: "", cuevaFria: false };
 export let V: Var = BASEV;
 /** Índice de la escena actual (deriva de cámara por escena). */
 export const EscenaCtx = React.createContext(0);
@@ -23,20 +23,25 @@ export const T = "#141B26";
 /* ---------------- panel (media pantalla) ---------------- */
 export const Panel: React.FC<{ lado: 0 | 1; cx: number; cy: number; z: number; oscuro?: number; sh?: number; ancho?: number; fondo?: React.ReactNode; children: React.ReactNode }> = ({ lado, cx, cy, z: z0, oscuro = 0, sh = 0, ancho = 540, fondo, children }) => {
   const f = useCurrentFrame(), esc = React.useContext(EscenaCtx), dv = V.deriva[esc] ?? [0, 0], z = z0 * V.zoom;
-  if (V.activa) { cx -= dv[0] * f / z; cy -= dv[1] * f / z; }
+  if (V.activa) { cx -= dv[0] * f / z; cy -= dv[1] * f / z - V.cyOff / z; }
+  // versión nueva: pantalla partida en DIAGONAL (de x=600 arriba a x=480 abajo) y cada lado inclinado unos grados
+  const diag = V.diag && ancho === 540;
+  if (diag) ancho = 600;
+  const clip = diag ? (lado ? "polygon(120px 0, 600px 0, 600px 1920px, 0 1920px)" : "polygon(0 0, 600px 0, 480px 1920px, 0 1920px)") : undefined;
+  const giro = V.giro ? ` rotate(${lado ? V.giro : -V.giro} ${ancho / 2} 960)` : "";
   return (
-  <div style={{ position: "absolute", top: 0, left: lado ? 1080 - ancho : 0, width: ancho, height: 1920, overflow: "hidden" }}>
+  <div style={{ position: "absolute", top: 0, left: lado ? 1080 - ancho : 0, width: ancho, height: 1920, overflow: "hidden", clipPath: clip }}>
     <svg viewBox={`0 0 ${ancho} 1920`} width={ancho} height={1920} style={{ position: "absolute", inset: 0, transform: `translate(${sh}px, ${Math.abs(sh) * 0.6}px)` }}>
       {fondo}
-      <g transform={`translate(${ancho / 2} 960) scale(${z}) translate(${-cx} ${-cy})`}>{children}</g>
+      <g transform={`${giro} translate(${ancho / 2} 960) scale(${z}) translate(${-cx} ${-cy})`}>{children}</g>
     </svg>
     {oscuro > 0 && <div style={{ position: "absolute", inset: 0, background: "#050B14", opacity: oscuro }} />}
   </div>
   );
 };
-export const Divisor: React.FC<{ o?: number }> = ({ o = 1 }) => <div style={{ position: "absolute", top: 0, bottom: 0, left: 536, width: 8, background: "#050B14", opacity: o }} />;
+export const Divisor: React.FC<{ o?: number }> = ({ o = 1 }) => V.diag ? <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, opacity: o }}><path d="M600 -10 L480 1930" stroke="#050B14" strokeWidth={18} /><path d="M600 -10 L480 1930" stroke="#FBF6EC" strokeWidth={8} /></svg> : <div style={{ position: "absolute", top: 0, bottom: 0, left: 536, width: 8, background: "#050B14", opacity: o }} />;
 export const Pildora: React.FC<{ x: number; texto: string; color?: string; o?: number; top?: number }> = ({ x, texto, color = "#fff", o = 1, top = 222 }) => (
-  <div style={{ position: "absolute", top, left: x, transform: "translateX(-50%)", opacity: o, fontFamily: "Figtree", fontWeight: 700, fontSize: 40, letterSpacing: 2, color, background: "rgba(5,11,20,.78)", borderRadius: 36, padding: "6px 24px", whiteSpace: "nowrap" }}>{texto}</div>
+  <div style={{ position: "absolute", top, left: x, transform: "translateX(-50%)", opacity: o, fontFamily: "Figtree", fontWeight: 700, fontSize: 40, letterSpacing: 2, color: V.activa && texto === "TÚ" ? "#141B26" : color, background: V.activa && texto === "TÚ" ? "#E8B04A" : V.activa && texto === "TU COMPAÑERO" ? "#7A5AB8" : "rgba(5,11,20,.78)", borderRadius: 36, padding: "6px 24px", whiteSpace: "nowrap" }}>{texto}</div>
 );
 export const Dato: React.FC<{ x: number; y: number; texto: string; color?: string; s?: number; tam?: number }> = ({ x, y, texto, color = "#fff", s = 1, tam = 92 }) => (
   <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%,-50%) scale(${s})`, opacity: Math.min(1, s * 1.4), fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: tam, color, WebkitTextStroke: "12px #050B14", paintOrder: "stroke fill", whiteSpace: "nowrap" }}>{texto}</div>
@@ -48,12 +53,12 @@ const ASEG_L0: Aspecto = { chaqueta: "#B8452F", chaquetaSombra: "#86301F", panta
 
 /* ---------------- mundo de la vía larga ---------------- */
 const PL0 = { cieloA: "#2F6CA8", cieloB: "#9CC4E4", nube: "#EEF3F8", nubeS: "#C6D6E6", roca: "#ADA699", rocaS: "#867F73", rocaL: "#CFC9BC", grieta: "#4D4840" };
-const PL_TARDE = { cieloA: "#5A6CA8", cieloB: "#F0B48C", nube: "#F8E6DA", nubeS: "#E2C2B4", roca: "#B6A592", rocaS: "#8C7C6B", rocaL: "#D8C8B2", grieta: "#4F4438" };
+const PL_TARDE = { cieloA: "#6A79B8", cieloB: "#F5C08E", nube: "#F8E6DA", nubeS: "#E2C2B4", roca: "#C08A6A", rocaS: "#8E5E45", rocaL: "#E2B48F", grieta: "#5A3426" };
 export let PL = PL0, TU_L: Aspecto = TU_L0, ASEG_L: Aspecto = ASEG_L0, TU_CUEVA: Aspecto = TU_CUEVA0;
 const VARIANTES: Record<string, () => void> = {
   // E41B (reel de prueba, 14-dic): tarde en la vía larga y luz cálida en la cueva, otra ropa, cámara ×1,1 con deriva, 2 M / 10 M desde el fotograma 0, tarjeta para guardar
   E41B: () => {
-    V = { activa: true, zoom: 1.1, deriva: [[0, -0.35], [0.3, 0], [-0.3, -0.2], [0, 0], [0, 0], [0.35, -0.25], [-0.3, 0], [0, -0.2]], calido: 1, etiquetasF0: true, tarjeta: true };
+    V = { activa: true, zoom: 1.15, deriva: [[0, -0.35], [0.3, 0], [-0.3, -0.2], [0, 0], [0, 0], [0.35, -0.25], [-0.3, 0], [0, -0.2]], calido: 0, etiquetasF0: true, tarjeta: true, diag: true, giro: 3, cyOff: 70, semilla: "b", cuevaFria: true, infoFondo: "linear-gradient(180deg,#1B1230,#2C1D48)", gym: { pared: "#5E8C70", junta: "#4C7660", semilla: "b" }, acento: "#FFD27A" };
     PL = PL_TARDE;
     TU_L = { ...TU_L0, chaqueta: "#C98A2B", chaquetaSombra: "#99661A", casco: "#D8533F", pelo: "#5A3A22" };
     ASEG_L = { ...ASEG_L0, chaqueta: "#3E6FB0", chaquetaSombra: "#2C5288", casco: "#F2C230" };
@@ -80,15 +85,15 @@ export const Larga: React.FC<{ f: number }> = ({ f }) => {
       {/* picos lejanos y mar de nubes muy abajo */}
       <path d="M-1200 2050 L-700 1760 L-520 1880 L-300 1700 L-120 1900 L120 1820 L300 2050 Z" fill="#7F9CB8" />
       <path d="M-560 1790 L-520 1880 L-480 1800 Z M-330 1720 L-300 1700 L-260 1760 Z" fill="#F4F7FA" />
-      {Array.from({ length: 16 }).map((_, i) => <ellipse key={i} cx={-1100 + i * 110 + Math.sin(f / 60 + i) * 10} cy={2060 + random(`mn${i}`) * 80} rx={150 + random(`mr${i}`) * 80} ry={60} fill={i % 2 ? PL.nube : PL.nubeS} />)}
+      {Array.from({ length: 16 }).map((_, i) => <ellipse key={i} cx={-1100 + i * 110 + Math.sin(f / 60 + i) * 10} cy={2060 + random(`${V.semilla}mn${i}`) * 80} rx={150 + random(`${V.semilla}mr${i}`) * 80} ry={60} fill={i % 2 ? PL.nube : PL.nubeS} />)}
       <rect x={-1200} y={2100} width={3400} height={1700} fill={PL.nube} />
       {/* la pared */}
       <path d={`M${cara} L2200 3600 L2200 -600 Z`} fill="url(#fl-roca)" />
       {/* diedro, grietas, lascas y repisas */}
       <path d={`M${xW(-400) + 260} -600 L${xW(2400) + 300} 3600 L2200 3600 L2200 -600 Z`} fill={PL.rocaS} opacity={0.35} />
-      {Array.from({ length: 12 }).map((_, i) => { const x = xW(0) + 40 + random(`gx${i}`) * 600, y0 = -500 + random(`gy${i}`) * 2800, l = 250 + random(`gl${i}`) * 500;
-        return <path key={i} d={`M${x} ${y0} q${-14 + random(`gq${i}`) * 28} ${l * 0.5} ${random(`gw${i}`) * 20 - 10} ${l}`} stroke={PL.grieta} strokeWidth={4 + random(`gs${i}`) * 4} fill="none" opacity={0.7} strokeLinecap="round" />; })}
-      {Array.from({ length: 14 }).map((_, i) => { const y = -400 + i * 230 + random(`ry${i}`) * 80, x = xW(y) + 20 + random(`rx${i}`) * 480, w = 60 + random(`rw${i}`) * 90;
+      {Array.from({ length: 12 }).map((_, i) => { const x = xW(0) + 40 + random(`${V.semilla}gx${i}`) * 600, y0 = -500 + random(`${V.semilla}gy${i}`) * 2800, l = 250 + random(`${V.semilla}gl${i}`) * 500;
+        return <path key={i} d={`M${x} ${y0} q${-14 + random(`${V.semilla}gq${i}`) * 28} ${l * 0.5} ${random(`${V.semilla}gw${i}`) * 20 - 10} ${l}`} stroke={PL.grieta} strokeWidth={4 + random(`${V.semilla}gs${i}`) * 4} fill="none" opacity={0.7} strokeLinecap="round" />; })}
+      {Array.from({ length: 14 }).map((_, i) => { const y = -400 + i * 230 + random(`${V.semilla}ry${i}`) * 80, x = xW(y) + 20 + random(`${V.semilla}rx${i}`) * 480, w = 60 + random(`${V.semilla}rw${i}`) * 90;
         return <g key={i}><path d={`M${x} ${y} l${w} -6 l-8 14 l${-w + 8} 4 Z`} fill={PL.rocaL} /><path d={`M${x} ${y + 12} l${w - 4} -2`} stroke={PL.grieta} strokeWidth={4} opacity={0.6} /></g>; })}
       <path d={`M${cara}`} stroke="#E8E2D4" strokeWidth={8} fill="none" opacity={0.6} />
       <path d={`M${cara}`} stroke={T} strokeWidth={4} fill="none" opacity={0.5} />

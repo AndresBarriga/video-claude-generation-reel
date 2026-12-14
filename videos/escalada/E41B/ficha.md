@@ -8,7 +8,8 @@
 ## Qué cambia frente a E41 (variante `E41B` en `src/historias/Factor/comun.tsx`; E41 sale idéntico, 21 fotogramas comprobados)
 - **Guion** (Andrés, 14-dic): gancho casi igual («te frena»); «dónde» en una frase; muelle más corto; regla práctica «al salir de la reunión, chapa cuanto antes»; rocódromo con acción: «en las primeras chapas, que quien asegura te lleve corto»; cierre con guardado y envío.
 - **Fotograma 0:** «2 M» / «10 M» y «¿CUÁL DUELE MÁS?» desde el primer fotograma; los dos ya resbalan.
-- **Visual:** vía larga al atardecer y cueva cálida; ropa nueva (tú mostaza y casco rojo, asegurador azul, compañero morado); cámara ×1,1 con deriva por escena; rótulo «PRIMERAS CHAPAS: CORTO»; tarjeta final «GUÁRDALO» (factor = caída ÷ cuerda · 2 = lo peor · reunión: chapa pronto · rocódromo: primeras chapas, corto) + «MÁNDASELO A QUIEN TE ASEGURA».
+- **Visual (2.ª vuelta, 14-dic, para que ningún fotograma coincida con E41):** pantalla partida en diagonal (600→480 px) con divisor blanco, cada lado girado ±3°, cámara ×1,15 y escaladores más arriba; vía larga de arenisca rojiza al atardecer con grietas y repisas en otras posiciones; cueva fría (tinte verdoso); rocódromo de paneles verdes con presas recolocadas; muelle y regla sobre violeta oscuro; píldoras TÚ / TU COMPAÑERO con el color de cada uno; acento de subtítulos amarillo.
+- **Visual (1.ª vuelta):** vía larga al atardecer; ropa nueva (tú mostaza y casco rojo, asegurador azul, compañero morado); cámara ×1,1 con deriva por escena; rótulo «PRIMERAS CHAPAS: CORTO»; tarjeta final «GUÁRDALO» (factor = caída ÷ cuerda · 2 = lo peor · reunión: chapa pronto · rocódromo: primeras chapas, corto) + «MÁNDASELO A QUIEN TE ASEGURA».
 
 ## Respaldo
 Petzl (fuentes de E41): severidad = factor de caída; 2 es el máximo en escalada; factor 1–2 al salir de la reunión, el primer punto debe ser sólido; en rocódromo el peligro principal es el suelo. «Primeras chapas: corto» coincide con Frenada (E79).

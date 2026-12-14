@@ -11,10 +11,10 @@ const Gimnasio: React.FC = () => {
       <rect x={-800} y={0} width={3000} height={4000} fill="#2E3848" />
       {Array.from({ length: 6 }).map((_, i) => <rect key={i} x={-600 + i * 260} y={1180} width={140} height={22} rx={8} fill="#F4F0E2" opacity={0.85} />)}
       <rect x={-800} y={1210} width={3000} height={400} fill="#38445A" opacity={0.6} />
-      <path d={`M${cara} L2200 3400 L2200 1000 Z`} fill="#6E8FB5" />
-      {Array.from({ length: 10 }).map((_, i) => <path key={i} d={`M${xF(1000 + i * 180)} ${1000 + i * 180} L2200 ${1000 + i * 180}`} stroke="#5A7AA0" strokeWidth={4} />)}
+      <path d={`M${cara} L2200 3400 L2200 1000 Z`} fill={V.gym?.pared ?? "#6E8FB5"} />
+      {Array.from({ length: 10 }).map((_, i) => <path key={i} d={`M${xF(1000 + i * 180)} ${1000 + i * 180} L2200 ${1000 + i * 180}`} stroke={V.gym?.junta ?? "#5A7AA0"} strokeWidth={4} />)}
       {Array.from({ length: 120 }).map((_, i) => { const y = 1020 + (i % 12) * 140, x = xF(y) + 40 + Math.floor(i / 12) * 70; return <circle key={i} cx={x} cy={y} r={4} fill="#3E5878" />; })}
-      {Array.from({ length: 22 }).map((_, i) => { const y = 1100 + i * 70 + random(`hy${i}`) * 30, x = xF(y) + 30 + random(`hx${i}`) * 260; return <Resina key={i} x={x} y={y} r={20 + random(`hr${i}`) * 14} c={RESINA[i % RESINA.length]} seed={`h${i}`} />; })}
+      {Array.from({ length: 22 }).map((_, i) => { const y = 1100 + i * 70 + random(`${V.gym?.semilla ?? ""}hy${i}`) * 30, x = xF(y) + 30 + random(`${V.gym?.semilla ?? ""}hx${i}`) * 260; return <Resina key={i} x={x} y={y} r={20 + random(`${V.gym?.semilla ?? ""}hr${i}`) * 14} c={RESINA[i % RESINA.length]} seed={`h${i}`} />; })}
       <path d={`M${cara}`} stroke="#141B26" strokeWidth={6} fill="none" opacity={0.5} />
       <rect x={-800} y={SUELO} width={3000} height={600} fill="#3A3F46" />
       <rect x={-800} y={SUELO} width={3000} height={16} fill="#555C66" />

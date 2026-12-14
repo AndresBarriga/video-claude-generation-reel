@@ -5,7 +5,7 @@ import type { Datos } from "../../tipos";
 import { Subtitulos } from "../../Subtitulos";
 import { Grano } from "../../piezas/Grano";
 import { Sonidos } from "../../Sonidos";
-import { C, type P, setVariante, EscenaCtx } from "./comun";
+import { C, type P, setVariante, EscenaCtx, V } from "./comun";
 import { Gancho } from "./Gancho";
 import { Donde } from "./Donde";
 import { CuerdaE } from "./CuerdaE";
@@ -35,7 +35,7 @@ export const Factor: React.FC<{ datos: Datos }> = ({ datos }) => {
         return <Sequence key={i} from={ini} durationInFrames={d}><EscenaCtx.Provider value={i}><Comp e={e} d={d} pal={pal} /></EscenaCtx.Provider></Sequence>;
       })}
       <Grano />
-      <Subtitulos palabras={datos.palabras} acento={C.cuerda} estilo="contorno" />
+      <Subtitulos palabras={datos.palabras} acento={V.acento ?? C.cuerda} estilo="contorno" />
     </AbsoluteFill>
   );
 };

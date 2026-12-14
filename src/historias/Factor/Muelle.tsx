@@ -3,7 +3,7 @@
 import React from "react";
 import { AbsoluteFill, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { Escalador } from "../../piezas/Escalador";
-import { Pildora, Dato, golpe, type P, TU_L, TU_CUEVA, CUELGA, CAE, C } from "./comun";
+import { Pildora, Dato, golpe, type P, TU_L, TU_CUEVA, CUELGA, CAE, C, V } from "./comun";
 
 const Resorte: React.FC<{ x: number; y0: number; largo: number; vueltas: number }> = ({ x, y0, largo, vueltas }) => {
   const n = vueltas * 2, pts = [`${x} ${y0}`];
@@ -25,7 +25,7 @@ export const Muelle: React.FC<P> = ({ pal }) => {
   const ap = spring({ frame: f, fps, config: { damping: 14 } });
   const persona = (x: number, y: number, a: typeof TU_L, cayendo: boolean) => <Escalador x={x - 6} y={y + 120} quien="joe" angulos={cayendo ? CAE : CUELGA} cara={cayendo ? "miedo" : "normal"} aspecto={a} mira={1} s={0.9} />;
   return (
-    <AbsoluteFill style={{ background: "linear-gradient(180deg,#0B1A2C,#13283F)" }}>
+    <AbsoluteFill style={{ background: V.infoFondo ?? "linear-gradient(180deg,#0B1A2C,#13283F)" }}>
       <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
         {Array.from({ length: 24 }).map((_, i) => <path key={i} d={`M0 ${i * 80} L1080 ${i * 80}`} stroke="#1E3550" strokeWidth={2} />)}
         <g transform={`translate(${sh} 0)`}>

@@ -29,6 +29,7 @@ export const Dos: React.FC<{ f: number; fL: number; fR: number; camL?: Cam; camR
       </Panel>
       <Panel lado={1} cx={cr.cx} cy={cr.cy} z={cr.z} oscuro={oscR} fondo={<Fondo cx={cr.cx} cy={cr.cy} z={cr.z} calido={V.calido} />}>
         <Cueva />
+        {V.cuevaFria && <rect x={-2000} y={-2000} width={6000} height={8000} fill="#1F6F78" opacity={0.28} style={{ mixBlendMode: "multiply" }} />}
         <CuerdaC arnes={pr} dy={dyR} floja={pr.floja} brillo={brilloR} />
         <Asegura dy={dyR} cara={pr.frenada ? "esfuerzo" : "normal"} />
         <Esc p={pr} a={TU_CUEVA} cara={pr.frenada ? "alivio" : "miedo"} />
