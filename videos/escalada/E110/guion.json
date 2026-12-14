@@ -1,0 +1,33 @@
+{
+ "id": "E110",
+ "titulo": "Botas que caducan sin usarlas (colab @sistemacima)",
+ "nicho": "escalada",
+ "plantilla": "Botas",
+ "formato": "divulgativo",
+ "verificado": false,
+ "fuentes": [
+  "Hanwag (stories.hanwag.com): hidrólisis de entresuelas de PU; signos hacia los 6-7 años desde la fabricación; prueba de presión con objeto puntiagudo no afilado (llave).",
+  "BÄR (baer-shoes.com): la suela debe ceder un poco y la marca cerrarse enseguida; si no, se ha endurecido; cuanto más tiempo sin usar, antes.",
+  "Petzl FAQ: textil y plástico, vida máxima 10 años desde la fecha de fabricación; metal sin límite."
+ ],
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "bGancho",
+   "texto": "Tus botas están como nuevas…",
+   "claves": [
+    "nuevas…"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "bDominguer",
+   "texto": "y se deshacen igual. Ni un solo uso, y la suela se despega a mitad de subida.",
+   "claves": [
+    "deshacen",
+    "uso,"
+   ]
+  }
+ ],
+ "cola": 1.0
+}

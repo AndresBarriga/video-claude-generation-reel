@@ -123,33 +123,31 @@ export const Dominguer: React.FC<{ x?: number; y?: number; s?: number; cara?: Ca
   );
 };
 
-/** Bota de Dominguer de perfil (mirando a +x), para primeros planos. Origen = bajo el talón; largo ~240.
- *  `abre` 0–1: la suela (con la franja amarilla) se separa desde la puntera, girando sobre el talón, y asoman migas de
- *  entresuela deshecha en la abertura. */
+/** Bota de Dominguer de perfil (mirando a +x), para primeros planos. Origen = talón, a ras de suela; largo ~240.
+ *  `abre` (grados): la suela se ha separado y cuelga del talón como una boca abierta; por el hueco se ve el fondo y los
+ *  dos bordes de entresuela desmigada (crema). `t` mueve las migas que caen. */
 export const BotaPerfilDominguer: React.FC<{ abre?: number; t?: number }> = ({ abre = 0, t = 0 }) => {
-  const ang = abre * 22;
+  const L = 256, rad = (abre * Math.PI) / 180;
+  const borde = (n: number, y0: number, sgn: number) => `M-14 ${y0} ` + Array.from({ length: n }, (_, i) => `L${-14 + ((i + 1) * L) / n} ${y0 + sgn * (i % 2 ? 7 : 2)}`).join(" ") + ` L242 ${y0}`;
   return (
     <g>
-      {/* pernera (sale de cuadro por arriba: no flota) */}
       <path d="M-6 -1400 L96 -1400 L92 -196 L-2 -190 Z" fill="#343C4A" stroke={T} strokeWidth={7} />
       <path d="M8 -600 Q46 -630 84 -600" stroke="#252B36" strokeWidth={5} fill="none" />
-      {/* caña con puño rojo */}
       <path d="M-4 -230 L94 -236 L98 -120 L-8 -112 Z" fill="#9A6A3E" stroke={T} strokeWidth={7} strokeLinejoin="round" />
       <rect x={-12} y={-252} width={114} height={28} rx={6} fill="#D9502F" stroke={T} strokeWidth={7} />
       {[0, 1, 2, 3].map((i) => <g key={i}><circle cx={88 + i * 4} cy={-206 + i * 24} r={6} fill="#E8E8E8" stroke={T} strokeWidth={3} /><path d={`M${70 + i * 4} ${-214 + i * 24} L${112 + i * 6} ${-196 + i * 24}`} stroke="#D9502F" strokeWidth={8} strokeLinecap="round" /></g>)}
-      {/* pala */}
-      <path d="M-10 -120 L100 -126 Q150 -100 196 -80 Q236 -66 240 -40 L240 -26 L-14 -26 Q-24 -70 -10 -120 Z" fill="#8A5A33" stroke={T} strokeWidth={7} strokeLinejoin="round" />
-      <path d="M-14 -56 Q60 -74 120 -60 Q170 -50 240 -46" stroke="#6E4A2A" strokeWidth={5} fill="none" />
+      <path d="M-10 -120 L100 -126 Q150 -100 196 -80 Q236 -66 240 -48 L240 -40 L-14 -40 Q-24 -70 -10 -120 Z" fill="#8A5A33" stroke={T} strokeWidth={7} strokeLinejoin="round" />
       <path d="M0 -112 Q70 -122 130 -100" stroke="#E0B98C" strokeWidth={4} strokeDasharray="10 8" fill="none" />
-      {/* abertura: entresuela deshecha */}
-      {abre > 0.03 && <g>
-        <path d={`M-14 -26 L240 -26 L${-14 + 254 * Math.cos((ang * Math.PI) / 180)} ${-26 + 254 * Math.sin((ang * Math.PI) / 180)} Z`} fill="#2A1C12" />
-        {Array.from({ length: 9 }, (_, i) => { const x = 40 + i * 22, gap = x * Math.tan((ang * Math.PI) / 180); return <circle key={i} cx={x} cy={-26 + gap * (0.35 + ((i * 37) % 10) / 25) + ((t + i * 7) % 40) * abre * 0.6} r={4 + (i % 3) * 2} fill="#E9E2CE" stroke={T} strokeWidth={2} />; })}
-      </g>}
-      {/* suela que se despega (gira sobre el talón) */}
-      <g transform={`rotate(${ang} -14 -14)`}>
-        <rect x={-16} y={-28} width={258} height={14} fill="#F2C23A" stroke={T} strokeWidth={6} />
-        <path d={`M-16 -14 L242 -14 L240 6 ${Array.from({ length: 11 }, (_, i) => `L${226 - i * 22} 6 L${222 - i * 22} 16 L${212 - i * 22} 16 L${208 - i * 22} 6`).join(" ")} L-14 6 Z`} fill="#1E1E22" stroke={T} strokeWidth={6} strokeLinejoin="round" />
+      {/* entresuela que se queda en la bota: borde inferior desmigado si está abierta */}
+      <path d={abre > 1 ? `M-16 -40 L242 -40 L242 -30 ${borde(14, -30, 1).replace("M-14 -30 ", "L").split(" L").reverse().join(" L")} Z` : "M-16 -40 L242 -40 L242 -24 L-16 -24 Z"} fill="#EDE3C8" stroke={T} strokeWidth={5} strokeLinejoin="round" />
+      {abre > 1 && Array.from({ length: 7 }, (_, i) => { const x = 20 + i * 32, c = ((t * 1.6 + i * 11) % 36) / 36; return <rect key={i} x={x} y={-24 + c * 120} width={9} height={7} fill="#E9DEC2" stroke={T} strokeWidth={2} opacity={1 - c} transform={`rotate(${i * 50 + t * 8} ${x + 4} ${-24 + c * 120})`} />; })}
+      {/* lo que aún une suela y bota, en el talón */}
+      {abre > 1 && <path d={`M-16 -30 L20 -30 L${20 * Math.cos((abre * Math.PI) / 180) - 14} ${-24 + 34 * Math.sin((abre * Math.PI) / 180)} L-16 -14 Z`} fill="#D9CDAF" stroke={T} strokeWidth={5} strokeLinejoin="round" />}
+      {/* suela suelta, colgando del talón */}
+      <g transform={`rotate(${abre} -14 -24)`}>
+        <path d={abre > 1 ? `M-16 -24 ${borde(14, -24, -1).replace("M-14 -24 ", "L")} L242 -14 L-16 -14 Z` : "M-16 -24 L242 -24 L242 -14 L-16 -14 Z"} fill="#EDE3C8" stroke={T} strokeWidth={5} strokeLinejoin="round" />
+        <rect x={-16} y={-16} width={L + 2} height={8} fill="#F2C23A" stroke={T} strokeWidth={5} />
+        <path d={`M-16 -8 L242 -8 L240 10 ${Array.from({ length: 11 }, (_, i) => `L${226 - i * 22} 10 L${222 - i * 22} 20 L${212 - i * 22} 20 L${208 - i * 22} 10`).join(" ")} L-14 10 Z`} fill="#1E1E22" stroke={T} strokeWidth={6} strokeLinejoin="round" />
       </g>
     </g>
   );
