@@ -10,7 +10,7 @@ Vas a hacer **E83B**, versión nueva de verdad de E83 «La puerta» (copia de @b
 **Datos de E83:** 22.600 vistas · skip 29,8 % · **172 seguidores reales = 7,6 por 1.000 vistas, el mejor de la cuenta.** Convierte muy bien; tuvo poco alcance. Objetivo de E83B: más alcance con la misma conversión.
 
 **Qué cambia (contenido):**
-1. **Apertura distinta para bajar el skip (Andrés, 14-dic; E83 tuvo 29,8 %).** El fotograma 0 es **la caída en marcha**: Fermín, grande, colgado de dos presas, y su cuerpo ya girando hacia fuera como una puerta (bisagra visible, pie despegándose). La frase «Fermín no es débil. Fermín es una puerta» se mantiene, pero **pasa a la 2.ª frase** como respuesta. Primera frase (elegir una, decir en < 1,5 s):
+1. **Apertura distinta para bajar el skip (Andrés, 14-dic; E83 tuvo 29,8 %).** El fotograma 0 es **el instante antes de caer**: Fermín, grande, colgado de dos presas, el cuerpo empezando a girar hacia fuera como una puerta (bisagra visible, pie despegándose). **No se ve la caída antes del s 3** (radar 14-dic); se cae después de «siempre se cae aquí». La frase «Fermín no es débil. Fermín es una puerta» se mantiene, pero **pasa a la 2.ª frase** como respuesta. Primera frase (elegir una, decir en < 1,5 s):
    - **(elegida)** «Fermín tiene fuerza de sobra. Y siempre se cae aquí.» → «No es débil. Fermín es una puerta.»
    - «Mira lo que le pasa a Fermín cada vez que cruza.» → «No es débil…»
    - «Fermín hace 10 dominadas. Y se cae en un 5.» (números al revés, el gancho de menor skip de la cuenta) → «No es débil…»

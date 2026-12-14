@@ -7,7 +7,7 @@
 - **¿No lo sabe ya?** Mucha gente se aleja para ver o se queda siempre en el mismo sitio; casi nadie sabe que antes de la 1.ª chapa no se asegura, se para.
 
 ## Gancho (3 opciones)
-1. **Consecuencia (elegida):** asegurador lejos de la pared; su compañero cae y la cuerda lo arrastra volando contra la pared. «Si aseguras desde aquí, la caída de tu compañero te estampa contra la pared.» F0: asegurador grande en primer plano, lejos, la pared al fondo, la cuerda en diagonal tensándose.
+1. **Consecuencia (elegida):** asegurador lejos de la pared; su compañero empieza a caer y la cuerda se tensa hacia el asegurador. **Corte antes del golpe** (no enseñar el desenlace antes del s 3, radar 14-dic); el choque contra la pared se ve al volver, como segundo gancho. «Si aseguras desde aquí, la caída de tu compañero te estampa contra la pared.» F0: asegurador grande en primer plano, lejos, la pared al fondo, la cuerda en diagonal tensándose.
 2. **Examen:** «¿Dónde te pones? A, B o C» con tres sombras en el suelo (formato reto de E108).
 3. **Clase:** «Antes de la primera chapa no se asegura.» (creencia equivocada).
 
