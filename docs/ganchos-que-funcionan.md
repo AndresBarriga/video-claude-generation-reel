@@ -1,0 +1,23 @@
+# Ganchos que funcionan (plantillas para repetir en otros temas)
+
+Regla (Andrés, 14-dic): **cuando un gancho funciona, se guarda aquí como plantilla y se prueba en otros temas.**
+- **Entra** un reel con ≥ 7 días y ≥ 6 seguidores por 1.000 vistas (cuartil alto de `maestra.csv`), o con guardados+envíos/1K por encima de la mediana y skip por debajo.
+- Se guarda **la primera frase literal**, la **plantilla con huecos**, sus números y dónde probarla.
+- Cada prueba se apunta en su fila (vídeo, resultado). **Dos pruebas flojas seguidas → se baja a «quemada»**. Nunca dos vídeos seguidos con la misma plantilla (T7: el «¿pregunta? No es X» repetido hundió el skip).
+- `molde_gancho` en `maestra.csv` = el nombre de la plantilla (columna Nombre).
+
+| Nombre | Primera frase (original) | Plantilla | Datos (7 d) | Probar en | Pruebas |
+|---|---|---|---|---|---|
+| **si-fallas-ahora** | «Estás chapando la segunda. Si fallas ahora… puedes llegar al suelo» (E59 Segunda chapa) | «Estás [haciendo algo normal]. Si [fallas/caes/sueltas] ahora… [consecuencia física]» | 12,3 seg/1K · skip 26 % · 2.800 envíos | asegurador lejos de la pared (E109) · rapel · primera chapa | — |
+| **numeros-al-reves** | «Te caes dos metros y la cuerda te para en seco. Tu compañero cae diez y le para suave» (E41) | «[Poco] y [efecto grande]. [Mucho] y [efecto pequeño].» | 10,9 seg/1K · skip 23 % | factor de caída · polea · peso del asegurador | — |
+| **sintoma-no-es** | «Se te abre la mano en el último tramo. No es que seas débil…» (E43) | «[Algo que ha sentido]. No es [lo que cree]: es [causa real].» | 8,4 seg/1K · skip 28 % | codo · mano plana · antebrazos | E82 (6,7) · máx. 1 por semana (T7) |
+| **no-es-es-metafora** | «Fermín no es débil. Fermín es una puerta» (E83, copia de @boldr) | «[Personaje] no es [lo obvio]. [Personaje] es [metáfora física].» | 8,0 seg/1K · skip 30 % | técnica de cuerpo (desplome, caderas) | — |
+| **protegido-y-falla** | «Tu cinta está chapada… y la cuerda se sale igual» (E64 Tres errores) | «[Lo que crees que te protege] está [bien]… y [falla] igual.» | 7,5 seg/1K · skip 29 % · 1.146 guardados | nudo al final de la cuerda · GriGri · casco | — |
+| **reto-te-mide** | «Si aguantas 10 dominadas, 20 elevaciones… te estás haciendo un físico de escalador» (E108, copia de @elprofefibra) | «Si [puedes X, Y y Z]… [tienes/eres algo que desea].» | pendiente (publicado 14-dic) | mano plana · ¿estás listo para escalar de primero? | — |
+
+## Inspiración externa (no reglas)
+- **Desire hooks (Pozy, 14-dic):** abrir con el resultado que el espectador desea, con número y plazo, atado a una persona, y esconder el cómo. Está pensado para vender un servicio. Para nosotros solo encajan:
+  - **camino** («De [antes] a [después] en [plazo]»), en vídeos de entreno, y solo si el vídeo entrega el método;
+  - **giro** («[Persona] estuvo [atascada] [mucho tiempo]. [Poco tiempo] después: [resultado]»), solo con casos reales (longevidad).
+  - Prueba y caso necesitan resultados propios reales: no los tenemos (cuenta anónima). No inventar.
+  - El comentario-a-mensaje privado no aplica: no hay nada que mandar, y «comenta TEST» (E80) dio 75 seguidores.
