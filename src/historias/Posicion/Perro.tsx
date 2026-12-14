@@ -13,7 +13,7 @@ const Galgo: React.FC<{ x: number; y: number; t: number; s?: number }> = ({ x, y
   };
   return (
     <g transform={`translate(${x} ${y + Math.abs(g) * -10}) scale(${s})`}>
-      {pata(-92, -24, -30 + 40 * g, -10 + 30 * g, GRIS_S)}{pata(40, -10, 40 - 45 * g, 10 - 40 * g, GRIS_S)}
+      {pata(-92, -24, 15 + 35 * g, -30 + 35 * g, GRIS_S)}{pata(40, -10, -5 - 40 * g, 10 - 40 * g, GRIS_S)}
       <path d="M-112 -38 Q-150 -30 -172 0" stroke={T} strokeWidth={12} fill="none" strokeLinecap="round" /><path d="M-112 -38 Q-150 -30 -172 0" stroke={GRIS} strokeWidth={6} fill="none" strokeLinecap="round" />
       <path d="M-114 -36 Q-124 -78 -62 -80 Q0 -76 42 -66 Q74 -58 82 -30 Q80 4 42 10 Q0 6 -42 -4 Q-84 -14 -114 -36 Z" fill={GRIS} stroke={T} strokeWidth={7} strokeLinejoin="round" />
       <path d="M40 -62 L92 -116 L122 -100 L76 -40 Z" fill={GRIS} stroke={T} strokeWidth={7} strokeLinejoin="round" />
@@ -21,13 +21,13 @@ const Galgo: React.FC<{ x: number; y: number; t: number; s?: number }> = ({ x, y
       <path d="M100 -122 L82 -138 L108 -130 Z" fill={GRIS_S} stroke={T} strokeWidth={5} strokeLinejoin="round" />
       <circle cx={126} cy={-112} r={4} fill={T} /><circle cx={162} cy={-104} r={5} fill={T} />
       <path d="M70 -86 L100 -104" stroke="#E5483B" strokeWidth={12} strokeLinecap="round" />
-      {pata(-70, -22, 20 - 45 * h, 40 - 30 * h, GRIS)}{pata(58, -12, -20 + 50 * h, -40 + 35 * h, GRIS)}
+      {pata(-70, -22, 15 - 35 * h, -30 - 35 * h, GRIS)}{pata(58, -12, -5 + 40 * h, 10 + 40 * h, GRIS)}
     </g>
   );
 };
 
 export const PerroEscena: React.FC<{ k: number; d: number }> = ({ k, d }) => {
-  const u = interpolate(k, [0, d * 0.62], [0, 1], clamp), tensa = u >= 1, j = tensa ? k - d * 0.62 : -1;
+  const u = interpolate(k, [0, d * 0.62], [0, 1], clamp), tensa = u >= 0.93, j = tensa ? k - d * 0.62 * 0.93 : -1;
   const dogX = 430 + 470 * u, suelo = 1380, mano = { x: 236 + (j >= 0 ? 34 * (1 - Math.exp(-j / 5)) : 0), y: 1170 };
   const cuello = { x: dogX + 85, y: suelo - 150 }, dist = cuello.x - mano.x, largo = 690;
   const panza = Math.sqrt(Math.max(0, largo * largo - dist * dist)) * 0.5;

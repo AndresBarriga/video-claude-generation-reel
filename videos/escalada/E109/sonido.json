@@ -1,0 +1,222 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "lamina",
+    "final": true
+   },
+   "volumen": 0.11,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.8
+   ]
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "gancho"
+   },
+   "duracion": 0.4,
+   "volumen": 0.4
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "metros."
+   },
+   "duracion": 0.4,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "rebobina"
+   },
+   "duracion": 0.4,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "rebobina",
+    "palabra": "suelo."
+   },
+   "duracion": 0.4,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "partida",
+    "mas": 0.9
+   },
+   "duracion": 0.4,
+   "volumen": 0.55
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "partida",
+    "palabra": "perro"
+   },
+   "duracion": 0.4,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "partida",
+    "palabra": "tirón"
+   },
+   "duracion": 0.4,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "pegado"
+   },
+   "duracion": 0.4,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "vibra",
+   "inicio": {
+    "escena": "pegado",
+    "palabra": "encima."
+   },
+   "duracion": 0.4,
+   "volumen": 0.4
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "pegado",
+    "palabra": "lado."
+   },
+   "duracion": 0.4,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "para"
+   },
+   "duracion": 0.4,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "para",
+    "palabra": "portea,"
+   },
+   "duracion": 0.4,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "dav"
+   },
+   "duracion": 0.4,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "dav",
+    "palabra": "mal."
+   },
+   "duracion": 0.4,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "dav",
+    "palabra": "más…"
+   },
+   "duracion": 0.4,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "dav",
+    "palabra": "lejos"
+   },
+   "duracion": 0.4,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "arriba"
+   },
+   "duracion": 0.4,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "arriba",
+    "mas": 1.6
+   },
+   "duracion": 0.4,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "golpe",
+    "palabra": "arrastra"
+   },
+   "duracion": 0.4,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "golpe",
+    "palabra": "pared"
+   },
+   "duracion": 0.4,
+   "volumen": 0.8,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "lamina"
+   },
+   "duracion": 0.4,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "lamina",
+    "mas": 2.4
+   },
+   "duracion": 0.4,
+   "volumen": 0.45
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "golpe",
+    "palabra": "pared",
+    "mas": -0.45
+   },
+   "duracion": 0.55
+  }
+ ]
+}

@@ -30,7 +30,7 @@ export const PGolpe: React.FC<P> = ({ pal }) => {
 
 /** Minidibujos de la lámina: la escena real en pequeño (mismos personajes y vía). */
 const Mini: React.FC<{ n: number }> = ({ n }) => {
-  const vb = n === 3 ? [220, 1560, 1000, 1000] : n === 2 ? [180, 1830, 820, 820] : [330, 2120, 500, 500];
+  const vb = n === 3 ? [380, 1960, 680, 680] : n === 2 ? [180, 1830, 820, 820] : [330, 2120, 500, 500];
   const pp = VIA.cadera(VIA.suelo - 1.65 * 170), bb = { x: pp.x - 60, y: VIA.pie };
   const angB = conMano({ ...POSE.pie, torso: -6, cabeza: -34, brazoB: [160, 170] }, pp.x - 14 - bb.x, pp.y - 30 - bb.y);
   const PA = VIA.cadera(VIA.mos(3).y - 100);
