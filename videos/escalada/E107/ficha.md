@@ -23,3 +23,8 @@ Las de E104 menos el estudio de las piedras y los bichos (`videos/escalada/E107/
 
 ## Comentario fijado
 ¿Cómo los llamáis donde escaláis: hitos, mojones, apachetas, cairns…? 👇 (y si alguno os sacó de un buen lío, contadlo)
+
+## Lectura de la curva (14-dic, ~13 h, captura de Andrés)
+- 0–2 s: −20 % (skip 25 %). **2–10 s: de ~80 % a ~50 %** = escena kEs7 «Marca caminos… Eso es un hito»: tras el gancho llega una definición (exposición lineal). 10–22 s (cómo se leen, aproximación): sigue cayendo hasta ~42 %.
+- 22,6 s «en tres sitios del mundo se hace a propósito» (segundo gancho) → la curva se aplana durante Escocia/Andes/Camino (~40→35 %). Después (kEntonces, kLia) vuelve a caer; final ~20 %. % visto medio 37 %.
+- Aprendizaje: el segundo gancho llegó a los 22 s; lo mejor (los rituales) iba en medio. Versión al 70 %: abrir con el contraste ritual/guía («En los Andes dejas una piedra como ofrenda. En la montaña, esa piedra puede perder a alguien») y explicar después, con un gancho cada 6–10 s (manual §4).
