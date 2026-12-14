@@ -19,7 +19,7 @@ Evidencia, no regla. Detalle en `radar/<carpeta>/analisis.md`. Resumen en `docs/
 **Para nosotros:** gestos de escalada con un detalle distinto (caída de búlder, chapar, asegurar pegado o separado, cinta bien o mal), con los dos personajes nuestros y la pregunta escrita en el s 0.
 
 ## 2. Nuestros reels: mejor contra peor arranque (19 reels, `grupo` en `meta.json`)
-**El 10 % de nuestros reels que menos se saltan (17–25 %) frente a los que más (31–39 %).**
+**Nuestros 10 reels que menos se saltan (17–25 %) frente a los 9 que más (31–39 %).**
 
 | Mejor arranque | Skip | Peor arranque | Skip |
 |---|---|---|---|

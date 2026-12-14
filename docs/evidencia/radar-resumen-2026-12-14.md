@@ -1,7 +1,7 @@
 # Resumen del radar para otra sesión (14-dic)
 Leer esto en vez de los 81 análisis. Fuentes: `docs/evidencia/radar-analisis.md` (tabla vigente) y `docs/evidencia/comparaciones-2026-12-14.md`.
 
-**Qué se analizó:** 62 reels de otras cuentas (26 sin vídeo, solo pie y cifras) y 19 nuestros (el 10 % que más y el que menos se salta al empezar).
+**Qué se analizó:** 62 reels de otras cuentas (26 sin vídeo, solo pie y cifras) y 19 nuestros (los 10 que menos se saltan al empezar y los 9 que más).
 
 **1 cosa clara (nueva, de nuestros datos):** no enseñar cómo acaba en los primeros 3 s. En 6 de los 9 reels con peor arranque se ve la caída o la respuesta antes del s 3; en ninguno de los 10 mejores. Con el mismo tema, el rápel salta un 21,6 % y Gobright un 37,6 %. Pendiente: descartar el efecto de la fecha y la plantilla con `maestra.csv`. Es propuesta para teorias.md, no regla.
 
