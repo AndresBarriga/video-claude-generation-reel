@@ -21,3 +21,9 @@ Guárdalo para tu próximo entreno y mándaselo a ese amigo que dice que va a em
 
 ## Fuentes
 Ver `guion.json` (Leong et al., The Lancet 2015, PubMed 25982160).
+
+## Lectura a ~2 h (14-dic 17:40, captura de Andrés)
+3.325 vistas · skip 44 % (mal) · visto medio 14 s de 58 (24 %) · guardados 95 (4,2 %, por encima de lo normal) · envíos 1,2 % (por encima) · me gusta 2,7 % (por debajo) · 0 seguidores.
+- **El contenido gusta a quien se queda (guarda y envía más que la media); el arranque echa a casi la mitad.**
+- Causas probables: (1) la primera frase es una lista de 5 ejercicios y el «físico de escalador» llega a los ~8 s; (2) **no copiamos el título fijo «¿TIENES EL FÍSICO DE UN ESCALADOR?» que el original tenía en pantalla desde el fotograma 0**: era su gancho; (3) fotograma 0 sin nada en juego (un tío en una barra); (4) el formato venía de una cuenta de fitness: a nuestro público le llega como contenido de gimnasio.
+- Aprendizaje: al copiar un formato, copiar también el gancho visible del fotograma 0 (título/pregunta), no solo la estructura. La pregunta va en las primeras palabras.
