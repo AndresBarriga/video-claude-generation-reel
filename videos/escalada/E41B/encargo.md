@@ -7,10 +7,11 @@ Vas a hacer **E41B**, una versión nueva de verdad de E41 «Factor de caída» p
 
 **Lee primero:** `CLAUDE.md`, `docs/manual.md`, `docs/ganchos-que-funcionan.md` (plantilla «numeros-al-reves»), `videos/escalada/E41/` (guion.json, ficha.md, sonido.json) y la plantilla `src/historias/Factor/`.
 
-**Datos de E41 (30 días):** 48.400 vistas · skip 24,6 % (de los mejores) · 297 envíos (6,1/1K) · 272 guardados (5,6/1K) · 241 seguidores reales (≈5/1K: medio, no el mejor). **Retiene muy bien y convierte normal.** El objetivo de E41B es mantener el gancho y subir guardados y envíos.
+**Datos de E41 (30 días):** 48.400 vistas · skip 24,6 % (de los mejores) · 297 envíos (6,1/1K) · 272 guardados (5,6/1K) · 241 seguidores reales (5/1K: medio, no el mejor).
+**Alternativa con más seguidores:** Fermín (E83, 7,6/1K, el mejor de la cuenta) → `videos/escalada/E83B/encargo.md`. Andrés elige uno: solo una prueba. **Retiene muy bien y convierte normal.** El objetivo de E41B es mantener el gancho y subir guardados y envíos.
 
 **Qué cambia (contenido):**
-1. **Apertura nueva** con la misma idea («numeros-al-reves»), más rápida: fotograma 0 con las dos caídas ya en movimiento y las cifras grandes pegadas a cada escalador («2 M» y «10 M») + «¿CUÁL DUELE MÁS?». Primera palabra clave antes de 1 s. Frase nueva, por ejemplo: «Dos metros de caída y te revienta. Diez metros y ni lo notas.» (escribe 3 y elige; no repetir la frase de E41).
+1. **Gancho casi igual** (Andrés, 14-dic: su skip fue de los más bajos, no tocar lo que funciona): misma idea y casi la misma frase, con una palabra cambiada para que la voz no sea idéntica, p. ej. «Te caes dos metros y te frena en seco. Tu compañero cae diez y le frena suave. ¿Cómo puede ser?». Fotograma 0 con las dos caídas ya en movimiento y «2 M» / «10 M» grandes pegados a cada escalador, más «¿CUÁL DUELE MÁS?».
 2. **Recortar a ~35 s** (E41 dura 43): la escena «donde» (vía larga, reunión) en una sola frase; mantener el muelle (la metáfora es lo mejor); la división 2 ÷ 1 en un plano, sin pausa.
 3. **Más vida real del público** (55 % Latinoamérica, mucho rocódromo): el rocódromo no al final como apéndice sino como segunda vuelta: «¿Y en el rocódromo? Ahí lo que pega es el suelo.»
 4. **Cierre con envío y guardado**, no con pregunta: «Mándaselo a quien te asegura.» Pie con «Guárdalo».
