@@ -69,6 +69,7 @@ Tres canales a la vez: **imagen** (fotograma 0), **voz** (1.ª frase), **texto**
 - **`revisor`** (vídeo): primero números (`qa`, `qa-final`), luego la hoja de contacto con sentido de tres formas y prohibidos. 1–2 notas con el segundo exacto.
 
 ## 7. Contenido
+- **Antes de apuntar una idea, comprobación mínima** (Andrés, 14-dic): 1–2 búsquedas para saber si es verdad y si hay fuente seria; se apunta con lo encontrado («comprobación mínima OK: …» o «falta fuente»). Sin eso no entra en el almacén.
 - **Que deje algo, según la intención del vídeo** (no es obligatorio en todos): en información, que el espectador haga algo distinto en su próxima sesión (y se diga qué es lo bueno, no solo «esto no»); en historia, una pregunta sobre sí mismo o una lección corta, si encaja; en un vídeo de alcance o de identidad puede bastar con que se reconozca, se ría o lo mande.
 - **Antes de escribir: ¿a quién se lo manda y qué se guarda?** Lo que convierte se guarda (una regla para la próxima sesión) y se envía (implica al compañero) (T11). Si no hay respuesta, es un vídeo de alcance y se hace sabiéndolo (máx. 1 de cada 4).
 - **Qué convierte** (T2, T4): técnica/cuerpo (lo más fiable) y seguridad con el compañero (lo que más seguidores ha traído). Historias y casos ajenos: solo como alcance, no como base.
