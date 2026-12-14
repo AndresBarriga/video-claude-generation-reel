@@ -24,7 +24,7 @@ Replanificada con Andrés el 13-dic por la noche: **semana para sorprender** tra
 - **Vie 18 · cuerpo** — «Tus músculos ya pueden. Tus dedos todavía no» (validado fuera; verificar plazos).
 - **Sáb 19 · compañero** — «En polea también llegas al suelo» (difícil pero pasa; verificar EN 892 y un caso).
 - **Dom 20 · compañero** — «La palabra que te puede tirar al suelo» (respaldo verificado).
-Siguiente semana: mano plana · codo · mochila (E105) · desplome caderas · colaboración Sistema Cima (retrasada).
+Siguiente semana: tormenta, no te metas debajo del techo (alcance) · ¿quién puso la primera chapa? · mano plana · codo · mochila (E105) · desplome caderas · colaboración Sistema Cima (retrasada).
 Reserva: nudo al final de la cuerda por la puerta rocódromo/roca («en el rocódromo te sobra, en la roca no te llega», visto en @betaclimblab) · tus músculos ya pueden, tus dedos no · en polea también llegas al suelo · desplome: te cuelgan las caderas.
 Siguientes: leer la vía · factor de caída · llegas al nudo y no tocas el suelo.
 Cada uno con un mecanismo de gancho distinto y su `molde_gancho` en `maestra.csv`.
