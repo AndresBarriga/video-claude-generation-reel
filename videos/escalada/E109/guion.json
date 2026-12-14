@@ -10,9 +10,9 @@
   "Climbing Tech Tips: tres primeras chapas, zona de suelo.",
   "Cornell (Lindseth): tras la 3.ª-4.ª chapa, bajo la 1.ª.",
   "Cálculo propio: 1.ª chapa a 3 m, aparato a ~0,8 m: de 0,5 a 3 m de la pared el tramo crece ~1,4 m.",
-  "DAV Sicherheitsforschung (bergsteigen.com, 2015): 161 accidentes en 31 rocódromos (2012-2013); entre los fallos de asegurador que no dependen del aparato, demasiada cuerda floja es el que más accidentes provoca.",
   "DAV Panorama 5/2018: estar a 2 m de la pared es menos grave que la cuerda floja en los primeros metros.",
-  "DAV: tras la 1.ª chapa, posición cerca de la pared y ligeramente desplazada a un lado (no justo debajo)."
+  "DAV: tras la 1.ª chapa, posición cerca de la pared y ligeramente desplazada a un lado (no justo debajo).",
+  "DAV-Studie 2012/2013 (bergsteigen.com, 20-5-2015): 161 accidentes de 31 rocódromos; el 58 % de las caídas al suelo (sin descuelgues) por asegurar mal; fallos independientes del aparato: el más frecuente, demasiada cuerda floja; también, demasiada distancia a la pared, gran diferencia de peso, falta de atención (sin porcentajes)."
  ],
  "escenas": [
   {
@@ -37,7 +37,8 @@
    "visual": "partida",
    "texto": "Es como soltar correa a un perro que ya está corriendo: el tirón llega más tarde… y más abajo.",
    "claves": [
-    "correa",
+    "perro",
+    "tirón",
     "abajo."
    ]
   },
@@ -62,10 +63,12 @@
   {
    "tipo": "texto",
    "visual": "dav",
-   "texto": "Y lo que más accidentes causa en los rocódromos alemanes no es el aparato: es la cuerda de más.",
+   "texto": "Un estudio alemán lo midió: más de la mitad de las caídas al suelo en rocódromos fueron por asegurar mal. Y entre los fallos que más salen: cuerda de más… y estar lejos de la pared.",
    "claves": [
-    "aparato:",
-    "cuerda"
+    "mitad",
+    "mal.",
+    "más…",
+    "lejos"
    ]
   },
   {
