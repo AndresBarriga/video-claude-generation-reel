@@ -9,8 +9,10 @@
   "Petzl «Spotting and belaying at the start of the route»; Petzl «Stopping a climbing fall».",
   "Climbing Tech Tips: tres primeras chapas, zona de suelo.",
   "Cornell (Lindseth): tras la 3.ª-4.ª chapa, bajo la 1.ª.",
-  "DAV Kletterhallen-Unfallstatistik 2022: 39 accidentes con cuerda, 49 % al suelo; DAV Panorama 5/2018: 2 m de la pared, menos grave que la cuerda floja.",
-  "Cálculo propio: 1.ª chapa a 3 m, aparato a ~0,8 m: de 0,5 a 3 m de la pared el tramo crece ~1,4 m."
+  "Cálculo propio: 1.ª chapa a 3 m, aparato a ~0,8 m: de 0,5 a 3 m de la pared el tramo crece ~1,4 m.",
+  "DAV Sicherheitsforschung (bergsteigen.com, 2015): 161 accidentes en 31 rocódromos (2012-2013); entre los fallos de asegurador que no dependen del aparato, demasiada cuerda floja es el que más accidentes provoca.",
+  "DAV Panorama 5/2018: estar a 2 m de la pared es menos grave que la cuerda floja en los primeros metros.",
+  "DAV: tras la 1.ª chapa, posición cerca de la pared y ligeramente desplazada a un lado (no justo debajo)."
  ],
  "escenas": [
   {
@@ -24,7 +26,7 @@
   {
    "tipo": "texto",
    "visual": "rebobina",
-   "texto": "Cada paso atrás es cuerda de más. Y en las primeras chapas, lo que sobra es suelo.",
+   "texto": "Cuanto más te alejas, más cuerda queda entre tú y la primera chapa. Y en las primeras chapas, lo que sobra es suelo.",
    "claves": [
     "cuerda",
     "suelo."
@@ -51,37 +53,37 @@
   {
    "tipo": "texto",
    "visual": "para",
-   "texto": "Antes de la primera chapa no se asegura: se para. Manos a la cadera y a la espalda, para que caiga de pie.",
+   "texto": "Antes de la primera chapa no se asegura: se portea, con las manos hacia su cadera, para que caiga de pie.",
    "claves": [
-    "para.",
+    "portea,",
     "manos"
    ]
   },
   {
    "tipo": "texto",
    "visual": "dav",
-   "texto": "En los rocódromos alemanes, casi la mitad de los accidentes con cuerda acabaron en el suelo.",
+   "texto": "Y lo que más accidentes causa en los rocódromos alemanes no es el aparato: es la cuerda de más.",
    "claves": [
-    "mitad",
-    "suelo."
+    "aparato:",
+    "cuerda"
    ]
   },
   {
    "tipo": "texto",
    "visual": "arriba",
-   "texto": "Cuando ya va alto, ponte bajo la primera chapa: la caída te sube, no te estampa.",
+   "texto": "Cuando ya va alto, cerca de la pared y fuera de su línea de caída.",
    "claves": [
-    "primera",
-    "sube,"
+    "pared",
+    "caída."
    ]
   },
   {
    "tipo": "texto",
    "visual": "golpe",
-   "texto": "Y si te quedas atrás, el golpe también te lo llevas tú.",
+   "texto": "Si te quedas atrás, la cuerda te arrastra contra la pared, y el golpe te lo llevas tú.",
    "claves": [
-    "golpe",
-    "tú."
+    "arrastra",
+    "golpe"
    ]
   },
   {

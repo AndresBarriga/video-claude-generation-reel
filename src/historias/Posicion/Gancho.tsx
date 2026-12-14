@@ -9,7 +9,7 @@ import { VIA, CERCA, LEJOS, AG, Plano, Aseg, Ella, CaeDeMas, deMas, Etiqueta, cl
 export const P0 = VIA.cadera(VIA.mos(0).y - 100);
 export const caeDesde = (k: number, x: number) => sistemaCaida(VIA, k, P0, AG, { i: 0, xAseg: x, comba: x < CERCA - 100 ? 0.8 : 0.3, sacada: deMas(x), dina: 0.5 });
 
-const Escena: React.FC<{ k: number; x: number; brillo?: number; cx?: number; cy?: number; z?: number; sh?: number }> = ({ k, x, brillo = 0, cx = 380, cy = 2230, z = 0.98, sh = 0 }) => {
+const Escena: React.FC<{ k: number; x: number; brillo?: number; cx?: number; cy?: number; z?: number; sh?: number }> = ({ k, x, brillo = 0, cx = 420, cy = 2150, z = 0.95, sh = 0 }) => {
   const c = caeDesde(k, x);
   return (
     <Plano cx={cx} cy={cy} z={z} sh={sh + c.sh}>
@@ -26,7 +26,7 @@ export const PGancho: React.FC<P> = () => {
   const f = useCurrentFrame(), k = Math.min(9, f * 0.4) - 2; // cámara lenta y congelado en el aire
   return (
     <AbsoluteFill>
-      <Escena k={k} x={LEJOS} brillo={0.7 + 0.3 * Math.sin(f / 3)} z={0.98 + f * 0.0015} />
+      <Escena k={k} x={LEJOS} brillo={0.7 + 0.3 * Math.sin(f / 3)} z={0.95 + f * 0.0015} />
       <Etiqueta texto="¿PARA VERLO MEJOR?" top={340} tam={76} desde={-10} />
       <CaeDeMas m={deMas(LEJOS)} comba k={f + 8} />
     </AbsoluteFill>
@@ -42,9 +42,9 @@ export const PRebobina: React.FC<P> = ({ d, pal }) => {
     <AbsoluteFill>
       <Escena k={-2} x={x} brillo={0.5 + 0.5 * Math.sin(f / 3)} />
       <Rebobina k={f} />
-      {f >= N_REB && <Etiqueta texto="CADA PASO ATRÁS" top={330} tam={92} desde={N_REB} />}
+      {f >= N_REB && <Etiqueta texto="MÁS CUERDA HASTA LA 1.ª" top={340} tam={76} desde={N_REB} />}
       {f >= N_REB && <CaeDeMas m={deMas(x)} comba={x < CERCA - 100} />}
-      {f >= fS && <Chip texto="lo que sobra es SUELO" top={1720} tam={58} k={(f - fS) / 8} color="#E5483B" />}
+      {f >= fS && <Chip texto="lo que sobra es SUELO" top={1100} tam={58} k={(f - fS) / 8} color="#E5483B" />}
     </AbsoluteFill>
   );
 };
@@ -58,7 +58,35 @@ export const PPartida: React.FC<P> = ({ d, pal }) => {
       <Partida corte={corte} rotulos={["A 3 METROS", "PEGADO"]} top={260}
         izq={<Escena k={k} x={LEJOS} cx={300} z={0.9} sh={golpe(f, 30, 12)} />}
         der={<Escena k={k} x={CERCA} cx={470} z={0.9} />} />
-      {f >= fC && <Chip texto="🐕 correa larga = tirón más tarde… y más abajo" top={1720} tam={46} k={(f - fC) / 8} />}
+      <Perro k={f - fC} d={d - fC} />
     </AbsoluteFill>
+  );
+};
+
+/** Viñeta de la analogía: alguien con la correa larga y floja; el perro corre y el tirón llega tarde (la correa se tensa lejos). */
+const Perro: React.FC<{ k: number; d: number }> = ({ k, d }) => {
+  if (k < 0) return null;
+  const u = Math.min(1, k / Math.max(10, d * 0.7)), dx = 180 + u * 470, tensa = u > 0.82, salto = tensa ? Math.sin((k % 6) / 6 * Math.PI) * 8 : Math.abs(Math.sin(k / 2.5)) * 14;
+  const mano = { x: 170, y: 120 }, cuello = { x: dx + 50, y: 120 - salto };
+  const panza = tensa ? 0 : 120 * (1 - u);
+  return (
+    <div style={{ position: "absolute", left: 60, right: 60, top: 1600, height: 290, background: "#F6F1E7", border: "10px solid #050B14", borderRadius: 30, boxShadow: "8px 10px 0 #050B14", overflow: "hidden", transform: `scale(${Math.min(1, k / 5)})` }}>
+      <svg viewBox="0 0 940 270" width={940} height={270}>
+        <rect y={220} width={940} height={50} fill="#C9BFAE" />
+        {/* persona (de lado, quieta) */}
+        <circle cx={120} cy={60} r={28} fill="#C99068" stroke="#050B14" strokeWidth={5} /><rect x={98} y={88} width={44} height={90} rx={14} fill="#3F7F86" stroke="#050B14" strokeWidth={5} /><path d="M110 178 L104 222 M130 178 L136 222" stroke="#3A3530" strokeWidth={14} strokeLinecap="round" /><path d="M136 110 L170 120" stroke="#3F7F86" strokeWidth={14} strokeLinecap="round" />
+        {/* correa */}
+        <path d={`M${mano.x} ${mano.y} Q${(mano.x + cuello.x) / 2} ${120 + panza} ${cuello.x} ${cuello.y}`} stroke={tensa ? "#E5483B" : "#8A5A33"} strokeWidth={8} fill="none" />
+        {/* perro corriendo */}
+        <g transform={`translate(${dx} ${150 - salto})`}>
+          <ellipse cx={0} cy={0} rx={64} ry={30} fill="#B5793C" stroke="#050B14" strokeWidth={5} />
+          <circle cx={62} cy={-26} r={26} fill="#B5793C" stroke="#050B14" strokeWidth={5} /><path d="M70 -50 l12 -18 l6 22 Z" fill="#7A4A22" stroke="#050B14" strokeWidth={4} /><circle cx={72} cy={-30} r={4} fill="#050B14" /><ellipse cx={88} cy={-20} rx={8} ry={6} fill="#050B14" />
+          {[-40, -20, 24, 44].map((lx, i) => <path key={i} d={`M${lx} 22 l${Math.sin(k / 2 + i) * 14} 48`} stroke="#7A4A22" strokeWidth={11} strokeLinecap="round" />)}
+          <path d="M-62 -8 q-30 -24 -20 -40" stroke="#7A4A22" strokeWidth={9} fill="none" strokeLinecap="round" />
+        </g>
+        {tensa && <text x={dx + 40} y={60} textAnchor="middle" fontFamily="Bricolage Grotesque" fontWeight={800} fontSize={46} fill="#E5483B">¡TIRÓN!</text>}
+        {!tensa && <text x={470} y={46} textAnchor="middle" fontFamily="Bricolage Grotesque" fontWeight={800} fontSize={40} fill="#050B14">correa larga…</text>}
+      </svg>
+    </div>
   );
 };

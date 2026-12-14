@@ -31,7 +31,7 @@ export const Aseg: React.FC<{ x: number; dy?: number; cara?: Cara; comba?: numbe
 export const Ella: React.FC<{ p: { x: number; y: number }; ang: Angulos; cara?: Cara; rot?: number }> = ({ p, ang, cara = "miedo", rot = 0 }) => <Persona p={p} ang={ang} aspecto={ELLA} cara={cara} rot={rot} sombra={VIA.suelo} />;
 
 /** Medidor «CAE DE MÁS» (pantalla): cifra calculada + aviso de la comba. */
-export const CaeDeMas: React.FC<{ m: number; comba?: boolean; k?: number; top?: number }> = ({ m, comba, k = 99, top = 590 }) => {
+export const CaeDeMas: React.FC<{ m: number; comba?: boolean; k?: number; top?: number }> = ({ m, comba, k = 99, top = 1650 }) => {
   const { fps } = useVideoConfig(), f = useCurrentFrame();
   if (k < 0) return null;
   const s = spring({ frame: k, fps, config: { damping: 12 } }), late = 1 + 0.03 * Math.sin(f / 3);

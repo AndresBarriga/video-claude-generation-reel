@@ -31,34 +31,46 @@ export const PPegado: React.FC<P> = ({ d, pal }) => {
 // 5 · «Antes de la primera chapa no se asegura: se para. Manos a la cadera y a la espalda, para que caiga de pie.»
 export const PPara: React.FC<P> = ({ d, pal }) => {
   const f = useCurrentFrame(), fM = pal("manos") ?? Math.round(d * 0.45);
-  const p = VIA.cadera(VIA.suelo - 1.0 * 170), b = { x: p.x - 70, y: VIA.pie };
+  const p = VIA.cadera(VIA.suelo - 1.65 * 170), b = { x: p.x - 60, y: VIA.pie };
   const sube = interpolate(f, [fM - 6, fM + 6], [0, 1], clamp);
-  const base = { ...POSE.pie, torso: -10, cabeza: -26 };
-  const ang = sube > 0 ? conMano({ ...base, brazoB: [60 + 50 * sube, 90 + 60 * sube] }, (p.x - 10 - b.x) * sube + 30 * (1 - sube), (p.y - 40 - b.y) * sube + 40 * (1 - sube)) : base;
+  const base = { ...POSE.pie, torso: -6, cabeza: -34 };
+  const ang = conMano({ ...base, brazoB: [100 + 60 * sube, 140 + 30 * sube] }, (p.x - 14 - b.x) * sube + 40 * (1 - sube), (p.y - 30 - b.y) * sube - 60 * (1 - sube));
   return (
     <AbsoluteFill>
-      <Plano cx={p.x - 40} cy={p.y + 20} z={1.9}>
+      <Plano cx={p.x - 40} cy={p.y + 60} z={1.6}>
         <Persona p={b} ang={ang} aspecto={REPARTO.el} cara="serio" />
         <Ella p={p} ang={AG} cara="esfuerzo" />
       </Plano>
-      <Etiqueta texto="SIN CHAPA: SE PARA" top={330} tam={92} desde={0} />
-      {f >= fM && <Etiqueta texto="CADERA Y ESPALDA" top={1700} tam={70} desde={fM} />}
+      <Etiqueta texto="SIN CHAPA: SE PORTEA" top={340} tam={84} desde={0} />
+      {f >= fM && <Etiqueta texto="MANOS HACIA SU CADERA" top={1700} tam={66} desde={fM} />}
     </AbsoluteFill>
   );
 };
 
-// 6 · «En los rocódromos alemanes, casi la mitad de los accidentes con cuerda acabaron en el suelo.» (DAV 2022, n = 39)
-export const PDav: React.FC<P> = ({ d }) => {
-  const f = useCurrentFrame(), n = Math.round(interpolate(f, [4, d * 0.55], [0, 49], clamp));
+// 6 · «Y lo que más accidentes causa en los rocódromos alemanes no es el aparato: es la cuerda de más.»
+//      DAV (161 accidentes, 31 rocódromos, 2012-2013): entre los fallos de asegurador que no dependen del aparato, el que
+//      más accidentes provoca es demasiada cuerda floja. Aparato tachado → Nº 1: la comba brillando.
+export const PDav: React.FC<P> = ({ d, pal }) => {
+  const f = useCurrentFrame(), { fps } = useVideoConfig(), fA = pal("aparato:") ?? Math.round(d * 0.45), fC = pal("cuerda") ?? Math.round(d * 0.7);
+  const tacha = interpolate(f, [fA, fA + 6], [0, 1], clamp), n1 = spring({ frame: f - fC, fps, config: { damping: 10 } });
   return (
     <AbsoluteFill style={{ background: "#1B2430" }}>
       <svg viewBox="0 0 1080 1920" width={1080} height={1920}>
-        <circle cx={540} cy={1010} r={280} fill="none" stroke="#3A4656" strokeWidth={90} />
-        <circle cx={540} cy={1010} r={280} fill="none" stroke="#E5483B" strokeWidth={90} strokeDasharray={`${(n / 100) * 1759} 1759`} transform="rotate(-90 540 1010)" />
-        <text x={540} y={1065} textAnchor="middle" fontFamily="Bricolage Grotesque" fontWeight={800} fontSize={160} fill="#fff">{n} %</text>
+        {/* aparato (grigri esquemático) */}
+        <g transform="translate(300 900)" opacity={f < fC ? 1 : 0.35}>
+          <rect x={-90} y={-130} width={180} height={260} rx={70} fill="#8C96A6" stroke="#050B14" strokeWidth={10} /><circle cx={0} cy={-30} r={34} fill="#5A6474" stroke="#050B14" strokeWidth={8} /><rect x={-20} y={40} width={40} height={90} rx={12} fill="#2B3340" stroke="#050B14" strokeWidth={8} />
+          {tacha > 0 && <path d={`M-120 -150 L${-120 + 240 * tacha} ${-150 + 300 * tacha}`} stroke="#E5483B" strokeWidth={26} strokeLinecap="round" />}
+        </g>
+        {/* comba que brilla */}
+        <g transform="translate(760 900)">
+          {[0, 1, 2, 3, 4].map((i) => <ellipse key={i} cx={0} cy={60 - i * 26} rx={130 - i * 6} ry={34} fill="none" stroke={f >= fC ? "#FF9A3C" : "#C46A2A"} strokeWidth={22} opacity={f >= fC ? 0.8 + 0.2 * Math.sin(f / 3) : 0.7} />)}
+          {f >= fC && <circle cx={0} cy={0} r={200} fill="#FF9A3C" opacity={0.12 + 0.06 * Math.sin(f / 3)} />}
+        </g>
       </svg>
-      <Etiqueta texto="CASI LA MITAD" top={330} tam={100} desde={0} />
-      <div style={{ position: "absolute", top: 450, width: 1080, textAlign: "center", fontFamily: "Figtree", fontWeight: 700, fontSize: 44, color: "#C9D2DE" }}>DAV · rocódromos de Alemania · 2022<br />39 accidentes con cuerda</div>
+      <Etiqueta texto="LO QUE MÁS ACCIDENTES CAUSA" top={340} tam={64} desde={0} />
+      {f >= fA && <div style={{ position: "absolute", left: 120, top: 1110, fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 54, color: "#FF8E7E" }}>NO ES EL APARATO</div>}
+      {f >= fC && <div style={{ position: "absolute", left: 520, top: 1110, transform: `scale(${n1}) rotate(6deg)`, background: "#FFE16A", border: "10px solid #050B14", borderRadius: 26, padding: "8px 26px", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 70, color: "#050B14", boxShadow: "8px 10px 0 #050B14" }}>Nº 1: CUERDA DE MÁS</div>}
+      <div style={{ position: "absolute", top: 560, width: 1080, textAlign: "center", fontFamily: "Figtree", fontWeight: 700, fontSize: 38, color: "#C9D2DE" }}>DAV · 161 accidentes en 31 rocódromos (2012–2013)<br />fallos de asegurador que no dependen del aparato</div>
     </AbsoluteFill>
   );
 };
@@ -81,5 +93,5 @@ const Alto: React.FC<{ x: number; k: number }> = ({ x, k }) => {
 };
 export const PArriba: React.FC<P> = () => {
   const f = useCurrentFrame(), corte = interpolate(f, [0, 8], [0, 1], clamp);
-  return <Partida corte={corte} rotulos={["LEJOS", "BAJO LA 1.ª"]} top={260} izq={<Alto x={LEJOS} k={f - 10} />} der={<Alto x={MURO - 150} k={f - 10} />} />;
+  return <Partida corte={corte} rotulos={["LEJOS", "CERCA, A UN LADO"]} top={260} izq={<Alto x={LEJOS} k={f - 10} />} der={<Alto x={MURO - 150} k={f - 10} />} />;
 };
