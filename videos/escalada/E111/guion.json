@@ -1,0 +1,141 @@
+{
+  "id": "E111",
+  "titulo": "Dos formas de llegar a los 68",
+  "nicho": "escalada",
+  "plantilla": "Edad",
+  "verificado": true,
+  "molde_gancho": "numeros-al-reves (pantalla partida)",
+  "fuentes": [
+    "Gripped (gripped.com/?p=9304): Lee Sheftel, 68 años, encadena Eulogy 5.13b (8a), Maple Canyon.",
+    "TrainingBeta (2017): Sheftel empezó a los 33; a los 71 sigue con 5.13.",
+    "Climbing.com: Sheftel, 5.14a (8b+) a los 59.",
+    "S. Davis (stephdavis.co/?p=12936): Sheftel operado de cadera (resurfacing).",
+    "PlanetMountain (2025): Ian Elliott, primer 7c (Call of Duty, Coolum Cave) en oct-2020 a los 68; empezó a mediados de los 50.",
+    "CDC (Older Adult Falls): 1 de cada 4 mayores de 65 se cae al año; ~36 M de caídas al año en EE. UU.; >95 % de fracturas de cadera por caída.",
+    "Araújo et al., Eur J Prev Cardiol 2012 (PubMed 23242910): prueba sentarse-levantarse, 2.002 adultos de 51-80 años, 6,3 años; < 8 puntos, ~doble de mortalidad."
+  ],
+  "cola": 2.0,
+  "bucles": {
+    "L1": "¿y el otro?",
+    "L2": "¿cuál es la prueba?",
+    "L3": "¿por qué él no se cae?",
+    "L4": "¿cuántos sacas tú?"
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "visual": "partida",
+      "texto": "Los dos tienen sesenta y ocho años. Uno encadena octavo. El otro…",
+      "claves": [
+        "sesenta",
+        "octavo."
+      ],
+      "abre": [
+        "L1"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "visual": "suelo",
+      "texto": "…no se levanta del suelo sin apoyarse. Y al final, una prueba: ¿a cuál te pareces tú?",
+      "claves": [
+        "apoyarse.",
+        "prueba:",
+        "tú?"
+      ],
+      "cierra": [
+        "L1"
+      ],
+      "abre": [
+        "L2"
+      ],
+      "cambio": "corte a la cara del de la izquierda mirando"
+    },
+    {
+      "tipo": "texto",
+      "visual": "sheftel",
+      "texto": "Él empezó a escalar a los treinta y tres. A los sesenta y ocho, ocho a. Con la cadera operada.",
+      "claves": [
+        "treinta",
+        "sesenta",
+        "operada."
+      ],
+      "cambio": "contador de edad + vía que se empina en cada salto"
+    },
+    {
+      "tipo": "texto",
+      "visual": "caidas",
+      "texto": "Desde los sesenta y cinco, uno de cada cuatro se cae al año. Y casi toda cadera rota empieza así.",
+      "claves": [
+        "cuatro",
+        "cadera",
+        "así."
+      ],
+      "abre": [
+        "L3"
+      ],
+      "pausa": 0.3,
+      "cambio": "rejilla de 4: cae 1 (rótulo 36 M de caídas/año, EE. UU.)"
+    },
+    {
+      "tipo": "texto",
+      "visual": "rayos",
+      "texto": "¿Por qué él no? Escalar entrena lo que te sostiene: agarre, equilibrio y levantar tu peso.",
+      "claves": [
+        "agarre,",
+        "equilibrio",
+        "peso."
+      ],
+      "cierra": [
+        "L3"
+      ],
+      "cambio": "rayos: mano → pies → cuerpo entero, uno por palabra"
+    },
+    {
+      "tipo": "texto",
+      "visual": "giro",
+      "texto": "Y no hace falta un octavo: Ian empezó pasados los cincuenta, y a los sesenta y ocho hizo siete ce.",
+      "claves": [
+        "octavo:",
+        "cincuenta,",
+        "ce."
+      ],
+      "cambio": "aparece Ian: contador 50 → 68 y vía 7c"
+    },
+    {
+      "tipo": "texto",
+      "visual": "prueba",
+      "texto": "¿Cuántos años tiene tu cuerpo de verdad? Siéntate en el suelo y levántate sin manos. Cada apoyo, un punto menos. Con menos de ocho, en un estudio de dos mil personas… el doble de riesgo de morir.",
+      "claves": [
+        "verdad?",
+        "manos.",
+        "punto",
+        "ocho,",
+        "doble"
+      ],
+      "cierra": [
+        "L2"
+      ],
+      "abre": [
+        "L4"
+      ],
+      "cambio": "contador de puntos 10 → 9 → 8 sobre el personaje",
+      "pausa": 0.3
+    },
+    {
+      "tipo": "cta",
+      "visual": "lamina",
+      "texto": "Hazla. Y si a tu padre le cuesta, mándasela: nunca es tarde para escalar.",
+      "claves": [
+        "Hazla.",
+        "padre",
+        "escalar."
+      ],
+      "cierra": [
+        "L4"
+      ],
+      "nota": "lámina: 10 · 9–8 · <8 (+ fuerza · equilibrio · agarre)"
+    }
+  ],
+  "nota_pie": "Ojo: quien escala a esa edad ya venía sano (va en el pie, no en la voz)."
+}
