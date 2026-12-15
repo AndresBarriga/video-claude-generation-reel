@@ -64,7 +64,7 @@ export const PRebobina: React.FC<P> = ({ d, pal }) => {
 
 // 2b · «Y aún falta lo peor. Ahora te lo enseño.» Bucle que se cierra en el golpe: flecha discontinua del asegurador a la pared.
 export const PPeor: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fE = pal("enseño.") ?? Math.round(d * 0.7);
+  const f = useCurrentFrame(), fE = pal("peor.") ?? Math.round(d * 0.7);
   const a = interpolate(f, [4, 18], [0, 1], clamp), z = interpolate(f, [0, d], [1.05, 1.35], clamp);
   return (
     <AbsoluteFill>
@@ -75,8 +75,7 @@ export const PPeor: React.FC<P> = ({ d, pal }) => {
         <path d={`M${LEJOS + 60} ${VIA.pie - 120} L${LEJOS + 60 + (MURO - LEJOS - 120) * a} ${VIA.pie - 160}`} stroke="#E5483B" strokeWidth={16} strokeDasharray="30 20" strokeLinecap="round" />
         {a >= 1 && <text x={MURO - 60} y={VIA.pie - 190} textAnchor="middle" fontFamily="Bricolage Grotesque" fontWeight={800} fontSize={150} fill="#E5483B" stroke="#050B14" strokeWidth={8} paintOrder="stroke">?</text>}
       </Plano>
-      <Etiqueta texto="PERO ANTES, LO PEOR" top={340} tam={88} desde={0} />
-      {f >= fE && <Chip texto="⏩ ahora te lo enseño" top={1700} tam={56} k={(f - fE) / 8} />}
+      {(() => { const fF = pal("final,") ?? Math.round(d * 0.5); return f >= fF ? <Etiqueta texto="Y AL FINAL, LO PEOR" top={340} tam={88} desde={fF} /> : <Etiqueta texto="DÓNDE PONERTE" top={340} tam={88} desde={0} />; })()}
       {(() => { const fT = pal("tres"); return fT !== undefined && f >= fT ? <Chip texto="1 · 2 · 3 SITIOS" top={520} tam={64} k={(f - fT) / 8} color="#3FA76A" /> : null; })()}
     </AbsoluteFill>
   );
