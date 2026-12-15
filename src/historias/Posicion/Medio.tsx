@@ -65,10 +65,10 @@ export const PPara: React.FC<P> = ({ d, pal }) => {
   const sube = interpolate(f, [fP - 6, fP + 2], [0, 1], clamp);
   // a mitad del plano resbala: cae guiada por las manos y aterriza de pie (el gesto se ve, no solo se dice)
   const cae = interpolate(f, [fP + 4, fP + 16], [0, 1], { ...clamp, easing: (v: number) => v * v });
-  const p0 = VIA.cadera(VIA.suelo - 1.65 * 170), pS = VIA.cadera(VIA.suelo - 8);
+  const p0 = VIA.cadera(VIA.suelo - 1.65 * 170), pS = { x: p0.x + 30, y: VIA.pie }; // aterriza de pie a su lado, en el mismo suelo que él
   const p = { x: p0.x + (pS.x - p0.x) * cae - 30 * Math.sin(cae * Math.PI), y: p0.y + (pS.y - p0.y) * cae }, b = { x: p0.x - 60, y: VIA.pie };
   const base = { ...POSE.pie, torso: -6, cabeza: -34 };
-  const sm = sube * (1 - cae); // al aterrizar de pie, suelta
+  const sm = sube; // las manos siguen en su cadera hasta que está de pie
   const ang = conMano({ ...base, brazoB: [100 + 60 * sm, 140 + 30 * sm] }, (p.x - 14 - b.x) * sm + 40 * (1 - sm), (p.y - 30 - b.y) * sm - 60 * (1 - sm));
   const k = nudo(p), ap = { x: b.x + 22, y: b.y + 6 };
   return (

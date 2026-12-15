@@ -28,7 +28,9 @@ const Galgo: React.FC<{ x: number; y: number; t: number; s?: number }> = ({ x, y
 
 export const PerroEscena: React.FC<{ k: number; d: number }> = ({ k, d }) => {
   const u = interpolate(k, [0, d * 0.62], [0, 1], clamp), tensa = u >= 0.93, j = tensa ? k - d * 0.62 * 0.93 : -1;
-  const dogX = 430 + 470 * u, suelo = 1380, mano = { x: 236 + (j >= 0 ? 34 * (1 - Math.exp(-j / 5)) : 0), y: 1170 };
+  // con el tirón el perro se para en seco (retrocede un poco y deja de correr)
+  const uu = Math.min(u, 0.93), retro = j >= 0 ? 26 * Math.exp(-j / 6) : 0;
+  const dogX = 430 + 470 * uu - retro, suelo = 1380, mano = { x: 236 + (j >= 0 ? 34 * (1 - Math.exp(-j / 5)) : 0), y: 1170 };
   const cuello = { x: dogX + 85, y: suelo - 150 }, dist = cuello.x - mano.x, largo = 690;
   const panza = Math.sqrt(Math.max(0, largo * largo - dist * dist)) * 0.5;
   const lean = j >= 0 ? 16 * Math.exp(-j / 8) : 0;
@@ -46,7 +48,7 @@ export const PerroEscena: React.FC<{ k: number; d: number }> = ({ k, d }) => {
         </g>
         <path d={`M${mano.x} ${mano.y} Q${(mano.x + cuello.x) / 2} ${(mano.y + cuello.y) / 2 + (tensa ? 0 : panza)} ${cuello.x} ${cuello.y}`} stroke={T} strokeWidth={14} fill="none" />
         <path d={`M${mano.x} ${mano.y} Q${(mano.x + cuello.x) / 2} ${(mano.y + cuello.y) / 2 + (tensa ? 0 : panza)} ${cuello.x} ${cuello.y}`} stroke={tensa ? "#E5483B" : "#C46A2A"} strokeWidth={8} fill="none" />
-        <Galgo x={dogX} y={suelo - 92} t={k * 0.9} s={1.05} />
+        <g transform={`rotate(${j >= 0 ? -10 * Math.exp(-j / 7) : 0} ${dogX} ${suelo - 60})`}><Galgo x={dogX} y={suelo - 92} t={j >= 0 ? d * 0.62 * 0.93 * 0.9 : k * 0.9} s={1.05} /></g>
         {/* cota de distancia recorrida antes del tirón */}
         <path d={`M430 ${suelo + 90} H${dogX}`} stroke={T} strokeWidth={14} /><path d={`M430 ${suelo + 90} H${dogX}`} stroke="#fff" strokeWidth={6} />
       </svg>

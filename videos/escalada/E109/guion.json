@@ -44,11 +44,11 @@
   {
    "tipo": "texto",
    "visual": "partida",
-   "texto": "Como soltar correa a un perro que ya corre: el tirón llega tarde… y más abajo.",
+   "texto": "Como soltar correa a un perro que ya corre: el tirón llega tarde… y más lejos.",
    "claves": [
     "perro",
     "tirón",
-    "abajo."
+    "lejos."
    ]
   },
   {
@@ -73,7 +73,7 @@
   {
    "tipo": "texto",
    "visual": "dav",
-   "texto": "Un estudio alemán: más de la mitad de las caídas al suelo en rocódromos, por asegurar mal.",
+   "texto": "Un estudio del Club Alpino Alemán: más de la mitad de las caídas al suelo en rocódromos, por asegurar mal.",
    "claves": [
     "mitad",
     "mal."
@@ -82,9 +82,9 @@
   {
    "tipo": "texto",
    "visual": "arriba",
-   "texto": "Cuando ya va alto, no te alejes: cerca de la pared, fuera de su línea de caída.",
+   "texto": "Cuando ya va alto, cerca de la pared: a dos o tres pasos, fuera de su línea de caída.",
    "claves": [
-    "alejes:",
+    "pasos,",
     "caída."
    ]
   },
