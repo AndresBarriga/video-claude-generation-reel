@@ -3,7 +3,7 @@ import React from "react";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { sistemaCaida, Soga, aparato, Persona, Presas, Cintas, porChapas, POSE, REPARTO } from "../../piezas/kit";
 import { VIA, MURO, CERCA, LEJOS, AG, Plano, Aseg, Ella, Etiqueta, clamp, golpe, conMano, nudo, type P } from "./comun";
-import { P0 } from "./Gancho";
+import { P0, Escena } from "./Gancho";
 
 // 8 · «Y si te quedas atrás, el golpe también te lo llevas tú.» Caída en alto con quien asegura lejos: vuela a la pared.
 export const PGolpe: React.FC<P> = ({ pal }) => {
@@ -47,16 +47,21 @@ const Mini: React.FC<{ n: number }> = ({ n }) => {
 };
 
 // 9 · Bucle (quien asegura del F0 se recoloca) → lámina limpia: 3 reglas, fondo liso, sin subtítulos, quieta.
-export const PLamina: React.FC<P> = () => {
-  const f = useCurrentFrame(), { fps } = useVideoConfig(), B = 72;
-  const x = LEJOS + (CERCA - LEJOS) * interpolate(f, [2, 30], [0, 1], { ...clamp, easing: (u: number) => u * u * (3 - 2 * u) });
+export const PLamina: React.FC<P> = ({ d }) => {
+  const f = useCurrentFrame(), { fps } = useVideoConfig(), B = 54;
+  // últimos 14 fotogramas: vuelve al F0 (da el paso atrás «para verlo mejor») → la repetición enlaza sola
+  if (f >= d - 14) {
+    const u = interpolate(f, [d - 14, d - 2], [0, 1], { ...clamp, easing: (v: number) => v * v * (3 - 2 * v) });
+    return <AbsoluteFill><Escena k={-2} x={CERCA + (LEJOS - CERCA) * u} brillo={0.7} z={0.95} /><Etiqueta texto="¿PARA VERLO MEJOR?" top={340} tam={76} desde={d - 8} /></AbsoluteFill>;
+  }
+  const x = LEJOS + (CERCA - LEJOS) * interpolate(f, [2, 24], [0, 1], { ...clamp, easing: (u: number) => u * u * (3 - 2 * u) });
   if (f < B) return (
     <AbsoluteFill>
       <Plano cx={420} cy={2150} z={0.95}>
-        <Aseg x={x} paso={f < 30 ? f * 0.6 : 0} comba={0.12} />
+        <Aseg x={x} paso={f < 24 ? f * 0.6 : 0} comba={0.12} />
         <Ella p={P0} ang={AG} cara="esfuerzo" />
       </Plano>
-      {f >= 30 && <Etiqueta texto="AQUÍ ✓" top={340} tam={110} desde={30} />}
+      {f >= 24 && <Etiqueta texto="AQUÍ ✓" top={340} tam={110} desde={24} />}
     </AbsoluteFill>
   );
   const R = [["SIN CHAPA", "no se asegura: manos a su cadera"], ["PRIMERAS CHAPAS", "pegado y un paso al lado"], ["YA ALTO", "cerca de la pared, fuera de su línea de caída"]];

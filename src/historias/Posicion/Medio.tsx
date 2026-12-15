@@ -2,7 +2,7 @@
 import React from "react";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { sistemaCaida, Soga, Persona, Partida, POSE, REPARTO, aparato } from "../../piezas/kit";
-import { VIA, MURO, CERCA, LEJOS, AG, Plano, Aseg, Ella, Etiqueta, clamp, conMano, nudo, type P } from "./comun";
+import { VIA, MURO, CERCA, LEJOS, AG, Plano, Aseg, Ella, Etiqueta, clamp, conMano, nudo, mix, type P } from "./comun";
 import { Escena } from "./Gancho";
 
 // 4 · «¿Y pegado del todo? Tampoco: te cae encima. Un paso al lado.» Vista cenital bien dibujada: pared con presas y
@@ -62,17 +62,21 @@ export const PPegado: React.FC<P> = ({ d, pal }) => {
 //      La cuerda sigue atada a ella y pasa por el aparato (floja, en el suelo): no se asegura, se portea.
 export const PPara: React.FC<P> = ({ d, pal }) => {
   const f = useCurrentFrame(), fP = pal("guía") ?? Math.round(d * 0.6), fM = pal("cadera.") ?? Math.round(d * 0.8);
-  const p = VIA.cadera(VIA.suelo - 1.65 * 170), b = { x: p.x - 60, y: VIA.pie };
-  const sube = interpolate(f, [fP - 6, fP + 6], [0, 1], clamp);
+  const sube = interpolate(f, [fP - 6, fP + 2], [0, 1], clamp);
+  // a mitad del plano resbala: cae guiada por las manos y aterriza de pie (el gesto se ve, no solo se dice)
+  const cae = interpolate(f, [fP + 4, fP + 16], [0, 1], { ...clamp, easing: (v: number) => v * v });
+  const p0 = VIA.cadera(VIA.suelo - 1.65 * 170), pS = VIA.cadera(VIA.suelo - 8);
+  const p = { x: p0.x + (pS.x - p0.x) * cae - 30 * Math.sin(cae * Math.PI), y: p0.y + (pS.y - p0.y) * cae }, b = { x: p0.x - 60, y: VIA.pie };
   const base = { ...POSE.pie, torso: -6, cabeza: -34 };
-  const ang = conMano({ ...base, brazoB: [100 + 60 * sube, 140 + 30 * sube] }, (p.x - 14 - b.x) * sube + 40 * (1 - sube), (p.y - 30 - b.y) * sube - 60 * (1 - sube));
+  const sm = sube * (1 - cae); // al aterrizar de pie, suelta
+  const ang = conMano({ ...base, brazoB: [100 + 60 * sm, 140 + 30 * sm] }, (p.x - 14 - b.x) * sm + 40 * (1 - sm), (p.y - 30 - b.y) * sm - 60 * (1 - sm));
   const k = nudo(p), ap = { x: b.x + 22, y: b.y + 6 };
   return (
     <AbsoluteFill>
-      <Plano cx={p.x - 40} cy={p.y + 60} z={1.6}>
+      <Plano cx={p0.x - 40} cy={p0.y + 60 + (pS.y - p0.y) * 0.6 * cae} z={1.6}>
         <Soga pts={[ap, { x: ap.x - 40, y: VIA.suelo - 8 }, { x: (ap.x + k.x) / 2 + 30, y: VIA.suelo - 8 }, k]} />
         <Persona p={b} ang={ang} aspecto={REPARTO.el} cara="serio" />
-        <Ella p={p} ang={AG} cara="esfuerzo" />
+        <Ella p={p} ang={mix(AG, POSE.pie, cae)} cara={cae > 0 && cae < 1 ? "miedo" : cae >= 1 ? "alivio" : "esfuerzo"} />
       </Plano>
       {f < fP ? <Etiqueta texto="LO QUE CASI NADIE HACE" top={340} tam={70} desde={0} /> : <Etiqueta texto="SIN CHAPA: MANOS A SU CADERA" top={340} tam={72} desde={fP} />}
       {f >= fM && <Etiqueta texto="MANOS A SU CADERA" top={1700} tam={66} desde={fM} />}

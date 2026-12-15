@@ -28,3 +28,4 @@ Regla (Andrés, 14-dic): **cuando un gancho funciona, se guarda aquí como plant
   - Longevidad: «Empezó a escalar a los 60. A los 80 escala más duro que tú» (giro). Solo con un caso real verificado.
   - Mano plana: «Haz esto con la mano y sabrás si tus dedos llevan años de escalada» (resultado deseado). Verificar antes qué significa.
   - Descartado: el de camino aplicado al codo (promete un resultado médico).
+- **Pendiente de medir (E109, 15-dic): bucle «Y aún falta lo peor. Ahora te lo enseño.»** abierto a los ~10 s y cerrado en el golpe (~36 s). Si la curva de E109 aguanta entre 11 y 36 s, entra en la tabla como plantilla «ahora-te-lo-enseño». E109 también prueba el final que enlaza con el F0 (repetición sin corte).
