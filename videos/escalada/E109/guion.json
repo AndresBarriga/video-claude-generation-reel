@@ -35,9 +35,10 @@
   {
    "tipo": "texto",
    "visual": "peor",
-   "texto": "Y aún falta lo peor. Ahora te lo enseño.",
+   "texto": "Hay tres sitios donde ponerte. Pero antes, lo peor: ahora te lo enseño.",
    "claves": [
-    "peor.",
+    "tres",
+    "peor:",
     "enseño."
    ]
   },
