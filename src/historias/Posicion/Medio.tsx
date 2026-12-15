@@ -78,7 +78,7 @@ export const PPara: React.FC<P> = ({ d, pal }) => {
         <Persona p={b} ang={ang} aspecto={REPARTO.el} cara="serio" />
         <Ella p={p} ang={mix(AG, POSE.pie, cae)} cara={cae > 0 && cae < 1 ? "miedo" : cae >= 1 ? "alivio" : "esfuerzo"} />
       </Plano>
-      {f < fP ? <Etiqueta texto="LO QUE CASI NADIE HACE" top={340} tam={70} desde={0} /> : <Etiqueta texto="SIN CHAPA: MANOS A SU CADERA" top={340} tam={72} desde={fP} />}
+      {f < fP ? <Etiqueta texto="LO QUE CASI NADIE HACE" top={340} tam={70} desde={0} /> : <Etiqueta texto="SIN CHAPA: SE GUÍA" top={340} tam={84} desde={fP} />}
       {f >= fM && <Etiqueta texto="MANOS A SU CADERA" top={1700} tam={66} desde={fM} />}
     </AbsoluteFill>
   );
@@ -97,7 +97,7 @@ export const PDav: React.FC<P> = ({ d, pal }) => {
       <div style={{ position: "absolute", top: 300, width: 1080, textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 62, color: "#fff" }}>de las caídas al suelo</div>
       <div style={{ position: "absolute", top: 380, width: 1080, textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 250, lineHeight: 1, color: "#FF6B5B" }}>{n} %</div>
       <div style={{ position: "absolute", top: 640, width: 1080, textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 64, color: "#fff" }}>por asegurar mal</div>
-      <div style={{ position: "absolute", top: 740, width: 1080, textAlign: "center", fontFamily: "Figtree", fontWeight: 700, fontSize: 36, color: "#C9D2DE" }}>DAV · 161 accidentes en 31 rocódromos (2012–2013) · sin contar descuelgues</div>
+      <div style={{ position: "absolute", top: 740, width: 1080, textAlign: "center", fontFamily: "Figtree", fontWeight: 700, fontSize: 36, color: "#C9D2DE" }}>DAV · 161 accidentes · 31 rocódromos · sin descuelgues</div>
     </AbsoluteFill>
   );
 };
