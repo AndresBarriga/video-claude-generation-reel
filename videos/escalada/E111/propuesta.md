@@ -40,3 +40,14 @@
 
 ## Predicción
 Skip 27–32 % · % visto 50 % · envíos altos · seguidores 40–150 (alcance).
+
+## Vuelta 2 (15-dic, notas de Andrés + verificación)
+- Enfoque: no «dos señores de 64», sino **dos formas de envejecer** con la misma edad. El contraste es el vídeo.
+- Datos verificados:
+  - Lee Sheftel: 5.13b (Eulogy, Maple) a los 68; 5.13 de forma regular a los 71 (TrainingBeta 2017); primer 5.14a a los 59; empezó a los 33. Operado de cadera (resurfacing según S. Davis; NO consta «dos prótesis»: decir «operado de cadera»).
+  - Ian Elliott: 7c (Call of Duty, Coolum Cave) en oct-2020 **a los 68**, no pasados los 70; empezó a mediados de los 50. Sigue escalando con 72–73.
+- Candidato a protagonista: Sheftel (71 + cadera operada) frente al 70+ típico cuya historia de cadera es la fractura por caída. Odette queda como «el grado más duro a esa edad».
+- Gancho v2: «Los dos tienen 71 años. Uno encadena octavo con la cadera operada. El otro… no se levanta del suelo sin apoyarse.»
+- 26,5 %: 104 estudios, ~36 M de personas. Gráfico: rejilla de 4 figuras, cae 1; «36 millones» como rótulo de 1 s (credibilidad, no emoción).
+- Cierre: «¿Cuántos años tiene tu cuerpo de verdad?» → la prueba → «Mándasela a tu padre (o a quien tenga esa edad)». Ojo: la prueba da puntos (0–10), no una edad; la pregunta es retórica, no decir que la prueba mide edad.
+- Pendiente: segunda vuelta antes de guion.json.
