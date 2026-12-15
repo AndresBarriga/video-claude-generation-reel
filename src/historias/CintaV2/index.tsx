@@ -6,7 +6,7 @@ import { Subtitulos } from "../../Subtitulos";
 import { Grano } from "../../piezas/Grano";
 import { Sonidos } from "../../Sonidos";
 import { Pasos } from "../../piezas/kit";
-import type { P } from "./comun";
+import { type P, type Tema, aplicarTema, BASE, TEMA_R } from "./comun";
 import { Caida } from "./Caida";
 import { Reencuadre, Repaso } from "./Info";
 import { BackClip } from "./BackClip";
@@ -19,7 +19,11 @@ const CANDADO: Record<string, number> = { giro: 2, puerta: 2, goma: 3 };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 const Candados: React.FC<{ n: number; tiembla?: boolean }> = ({ n, tiembla }) => { const f = useCurrentFrame(); return <div style={{ position: "absolute", inset: 0, transform: `translateX(${tiembla ? Math.sin(f * 1.7) * 6 : 0}px)` }}><Pasos actual={n} y={430} k={1} /></div>; };
 
-export const CintaV2: React.FC<{ datos: Datos }> = ({ datos }) => {
+/** Viñeta y luz cálida de la versión R (pantalla entera, debajo de los subtítulos). */
+const LuzR: React.FC = () => <AbsoluteFill style={{ pointerEvents: "none", background: "radial-gradient(ellipse 90% 70% at 70% 22%, rgba(255,226,170,.10) 0%, rgba(255,226,170,0) 55%), radial-gradient(ellipse 120% 95% at 50% 50%, rgba(0,0,0,0) 62%, rgba(10,8,20,.38) 100%)" }} />;
+
+const crear = (tema: Tema): React.FC<{ datos: Datos }> => ({ datos }) => {
+  aplicarTema(tema);
   const { fps, durationInFrames } = useVideoConfig();
   const n = datos.escenas.length;
   return (
@@ -34,8 +38,13 @@ export const CintaV2: React.FC<{ datos: Datos }> = ({ datos }) => {
         const Comp = ESCENAS[e.visual ?? ""] ?? Gancho, c = CANDADO[e.visual ?? ""];
         return <Sequence key={i} from={ini} durationInFrames={d}><Comp e={e} d={d} pal={pal} />{c && <Candados n={c} tiembla={e.visual === "giro"} />}</Sequence>;
       })}
+      {tema.v2 && <LuzR />}
       <Grano />
       <Subtitulos palabras={datos.palabras} acento="#fff" estilo="arriba" claves={datos.escenas.flatMap((e) => e.claves ?? [])} />
     </AbsoluteFill>
   );
 };
+/** E64 v4 (el original). */
+export const CintaV2 = crear(BASE);
+/** E64R: reel de prueba con otro material, decorado y cámaras (src/historias/Cinta/tema.ts → R). */
+export const CintaV2R = crear(TEMA_R);

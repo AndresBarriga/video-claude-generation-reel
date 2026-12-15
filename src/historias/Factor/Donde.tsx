@@ -1,12 +1,12 @@
 // s1: dónde está cada uno. Izquierda: vía larga, recién salido de la reunión, sin seguro. Derecha: deportiva, cinco metros por encima de su última chapa.
 import React from "react";
 import { AbsoluteFill, Easing, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
-import { Pildora, Dato, clamp, type P, REU, L_ARRIBA, ULTIMA } from "./comun";
+import { Pildora, Dato, clamp, type P, REU, L_ARRIBA, ULTIMA, V } from "./comun";
 import { Dos } from "./Dos";
 
 export const Donde: React.FC<P> = ({ pal }) => {
   const f = useCurrentFrame(), { fps } = useVideoConfig();
-  const fEl = pal("el") ?? 127, fSin = pal("sin") ?? 80, fDep = pal("deportiva") ?? 170;
+  const fEl = pal("el") ?? 127, fSin = pal("sin") ?? 80, fDep = pal("deportiva") ?? (V.activa ? pal("mitad") ?? 170 : 170);
   const io = { ...clamp, easing: Easing.inOut(Easing.cubic) };
   const zL = interpolate(f, [0, 40], [1.05, 0.62], io), cyL = interpolate(f, [0, 40], [1150, 1350], io);
   const zR = interpolate(f, [fEl - 4, fEl + 30], [1.0, 0.62], io), cyR = interpolate(f, [fEl - 4, fEl + 30], [ULTIMA.y - 300, 1500], io);

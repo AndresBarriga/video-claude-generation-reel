@@ -1,7 +1,7 @@
 // s0: estirada chapando la 2.ª con la cuerda sacada → el pie se va (cámara lenta) → cae de verdad y llega al SUELO en «suelo».
 import React from "react";
 import { interpolate, useCurrentFrame } from "remotion";
-import { Etiqueta, clamp, golpe, type P, ALTO, B1, HOOK, LEJOS, nudo, mano, pAlto, resbala, caeSuelo, kSuelo, suave } from "./comun";
+import { Etiqueta, clamp, golpe, type P, ALTO, B1, HOOK, HOOK_ZFIN, LEJOS, nudo, mano, pAlto, resbala, caeSuelo, kSuelo, suave } from "./comun";
 import { Plano, Soga, Aseg, Ella, Polvo, Chapa1 } from "./piezas";
 import { Rebobina, N_REB } from "../Agarra/comun";
 
@@ -26,7 +26,7 @@ export const Gancho: React.FC<P> = ({ e, d, pal }) => {
   const aR = resbala(pAlto(f), Math.max(bt, micro * 0.3)), k = f - f0, c = caeSuelo(k, p0, aR, 700);
   const p = k > 0 ? c : { x: ALTO.x - 6 * bt, y: ALTO.y + BT * bt * bt, ang: aR, rot: -3 * bt, j: -1 };
   const h = mano(p.ang), H = { x: p.x + h.x, y: p.y + h.y }, j = p.j;
-  const t = suave((f - fF) / (fS - fF)), z = HOOK.z + 0.1 * Math.min(1, f / fF) + (1.0 - HOOK.z - 0.1) * t;
+  const t = suave((f - fF) / (fS - fF)), z = HOOK.z + (HOOK_ZFIN - HOOK.z) * Math.min(1, f / fF) + (1.0 - HOOK_ZFIN) * t;
   const cx = HOOK.cx + (600 - HOOK.cx) * t, cy = HOOK.cy + (2290 - HOOK.cy) * t;
   return (
     <>

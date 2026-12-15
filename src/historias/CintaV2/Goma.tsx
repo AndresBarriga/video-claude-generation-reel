@@ -3,7 +3,7 @@
 import React from "react";
 import { AbsoluteFill, interpolate, random, useCurrentFrame } from "remotion";
 import { Destello, Chip } from "../../piezas/kit";
-import { Svg, clamp, golpe, suave, type P, ROJO } from "../Cinta/comun";
+import { Svg, clamp, golpe, suave, type P, ROJO, T } from "../Cinta/comun";
 import { CintaF, ParedCerca, CuerdaM, Chapa, abajoDe } from "../Cinta/Macro";
 import { Rot } from "../Cinta/Bien";
 
@@ -14,8 +14,8 @@ export const Goma: React.FC<P> = ({ d, pal }) => {
   const cinta = { x: 540, y: 300, puerta: "izq" as const, giro: roza ? Math.sin((f - fOt) * 0.7) * 13 : Math.sin(f / 11) * 2, rebabas: reb, alReves, goma: f >= fGo - 4 && f < fOt ? 0.6 + 0.4 * Math.sin(f / 3) : 0 };
   const ab = abajoDe({ ...cinta, giro: 0 });
   // cámara: entera → abajo (goma) → arriba (roce) → entera (vuelta) → abajo (lija)
-  const kA = interpolate(f, [fGo - 12, fGo, fOt - 8, fOt], [0, 1, 1, 0], clamp), kB = interpolate(f, [fOt - 8, fOt + 4, fSi - 8, fSi], [0, 1, 1, 0], clamp), kC = interpolate(f, [fLi - 14, fLi - 2], [0, 1], clamp);
-  const k = Math.max(kA, kB, kC), ty = kB > 0 ? 400 : ab.y, z = 0.98 + (kB > 0 ? 1.0 : 0.85) * k, cx = 540, cy = 880 + (ty - 880) * k;
+  const ad = T.cam.gomaAdelanto, kA = interpolate(f, [fGo - 12 + ad, fGo + ad, fOt - 8 + ad, fOt + ad], [0, 1, 1, 0], clamp), kB = interpolate(f, [fOt - 8 + ad, fOt + 4 + ad, fSi - 8 + ad, fSi + ad], [0, 1, 1, 0], clamp), kC = interpolate(f, [fLi - 14 + ad, fLi - 2 + ad], [0, 1], clamp);
+  const k = Math.max(kA, kB, kC), ty = kB > 0 ? 400 : ab.y, z = T.cam.gomaZ + (kB > 0 ? 1.0 : 0.85) * k, cx = 540, cy = 880 + (ty - 880) * k;
   const lija = Math.max(0, f - fLi), dano = Math.min(1, lija / 22), tira = f >= fSi + 22;
   const dSoga = `M240 2100 Q300 ${ab.y + 400} ${ab.x - 6} ${ab.y + 50} Q${ab.x + 130} ${ab.y - 10} 1000 ${ab.y + 900}`;
   return (

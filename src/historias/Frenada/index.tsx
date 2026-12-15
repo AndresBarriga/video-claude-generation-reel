@@ -4,7 +4,8 @@ import { AbsoluteFill, Audio, Sequence, staticFile, useVideoConfig } from "remot
 import type { Datos } from "../../tipos";
 import { Subtitulos } from "../../Subtitulos";
 import { Sonidos } from "../../Sonidos";
-import type { P } from "./comun";
+import { type P, setVariante, V } from "./comun";
+import { AbsoluteFill as Capa } from "remotion";
 import { Gancho, Suelta, Desplome, Cta } from "./Desplome";
 import { Vertical, RepisaE, Corta } from "./Vertical";
 import { Placa } from "./Placa";
@@ -27,10 +28,11 @@ const ESCENAS: Record<string, React.FC<P>> = { gancho: Gancho, suelta: Suelta, c
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 
 export const Frenada: React.FC<{ datos: Datos }> = ({ datos }) => {
+  setVariante(datos.id);
   const { fps, durationInFrames } = useVideoConfig();
   const n = datos.escenas.length;
   return (
-    <AbsoluteFill style={{ background: "#E8F2FC" }}>
+    <AbsoluteFill style={{ background: V.fondo }}>
       {datos.voz && <Audio src={staticFile(datos.voz)} />}
       <Sonidos datos={datos} />
       {datos.escenas.map((e, i) => {
@@ -41,6 +43,7 @@ export const Frenada: React.FC<{ datos: Datos }> = ({ datos }) => {
         const Comp = ESCENAS[e.visual ?? ""] ?? Gancho;
         return <Sequence key={i} from={ini} durationInFrames={d}><Comp e={e} d={d} pal={pal} /></Sequence>;
       })}
+      {V.luz && <Capa style={{ pointerEvents: "none", background: "radial-gradient(ellipse 90% 70% at 30% 70%, rgba(255,200,140,.10) 0%, rgba(255,200,140,0) 55%), radial-gradient(ellipse 120% 95% at 50% 50%, rgba(0,0,0,0) 62%, rgba(20,10,10,.32) 100%)" }} />}
       <Subtitulos palabras={datos.palabras} acento="#fff" estilo="arriba" claves={datos.escenas.flatMap((e) => e.claves ?? [])} />
     </AbsoluteFill>
   );

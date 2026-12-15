@@ -3,7 +3,7 @@
 import React from "react";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { Escalador } from "../../piezas/Escalador";
-import { Etiqueta, Dato, clamp, type P, C, PC, TU_L, TU_CUEVA, CAE, CUELGA } from "./comun";
+import { Etiqueta, Dato, clamp, type P, C, PC, TU_L, TU_CUEVA, CAE, CUELGA, V } from "./comun";
 import { fuenteTitulo, fuenteTexto } from "../../tema";
 
 const M = 82, Y0 = 920;
@@ -35,7 +35,7 @@ export const Regla: React.FC<P> = ({ pal }) => {
   const sp = (f0: number) => spring({ frame: f - f0, fps, config: { damping: 12, stiffness: 200 } });
   const g = interpolate(f, [fP - 4, fP + 10], [0, 1], clamp), pulso = f > fP + 10 ? 1 + 0.08 * Math.sin((f - fP) / 3) : 1;
   return (
-    <AbsoluteFill style={{ background: "linear-gradient(180deg,#0B1A2C,#13283F)" }}>
+    <AbsoluteFill style={{ background: V.infoFondo ?? "linear-gradient(180deg,#0B1A2C,#13283F)" }}>
       <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
         {Array.from({ length: 26 }).map((_, i) => <path key={i} d={`M0 ${Y0 + (i - 13) * M} L1080 ${Y0 + (i - 13) * M}`} stroke="#1A3048" strokeWidth={2} />)}
         <rect x={536} y={440} width={8} height={920} fill="#050B14" />

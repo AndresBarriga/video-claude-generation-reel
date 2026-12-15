@@ -2,7 +2,7 @@
 import React from "react";
 import { AbsoluteFill, interpolate, random, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { Resina, RESINA } from "../../piezas/Rocodromo";
-import { Panel, Esc, Dato, Pildora, clamp, golpe, type P, xF, CHAPAS, APARATO, SUELO, Asegura, PC, CAE, CUELGA, AG, TU_CUEVA, C } from "./comun";
+import { Panel, Esc, Dato, Pildora, clamp, golpe, type P, xF, CHAPAS, APARATO, SUELO, Asegura, PC, CAE, CUELGA, AG, TU_CUEVA, C, V } from "./comun";
 
 const Gimnasio: React.FC = () => {
   const ys = Array.from({ length: 40 }, (_, i) => 1000 + i * 50), cara = ys.map((y) => `${xF(y)} ${y}`).join(" L");
@@ -11,10 +11,10 @@ const Gimnasio: React.FC = () => {
       <rect x={-800} y={0} width={3000} height={4000} fill="#2E3848" />
       {Array.from({ length: 6 }).map((_, i) => <rect key={i} x={-600 + i * 260} y={1180} width={140} height={22} rx={8} fill="#F4F0E2" opacity={0.85} />)}
       <rect x={-800} y={1210} width={3000} height={400} fill="#38445A" opacity={0.6} />
-      <path d={`M${cara} L2200 3400 L2200 1000 Z`} fill="#6E8FB5" />
-      {Array.from({ length: 10 }).map((_, i) => <path key={i} d={`M${xF(1000 + i * 180)} ${1000 + i * 180} L2200 ${1000 + i * 180}`} stroke="#5A7AA0" strokeWidth={4} />)}
+      <path d={`M${cara} L2200 3400 L2200 1000 Z`} fill={V.gym?.pared ?? "#6E8FB5"} />
+      {Array.from({ length: 10 }).map((_, i) => <path key={i} d={`M${xF(1000 + i * 180)} ${1000 + i * 180} L2200 ${1000 + i * 180}`} stroke={V.gym?.junta ?? "#5A7AA0"} strokeWidth={4} />)}
       {Array.from({ length: 120 }).map((_, i) => { const y = 1020 + (i % 12) * 140, x = xF(y) + 40 + Math.floor(i / 12) * 70; return <circle key={i} cx={x} cy={y} r={4} fill="#3E5878" />; })}
-      {Array.from({ length: 22 }).map((_, i) => { const y = 1100 + i * 70 + random(`hy${i}`) * 30, x = xF(y) + 30 + random(`hx${i}`) * 260; return <Resina key={i} x={x} y={y} r={20 + random(`hr${i}`) * 14} c={RESINA[i % RESINA.length]} seed={`h${i}`} />; })}
+      {Array.from({ length: 22 }).map((_, i) => { const y = 1100 + i * 70 + random(`${V.gym?.semilla ?? ""}hy${i}`) * 30, x = xF(y) + 30 + random(`${V.gym?.semilla ?? ""}hx${i}`) * 260; return <Resina key={i} x={x} y={y} r={20 + random(`${V.gym?.semilla ?? ""}hr${i}`) * 14} c={RESINA[i % RESINA.length]} seed={`h${i}`} />; })}
       <path d={`M${cara}`} stroke="#141B26" strokeWidth={6} fill="none" opacity={0.5} />
       <rect x={-800} y={SUELO} width={3000} height={600} fill="#3A3F46" />
       <rect x={-800} y={SUELO} width={3000} height={16} fill="#555C66" />
@@ -46,6 +46,7 @@ export const Rocodromo: React.FC<P> = ({ pal }) => {
       <Pildora x={540} texto="ROCÓDROMO" />
       {f >= fFa && <Dato x={540} y={470} texto="FACTOR BAJO" tam={84} color="#9FD6B0" s={sp(fFa)} />}
       {f >= fSu && <Dato x={540} y={1300} texto="EL SUELO" tam={92} color={PC.miedo} s={sp(fSu)} />}
+      {V.activa && (() => { const fC = pal("chapas,") ?? pal("primeras") ?? 9999; return f >= fC && <div style={{ position: "absolute", left: 540, top: 600, transform: `translate(-50%,-50%) scale(${sp(fC)})`, fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 56, color: "#fff", background: "#2FA866", borderRadius: 20, padding: "10px 30px", whiteSpace: "nowrap", boxShadow: "0 8px 0 rgba(0,0,0,.25)" }}>PRIMERAS CHAPAS: CORTO</div>; })()}
     </AbsoluteFill>
   );
 };

@@ -5,7 +5,7 @@ import type { Datos } from "../../tipos";
 import { Subtitulos } from "../../Subtitulos";
 import { Grano } from "../../piezas/Grano";
 import { Sonidos } from "../../Sonidos";
-import { C, setVariante, type P } from "./comun";
+import { C, setVariante, ACENTO, LUZ, type P } from "./comun";
 import { Gancho } from "./Gancho";
 import { CuerdaE } from "./CuerdaE";
 import { Igual } from "./Igual";
@@ -34,8 +34,9 @@ export const Chapa: React.FC<{ datos: Datos }> = ({ datos }) => {
         const Comp = ESCENAS[e.visual ?? ""] ?? Gancho;
         return <Sequence key={i} from={ini} durationInFrames={d}><Comp e={e} d={d} pal={pal} /></Sequence>;
       })}
+      {LUZ && <AbsoluteFill style={{ pointerEvents: "none", background: "radial-gradient(ellipse 90% 70% at 30% 75%, rgba(255,200,140,.10) 0%, rgba(255,200,140,0) 55%), radial-gradient(ellipse 120% 95% at 50% 50%, rgba(0,0,0,0) 62%, rgba(20,10,10,.32) 100%)" }} />}
       <Grano />
-      <Subtitulos palabras={datos.palabras} acento={C.cuerda} estilo="contorno" />
+      <Subtitulos palabras={datos.palabras} acento={ACENTO ?? C.cuerda} estilo="contorno" />
     </AbsoluteFill>
   );
 };

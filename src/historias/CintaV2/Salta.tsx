@@ -5,16 +5,16 @@ import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
 import { Destello } from "../../piezas/kit";
 import { Svg, clamp, golpe, suave, ROJO, VERDE, CintaF, ParedCerca, CuerdaM, abajoDe, Rot } from "./comun";
 
-export const Salta: React.FC<{ fP: number; fS: number; d: number; ok?: boolean; fuera?: string; zoom?: [number, number] }> = ({ fP, fS, d, ok, fuera: txt = "¡FUERA!", zoom = [1.45, 1.7] }) => {
+export const Salta: React.FC<{ fP: number; fS: number; d: number; ok?: boolean; fuera?: string; zoom?: [number, number]; bal?: [number, number, number]; cy?: number }> = ({ fP, fS, d, ok, fuera: txt = "¡FUERA!", zoom = [1.45, 1.7], bal = [16, 0.45, 26], cy = 1240 }) => {
   const f = useCurrentFrame();
-  const baja = suave((f - fP) / Math.max(1, fS - fP)), fuera = f - fS, vacia = fuera > 0 ? Math.sin(fuera * 0.45) * 16 * Math.exp(-fuera / 26) : 0;
+  const baja = suave((f - fP) / Math.max(1, fS - fP)), fuera = f - fS, vacia = fuera > 0 ? Math.sin(fuera * bal[1]) * bal[0] * Math.exp(-fuera / bal[2]) : 0;
   const halo = fuera > 0 ? undefined : ok && baja < 0.5 ? VERDE : baja > 0.3 ? ROJO : undefined;
   const cinta = { x: 470, y: -150, puerta: "der" as const, giro: -8 + 30 * suave((baja - 0.1) / 0.5) * (fuera > 0 ? 0 : 1) + vacia, abreAbajo: fuera > 0 ? Math.max(0, 1 - fuera / 8) : suave((baja - 0.55) / 0.4), haloAbajo: halo };
   const ab = abajoDe(cinta), th = (-48 + 118 * baja) * Math.PI / 180, L = 1100;
   const ex = ab.x + 30 + Math.cos(th) * L, ey = ab.y + 30 + Math.sin(th) * L, sh = golpe(f, fS, 16), z = interpolate(f, [0, d], zoom, clamp);
   return (
     <AbsoluteFill style={{ transform: `translate(${sh}px, ${Math.abs(sh) * 0.6}px)` }}>
-      <Svg><g transform={`translate(540 1240) scale(${z}) translate(${-(ab.x + 60)} ${-(ab.y - 40)})`}>
+      <Svg><g transform={`translate(540 ${cy}) scale(${z}) translate(${-(ab.x + 60)} ${-(ab.y - 40)})`}>
         <ParedCerca seed="ab" />
         {fuera <= 0 && <CuerdaM d={`M${ab.x - 150} 2200 Q${ab.x - 110} ${ab.y + 400} ${ab.x - 4} ${ab.y + 44}`} />}
         <CintaF {...cinta} />

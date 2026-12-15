@@ -6,7 +6,7 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import { crearVia, PERFILES, Plano, Persona, Soga, Reunion, nudo, accDescolgar, type Via, type Angulos } from "../../piezas/kit";
 import { COL, F, pop, cl, c01, Grande, type P } from "../Frenada/comun";
-import { IRENE, DANI } from "../Frenada/comun";
+import { IRENE_BASE as IRENE, DANI_BASE as DANI } from "../Frenada/comun";
 import { CintaAnclaje as CintaE89 } from "../Ninguno/comun";
 import { OchoMini } from "../Ninguno/Casos1";
 export { COL, F, pop, cl, c01, Grande, IRENE, DANI, OchoMini, type P };

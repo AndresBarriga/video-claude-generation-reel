@@ -1,0 +1,161 @@
+{
+ "id": "E64R",
+ "titulo": "Cómo chapar: 3 errores (reel de prueba, versión R: voz y ejecución visual nuevas)",
+ "nicho": "escalada",
+ "plantilla": "CintaV2R",
+ "formato": "fijo",
+ "verificado": true,
+ "fuentes": [
+  "Petzl, Tech Tips «Positioning the quickdraw and clipping the rope»: la cuerda entra por el lado de la pared y sale hacia fuera; la puerta del mosquetón, al lado contrario de la progresión; una mala colocación puede hacer que la cuerda se salga; mosquetón de la chapa móvil (sin goma), el de la cuerda fijo (con goma).",
+  "REI Expert Advice «How to clip quickdraws»: la puerta del mosquetón de la cuerda siempre al lado contrario de hacia donde vas; el recto a la chapa y el de la cuerda siempre en su sitio por los bordes que deja la chapa.",
+  "Back-clip: el tramo del asegurador sale por detrás y el que va al escalador por delante (climbinghouse.com).",
+  "Caída 2,7 m → 6,3 m: cálculo con la vía a escala de la v1c (cinta que se suelta = caes hasta la de abajo); en pantalla «en esta vía»."
+ ],
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "gancho",
+   "bloque": "gancho",
+   "texto": "Tu cinta está chapada… y la cuerda se sale igual.",
+   "claves": [
+    "chapada",
+    "sale"
+   ],
+   "cifras": []
+  },
+  {
+   "tipo": "texto",
+   "visual": "promesa",
+   "bloque": "cifras",
+   "texto": "Tres errores al chapar que lo provocan.",
+   "claves": [
+    "Tres",
+    "errores"
+   ],
+   "cifras": [
+    "2,7 m",
+    "6,3 m"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "reencuadre",
+   "bloque": "reencuadre",
+   "texto": "No falla la cinta: falla cómo se coloca.",
+   "claves": [
+    "coloca"
+   ],
+   "cifras": []
+  },
+  {
+   "tipo": "texto",
+   "visual": "backclip",
+   "bloque": "dentro",
+   "texto": "Uno: nada de back-clip. El tramo que va a tu arnés sale por delante, hacia ti. Al revés, al caer puede pasar por encima de la puerta… y salirse.",
+   "claves": [
+    "back-clip",
+    "hacia ti"
+   ],
+   "cifras": []
+  },
+  {
+   "tipo": "texto",
+   "visual": "giro",
+   "bloque": "giro",
+   "texto": "Pero aunque entre bien… se puede salir.",
+   "claves": [
+    "salir"
+   ],
+   "cifras": []
+  },
+  {
+   "tipo": "texto",
+   "visual": "puerta",
+   "bloque": "dentro",
+   "texto": "Dos: la puerta del mosquetón de la cuerda, al lado contrario de hacia donde vas. ¿Vas a la derecha? Puerta a la izquierda. Si no, al caer la cuerda puede abrirla.",
+   "claves": [
+    "puerta",
+    "izquierda"
+   ],
+   "cifras": []
+  },
+  {
+   "tipo": "texto",
+   "visual": "goma",
+   "bloque": "pasos",
+   "texto": "Tres: esta cinta parece perfecta. Y está mal. El mosquetón sin goma, a la chapa; el de la goma, a la cuerda. No los cambies: la chapa marca el mosquetón… y esas marcas desgastan tu cuerda.",
+   "claves": [
+    "perfecta",
+    "goma",
+    "cambies"
+   ],
+   "cifras": []
+  },
+  {
+   "tipo": "texto",
+   "visual": "repaso",
+   "bloque": "porEso",
+   "texto": "Por eso: cuerda hacia ti, puerta al otro lado, y la goma, siempre a la cuerda.",
+   "claves": [
+    "hacia ti",
+    "otro lado",
+    "goma"
+   ],
+   "cifras": []
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cta",
+   "bloque": "cta",
+   "texto": "Guárdalo. Y mándaselo a ese que dice «si está chapada, está chapada».",
+   "claves": [
+    "Guárdalo",
+    "chapada"
+   ],
+   "cifras": []
+  }
+ ],
+ "frases": [
+  4,
+  6,
+  7,
+  4,
+  1,
+  3,
+  0,
+  4,
+  12,
+  2,
+  2,
+  9,
+  2,
+  5,
+  1,
+  2,
+  5,
+  7,
+  4,
+  4,
+  2,
+  6,
+  1,
+  4,
+  3,
+  4,
+  3,
+  4,
+  3,
+  3,
+  5,
+  6,
+  2,
+  3,
+  4,
+  3,
+  4,
+  1,
+  6,
+  3,
+  2
+ ]
+}

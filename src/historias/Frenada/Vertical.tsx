@@ -3,12 +3,12 @@
 import React from "react";
 import { interpolate, useCurrentFrame } from "remotion";
 import { Persona, Asegurador, Soga, POSE, porChapas, aparato, Destello, CADERA } from "../../piezas/kit";
-import { Pared, VV, IRENE, DANI, caer, Repisa, Contador, pasoAseg, Grande, COL, cl, type P } from "./comun";
+import { Pared, VV, IRENE, DANI, caer, Repisa, Contador, pasoAseg, Grande, COL, cl, V, type P } from "./comun";
 
 const XV = 330, PA = VV.cadera(VV.mos(3).y - 110);
 /** Repisa bajo la chapa 1: la blanda llega a los pies; la corta para antes. */
 export const PR = VV.cadera(VV.mos(2).y - 110), REP = 2150;
-const CAMR = { cx: 520, cy: 2100, z: 1.05 };
+const camR = () => ({ cx: V.cam.repisa.cx, cy: 2100, z: V.cam.repisa.z });
 
 /** Caída en la repisa: la cadera no baja de lo que permiten los pies sobre la repisa (golpe). */
 const enRepisa = (xa: number, k: number, dina: number, comba: number) => {
@@ -17,7 +17,7 @@ const enRepisa = (xa: number, k: number, dina: number, comba: number) => {
 };
 export const Vertical: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), fB = pal("blanda") ?? 40, fO = (pal("ojo") ?? d - 30) - 2, k = f - 8, s = caer(VV, XV, k, PA, 3, 1, 0.3);
-  const baja = interpolate(f, [fO, fO + 10], [0, 1], { ...cl, easing: (x) => x * x * (3 - 2 * x) });
+  const baja = interpolate(f, [fO, fO + 10], [0, 1], { ...cl, easing: (x) => x * x * (3 - 2 * x) }), CAMR = camR(), { cx: cxV, z: zV } = V.cam.vertical;
   if (baja >= 1) {
     const av = 0.5 + 0.5 * Math.sin((f - fO) / 2.2);
     return (
@@ -35,7 +35,7 @@ export const Vertical: React.FC<P> = ({ pal, d }) => {
   }
   return (
     <>
-      <Pared via={VV} cx={560} cy={PA.y + 260 + (CAMR.cy - PA.y - 260) * baja} z={1.05 + 0.1 * baja} sh={s.sh * 0.5}>
+      <Pared via={VV} cx={cxV + (CAMR.cx - 520) * baja} cy={PA.y + 260 + (CAMR.cy - PA.y - 260) * baja} z={zV + (CAMR.z + 0.05 - zV) * baja} sh={s.sh * 0.5}>
         <Asegurador via={VV} aspecto={DANI} {...s.aseg} alza={1} />
         <Soga pts={s.pts} />
         <Persona p={s.p} ang={k <= 0 ? POSE.agarreMira : s.ang} aspecto={IRENE} cara={k <= 0 ? "miedo" : "alivio"} rot={s.rot} />
@@ -48,7 +48,7 @@ export const Vertical: React.FC<P> = ({ pal, d }) => {
 export const RepisaE: React.FC<P> = () => {
   const f = useCurrentFrame(), k = f - 2, r = enRepisa(XV, k, 1, 0.3);
   const [f0] = [Array.from({ length: 80 }, (_, i) => i).find((i) => enRepisa(XV, i - 2, 1, 0.3).toca) ?? 30];
-  const g = f - f0, sh = g >= 0 && g < 8 ? Math.sin(g * 2.6) * 16 * (1 - g / 8) : 0;
+  const g = f - f0, sh = g >= 0 && g < 8 ? Math.sin(g * 2.6) * 16 * (1 - g / 8) : 0, CAMR = camR();
   return (
     <>
       <Pared via={VV} {...CAMR} sh={sh + r.s.sh * 0.4}>
@@ -66,7 +66,7 @@ export const RepisaE: React.FC<P> = () => {
 };
 export const Corta: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), fC = pal("corta") ?? 60, fB = pal("brusca") ?? 110, fP = pal("poca") ?? 140;
-  const ps = pasoAseg(f, 4, 22, XV, 470), k = f - (fC - 14), r = enRepisa(ps.x, k, 0.4, 0.05);
+  const ps = pasoAseg(f, 4, 22, XV, 470), k = f - (fC - 14), r = enRepisa(ps.x, k, 0.4, 0.05), CAMR = camR();
   const z = interpolate(f, [fB - 4, fB + 10], [CAMR.z, 1.0], cl), cy = interpolate(f, [fB - 4, fB + 10], [CAMR.cy, 2200], cl);
   return (
     <>

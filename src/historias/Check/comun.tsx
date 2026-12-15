@@ -3,7 +3,8 @@
 import React from "react";
 import { AbsoluteFill, interpolate } from "remotion";
 import { Mosqueton } from "../Mosqueton/Banco";
-export { Gym, VS, XA, DANI, IRENE } from "../Frenada/G3comun";
+export { Gym, VS, XA } from "../Frenada/G3comun";
+export { DANI_BASE as DANI, IRENE_BASE as IRENE } from "../Frenada/comun";
 export const T = "#050B14", F = "Bricolage Grotesque, Figtree, sans-serif", ROJO = "#E5483B", VERDE = "#2FB36B", AMA = "#FFC83D", CUERDA = "#F07A2E";
 export const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 export type P = { e: any; d: number; pal: (w: string) => number | undefined };

@@ -1,0 +1,86 @@
+{
+ "id": "E41B",
+ "titulo": "Factor de caída (versión nueva para reel de prueba)",
+ "nicho": "escalada",
+ "plantilla": "Factor",
+ "verificado": true,
+ "fuentes": [
+  "https://www.petzl.com/INT/en/Sport/Fall-factor-and-impact-force---theory (la severidad no depende de lo que caes sino del factor; factor entre 0 y 2 en escalada; caso 2 m de cuerda y 4 m de caída = 2)",
+  "https://www.petzl.com/INT/en/Operators/Forces-at-work-in-a-real-fall (rocódromo ≈ 0,3 y allí el peligro principal es el suelo; factor 1 al salir de la reunión; el primer punto tras la reunión debe ser sólido)"
+ ],
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "gancho",
+   "texto": "Te caes dos metros y te frena en seco. Tu compañero cae diez y le frena suave. ¿Cómo puede ser?"
+  },
+  {
+   "tipo": "texto",
+   "visual": "donde",
+   "texto": "Tú, recién salido de la reunión. Él, a mitad de vía."
+  },
+  {
+   "tipo": "texto",
+   "visual": "cuerda",
+   "texto": "No es lo que caes: es la cuerda que te frena. Tú, un metro. Él, veinte."
+  },
+  {
+   "tipo": "texto",
+   "visual": "muelle",
+   "texto": "La cuerda es un muelle: cuanta más hay, más suave te para."
+  },
+  {
+   "tipo": "texto",
+   "visual": "factor",
+   "texto": "Divide la caída entre la cuerda. Tú: dos. Él: medio. Y dos es lo peor en escalada."
+  },
+  {
+   "tipo": "texto",
+   "visual": "seguro",
+   "texto": "Por eso, al salir de la reunión, chapa cuanto antes."
+  },
+  {
+   "tipo": "texto",
+   "visual": "rocodromo",
+   "texto": "¿Y en el rocódromo? El factor suele ser bajo: lo que pega es el suelo. Así que en las primeras chapas, que quien asegura te lleve corto."
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cierre",
+   "texto": "Guárdalo, y mándaselo a quien te asegura."
+  }
+ ],
+ "frases": [
+  4,
+  7,
+  4,
+  4,
+  3,
+  11,
+  4,
+  8,
+  7,
+  7,
+  1,
+  2,
+  1,
+  1,
+  5,
+  3,
+  8,
+  7,
+  1,
+  1,
+  1,
+  1,
+  9,
+  7,
+  5,
+  4,
+  6,
+  3,
+  3,
+  11
+ ],
+ "tipo_publicacion": "trial"
+}

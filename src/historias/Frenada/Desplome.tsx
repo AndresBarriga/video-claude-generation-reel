@@ -4,7 +4,7 @@ import React from "react";
 import { interpolate, useCurrentFrame } from "remotion";
 import { Persona, Asegurador, Soga, POSE, porChapas, aparato, resbala, Polvo, Destello, bucle } from "../../piezas/kit";
 import { Envio } from "../../piezas/kit/Montaje";
-import { Pared, VD, IRENE, DANI, caer, Tiza, Contador, pasoAseg, Grande, COL, F, cl, type P } from "./comun";
+import { Pared, VD, IRENE, DANI, caer, Tiza, Contador, pasoAseg, Grande, COL, F, cl, V, type P } from "./comun";
 
 export const P0 = VD.cadera(VD.mos(3).y - 110);
 export const XD = 1180;
@@ -21,23 +21,24 @@ const Agarrada: React.FC<{ f: number; xa?: number; mira?: boolean; dy?: number }
     </>
   );
 };
-const CAM0 = { cx: P0.x + 70, cy: P0.y + 10, z: 1.85 };
+/** Cámara del gancho: empieza en z0 y termina en z1 (en la base, quieta en 1,85). */
+const cam0 = (fin = false) => ({ cx: P0.x + 70 + V.cam.ganchoDx, cy: P0.y + 10, z: V.cam.gancho[fin ? 1 : 0] });
 
-export const Gancho: React.FC<P> = () => {
-  const f = useCurrentFrame();
+export const Gancho: React.FC<P> = ({ d }) => {
+  const f = useCurrentFrame(), a = cam0(), t = interpolate(f, [0, d], [0, 1], cl), z = a.z + (cam0(true).z - a.z) * t;
   return (
     <>
-      <Pared via={VD} {...CAM0}><Agarrada f={f} /></Pared>
+      <Pared via={VD} cx={a.cx} cy={a.cy} z={z}><Agarrada f={f} /></Pared>
       <Grande t={"EL PEOR SITIO\nPARA CAERTE"} top={1190} k={12} tam={100} />
     </>
   );
 };
 export const Suelta: React.FC<P> = ({ pal }) => {
   const f = useCurrentFrame(), k = f - 3, s = caer(VD, XD, k, P0, I, 1, 0.3), fM = pal("mejor") ?? 40;
-  const t = interpolate(f, [0, 26], [0, 1], { ...cl, easing: (x) => 1 - (1 - x) ** 3 });
+  const t = interpolate(f, [0, 26], [0, 1], { ...cl, easing: (x) => 1 - (1 - x) ** 3 }), C0 = cam0(true), { cx: cxF, z: zF } = V.cam.suelta;
   return (
     <>
-      <Pared via={VD} cx={CAM0.cx + (1010 - CAM0.cx) * t} cy={CAM0.cy + (VD.mos(I).y + 300 - CAM0.cy) * t} z={CAM0.z + (1.0 - CAM0.z) * t} sh={s.sh * 0.5}>
+      <Pared via={VD} cx={C0.cx + (cxF - C0.cx) * t} cy={C0.cy + (VD.mos(I).y + 300 - C0.cy) * t} z={C0.z + (zF - C0.z) * t} sh={s.sh * 0.5}>
         <Asegurador via={VD} aspecto={DANI} {...s.aseg} alza={1} />
         <Soga pts={s.pts} />
         <Persona p={s.p} ang={k <= 0 ? POSE.agarreMira : s.ang} aspecto={IRENE} cara={k <= 0 ? "miedo" : s.cara} rot={s.rot} />
@@ -59,13 +60,13 @@ export const Desplome: React.FC<P> = ({ pal }) => {
   const s = seca ? s2 : s1;
   return (
     <>
-      <Pared via={VD} cx={1010} cy={VD.mos(I).y + 330} z={1.0} sh={s.sh * 0.6 + (golpeK >= 0 && golpeK < 8 ? Math.sin(golpeK * 2.6) * 12 * (1 - golpeK / 8) : 0)}>
+      <Pared via={VD} cx={V.cam.desplome.cx} cy={VD.mos(I).y + 330} z={V.cam.desplome.z} sh={s.sh * 0.6 + (golpeK >= 0 && golpeK < 8 ? Math.sin(golpeK * 2.6) * 12 * (1 - golpeK / 8) : 0)}>
         <Asegurador via={VD} aspecto={DANI} {...(seca ? s2.aseg : { ...s1.aseg, x: ps.x })} paso={seca ? 0 : ps.paso} alza={1} />
         <Soga pts={seca ? porChapas(VD, aparato(VD, XD, s2.aseg.dy), I + 1, p2, { comba: 6 }) : s1.pts} />
         <Persona p={seca ? p2 : s1.p} ang={seca ? s2.ang : k1 <= 0 ? POSE.agarreMira : s1.ang} aspecto={IRENE} cara={seca ? (golpeK >= 0 ? "dolor" : "miedo") : k1 <= 0 ? "miedo" : "alivio"} rot={s.rot} />
         {golpeK >= 0 && <><Destello x={xMuro + 70} y={p2.y + 10} k={golpeK} r={130} color={COL.amarillo} /><Polvo x={xMuro + 40} k={golpeK} suelo={p2.y + 30} /></>}
       </Pared>
-      {rew >= 0 && <div style={{ position: "absolute", inset: 0, background: "rgba(61,123,224,.18)" }}><div style={{ position: "absolute", right: 70, top: 380, fontFamily: F, fontWeight: 900, fontSize: 110, color: "#fff", WebkitTextStroke: `10px ${COL.tinta}`, paintOrder: "stroke fill" }}>◀◀</div></div>}
+      {rew >= 0 && <div style={{ position: "absolute", inset: 0, background: V.cam.rew }}><div style={{ position: "absolute", right: 70, top: 380, fontFamily: F, fontWeight: 900, fontSize: 110, color: "#fff", WebkitTextStroke: `10px ${COL.tinta}`, paintOrder: "stroke fill" }}>◀◀</div></div>}
       <Contador n={1} k={f + 6} />
       {!seca && rew < 0 && <Grande t="BLANDA ✓" top={1260} k={f - fB + 2} tam={100} fondo={COL.verde} color="#fff" />}
       {seca && <Grande t="SECA ✗" top={1260} k={k2 + 2} tam={100} fondo={COL.rojo} color="#fff" />}
@@ -75,7 +76,7 @@ export const Desplome: React.FC<P> = ({ pal }) => {
 export const Cta: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), fM = pal("mándaselo") ?? d - 70, vuelve = bucle(f, d, 18);
   const asiente = f > 20 && f < 60 ? Math.sin((f - 20) / 40 * Math.PI * 4) * 5 : 0;
-  const z = 1.05 + (CAM0.z - 1.05) * vuelve, cx = 1010 + (CAM0.cx - 1010) * vuelve, cy = VD.mos(I).y + 250 + (CAM0.cy - VD.mos(I).y - 250) * vuelve;
+  const C0 = cam0(), z = 1.05 + (C0.z - 1.05) * vuelve, cx = 1010 + (C0.cx - 1010) * vuelve, cy = VD.mos(I).y + 250 + (C0.cy - VD.mos(I).y - 250) * vuelve;
   return (
     <>
       <Pared via={VD} cx={cx} cy={cy} z={z}><Agarrada f={f} mira dy={asiente} /></Pared>

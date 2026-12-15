@@ -4,7 +4,7 @@
 import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
 import { Destello, Chip, Pasos } from "../../piezas/kit";
-import { Svg, clamp, golpe, suave, type P, ROJO, VERDE, CintaF, ParedCerca, CuerdaM, abajoDe, Rot } from "./comun";
+import { Svg, clamp, golpe, suave, type P, ROJO, VERDE, CintaF, ParedCerca, CuerdaM, abajoDe, Rot, T } from "./comun";
 
 const Detras: React.FC<{ d: string }> = ({ d }) => <g><CuerdaM d={d} /><path d={d} stroke="#050B14" strokeWidth={52} fill="none" strokeLinecap="round" opacity={0.32} /></g>;
 export const BackClip: React.FC<P> = ({ d, pal }) => {
@@ -12,16 +12,16 @@ export const BackClip: React.FC<P> = ({ d, pal }) => {
   const fEl = pal("tramo") ?? 50, fRev = pal("revés") ?? 150, fCae = pal("caer") ?? 165, fSal = (pal("salirse") ?? 215) - 2;
   const bien = f >= fEl && f < fRev, back = !bien, falla = f >= fRev;
   const baja = falla ? suave((f - fCae) / Math.max(1, fSal - fCae)) : 0, fuera = f - fSal;
-  const cinta = { x: 470, y: -150, puerta: "der" as const, giro: -6 + (falla && fuera <= 0 ? 26 * baja : 0) + (fuera > 0 ? Math.sin(fuera * 0.45) * 16 * Math.exp(-fuera / 26) : 0),
+  const cinta = { x: 470, y: -150, puerta: "der" as const, giro: -6 + (falla && fuera <= 0 ? T.cam.backGiro * baja : 0) + (fuera > 0 ? Math.sin(fuera * T.cam.balanceo[1]) * T.cam.balanceo[0] * Math.exp(-fuera / T.cam.balanceo[2]) : 0),
     abreAbajo: fuera > 0 ? Math.max(0, 1 - fuera / 8) : suave((baja - 0.55) / 0.4), haloAbajo: fuera > 0 ? undefined : bien ? VERDE : ROJO };
   const ab = abajoDe(cinta), th = (-58 + 128 * baja) * Math.PI / 180, L = 1150;
   const ase = `M${ab.x - 170} 2300 Q${ab.x - 120} ${ab.y + 420} ${ab.x - 4} ${ab.y + 44}`;
   const arnes = `M${ab.x - 4} ${ab.y + 44} Q${ab.x + 60} ${ab.y - 40} ${ab.x + 30 + Math.cos(th) * L} ${ab.y + 30 + Math.sin(th) * L}`;
-  const z = interpolate(f, [0, fEl, fRev, d], [1.35, 1.5, 1.45, 1.65], clamp), sh = golpe(f, fSal, 16);
+  const z = interpolate(f, [0, fEl, fRev, d], T.cam.backZoom, clamp), sh = golpe(f, fSal, 16);
   const k1 = interpolate(f, [fEl + 4, fEl + 12], [0, 1], clamp);
   return (
     <AbsoluteFill style={{ transform: `translate(${sh}px, 0)` }}>
-      <Svg><g transform={`translate(540 980) scale(${z}) translate(${-(ab.x + 60)} ${-(ab.y - 40)})`}>
+      <Svg><g transform={`translate(${540 + T.cam.backDx} 980) scale(${z}) translate(${-(ab.x + 60)} ${-(ab.y - 40)})`}>
         <ParedCerca seed="bc" />
         {fuera <= 0 ? <>
           {bien ? <Detras d={ase} /> : <Detras d={arnes} />}

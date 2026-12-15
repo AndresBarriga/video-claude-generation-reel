@@ -3,7 +3,7 @@
 import React from "react";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { Destello, Sello } from "../../piezas/kit";
-import { Svg, clamp, golpe, suave, type P, ROJO, VERDE } from "../Cinta/comun";
+import { Svg, clamp, golpe, suave, type P, ROJO, VERDE, T } from "../Cinta/comun";
 import { CintaF, ParedCerca, CuerdaM, abajoDe } from "../Cinta/Macro";
 import { Flecha, Rot } from "../Cinta/Bien";
 
@@ -11,7 +11,7 @@ const S = 0.5, C1 = { x: 300, y: 860 }, C2 = { x: 760, y: 300 };
 export const Regla: React.FC<P> = ({ d, pal }) => {
   const f = useCurrentFrame(), { fps } = useVideoConfig();
   const fPu = pal("puerta") ?? 30, fCo = pal("contrario") ?? 64, fVa = pal("vas") ?? 111, fIz = pal("izquierda") ?? 160;
-  const v1 = spring({ frame: f - fCo, fps, config: { damping: 9, stiffness: 160 } }), v2 = spring({ frame: f - fCo - 9, fps, config: { damping: 9, stiffness: 160 } });
+  const v1 = spring({ frame: f - fCo, fps, config: T.cam.reglaMuelle }), v2 = spring({ frame: f - fCo - 9, fps, config: T.cam.reglaMuelle });
   const tir = f - (fIz + 12), jerk = tir >= 0 ? Math.sin(tir * 0.9) * 8 * Math.exp(-tir / 7) : 0;
   const cinta = (c: { x: number; y: number }, v: number, lado: "der" | "izq") => {
     const bien = v > 0.5, puerta = (bien ? (lado === "der" ? "izq" : "der") : lado) as "izq" | "der", col = f < fPu ? undefined : bien ? VERDE : ROJO;
@@ -21,7 +21,7 @@ export const Regla: React.FC<P> = ({ d, pal }) => {
   const flip = (v: number) => `scale(${Math.abs(Math.cos(Math.min(1, v) * Math.PI)) * 0.85 + 0.15} 1)`, comba = tir >= 0 ? 0 : 40;
   return (
     <AbsoluteFill style={{ transform: `translate(${golpe(f, fIz + 12, 12)}px, 0)` }}>
-      <Svg><g transform={`translate(0 ${interpolate(f, [0, d], [50, -20], clamp)})`}>
+      <Svg><g transform={`translate(0 ${interpolate(f, [0, d], T.cam.reglaDeriva, clamp)})${T.cam.reglaEscala !== 1 ? ` translate(540 900) scale(${interpolate(f, [0, d], [1, T.cam.reglaEscala], clamp)}) translate(-540 -900)` : ""}`}>
         <g transform="translate(540 900) scale(0.62) translate(-540 -900)"><ParedCerca seed="rg" /></g>
         <CuerdaM d={`M230 2000 Q${230 + comba} 1600 ${pa.x} ${pa.y + 22}`} w={24} corre={f * 6} />
         <g transform={`translate(${C1.x} 0) ${flip(v1)} translate(${-C1.x} 0)`}><CintaF {...a} /></g>
