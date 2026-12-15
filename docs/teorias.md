@@ -39,3 +39,10 @@ Antes: codificar `tema`, `molde_gancho`, `f0`, `titular_f0` y `cta` **sin mirar 
 - Datos (`maestra.csv`, reels normales, n = 29, Spearman): vistas ~ % visto +0,27 · vistas ~ skip −0,38 · vistas ~ duración +0,48 (los largos que retienen llegan más). Con seguidores/1K el % visto daba −0,09 (T11): son dos palancas distintas.
 - Caso: Hitos (E107) skip 25 % pero % visto 37 % (21 s de 56) y el alcance se aplanó la primera noche; los de más alcance están en 55–66 %.
 - Regla que sale (manual §4): gancho cada 6–10 s, empezar al 70 %, nada lineal. Se comprueba con los 4 próximos vídeos: % visto ≥ 55 % y alcance a 48 h frente a la mediana.
+
+## Lectura 15-dic (API, 12–40 h)
+- **E108 Físico** (17 h): 21.480 vistas · skip 39 % · **888 guardados = 41/1K (récord de la cuenta; E64 era 13/1K)** · 234 envíos (11/1K). El arranque echa (skip alto) pero quien se queda lo guarda como plan de entreno. Seguidores: pedir a Muse.
+- **Pruebas rehechas (trial)**: E41B 1.893 vistas (skip 28 %), E83B 1.446 (skip 35 %, 0 guardados), E59S 2.148, E90B 2.300, E3B 223. **Desde el 11-dic todas las versiones nuevas se quedan en ~2.000** aunque el original nunca se hubiera rehecho (E41, E83) y aunque el skip sea bueno (E41B 28 %). Las primeras (E59R 49k, E64R 33k, E79R 18k, 9–10 dic) sí funcionaron. Hipótesis: Instagram reconoce la versión nueva como el mismo contenido, o los reels de prueba de esta cuenta reciben menos reparto. **Parar las versiones rehechas** hasta tener una prueba que lo aclare. (Actualiza T10.)
+- **E106 Antebrazos** (prueba de apertura): 4.954 vistas, skip 40,5 % frente al 33,9 % de E82 → la apertura «sujeto grande + cifra» no bajó el skip. T14 baja.
+- **E107 Hitos** (36 h): 27.399 vistas · skip 25 % · guardados 2,2/1K · envíos 3,6/1K: alcance sí, conversión no (T17).
+- **E110 Botas (colab)** (12 h): 5.228 vistas · skip 38 % · guardados 4,4/1K.
