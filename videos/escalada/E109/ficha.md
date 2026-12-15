@@ -1,5 +1,5 @@
 # E109 · Dónde te pones al asegurar (v4, 15-dic)
-Final: 45,2 s (v8), voz de Danny, qa-final OK. Gancho «Este paso atrás que das para verlo mejor… él lo paga en metros» (al 70 %, desenlace guardado), bucle «aún falta lo peor, ahora te lo enseño» (s 9 → golpe s 35), caída guiada en el porteo, DAV 58 % (sin descuelgues), lámina de 3 reglas y final que enlaza con el F0.
+Final: 46,0 s (v10, con promesa explícita), voz de Danny, qa-final OK. Gancho «Este paso atrás que das para verlo mejor… él lo paga en metros» (al 70 %, desenlace guardado), bucle «aún falta lo peor, ahora te lo enseño» (s 9 → golpe s 35), caída guiada en el porteo, DAV 58 % (sin descuelgues), lámina de 3 reglas y final que enlaza con el F0.
 
 ## Pie
 Dar un paso atrás «para verlo mejor» parece prudente. En las primeras chapas es justo lo contrario: cada paso es cuerda de más, y lo que sobra es suelo.
