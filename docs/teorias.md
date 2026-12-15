@@ -46,5 +46,5 @@ Antes: codificar `tema`, `molde_gancho`, `f0`, `titular_f0` y `cta` **sin mirar 
 - **E106 Antebrazos** (prueba de apertura): 4.954 vistas, skip 40,5 % frente al 33,9 % de E82 → la apertura «sujeto grande + cifra» no bajó el skip. T14 baja.
 - **E107 Hitos** (36 h): 27.399 vistas · skip 25 % · guardados 2,2/1K · envíos 3,6/1K: alcance sí, conversión no (T17).
 - **E110 Botas (colab)** (12 h): 5.228 vistas · skip 38 % · guardados 4,4/1K.
-- **E108 seguidores (Muse, 15-dic): 55 en ~21.500 vistas = 2,6/1K** pese a 41 guardados/1K. **Los guardados solo predicen seguidores cuando quien guarda es el público de la cuenta**: el de fitness guarda el plan y no sigue una cuenta de seguridad en escalada. T11 se matiza: guardados/1K vale para temas de escalada, no para formatos de otro nicho. Serie «entrena como un escalador»: no, salvo como alcance puntual.
+- **E108 seguidores (Muse, 15-dic): 55 en ~21.500 vistas = 2,6/1K** pese a 41 guardados/1K. Hipótesis (Andrés, no regla): se guarda porque la gente quiere repetir el entreno, no porque le interese la cuenta; guardar por utilidad para uno mismo no implica seguir. A vigilar en T11 con más casos de rutinas.
 - **E110 Botas (colab @sistemacima): mal** (Andrés). Tema de refilón y arranque sin riesgo (skip 38 %).
