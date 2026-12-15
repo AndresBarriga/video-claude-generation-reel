@@ -168,19 +168,11 @@
    "nombre": "golpe",
    "inicio": {
     "escena": "golpe",
-    "palabra": "pared…"
+    "palabra": "pared."
    },
    "duracion": 0.4,
-   "volumen": 0.8,
+   "volumen": 0.55,
    "ignoraSilencio": true
-  },
-  {
-   "nombre": "zas",
-   "inicio": {
-    "escena": "lamina"
-   },
-   "duracion": 0.4,
-   "volumen": 0.35
   },
   {
    "nombre": "clic",
@@ -195,7 +187,7 @@
    "silencio": true,
    "inicio": {
     "escena": "golpe",
-    "palabra": "pared…",
+    "palabra": "pared.",
     "mas": -0.45
    },
    "duracion": 0.55

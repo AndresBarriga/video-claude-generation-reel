@@ -86,16 +86,18 @@
    "claves": [
     "pasos,",
     "caída."
-   ]
+   ],
+   "pausa": 0.3
   },
   {
    "tipo": "texto",
    "visual": "golpe",
-   "texto": "¿Y si te quedas atrás? Te arrastra contra la pared… y el golpe, para ti.",
+   "texto": "¿Y si te quedas atrás? Te arrastra contra la pared. Y el golpe… te lo llevas tú.",
    "claves": [
     "arrastra",
-    "golpe,"
-   ]
+    "golpe…"
+   ],
+   "pausa": 0.6
   },
   {
    "tipo": "cierre",
