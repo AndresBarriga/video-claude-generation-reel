@@ -11,8 +11,8 @@
     "Climbing.com: Sheftel, 5.14a (8b+) a los 59.",
     "S. Davis (stephdavis.co/?p=12936): Sheftel operado de cadera (resurfacing).",
     "PlanetMountain (2025): Ian Elliott, primer 7c (Call of Duty, Coolum Cave) en oct-2020 a los 68; empezó a mediados de los 50.",
-    "CDC (Older Adult Falls): 1 de cada 4 mayores de 65 se cae al año; ~36 M de caídas al año en EE. UU.; >95 % de fracturas de cadera por caída.",
-    "Araújo et al., Eur J Prev Cardiol 2012 (PubMed 23242910): prueba sentarse-levantarse, 2.002 adultos de 51-80 años, 6,3 años; < 8 puntos, ~doble de mortalidad."
+    "CDC: 1 de cada 4 mayores de 65 se cae al año (EE. UU.; meta-análisis mundial 26,5 %); >95 % de fracturas de cadera por caída. Los 36 M son caídas/año en EE. UU., no personas: no se usan.",
+    "Araújo et al., Eur J Prev Cardiol 2012 (PubMed 23242910): 2.002 adultos de 51-80 años, 6,3 años; HR ajustados frente a 8-10: 0-3 → 5,44; 3,5-5,5 → 3,44; 6-7,5 → 1,84. NO decir «menos de 8 = doble». −1 por apoyo, en bajar y en subir (5+5)."
   ],
   "cola": 2.0,
   "bucles": {
@@ -75,7 +75,7 @@
         "L3"
       ],
       "pausa": 0.3,
-      "cambio": "rejilla de 4: cae 1 (rótulo 36 M de caídas/año, EE. UU.)"
+      "cambio": "rejilla de 4: cae 1 (rótulo «1 de cada 4»)"
     },
     {
       "tipo": "texto",
@@ -105,13 +105,13 @@
     {
       "tipo": "texto",
       "visual": "prueba",
-      "texto": "¿Cuántos años tiene tu cuerpo de verdad? Siéntate en el suelo y levántate sin manos. Cada apoyo, un punto menos. Con menos de ocho, en un estudio de dos mil personas… el doble de riesgo de morir.",
+      "texto": "¿Cuántos años tiene tu cuerpo de verdad? Siéntate en el suelo y levántate sin manos. Cada apoyo, un punto menos. En un estudio de dos mil personas, con tres puntos o menos… más de cinco veces el riesgo de morir.",
       "claves": [
         "verdad?",
         "manos.",
         "punto",
-        "ocho,",
-        "doble"
+        "menos…",
+        "cinco"
       ],
       "cierra": [
         "L2"
@@ -119,7 +119,7 @@
       "abre": [
         "L4"
       ],
-      "cambio": "contador de puntos 10 → 9 → 8 sobre el personaje",
+      "cambio": "contador 10 → … en las dos fases (bajar: 5, subir: 5), −1 por apoyo",
       "pausa": 0.3
     },
     {
