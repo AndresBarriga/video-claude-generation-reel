@@ -82,9 +82,10 @@
   {
    "tipo": "texto",
    "visual": "arriba",
-   "texto": "Cuando ya va alto, cerca de la pared: a dos o tres pasos, fuera de su línea de caída.",
+   "texto": "Y cuando ya va alto, también cerca: a dos o tres pasos de la pared, fuera de su línea de caída.",
    "claves": [
-    "pasos,",
+    "también",
+    "pasos",
     "caída."
    ],
    "pausa": 0.3

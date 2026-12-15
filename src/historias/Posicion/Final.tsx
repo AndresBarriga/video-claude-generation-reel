@@ -64,7 +64,7 @@ export const PLamina: React.FC<P> = ({ d }) => {
       {f >= 24 && <Etiqueta texto="AQUÍ ✓" top={340} tam={110} desde={24} />}
     </AbsoluteFill>
   );
-  const R = [["SIN CHAPA", "no se asegura: manos a su cadera"], ["PRIMERAS CHAPAS", "pegado y un paso al lado"], ["YA ALTO", "cerca de la pared, fuera de su línea de caída"]];
+  const R = [["SIN CHAPA", "no se asegura: manos a su cadera"], ["PRIMERAS CHAPAS", "pegado y un paso al lado"], ["YA ALTO", "también cerca (2–3 pasos), fuera de su línea de caída"]];
   return (
     <AbsoluteFill style={{ background: "#F2ECE0", opacity: Math.min(1, (f - B) / 4) }}>
       <div style={{ position: "absolute", top: 250, width: 1080, textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 100, lineHeight: 1.05, color: "#050B14" }}>DÓNDE TE PONES<br />AL ASEGURAR</div>
