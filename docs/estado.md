@@ -18,12 +18,13 @@
 - **Dom 13**: Hitos «Ni la pongas ni la quites» (E107) vídeo del día (alcance, a sabiendas). Antebrazos «No es fuerza» (E106) como prueba vs E82: leer el miércoles a 72 h (skip, guardados, envíos).
 Replanificada con Andrés el 13-dic por la noche: **semana para sorprender** tras una semana mala y temas repetidos (caídas); más alcance de lo normal a sabiendas, medido por guardados y envíos. Si traen vistas y no seguidores, el lunes 21 se vuelve a seguridad.
 - **Lun 14 · cuerpo/reto** — «¿Tienes el físico de un escalador?» (E108, hecho). Prueba aparte: Fermín E83B (encargo, otra sesión).
-- **Mar 15 · compañero** — «Dónde te pones al asegurar» (E109, propuesta; favorito de Andrés).
-- **Mié 16 · cabeza** — serie «Escalada y cabeza» (Andrés 14-dic): «No es tu cabeza, es la vía que elegiste» (canal de flow de Csikszentmihalyi; verificar cita). Ojo: cabeza convierte poco hasta ahora (E72 3,6 seg/1K, skip 39 %): entrar con un «tú» y algo que hacer. + lectura de Antebrazos.
-- **Jue 17 · alcance** — «Tiene 80 años y escala más duro que tú» (favorito de Andrés; caso real verificado o se cambia por polea).
-- **Vie 18 · cuerpo** — «Tus músculos ya pueden. Tus dedos todavía no» (validado fuera; verificar plazos).
-- **Sáb 19 · compañero** — «En polea también llegas al suelo» (difícil pero pasa; verificar EN 892 y un caso).
-- **Dom 20 · compañero** — «La palabra que te puede tirar al suelo» (respaldo verificado).
+- **Mar 15 · compañero** — «Dónde te pones al asegurar» (E109 v8, hecho).
+- **Mié 16 · compañero** — «La palabra que te puede tirar al suelo» (AAC verificado; gancho «si-fallas-ahora»: «Gritó "¡tensa!". Su asegurador oyó otra cosa.»). Adelantado: cabeza convierte poco (Andrés 15-dic: esta semana, solo formatos ganadores).
+- **Jue 17 · técnica/cuerpo de escalador** — «Tus músculos ya pueden. Tus dedos todavía no» (formato «sintoma-no-es»; verificar plazos de adaptación de tendones). Nada de fitness genérico (E108: 2,6 seg/1K).
+- **Vie 18 · alcance** — «Tiene 80 años y escala más duro que tú» solo con caso real verificado; si no, «En polea también llegas al suelo».
+- **Sáb 19 · compañero** — «En polea también llegas al suelo» (verificar EN 892 y un caso) o el que no saliera el viernes.
+- **Dom 20 · libre** — el mejor de la cola según la lectura del miércoles (asegurador a 24 h).
+Recursos obligatorios en todos (lo aprendido 13–15 dic): algo en juego en la 1.ª frase · promesa explícita a los 3–6 s · bucle «ahora te lo enseño» que se cierra en el pago · nunca explicar lo ya visto · montaje rápido con contador si hay lista · lámina final para guardar · final que enlaza con el F0.
 Siguiente semana: tormenta, no te metas debajo del techo (alcance) · ¿quién puso la primera chapa? · mano plana · codo · mochila (E105) · desplome caderas · colaboración Sistema Cima (retrasada).
 Reserva: nudo al final de la cuerda por la puerta rocódromo/roca («en el rocódromo te sobra, en la roca no te llega», visto en @betaclimblab) · tus músculos ya pueden, tus dedos no · en polea también llegas al suelo · desplome: te cuelgan las caderas.
 Siguientes: leer la vía · factor de caída · llegas al nudo y no tocas el suelo.
