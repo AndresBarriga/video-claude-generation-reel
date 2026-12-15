@@ -116,7 +116,7 @@
    "nombre": "clic",
    "inicio": {
     "escena": "para",
-    "palabra": "portea,"
+    "palabra": "pórtealo,"
    },
    "duracion": 0.4,
    "volumen": 0.45
@@ -137,24 +137,6 @@
    },
    "duracion": 0.4,
    "volumen": 0.5
-  },
-  {
-   "nombre": "clic",
-   "inicio": {
-    "escena": "dav",
-    "palabra": "más…"
-   },
-   "duracion": 0.4,
-   "volumen": 0.45
-  },
-  {
-   "nombre": "clic",
-   "inicio": {
-    "escena": "dav",
-    "palabra": "lejos"
-   },
-   "duracion": 0.4,
-   "volumen": 0.45
   },
   {
    "nombre": "zas",
@@ -186,7 +168,7 @@
    "nombre": "golpe",
    "inicio": {
     "escena": "golpe",
-    "palabra": "pared"
+    "palabra": "pared…"
    },
    "duracion": 0.4,
    "volumen": 0.8,
@@ -213,10 +195,19 @@
    "silencio": true,
    "inicio": {
     "escena": "golpe",
-    "palabra": "pared",
+    "palabra": "pared…",
     "mas": -0.45
    },
    "duracion": 0.55
+  },
+  {
+   "nombre": "vibra",
+   "inicio": {
+    "escena": "peor",
+    "palabra": "peor."
+   },
+   "duracion": 0.4,
+   "volumen": 0.45
   }
  ]
 }

@@ -2,7 +2,8 @@
 import React from "react";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { sistemaCaida, Soga, Persona, Partida, POSE, REPARTO, aparato } from "../../piezas/kit";
-import { VIA, MURO, CERCA, LEJOS, AG, Plano, Aseg, Ella, Etiqueta, clamp, conMano, type P } from "./comun";
+import { VIA, MURO, CERCA, LEJOS, AG, Plano, Aseg, Ella, Etiqueta, clamp, conMano, nudo, type P } from "./comun";
+import { Escena } from "./Gancho";
 
 // 4 · «¿Y pegado del todo? Tampoco: te cae encima. Un paso al lado.» Vista cenital bien dibujada: pared con presas y
 //      cintas, línea de caída (sombra), asegurador visto desde arriba con su cuerda; huellas del paso al lado.
@@ -57,48 +58,42 @@ export const PPegado: React.FC<P> = ({ d, pal }) => {
   );
 };
 
-// 5 · «Antes de la primera chapa no se asegura: se para. Manos a la cadera y a la espalda, para que caiga de pie.»
+// 5 · «Y lo que casi nadie hace: antes de la primera chapa, no asegures. Pórtealo, manos a su cadera.»
+//      La cuerda sigue atada a ella y pasa por el aparato (floja, en el suelo): no se asegura, se portea.
 export const PPara: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fM = pal("manos") ?? Math.round(d * 0.45);
+  const f = useCurrentFrame(), fP = pal("pórtealo,") ?? Math.round(d * 0.6), fM = pal("cadera.") ?? Math.round(d * 0.8);
   const p = VIA.cadera(VIA.suelo - 1.65 * 170), b = { x: p.x - 60, y: VIA.pie };
-  const sube = interpolate(f, [fM - 6, fM + 6], [0, 1], clamp);
+  const sube = interpolate(f, [fP - 6, fP + 6], [0, 1], clamp);
   const base = { ...POSE.pie, torso: -6, cabeza: -34 };
   const ang = conMano({ ...base, brazoB: [100 + 60 * sube, 140 + 30 * sube] }, (p.x - 14 - b.x) * sube + 40 * (1 - sube), (p.y - 30 - b.y) * sube - 60 * (1 - sube));
+  const k = nudo(p), ap = { x: b.x + 22, y: b.y + 6 };
   return (
     <AbsoluteFill>
       <Plano cx={p.x - 40} cy={p.y + 60} z={1.6}>
+        <Soga pts={[ap, { x: ap.x - 40, y: VIA.suelo - 8 }, { x: (ap.x + k.x) / 2 + 30, y: VIA.suelo - 8 }, k]} />
         <Persona p={b} ang={ang} aspecto={REPARTO.el} cara="serio" />
         <Ella p={p} ang={AG} cara="esfuerzo" />
       </Plano>
-      <Etiqueta texto="SIN CHAPA: SE PORTEA" top={340} tam={84} desde={0} />
-      {f >= fM && <Etiqueta texto="MANOS HACIA SU CADERA" top={1700} tam={66} desde={fM} />}
+      {f < fP ? <Etiqueta texto="LO QUE CASI NADIE HACE" top={340} tam={70} desde={0} /> : <Etiqueta texto="SIN CHAPA: SE PORTEA" top={340} tam={84} desde={fP} />}
+      {f >= fM && <Etiqueta texto="MANOS A SU CADERA" top={1700} tam={66} desde={fM} />}
     </AbsoluteFill>
   );
 };
 
-// 6 · Estudio DAV (161 accidentes, 31 rocódromos, 2012-2013): 58 % de las caídas al suelo, por asegurar mal; fallos que
-//      más salen (sin %): cuerda floja de más, lejos de la pared, diferencia de peso, falta de atención.
+// 6 · «Un estudio alemán: más de la mitad de las caídas al suelo en rocódromos, por asegurar mal.»
+//      DAV 2012-2013 (161 accidentes, 31 rocódromos): 58 % de las caídas al suelo (sin descuelgues), por asegurar mal.
+//      Cifra grande contándose + la caída al suelo (asegurador lejos) debajo.
 export const PDav: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fL = pal("fallos") ?? Math.round(d * 0.5), fC = pal("más…") ?? Math.round(d * 0.65), fP = pal("lejos") ?? Math.round(d * 0.85);
-  const n = Math.round(interpolate(f, [6, Math.min(fL - 6, d * 0.4)], [0, 58], clamp));
-  const lista = f >= fL - 4;
-  const fila = (t: string, on: boolean, i: number) => <div key={i} style={{ display: "flex", alignItems: "center", gap: 22, padding: "14px 26px", marginBottom: 16, borderRadius: 20, background: on ? "#FFE16A" : "rgba(255,255,255,.06)", border: `6px solid ${on ? "#050B14" : "rgba(255,255,255,.15)"}`, color: on ? "#050B14" : "#8E99A8", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 60, transform: `translateX(${interpolate(f, [fL - 4 + i * 3, fL + 4 + i * 3], [80, 0], clamp)}px)`, opacity: interpolate(f, [fL - 4 + i * 3, fL + 2 + i * 3], [0, 1], clamp) }}><span style={{ fontSize: 50 }}>{on ? "▶" : "·"}</span>{t}</div>;
+  const f = useCurrentFrame(), fM = pal("mal.") ?? Math.round(d * 0.85);
+  const n = Math.round(interpolate(f, [4, Math.max(10, fM - 4)], [0, 58], clamp));
   return (
-    <AbsoluteFill style={{ background: "#1B2430" }}>
-      <div style={{ position: "absolute", top: 300, width: 1080, textAlign: "center", fontFamily: "Figtree", fontWeight: 700, fontSize: 34, color: "#C9D2DE" }}>ESTUDIO DAV · 161 accidentes · 31 rocódromos (2012–2013)</div>
-      {!lista ? <>
-        <div style={{ position: "absolute", top: 380, width: 1080, textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 64, color: "#fff" }}>De cada 100 caídas al suelo…</div>
-        <div style={{ position: "absolute", left: 170, top: 480, width: 740, display: "grid", gridTemplateColumns: "repeat(10, 1fr)", gap: 12 }}>
-          {Array.from({ length: 100 }, (_, i) => <div key={i} style={{ height: 56, borderRadius: 28, background: i < n ? "#E5483B" : "#3A4656", border: "4px solid #050B14", transform: `scale(${i < n ? 1 : 0.85})` }} />)}
-        </div>
-        <div style={{ position: "absolute", top: 1150, width: 1080, textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, color: "#fff" }}><span style={{ fontSize: 130, color: "#FF6B5B" }}>{n}</span><span style={{ fontSize: 60 }}> por asegurar mal</span></div>
-      </> : <>
-        <div style={{ position: "absolute", top: 400, width: 1080, textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 64, color: "#fff" }}>Fallos que más salen</div>
-        <div style={{ position: "absolute", left: 110, right: 110, top: 540 }}>
-          {fila("cuerda floja de más", f >= fC, 0)}{fila("lejos de la pared", f >= fP, 1)}{fila("diferencia de peso", false, 2)}{fila("falta de atención", false, 3)}
-        </div>
-        <div style={{ position: "absolute", top: 1200, width: 1080, textAlign: "center", fontFamily: "Figtree", fontWeight: 700, fontSize: 36, color: "#8E99A8" }}>(fallos que no dependen del aparato; el estudio no da %)</div>
-      </>}
+    <AbsoluteFill>
+      <Escena k={f - 8} x={LEJOS} cx={440} cy={2050} z={0.95} />
+      <AbsoluteFill style={{ background: "linear-gradient(rgba(5,11,20,.92) 0%, rgba(5,11,20,.75) 34%, rgba(5,11,20,0) 52%)" }} />
+      <div style={{ position: "absolute", top: 300, width: 1080, textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 62, color: "#fff" }}>de las caídas al suelo</div>
+      <div style={{ position: "absolute", top: 380, width: 1080, textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 250, lineHeight: 1, color: "#FF6B5B" }}>{n} %</div>
+      <div style={{ position: "absolute", top: 640, width: 1080, textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 64, color: "#fff" }}>por asegurar mal</div>
+      <div style={{ position: "absolute", top: 740, width: 1080, textAlign: "center", fontFamily: "Figtree", fontWeight: 700, fontSize: 36, color: "#C9D2DE" }}>DAV · 161 accidentes en 31 rocódromos (2012–2013)</div>
     </AbsoluteFill>
   );
 };

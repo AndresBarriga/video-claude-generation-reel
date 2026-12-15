@@ -26,7 +26,7 @@
   {
    "tipo": "texto",
    "visual": "rebobina",
-   "texto": "Cuanto más te alejas, más cuerda queda entre tú y la primera chapa. Y en las primeras chapas, lo que sobra es suelo.",
+   "texto": "Cada paso atrás, más cuerda hasta la primera chapa. Y aquí abajo, lo que sobra… es suelo.",
    "claves": [
     "cuerda",
     "suelo."
@@ -34,8 +34,17 @@
   },
   {
    "tipo": "texto",
+   "visual": "peor",
+   "texto": "Y aún falta lo peor. Ahora te lo enseño.",
+   "claves": [
+    "peor.",
+    "enseño."
+   ]
+  },
+  {
+   "tipo": "texto",
    "visual": "partida",
-   "texto": "Es como soltar correa a un perro que ya está corriendo: el tirón llega más tarde… y más abajo.",
+   "texto": "Como soltar correa a un perro que ya corre: el tirón llega tarde… y abajo.",
    "claves": [
     "perro",
     "tirón",
@@ -54,39 +63,38 @@
   {
    "tipo": "texto",
    "visual": "para",
-   "texto": "Antes de la primera chapa no se asegura: se portea, con las manos hacia su cadera, para que caiga de pie.",
+   "texto": "Y lo que casi nadie hace: antes de la primera chapa, no asegures. Pórtealo, manos a su cadera.",
    "claves": [
-    "portea,",
-    "manos"
+    "nadie",
+    "pórtealo,",
+    "cadera."
    ]
   },
   {
    "tipo": "texto",
    "visual": "dav",
-   "texto": "Un estudio alemán lo midió: más de la mitad de las caídas al suelo en rocódromos fueron por asegurar mal. Y entre los fallos que más salen: cuerda de más… y estar lejos de la pared.",
+   "texto": "Un estudio alemán: más de la mitad de las caídas al suelo en rocódromos, por asegurar mal.",
    "claves": [
     "mitad",
-    "mal.",
-    "más…",
-    "lejos"
+    "mal."
    ]
   },
   {
    "tipo": "texto",
    "visual": "arriba",
-   "texto": "Cuando ya va alto, cerca de la pared y fuera de su línea de caída.",
+   "texto": "Cuando ya va alto: cerca de la pared, fuera de su línea de caída.",
    "claves": [
-    "pared",
+    "pared,",
     "caída."
    ]
   },
   {
    "tipo": "texto",
    "visual": "golpe",
-   "texto": "Si te quedas atrás, la cuerda te arrastra contra la pared, y el golpe te lo llevas tú.",
+   "texto": "¿Y si te quedas atrás? Te arrastra contra la pared… y el golpe, para ti.",
    "claves": [
     "arrastra",
-    "golpe"
+    "golpe,"
    ]
   },
   {

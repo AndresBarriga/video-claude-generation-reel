@@ -2,7 +2,7 @@
 import React from "react";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { sistemaCaida, Soga, aparato, Persona, Presas, Cintas, porChapas, POSE, REPARTO } from "../../piezas/kit";
-import { VIA, MURO, CERCA, LEJOS, AG, Plano, Aseg, Ella, Etiqueta, clamp, golpe, conMano, type P } from "./comun";
+import { VIA, MURO, CERCA, LEJOS, AG, Plano, Aseg, Ella, Etiqueta, clamp, golpe, conMano, nudo, type P } from "./comun";
 import { P0 } from "./Gancho";
 
 // 8 · «Y si te quedas atrás, el golpe también te lo llevas tú.» Caída en alto con quien asegura lejos: vuela a la pared.
@@ -39,7 +39,7 @@ const Mini: React.FC<{ n: number }> = ({ n }) => {
       <rect x={MURO} y={0} width={2000} height={3000} fill="#B9C2CE" />
       <rect x={0} y={VIA.suelo} width={3000} height={400} fill="#6F7C8C" />
       <Presas via={VIA} /><Cintas via={VIA} />
-      {n === 1 && <g><Persona p={bb} ang={angB} aspecto={REPARTO.el} /><Persona p={pp} ang={AG} aspecto={REPARTO.ella} cara="esfuerzo" /></g>}
+      {n === 1 && <g><Soga pts={[{ x: bb.x + 22, y: bb.y + 6 }, { x: bb.x - 18, y: VIA.suelo - 8 }, { x: (bb.x + pp.x) / 2 + 30, y: VIA.suelo - 8 }, nudo(pp)]} /><Persona p={bb} ang={angB} aspecto={REPARTO.el} /><Persona p={pp} ang={AG} aspecto={REPARTO.ella} cara="esfuerzo" /></g>}
       {n === 2 && <g><Aseg x={CERCA} comba={0.1} cuerda={false} /><Soga pts={porChapas(VIA, aparato(VIA, CERCA), 1, P0, { comba: 10 })} /><Persona p={P0} ang={AG} aspecto={REPARTO.ella} cara="esfuerzo" /></g>}
       {n === 3 && <g><Aseg x={MURO - 160} comba={0.1} cuerda={false} /><Soga pts={porChapas(VIA, aparato(VIA, MURO - 160), 4, PA, { comba: 10 })} /><Persona p={PA} ang={AG} aspecto={REPARTO.ella} cara="esfuerzo" /></g>}
     </svg>

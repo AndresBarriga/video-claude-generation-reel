@@ -6,11 +6,11 @@ import { Subtitulos } from "../../Subtitulos";
 import { Grano } from "../../piezas/Grano";
 import { Sonidos } from "../../Sonidos";
 import { C, type P } from "./comun";
-import { PGancho, PRebobina, PPartida } from "./Gancho";
+import { PGancho, PRebobina, PPeor, PPartida } from "./Gancho";
 import { PPegado, PPara, PDav, PArriba } from "./Medio";
 import { PGolpe, PLamina } from "./Final";
 
-const ESCENAS: Record<string, React.FC<P>> = { gancho: PGancho, rebobina: PRebobina, partida: PPartida, pegado: PPegado, para: PPara, dav: PDav, arriba: PArriba, golpe: PGolpe, lamina: PLamina };
+const ESCENAS: Record<string, React.FC<P>> = { gancho: PGancho, rebobina: PRebobina, peor: PPeor, partida: PPartida, pegado: PPegado, para: PPara, dav: PDav, arriba: PArriba, golpe: PGolpe, lamina: PLamina };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 
 export const Posicion: React.FC<{ datos: Datos }> = ({ datos }) => {
