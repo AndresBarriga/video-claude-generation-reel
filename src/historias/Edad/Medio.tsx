@@ -36,7 +36,7 @@ export const PCaidas: React.FC<P> = ({ d, pal }) => {
       </svg>
       <Etiqueta texto={f >= f4 ? "1 DE CADA 4" : "MÁS DE 65 AÑOS"} top={420} tam={110} desde={f >= f4 ? f4 : 0} />
       {f >= f4 && <Chip texto="se cae cada año" top={560} tam={60} k={(f - f4) / 8} />}
-      {f >= fC && <Chip texto="95 % de las caderas rotas: por una caída" top={1420} tam={50} k={(f - fC) / 8} color="#E5484D" />}
+      {f >= fC && <Chip texto="95 % de las caderas rotas: por una caída" top={680} tam={48} k={(f - fC) / 8} color="#E5484D" />}
     </AbsoluteFill>
   );
 };
@@ -59,13 +59,13 @@ export const PRayos: React.FC<P> = ({ d, pal }) => {
 
 /** Ian: empezó pasados los 50; a los 68, su primer 7c. */
 export const PGiro: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), f50 = pal("cincuenta,") ?? Math.round(d * 0.4), fC = pal("ce.") ?? Math.round(d * 0.85);
-  const a = f < f50 ? "" : f < fC - 18 ? "50+ años" : "68 años", b = f < f50 ? undefined : f < fC - 18 ? "empieza" : "7c";
+  const f = useCurrentFrame(), f50 = pal("cincuenta,") ?? Math.round(d * 0.4), f68 = pal("sesenta") ?? Math.round(d * 0.6);
+  const a = f < f50 ? "" : f < f68 ? "50+ años" : "68 años", b = f < f50 ? undefined : f < f68 ? "empieza" : "7c";
   return (
     <AbsoluteFill>
       <Pared t={tramo(f, 0, d)} quien={IAN} vertical z={1.35} />
       <Etiqueta texto="NO HACE FALTA UN 8º" top={300} tam={90} desde={0} />
-      {a && <Placa a={a} b={b} dk={f < fC - 18 ? f - f50 : f - fC + 18} color={b === "7c" ? "#2FB36B" : "#5A6474"} />}
+      {a && <Placa a={a} b={b} dk={f < f68 ? f - f50 : f - f68} color={b === "7c" ? "#2FB36B" : "#5A6474"} />}
     </AbsoluteFill>
   );
 };

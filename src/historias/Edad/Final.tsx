@@ -14,7 +14,7 @@ const pose = (u: number) => u < 0.5 ? { a: mix(PIE, CUCL, sv(u * 2)), y: SUELO +
 void yDe;
 
 export const PPrueba: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fS = pal("manos.") ?? Math.round(d * 0.3), fA = pal("punto") ?? Math.round(d * 0.5), fT = pal("menos…") ?? Math.round(d * 0.72), f5 = pal("cinco") ?? Math.round(d * 0.85);
+  const f = useCurrentFrame(), fS = pal("manos.") ?? Math.round(d * 0.3), fA = pal("punto") ?? Math.round(d * 0.5), fT = pal("estudio") ?? Math.round(d * 0.55), f5 = pal("cinco") ?? Math.round(d * 0.85);
   // baja sin manos (hasta fS) · sube con un apoyo de mano (fA): 10 → 9
   const u = f < fS ? tramo(f, 0, fS) : 1 - tramo(f, fA - 18, fA + 12);
   const { a, y } = pose(u);
