@@ -83,7 +83,7 @@ export const PPeor: React.FC<P> = ({ d, pal }) => {
 
 // 3 · Pantalla partida (misma caída, a 3 m vs pegado) y, en «perro», la analogía a pantalla completa.
 export const PPartida: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fP = Math.max(40, (pal("perro") ?? Math.round(d * 0.35)) - 4);
+  const f = useCurrentFrame(), wP = pal("perro"), fP = wP === undefined ? Infinity : Math.max(40, wP - 4); // sin «perro» en la voz: solo la pantalla partida
   const k = f - 6, corte = interpolate(f, [0, 8], [0, 1], clamp);
   if (f >= fP) return <PerroEscena k={f - fP} d={d - fP} />;
   return (

@@ -63,24 +63,6 @@
   {
    "nombre": "zas",
    "inicio": {
-    "escena": "partida",
-    "palabra": "perro"
-   },
-   "duracion": 0.4,
-   "volumen": 0.35
-  },
-  {
-   "nombre": "golpe",
-   "inicio": {
-    "escena": "partida",
-    "palabra": "tirón"
-   },
-   "duracion": 0.4,
-   "volumen": 0.5
-  },
-  {
-   "nombre": "zas",
-   "inicio": {
     "escena": "pegado"
    },
    "duracion": 0.4,
@@ -200,6 +182,15 @@
    },
    "duracion": 0.4,
    "volumen": 0.45
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "partida",
+    "palabra": "suelo."
+   },
+   "duracion": 0.4,
+   "volumen": 0.5
   }
  ]
 }
