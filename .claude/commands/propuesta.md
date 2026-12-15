@@ -4,8 +4,11 @@ argument-hint: "<idea o id>"
 ---
 Propuesta para `$ARGUMENTS`. Lee `docs/manual.md` (secciones 1–7) y la línea de la idea en `docs/estado.md`. Mira en `docs/conocimiento/` si la lección ya se contó y, para el gancho, el banco (`docs/evidencia/banco-ganchos.md`, `banco-100-ganchos-2026-12-10.md`) y las fichas del radar (`radar/*/gemini.json`) que encajen con el tema. Mira en `datos/maestra.csv` el molde de gancho de los últimos vídeos para no repetirlo.
 
-Comprueba los hechos antes de escribir. Sin render: es barata.
+Lee también `docs/caidas.md` (motivos por los que se va la gente) y no escribas ninguna escena que encaje con uno. Comprueba los hechos antes de escribir. Sin render: es barata.
 
 Escribe `videos/escalada/<id>/propuesta.md` (id nuevo = siguiente E libre) y entrega en un solo mensaje, en el orden de la sección 2 del manual: opinión · **por qué se pararía** (¿le importa? —lo ha vivido, le da curiosidad, se juega algo o le sirve— y ¿no lo sabe ya?; si falla, se dice y se cambia de tema o de ángulo antes de seguir) · mensaje · 3 aperturas con mecanismos distintos y la elegida (imagen del fotograma 0, voz, texto, sonido; los 4 fallos) · guion escena a escena con duración · las 4 preguntas · revisión sí/no · fuentes · predicción de skip y de seguidores a 7 días.
 
 Pasa `/podar` al texto y después el agente `critico` (una vez); aplica sus notas con razón. Termina pidiendo el OK de Andrés (puerta 1). No construyas escenas ni renderices sin ese OK. No cambies reglas del manual ni teorías desde aquí: si algo te parece que debería cambiar, apúntalo como propuesta para el lunes en `docs/registro/decisiones.md`.
+
+
+**Ganchos y bucles (15-dic):** las 3 aperturas, puntuadas de 1 a 5 en claridad, curiosidad, qué está en juego y **verdad**; se descarta cualquiera con verdad < 4 (promete algo que el vídeo no cumple). Di en qué segundo se paga el gancho elegido. El guion marca por escena `abre` / `cierra` (preguntas en `bucles`) y `cambio` si una escena pasa de 6 s; `npm run bucles -- <id>` tiene que salir sin FALLO antes de pedir la voz.

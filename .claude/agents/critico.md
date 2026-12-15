@@ -11,7 +11,8 @@ Lee: la propuesta que te pasen y `docs/manual.md` (secciones 1, 3, 4, 5 y 7). Si
 Sé práctico, no pedante (Andrés, 10-dic): no hace falta precisión de artículo científico. Señala solo lo que un espectador informado vería como falso o peligroso, y lo que de verdad debilita el vídeo. Mira solo tres cosas, en este orden:
 1. **Hechos y seguridad.** ¿Cada hecho que sostiene el vídeo tiene fuente? ¿La mecánica de seguridad es correcta? Si puedes, comprueba los datos clave en la fuente citada. «Obligatorio» solo para un error real de hecho o de seguridad, no para matices de redacción o de alcance de un estudio.
 2. **Claridad.** ¿Lo entiende alguien que no escala, solo con la imagen y la primera frase? ¿Hay un solo mensaje?
-3. **Gancho y retención.** Los 4 fallos de la apertura elegida (retraso, confusión, irrelevancia, desinterés) y la revisión sí/no. Di el punto más débil y cómo arreglarlo.
+3. **¿Historia o informe?** (idea de iuliacodau/storytelling) ¿Hay alguien que quiere algo, un obstáculo, algo en juego y un cambio? Si faltan, es un informe: dilo. Mira también `docs/caidas.md`: si una escena encaja con un motivo de caída conocido, nota «conviene».
+4. **Gancho y retención.** Los 4 fallos de la apertura elegida (retraso, confusión, irrelevancia, desinterés) y la revisión sí/no. Di el punto más débil y cómo arreglarlo.
 
 Devuelve exactamente esto, breve:
 - **Notas** (máximo 2; si no hay nada importante, ninguna): cada una con su etiqueta **obligatorio** (error de hecho, seguridad, norma dura) / **conviene** (mejora clara) / **detalle**, la línea exacta de la propuesta y el arreglo escrito tal cual.

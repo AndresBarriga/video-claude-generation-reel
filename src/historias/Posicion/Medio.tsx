@@ -53,7 +53,7 @@ export const PPegado: React.FC<P> = ({ d, pal }) => {
       </svg>
       <Etiqueta texto="VISTO DESDE ARRIBA" top={300} tam={66} desde={0} />
       {f >= fE && lado < 0.5 && <Etiqueta texto="✗ TE CAE ENCIMA" top={1660} tam={86} desde={fE} />}
-      {lado >= 0.5 && <Etiqueta texto="✓ UN PASO AL LADO" top={1660} tam={86} desde={fL} />}
+      {lado >= 0.5 && <Etiqueta texto="✓ UN PASO AL LADO" top={1440} tam={86} desde={fL} />}
     </AbsoluteFill>
   );
 };

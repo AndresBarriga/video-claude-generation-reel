@@ -26,7 +26,7 @@ Tres puertas (sin OK de Andrés no se construye) · verdad con fuente y segurida
 | `videos/escalada/<id>/` | propuesta, guion.json, sonido.json, ficha (final.mp4 no va a git) |
 | `archivo/` | Lo superado (no leer para decidir) |
 
-Comandos: `/propuesta`, `/producir`, `/podar`, `/revisar`, `/ideas`. Agentes: `critico` (propuesta) y `revisor` (vídeo). Herramientas: `npm run texto|voz|qa|render|qa-final|hoja|fotograma|sonido|medir -- <id>` · `python3 tools/alinear-fw.py <id>`. El dashboard está desfasado: no usar para decidir.
+Comandos: `/propuesta`, `/producir`, `/podar`, `/revisar`, `/ideas`, `/autopsia` (curva a las 48 h → `docs/caidas.md`). Agentes: `critico` (propuesta) y `revisor` (vídeo). Herramientas: `npm run texto|voz|qa|bucles|render|qa-final|zonas|hoja|fotograma|sonido|medir -- <id>` · `python3 tools/alinear-fw.py <id>`. El dashboard está desfasado: no usar para decidir.
 
 ## Ahorro
 Un chat por vídeo. Grep y lecturas parciales. Una hoja de contacto, no fotograma a fotograma; máx. 2 rondas antes de enseñar. Salida de npm y render con `| tail -3`. Docs: añadir sin duplicar. Remotion 4.0.539, 1080×1920, 30 fps, fuentes locales.

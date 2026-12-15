@@ -74,7 +74,7 @@ export const PLamina: React.FC<P> = ({ d }) => {
           <div style={{ flex: 1, textAlign: "left" }}><div style={{ fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 60, lineHeight: 1.05, color: "#050B14" }}>{i + 1} · {a}</div><div style={{ fontFamily: "Figtree", fontWeight: 700, fontSize: 48, lineHeight: 1.15, color: "#3A4656", marginTop: 8 }}>{b}</div></div>
         </div>)}
       </div>
-      <div style={{ position: "absolute", top: 1660, width: 1080, textAlign: "center", fontFamily: "Figtree", fontWeight: 700, fontSize: 42, color: "#5A6474" }}>Un consejo para volver entero, cada día → @ultimo.pegue</div>
+      <div style={{ position: "absolute", top: 1500, width: 1080, textAlign: "center", fontFamily: "Figtree", fontWeight: 700, fontSize: 42, color: "#5A6474" }}>Un consejo para volver entero, cada día → @ultimo.pegue</div>
     </AbsoluteFill>
   );
 };
