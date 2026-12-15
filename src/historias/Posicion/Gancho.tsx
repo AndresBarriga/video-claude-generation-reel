@@ -71,6 +71,7 @@ export const PPeor: React.FC<P> = ({ d, pal }) => {
       <Plano cx={330 + 40 * a} cy={2420} z={z}>
         <Aseg x={LEJOS} comba={0.75} cuerda={false} cara="normal" />
         <Soga pts={caeDesde(-2, LEJOS).pts} />
+        <Ella p={caeDesde(-2, LEJOS).p} ang={caeDesde(-2, LEJOS).ang} rot={caeDesde(-2, LEJOS).rot} cara="esfuerzo" />
         <path d={`M${LEJOS + 60} ${VIA.pie - 120} L${LEJOS + 60 + (MURO - LEJOS - 120) * a} ${VIA.pie - 160}`} stroke="#E5483B" strokeWidth={16} strokeDasharray="30 20" strokeLinecap="round" />
         {a >= 1 && <text x={MURO - 60} y={VIA.pie - 190} textAnchor="middle" fontFamily="Bricolage Grotesque" fontWeight={800} fontSize={150} fill="#E5483B" stroke="#050B14" strokeWidth={8} paintOrder="stroke">?</text>}
       </Plano>

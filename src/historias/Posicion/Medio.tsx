@@ -61,7 +61,7 @@ export const PPegado: React.FC<P> = ({ d, pal }) => {
 // 5 · «Y lo que casi nadie hace: antes de la primera chapa, no asegures. Pórtealo, manos a su cadera.»
 //      La cuerda sigue atada a ella y pasa por el aparato (floja, en el suelo): no se asegura, se portea.
 export const PPara: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fP = pal("pórtealo,") ?? Math.round(d * 0.6), fM = pal("cadera.") ?? Math.round(d * 0.8);
+  const f = useCurrentFrame(), fP = pal("guía") ?? Math.round(d * 0.6), fM = pal("cadera.") ?? Math.round(d * 0.8);
   const p = VIA.cadera(VIA.suelo - 1.65 * 170), b = { x: p.x - 60, y: VIA.pie };
   const sube = interpolate(f, [fP - 6, fP + 6], [0, 1], clamp);
   const base = { ...POSE.pie, torso: -6, cabeza: -34 };
@@ -74,7 +74,7 @@ export const PPara: React.FC<P> = ({ d, pal }) => {
         <Persona p={b} ang={ang} aspecto={REPARTO.el} cara="serio" />
         <Ella p={p} ang={AG} cara="esfuerzo" />
       </Plano>
-      {f < fP ? <Etiqueta texto="LO QUE CASI NADIE HACE" top={340} tam={70} desde={0} /> : <Etiqueta texto="SIN CHAPA: SE PORTEA" top={340} tam={84} desde={fP} />}
+      {f < fP ? <Etiqueta texto="LO QUE CASI NADIE HACE" top={340} tam={70} desde={0} /> : <Etiqueta texto="SIN CHAPA: MANOS A SU CADERA" top={340} tam={72} desde={fP} />}
       {f >= fM && <Etiqueta texto="MANOS A SU CADERA" top={1700} tam={66} desde={fM} />}
     </AbsoluteFill>
   );
@@ -93,7 +93,7 @@ export const PDav: React.FC<P> = ({ d, pal }) => {
       <div style={{ position: "absolute", top: 300, width: 1080, textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 62, color: "#fff" }}>de las caídas al suelo</div>
       <div style={{ position: "absolute", top: 380, width: 1080, textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 250, lineHeight: 1, color: "#FF6B5B" }}>{n} %</div>
       <div style={{ position: "absolute", top: 640, width: 1080, textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 64, color: "#fff" }}>por asegurar mal</div>
-      <div style={{ position: "absolute", top: 740, width: 1080, textAlign: "center", fontFamily: "Figtree", fontWeight: 700, fontSize: 36, color: "#C9D2DE" }}>DAV · 161 accidentes en 31 rocódromos (2012–2013)</div>
+      <div style={{ position: "absolute", top: 740, width: 1080, textAlign: "center", fontFamily: "Figtree", fontWeight: 700, fontSize: 36, color: "#C9D2DE" }}>DAV · 161 accidentes en 31 rocódromos (2012–2013) · sin contar descuelgues</div>
     </AbsoluteFill>
   );
 };
@@ -118,7 +118,9 @@ const Alto: React.FC<{ x: number; k: number }> = ({ x, k }) => {
     </Plano>
   );
 };
+/** En «arriba» el lado LEJOS se corta antes del choque: el golpe se guarda para la escena del golpe (bucle «aún falta lo peor»). */
+const TOPE_LEJOS = 9;
 export const PArriba: React.FC<P> = () => {
   const f = useCurrentFrame(), corte = interpolate(f, [0, 8], [0, 1], clamp);
-  return <Partida corte={corte} rotulos={["LEJOS", "CERCA"]} top={260} izq={<Alto x={LEJOS} k={f - 10} />} der={<Alto x={MURO - 160} k={f - 10} />} />;
+  return <Partida corte={corte} rotulos={["LEJOS", "CERCA"]} top={260} izq={<Alto x={LEJOS} k={Math.min(f - 10, TOPE_LEJOS)} />} der={<Alto x={MURO - 160} k={f - 10} />} />;
 };

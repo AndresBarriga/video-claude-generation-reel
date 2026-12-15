@@ -44,7 +44,7 @@
   {
    "tipo": "texto",
    "visual": "partida",
-   "texto": "Como soltar correa a un perro que ya corre: el tirón llega tarde… y abajo.",
+   "texto": "Como soltar correa a un perro que ya corre: el tirón llega tarde… y más abajo.",
    "claves": [
     "perro",
     "tirón",
@@ -63,10 +63,10 @@
   {
    "tipo": "texto",
    "visual": "para",
-   "texto": "Y lo que casi nadie hace: antes de la primera chapa, no asegures. Pórtealo, manos a su cadera.",
+   "texto": "Y lo que casi nadie hace: antes de la primera chapa, no asegures. Guía su caída con las manos en su cadera.",
    "claves": [
     "nadie",
-    "pórtealo,",
+    "guía",
     "cadera."
    ]
   },
@@ -82,9 +82,9 @@
   {
    "tipo": "texto",
    "visual": "arriba",
-   "texto": "Cuando ya va alto: cerca de la pared, fuera de su línea de caída.",
+   "texto": "Cuando ya va alto, no te alejes: cerca de la pared, fuera de su línea de caída.",
    "claves": [
-    "pared,",
+    "alejes:",
     "caída."
    ]
   },
