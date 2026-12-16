@@ -44,3 +44,14 @@ Nota: no decir que escalar reduce las fracturas (no hay estudio). Decir que entr
 
 ## Predicción
 Skip 27–32 %, % visto ~50 %, muchos envíos, 40–150 seguidores.
+
+## Gancho, revisión con datos del repo (16-dic)
+Patrones (aperturas-vs-skip, maestra): skip bajo = escena o sentimiento vivido, dilema o contraste de números (E41 23 %, E63 16 %, E46 21 %); skip alto = lección o pregunta tipo examen (E69 41 %, E72 38 %, E81 38 %). ≤ 4 palabras hasta el tema. En la época actual, F0 con consecuencia en marcha 26,6 % frente a persona quieta 36,6 %.
+| Opción | Frase | Molde | Nota |
+|---|---|---|---|
+| A (elegida) | «Los dos tienen 68 años. Uno encadena octavo. El otro…» | numeros-al-reves | contraste, 4 palabras hasta el tema; F0 con los dos en plena acción |
+| B | «Te sientas en el suelo con tu nieto… y para levantarte necesitas el sofá» | escena-tú | el público tiene ~30 años: no se ve ahí |
+| C | «Empezó a escalar a los 33. A los 68 encadena 8a, con la cadera operada» | giro (desire) | inspira, poca tensión |
+| D | «Tiene 68 y encadena 8a. Tu padre tiene 60 y no se levanta del suelo sin manos» | numeros-al-reves + tú | mete al espectador y empuja envíos; supone cosas de su padre |
+| E | «Siéntate en el suelo y levántate sin manos. ¿Puedes?» | reto-te-mide | gasta la prueba; mismo molde que E108 hace 2 días |
+Cambio en F0: nadie quieto. Izquierda: ya empujando con la mano en el sofá, temblando. Derecha: Sheftel en mitad de un movimiento dinámico.
