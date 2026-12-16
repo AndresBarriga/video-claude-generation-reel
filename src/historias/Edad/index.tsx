@@ -29,7 +29,7 @@ export const Edad: React.FC<{ datos: Datos }> = ({ datos }) => {
         return <Sequence key={i} from={ini} durationInFrames={d}><Comp e={e} d={d} pal={pal} /></Sequence>;
       })}
       <Grano />
-      <Subtitulos palabras={datos.palabras.filter((p) => p.start < iniLamina)} acento={C.cuerda} estilo="contorno" />
+      <Subtitulos palabras={datos.palabras} acento={C.cuerda} estilo="contorno" />
     </AbsoluteFill>
   );
 };

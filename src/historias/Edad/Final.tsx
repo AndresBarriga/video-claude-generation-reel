@@ -78,30 +78,13 @@ export const PPrueba: React.FC<P> = ({ d, pal }) => {
   );
 };
 
-export const PLamina: React.FC<P> = ({ d }) => {
+/** Vuelta al principio: pantalla partida congelada, los dos iluminados; nadie gana. Lleva el subtítulo del CTA. */
+export const PLamina: React.FC<P> = () => {
   const f = useCurrentFrame();
-  if (f >= d - 14) return <PartidaF0 f={f - d + 14} />;
-  const seg: [number, number, string][] = [[0, 3, "#E5484D"], [3.5, 5.5, "#F5A524"], [6, 7.5, "#E0C23C"], [8, 10, "#3FB56B"]];
-  const X = (v: number) => 90 + v * 90;
-  const resta = ["mano", "rodilla", "antebrazo", "lado de la pierna"];
   return (
-    <AbsoluteFill style={{ background: "#F2ECE0", opacity: Math.min(1, f / 4) }}>
-      <div style={{ position: "absolute", top: 240, width: 1080, textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 92, lineHeight: 1.02, color: "#050B14" }}>¿CUÁNTOS PUNTOS<br />SACAS TÚ?</div>
-      <div style={{ position: "absolute", top: 470, width: 1080, textAlign: "center", fontFamily: "Figtree", fontWeight: 700, fontSize: 44, color: "#3A4656" }}>Pies cruzados · siéntate · levántate</div>
-      <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
-        {seg.map(([a, b, c], i) => <rect key={i} x={X(a)} y={600} width={Math.max(40, X(b) - X(a))} height={70} rx={14} fill={c} opacity={interpolate(f, [i * 2, i * 2 + 6], [0, 1], clamp)} />)}
-        {Array.from({ length: 11 }, (_, v) => <text key={v} x={X(v) + (v === 10 ? -10 : 0)} y={730} textAnchor="middle" fontFamily="Bricolage Grotesque" fontWeight={800} fontSize={44} fill="#050B14">{v}</text>)}
-        <text x={X(9)} y={585} textAnchor="middle" fontFamily="Figtree" fontWeight={700} fontSize={34} fill="#2C8A52">bien</text>
-        <text x={X(1.5)} y={585} textAnchor="middle" fontFamily="Figtree" fontWeight={700} fontSize={34} fill="#C23B3F">×5 riesgo</text>
-      </svg>
-      <div style={{ position: "absolute", left: 80, right: 80, top: 800, fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 46, color: "#050B14" }}>Empiezas con 10. Cada apoyo resta:</div>
-      <div style={{ position: "absolute", left: 80, right: 80, top: 890, display: "flex", flexWrap: "wrap", gap: 18 }}>
-        {resta.map((t, i) => <div key={t} style={{ fontFamily: "Figtree", fontWeight: 800, fontSize: 44, color: "#fff", background: "#C8402E", borderRadius: 34, padding: "6px 26px 10px", opacity: interpolate(f, [8 + i * 2, 14 + i * 2], [0, 1], clamp) }}>{t} −1</div>)}
-        <div style={{ fontFamily: "Figtree", fontWeight: 800, fontSize: 44, color: "#050B14", background: "#E0C23C", borderRadius: 34, padding: "6px 26px 10px", opacity: interpolate(f, [16, 22], [0, 1], clamp) }}>tambalearte −0,5</div>
-      </div>
-      <div style={{ position: "absolute", top: 1160, width: 1080, textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 60, color: "#050B14" }}>Mi puntuación: ___ 👇</div>
-      <div style={{ position: "absolute", top: 1290, width: 1080, textAlign: "center" }}><span style={{ fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 56, color: "#fff", background: "#050B14", borderRadius: 40, padding: "8px 36px 14px" }}>Mándasela a tu padre</span></div>
-      <div style={{ position: "absolute", top: 1440, width: 1080, textAlign: "center", fontFamily: "Figtree", fontWeight: 700, fontSize: 38, color: "#5A6474" }}>Escalar seguro, a cualquier edad → @ultimo.pegue</div>
+    <AbsoluteFill style={{ opacity: Math.min(1, f / 5) }}>
+      <PartidaF0 f={0} luzIzq={2} fase={2.4} tNieto={1} tPared={0.55} />
+      <Etiqueta texto="¿Y TÚ, CUÁL VAS A SER?" top={1180} tam={84} desde={4} />
     </AbsoluteFill>
   );
 };

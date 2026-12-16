@@ -13,8 +13,8 @@ export const PartidaF0: React.FC<{ f: number; luzIzq?: number; fase?: number; tN
   return (
     <AbsoluteFill>
       <Partida sellos={false} rotulos={["68 AÑOS", "68 AÑOS"]} top={300}
-        izq={<Apagado on={luzIzq}><Salon><Nieto t={tNieto} /><Viejo fase={fase} cara={luzIzq > 0.5 ? "esfuerzo" : "normal"} tiembla={luzIzq > 0.5 ? Math.sin(f * 2.1) * 4 : 0} /></Salon></Apagado>}
-        der={<Apagado on={1 - luzIzq * 0.85}><Pared t={tp} z={1.3} /></Apagado>} />
+        izq={<Apagado on={Math.min(1, luzIzq)}><Salon><Nieto t={tNieto} /><Viejo fase={fase} cara={luzIzq > 0.5 ? "esfuerzo" : "normal"} tiembla={luzIzq > 0.5 ? Math.sin(f * 2.1) * 4 : 0} /></Salon></Apagado>}
+        der={<Apagado on={luzIzq >= 2 ? 1 : 1 - luzIzq * 0.85}><Pared t={tp} z={1.3} /></Apagado>} />
       {octavo >= 0 && <div style={{ position: "absolute", left: 540, width: 540, top: 1180, display: "flex", justifyContent: "center", transform: `scale(${Math.min(1, octavo / 6) * (1 + 0.15 * Math.max(0, 1 - octavo / 8))})` }}>
         <div style={{ background: "#2FB36B", color: "#fff", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 96, padding: "4px 34px 12px", borderRadius: 30, border: "8px solid #050B14" }}>8a</div>
       </div>}

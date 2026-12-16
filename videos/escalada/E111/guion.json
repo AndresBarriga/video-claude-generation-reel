@@ -106,7 +106,7 @@
     {
       "tipo": "texto",
       "visual": "prueba",
-      "texto": "La prueba: siéntate en el suelo y levántate sin apoyarte. Cada mano o rodilla que apoyas, un punto menos de diez. Con tres o menos, cinco veces más riesgo de morir.",
+      "texto": "La prueba: siéntate en el suelo y levántate sin apoyarte. Cada mano o rodilla que apoyas, al bajar o al subir, resta un punto de diez. Con tres o menos, cinco veces más riesgo de morir que con ocho o más.",
       "claves": [
         "suelo",
         "levántate",
@@ -127,15 +127,16 @@
     {
       "tipo": "cta",
       "visual": "lamina",
-      "texto": "Hazla. Y mándasela a tu padre.",
+      "texto": "Hazla y mándasela a tu padre. Si saca más que tú… tenemos un problema.",
       "claves": [
-        "Hazla.",
-        "padre."
+        "Hazla",
+        "padre.",
+        "problema."
       ],
       "cierra": [
         "L4"
       ],
-      "nota": "lámina: 10 · 9–8 · <8 (+ fuerza · equilibrio · agarre)"
+      "nota": "vuelta a la pantalla partida congelada, los dos iluminados, «¿Y TÚ, CUÁL VAS A SER?»"
     }
   ],
   "nota_pie": "Ojo: quien escala a esa edad ya venía sano (va en el pie, no en la voz).",
