@@ -1,0 +1,111 @@
+{
+ "id": "E112",
+ "titulo": "Test de escalador: dos pruebas y un cronómetro",
+ "nicho": "escalada",
+ "plantilla": "TestDedos",
+ "formato": "reto",
+ "tipo_publicacion": "normal",
+ "verificado": true,
+ "basado_en": "Formato de E108 (Físico) aplicado a pruebas de escalador; propuesta v3 en propuesta.md",
+ "fuentes": [
+  "Climbro (2023) «Strength and endurance testing for efficient climbing training»: en un canto de 3 cm (a dos manos), los intermedios aguantan ~20–40 s y los de élite ~90–110 s; tablas de referencia del bloqueo (zona media: hombres 36–54 s, mujeres 28–43 s); hacer las pruebas recuperado y tras calentar.",
+  "Baláš, Pecha, Martin y Cochrane (2012), Eur J Sport Sci 12:16–25: 205 escaladores; el colgado de dedos y el bloqueo se relacionan con el rendimiento en escalada (relación, no causa).",
+  "Revisión de pruebas de fuerza y resistencia en escalada (2022, PMC8931302): bloqueo en barra de ~2,5 cm, agarre prono al ancho de hombros, codos a 90°, barbilla por encima, hasta la fatiga."
+ ],
+ "bucles": {
+  "L1": "¿Y yo dónde estoy?",
+  "L2": "¿Cuál es la segunda prueba?"
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "gancho",
+   "bloque": "gancho",
+   "texto": "Cuélgate de este canto: un escalador intermedio aguanta de veinte a cuarenta segundos.",
+   "claves": [
+    "Cuélgate",
+    "intermedio",
+    "veinte",
+    "cuarenta"
+   ],
+   "abre": [
+    "L1"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "promesa",
+   "bloque": "promesa",
+   "texto": "Y hay dos pruebas que tienen mucho que ver con el grado que escalas.",
+   "claves": [
+    "dos",
+    "grado"
+   ],
+   "abre": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "prueba1",
+   "bloque": "pasos",
+   "texto": "Uno: canto de tres centímetros, a dos manos, brazos estirados, hasta soltarte.",
+   "claves": [
+    "tres",
+    "dos",
+    "estirados,",
+    "soltarte."
+   ],
+   "cambio": "montaje: un corte cada ~1,5 s"
+  },
+  {
+   "tipo": "texto",
+   "visual": "elite",
+   "bloque": "giro",
+   "texto": "¿Y los de élite? De noventa a ciento diez segundos.",
+   "claves": [
+    "élite?",
+    "noventa",
+    "diez"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "descanso",
+   "bloque": "pasos",
+   "texto": "Descansa, porque falta la segunda.",
+   "claves": [
+    "Descansa,",
+    "segunda."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "prueba2",
+   "bloque": "pasos",
+   "texto": "Dos: bloqueado, la barbilla por encima de la barra, hasta que baje.",
+   "claves": [
+    "bloqueado,",
+    "barbilla",
+    "baje."
+   ],
+   "cambio": "sale la zona media de chicos y chicas",
+   "cierra": [
+    "L1",
+    "L2"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cta",
+   "bloque": "cta",
+   "texto": "Apunta tus dos tiempos, repítelo en un mes y mándaselo a quien escala contigo: a ver quién aguanta más.",
+   "claves": [
+    "Apunta",
+    "mes",
+    "mándaselo",
+    "más."
+   ]
+  }
+ ]
+}
