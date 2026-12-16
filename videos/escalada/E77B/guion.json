@@ -1,0 +1,119 @@
+{
+ "id": "E77B",
+ "titulo": "¿Haces 6b en el rocódromo y en roca te cuesta un 5+? (versión nueva, reel de prueba)",
+ "nicho": "escalada",
+ "plantilla": "GradosB",
+ "formato": "identidad-aprendizaje",
+ "tipo_publicacion": "trial",
+ "verificado": true,
+ "basado_en": "E77 (autopsia 16-dic: caída al anunciar «tres razones»; la razón 3 retiene)",
+ "fuentes": [
+  "Las de E77: experiencia común de escalada; tipos de roca como tendencias (caliza: regletas/agujeros; granito: adherencia/fisuras); grados de escuelas clásicas más duros: tendencia reconocida, dicho con «suele/puede»."
+ ],
+ "bucles": {
+  "L1": "¿Por qué en roca me cuesta tanto?",
+  "L2": "¿Cómo lo arreglo?",
+  "L3": "¿Qué es lo que casi nadie sabe?"
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "gancho",
+   "bloque": "gancho",
+   "texto": "¿Haces seis be en el rocódromo y en roca te cuesta un cinco más?",
+   "claves": [
+    "rocódromo",
+    "roca",
+    "cinco"
+   ],
+   "abre": [
+    "L1"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "promesa",
+   "bloque": "reencuadre",
+   "texto": "No has empeorado. Y tiene arreglo.",
+   "claves": [
+    "empeorado.",
+    "arreglo."
+   ],
+   "abre": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "uno",
+   "bloque": "pasos",
+   "texto": "En el rocódromo te dan la vía hecha: ves el color y te lanzas. En roca dudas por dónde se sube y si esa presa es buena… y mientras dudas, te cansas.",
+   "claves": [
+    "hecha:",
+    "color",
+    "dudas",
+    "cansas."
+   ],
+   "cambio": "barra de FUERZA que se vacía en «dudas»"
+  },
+  {
+   "tipo": "texto",
+   "visual": "dos",
+   "bloque": "pasos",
+   "texto": "Además, cada roca se escala distinto. La caliza, regletas y agujeros. El granito, adherencia y fisuras. Y tus dedos vienen de la resina.",
+   "claves": [
+    "distinto.",
+    "caliza,",
+    "granito,",
+    "resina."
+   ],
+   "cambio": "carta de cada roca",
+   "abre": [
+    "L3"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "tres",
+   "bloque": "giro",
+   "texto": "Pero lo que casi nadie sabe: el grado no se mide, se opina. Lo pone quien equipa la vía. Y en las escuelas clásicas suele ser más duro: un seis a de entonces puede ser un seis be de hoy.",
+   "claves": [
+    "nadie",
+    "opina.",
+    "equipa",
+    "clásicas",
+    "duro:"
+   ],
+   "cambio": "croquis viejo: el 6a se tacha y aparece 6b",
+   "cierra": [
+    "L1",
+    "L3"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "plan",
+   "bloque": "consejo",
+   "texto": "Tus primeros días en roca: baja dos o tres escalones, busca el magnesio para leer la vía y repite vías.",
+   "claves": [
+    "escalones,",
+    "magnesio",
+    "repite"
+   ],
+   "cierra": [
+    "L2"
+   ],
+   "cambio": "cada casilla se marca ✓"
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cta",
+   "bloque": "cta",
+   "texto": "Guárdalo y mándaselo a ese que en el roco es de séptimo.",
+   "claves": [
+    "Guárdalo",
+    "séptimo."
+   ]
+  }
+ ]
+}
