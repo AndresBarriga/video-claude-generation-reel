@@ -2,14 +2,14 @@
 // los 20 s y entra en INTERMEDIO; regla intermedio 20–40 / élite 90–110 desde el fotograma 0) y promesa (las dos pruebas).
 import React from "react";
 import { interpolate, useCurrentFrame } from "remotion";
-import { Svg, Sala, Tabla, Barra, enTabla, enBarra, Cam, Etiqueta, Crono, Regla, Cartel, colorTiempo, segundos, NORA, IKER, C, S, cl, type P } from "./comun";
+import { Svg, Sala, Tabla, Barra, enTabla, enBarra, Cam, Etiqueta, Crono, Regla, Cartel, colorTiempo, NORA, IKER, C, S, cl, type P } from "./comun";
 import { Espalda, Frente } from "./Cuerpo";
 
 /** Gotas de sudor (mundo) junto a la cabeza. */
 export const Sudor: React.FC<{ x: number; y: number; f: number }> = ({ x, y, f }) => <g>{[0, 1, 2].map((i) => { const t = ((f + i * 9) % 27) / 27; return <path key={i} d={`M${x + (i - 1) * 70} ${y + t * 90} q-10 18 0 26 q10 -8 0 -26 Z`} fill={C.cian} stroke={C.tinta} strokeWidth={3} opacity={1 - t} />; })}</g>;
 
-export const Gancho: React.FC<P> = ({ d }) => {
-  const f = useCurrentFrame(), s = segundos(f, 16, 1.4), b = enTabla(540);
+export const Gancho: React.FC<P> = ({ d, pal }) => {
+  const f = useCurrentFrame(), fV = pal("veinte") ?? 86, s = 16 + (4 * f) / fV, b = enTabla(540);
   const z = interpolate(f, [0, d], [1.0, 1.08], cl);
   return (
     <>
