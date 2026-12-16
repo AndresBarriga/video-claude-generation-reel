@@ -1,11 +1,11 @@
 // E77B «¿Haces 6b en el rocódromo y en roca te cuesta un 5+?» (versión nueva de E77 para reel de prueba, 16-dic).
 // Regla de Andrés: ningún personaje ni color de E77 y ningún plano igual. Vía nueva (vertical), rocódromo de cuerda del kit,
-// caliza gris al atardecer (piezas de Cinta/Variante), reparto nuevo (Bruno escala, Alba asegura) y paleta propia.
+// caliza anaranjada a mediodía (Escenario.tsx, propio), reparto nuevo (Bruno escala, Alba asegura) y paleta propia.
 import React from "react";
 import { useCurrentFrame } from "remotion";
 import { Plano, crearVia, PERFILES } from "../../piezas/kit";
 import type { Aspecto } from "../../piezas/Rasgos";
-import { FondoTarde, RocaR } from "../Cinta/Variante";
+import { FondoMediodia, RocaO } from "./Escenario";
 import { pop } from "../Miedo/comun";
 export { cl, c01, pop, sale, F, Svg, type P } from "../Miedo/comun";
 import { F } from "../Miedo/comun";
@@ -22,9 +22,9 @@ export const ALBA: Aspecto = { chaqueta: "#3F63D8", chaquetaSombra: "#2C489F", p
 
 /** Rocódromo de cuerda (kit, decorado «sala»). */
 export const Gym: React.FC<{ cx: number; cy: number; z: number; sh?: number; children?: React.ReactNode }> = (p) => <Plano via={VIA} decorado="sala" cintas {...p} />;
-/** Caliza gris al atardecer. */
+/** Caliza anaranjada a mediodía. */
 export const RocaP: React.FC<{ cx: number; cy: number; z: number; sh?: number; children?: React.ReactNode }> = ({ cx, cy, z, sh, children }) =>
-  <Plano via={VIA} cx={cx} cy={cy} z={z} sh={sh} fondo={<FondoTarde cx={cx} cy={cy} z={z} />} mundo={<RocaR xF={VIA.xF} suelo={VIA.suelo} cintas={VIA.chapas} magnesio={VIA.presas} cinta={K.cinta} />}>{children}</Plano>;
+  <Plano via={VIA} cx={cx} cy={cy} z={z} sh={sh} fondo={<FondoMediodia cx={cx} cy={cy} z={z} />} mundo={<RocaO xF={VIA.xF} suelo={VIA.suelo} cintas={VIA.chapas} magnesio={VIA.presas} cinta={K.cinta} />}>{children}</Plano>;
 
 /** Gotas de sudor (pantalla). */
 export const Sudor: React.FC<{ x: number; y: number; k?: number }> = ({ x, y, k = 1 }) => {
