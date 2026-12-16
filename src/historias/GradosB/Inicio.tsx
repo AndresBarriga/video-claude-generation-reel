@@ -3,7 +3,7 @@
 import React from "react";
 import { interpolate, useCurrentFrame } from "remotion";
 import { Persona, Soga, Asegurador, POSE, accEscalar, porChapas, aparato } from "../../piezas/kit";
-import { Gym, RocaP, VIA, BRUNO, BRUNO_GYM, ALBA, XA, cl, K, Sudor, Cifra, Rot, type P } from "./comun";
+import { Gym, RocaP, VIA, BRUNO, BRUNO_GYM, ALBA, XA, cl, pop, K, Sudor, Rot, type P } from "./comun";
 
 const Y0 = VIA.mos(2).y + 140, Y1 = VIA.mos(2).y - 110;
 /** Bruno trepando suelto en el rocódromo (t 0–1, bucle); `luz` marca la vía de color. */
@@ -29,16 +29,25 @@ export const EnRoca: React.FC<{ z?: number; dx?: number; dy?: number; cara?: "mi
     </RocaP>
   );
 };
+/** F0: el bloqueo ya está pasando. Bruno agarrado con las piernas temblando, la chapa lejos, pide «¡PILLA!» y la cuerda le recoge.
+ * «5+» pintado en la roca, al lado; titular fijo con la paradoja desde el fotograma 0. */
 export const Gancho: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), fC = pal("cinco") ?? 60;
-  const z = interpolate(f, [0, d], [1.75, 1.95], cl);
+  const f = useCurrentFrame(), fP = 26;
+  const z = interpolate(f, [0, d], [1.85, 2.05], cl), cuelga = interpolate(f, [fP, fP + 8], [0, 26], cl);
+  const p0 = VIA.cadera(Y0 - 30), p = { x: p0.x + cuelga * 0.4, y: p0.y + cuelga }, chapa = VIA.chapas.find((y) => y < p0.y - 200) ?? p0.y - 400;
+  const pilla = pop(f - fP + 6), sacude = f >= fP && f < fP + 10 ? Math.sin(f * 3) * 6 : 0;
   return (
     <>
-      <EnRoca z={z} tiembla={4} />
-      <Rot t="6b ✓ ROCÓDROMO" x={300} y={560} k={f + 10} fondo={K.ok} color="#fff" tam={44} />
-      <Cifra t="5+" x={600} y={1430} k={f + 12} color={K.mal} tam={300} rot={Math.sin(f / 2) * 4} />
-      <Sudor x={640} y={760} k={f - fC + 30} />
-      <Rot t="EN ROCA 😰" x={600} y={1660} k={f - fC + 2} fondo={K.aviso} tam={52} />
+      <RocaP cx={p0.x + 60} cy={p0.y - 20 + sacude} z={z}>
+        <text x={VIA.xF(p0.y) + 120} y={p0.y + 40} fontFamily="Bricolage Grotesque" fontWeight={900} fontSize={120} fill="#FFFFFF" stroke="#8A4B24" strokeWidth={4} opacity={0.9} transform={`rotate(-8 ${VIA.xF(p0.y) + 160} ${p0.y})`}>5+</text>
+        <circle cx={VIA.xF(chapa)} cy={chapa} r={34} fill="none" stroke={K.aviso} strokeWidth={8} strokeDasharray="12 10" opacity={f < fP ? 1 : 0.4} />
+        <Soga pts={porChapas(VIA, aparato(VIA, XA, 0), 2, p)} />
+        <Persona p={p} ang={f < fP ? POSE.agarreMira : POSE.agarre} aspecto={BRUNO} cara="miedo" tiembla={f < fP ? Math.sin(f * 2.6) * 6 : Math.sin(f * 2.6) * 2} />
+      </RocaP>
+      {pilla > 0 && <div style={{ position: "absolute", left: 560, top: 480, transform: `scale(${pilla}) rotate(4deg)`, transformOrigin: "0% 100%", background: "#fff", border: `8px solid ${K.tinta}`, borderRadius: 40, padding: "10px 34px 16px", fontFamily: "Bricolage Grotesque", fontWeight: 900, fontSize: 96, color: K.tinta, boxShadow: `8px 8px 0 ${K.tinta}` }}>¡PILLA!</div>}
+      <Rot t="6b EN EL ROCO ✓" x={540} y={1390} k={99} fondo={K.ok} color="#fff" tam={72} />
+      <Rot t="5+ EN ROCA 😰" x={540} y={1530} k={99} fondo={K.mal} color="#fff" tam={72} />
+      <Sudor x={520} y={760} k={f + 1} />
     </>
   );
 };

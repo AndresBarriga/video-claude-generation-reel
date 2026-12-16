@@ -20,10 +20,11 @@
    "tipo": "gancho",
    "visual": "gancho",
    "bloque": "gancho",
-   "texto": "¿Haces seis be en el rocódromo y en roca te cuesta un cinco más?",
+   "texto": "¿Seis be en el rocódromo y en roca no te atreves con un cinco más?",
    "claves": [
     "rocódromo",
     "roca",
+    "atreves",
     "cinco"
    ],
    "abre": [

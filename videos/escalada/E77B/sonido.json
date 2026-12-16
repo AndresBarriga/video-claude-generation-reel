@@ -2,7 +2,7 @@
  "bajoVoz": 0.4,
  "efectos": [
   {
-   "nombre": "musica",
+   "nombre": "pajaros",
    "inicio": {
     "escena": 0
    },
@@ -10,7 +10,7 @@
     "escena": "cta",
     "final": true
    },
-   "volumen": 0.16,
+   "volumen": 0.12,
    "bucle": true,
    "fundido": [
     0.05,
@@ -18,64 +18,26 @@
    ]
   },
   {
-   "nombre": "zas",
+   "nombre": "tintineo",
+   "inicio": {
+    "escena": "gancho"
+   },
+   "duracion": 0.9,
+   "volumen": 0.55
+  },
+  {
+   "nombre": "golpe",
    "inicio": {
     "escena": "gancho",
-    "palabra": "roca"
-   },
-   "duracion": 0.5,
-   "volumen": 0.45
-  },
-  {
-   "nombre": "clic",
-   "inicio": {
-    "escena": "uno",
-    "palabra": "uno"
-   },
-   "duracion": 0.3,
-   "volumen": 0.5
-  },
-  {
-   "nombre": "clic",
-   "inicio": {
-    "escena": "dos",
-    "palabra": "dos"
-   },
-   "duracion": 0.3,
-   "volumen": 0.5
-  },
-  {
-   "nombre": "zas",
-   "inicio": {
-    "escena": "dos",
-    "palabra": "granito"
+    "mas": 0.87
    },
    "duracion": 0.4,
-   "volumen": 0.35
-  },
-  {
-   "nombre": "zas",
-   "inicio": {
-    "escena": "dos",
-    "palabra": "conglomerado"
-   },
-   "duracion": 0.4,
-   "volumen": 0.35
-  },
-  {
-   "nombre": "clic",
-   "inicio": {
-    "escena": "tres",
-    "palabra": "tres"
-   },
-   "duracion": 0.3,
    "volumen": 0.5
   },
   {
    "nombre": "zas",
    "inicio": {
-    "escena": "tres",
-    "palabra": "hoy"
+    "escena": "promesa"
    },
    "duracion": 0.5,
    "volumen": 0.4
@@ -83,11 +45,39 @@
   {
    "nombre": "clic",
    "inicio": {
-    "escena": "plan",
-    "palabra": "debajo"
+    "escena": "uno",
+    "palabra": "lanzas."
    },
    "duracion": 0.3,
    "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "dos",
+    "palabra": "caliza,"
+   },
+   "duracion": 0.4,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "dos",
+    "palabra": "granito,"
+   },
+   "duracion": 0.4,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "chasquido",
+   "inicio": {
+    "escena": "tres",
+    "palabra": "opina."
+   },
+   "duracion": 0.3,
+   "volumen": 0.5,
+   "ignoraSilencio": true
   },
   {
    "nombre": "clic",
@@ -106,6 +96,23 @@
    },
    "duracion": 0.3,
    "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cta",
+    "palabra": "mándaselo"
+   },
+   "duracion": 0.4,
+   "volumen": 0.4
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "tres",
+    "palabra": "nadie"
+   },
+   "duracion": 1.2
   }
  ]
 }
