@@ -34,3 +34,18 @@ Ver `guion.json` (Leong et al., The Lancet 2015, PubMed 25982160).
 - **11–14 s: 45 → 35 %** justo al pasar del montaje a «Dominadas: agarras la barra…»: se vuelve a explicar uno a uno lo que ya se había enseñado. Explicar lo ya visto = irrelevante.
 - 14–58 s: goteo lento hasta ~10 % (lista lineal de ejercicios).
 - Aprendizaje: montaje rápido con contador retiene; después del gancho no repasar lo mismo en detalle; las listas gotean.
+
+## Autopsia (16-dic, /autopsia con la curva del 15-dic y datos a 41 h)
+Datos: 30.354 vistas · skip 39,1 % (mediana de la cuenta 29,4 %) · guardados 40/1K (mediana 6,0: ×6,7) · envíos 11/1K (mediana 8,9) · seguidores ~0 (mediana 3,0/1K).
+
+| Tramo | % | Qué sonaba / pasaba |
+|---|---|---|
+| 0–6 s | 100 → 48 | «Si aguantas 10 dominadas, 20 elevaciones…» (lista; «físico de escalador» no llega hasta el s 9) |
+| 6–11 s | ~45 plano | montaje rápido con contador (corte cada ~1,5 s) |
+| 11–14 s | 45 → 35 | «Dominadas: agarras la barra y tiras…» (repasa lo ya visto) |
+| 14–58 s | 35 → 10 | goteo: un ejercicio por escena, luego estudio y CTA |
+
+**Fuga mayor: el gancho (0–6 s, −52 puntos).** La pregunta que lo justifica («físico de escalador») llega a los 9 s y el F0 no tiene nada en juego ni el titular del original.
+**Un cambio:** F0 con el titular fijo «¿TIENES EL FÍSICO DE UN ESCALADOR?» y el atleta ya en plena repetición; primeras palabras = esa pregunta; la lista pasa a montaje sin voz.
+**Seguidores:** no es el tema, es el formato: guarda y envía muy por encima de la cuenta, pero el público es de gimnasio. Con la misma fórmula aplicada a escalada se separa el efecto.
+`docs/caidas.md`: sin motivo nuevo (E108 ya está en «arranque sin nada en juego», «repasar lo enseñado», «lista con explicación» y en «lo que sí retiene»).
