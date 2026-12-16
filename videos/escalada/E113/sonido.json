@@ -14,7 +14,7 @@
     { "nombre": "clic", "inicio": { "escena": "volumen" }, "duracion": 0.3, "volumen": 0.5 },
     { "nombre": "golpe", "inicio": { "escena": "volumen", "palabra": "golpe" }, "duracion": 0.5, "volumen": 0.4 },
     { "nombre": "clic", "inicio": { "escena": "ejercicio" }, "duracion": 0.3, "volumen": 0.5 },
-    { "nombre": "clic", "inicio": { "escena": "ejercicio", "palabra": "mancuerna," }, "duracion": 0.3, "volumen": 0.45 },
+    { "nombre": "clic", "inicio": { "escena": "ejercicio", "palabra": "lentas." }, "duracion": 0.3, "volumen": 0.45 },
     { "nombre": "clic", "inicio": { "escena": "fisio", "palabra": "fisio." }, "duracion": 0.3, "volumen": 0.55 },
     { "silencio": true, "inicio": { "escena": "ensayo", "mas": -0.3 }, "duracion": 0.5 },
     { "nombre": "zas", "inicio": { "escena": "ensayo", "palabra": "tercio" }, "duracion": 0.4, "volumen": 0.45, "ignoraSilencio": true },

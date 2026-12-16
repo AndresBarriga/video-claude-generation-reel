@@ -13,7 +13,8 @@
     "Quarmby et al., Front Sports Act Living 2023 (PMC10756908): 34 estudios, 10.049 escaladores; calentar y estirar no asociados al riesgo de lesión por sobrecarga (evidencia limitada); más intensidad asociada en 19 estudios.",
     "Kozin et al., Physiotherapy Quarterly / Acta Bioeng Biomech 2021: ensayo aleatorizado, 84 estudiantes varones de escalada (40 intervención, 44 control), 18–19 años; cadena cerrada + excéntricos + facilitación propioceptiva; codo 0,5 vs 1,8 lesiones por 1.000 exposiciones. PEDro 4/10: decir «en un ensayo», no «está demostrado».",
     "Merck Manual, Medial Epicondylitis (rehabilitación): flexión de muñeca con peso, palma arriba, y extensión palma abajo; 3 series de 10; bajada en 4 tiempos y subida en 2. Es ejercicio de rehabilitación que usan los fisios.",
-    "HSS, Elbow Lateral Pain guideline: evitar aumentos repentinos de actividad."
+    "HSS, Elbow Lateral Pain guideline: evitar aumentos repentinos de actividad.",
+    "Kozin et al. 2021 (Physical Education of Students / termedia): 84 escaladores varones de 18–19 años (40 intervención, 44 control); programa de ~15 min, 3–4 veces/semana: cadena cerrada, excéntricos y facilitación propioceptiva. NO es un programa de curl de muñeca: la mancuerna es solo ejemplo de excéntrico."
   ],
   "cola": 2.0,
   "bucles": {
@@ -40,12 +41,12 @@
     {
       "tipo": "texto",
       "visual": "revision",
-      "texto": "En treinta y cuatro estudios, ni calentar ni estirar se asociaban a menos lesiones.",
+      "texto": "En la mayor revisión sobre lesiones en escalada, calentar y estirar no salían como protección.",
       "claves": [
-        "treinta",
+        "revisión",
         "calentar",
         "estirar",
-        "lesiones."
+        "protección."
       ],
       "cambio": "el escalador del F0 sigue estirando; personitas que suben a 10.049; medidor de RIESGO sobre su codo que no baja ni al estirar ni al calentar (círculos)"
     },
@@ -89,13 +90,12 @@
     {
       "tipo": "texto",
       "visual": "ejercicio",
-      "texto": "Cosa dos, la que casi nadie hace: muñeca con mancuerna, lenta. Sube en dos, baja en cuatro, palma arriba y palma abajo.",
+      "texto": "Cosa dos, la que casi nadie hace: fuerza, con bajadas lentas. Quince minutos, tres o cuatro veces por semana.",
       "claves": [
         "dos,",
-        "mancuerna,",
-        "cuatro,",
-        "arriba",
-        "abajo."
+        "fuerza,",
+        "lentas.",
+        "tres"
       ],
       "cierra": [
         "L2"
@@ -103,23 +103,23 @@
       "abre": [
         "L3"
       ],
-      "cambio": "antebrazo en el banco con mancuerna; contador SUBE 1·2 / BAJA 1·2·3·4; palma arriba → palma abajo"
+      "cambio": "antebrazo en el banco con mancuerna; contador SUBE 1·2 / BAJA 1·2·3·4; palma arriba → palma abajo · rótulo «EJEMPLO» sobre la mancuerna (el programa probado: ejercicios con apoyo y excéntricos)"
     },
     {
       "tipo": "texto",
       "visual": "fisio",
-      "texto": "Y si ya te duele y tras dos semanas de descanso sigue, fisio.",
+      "texto": "Y si ya te duele y tras dos semanas sigue, fisio.",
       "claves": [
-        "descanso",
+        "semanas",
         "fisio."
       ]
     },
     {
       "tipo": "texto",
       "visual": "ensayo",
-      "texto": "¿Y sirve la fuerza? En un ensayo con escaladores, quienes la hacían tuvieron menos de un tercio de lesiones de codo.",
+      "texto": "¿Y sirve? En un ensayo con ochenta y cuatro escaladores, quienes la hacían tuvieron menos de un tercio de lesiones de codo.",
       "claves": [
-        "sirve",
+        "sirve?",
         "ensayo",
         "tercio"
       ],
@@ -140,5 +140,6 @@
       "nota": "guardar + hoja de enviar; últimos fotogramas = F0"
     }
   ],
-  "nota_pie": "Pie: «Calentar y estirar está bien, pero no se ha visto que proteja de estas lesiones. Guárdalo: 1 · controla el volumen, nada de subir de golpe · 2 · fuerza de muñeca lenta (sube en 2, baja en 4; palma arriba y abajo; 3×10) · 3 · si tras 2 semanas de descanso sigue doliendo, fisio. No sustituye a un profesional sanitario.»"
+  "nota_pie": "Pie: «Calentar y estirar está bien, pero no se ha visto que proteja de estas lesiones (la evidencia es poca: 2–4 estudios). Guárdalo: 1 · sube de grado y de volumen poco a poco · 2 · fuerza 15 min, 3–4 veces por semana, con bajadas lentas (excéntricos) y ejercicios con apoyo; por ejemplo, muñeca con mancuerna bajando en 4 s · 3 · si tras 2 semanas sigue doliendo, fisio. No sustituye a un profesional sanitario.»",
+  "revision_16dic": "Corregido por Claude: «en 34 estudios» (solo 2–4 miraban calentar/estirar) → «la mayor revisión… no salían como protección»; pauta de mancuerna sin fuente → «fuerza con bajadas lentas, 15 min, 3–4/semana» (programa de Kozin) (el orden fisio→ensayo se queda: con el ensayo antes, el fisio quedaba sin pregunta abierta)."
 }

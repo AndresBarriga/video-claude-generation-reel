@@ -59,7 +59,7 @@ export const PEjercicio: React.FC<P> = ({ d, pal }) => {
     <AbsoluteFill>
       <FondoInfo />
       <Num n={2} k={tramo(f, 0, 6)} />
-      {f < fM ? <Caja texto="LA QUE CASI NADIE HACE" top={650} k={(f - 4) / 6} color={K.amar} tinta={K.tinta} tam={70} /> : <Caja texto={palma === "arriba" ? "PALMA ARRIBA" : "PALMA ABAJO"} top={650} k={1} color="#fff" tinta={K.tinta} tam={78} />}
+      {f < fM ? <Caja texto="LA QUE CASI NADIE HACE" top={650} k={(f - 4) / 6} color={K.amar} tinta={K.tinta} tam={70} /> : <Caja texto="EJEMPLO: BAJA EN 4 s" top={650} k={1} color="#fff" tinta={K.tinta} tam={70} />}
       {f >= fM - 6 && <Curl ang={ang} palma={palma} />}
       {f >= fM && <Pildora x={540} y={900} texto={cuenta} color={sube ? K.verde : K.rojo} k={1} tam={72} />}
       {f >= f4 && <Pildora x={830} y={1500} texto="3 × 10" color={K.amar} k={(f - f4) / 6} tam={60} />}
