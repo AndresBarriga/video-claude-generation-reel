@@ -43,35 +43,36 @@ const Tabla: React.FC<{ f: number; f0: number; fHot: number }> = ({ f, f0, fHot 
   );
 };
 
+/** Pictograma tipo tarjeta de seguridad: silueta lisa, cabeza redonda. */
+const CabPicto: React.FC<{ cara: unknown }> = () => <circle cx={2} cy={-8} r={32} fill="#0B1624" />;
+const PICTO = { chaqueta: "#0B1624", chaquetaSombra: "#0B1624", pantalon: "#0B1624", piel: "#0B1624", pielSombra: "#0B1624", manos: "piel" as const, casco: null, arnes: false };
+const CRUZ: Angulos = { torso: 0, cabeza: 0, brazoA: [30, 20], brazoB: [-20, -10], piernaA: [-10, 8], piernaB: [12, -8] };
+const Picto: React.FC<{ x: number; a: Angulos; h: number; on: number; n: number; t: string }> = ({ x, a, h, on, n, t }) => (
+  <g opacity={0.25 + 0.75 * on}>
+    <rect x={x - 160} y={640} width={320} height={700} rx={34} fill="#fff" stroke={on > 0.5 ? "#F5A524" : "#C9CDD3"} strokeWidth={on > 0.5 ? 12 : 6} />
+    <circle cx={x - 110} cy={690} r={34} fill={on > 0.5 ? "#F5A524" : "#C9CDD3"} /><text x={x - 110} y={706} textAnchor="middle" fontFamily="Bricolage Grotesque" fontWeight={800} fontSize={46} fill="#050B14">{n}</text>
+    <path d={`M${x - 130} 1200 H${x + 130}`} stroke="#0B1624" strokeWidth={6} />
+    <Escalador x={x} y={1196 - h} quien="joe" angulos={a} aspecto={PICTO} s={1.5} Cabeza={CabPicto as never} />
+    <text x={x} y={1300} textAnchor="middle" fontFamily="Bricolage Grotesque" fontWeight={800} fontSize={40} fill="#050B14">{t}</text>
+  </g>
+);
+
 export const PPrueba: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fP = pal("pies,") ?? 20, fB = pal("suelo") ?? Math.round(d * 0.15), fL = pal("levántate") ?? Math.round(d * 0.25);
-  const fD = pal("diez:") ?? Math.round(d * 0.4), fR = pal("punto") ?? Math.round(d * 0.5), fT = pal("bien.") ?? Math.round(d * 0.7), f5 = pal("cinco") ?? Math.round(d * 0.88);
+  const f = useCurrentFrame(), fB = pal("suelo") ?? Math.round(d * 0.12), fL = pal("levántate") ?? Math.round(d * 0.2);
+  const fR = pal("apoyas,") ?? Math.round(d * 0.4), fD = pal("diez.") ?? Math.round(d * 0.55), fT = pal("tres") ?? Math.round(d * 0.7), f5 = pal("cinco") ?? Math.round(d * 0.85);
   if (f >= fT) return <Tabla f={f} f0={fT} fHot={f5} />;
-  // bajar despacio (fB→fL) · subir (fL→fD) · repetición con apoyo de mano al subir (fR)
-  let u = 0;
-  if (f >= fB && f < fL + 6) u = tramo(f, fB, fL + 6);
-  else if (f >= fL + 6 && f < fD) u = 1 - tramo(f, fL + 6, fD);
-  else if (f >= fD) u = f < fR - 14 ? tramo(f, fD, fR - 14) : 1 - tramo(f, fR - 6, fR + 22);
-  const { a, h } = pose(u);
-  const apoyo = f >= fR - 10 && f < fR + 14;
-  const ang = apoyo ? { ...a, brazoA: [-30, -20] as [number, number], torso: a.torso + 10 } : a;
-  const pts = f >= fR ? 9 : 10;
-  const paso = f < fB ? 1 : f < fL + 6 ? 2 : f < fD ? 3 : 0;
-  const T = ["", "De pie, cruza los pies", "Siéntate sin apoyarte", "Levántate sin apoyarte"];
+  const on = (a: number) => (f >= a ? 1 : 0);
   return (
     <AbsoluteFill style={{ background: "#F2ECE0" }}>
       <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
-        <rect y={PISO} width={1080} height={490} fill="#D8CDB8" />
-        <ellipse cx={540} cy={PISO + 70} rx={360} ry={50} fill="#3D7BE0" opacity={0.25} />
-        <ellipse cx={540} cy={PISO + 74} rx={150} ry={20} fill="#000" opacity={0.15} />
-        <Escalador x={510} y={PISO + 60 - h} quien="joe" angulos={ang} aspecto={TU} s={S} cara={apoyo ? "esfuerzo" : "normal"} Cabeza={CAB_TU} />
-        {apoyo && <circle cx={420} cy={PISO + 62} r={46 + 8 * Math.sin(f)} fill="none" stroke="#E5484D" strokeWidth={10} />}
+        <Picto x={190} n={1} t="pies cruzados" a={CRUZ} h={128 * 1.5} on={f < fB ? 1 : 0.6} />
+        <Picto x={540} n={2} t="siéntate" a={SEN} h={14 * 1.5} on={on(fB) * (f < fL ? 1 : 0.6)} />
+        <Picto x={890} n={3} t="levántate" a={CRUZ} h={128 * 1.5} on={on(fL)} />
       </svg>
-      {paso > 0 && <Paso key={paso} n={paso} t={T[paso]} k={(f - [0, 0, fB, fL + 6][paso]) / 6} />}
-      {paso === 0 && <div style={{ position: "absolute", left: 60, right: 60, top: 470, display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 18, opacity: Math.min(1, (f - fD) / 6) }}>
-        {["✋ mano −1", "🦵 rodilla −1"].map((t, i) => <div key={t} style={{ fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 56, color: "#fff", background: "#E5484D", borderRadius: 40, padding: "6px 30px 12px", border: "6px solid #050B14", opacity: f >= fR - 12 + i * 6 ? 1 : 0.25 }}>{t}</div>)}
+      <div style={{ position: "absolute", left: 0, right: 0, top: 470, textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 60, color: "#050B14" }}>{f >= fD ? "empiezas con 10 puntos" : "sin apoyar manos ni rodillas"}</div>
+      {f >= fR && <div style={{ position: "absolute", left: 0, right: 0, top: 560, display: "flex", justifyContent: "center", gap: 20 }}>
+        {["mano −1", "rodilla −1"].map((t, i) => <div key={t} style={{ fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 52, color: "#fff", background: "#E5484D", borderRadius: 40, padding: "4px 28px 10px", border: "6px solid #050B14", transform: `scale(${Math.min(1, (f - fR - i * 4) / 5)})` }}>{t}</div>)}
       </div>}
-      {f >= fD && <Placa a={`${pts}`} b="puntos" dk={f < fR ? f - fD : f - fR} color={pts < 10 ? "#E5484D" : "#2FB36B"} />}
       <Etiqueta texto="LA PRUEBA" top={300} tam={96} desde={0} />
     </AbsoluteFill>
   );

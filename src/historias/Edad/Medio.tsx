@@ -4,7 +4,7 @@ import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { Escalador } from "../../piezas/Escalador";
 import { FondoInfo, INFO } from "../../piezas/kit";
 import { Rayos, type Zona } from "../Fisico/Rayos";
-import { Chip, Etiqueta, Foco, POSE, mix, type P, Pared, Placa, tramo, sv, VIEJO, IAN, CAB_IAN, CAB_VIEJO, CUERPO_VIEJO } from "./comun";
+import { Chip, Etiqueta, Foco, POSE, mix, type P, Pared, Placa, tramo, sv, VIEJO, IAN, CAB_IAN, CAB_IAN50, CAB_VIEJO, CUERPO_VIEJO } from "./comun";
 
 export const PSheftel: React.FC<P> = ({ d, pal }) => {
   const f = useCurrentFrame(), f60 = pal("sesenta") ?? Math.round(d * 0.45), fC = pal("cadera") ?? Math.round(d * 0.75);
@@ -49,8 +49,8 @@ export const PRayos: React.FC<P> = ({ d, pal }) => {
   const n = w.filter((v) => f >= v).length, T = ["AGARRE", "EQUILIBRIO", "LEVANTAR TU PESO"];
   return (
     <AbsoluteFill>
-      {n <= 1 && <Pared t={0.5 + 0.05 * tramo(f, 0, d)} z={n === 1 ? 2.6 : 1.7} dx={n === 1 ? -110 : 0} dy={n === 1 ? -110 : 0} extra={(p, a) => n === 1 ? <Rayos p={p} a={a} zonas={Z[0]} f={f} s={1} /> : null} />}
-      {n === 2 && <Pared t={0.56 + 0.05 * tramo(f, w[1], d)} z={2.4} dx={-110} dy={110} extra={(p, a) => <Rayos p={p} a={a} zonas={["muslo"]} f={f} s={1} />} />}
+      {n <= 1 && <Pared t={0.5 + 0.05 * tramo(f, 0, d)} z={n === 1 ? 2.8 : 1.6} foco={n === 1 ? "mano" : undefined} extra={(p, a) => n === 1 ? <Rayos p={p} a={a} zonas={Z[0]} f={f} s={1} /> : null} />}
+      {n === 2 && <Pared t={0.56 + 0.05 * tramo(f, w[1], d)} z={2.6} foco="pie" extra={(p, a) => <Rayos p={p} a={a} zonas={["muslo"]} f={f} s={1} />} />}
       {n === 3 && <Pared t={0.62 + 0.25 * tramo(f, w[2], d)} z={1.7} extra={(p, a) => <Rayos p={p} a={a} zonas={Z[2]} f={f} s={1} />} />}
       <Etiqueta texto="¿POR QUÉ ÉL NO?" top={300} tam={90} desde={-6} />
       <div style={{ position: "absolute", left: 60, top: 1180, display: "flex", flexDirection: "column", gap: 16 }}>
@@ -68,7 +68,7 @@ export const PGiro: React.FC<P> = ({ d, pal }) => {
   return (
     <AbsoluteFill>
       {roco
-        ? <Pared t={0.1 + 0.5 * tramo(f, 0, f68)} quien={IAN} Cabeza={CAB_IAN} vertical decorado="sala" cuerda={false} z={1.35} cara="normal"
+        ? <Pared t={0.1 + 0.5 * tramo(f, 0, f68)} quien={{ ...IAN, gorro: undefined }} Cabeza={CAB_IAN50} vertical decorado="sala" cuerda={false} z={1.35} cara="normal"
             extra={(p) => <g><path d={`M${p.x + 18} ${p.y - 6} L${p.x + 42} ${p.y - 700}`} stroke="#E0B23A" strokeWidth={9} /><rect x={p.x + 12} y={p.y - 760} width={60} height={70} rx={12} fill="#2B3039" /></g>} />
         : <Pared t={0.4 + 0.5 * tramo(f, f68, d)} quien={IAN} Cabeza={CAB_IAN} vertical z={1.35} />}
       <Etiqueta texto={roco ? "IAN ELLIOTT" : "NUNCA ES TARDE"} top={300} tam={96} desde={roco ? 0 : f68} />

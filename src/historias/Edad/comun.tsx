@@ -14,13 +14,13 @@ export const sv = (t: number) => { const x = cl01(t); return x * x * (3 - 2 * x)
 /** Reparto: los dos de 68 (mismo pelo gris), Ian, el nieto y «tú» en la prueba. */
 const GRIS = "#C9CDD3";
 export const VIEJO: Aspecto = { chaqueta: "#8C7B66", chaquetaSombra: "#6A5B49", pantalon: "#55565C", casco: null, pelo: GRIS, peinado: "corto", gafas: true, arnes: false, piel: "#E2B48E", pielSombra: "#BF8F69", manos: "piel" };
-export const SHEFTEL: Aspecto = { chaqueta: "#C8402E", chaquetaSombra: "#8E2A1F", pantalon: "#2B3442", casco: null, pelo: GRIS, peinado: "corto", barba: GRIS, piel: "#D9A57C", pielSombra: "#B6835C", manos: "piel", arnes: true };
+export const SHEFTEL: Aspecto = { chaqueta: "#2F6FB0", chaquetaSombra: "#1F4E80", pantalon: "#2B3442", casco: null, pelo: GRIS, peinado: "corto", barba: GRIS, piel: "#D9A57C", pielSombra: "#B6835C", manos: "piel", arnes: true };
 export const IAN: Aspecto = { chaqueta: "#3F8F5C", chaquetaSombra: "#2C6842", pantalon: "#3A3530", casco: null, gorro: "#2F4B6E", pelo: GRIS, peinado: "corto", barba: GRIS, piel: "#C99068", pielSombra: "#A46F4C", manos: "piel", arnes: true };
 export const NIETO: Aspecto = { chaqueta: "#F2C230", chaquetaSombra: "#C79A1C", pantalon: "#3D7BE0", casco: null, pelo: "#6B4A2E", peinado: "rizado", piel: "#E9B990", pielSombra: "#C9926A", manos: "piel", arnes: false };
 export const TU: Aspecto = { chaqueta: "#3F7F86", chaquetaSombra: "#2A5A60", pantalon: "#2B2F3A", casco: null, pelo: "#7A3B1E", peinado: "rizado", piel: "#B9825A", pielSombra: "#94613E", manos: "piel", arnes: false };
 
 /** Cabeza de mayor (mismo sistema que la genérica: radio 30, mira a +x): calvo arriba, pelo blanco a los lados, arrugas. */
-export const cabezaVieja = (o: { piel: string; sombra: string; gafas?: boolean; barba?: boolean; cejas?: string }): React.FC<{ cara: Cara }> => ({ cara }) => {
+export const cabezaVieja = (o: { piel: string; sombra: string; gafas?: boolean; barba?: boolean; cejas?: string; pelo?: string; arrugas?: boolean }): React.FC<{ cara: Cara }> => ({ cara }) => {
   const T = "#141B26", st = { stroke: T, strokeLinecap: "round" as const, fill: "none" };
   const esf = cara === "esfuerzo" || cara === "dolor", risa = cara === "risa";
   return (
@@ -31,11 +31,10 @@ export const cabezaVieja = (o: { piel: string; sombra: string; gafas?: boolean; 
       {/* pelo blanco solo a los lados y detrás: calvo arriba */}
       <path d="M-32 -12 C-36 6 -30 22 -18 26 L-14 14 C-20 6 -22 -4 -20 -14 Z" fill="#F1F2F4" />
       <path d="M-30 -16 C-24 -26 -18 -24 -16 -18" stroke="#F1F2F4" strokeWidth={8} fill="none" strokeLinecap="round" />
-      {/* brillo de calva */}
-      <ellipse cx={4} cy={-34} rx={12} ry={5} fill="#fff" opacity={0.35} />
-      {/* arrugas: frente y pata de gallo */}
-      <path d="M2 -26 Q14 -29 26 -26 M4 -20 Q14 -22 24 -20" {...st} strokeWidth={2.2} opacity={0.45} />
-      <path d="M30 -10 l6 -3 M30 -6 l7 0 M30 -2 l6 3" {...st} strokeWidth={2} opacity={0.45} />
+      {o.pelo ? <path d="M-34 -4 C-38 -30 -18 -46 6 -44 C24 -42 36 -32 36 -22 C26 -28 12 -30 0 -26 C-10 -22 -18 -14 -20 -4 Z" fill={o.pelo} />
+        : <ellipse cx={4} cy={-34} rx={12} ry={5} fill="#fff" opacity={0.35} />}
+      {o.arrugas !== false && <g><path d="M2 -26 Q14 -29 26 -26 M4 -20 Q14 -22 24 -20" {...st} strokeWidth={2.2} opacity={0.45} />
+      <path d="M30 -10 l6 -3 M30 -6 l7 0 M30 -2 l6 3" {...st} strokeWidth={2} opacity={0.45} /></g>}
       {/* cejas blancas y pobladas */}
       <path d={esf ? "M8 -16 L20 -12 M22 -12 L32 -15" : "M8 -14 L20 -15 M22 -15 L32 -13"} stroke={o.cejas ?? "#E6E8EB"} strokeWidth={6} strokeLinecap="round" />
       {/* ojos */}
@@ -54,6 +53,8 @@ export const cabezaVieja = (o: { piel: string; sombra: string; gafas?: boolean; 
 export const CAB_VIEJO = cabezaVieja({ piel: "#E2B48E", sombra: "#BF8F69", gafas: true });
 export const CAB_SHEFTEL = cabezaVieja({ piel: "#D9A57C", sombra: "#B6835C", barba: true });
 export const CAB_IAN = cabezaVieja({ piel: "#C99068", sombra: "#A46F4C" });
+/** Ian a los 50 y pocos: pelo oscuro con canas, sin arrugas. */
+export const CAB_IAN50 = cabezaVieja({ piel: "#C99068", sombra: "#A46F4C", pelo: "#4A4038", cejas: "#3A3028", arrugas: false });
 /** Cuerpos: el que no escala con barriga y zapatillas de casa; los que escalan, fibrosos con pies de gato. */
 export const CUERPO_VIEJO = { torso: 70, grosor: 1.08, brazos: 0.96 };
 export const CUERPO_FINO = { torso: 40, grosor: 0.85, brazos: 1.08, manos: 14 };
@@ -62,15 +63,52 @@ export const CUERPO_FINO = { torso: 40, grosor: 0.85, brazos: 1.08, manos: 14 };
 export const VIA = crearVia({ perfil: ((y: number) => 330 + (y - 150) * 0.72 + 8 * Math.sin(y / 97) + 5 * Math.sin(y / 31)) as typeof PERFILES.vertical, metros: [2.6, 4, 5.4, 6.8, 8.2] });
 export const VIA_V = crearVia({ perfil: PERFILES.vertical, metros: [3, 4.5, 6, 7.5, 9] });
 /** Escalador mayor subiendo un desplome; t 0–1 a lo largo de la escena. */
-export const Pared: React.FC<{ t: number; quien?: Aspecto; vertical?: boolean; z?: number; dx?: number; dy?: number; extra?: (p: { x: number; y: number }, a: Angulos) => React.ReactNode; cara?: Cara; Cabeza?: React.FC<{ cara: Cara }>; decorado?: "cueva" | "roca" | "sala"; cuerda?: boolean }> = ({ t, quien = SHEFTEL, vertical, z = 1.55, dx = 0, dy = 0, extra, cara = "esfuerzo", Cabeza = CAB_SHEFTEL, decorado, cuerda = true }) => {
+/** Fondo fijo (no sigue a la cámara): cielo de tarde, sol, sierra y pinar. Evita huecos al mover la cámara por el desplome. */
+export const FondoFijo: React.FC = () => (
+  <g>
+    <defs><linearGradient id="e111-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#8FC3E8" /><stop offset="0.7" stopColor="#F4D7A8" /><stop offset="1" stopColor="#F2B77E" /></linearGradient></defs>
+    <rect x={-200} y={-200} width={1480} height={2400} fill="url(#e111-cielo)" />
+    <circle cx={230} cy={760} r={110} fill="#FFE7B0" opacity={0.9} />
+    <path d="M-200 1250 L120 1020 L330 1170 L560 960 L820 1180 L1280 1000 V2200 H-200 Z" fill="#9AA9B8" opacity={0.7} />
+    <path d="M-200 1450 Q300 1330 700 1420 T1280 1380 V2200 H-200 Z" fill="#6E9A5C" />
+    {Array.from({ length: 16 }, (_, i) => { const x = -120 + i * 90, y = 1440 + (i % 3) * 40; return <path key={i} d={`M${x} ${y + 120} L${x + 34} ${y - 40} L${x + 68} ${y + 120} Z`} fill={i % 2 ? "#3E6E46" : "#4F8352"} />; })}
+    <rect x={-200} y={1700} width={1480} height={500} fill="#4F8352" />
+  </g>
+);
+const ext = (x: number, y: number, ang: number, l: number) => ({ x: x + l * Math.sin((ang * Math.PI) / 180), y: y + l * Math.cos((ang * Math.PI) / 180) });
+const ang2 = (dx: number, dy: number) => (Math.atan2(dx, dy) * 180) / Math.PI;
+/** IK de dos segmentos: ángulos (absolutos, 0 = abajo, 90 = adelante) para llegar de o a t. */
+const ik2 = (o: { x: number; y: number }, t: { x: number; y: number }, l1: number, l2: number, codo: 1 | -1): [number, number] => {
+  const dx = t.x - o.x, dy = t.y - o.y, dd = Math.min(l1 + l2 - 1, Math.hypot(dx, dy)), base = ang2(dx, dy);
+  const a = (Math.acos(Math.max(-1, Math.min(1, (l1 * l1 + dd * dd - l2 * l2) / (2 * l1 * dd)))) * 180) / Math.PI;
+  const a1 = base + codo * a, e = ext(o.x, o.y, a1, l1);
+  return [a1, ang2(t.x - e.x, t.y - e.y)];
+};
+/** En el desplome: tronco echado atrás, manos en la pared de arriba, un pie apoyado abajo. */
+const enDesplome = (via: ReturnType<typeof crearVia>, p: { x: number; y: number }, a: Angulos, t: number) => {
+  const q = { x: p.x + 58, y: p.y };
+  const torso = -26 + 6 * Math.sin(t * 9), hom = ext(0, 0, 180 - torso, 88), K = 1.08;
+  const yA = -178 + 14 * Math.sin(t * 11), yB = -140 + 14 * Math.cos(t * 11);
+  const mA = { x: via.xF(q.y + yA) - q.x + 6, y: yA }, mB = { x: via.xF(q.y + yB) - q.x + 10, y: yB };
+  const pA = { x: via.xF(q.y + 92) - q.x - 4, y: 92 };
+  const r: Angulos = { ...a, torso, cabeza: -24, brazoA: ik2(hom, mA, 52 * K, 50 * K, -1), brazoB: ik2(hom, mB, 52 * K, 50 * K, -1), piernaA: ik2({ x: 0, y: 0 }, pA, 66, 64, 1), piernaB: [24, -6] };
+  return { q, a: r };
+};
+
+export const Pared: React.FC<{ t: number; quien?: Aspecto; vertical?: boolean; z?: number; dx?: number; dy?: number; extra?: (p: { x: number; y: number }, a: Angulos) => React.ReactNode; cara?: Cara; Cabeza?: React.FC<{ cara: Cara }>; decorado?: "cueva" | "roca" | "sala"; cuerda?: boolean; foco?: "mano" | "pie" }> = ({ t, quien = SHEFTEL, vertical, z = 1.55, dx = 0, dy = 0, extra, cara = "esfuerzo", Cabeza = CAB_SHEFTEL, decorado, cuerda = true, foco }) => {
   const via = vertical ? VIA_V : VIA, y0 = via.suelo - 1150, y1 = via.suelo - 1450;
-  const { p, ang } = accEscalar(via, y0, y1, t, 4);
+  const r0 = accEscalar(via, y0, y1, t, 4);
+  const dsp = !vertical ? enDesplome(via, r0.p, r0.ang, t) : { q: r0.p, a: r0.ang };
+  const p = dsp.q, ang = dsp.a;
   const n = via.chapas.filter((y) => y > p.y + 30).length;
+  const hom = ext(0, 0, 180 - ang.torso, 88), codo = ext(hom.x, hom.y, ang.brazoA[0], 56), mn = ext(codo.x, codo.y, ang.brazoA[1], 54);
+  const rod = ext(0, 0, ang.piernaA[0], 66), pi = ext(rod.x, rod.y, ang.piernaA[1], 64);
+  const fx = foco === "mano" ? p.x + mn.x - 30 : foco === "pie" ? p.x + pi.x + 40 : p.x + 70 + dx, fy = foco === "mano" ? p.y + mn.y + 15 : foco === "pie" ? p.y + pi.y + 40 : p.y + 60 + dy;
   const dec = decorado ?? "roca", naranja = !vertical && dec === "roca";
   const ys = Array.from({ length: 60 }, (_, i) => -300 + i * 52), perfil = ys.map((y) => `${via.xF(y)} ${y}`).join(" L");
   return (
-    <Plano via={via} cx={p.x + 70 + dx} cy={p.y + 60 + dy} z={z} decorado={dec}
-      mundo={naranja ? <g><Roca xF={via.xF} suelo={via.suelo} cintas={via.chapas} magnesio={via.presas} /><path d={`M${perfil} L1600 ${via.suelo + 400} L1600 -300 Z`} fill="#E0722A" opacity={0.42} style={{ mixBlendMode: "multiply" }} />{Array.from({ length: 7 }, (_, i) => { const y0 = 200 + i * 330; return <path key={i} d={`M${via.xF(y0) + 40 + (i % 3) * 120} ${y0} q-30 160 10 320`} stroke="#7A3A16" strokeWidth={30} opacity={0.25} strokeLinecap="round" fill="none" />; })}</g> : undefined}>
+    <Plano via={via} cx={fx} cy={fy} z={z} decorado={dec} fondo={dec === "roca" ? <FondoFijo /> : undefined}
+      mundo={naranja ? <g><path d={`M${perfil} L3200 ${via.suelo + 400} L3200 -300 Z`} fill="#C9A07A" /><Roca xF={via.xF} suelo={via.suelo} cintas={via.chapas} magnesio={via.presas} /><path d={`M${perfil} L3200 ${via.suelo + 400} L3200 -300 Z`} fill="#E0722A" opacity={0.42} style={{ mixBlendMode: "multiply" }} />{Array.from({ length: 7 }, (_, i) => { const y0 = 200 + i * 330; return <path key={i} d={`M${via.xF(y0) + 40 + (i % 3) * 120} ${y0} q-30 160 10 320`} stroke="#7A3A16" strokeWidth={30} opacity={0.25} strokeLinecap="round" fill="none" />; })}</g> : undefined}>
       {cuerda && <Soga pts={porChapas(via, { x: via.xF(via.suelo) - 420, y: via.suelo - 120 }, n, p, { comba: 30 })} />}
       <Escalador x={p.x} y={p.y} quien="joe" angulos={ang} aspecto={quien} cara={cara} Cabeza={Cabeza} cuerpo={CUERPO_FINO} pies="#E0B23A" bolsa="#3A4A63" />
       {extra?.(p, ang)}

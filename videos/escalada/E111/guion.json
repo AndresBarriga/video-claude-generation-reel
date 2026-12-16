@@ -106,14 +106,13 @@
     {
       "tipo": "texto",
       "visual": "prueba",
-      "texto": "La prueba: de pie, cruza los pies, siéntate en el suelo y levántate sin apoyarte. Empiezas con diez: cada mano o rodilla que apoyas, un punto menos. De ocho a diez, bien. Con tres o menos… cinco veces más riesgo de morir en seis años.",
+      "texto": "La prueba: siéntate en el suelo y levántate sin apoyarte. Cada mano o rodilla que apoyas, un punto menos de diez. Con tres o menos, cinco veces más riesgo de morir.",
       "claves": [
-        "pies,",
         "suelo",
         "levántate",
-        "diez:",
-        "punto",
-        "bien.",
+        "apoyas,",
+        "diez.",
+        "tres",
         "cinco"
       ],
       "cierra": [
@@ -122,17 +121,16 @@
       "abre": [
         "L4"
       ],
-      "cambio": "contador 10 → … en las dos fases (bajar: 5, subir: 5), −1 por apoyo",
+      "cambio": "pictogramas fijos (pies cruzados · sentado · de pie) que se encienden; chips −1; tabla en «tres»",
       "pausa": 0.3
     },
     {
       "tipo": "cta",
       "visual": "lamina",
-      "texto": "Hazla. Y si a tu padre le cuesta, mándasela: nunca es tarde para escalar.",
+      "texto": "Hazla. Y mándasela a tu padre.",
       "claves": [
         "Hazla.",
-        "padre",
-        "escalar."
+        "padre."
       ],
       "cierra": [
         "L4"
