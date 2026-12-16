@@ -11,10 +11,9 @@ export const PSheftel: React.FC<P> = ({ d, pal }) => {
   const a = f < f60 ? "33 años" : "68 años", b = f < f60 ? "empieza" : "8a", dk = f < f60 ? f : f - f60;
   return (
     <AbsoluteFill>
-      <Pared t={tramo(f, 0, d)} z={f < f60 ? 1.15 : 1.5} extra={(p) => f >= fC ? <Foco x={p.x} y={p.y + 4} r={46} k={(f - fC) / 6} color="#E5484D" /> : null} />
+      <Pared t={tramo(f, 0, d)} z={f < f60 ? 1.15 : 1.5} />
       <Etiqueta texto="LEE SHEFTEL" top={300} tam={96} desde={0} />
       <Placa a={a} b={b} dk={dk} color={f < f60 ? "#5A6474" : "#2FB36B"} />
-      {f >= fC && <Chip texto="con la cadera operada" top={1290} tam={58} k={(f - fC) / 8} color="#E5484D" />}
     </AbsoluteFill>
   );
 };

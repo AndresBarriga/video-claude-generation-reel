@@ -1,4 +1,5 @@
 # E111 · Dos formas de llegar a los 68 (v2 final, 16-dic)
+v2.1: quitado «Con la cadera operada» (chocaba con «así se rompen casi todas las caderas… ¿por qué él no?»); audio recortado, sin voz nueva; 52 s.
 v2: 53,6 s, qa-final OK (−15,2 LUFS), zonas OK (SSIM 0,75). Gancho alterno (pared viva / salón gris → se invierte en «El otro…»), Sheftel en desplome naranja con cuerda, Ian roco→roca, prueba en pictogramas + tabla, cierre en la pantalla partida congelada «¿Y TÚ, CUÁL VAS A SER?». CTA: «Hazla y mándasela a tu padre. Si saca más que tú… tenemos un problema.»
 
 ## v1 (15-dic, descartada)
@@ -7,7 +8,7 @@ Gancho: pantalla partida «68 AÑOS» (salón con el nieto / Sheftel en desplome
 
 ## Pie
 Los dos tienen 68 años. Uno encadena 8a. El otro no se levanta del suelo sin apoyarse.
-Lee Sheftel empezó a escalar a los 33 y a los 68 encadenó Eulogy (8a), con la cadera operada. Ian Elliott empezó pasados los 50 y a los 68 hizo su primer 7c.
+Lee Sheftel empezó a escalar a los 33 y a los 68 encadenó Eulogy (8a), después de operarse de cadera. Ian Elliott empezó pasados los 50 y a los 68 hizo su primer 7c.
 A partir de los 65, 1 de cada 4 personas se cae cada año, y más del 95 % de las fracturas de cadera vienen de una caída (CDC). Escalar entrena justo lo que te sostiene: agarre, equilibrio y levantar tu peso.
 Ojo: quien escala a esa edad ya venía sano. No es magia, es años moviéndose. Y nunca es tarde: según la revisión Cochrane (2019), el ejercicio reduce un 23 % las caídas en mayores.
 La prueba: siéntate en el suelo y levántate sin manos. Bajar 5 puntos, subir 5; −1 por cada apoyo (mano, rodilla), −0,5 si te tambaleas. En un estudio con 2.002 adultos de 51 a 80 años (Araújo et al. 2012), quienes sacaron 0–3 puntos tuvieron 5 veces más riesgo de morir en 6 años que los de 8–10.

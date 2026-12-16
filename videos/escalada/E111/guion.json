@@ -54,14 +54,14 @@
     {
       "tipo": "texto",
       "visual": "sheftel",
-      "texto": "Él es Lee Sheftel. Empezó a escalar a los treinta y tres. A los sesenta y ocho, ocho a. Con la cadera operada.",
+      "texto": "Él es Lee Sheftel. Empezó a escalar a los treinta y tres. A los sesenta y ocho, ocho a.",
       "claves": [
         "Sheftel.",
         "treinta",
-        "sesenta",
-        "operada."
+        "sesenta"
       ],
-      "cambio": "contador de edad + vía que se empina en cada salto"
+      "cambio": "contador de edad + vía que se empina en cada salto",
+      "pausa": 0.35
     },
     {
       "tipo": "texto",
