@@ -72,7 +72,7 @@ export const PGiro: React.FC<P> = ({ d, pal }) => {
             extra={(p) => <g><path d={`M${p.x + 18} ${p.y - 6} L${p.x + 42} ${p.y - 700}`} stroke="#E0B23A" strokeWidth={9} /><rect x={p.x + 12} y={p.y - 760} width={60} height={70} rx={12} fill="#2B3039" /></g>} />
         : <Pared t={0.4 + 0.5 * tramo(f, f68, d)} quien={IAN} Cabeza={CAB_IAN} vertical z={1.35} />}
       <Etiqueta texto={roco ? "IAN ELLIOTT" : "NUNCA ES TARDE"} top={300} tam={96} desde={roco ? 0 : f68} />
-      {roco && f >= f50 && <Chip texto="empieza en el roco, con autoseguro" top={1290} tam={50} k={(f - f50) / 8} />}
+      {roco && f >= f50 && <Chip texto="empieza en el roco, con autoseguro" top={1120} tam={50} k={(f - f50) / 8} />}
       {a && <Placa a={a} b={b} dk={f < f68 ? f - f50 : f - f68} color={b === "7c" ? "#2FB36B" : "#5A6474"} />}
     </AbsoluteFill>
   );

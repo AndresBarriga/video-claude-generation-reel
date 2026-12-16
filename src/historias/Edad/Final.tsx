@@ -84,7 +84,7 @@ export const PLamina: React.FC<P> = () => {
   return (
     <AbsoluteFill style={{ opacity: Math.min(1, f / 5) }}>
       <PartidaF0 f={0} luzIzq={2} fase={2.4} tNieto={1} tPared={0.55} />
-      <Etiqueta texto="¿Y TÚ, CUÁL VAS A SER?" top={1180} tam={84} desde={4} />
+      <Etiqueta texto="¿Y TÚ, CUÁL VAS A SER?" top={440} tam={84} desde={4} />
     </AbsoluteFill>
   );
 };
