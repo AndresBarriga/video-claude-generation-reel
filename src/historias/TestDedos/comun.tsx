@@ -1,25 +1,19 @@
 // E112 «Test de escalador: dos pruebas y un cronómetro». Ritmo de E108 (corte cada ~1,5 s, etiqueta y contador fijos),
 // pero escenario, reparto y colores propios: zona de entreno con pared pizarra, tabla de dedos de madera y barra;
-// Nora (camiseta frambuesa) en la prueba de dedos e Iker (camiseta mostaza) en el bloqueo. Vista de perfil (E108 era de frente).
+// Nora (camiseta frambuesa) en la prueba de dedos, de espalda a cámara mirando la tabla, e Iker (camiseta mostaza) en el bloqueo, de frente.
 import React from "react";
 import { interpolate } from "remotion";
-import { Escalador, type Cara } from "../../piezas/Escalador";
-import type { Aspecto } from "../../piezas/Rasgos";
-import { conMano, conManoB, type Angulos } from "../../piezas/kit";
+import type { Look } from "./Cuerpo";
 export { Svg, type P } from "../Pegue/comun";
 export { cl, c01, sale, pop, F } from "../Miedo/comun";
 import { pop, F, cl } from "../Miedo/comun";
 
 export const C = { pared: "#2C3542", pared2: "#343F4E", suelo: "#1E242C", madera: "#D9A866", maderaOsc: "#A9773F", tinta: "#10161F", blanco: "#F6F7F9", rojo: "#F2545B", ambar: "#FFB627", verde: "#3DDC97", cian: "#4CC9F0", fresa: "#E0457B", mostaza: "#E3A42B" };
-export const SUELO = 1640, TABLA = 640, S = 2.3;
+export const SUELO = 1700, TABLA = 640, S = 2.2;
 
-export const NORA: Aspecto = { chaqueta: C.fresa, chaquetaSombra: "#B1305E", pantalon: "#2A2F3A", casco: null, pelo: "#5A3420", peinado: "melena", piel: "#F0C5A0", pielSombra: "#CF9F7B", manos: "piel", arnes: false } as Aspecto;
-export const IKER: Aspecto = { chaqueta: C.mostaza, chaquetaSombra: "#B47F18", pantalon: "#3B3F2E", casco: null, pelo: "#14100C", peinado: "rizado", piel: "#9C6644", pielSombra: "#7A4B2E", manos: "piel", arnes: false } as Aspecto;
-const CUERPO = { torso: 58, grosor: 1.1, manos: 14 };
+export const NORA: Look = { camiseta: C.fresa, sombra: "#B1305E", pantalon: "#2A2F3A", piel: "#F0C5A0", pielS: "#CF9F7B", pelo: "#5A3420", peinado: "melena" };
+export const IKER: Look = { camiseta: C.mostaza, sombra: "#B47F18", pantalon: "#3B3F2E", piel: "#9C6644", pielS: "#7A4B2E", pelo: "#14100C", peinado: "rizado" };
 type Pt = { x: number; y: number };
-
-export const Persona: React.FC<{ p: Pt; a: Angulos; quien: Aspecto; cara?: Cara; rot?: number; tiembla?: number; detras?: boolean }> = ({ p, a, quien, cara = "esfuerzo", rot = 0, tiembla = 0, detras }) =>
-  <Escalador x={p.x + tiembla} y={p.y} quien="joe" angulos={a} cara={cara} aspecto={quien} cuerpo={{ ...CUERPO, mangas: quien.chaqueta, mangasSombra: quien.chaquetaSombra, brazoDetras: detras }} pies="#2B2B2B" s={S} rot={rot} />;
 
 /** Zona de entreno: pared pizarra con paneles, un trozo de muro con presas al fondo, suelo de caucho. */
 export const Sala: React.FC = () => (
@@ -32,15 +26,23 @@ export const Sala: React.FC = () => (
     {Array.from({ length: 12 }).map((_, i) => <rect key={i} x={i * 96} y={SUELO + 30 + (i % 3) * 70} width={40} height={6} fill="#2B323C" />)}
   </g>
 );
-/** Tabla de dedos de madera: el canto central (3 cm) queda a la altura de las manos (TABLA). */
-export const Tabla: React.FC<{ x: number; marca?: number }> = ({ x, marca = 0 }) => (
-  <g>
-    <rect x={x - 300} y={TABLA - 110} width={600} height={210} rx={22} fill={C.madera} stroke={C.tinta} strokeWidth={8} />
-    {[-70, 0, 60].map((dy, i) => <rect key={i} x={x - 260} y={TABLA + dy - 10} width={520} height={i === 1 ? 16 : 12} rx={6} fill={C.maderaOsc} />)}
-    <rect x={x - 340} y={TABLA - 150} width={680} height={30} rx={10} fill="#5B6678" />
-    {marca > 0 && <g opacity={Math.min(1, marca)}><rect x={x - 262} y={TABLA - 14} width={524} height={24} rx={8} fill="none" stroke={C.ambar} strokeWidth={8} /></g>}
-  </g>
-);
+/** Tabla de dedos (estilo multipresa): arriba dos cazos en las esquinas y romos en el centro; en medio, los cantos
+ * (el central es el de 3 cm, a la altura TABLA, donde van las manos); abajo, agujeros de 3 y 2 dedos. */
+export const Tabla: React.FC<{ x: number; marca?: number }> = ({ x, marca = 0 }) => {
+  const W = 820, top = TABLA - 170, H = 300, lip = (x0: number, w: number, y: number, h: number) => <g><rect x={x0} y={y - h} width={w} height={h} rx={6} fill="#7A4E24" /><rect x={x0} y={y - 4} width={w} height={8} rx={4} fill="#F2CF98" /></g>;
+  return (
+    <g>
+      <rect x={x - W / 2 - 30} y={top - 40} width={W + 60} height={H + 80} rx={10} fill="#4A5566" />
+      <path d={`M${x - W / 2} ${top + 30} Q${x - W / 2} ${top} ${x - W / 2 + 40} ${top} H${x + W / 2 - 40} Q${x + W / 2} ${top} ${x + W / 2} ${top + 30} V${top + H} H${x - W / 2} Z`} fill={C.madera} stroke={C.tinta} strokeWidth={8} />
+      {[-1, 1].map((l) => <path key={l} d={`M${x + l * (W / 2 - 20)} ${top + 70} Q${x + l * (W / 2 - 20)} ${top + 14} ${x + l * (W / 2 - 110)} ${top + 14} V${top + 70} Z`} fill="#7A4E24" />)}
+      {[-150, 0, 150].map((dx) => <ellipse key={dx} cx={x + dx} cy={top + 46} rx={64} ry={26} fill="#C4914F" stroke="#7A4E24" strokeWidth={5} />)}
+      {lip(x - 360, 170, TABLA, 22)}{lip(x - 165, 330, TABLA, 30)}{lip(x + 190, 170, TABLA, 16)}
+      {[-300, -190, 190, 300].map((dx, i) => <rect key={dx} x={x + dx - 40} y={TABLA + 62} width={80} height={44} rx={22} fill="#5E3A18" stroke="#7A4E24" strokeWidth={4} opacity={i % 3 ? 0.9 : 1} />)}
+      {[-60, 60].map((dx) => <rect key={dx} x={x + dx - 32} y={TABLA + 62} width={64} height={44} rx={22} fill="#5E3A18" />)}
+      {marca > 0 && <rect x={x - 175} y={TABLA - 44} width={350} height={60} rx={12} fill="none" stroke={C.ambar} strokeWidth={10} opacity={Math.min(1, marca)} />}
+    </g>
+  );
+};
 /** Barra de bloqueo. */
 export const Barra: React.FC<{ x: number }> = ({ x }) => (
   <g>
@@ -50,16 +52,12 @@ export const Barra: React.FC<{ x: number }> = ({ x }) => (
   </g>
 );
 
-const HANG: Angulos = { torso: 0, cabeza: -6, brazoA: [178, 180], brazoB: [176, 180], piernaA: [6, -4], piernaB: [-4, -8] };
-/** Colgado (x del agarre = bx). sube 0 = brazos estirados, 1 = bloqueo con la barbilla por encima. */
-export const colgado = (bx: number, sube: number, bal = 0) => {
-  const dy = interpolate(sube, [0, 1], [-188, -112]), hy = TABLA + 4;
-  const p = { x: bx + 12 * S + bal, y: hy - dy * S };
-  const a = conManoB(conMano(HANG, (bx + 20 - p.x) / S, (hy - p.y) / S, true), (bx - 16 - p.x) / S, (hy - p.y) / S, true);
-  return { p, a };
-};
-export const DE_PIE: Angulos = { torso: 0, cabeza: 0, brazoA: [24, -30], brazoB: [-24, 30], piernaA: [8, 0], piernaB: [-8, 0] };
-export const enPie = (x: number) => ({ x, y: SUELO - 140 * S });
+/** Colgado de la tabla, de espalda, brazos estirados: manos sobre el canto central (bx, TABLA). */
+export const enTabla = (bx: number, bal = 0) => ({ x: bx + bal, y: TABLA + 4 + 197 * S, mi: { x: bx - 50 * S, y: TABLA + 2 }, md: { x: bx + 50 * S, y: TABLA + 2 } });
+/** Bloqueo de frente en la barra (bx, TABLA): sube 1 = barbilla por encima, 0 = brazos estirados. */
+export const enBarra = (bx: number, sube: number) => ({ x: bx, y: TABLA + (197 - 102 * sube) * S, mi: { x: bx - 82 * S, y: TABLA + 1 }, md: { x: bx + 82 * S, y: TABLA + 1 } });
+/** De pie, de frente; manos con un vaivén (sacudir). */
+export const dePie = (x: number, sac = 0) => { const y = SUELO - 136 * S; return { x, y, mi: { x: x - 70 * S, y: y - (20 + sac) * S }, md: { x: x + 70 * S, y: y - (20 - sac) * S } }; };
 
 /** Cámara: zoom z centrado en (cx, cy) del mundo. */
 export const Cam: React.FC<{ cx: number; cy: number; z: number; children: React.ReactNode }> = ({ cx, cy, z, children }) =>
