@@ -2,7 +2,8 @@
 // equilibrio, levantar tu peso) es lo que entrena escalar. Escenas de pared con el KIT (Plano, roca de día) y salón propio en pantalla.
 import React from "react";
 import { interpolate, useCurrentFrame } from "remotion";
-import { crearVia, PERFILES, Plano, Persona, POSE, mix, accEscalar, type Angulos, type Aspecto, type Cara } from "../../piezas/kit";
+import { crearVia, PERFILES, Plano, Roca, mix, accEscalar, Soga, porChapas, type Angulos, type Aspecto } from "../../piezas/kit";
+import type { Cara } from "../../piezas/Escalador";
 import { Escalador } from "../../piezas/Escalador";
 export { C, Etiqueta, clamp, golpe, type P, Chip, Partida, Foco, mix, POSE, type Angulos } from "../../piezas/kit";
 
@@ -18,16 +19,60 @@ export const IAN: Aspecto = { chaqueta: "#3F8F5C", chaquetaSombra: "#2C6842", pa
 export const NIETO: Aspecto = { chaqueta: "#F2C230", chaquetaSombra: "#C79A1C", pantalon: "#3D7BE0", casco: null, pelo: "#6B4A2E", peinado: "rizado", piel: "#E9B990", pielSombra: "#C9926A", manos: "piel", arnes: false };
 export const TU: Aspecto = { chaqueta: "#3F7F86", chaquetaSombra: "#2A5A60", pantalon: "#2B2F3A", casco: null, pelo: "#7A3B1E", peinado: "rizado", piel: "#B9825A", pielSombra: "#94613E", manos: "piel", arnes: false };
 
+/** Cabeza de mayor (mismo sistema que la genérica: radio 30, mira a +x): calvo arriba, pelo blanco a los lados, arrugas. */
+export const cabezaVieja = (o: { piel: string; sombra: string; gafas?: boolean; barba?: boolean; cejas?: string }): React.FC<{ cara: Cara }> => ({ cara }) => {
+  const T = "#141B26", st = { stroke: T, strokeLinecap: "round" as const, fill: "none" };
+  const esf = cara === "esfuerzo" || cara === "dolor", risa = cara === "risa";
+  return (
+    <g transform="translate(0 -14)">
+      <path d="M-14 26 L14 26 L17 52 L-17 52 Z" fill={o.sombra} />
+      <circle cx={2} cy={-6} r={34} fill={o.piel} />
+      <path d="M-12 -14 C-28 -18 -29 10 -13 12 Z" fill={o.piel} stroke={o.sombra} strokeWidth={3} />
+      {/* pelo blanco solo a los lados y detrás: calvo arriba */}
+      <path d="M-32 -12 C-36 6 -30 22 -18 26 L-14 14 C-20 6 -22 -4 -20 -14 Z" fill="#F1F2F4" />
+      <path d="M-30 -16 C-24 -26 -18 -24 -16 -18" stroke="#F1F2F4" strokeWidth={8} fill="none" strokeLinecap="round" />
+      {/* brillo de calva */}
+      <ellipse cx={4} cy={-34} rx={12} ry={5} fill="#fff" opacity={0.35} />
+      {/* arrugas: frente y pata de gallo */}
+      <path d="M2 -26 Q14 -29 26 -26 M4 -20 Q14 -22 24 -20" {...st} strokeWidth={2.2} opacity={0.45} />
+      <path d="M30 -10 l6 -3 M30 -6 l7 0 M30 -2 l6 3" {...st} strokeWidth={2} opacity={0.45} />
+      {/* cejas blancas y pobladas */}
+      <path d={esf ? "M8 -16 L20 -12 M22 -12 L32 -15" : "M8 -14 L20 -15 M22 -15 L32 -13"} stroke={o.cejas ?? "#E6E8EB"} strokeWidth={6} strokeLinecap="round" />
+      {/* ojos */}
+      {esf ? <path d="M10 -6 l8 2 M24 -4 l7 -2" {...st} strokeWidth={3.5} /> : <g><circle cx={15} cy={-6} r={3.6} fill={T} /><circle cx={28} cy={-6} r={3.4} fill={T} /></g>}
+      {o.gafas && <g {...st} strokeWidth={3}><circle cx={15} cy={-6} r={9} /><circle cx={29} cy={-6} r={8} /><path d="M24 -6 h-1 M6 -7 L-10 -10" /></g>}
+      {/* nariz grande */}
+      <path d="M32 -2 Q42 10 32 14" fill={o.sombra} stroke={T} strokeWidth={2.5} />
+      {/* surco nasogeniano */}
+      <path d="M22 8 Q18 18 22 26" {...st} strokeWidth={2} opacity={0.4} />
+      {o.barba && <path d="M-10 14 C-4 34 10 42 26 40 C34 38 38 30 36 20 C30 26 18 28 8 24 C0 22 -6 18 -10 14 Z" fill="#F1F2F4" />}
+      {/* boca */}
+      {esf ? <path d="M18 24 Q26 20 32 24" {...st} strokeWidth={3.5} /> : risa ? <path d="M16 20 Q25 30 33 20 Z" fill={T} /> : <path d="M18 22 Q26 26 32 21" {...st} strokeWidth={3.5} />}
+    </g>
+  );
+};
+export const CAB_VIEJO = cabezaVieja({ piel: "#E2B48E", sombra: "#BF8F69", gafas: true });
+export const CAB_SHEFTEL = cabezaVieja({ piel: "#D9A57C", sombra: "#B6835C", barba: true });
+export const CAB_IAN = cabezaVieja({ piel: "#C99068", sombra: "#A46F4C" });
+/** Cuerpos: el que no escala con barriga y zapatillas de casa; los que escalan, fibrosos con pies de gato. */
+export const CUERPO_VIEJO = { torso: 70, grosor: 1.08, brazos: 0.96 };
+export const CUERPO_FINO = { torso: 40, grosor: 0.85, brazos: 1.08, manos: 14 };
+
 /* ---------------- pared (mundo del kit) ---------------- */
-export const VIA = crearVia({ perfil: PERFILES.desplomeFuerte, metros: [3, 4.5, 6, 7.5, 9] });
+export const VIA = crearVia({ perfil: ((y: number) => 330 + (y - 150) * 0.72 + 8 * Math.sin(y / 97) + 5 * Math.sin(y / 31)) as typeof PERFILES.vertical, metros: [2.6, 4, 5.4, 6.8, 8.2] });
 export const VIA_V = crearVia({ perfil: PERFILES.vertical, metros: [3, 4.5, 6, 7.5, 9] });
 /** Escalador mayor subiendo un desplome; t 0–1 a lo largo de la escena. */
-export const Pared: React.FC<{ t: number; quien?: Aspecto; vertical?: boolean; z?: number; dy?: number; extra?: (p: { x: number; y: number }, a: Angulos) => React.ReactNode; cara?: Cara }> = ({ t, quien = SHEFTEL, vertical, z = 1.55, dy = 0, extra, cara = "esfuerzo" }) => {
-  const via = vertical ? VIA_V : VIA, y0 = via.suelo - 1250, y1 = via.suelo - 1550;
+export const Pared: React.FC<{ t: number; quien?: Aspecto; vertical?: boolean; z?: number; dx?: number; dy?: number; extra?: (p: { x: number; y: number }, a: Angulos) => React.ReactNode; cara?: Cara; Cabeza?: React.FC<{ cara: Cara }>; decorado?: "cueva" | "roca" | "sala"; cuerda?: boolean }> = ({ t, quien = SHEFTEL, vertical, z = 1.55, dx = 0, dy = 0, extra, cara = "esfuerzo", Cabeza = CAB_SHEFTEL, decorado, cuerda = true }) => {
+  const via = vertical ? VIA_V : VIA, y0 = via.suelo - 1150, y1 = via.suelo - 1450;
   const { p, ang } = accEscalar(via, y0, y1, t, 4);
+  const n = via.chapas.filter((y) => y > p.y + 30).length;
+  const dec = decorado ?? "roca", naranja = !vertical && dec === "roca";
+  const ys = Array.from({ length: 60 }, (_, i) => -300 + i * 52), perfil = ys.map((y) => `${via.xF(y)} ${y}`).join(" L");
   return (
-    <Plano via={via} cx={p.x + 70} cy={p.y + 60 + dy} z={z} decorado="roca">
-      <Persona p={p} ang={ang} aspecto={quien} cara={cara} />
+    <Plano via={via} cx={p.x + 70 + dx} cy={p.y + 60 + dy} z={z} decorado={dec}
+      mundo={naranja ? <g><Roca xF={via.xF} suelo={via.suelo} cintas={via.chapas} magnesio={via.presas} /><path d={`M${perfil} L1600 ${via.suelo + 400} L1600 -300 Z`} fill="#E0722A" opacity={0.42} style={{ mixBlendMode: "multiply" }} />{Array.from({ length: 7 }, (_, i) => { const y0 = 200 + i * 330; return <path key={i} d={`M${via.xF(y0) + 40 + (i % 3) * 120} ${y0} q-30 160 10 320`} stroke="#7A3A16" strokeWidth={30} opacity={0.25} strokeLinecap="round" fill="none" />; })}</g> : undefined}>
+      {cuerda && <Soga pts={porChapas(via, { x: via.xF(via.suelo) - 420, y: via.suelo - 120 }, n, p, { comba: 30 })} />}
+      <Escalador x={p.x} y={p.y} quien="joe" angulos={ang} aspecto={quien} cara={cara} Cabeza={Cabeza} cuerpo={CUERPO_FINO} pies="#E0B23A" bolsa="#3A4A63" />
       {extra?.(p, ang)}
     </Plano>
   );
@@ -61,6 +106,8 @@ export const Salon: React.FC<{ sofa?: boolean; children?: React.ReactNode }> = (
       <rect x={SOFA.x - 20} y={SOFA.y + 150} width={30} height={SUELO - SOFA.y - 150} fill="#3A2A1C" />
       <rect x={SOFA.x + 370} y={SOFA.y + 150} width={30} height={SUELO - SOFA.y - 150} fill="#3A2A1C" />
     </g>}
+    {/* bastón apoyado en el sofá */}
+    {sofa && <path d={`M${SOFA.x - 70} ${SUELO} L${SOFA.x - 40} ${SOFA.y - 60} q6 -30 30 -24`} stroke="#5B3B22" strokeWidth={14} fill="none" strokeLinecap="round" />}
     {/* juguetes: bloques */}
     {[[250, 0, "#3D7BE0"], [300, 0, "#E5484D"], [275, -46, "#2FB36B"], [340, 0, "#F2C230"]].map(([x, dy, c], i) => <rect key={i} x={x as number} y={SUELO + 60 + (dy as number)} width={44} height={44} rx={6} fill={c as string} stroke="#3A2A1C" strokeWidth={3} />)}
     {children}
@@ -80,7 +127,7 @@ export const viejo = (fase: number) => {
 };
 export const Viejo: React.FC<{ fase: number; x?: number; cara?: Cara; tiembla?: number }> = ({ fase, x = 470, cara = "normal", tiembla = 0 }) => {
   const { a, y } = viejo(fase);
-  return <g><ellipse cx={x + 40} cy={SUELO + 92} rx={170} ry={22} fill="#000" opacity={0.15} /><Escalador x={x + tiembla} y={y} quien="joe" angulos={a} cara={cara} aspecto={VIEJO} s={S_V} /></g>;
+  return <g><ellipse cx={x + 40} cy={SUELO + 92} rx={170} ry={22} fill="#000" opacity={0.15} /><Escalador x={x + tiembla} y={y} quien="joe" angulos={{ ...a, cabeza: a.cabeza + 10 }} cara={cara} aspecto={VIEJO} s={S_V} Cabeza={CAB_VIEJO} cuerpo={CUERPO_VIEJO} pies="#7A4A3A" /></g>;
 };
 /** El nieto: sentado jugando (t=0) → se levanta de un salto y se va corriendo a la izquierda. */
 export const Nieto: React.FC<{ t: number }> = ({ t }) => {
