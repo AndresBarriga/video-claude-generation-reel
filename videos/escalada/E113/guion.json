@@ -1,0 +1,144 @@
+{
+  "id": "E113",
+  "titulo": "Calientas, estiras… y el codo te duele igual",
+  "nicho": "escalada",
+  "plantilla": "Codo",
+  "verificado": true,
+  "molde_gancho": "protegido-y-falla",
+  "fuentes": [
+    "Mersmann, Bohm y Arampatzis, Front. Physiol. 2017: músculo y tendón se adaptan a ritmos distintos; el desfase es factor de riesgo de tendinopatía.",
+    "Simon, Lutter y Schöffl, Climbing Medicine 2022: el codo es la 4.ª zona más lesionada en escalada (epicondilitis lateral y medial, braquial, bíceps, tríceps). Schöffl 2015: 911 lesiones, antebrazo/codo 9,1 %, epicondilitis 5,5 %.",
+    "NHS, Tennis elbow: al médico si sigue tras 2 semanas de descanso y autocuidado.",
+    "No decir «no calientes»: calentar no se ha visto que proteja de estas lesiones; no es lo mismo que ser inútil.",
+    "Quarmby et al., Front Sports Act Living 2023 (PMC10756908): 34 estudios, 10.049 escaladores; calentar y estirar no asociados al riesgo de lesión por sobrecarga (evidencia limitada); más intensidad asociada en 19 estudios.",
+    "Kozin et al., Physiotherapy Quarterly / Acta Bioeng Biomech 2021: ensayo aleatorizado, 84 estudiantes varones de escalada (40 intervención, 44 control), 18–19 años; cadena cerrada + excéntricos + facilitación propioceptiva; codo 0,5 vs 1,8 lesiones por 1.000 exposiciones. PEDro 4/10: decir «en un ensayo», no «está demostrado».",
+    "Merck Manual, Medial Epicondylitis (rehabilitación): flexión de muñeca con peso, palma arriba, y extensión palma abajo; 3 series de 10; bajada en 4 tiempos y subida en 2. Es ejercicio de rehabilitación que usan los fisios.",
+    "HSS, Elbow Lateral Pain guideline: evitar aumentos repentinos de actividad."
+  ],
+  "cola": 2.0,
+  "bucles": {
+    "L1": "¿entonces por qué duele?",
+    "L2": "¿cuáles son las dos cosas?",
+    "L3": "¿sirve de algo?"
+  },
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "visual": "gancho",
+      "texto": "Calientas, estiras los antebrazos… y el codo te duele igual.",
+      "claves": [
+        "Calientas,",
+        "estiras",
+        "codo",
+        "igual."
+      ],
+      "abre": [
+        "L1"
+      ],
+      "nota": "F0: escalador del kit estirando el antebrazo contra la pared del rocódromo (palma en la pared, dedos abajo), el codo late en rojo; «CALIENTAS · ESTIRAS» → «Y DUELE IGUAL»."
+    },
+    {
+      "tipo": "texto",
+      "visual": "revision",
+      "texto": "En treinta y cuatro estudios, ni calentar ni estirar se asociaban a menos lesiones.",
+      "claves": [
+        "treinta",
+        "calentar",
+        "estirar",
+        "lesiones."
+      ],
+      "cambio": "el escalador del F0 sigue estirando; personitas que suben a 10.049; medidor de RIESGO sobre su codo que no baja ni al estirar ni al calentar (círculos)"
+    },
+    {
+      "tipo": "texto",
+      "visual": "promesa",
+      "texto": "Hay dos cosas que sí, y la segunda casi nadie la hace.",
+      "claves": [
+        "dos",
+        "segunda"
+      ],
+      "abre": [
+        "L2"
+      ]
+    },
+    {
+      "tipo": "texto",
+      "visual": "causa",
+      "texto": "Lo que sí se repite: escalar más duro. El músculo se adapta en semanas; el tendón, en meses.",
+      "claves": [
+        "duro.",
+        "semanas;",
+        "meses."
+      ],
+      "cierra": [
+        "L1"
+      ],
+      "cambio": "barra de grado que sube → carrera MÚSCULO / TENDÓN"
+    },
+    {
+      "tipo": "texto",
+      "visual": "volumen",
+      "texto": "Cosa uno: controla el volumen. Nada de subir de golpe días ni sesiones duras.",
+      "claves": [
+        "uno:",
+        "volumen.",
+        "golpe"
+      ],
+      "cambio": "dos líneas: ✗ DE GOLPE (escalón) / ✓ POCO A POCO (rampa)"
+    },
+    {
+      "tipo": "texto",
+      "visual": "ejercicio",
+      "texto": "Cosa dos, la que casi nadie hace: muñeca con mancuerna, lenta. Sube en dos, baja en cuatro, palma arriba y palma abajo.",
+      "claves": [
+        "dos,",
+        "mancuerna,",
+        "cuatro,",
+        "arriba",
+        "abajo."
+      ],
+      "cierra": [
+        "L2"
+      ],
+      "abre": [
+        "L3"
+      ],
+      "cambio": "antebrazo en el banco con mancuerna; contador SUBE 1·2 / BAJA 1·2·3·4; palma arriba → palma abajo"
+    },
+    {
+      "tipo": "texto",
+      "visual": "fisio",
+      "texto": "Y si ya te duele y tras dos semanas de descanso sigue, fisio.",
+      "claves": [
+        "descanso",
+        "fisio."
+      ]
+    },
+    {
+      "tipo": "texto",
+      "visual": "ensayo",
+      "texto": "¿Y sirve la fuerza? En un ensayo con escaladores, quienes la hacían tuvieron menos de un tercio de lesiones de codo.",
+      "claves": [
+        "sirve",
+        "ensayo",
+        "tercio"
+      ],
+      "cierra": [
+        "L3"
+      ],
+      "cambio": "dos grupos (40 con fuerza / 44 sin) durante un año; barras 0,5 / 1,8"
+    },
+    {
+      "tipo": "cierre",
+      "visual": "cta",
+      "texto": "Guárdalo, y mándaselo al que estira mucho y entrena poco.",
+      "claves": [
+        "Guárdalo,",
+        "estira",
+        "poco."
+      ],
+      "nota": "guardar + hoja de enviar; últimos fotogramas = F0"
+    }
+  ],
+  "nota_pie": "Pie: «Calentar y estirar está bien, pero no se ha visto que proteja de estas lesiones. Guárdalo: 1 · controla el volumen, nada de subir de golpe · 2 · fuerza de muñeca lenta (sube en 2, baja en 4; palma arriba y abajo; 3×10) · 3 · si tras 2 semanas de descanso sigue doliendo, fisio. No sustituye a un profesional sanitario.»"
+}

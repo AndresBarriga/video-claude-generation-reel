@@ -67,3 +67,5 @@ Sirve para calibrar: comparar la nota con el resultado real (`docs/registro/resu
 | 2026-12-09 | E101 Asegurar mirando el móvil | propuesta | 12/14 | Petzl no dice «recoge al chapar»; «frena» sin mano de freno |
 | 2026-12-09 | E101 El GriGri no frena solo | vídeo | — | (oblig.) mano del entrenador flotando 14–17 s → aplicado |
 | 2026-12-09 | E102 Lo que hace un 7c | vídeo | — | (oblig.) «tirando de brazos» inferido → se mantiene (texto grabado), flecha reducida; flechas movidas |
+| 2026-12-16 | E113 Ayer, tu mejor vía (codo) | propuesta v1 | F0 de cocina sin señal de escalada sin sonido | 40–50 % es muñeca flexionada, no «sin extensores» |
+| 2026-12-16 | E113 codo v5 | propuesta | gesto de estirar ambiguo; codo rojo debe dominar F0 | «lo único que funcionó» exagera; pie sin fuente |
