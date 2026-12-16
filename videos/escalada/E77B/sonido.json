@@ -1,0 +1,118 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  {
+   "nombre": "pajaros",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "cta",
+    "final": true
+   },
+   "volumen": 0.12,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.8
+   ]
+  },
+  {
+   "nombre": "tintineo",
+   "inicio": {
+    "escena": "gancho"
+   },
+   "duracion": 0.9,
+   "volumen": 0.55
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "gancho",
+    "mas": 0.87
+   },
+   "duracion": 0.4,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "promesa"
+   },
+   "duracion": 0.5,
+   "volumen": 0.4
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "uno",
+    "palabra": "lanzas."
+   },
+   "duracion": 0.3,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "dos",
+    "palabra": "caliza,"
+   },
+   "duracion": 0.4,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "dos",
+    "palabra": "granito,"
+   },
+   "duracion": 0.4,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "chasquido",
+   "inicio": {
+    "escena": "tres",
+    "palabra": "opina."
+   },
+   "duracion": 0.3,
+   "volumen": 0.5,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "plan",
+    "palabra": "magnesio"
+   },
+   "duracion": 0.3,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "plan",
+    "palabra": "repite"
+   },
+   "duracion": 0.3,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cta",
+    "palabra": "mándaselo"
+   },
+   "duracion": 0.4,
+   "volumen": 0.4
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "tres",
+    "palabra": "nadie"
+   },
+   "duracion": 1.2
+  }
+ ]
+}

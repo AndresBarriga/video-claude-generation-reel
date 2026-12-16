@@ -1,0 +1,17 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  { "nombre": "latido", "inicio": { "escena": "gancho" }, "fin": { "escena": "gancho", "final": true }, "volumen": 0.35, "bucle": true },
+  { "nombre": "clic", "inicio": { "escena": "gancho", "palabra": "veinte" }, "duracion": 0.3, "volumen": 0.55 },
+  { "nombre": "zas", "inicio": { "escena": "promesa" }, "duracion": 0.4, "volumen": 0.4 },
+  { "nombre": "clic", "inicio": { "escena": "prueba1", "palabra": "tres" }, "duracion": 0.3, "volumen": 0.45 },
+  { "nombre": "clic", "inicio": { "escena": "prueba1", "palabra": "dos" }, "duracion": 0.3, "volumen": 0.45 },
+  { "nombre": "clic", "inicio": { "escena": "prueba1", "palabra": "estirados," }, "duracion": 0.3, "volumen": 0.45 },
+  { "nombre": "tintineo", "inicio": { "escena": "elite" }, "fin": { "escena": "elite", "final": true }, "volumen": 0.3, "bucle": true },
+  { "silencio": true, "inicio": { "escena": "elite", "palabra": "noventa", "mas": -0.5 }, "duracion": 0.5 },
+  { "nombre": "golpe", "inicio": { "escena": "elite", "palabra": "noventa" }, "duracion": 0.4, "volumen": 0.55, "ignoraSilencio": true },
+  { "nombre": "zas", "inicio": { "escena": "prueba2" }, "duracion": 0.4, "volumen": 0.4 },
+  { "nombre": "caida", "inicio": { "escena": "prueba2", "palabra": "baje." }, "duracion": 0.5, "volumen": 0.4 },
+  { "nombre": "zas", "inicio": { "escena": "cta", "palabra": "mándaselo" }, "duracion": 0.4, "volumen": 0.4 }
+ ]
+}
