@@ -518,3 +518,4 @@ Material o cuerpo (alcance, menos seguidores): pies de gato con juanetes o pie a
 - **Flojo:** en polea al suelo (pasa pocas veces).
 - **Ya hecho:** aprietas demasiado (E82/E106).
 - **Regla de Andrés:** lo que está hecho debe ir saliendo.
+- **Desplome: caderas + drop knee (investigado 17-dic).** Referencia que funcionó: @climb_at_life «hips hang below your hands» (117K, 19,8× su mediana, 72 s) y «feet dangling» (84K, 14×: talón, rodilla, bandera). Estructura: reatribución («no eres débil… la cadera te cuelga») → caso famoso como segundo gancho → estudio con barras de carga (Noé et al. 2001, Gait & Posture: en desplome de 10°, menos fuerza en pies y más en manos; verificado; NO prueba que subir la cadera lo arregle) → 3 reglas numeradas con regla mnemotécnica → vuelta al caso. Enfoque propuesto: **Fermín, parte dos** (E83 prometió «parte dos»). Seguridad: no forzar la rodilla (menisco).
