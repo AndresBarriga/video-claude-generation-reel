@@ -13,22 +13,22 @@ Con tormenta, el refugio instintivo (el techo, la cueva) es el peor sitio: al pr
 ## 4 · Tres aperturas (mecanismos distintos)
 | | Apertura | Claridad | Curiosidad | En juego | Verdad |
 |---|---|---|---|---|---|
-| **A (elegida)** prohibir el gesto instintivo | «Truena, y corres a meterte debajo del techo del sector. Es justo el peor sitio.» | 5 | 4 | 5 | 5 |
-| B caso real con cifra | «Un solo rayo. Una escaladora muerta y siete heridos, en cordadas distintas.» | 4 | 5 | 5 | 5 |
+| **A (elegida)** prohibir el gesto instintivo | «Truena, y corres a meterte debajo del techo de roca. Es justo el peor sitio.» | 5 | 4 | 5 | 5 |
+| B caso real con cifra | «Un solo rayo. Una escaladora muerta y siete heridos del mismo grupo.» | 4 | 5 | 5 | 5 |
 | C dilema | «Deja de llover. ¿Vuelves a la vía?» | 4 | 4 | 3 | 5 · pregunta tipo examen y desenlace corto: fuera |
 B se usa como reenganche a mitad (s ~15). A paga el gancho en el s 7–12 (el arco).
 
-**F0 (A):** según el manual (un solo sujeto grande con algo en juego): **plano cercano** del escalador encogido bajo el borde del techo, empapado, mirando arriba; arriba, la masa de roca del techo ocupando la mitad de la pantalla; destello. Texto: «¿AQUÍ?». A los 2–3 s la cámara se abre y se ve el **sector entero**: un techo de 15–20 m de vuelo sobre la base, los dos escaladores pequeños debajo (escala real: la roca es enorme, ellos no llegan ni a una décima parte). En «peor», el hueco bajo el techo se tiñe de rojo. Sonido: trueno en el F0.
-**Los 4 fallos:** retraso — «truena» y «techo» en las 7 primeras palabras · confusión — «techo del sector» lo entiende cualquiera que escala; quien no, ve la roca encima · irrelevancia — le pasa a todo el que escala fuera · desinterés — casi nadie sabe que el techo es peligroso.
+**F0 (A):** según el manual (un solo sujeto grande con algo en juego): **plano cercano** del escalador encogido bajo el borde del techo, empapado, mirando arriba; arriba, la masa de roca del techo ocupando la mitad de la pantalla; destello. Texto: «EL PEOR REFUGIO» (no pregunta escrita: T14). A los 2–3 s la cámara se abre y se ve el **sector entero**: un techo de 15–20 m de vuelo sobre la base, los dos escaladores pequeños debajo (escala real: la roca es enorme, ellos no llegan ni a una décima parte). En «peor», el hueco bajo el techo se tiñe de rojo. Sonido: trueno en el F0.
+**Los 4 fallos:** retraso — «truena» y «techo» en las 7 primeras palabras · confusión — «techo de roca» (no «del sector»: en Latinoamérica y para quien no escala, «techo» solo puede leerse como el de un edificio) · irrelevancia — le pasa a todo el que escala fuera · desinterés — casi nadie sabe que el techo es peligroso.
 
 ## 5 · Guion (~45 s) y bucles
 | s | Escena | Voz | Bucle |
 |---|---|---|---|
-| 0 | refugio: plano cercano → se abre al sector | Truena, y corres a meterte debajo del techo del sector. Es justo el peor sitio. | abre L1 ¿por qué? |
+| 0 | refugio: plano cercano → se abre al sector | Truena, y corres a meterte debajo del techo de roca. Es justo el peor sitio. | abre L1 ¿por qué? |
 | 4 | promesa: el hueco rojo; reloj | Y al final, el error que casi todos cometen cuando deja de llover. | abre L2 |
 | 7 | arco: corte lateral, rayo en la pared, la corriente baja por la roca y salta del borde del techo al suelo a través de él | Si el rayo cae en la pared, la corriente baja por la roca y salta del techo al suelo. Y el camino más corto… eres tú. | cierra L1 · abre L3 ¿y entonces? |
 | 15 | caso: arista, un rayo, la corriente recorre la roca y alcanza a varias cordadas (sin nombres en pantalla, contador de víctimas) | Y no se queda en uno: en el Grand Teton, un solo rayo mató a una escaladora e hirió a siete más. Por eso, separaos. | cambio |
-| 23 | reglas: tarjetas una a una (contador 1/4…) | Lo que sí: si oyes el trueno, ya estás a su alcance: abajo. Lejos de techos, cuevas, crestas y árboles sueltos. Y la cuerda mojada, lejos: conduce. | cierra L3 |
+| 23 | reglas: tarjetas una a una (contador 1/4…) | Lo que sí: si oyes el trueno, ya estás a su alcance. Baja de la pared y vete al coche. Si no llegas, a terreno bajo, lejos de techos, cuevas, crestas y árboles sueltos. Y la cuerda mojada, lejos: conduce. | cierra L3 |
 | 33 | final: deja de llover, sol, escaladores vuelven… ✗ y cuenta atrás de 30:00 | ¿Y cuando para de llover? Espera media hora desde el último trueno. El rayo es lo primero que llega… y lo último que se va. | cierra L2 |
 | 41 | CTA: vuelta al F0, el techo tachado | Guárdalo para la próxima salida, y mándaselo a tu compañero de cordada. | bucle |
 
@@ -47,6 +47,7 @@ Podado: fuera el mito del metal (contradice a NOLS en el matiz de contacto) y «
 - BMC, «How to survive when lightning strikes»: bajo un techo de roca o en una cueva el rayo salta el hueco entre la roca de arriba y el suelo; no empezar a rapelar con la cuerda mojada.
 - American Alpine Club, «Lightning Hazards to Mountaineers»: el techo como «spark gap», el camino más corto puede ir del borde a través del cuerpo.
 - AAC, Accidents 2004 («Lightning, Poor Position—Late Start, Grand Teton»): el 26-jul-2003 un rayo mató a Erica Summers (27) en la Exum Ridge y recorrió la arista hiriendo a siete escaladores, cinco de gravedad.
+- NWS (lightning-tips): «Never use a cliff or rocky overhang for shelter»; al aire libre no hay sitio seguro: coche o edificio.
 - NWS (lightning-outdoors): no refugiarse bajo techos de roca ni en cuevas; en grupo, separarse para que la corriente no pase de uno a otro; esperar 30 min tras el último trueno.
 - NPS: si oyes truenos, estás a alcance del rayo; separarse para que, como mucho, haya una víctima y los demás puedan atenderla; esperar 30 min.
 - NOAA: el rayo es el primer peligro de la tormenta en llegar y el último en irse.
@@ -55,3 +56,7 @@ Podado: fuera el mito del metal (contradice a NOLS en el matiz de contacto) y «
 
 ## 9 · Predicción
 Skip 26–31 %. % visto 45–55 %. Seguidores 3–5/1K a 7 días. Envíos altos (cordada).
+
+## Crítico (17-dic)
+Sin obligatorias. Aplicado: «vete al coche» antes de «terreno bajo» (NWS: fuera no hay sitio seguro); «techo de roca» en vez de «del sector»; F0 sin pregunta escrita; caso B «del mismo grupo» (AAC: un grupo de 13).
+Duración estimada ~47 s.
