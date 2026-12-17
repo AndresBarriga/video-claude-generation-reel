@@ -15,3 +15,6 @@ Cuando ya va alto: ¿te quedas bajo la primera chapa o te alejas un poco? Hay gu
 
 ## Medir (72 h)
 Curva entre 11 y 36 s (bucle «ahora te lo enseño»), % visto ≥ 55 %, skip ≤ 28 %, envíos y seguidores (Muse).
+
+## Lectura 17-dic (~40 h, Andrés)
+39K vistas, 28 seguidores (0,7/1K): alcance sin conversión. Curva: 100 → ~45 % a 10 s, ~30 % a 26 s, plano hasta 42 s, caída en la lámina. Comentarios 0,0 %. Pendiente: /autopsia con Muse.

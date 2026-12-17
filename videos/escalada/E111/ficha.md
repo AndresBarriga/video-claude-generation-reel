@@ -20,3 +20,6 @@ Hazla y mándasela a tu padre. Si saca más que tú… tenemos un problema 👇
 
 ## Medir (72 h)
 Skip ≤ 30 %, % visto ≥ 50 %, curva entre 8 y 31 s (L2 promesa de la prueba), envíos y seguidores (Muse). Predicción: 40–150 seguidores.
+
+## Lectura 17-dic (~18 h, Andrés)
+28,5K vistas, 115 seguidores (4,0/1K). Guardados 0,8 % (bajo), reenvíos 0,2 % (alto). Curva: 100 → ~40 % en 8 s (la caída fuerte justo tras la promesa, al entrar Sheftel); 40 → 28 % entre 8 y 42 s (la promesa de la prueba aguanta); caída final desde la tabla.
