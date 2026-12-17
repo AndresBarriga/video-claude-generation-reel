@@ -70,3 +70,4 @@ Sirve para calibrar: comparar la nota con el resultado real (`docs/registro/resu
 | 2026-12-16 | E113 Ayer, tu mejor vía (codo) | propuesta v1 | F0 de cocina sin señal de escalada sin sonido | 40–50 % es muñeca flexionada, no «sin extensores» |
 | 2026-12-16 | E113 codo v5 | propuesta | gesto de estirar ambiguo; codo rojo debe dominar F0 | «lo único que funcionó» exagera; pie sin fuente |
 | 17-dic | E114 Truena y te metes debajo del techo | v2 | texto «¿AQUÍ?» es pregunta escrita; «techo» ambiguo sin «de roca» | ninguna obligatoria; añadir coche/edificio como refugio |
+| 17-dic | E115 Fermín parte dos (desplome, drop knee) | propuesta v1 | «Fermín no es débil» repite gancho y molde de E83 | ninguna obligatoria; ejercicio: drop knee solo si el pie gira |
