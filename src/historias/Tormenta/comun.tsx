@@ -66,11 +66,15 @@ const PIE: Angulos = { torso: 4, cabeza: 0, brazoA: [20, 30], brazoB: [-10, 0], 
 const CUCL: Angulos = { torso: 30, cabeza: -10, brazoA: [70, 100], brazoB: [60, 90], piernaA: [100, -20], piernaB: [92, -28] };
 export const correr = (f: number): Angulos => { const s = Math.sin(f / 2.6); return { torso: 18, cabeza: -6, brazoA: [50 * s, 60 * s + 40], brazoB: [-50 * s, -60 * s + 40], piernaA: [40 * s, 40 * s - 30], piernaB: [-40 * s, -40 * s - 30] }; };
 export const Escalador1: React.FC<{ x: number; y?: number; a?: Angulos; cara?: "normal" | "miedo" | "esfuerzo" | "dolor" | "alivio"; mira?: 1 | -1; s?: number; agachado?: number }> = ({ x, y, a, cara = "normal", mira = 1, s = 1.05, agachado = 0 }) => {
-  const ang = a ?? (agachado > 0 ? CUCL : PIE), yy = y ?? SUELO - (agachado > 0 ? 52 : 128) * s;
-  return <Escalador x={x} y={yy} quien="joe" angulos={ang} aspecto={ESC as never} s={s} cara={cara} mira={mira} />;
+  const f = useCurrentFrame();
+  const vivo = agachado > 0 ? { ...CUCL, cabeza: -10 + 12 * Math.sin(f / 9), brazoA: [70 + 6 * Math.sin(f / 5), 100] as [number, number] } : PIE;
+  const ang = a ?? vivo, yy = y ?? SUELO - (agachado > 0 ? 52 : 128) * s;
+  return <Escalador x={x + (agachado > 0 && !a ? 1.5 * Math.sin(f * 1.3) : 0)} y={yy} quien="joe" angulos={ang} aspecto={ESC as never} s={s} cara={cara} mira={mira} />;
 };
-export const Companero: React.FC<{ x: number; a?: Angulos; agachado?: number; s?: number }> = ({ x, a, agachado = 0, s = 1.0 }) => (
-  <Escalador x={x} y={SUELO - (agachado > 0 ? 52 : 128) * s} quien="joe" angulos={a ?? (agachado > 0 ? CUCL : PIE)} aspecto={COMP as never} s={s} cara="miedo" />
-);
+export const Companero: React.FC<{ x: number; a?: Angulos; agachado?: number; s?: number; mira?: 1 | -1 }> = ({ x, a, agachado = 0, s = 1.0, mira = 1 }) => {
+  const f = useCurrentFrame();
+  const vivo = agachado > 0 ? { ...CUCL, cabeza: -4 + 10 * Math.sin(f / 11 + 1), torso: 30 + 4 * Math.sin(f / 7) } : PIE;
+  return <Escalador x={x + (agachado > 0 && !a ? 1.5 * Math.sin(f * 1.1 + 2) : 0)} y={SUELO - (agachado > 0 ? 52 : 128) * s} quien="joe" angulos={a ?? vivo} aspecto={COMP as never} s={s} cara="miedo" mira={mira} />;
+};
 export const Pantalla: React.FC<{ children: React.ReactNode }> = ({ children }) => <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>{children}</svg>;
 export const destello = (f: number, a: number) => (f >= a && f < a + 8 ? (f - a < 2 ? 1 : 1 - (f - a) / 8) : 0);

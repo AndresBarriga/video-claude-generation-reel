@@ -82,7 +82,7 @@ export const PHuida: React.FC<P> = ({ d, pal }) => {
         <Roca />
         <g opacity={f >= fC - 10 ? 1 : 0.3}><rect x={-80} y={SUELO - 120} width={240} height={110} rx={30} fill="#3D7BE0" /><path d={`M-40 ${SUELO - 120} L0 ${SUELO - 190} H110 L140 ${SUELO - 120} Z`} fill="#6E9BE8" /><circle cx={-20} cy={SUELO} r={30} fill="#141B26" /><circle cx={110} cy={SUELO} r={30} fill="#141B26" /></g>
         <Escalador1 x={xa} a={k > 0 && k < 1 ? correr(f) : undefined} mira={-1} cara="miedo" agachado={k === 0 ? 1 : 0} />
-        <Companero x={xb} a={k > 0 && k < 1 ? correr(f + 4) : undefined} agachado={k === 0 ? 1 : 0} />
+        <Companero x={xb} a={k > 0 && k < 1 ? correr(f + 4) : undefined} agachado={k === 0 ? 1 : 0} mira={-1} />
         {sep > 0.3 && <path d={`M${xa + 30} ${SUELO - 230} H${xb - 30}`} stroke="#fff" strokeWidth={6} strokeDasharray="14 10" markerEnd="" opacity={sep} />}
       </Pantalla>
       <Etiqueta texto={f >= fS ? "Y SEPARAOS" : f >= fC ? "AL COCHE" : "SAL DE DEBAJO"} top={300} tam={96} desde={f >= fS ? fS : f >= fC ? fC : 0} />
@@ -107,8 +107,8 @@ export const PGuia: React.FC<P> = ({ d, pal }) => {
         {[260, 520, 780].map((y) => <rect key={y} x={600 - 4} y={y} width={30} height={14} rx={4} fill="#C9CDD3" />)}
         {vuelve && <path d={`M610 -40 L610 ${yG + 20}`} stroke="#E5A524" strokeWidth={6} />}
         {vuelve ? <Escalador x={560} y={yG} quien="joe" angulos={rap} aspecto={g as never} s={1.0} cara={f >= fC ? "dolor" : "esfuerzo"} mira={1} />
-          : <Escalador x={420} y={SUELO - 128} quien="joe" angulos={correr(f)} aspecto={g as never} s={1.0} cara="miedo" mira={-1} />}
-        {[0, 1, 2].map((i) => <Escalador key={i} x={300 - i * 70 - (vuelve ? 300 * tramo(f, fCh, fM) : 0)} y={SUELO - 128 * 0.72} quien="joe" angulos={correr(f + i * 3)} aspecto={{ chaqueta: ["#F2C230", "#3D7BE0", "#2FB36B"][i], casco: null } as never} s={0.72} mira={-1} cara="miedo" />)}
+          : <Escalador x={520 - 260 * tramo(f, 0, fCh)} y={SUELO - 128} quien="joe" angulos={correr(f)} aspecto={g as never} s={1.0} cara="miedo" mira={-1} />}
+        {[0, 1, 2].map((i) => <Escalador key={i} x={420 - i * 70 - 220 * tramo(f, 0, fCh) - (vuelve ? 400 * tramo(f, fCh, fM) : 0)} y={SUELO - 128 * 0.72} quien="joe" angulos={correr(f + i * 3)} aspecto={{ chaqueta: ["#F2C230", "#3D7BE0", "#2FB36B"][i], casco: null } as never} s={0.72} mira={-1} cara="miedo" />)}
         {f >= fC && <Rayo x0={700} y0={-40} x1={640} y1={yG - 90} k={tramo(f, fC, fC + 3)} />}
         {f >= fC && <circle cx={600} cy={yG - 120} r={70 + 8 * Math.sin(f / 2)} fill="none" stroke="#E5484D" strokeWidth={10} />}
       </Pantalla>
