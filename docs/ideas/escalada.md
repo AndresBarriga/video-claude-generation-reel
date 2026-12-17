@@ -519,3 +519,9 @@ Material o cuerpo (alcance, menos seguidores): pies de gato con juanetes o pie a
 - **Ya hecho:** aprietas demasiado (E82/E106).
 - **Regla de Andrés:** lo que está hecho debe ir saliendo.
 - **Desplome: caderas + drop knee (investigado 17-dic).** Referencia que funcionó: @climb_at_life «hips hang below your hands» (117K, 19,8× su mediana, 72 s) y «feet dangling» (84K, 14×: talón, rodilla, bandera). Estructura: reatribución («no eres débil… la cadera te cuelga») → caso famoso como segundo gancho → estudio con barras de carga (Noé et al. 2001, Gait & Posture: en desplome de 10°, menos fuerza en pies y más en manos; verificado; NO prueba que subir la cadera lo arregle) → 3 reglas numeradas con regla mnemotécnica → vuelta al caso. Enfoque propuesto: **Fermín, parte dos** (E83 prometió «parte dos»). Seguridad: no forzar la rodilla (menisco).
+
+## Aparcada 17-dic · «Chapada y al suelo» (dar · clic · recoger)
+- **Origen:** reel del Club Alpino Alemán (DAV) «Klettern: Wie vermeide ich Bodenstürze», que Andrés quiere replicar con nuestro formato (ganchos, promesa, bucles, animación clara). Propuesta completa y fuentes en `docs/ideas/propuesta-chapada-y-al-suelo.md`.
+- **Estado:** Idea (comprobación mínima OK: fórmula del DAV `Sturzhöhe = 2 × Sturzpotenzial + Schlappseil + Bremsweg` y «tras el clip, recoger el exceso enseguida»; falta confirmar «9 de 15» de la estadística 2025).
+- **Por qué aparcada:** solapa con E109 (3.er vídeo de asegurar en ~7 días). Sacarla en versión reducida a lo nuevo, tras leer E109 a 7 días (22-dic); hipótesis: encaja con la vuelta a seguridad del lunes 21 o después.
+- **Gancho elegido:** protegido-y-falla (E64): «Acaba de chapar. La chapa está perfecta… y aun así, si cae ahora, toca el suelo.»
