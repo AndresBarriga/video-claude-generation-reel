@@ -53,7 +53,7 @@ export const Rayo: React.FC<{ x0: number; y0: number; x1: number; y1: number; k?
   return <g><path d={d} stroke="#FFE27A" strokeWidth={w * 2.4} opacity={0.35} fill="none" strokeLinejoin="round" /><path d={d} stroke="#FFFBE6" strokeWidth={w} fill="none" strokeLinejoin="round" /></g>;
 };
 /** Corriente por la cara de la roca: de la cima al labio del techo. */
-export const CAMINO: [number, number][] = [[CIMA.x, CIMA.y], [760, 160], [640, 320], [470, 400], [240, 470], [60, 560], [LABIO.x, LABIO.y]];
+export const CAMINO: [number, number][] = [[CIMA.x, CIMA.y], [760, 160], [640, 320], [470, 400], [240, 470], [60, 560], [LABIO.x, LABIO.y], [140, 690], [320, 760], [470, 865], [560, 950]];
 export const Corriente: React.FC<{ k: number }> = ({ k }) => {
   const f = useCurrentFrame(), m = CAMINO.length - 1, u = cl01(k) * m, i = Math.floor(u), r = u - i;
   const pts = CAMINO.slice(0, i + 1).concat(i < m ? [[CAMINO[i][0] + (CAMINO[i + 1][0] - CAMINO[i][0]) * r, CAMINO[i][1] + (CAMINO[i + 1][1] - CAMINO[i][1]) * r]] : []);

@@ -23,7 +23,7 @@
     "escena": 0
    },
    "fin": {
-    "escena": "vuelta"
+    "escena": "reloj"
    },
    "volumen": 0.25,
    "bucle": true,
@@ -54,7 +54,7 @@
    "nombre": "clic",
    "inicio": {
     "escena": "promesa",
-    "palabra": "llover."
+    "palabra": "guía."
    },
    "duracion": 0.3,
    "volumen": 0.45
@@ -72,7 +72,7 @@
    "nombre": "zas",
    "inicio": {
     "escena": "arco",
-    "palabra": "saltar"
+    "palabra": "salta"
    },
    "duracion": 0.4,
    "volumen": 0.45
@@ -80,8 +80,8 @@
   {
    "nombre": "zas",
    "inicio": {
-    "escena": "caso",
-    "palabra": "mató"
+    "escena": "guia",
+    "palabra": "centímetros"
    },
    "duracion": 0.4,
    "volumen": 0.4
@@ -89,8 +89,8 @@
   {
    "nombre": "clic",
    "inicio": {
-    "escena": "reglas",
-    "palabra": "trueno,"
+    "escena": "huida",
+    "palabra": "debajo,"
    },
    "duracion": 0.3,
    "volumen": 0.45
@@ -98,8 +98,8 @@
   {
    "nombre": "clic",
    "inicio": {
-    "escena": "reglas",
-    "palabra": "coche"
+    "escena": "huida",
+    "palabra": "coche."
    },
    "duracion": 0.3,
    "volumen": 0.45
@@ -107,8 +107,8 @@
   {
    "nombre": "clic",
    "inicio": {
-    "escena": "reglas",
-    "palabra": "llegas,"
+    "escena": "huida",
+    "palabra": "separaos."
    },
    "duracion": 0.3,
    "volumen": 0.45
@@ -116,8 +116,8 @@
   {
    "nombre": "golpe",
    "inicio": {
-    "escena": "vuelta",
-    "palabra": "alcanzarte."
+    "escena": "reloj",
+    "palabra": "cintas:"
    },
    "duracion": 0.5,
    "volumen": 0.45

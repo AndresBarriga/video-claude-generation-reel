@@ -6,23 +6,22 @@
   "verificado": true,
   "molde_gancho": "prohibir el gesto instintivo (escena-tú)",
   "fuentes": [
-    "BMC, How to survive when lightning strikes: refugiarse bajo un techo o en una cueva es peligroso, el rayo salta el hueco entre la roca de arriba y el suelo; no empezar a rapelar con la cuerda mojada.",
-    "American Alpine Club, Lightning Hazards to Mountaineers: el techo actúa como «spark gap»; el camino más corto puede ir del borde a través del cuerpo.",
-    "AAC Accidents 2004, «Lightning, Poor Position—Late Start, Grand Teton»: 26-jul-2003, un rayo mató a Erica Summers (27) e hirió a siete escaladores, cinco de gravedad.",
-    "NWS lightning-tips: «Never use a cliff or rocky overhang for shelter»; fuera no hay sitio seguro: edificio cerrado o vehículo de techo rígido; el terreno bajo solo reduce el riesgo.",
-    "NWS lightning-outdoors: si oyes trueno, estás a su alcance; en grupo, separarse; esperar al menos 30 min tras el último trueno."
+    "BMC, How to survive when lightning strikes: bajo un techo de roca el rayo salta el hueco entre la roca de arriba y el suelo.",
+    "American Alpine Club, Lightning Hazards to Mountaineers: el techo como «spark gap»; el camino más corto puede ir del borde a través del cuerpo.",
+    "NWS lightning-tips/outdoors: nunca un techo de roca como refugio; fuera no hay sitio seguro (coche o edificio); en grupo, separarse; esperar 30 min tras el último trueno.",
+    "Climbing.com, Learn This: Laws of Lightning: Phil Broscovak (guía), Edward's Crack, Vedauwoo (Wyoming), 13-ago-2005: puso a salvo a dos hijos y un sobrino, volvió a la pared a por su material; rapelando, el rayo cayó a centímetros de su cabeza y le alcanzó; lesión cerebral."
   ],
   "cola": 2.0,
   "bucles": {
-    "L1": "¿por qué es el peor refugio?",
-    "L2": "¿qué error al dejar de llover?",
-    "L3": "¿entonces dónde me meto?"
+    "L1": "¿por qué es el peor sitio?",
+    "L2": "¿qué error casi mata a un guía?",
+    "L3": "¿entonces qué hago?"
   },
   "escenas": [
     {
       "tipo": "gancho",
       "visual": "refugio",
-      "texto": "Truena, y corres a meterte debajo del techo de roca. Es justo el peor sitio.",
+      "texto": "Truena, y te metes debajo del techo de roca. Es justo el peor sitio.",
       "claves": [
         "Truena,",
         "roca.",
@@ -35,10 +34,10 @@
     {
       "tipo": "texto",
       "visual": "promesa",
-      "texto": "Y al final, el error que casi todos cometen cuando deja de llover.",
+      "texto": "Y al final, el error que casi le cuesta la vida a un guía.",
       "claves": [
         "final,",
-        "llover."
+        "guía."
       ],
       "abre": [
         "L2"
@@ -47,13 +46,12 @@
     {
       "tipo": "texto",
       "visual": "arco",
-      "texto": "Si un rayo alcanza la pared, la corriente puede recorrer la roca y saltar por el aire hasta ti. Debajo del techo no estás protegido.",
+      "texto": "Si un rayo da en la pared, la corriente baja por la roca y salta del borde al suelo. Y tú estás en medio.",
       "claves": [
         "pared,",
         "roca",
-        "saltar",
-        "ti.",
-        "protegido."
+        "salta",
+        "medio."
       ],
       "cierra": [
         "L1"
@@ -61,58 +59,54 @@
       "abre": [
         "L3"
       ],
-      "cambio": "corte: rayo en la cima → corriente por la roca → salto del borde a él",
-      "pausa": 0.3
+      "pausa": 0.3,
+      "cambio": "rayo en la cima → corriente por la roca y bajo el techo → salto a ellos (zoom)"
     },
     {
       "tipo": "texto",
-      "visual": "caso",
-      "texto": "Y no se queda en uno: en el Grand Teton, un solo rayo mató a una escaladora e hirió a siete más. Por eso, separaos.",
+      "visual": "huida",
+      "texto": "Lo que sí: sal de debajo, lejos de la pared, y al coche. Y separaos.",
       "claves": [
-        "Teton,",
-        "mató",
-        "siete",
+        "debajo,",
+        "pared,",
+        "coche.",
         "separaos."
-      ],
-      "cambio": "arista con cordadas: la corriente baja y las va alcanzando; contador; se separan"
-    },
-    {
-      "tipo": "texto",
-      "visual": "reglas",
-      "texto": "Si oyes un trueno, ya estás a su alcance. Deja la vía y vete a un coche o a un edificio. Si no llegas, a terreno menos expuesto: lejos de crestas, árboles sueltos y paredes.",
-      "claves": [
-        "trueno,",
-        "alcance.",
-        "coche",
-        "llegas,",
-        "paredes."
       ],
       "cierra": [
         "L3"
-      ],
-      "cambio": "coche ✓ SEGURO / terreno bajo ~ MENOS RIESGO"
+      ]
     },
     {
       "tipo": "texto",
-      "visual": "vuelta",
-      "texto": "¿Y cuando para de llover? La tormenta todavía puede alcanzarte. Espera media hora desde el último trueno antes de volver a escalar.",
+      "visual": "guia",
+      "texto": "En dos mil cinco, un guía puso a salvo a los chicos… y volvió a la pared a por su material. El rayo cayó a centímetros de su cabeza.",
       "claves": [
-        "llover?",
-        "alcanzarte.",
+        "guía",
+        "chicos…",
+        "material.",
+        "centímetros"
+      ],
+      "cambio": "los chicos se van → él vuelve y rapela → el rayo a su lado"
+    },
+    {
+      "tipo": "texto",
+      "visual": "reloj",
+      "texto": "Ni a por las cintas: media hora desde el último trueno.",
+      "claves": [
+        "cintas:",
         "media",
-        "escalar."
+        "trueno."
       ],
       "cierra": [
         "L2"
-      ],
-      "cambio": "sale el sol, vuelven a la pared → ✗ → reloj 30:00"
+      ]
     },
     {
       "tipo": "cta",
       "visual": "cierre",
-      "texto": "Guárdalo para la próxima salida, y mándaselo a tu compañero de cordada.",
+      "texto": "Mándaselo a tu compañero de cordada.",
       "claves": [
-        "Guárdalo",
+        "Mándaselo",
         "compañero"
       ]
     }
