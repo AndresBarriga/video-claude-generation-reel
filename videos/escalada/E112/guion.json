@@ -1,111 +1,112 @@
 {
- "id": "E112",
- "titulo": "Test de escalador: dos pruebas y un cronómetro",
- "nicho": "escalada",
- "plantilla": "TestDedos",
- "formato": "reto",
- "tipo_publicacion": "normal",
- "verificado": true,
- "basado_en": "Formato de E108 (Físico) aplicado a pruebas de escalador; propuesta v3 en propuesta.md",
- "fuentes": [
-  "Climbro (2023) «Strength and endurance testing for efficient climbing training»: en un canto de 3 cm (a dos manos), los intermedios aguantan ~20–40 s y los de élite ~90–110 s; tablas de referencia del bloqueo (zona media: hombres 36–54 s, mujeres 28–43 s); hacer las pruebas recuperado y tras calentar.",
-  "Baláš, Pecha, Martin y Cochrane (2012), Eur J Sport Sci 12:16–25: 205 escaladores; el colgado de dedos y el bloqueo se relacionan con el rendimiento en escalada (relación, no causa).",
-  "Revisión de pruebas de fuerza y resistencia en escalada (2022, PMC8931302): bloqueo en barra de ~2,5 cm, agarre prono al ancho de hombros, codos a 90°, barbilla por encima, hasta la fatiga."
- ],
- "bucles": {
-  "L1": "¿Y yo dónde estoy?",
-  "L2": "¿Cuál es la segunda prueba?"
- },
- "escenas": [
-  {
-   "tipo": "gancho",
-   "visual": "gancho",
-   "bloque": "gancho",
-   "texto": "Cuélgate de este canto: un escalador intermedio aguanta de veinte a cuarenta segundos.",
-   "claves": [
-    "Cuélgate",
-    "intermedio",
-    "veinte",
-    "cuarenta"
-   ],
-   "abre": [
-    "L1"
-   ]
+  "id": "E112",
+  "titulo": "Test de escalador: ¿cuánto aguantas colgado?",
+  "nicho": "escalada",
+  "plantilla": "TestDedos",
+  "formato": "reto",
+  "tipo_publicacion": "normal",
+  "verificado": true,
+  "basado_en": "Formato de E108 (Físico) aplicado a pruebas de escalador; propuesta v3 en propuesta.md",
+  "fuentes": [
+    "Climbro (2023) «Strength and endurance testing for efficient climbing training»: en un canto de 3 cm (a dos manos), los intermedios aguantan ~20–40 s y los de élite ~90–110 s; tablas de referencia del bloqueo (zona media: hombres 36–54 s, mujeres 28–43 s); hacer las pruebas recuperado y tras calentar.",
+    "Baláš, Pecha, Martin y Cochrane (2012), Eur J Sport Sci 12:16–25: 205 escaladores; el colgado de dedos y el bloqueo se relacionan con el rendimiento en escalada (relación, no causa).",
+    "Revisión de pruebas de fuerza y resistencia en escalada (2022, PMC8931302): bloqueo en barra de ~2,5 cm, agarre prono al ancho de hombros, codos a 90°, barbilla por encima, hasta la fatiga."
+  ],
+  "bucles": {
+    "L1": "¿y yo, cuánto aguanto?",
+    "L2": "¿cuánto aguanta la élite?"
   },
-  {
-   "tipo": "texto",
-   "visual": "promesa",
-   "bloque": "promesa",
-   "texto": "Y hay dos pruebas que tienen mucho que ver con el grado que escalas.",
-   "claves": [
-    "dos",
-    "grado"
-   ],
-   "abre": [
-    "L2"
-   ]
-  },
-  {
-   "tipo": "texto",
-   "visual": "prueba1",
-   "bloque": "pasos",
-   "texto": "Uno: canto de tres centímetros, a dos manos, brazos estirados, hasta soltarte.",
-   "claves": [
-    "tres",
-    "dos",
-    "estirados,",
-    "soltarte."
-   ],
-   "cambio": "montaje: un corte cada ~1,5 s"
-  },
-  {
-   "tipo": "texto",
-   "visual": "elite",
-   "bloque": "giro",
-   "texto": "¿Y los de élite? De noventa a ciento diez segundos.",
-   "claves": [
-    "élite?",
-    "noventa",
-    "diez"
-   ]
-  },
-  {
-   "tipo": "texto",
-   "visual": "descanso",
-   "bloque": "pasos",
-   "texto": "Descansa, porque falta la segunda.",
-   "claves": [
-    "Descansa,",
-    "segunda."
-   ]
-  },
-  {
-   "tipo": "texto",
-   "visual": "prueba2",
-   "bloque": "pasos",
-   "texto": "Dos: bloqueado, la barbilla por encima de la barra, hasta que baje.",
-   "claves": [
-    "bloqueado,",
-    "barbilla",
-    "baje."
-   ],
-   "cambio": "sale la zona media de chicos y chicas",
-   "cierra": [
-    "L1",
-    "L2"
-   ]
-  },
-  {
-   "tipo": "cierre",
-   "visual": "cta",
-   "bloque": "cta",
-   "texto": "Apunta tus dos tiempos, repítelo en un mes y mándaselo a quien escala contigo: a ver quién aguanta más.",
-   "claves": [
-    "Apunta",
-    "mes",
-    "mándaselo",
-    "más."
-   ]
-  }
- ]
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "visual": "gancho",
+      "texto": "Cuélgate de un canto de tres centímetros.",
+      "claves": [
+        "Cuélgate",
+        "tres"
+      ],
+      "abre": [
+        "L1"
+      ],
+      "nota": "F0: escaladora grande colgada de la tabla, dedos abriéndose; cronómetro en 0:17 corriendo hacia la marca de 20 s (se pone rojo); regla INTERMEDIO 20–40 s. Movimiento desde el F0."
+    },
+    {
+      "tipo": "texto",
+      "visual": "regla",
+      "texto": "Un escalador intermedio aguanta de veinte a cuarenta segundos.",
+      "claves": [
+        "intermedio",
+        "veinte",
+        "cuarenta"
+      ],
+      "cambio": "el cronómetro pasa los 20 s y aparece la regla INTERMEDIO 20–40 s"
+    },
+    {
+      "tipo": "texto",
+      "visual": "promesa",
+      "texto": "Te digo cómo hacerlo bien y cuánto aguanta la élite.",
+      "claves": [
+        "bien",
+        "élite."
+      ],
+      "abre": [
+        "L2"
+      ],
+      "cambio": "cronómetro se congela; rótulo ¿Y LA ÉLITE? con candado"
+    },
+    {
+      "tipo": "texto",
+      "visual": "prueba1",
+      "texto": "Calienta. Dos manos, brazos estirados, agarre abierto, hasta soltarte. ¿No llegas? Canto más grande.",
+      "claves": [
+        "Calienta.",
+        "Dos",
+        "estirados,",
+        "abierto,",
+        "grande."
+      ],
+      "cambio": "montaje rápido con contador 1·2·3·4·5, un corte por frase: calentar (círculos) · dos manos · brazos estirados (línea verde) · agarre abierto (lupa a los dedos) · canto más grande (la presa crece)"
+    },
+    {
+      "tipo": "texto",
+      "visual": "elite",
+      "texto": "¿Y la élite, según Climbro? De noventa a ciento diez segundos.",
+      "claves": [
+        "élite,",
+        "Climbro?",
+        "noventa",
+        "diez"
+      ],
+      "cierra": [
+        "L2"
+      ],
+      "cambio": "el cronómetro se dispara a 1:39; la regla se estira hasta ÉLITE 90–110 s"
+    },
+    {
+      "tipo": "texto",
+      "visual": "grado",
+      "texto": "Y los estudios lo relacionan con tu grado.",
+      "claves": [
+        "estudios",
+        "grado."
+      ],
+      "cierra": [
+        "L1"
+      ],
+      "cambio": "la barra del tiempo y una barra de GRADO suben juntas (6a → 7b)"
+    },
+    {
+      "tipo": "cierre",
+      "visual": "cta",
+      "texto": "Apunta tu tiempo y mándaselo a tu compañero: a ver quién aguanta más.",
+      "claves": [
+        "Apunta",
+        "compañero:",
+        "más."
+      ],
+      "nota": "pantalla partida: los dos colgados con su cronómetro; lámina para apuntar (MI TIEMPO __ s · intermedio 20–40 · élite 90–110 · repetir en 1 mes); últimos fotogramas = F0"
+    }
+  ],
+  "molde_gancho": "cifra que te mide (cronómetro en marcha)",
+  "nota_pie": "Pie: «¿Cuánto aguantas colgado de un canto de 3 cm? 🧗 Intermedio: 20–40 s · élite: 90–110 s (cifras de Climbro; no hay medias científicas comunes: cada estudio usa un canto distinto). Cómo: calienta bien, a dos manos, brazos estirados, agarre abierto, hasta soltarte. Si no llegas a 10 s, usa un canto más grande. Para nada si duele un dedo. Apunta tu tiempo y repítelo en un mes. Mándaselo a tu compañero: ¿quién aguanta más? 👇» · Comentario fijado: «Dime tu tiempo 👇 (y en qué canto)»."
 }

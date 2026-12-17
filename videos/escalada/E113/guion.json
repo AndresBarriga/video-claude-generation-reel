@@ -11,10 +11,10 @@
     "NHS, Tennis elbow: al médico si sigue tras 2 semanas de descanso y autocuidado.",
     "No decir «no calientes»: calentar no se ha visto que proteja de estas lesiones; no es lo mismo que ser inútil.",
     "Quarmby et al., Front Sports Act Living 2023 (PMC10756908): 34 estudios, 10.049 escaladores; calentar y estirar no asociados al riesgo de lesión por sobrecarga (evidencia limitada); más intensidad asociada en 19 estudios.",
-    "Kozin et al., Physiotherapy Quarterly / Acta Bioeng Biomech 2021: ensayo aleatorizado, 84 estudiantes varones de escalada (40 intervención, 44 control), 18–19 años; cadena cerrada + excéntricos + facilitación propioceptiva; codo 0,5 vs 1,8 lesiones por 1.000 exposiciones. PEDro 4/10: decir «en un ensayo», no «está demostrado».",
-    "Merck Manual, Medial Epicondylitis (rehabilitación): flexión de muñeca con peso, palma arriba, y extensión palma abajo; 3 series de 10; bajada en 4 tiempos y subida en 2. Es ejercicio de rehabilitación que usan los fisios.",
     "HSS, Elbow Lateral Pain guideline: evitar aumentos repentinos de actividad.",
-    "Kozin et al. 2021 (Physical Education of Students / termedia): 84 escaladores varones de 18–19 años (40 intervención, 44 control); programa de ~15 min, 3–4 veces/semana: cadena cerrada, excéntricos y facilitación propioceptiva. NO es un programa de curl de muñeca: la mancuerna es solo ejemplo de excéntrico."
+    "Kozin et al., Physiotherapy Quarterly 2023 (DOI 10.5114/pq.2023.112871), texto completo: 84 escaladores varones de 18–19 años (40 intervención, 44 control), 1 año; lesiones de codo 5 frente a 29; tasas por 1.000 exposiciones: leves 0,50 vs 1,82, moderadas 0,33 vs 1,52, graves 0 vs 1,06. Programa 15 min, 3–4 veces/semana: flexiones en anillas, dominadas con pies en el suelo, giro excéntrico de muñeca con mancuerna 2–5 kg, FNP con fisio. PEDro 4/10.",
+    "Ejercicios de antebrazo (prescripción práctica, no de un ensayo): flexión/extensión y giro de muñeca con mancuerna ligera, 3×15, no más de 3 veces/semana (climbingtechtips, fisioterapeuta de escalada); empujar para equilibrar (UKClimbing, entrevista a fisioterapeuta). Ejercicio en tendinopatía de codo: eficaz frente a tratamientos pasivos, efecto pequeño y certeza baja (BJSM 2020, 30 ensayos).",
+    "Señales de alarma (bíceps distal): chasquido, moratón, hinchazón y pérdida de fuerza → médico pronto (AAOS OrthoInfo, HSS)."
   ],
   "cola": 2.0,
   "bucles": {
@@ -53,7 +53,7 @@
     {
       "tipo": "texto",
       "visual": "promesa",
-      "texto": "Hay dos cosas que sí, y la segunda casi nadie la hace.",
+      "texto": "Cuentan dos cosas, y la segunda casi nadie la hace.",
       "claves": [
         "dos",
         "segunda"
@@ -65,7 +65,7 @@
     {
       "tipo": "texto",
       "visual": "causa",
-      "texto": "Lo que sí se repite: escalar más duro. El músculo se adapta en semanas; el tendón, en meses.",
+      "texto": "Lo que sí sale: escalar más duro. El músculo se adapta en semanas; el tendón, en meses.",
       "claves": [
         "duro.",
         "semanas;",
@@ -79,23 +79,26 @@
     {
       "tipo": "texto",
       "visual": "volumen",
-      "texto": "Cosa uno: controla el volumen. Nada de subir de golpe días ni sesiones duras.",
+      "texto": "Uno: sube una sola cosa cada vez. Más días o más duro, no las dos.",
       "claves": [
-        "uno:",
-        "volumen.",
-        "golpe"
+        "Uno:",
+        "sola",
+        "días",
+        "duro,"
       ],
-      "cambio": "dos líneas: ✗ DE GOLPE (escalón) / ✓ POCO A POCO (rampa)"
+      "cambio": "dos sliders DÍAS y DURO: suben los dos → ✗ rojo; sube uno → ✓ verde"
     },
     {
       "tipo": "texto",
       "visual": "ejercicio",
-      "texto": "Cosa dos, la que casi nadie hace: fuerza, con bajadas lentas. Quince minutos, tres o cuatro veces por semana.",
+      "texto": "Dos: antebrazo, lento. Mancuerna ligera: muñeca arriba, abajo y girando; tres por quince, dos o tres veces por semana. Y flexiones.",
       "claves": [
-        "dos,",
-        "fuerza,",
-        "lentas.",
-        "tres"
+        "antebrazo,",
+        "arriba,",
+        "abajo",
+        "girando;",
+        "quince,",
+        "flexiones."
       ],
       "cierra": [
         "L2"
@@ -103,30 +106,32 @@
       "abre": [
         "L3"
       ],
-      "cambio": "antebrazo en el banco con mancuerna; contador SUBE 1·2 / BAJA 1·2·3·4; palma arriba → palma abajo · rótulo «EJEMPLO» sobre la mancuerna (el programa probado: ejercicios con apoyo y excéntricos)"
+      "cambio": "montaje con contador 1·2·3·4: antebrazo en la rodilla, mancuerna: muñeca sube y baja lenta (palma arriba) · palma abajo · giro · flexiones; rótulo 3 × 15 · 2–3 / SEMANA"
     },
     {
       "tipo": "texto",
       "visual": "fisio",
-      "texto": "Y si ya te duele y tras dos semanas sigue, fisio.",
+      "texto": "¿Ya te duele? Si en dos semanas no mejora, fisio. Chasquido o pérdida de fuerza: médico ya.",
       "claves": [
-        "semanas",
-        "fisio."
+        "duele?",
+        "fisio.",
+        "Chasquido",
+        "médico"
       ]
     },
     {
       "tipo": "texto",
       "visual": "ensayo",
-      "texto": "¿Y sirve? En un ensayo con ochenta y cuatro escaladores, quienes la hacían tuvieron menos de un tercio de lesiones de codo.",
+      "texto": "¿Y sirve? En un ensayo con ochenta y cuatro escaladores: cinco lesiones de codo en un año con fuerza; veintinueve sin.",
       "claves": [
         "sirve?",
-        "ensayo",
-        "tercio"
+        "cinco",
+        "veintinueve"
       ],
       "cierra": [
         "L3"
       ],
-      "cambio": "dos grupos (40 con fuerza / 44 sin) durante un año; barras 0,5 / 1,8"
+      "cambio": "dos grupos de personitas (40 con fuerza / 44 sin); contador de meses 1→12; aparecen los codos rojos: 5 frente a 29"
     },
     {
       "tipo": "cierre",
@@ -137,9 +142,9 @@
         "estira",
         "poco."
       ],
-      "nota": "guardar + hoja de enviar; últimos fotogramas = F0"
+      "nota": "lámina «MAÑANA»: 1 · una sola cosa más cada vez (días o dureza) · 2 · antebrazo lento con mancuerna ligera (arriba, abajo, giro) 3×15, 2–3/semana + flexiones · 3 · ¿2 semanas y sigue? fisio · ¿chasquido o pierdes fuerza? médico. Luego guardar + enviar; últimos fotogramas = F0"
     }
   ],
-  "nota_pie": "Pie: «Calentar y estirar está bien, pero no se ha visto que proteja de estas lesiones (la evidencia es poca: 2–4 estudios). Guárdalo: 1 · sube de grado y de volumen poco a poco · 2 · fuerza 15 min, 3–4 veces por semana, con bajadas lentas (excéntricos) y ejercicios con apoyo; por ejemplo, muñeca con mancuerna bajando en 4 s · 3 · si tras 2 semanas sigue doliendo, fisio. No sustituye a un profesional sanitario.»",
+  "nota_pie": "Pie: «Calientas, estiras… y el codo te duele igual 💪 Calentar y estirar está bien, pero en la mayor revisión sobre lesiones por sobrecarga en escalada (Quarmby et al. 2023) no salían como protección (hay pocos estudios). Lo que sí sale: escalar más duro. Mañana: 1 · sube una sola cosa cada vez (días o dureza). 2 · antebrazo lento con mancuerna ligera: muñeca arriba, abajo y girando, 3×15, 2–3 veces por semana, + flexiones. 3 · ¿2 semanas y no mejora? Fisio. ¿Chasquido, moratón o pierdes fuerza? Médico ya. El ensayo (Kozin et al.) es pequeño: 84 escaladores, 5 lesiones de codo frente a 29 en un año. No sustituye a un profesional sanitario. Guárdalo y mándaselo al que estira mucho y entrena poco 👇» · Comentario fijado: «¿Te ha dolido el codo escalando? ¿Por dentro, por fuera o delante? 👇»",
   "revision_16dic": "Corregido por Claude: «en 34 estudios» (solo 2–4 miraban calentar/estirar) → «la mayor revisión… no salían como protección»; pauta de mancuerna sin fuente → «fuerza con bajadas lentas, 15 min, 3–4/semana» (programa de Kozin) (el orden fisio→ensayo se queda: con el ensayo antes, el fisio quedaba sin pregunta abierta)."
 }
