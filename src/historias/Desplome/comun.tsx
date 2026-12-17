@@ -19,7 +19,7 @@ const en = (q: Pt, h = H): Pt => ({ x: h.x + q.x * S, y: h.y + q.y * S });
 // Quiere llegar más alto: el objetivo está arriba a la IZQUIERDA y se coge con la mano DERECHA. Sube el pie derecho a la
 // altura de la cadera (FD), drop knee derecho, la pierna izquierda empuja estirada y la derecha cruza hasta el objetivo.
 const en2 = (q: Pt): Pt => ({ x: H2.x + q.x * S, y: H2.y + q.y * S });
-export const MI = en({ x: -110, y: -400 }), MD = en({ x: 110, y: -400 }), OBJ = en2({ x: -60, y: -420 });
+export const MI = en({ x: -110, y: -400 }), MD = en({ x: 110, y: -400 }), OBJ = en2({ x: -50, y: -480 });
 export const FI = en({ x: -95, y: 215 }), PDL = en({ x: 110, y: 230 }), FD = en2({ x: 150, y: 40 });
 export const PIL = FI;
 export const PRESAS = [
@@ -41,7 +41,7 @@ export const lpt = (a: Pt, b: Pt, t: number): Pt => ({ x: lp(a.x, b.x, t), y: lp
  *  `llega` 0–1 lleva la mano izquierda hasta el objetivo. Devuelve cadera, pose y cercanía (0 lejos – 1 pegada). */
 export const cuerpo = (paso: number, llega = 0, tiembla = 0) => {
   const p1 = c01(paso), p2 = c01(paso - 1), p3 = c01(paso - 2);
-  const h = lpt(H, H2, 0.4 * p2 + 0.6 * p3);
+  const h0 = lpt(H, H2, 0.4 * p2 + 0.6 * p3), h = { x: h0.x - 15 * llega, y: h0.y - 45 * llega }; // al cruzar, se estira
   const pieD = lpt(PDL, FD, sale(p1));
   // la mano derecha: en F0 intenta llegar (se queda corta); en los pasos vuelve a su presa; al final cruza hasta el objetivo
   const intenta = { x: MD.x - 30, y: MD.y - 45 + tiembla };
@@ -76,11 +76,19 @@ export const Lateral: React.FC<{ x: number; y: number; s?: number; cerca: number
       <g clipPath="url(#lat-clip)">
       <path d={`${L(sobre(-30), sobre(420))} L${sobre(420, -200).x} ${sobre(420, -200).y} L${sobre(-30, -200).x} ${sobre(-30, -200).y} Z`} fill="#CFC6B8" />
       <path d={L(sobre(-30), sobre(420))} {...st(8, T)} />
-      <path d={L(hombro, cad)} {...st(30, "#3E6FB0")} />
-      <path d={L(cad, rod, pie)} {...st(24, "#4B4F57")} />
-      <path d={L(hombro, mano)} {...st(14, cerca < 0.5 ? mezcla(COL.rojo, "#E9B990", c01(cerca * 2)) : "#E9B990")} />
-      <circle cx={cab.x} cy={cab.y} r={24} fill="#5A3A22" />
-      <circle cx={cad.x} cy={cad.y} r={12} fill={T} />
+      {/* Fermín de perfil: mismos colores que el grande */}
+      <path d={L(cad, rod)} {...st(30, "#4B4F57")} /><path d={L(rod, pie)} {...st(26, "#4B4F57")} />
+      <ellipse cx={pie.x - 6} cy={pie.y + 4} rx={22} ry={12} fill="#2B2F36" transform={`rotate(${-ang} ${pie.x} ${pie.y})`} />
+      <ellipse cx={pie.x - 8} cy={pie.y + 10} rx={20} ry={5} fill="#E2533F" transform={`rotate(${-ang} ${pie.x} ${pie.y})`} />
+      <path d={L(hombro, cad)} {...st(44, "#3E6FB0")} />
+      <path d={L(lpt(hombro, cad, 0.15), lpt(hombro, cad, 0.75))} stroke="#2C5288" strokeWidth={12} strokeLinecap="round" opacity={0.6} />
+      <path d={L(lpt(cad, hombro, -0.05), lpt(cad, hombro, 0.12))} {...st(46, "#F2C230")} />
+      {(() => { const codo = { x: (hombro.x + mano.x) / 2 - 18, y: (hombro.y + mano.y) / 2 + 6 }; const c = cerca < 0.5 ? mezcla(COL.rojo, "#E9B990", c01(cerca * 2)) : "#E9B990";
+        return <><path d={L(hombro, codo)} {...st(20, "#3E6FB0")} /><path d={L(codo, mano)} {...st(17, c)} /><circle cx={mano.x} cy={mano.y} r={11} fill="#E9B990" /></>; })()}
+      <circle cx={cab.x} cy={cab.y} r={28} fill="#E9B990" />
+      <path d={`M${cab.x - 28} ${cab.y + 2} Q${cab.x - 30} ${cab.y - 34} ${cab.x + 4} ${cab.y - 32} L${cab.x + 10} ${cab.y - 44} L${cab.x + 16} ${cab.y - 30} Q${cab.x + 30} ${cab.y - 22} ${cab.x + 26} ${cab.y - 6} Q${cab.x + 8} ${cab.y - 12} ${cab.x - 6} ${cab.y + 4} Z`} fill="#5A3A22" />
+      <circle cx={cab.x - 4} cy={cab.y + 4} r={6} fill="#C9926A" />
+      <circle cx={cab.x + 16} cy={cab.y - 2} r={8} fill="none" stroke="#141B26" strokeWidth={3} />
       <path d={L(cad, pegada)} stroke={col} strokeWidth={8} strokeDasharray="14 9" strokeLinecap="round" />
       </g>
       <rect x={-10} y={-10} width={360} height={430} rx={28} fill="none" stroke={T} strokeWidth={6} />
