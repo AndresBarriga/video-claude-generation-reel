@@ -48,11 +48,12 @@
   {
    "tipo": "texto",
    "visual": "porque",
-   "texto": "En un desplome, tus pies cargan menos y tus manos más: lo midieron con presas con sensores. Y cuanto más lejos la cadera, más tiran los brazos.",
+   "texto": "En un desplome, tus pies cargan menos y tus manos más: lo midieron con presas con sensores. El drop knee pega la cadera a la pared y le devuelve el peso a los pies.",
    "claves": [
     "pies",
     "manos",
-    "lejos"
+    "pega",
+    "peso"
    ],
    "cierra": [
     "L1"
@@ -62,12 +63,12 @@
   {
    "tipo": "texto",
    "visual": "pasos",
-   "texto": "Uno: pie de canto exterior. Dos: gira la rodilla hacia abajo: el drop knee. Tres: empuja con el otro pie. Así mantienes la tensión, la cadera se pega a la pared y llegas más alto.",
+   "texto": "Uno: pie de canto exterior. Dos: gira la rodilla hacia abajo: el drop knee. Tres: empuja con el otro pie. Así mantienes la tensión y llegas más alto.",
    "claves": [
     "canto",
     "drop",
     "knee.",
-    "tensión,",
+    "tensión",
     "alto."
    ],
    "cierra": [
@@ -86,10 +87,11 @@
   {
    "tipo": "texto",
    "visual": "ejercicio",
-   "texto": "El reto: dos semanas en el desplome del roco, un drop knee en cada movimiento en el que no fuerces la rodilla.",
+   "texto": "El reto: dos semanas en el desplome del roco. Drop knee aunque no te haga falta, sin forzar la rodilla.",
    "claves": [
     "reto:",
-    "semanas"
+    "semanas",
+    "falta,"
    ],
    "cierra": [
     "L3"

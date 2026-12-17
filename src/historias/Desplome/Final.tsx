@@ -5,13 +5,13 @@ import React from "react";
 import { interpolate, useCurrentFrame } from "remotion";
 import { Fermin } from "../../piezas/Fermin";
 import { fuenteTexto, fuenteTitulo } from "../../tema";
-import { Cam, COL, Lateral, Objetivo, Pared, PRESAS, Svg, T, cl, cuerpo, pop, sale, type P } from "./comun";
+import { Cam, COL, Lateral, Titular, Objetivo, Pared, PRESAS, Svg, T, cl, cuerpo, pop, sale, type P } from "./comun";
 import { Colgado } from "./Inicio";
 
 export const Ejercicio: React.FC<P> = ({ pal }) => {
   const f = useCurrentFrame();
   const paso = 1.6 + 1.4 * (0.5 - 0.5 * Math.cos(f / 14)), c = cuerpo(paso);
-  const items = [["2 SEMANAS", pal("semanas") ?? 10], ["DESPLOME DEL ROCO", pal("roco,") ?? 30], ["UN DROP KNEE POR MOVIMIENTO", pal("movimiento") ?? 55], ["SIN FORZAR LA RODILLA", pal("rodilla.") ?? 80]] as const;
+  const items = [["2 SEMANAS", pal("semanas") ?? 10], ["DESPLOME DEL ROCO", pal("roco.") ?? 30], ["AUNQUE NO HAGA FALTA", pal("falta,") ?? 55], ["SIN FORZAR LA RODILLA", pal("rodilla.") ?? 80]] as const;
   return (
     <>
       <Svg>
@@ -35,6 +35,7 @@ export const Cierre: React.FC<P> = ({ d }) => {
   const f = useCurrentFrame();
   const vuelta = sale((f - (d - 22)) / 14), c = cuerpo(3 - 3 * vuelta, 1 - vuelta);
   return (
+    <>
     <Svg>
       {vuelta >= 1 ? <Colgado f={f} z={1.12} /> : <Cam z={interpolate(vuelta, [0, 1], [1.02, 1.12], cl)} cx={c.h.x - 40} cy={1060}>
         <Pared presas={PRESAS} />
@@ -43,5 +44,7 @@ export const Cierre: React.FC<P> = ({ d }) => {
       </Cam>}
       <Lateral x={50} y={1120} s={0.95} cerca={1 - vuelta} />
     </Svg>
+    {vuelta >= 1 && <Titular l1="NO ES FUERZA:" l2="ES LA CADERA" k2={-99} top={430} oculta2 />}
+    </>
   );
 };
