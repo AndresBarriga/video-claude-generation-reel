@@ -63,11 +63,11 @@ export const Lateral: React.FC<{ x: number; y: number; s?: number; cerca: number
   const base = { x: 285, y: 385 }, dir = { x: -Math.sin(a), y: -Math.cos(a) }, nor = { x: -Math.cos(a), y: Math.sin(a) };
   const sobre = (t: number, d = 0) => ({ x: base.x + dir.x * t + nor.x * d, y: base.y + dir.y * t + nor.y * d });
   const dist = 118 - 86 * c;
-  const mano = sobre(338, 12);
-  const cad = sobre(178 + 12 * c, dist), hombro = sobre(282 + 6 * c, 44 + dist * 0.3), cab = sobre(316 + 6 * c, 78 + dist * 0.18);
+  const mano = sobre(372, 12);
+  const cad = sobre(168 + 12 * c, dist), hombro = sobre(250 + 12 * c, 52 + dist * 0.3);
   // rodilla: colgado, sale hacia fuera; con drop knee baja y se acerca a la pared
-  const rod = sobre(132 - 30 * c, dist * 0.75 + 46 - 26 * c);
-  const codo = sobre((282 + 338) / 2, 48 + dist * 0.15 - 8 * c);
+  const rod = sobre(118 - 18 * c, dist * 0.72 + 30 - 18 * c);
+  const codo = sobre((250 + 372) / 2, 44 + dist * 0.16 - 6 * c);
   const pegada = sobre(178 + 12 * c, 0), col = mezcla(COL.rojo, COL.verde, c01(cerca * 1.15 - 0.1));
   const L = (...p: Pt[]) => "M" + p.map((q) => `${q.x.toFixed(1)} ${q.y.toFixed(1)}`).join(" L");
   const st = (w: number, cc: string) => ({ stroke: cc, strokeWidth: w, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, fill: "none" });
@@ -75,9 +75,7 @@ export const Lateral: React.FC<{ x: number; y: number; s?: number; cerca: number
   const n = per(cad, hombro), ancho = (p: Pt, w: number, sg: number) => ({ x: p.x + n.x * w * sg, y: p.y + n.y * w * sg });
   const torso = `M${L(ancho(hombro, 26, 1), ancho(cad, 19, 1), ancho(cad, 19, -1), ancho(hombro, 26, -1)).slice(1)} Z`;
   const rojoB = brazoRojo ?? (1 - c01(cerca * 2));
-  const piel = "#E9B990", brazo = mezcla(piel, COL.rojo, rojoB);
-  const talon = sobre(62 + 6, 42), puntaPie = sobre(56, 2);
-  const presaM = sobre(345, 0), presaP = sobre(52, 0);
+  const presaM = sobre(379, 0), presaP = sobre(52, 0);
   const W = 360, Hh = 430;
   return (
     <g transform={`translate(${x} ${y}) scale(${s * e})`}>
@@ -91,30 +89,26 @@ export const Lateral: React.FC<{ x: number; y: number; s?: number; cerca: number
         {/* presas */}
         <ellipse cx={presaM.x} cy={presaM.y} rx={16} ry={10} fill={COL.verde} transform={`rotate(${-ang} ${presaM.x} ${presaM.y})`} />
         <ellipse cx={presaP.x} cy={presaP.y} rx={16} ry={10} fill={COL.verde} transform={`rotate(${-ang} ${presaP.x} ${presaP.y})`} />
-        {/* pierna: muslo y espinilla con rodilla */}
-        <path d={L(cad, rod)} {...st(34, "#4B4F57")} />
-        <path d={L(rod, sobre(70, 22))} {...st(28, "#4B4F57")} />
-        <path d={L(rod, sobre(70, 22))} stroke="#3A3E45" strokeWidth={8} strokeLinecap="round" opacity={0.5} />
-        {/* pie de gato: puntera contra la presa, talón fuera, ribete rojo */}
-        <path d={`M${talon.x} ${talon.y} Q${sobre(80, 34).x} ${sobre(80, 34).y} ${sobre(74, 12).x} ${sobre(74, 12).y} L${puntaPie.x} ${puntaPie.y} Q${sobre(50, 18).x} ${sobre(50, 18).y} ${talon.x} ${talon.y} Z`} fill="#2B2F36" />
-        <path d={L(sobre(66, 30), sobre(54, 8))} {...st(6, "#E2533F")} />
-        {/* torso con sombra y arnés */}
-        <path d={torso} fill="#3E6FB0" />
-        <path d={L(lpt(hombro, cad, 0.2), lpt(hombro, cad, 0.8))} {...st(10, "#2C5288")} opacity={0.55} />
-        <path d={L(ancho(lpt(cad, hombro, 0.12), 22, 1), ancho(lpt(cad, hombro, 0.12), 22, -1))} {...st(14, "#F2C230")} />
-        {/* brazo con codo; el antebrazo se pone rojo cuando carga */}
-        <path d={L(hombro, codo)} {...st(22, "#3E6FB0")} />
-        <path d={L(codo, mano)} {...st(18, brazo)} />
-        <circle cx={mano.x} cy={mano.y} r={12} fill={piel} />
-        {/* cabeza de perfil mirando a la pared */}
-        <path d={L(lpt(hombro, cab, 0.2), lpt(hombro, cab, 0.6))} {...st(14, piel)} />
-        <circle cx={cab.x} cy={cab.y} r={30} fill={piel} />
-        <path d={`M${cab.x - 6} ${cab.y + 10} q8 6 16 0`} stroke="#8A5A3A" strokeWidth={3} fill="none" opacity={0.6} />
-        <path d={`M${cab.x - 31} ${cab.y + 4} Q${cab.x - 34} ${cab.y - 36} ${cab.x - 2} ${cab.y - 34} L${cab.x + 4} ${cab.y - 48} L${cab.x + 12} ${cab.y - 33} L${cab.x + 22} ${cab.y - 42} L${cab.x + 24} ${cab.y - 26} Q${cab.x + 32} ${cab.y - 16} ${cab.x + 28} ${cab.y - 8} Q${cab.x + 10} ${cab.y - 16} ${cab.x - 8} ${cab.y + 2} Z`} fill="#5A3A22" />
-        <circle cx={cab.x - 8} cy={cab.y + 2} r={7} fill="#C9926A" />
-        <circle cx={cab.x + 17} cy={cab.y - 3} r={9} fill="none" stroke="#141B26" strokeWidth={3.5} />
-        <path d={`M${cab.x + 8} ${cab.y - 4} L${cab.x - 4} ${cab.y - 2}`} stroke="#141B26" strokeWidth={3} />
-        <path d={`M${cab.x + 28} ${cab.y + 2} l7 6 l-8 2`} fill={piel} />
+        {/* PICTOGRAMA: una sola forma y un color, proporciones reales; la cabeza sigue el eje de la espalda y mira a la mano */}
+        {(() => {
+          const ux = hombro.x - cad.x, uy = hombro.y - cad.y, ul = Math.hypot(ux, uy) || 1;
+          const haciaPared = { x: -nor.x, y: -nor.y };
+          const cuello = { x: hombro.x + (ux / ul) * 18 + haciaPared.x * 9, y: hombro.y + (uy / ul) * 18 + haciaPared.y * 9 };
+          const cabeza = { x: hombro.x + (ux / ul) * 50 + haciaPared.x * 14, y: hombro.y + (uy / ul) * 50 + haciaPared.y * 14 };
+          const pieP = sobre(58, 14), talonP = sobre(70, 30);
+          const PIC = T;
+          return <g>
+            <path d={L(cad, rod)} {...st(34, PIC)} />
+            <path d={L(rod, pieP)} {...st(28, PIC)} />
+            <path d={L(talonP, sobre(52, 6))} {...st(20, PIC)} />
+            <path d={L(cad, hombro)} {...st(52, PIC)} />
+            <path d={L(hombro, cuello)} {...st(22, PIC)} />
+            <path d={L(hombro, codo)} {...st(24, PIC)} />
+            <path d={L(codo, mano)} {...st(21, rojoB > 0.05 ? mezcla(PIC, COL.rojo, rojoB) : PIC)} />
+            <circle cx={mano.x} cy={mano.y} r={13} fill={rojoB > 0.05 ? mezcla(PIC, COL.rojo, rojoB) : PIC} />
+            <circle cx={cabeza.x} cy={cabeza.y} r={25} fill={PIC} />
+          </g>;
+        })()}
         {/* distancia cadera-pared */}
         <path d={L(cad, pegada)} stroke={col} strokeWidth={8} strokeDasharray="14 9" strokeLinecap="round" />
         {foco && (() => { const q = foco === "pies" ? sobre(64, 20) : mano; return <circle cx={q.x} cy={q.y} r={44} fill="none" stroke={foco === "pies" ? COL.verde : COL.rojo} strokeWidth={7} strokeDasharray="10 7" />; })()}

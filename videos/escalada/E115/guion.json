@@ -87,11 +87,11 @@
   {
    "tipo": "texto",
    "visual": "ejercicio",
-   "texto": "El reto: dos semanas en el desplome del roco. Drop knee aunque no te haga falta, sin forzar la rodilla.",
+   "texto": "El ejercicio, para que te salga solo: dos semanas en el desplome del roco, haz drop knee aunque no te haga falta. Sin forzar la rodilla.",
    "claves": [
-    "reto:",
+    "ejercicio,",
     "semanas",
-    "falta,"
+    "falta."
    ],
    "cierra": [
     "L3"

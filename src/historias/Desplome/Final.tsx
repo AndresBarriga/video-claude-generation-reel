@@ -11,7 +11,7 @@ import { Colgado } from "./Inicio";
 export const Ejercicio: React.FC<P> = ({ pal }) => {
   const f = useCurrentFrame();
   const paso = 1.6 + 1.4 * (0.5 - 0.5 * Math.cos(f / 14)), c = cuerpo(paso);
-  const items = [["2 SEMANAS", pal("semanas") ?? 10], ["DESPLOME DEL ROCO", pal("roco.") ?? 30], ["AUNQUE NO HAGA FALTA", pal("falta,") ?? 55], ["SIN FORZAR LA RODILLA", pal("rodilla.") ?? 80]] as const;
+  const items = [["2 SEMANAS · DESPLOME DEL ROCO", pal("semanas") ?? 30], ["DROP KNEE AUNQUE NO HAGA FALTA", pal("haz") ?? 60], ["SIN FORZAR LA RODILLA", pal("forzar") ?? 90]] as const;
   return (
     <>
       <Svg>
@@ -23,9 +23,9 @@ export const Ejercicio: React.FC<P> = ({ pal }) => {
         <rect x={0} y={0} width={1080} height={1920} fill="#ECE6DC" opacity={0.55} />
       </Svg>
       <div style={{ position: "absolute", left: 90, right: 90, top: 520, background: "#fff", border: `8px solid ${T}`, borderRadius: 34, padding: "34px 40px", transform: `scale(${pop(f + 2)})` }}>
-        <div style={{ fontFamily: fuenteTitulo, fontWeight: 900, fontSize: 70, color: T, textAlign: "center", marginBottom: 22 }}>EL RETO</div>
-        {items.map(([t, k], i) => <div key={i} style={{ fontFamily: fuenteTexto, fontWeight: 800, fontSize: 44, color: T, padding: "14px 0", borderTop: i ? "3px solid #E5DED2" : "none", opacity: sale((f - k + 4) / 8), transform: `translateX(${(1 - sale((f - k + 4) / 8)) * -40}px)` }}>
-          <span style={{ color: i === 3 ? COL.rojo : COL.verde, marginRight: 18 }}>{i === 3 ? "!" : "✓"}</span>{t}</div>)}
+        <div style={{ fontFamily: fuenteTitulo, fontWeight: 900, fontSize: 70, color: T, textAlign: "center", marginBottom: 22 }}>EL EJERCICIO</div>
+        {items.map(([t, k], i) => <div key={i} style={{ fontFamily: fuenteTexto, fontWeight: 800, fontSize: 39, color: T, padding: "14px 0", borderTop: i ? "3px solid #E5DED2" : "none", opacity: sale((f - k + 4) / 8), transform: `translateX(${(1 - sale((f - k + 4) / 8)) * -40}px)` }}>
+          <span style={{ color: i === 2 ? COL.rojo : COL.verde, marginRight: 18 }}>{i === 2 ? "!" : "✓"}</span>{t}</div>)}
       </div>
     </>
   );
