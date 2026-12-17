@@ -12,14 +12,17 @@ export { Svg, Cam, Pared, Titular, Etiqueta, Anillo, Polvo, COL, T, c01, cl, pop
 export const S = 1.15;
 /** Cadera colgando (H) y cadera con drop knee (H2: más arriba y más cerca de la presa). */
 export const H: Pt = { x: 640, y: 1330 };
-export const H2: Pt = { x: 680, y: 1220 };
+export const H2: Pt = { x: 650, y: 1180 };
 const en = (q: Pt, h = H): Pt => ({ x: h.x + q.x * S, y: h.y + q.y * S });
 /** Presas (escena): MD mano derecha · OBJ objetivo amarillo · pies bajos · FD pie alto del drop knee · FI pie de oposición. */
-export const MD = en({ x: 150, y: -400 }), OBJ = en({ x: -110, y: -480 });
-export const PIL = en({ x: -90, y: 240 }), PDL = en({ x: 90, y: 240 });
-export const FD = en({ x: 205, y: -46 }), FI = en({ x: -95, y: -4 });
+// Coreografía (Andrés, 17-dic): manos en dos presas a la misma altura (MI, MD); el objetivo está arriba a la IZQUIERDA y se coge
+// con la mano DERECHA. El pie izquierdo ya está algo alto (FI); el derecho sube a su misma altura (FD), drop knee derecho,
+// el cuerpo se inclina y la derecha cruza hasta el objetivo.
+export const MI = en({ x: -110, y: -400 }), MD = en({ x: 110, y: -400 }), OBJ: Pt = { x: 492, y: 792 };
+export const FI = en({ x: -100, y: 40 }), PDL = en({ x: 100, y: 240 }), FD: Pt = { x: 755, y: FI.y };
+export const PIL = FI;
 export const PRESAS = [
-  { p: MD, r: 34, c: COL.verde }, { p: { x: PIL.x, y: PIL.y + 28 }, r: 26, c: COL.gris }, { p: { x: PDL.x, y: PDL.y + 28 }, r: 26, c: COL.gris },
+  { p: MI, r: 34, c: COL.verde }, { p: MD, r: 34, c: COL.verde }, { p: { x: PDL.x, y: PDL.y + 28 }, r: 26, c: COL.gris },
   { p: { x: FD.x + 4, y: FD.y + 30 }, r: 30, c: COL.verde }, { p: { x: FI.x - 6, y: FI.y + 30 }, r: 28, c: COL.verde },
   { p: { x: 240, y: 940 }, r: 22, c: COL.gris }, { p: { x: 930, y: 640 }, r: 24, c: COL.gris }, { p: { x: 860, y: 1680 }, r: 22, c: COL.gris },
   { p: { x: 330, y: 520 }, r: 22, c: COL.verde }, { p: { x: 780, y: 420 }, r: 26, c: COL.gris },
@@ -37,17 +40,16 @@ export const lpt = (a: Pt, b: Pt, t: number): Pt => ({ x: lp(a.x, b.x, t), y: lp
  *  `llega` 0–1 lleva la mano izquierda hasta el objetivo. Devuelve cadera, pose y cercanía (0 lejos – 1 pegada). */
 export const cuerpo = (paso: number, llega = 0, tiembla = 0) => {
   const p1 = c01(paso), p2 = c01(paso - 1), p3 = c01(paso - 2);
-  const h = lpt(H, H2, 0.35 * p2 + 0.65 * p3);
-  const pieD = lpt(PDL, FD, sale(p1)), pieI = lpt(PIL, FI, sale(p3));
-  const quiere = { x: OBJ.x - 10, y: OBJ.y + 115 + tiembla }; // la mano tira hacia la presa
-  const manoI = lpt(quiere, OBJ, llega);
-  // el drop knee es un CORTE, no un fundido: interpolar la rodilla de fuera a dentro la hace doblarse al revés
-  const dk = p2 >= 0.5 ? 1 : 0;
-  const pose = poseDesde(h, { manoI, manoD: MD, pieI, pieD }, { dropD: dk, inclina: -12 * dk, mira: 0 });
-  // rodilla derecha en escena (para señalarla), con el mismo IK que el muñeco
+  const h = lpt(H, H2, 0.4 * p2 + 0.6 * p3);
+  const pieD = lpt(PDL, FD, sale(p1));
+  // la mano derecha: en F0 intenta llegar (se queda corta); en los pasos vuelve a su presa; al final cruza hasta el objetivo
+  const intenta = { x: MD.x - 30, y: MD.y - 45 + tiembla };
+  const manoD = paso < 0.05 && llega === 0 ? intenta : lpt(MD, OBJ, llega);
+  const dk = p2 >= 0.5 ? 1 : 0; // el drop knee es un CORTE: un fundido dobla la rodilla al revés
+  const pose = poseDesde(h, { manoI: MI, manoD, pieI: FI, pieD }, { dropD: dk, inclina: -14 * dk - 8 * llega, mira: 0 });
   const loc = { x: (pieD.x - h.x) / S, y: (pieD.y - h.y) / S }, cD = { x: MED.caderaX, y: 4 };
-  const ja = ik(cD, loc, MED.pierna1, MED.pierna2, -1).j, jb = ik(cD, loc, MED.pierna1, MED.pierna2, 1).j;
-  const rodilla = { x: h.x + (ja.x + (jb.x - ja.x) * dk) * S, y: h.y + (ja.y + (jb.y - ja.y) * dk) * S };
+  const j = ik(cD, loc, MED.pierna1, MED.pierna2, dk ? 1 : -1).j;
+  const rodilla = { x: h.x + j.x * S, y: h.y + j.y * S };
   return { h, pose, cerca: 0.45 * p2 + 0.55 * p3, rodilla, corte: Math.max(0, 1 - Math.abs(p2 - 0.5) * 6) };
 };
 
