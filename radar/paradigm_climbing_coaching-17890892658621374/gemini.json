@@ -1,0 +1,132 @@
+{
+ "fotograma_0": "Plano general vertical en un rocódromo. Un escalador con camiseta negra y pantalones cortos vaqueros está estirado en una pared gris ('Mega Slab'), agarrando una presa roja pequeña con la mano izquierda y con un pie en una presa verde, con la pierna derecha colgando en el aire. Subtítulo en amarillo y blanco: 'IF I LET'. Presas de colores vivos repartidas por el muro.",
+ "gancho_voz": "If I let go of this hand, sayonara, I'm out of here.",
+ "gancho_texto": "IF I LET HAND SAYONARA I'M OUT OF HERE BUT IF",
+ "primeros_3s": "En 0s el escalador muestra su posición precaria y forzada sosteniéndose de una regleta roja; en 1s mira hacia la pared explicando la inestabilidad si suelta la mano; en 2s cruza la pierna derecha por detrás de la izquierda buscando un apoyo interior; en 3s pisa la presa verde y bloquea la posición con firmeza.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Plano general del escalador en placa demostrando la falta de estabilidad sin cruzar pierna.",
+   "texto_pantalla": "IF I LET HAND SAYONARA I'M OUT OF HERE BUT IF",
+   "movimiento": "El escalador estira el cuerpo y cruza la pierna hacia el interior."
+  },
+  {
+   "s": 5,
+   "que_se_ve": "Primer plano detalle de la mano izquierda traccionando una regleta roja.",
+   "texto_pantalla": "POW",
+   "movimiento": "Tensión estática en dedos y tendones del escalador."
+  },
+  {
+   "s": 6,
+   "que_se_ve": "Plano medio del escalador en la pared mirando a cámara con tono triunfal.",
+   "texto_pantalla": "UNMATCHED WITH STABILITY",
+   "movimiento": "Gira la cabeza hacia la cámara."
+  },
+  {
+   "s": 8,
+   "que_se_ve": "Plano general donde pierde el equilibrio de repente y cae al suelo de la colchoneta.",
+   "texto_pantalla": "WHOA",
+   "movimiento": "Caída rápida y salto a la colchoneta."
+  },
+  {
+   "s": 9,
+   "que_se_ve": "Plano medio del escalador suspendido en desplome con título animado.",
+   "texto_pantalla": "ELITE TECHNIQUE",
+   "movimiento": "Rótulo saltando en pantalla mientras el escalador sostiene una presa."
+  },
+  {
+   "s": 10,
+   "que_se_ve": "Plano medio en otra pared desplomada explicando el segundo uso (movimientos largos).",
+   "texto_pantalla": "NUMBER TWO IS BIG MOVES",
+   "movimiento": "El escalador gesticula y se prepara para el movimiento."
+  },
+  {
+   "s": 15,
+   "que_se_ve": "Demostración de la mala ejecución usando bandera exterior ('back flag') y desequilibrio.",
+   "texto_pantalla": "NOT ONLY WILL IT ROTATE MY BODY...",
+   "movimiento": "Intenta estirar la pierna hacia afuera sin lograr estabilidad."
+  },
+  {
+   "s": 22,
+   "que_se_ve": "Ejecución correcta con bandera interior ('inside flag') y lanzamiento controlado a la siguiente presa.",
+   "texto_pantalla": "NOW WITH THIS INSIDE FLAG",
+   "movimiento": "Cruza la pierna, rota la cadera y alcanza dinámicamente la presa alta."
+  },
+  {
+   "s": 26,
+   "que_se_ve": "Plano medio de pie en el suelo celebrando el movimiento frente a cámara.",
+   "texto_pantalla": "AND GET SOME",
+   "movimiento": "Aprieta los puños mirando a cámara."
+  },
+  {
+   "s": 28,
+   "que_se_ve": "Plano contrapicado desde el suelo en una pared de desplome/cueva.",
+   "texto_pantalla": "IS A SNEAKY LITTLE BITCH",
+   "movimiento": "El escalador trepa por el desplome."
+  },
+  {
+   "s": 33,
+   "que_se_ve": "Demostración de la opción molesta: hacer dos cambios de pie continuos ('foot switch').",
+   "texto_pantalla": "A FOOT SWITCH AND THEN ANOTHER...",
+   "movimiento": "Cambia torpemente un pie y luego el otro sobre la misma presa."
+  },
+  {
+   "s": 36,
+   "que_se_ve": "Plano medio mirando a cámara con sticker animado censurando un insulto.",
+   "texto_pantalla": "BUT SOMETIMES YOU CAN SAY",
+   "movimiento": "Giro de cabeza y gesto pícaro a cámara."
+  },
+  {
+   "s": 38,
+   "que_se_ve": "Ejecución de la solución inside flag estilo 'can-can' en desplome.",
+   "texto_pantalla": "CAN-CAN THAT THING",
+   "movimiento": "Extiende la pierna cruzada salvando la secuencia."
+  },
+  {
+   "s": 40,
+   "que_se_ve": "Plano medio en pared explicando el principio biomecánico común a los 3 casos.",
+   "texto_pantalla": "NOTICE WHAT ALL THREE OF THESE HAVE IN COMMON",
+   "movimiento": "Mueve brazos señalando las presas y explicando la falta de libertad de movimiento."
+  },
+  {
+   "s": 48,
+   "que_se_ve": "Plano cómico: el escalador mira hacia arriba mientras un doble suyo aparece abajo mirándole las nalgas.",
+   "texto_pantalla": "AND THAT'S WHEN I LOOK INSIDE",
+   "movimiento": "El clon asoma la cabeza desde el suelo haciendo un chiste visual sobre 'look inside'."
+  }
+ ],
+ "cambios_por_10s": 3,
+ "graficos": [
+  {
+   "s": 9,
+   "tipo": "cartel_pop_up",
+   "que_muestra": "Texto en bloques de colores: 'ELITE TECHNIQUE'.",
+   "como_se_anima": "Aparece con efecto pop-up y ligero rebote con sonido cómico."
+  },
+  {
+   "s": 36,
+   "tipo": "sticker_censura",
+   "que_muestra": "Recorte de la cabeza sonriente del propio escalador tapando su cuello/boca durante una palabrota.",
+   "como_se_anima": "Aparece bruscamente sincronizado con un pitido de censura y desaparece de golpe."
+  }
+ ],
+ "estudio_o_cifra": null,
+ "estructura_retencion": "lista",
+ "bucles": [
+  {
+   "s_abre": 9,
+   "promesa": "Descubrir por qué el 'inside flag' es una técnica de élite a través de 3 situaciones clave.",
+   "s_cierra": 48
+  }
+ ],
+ "cierre_cta": "Cierra con un remate cómico visual basado en un juego de palabras literal ('that's when I look inside', con un clon suyo mirándole el trasero). No incluye llamada a la acción verbal ni pide suscripción; busca retener al usuario hasta el último segundo para mejorar la tasa de retención.",
+ "estilo_visual": "Grabación vertical en rocódromo con cámara en mano/trípode móvil, iluminación comercial de interiores, vestimenta deportiva informal. Edición ágil con subtítulos coloreados palabra por palabra, efectos de sonido slapstick y clones del presentador.",
+ "por_que_funciona": [
+  "0:00 - Apertura con tensión física inmediata: plantea una consecuencia drástica ('si suelto esta mano me voy al suelo') que cualquier practicante de este deporte reconoce y quiere evitar.",
+  "0:08 - Ruptura cómica de expectativa: tras proclamar 'estabilidad inigualable', se resbala de inmediato y cae, humanizando al instructor y reteniendo al espectador con humor.",
+  "0:33 - Identificación de un dolor común: muestra la torpeza de hacer cambios de pie forzados en desplome y ofrece una solución estilosa y eficiente ('can-can'), aportando valor didáctico de alto impacto."
+ ],
+ "replicable_en_animacion": "Formato de 3 errores cotidianos resueltos por una sola micro-técnica: animar a un personaje sufriendo en 3 problemas distintos (por ejemplo, perdiendo equilibrio, gastando energía cambiando de pie o abriéndose de cadera) y contrastarlo con una pose fluida y limpia de la técnica correcta, terminando con un gag visual absurdo del personaje interactuando con su propio clon.",
+ "metodo_viral": "Gancho de peligro/inestabilidad + lista didáctica de 3 casos (fracaso vs solución) + ritmo ágil con auto-humor + remate cómico final sin CTA explícito. En animación de escalada: empezar con un personaje a punto de resbalar en un paso ('si no meto talón aquí, me mato'), mostrar 3 situaciones donde el talonaje salva la vida (con una caída cómica intermedia) y cerrar con el personaje usando su talón de forma absurda fuera de la pared.",
+ "_modelo": "models/gemini-3.8-flash"
+}

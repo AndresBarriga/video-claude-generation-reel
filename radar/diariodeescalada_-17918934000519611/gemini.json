@@ -1,0 +1,127 @@
+{
+ "fotograma_0": "Plano medio-lateral de un brazo estilizado en 3D/vectorial apoyando los dedos sobre una presa rosa en un muro de escalada azul con presas de colores, fondo oscuro con bokeh y texto superior '¿Por qué se te'.",
+ "gancho_voz": "¿Por qué se te cargan los antebrazos a mitad de vía? (termina en el segundo 2.8)",
+ "gancho_texto": "¿Por qué se te cargan los antebrazos a mitad de vía?",
+ "primeros_3s": "0-1s: Aparece el texto palabra a palabra sobre la mano que agarra la presa. 1-2s: Se completa la frase 'a mitad de vía?' mientras se resaltan los tendones y vasos del antebrazo con un leve brillo. 2-3s: La voz descarta la causa común ('No es que te falte fuerza') y la cámara prepara la transición al interior del brazo.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Mano agarrando una presa en un rocódromo.",
+   "texto_pantalla": "¿Por qué se te cargan los antebrazos a mitad de vía?",
+   "movimiento": "Texto animado palabra a palabra y ligero pulso de luz en el antebrazo."
+  },
+  {
+   "s": 4,
+   "que_se_ve": "Corte longitudinal esquemático del músculo del antebrazo con un vaso sanguíneo atravesándolo.",
+   "texto_pantalla": "No es que te falte fuerza, es que tu músculo se está ahogando solo.",
+   "movimiento": "El vientre muscular se expande e ilumina en púrpura, estrangulando el conducto rojo central."
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Interior del vaso sanguíneo con glóbulos rojos fluyendo.",
+   "texto_pantalla": "Cuando aprietas una presa, el músculo del antebrazo se hincha y aplasta los vasos que le traen la sangre.",
+   "movimiento": "Las paredes del vaso se comprimen y los glóbulos rojos quedan atrapados y frenados."
+  },
+  {
+   "s": 13,
+   "que_se_ve": "Analogía cotidiana: un pie con zapatilla pisando una manguera de jardín sobre césped.",
+   "texto_pantalla": "Es como pisar una manguera: cuanto más aprietas, menos agua pasa.",
+   "movimiento": "El pie pisa la manguera y el chorro de agua disminuye bruscamente."
+  },
+  {
+   "s": 17,
+   "que_se_ve": "Regreso al vaso sanguíneo con un medidor de fuerza vertical a la izquierda.",
+   "texto_pantalla": "Y a partir de casi dos tercios de tu fuerza, la sangre deja de entrar del todo.",
+   "movimiento": "La barra de fuerza sube hasta marcar '2/3', y las paredes del vaso se cierran por completo bloqueando el flujo."
+  },
+  {
+   "s": 22,
+   "que_se_ve": "Vaso colapsado y aparición de toxinas/metabolitos en el tejido circundante.",
+   "texto_pantalla": "Sin sangre no llega oxígeno, y los restos de quemar energía se quedan dentro: eso es la carga.",
+   "movimiento": "Partículas amarillas brillantes se acumulan fuera del vaso mientras el fondo vira a tono morado de fatiga."
+  },
+  {
+   "s": 27,
+   "que_se_ve": "Brazo sacudiendo la mano hacia abajo.",
+   "texto_pantalla": "Por eso sacudes la mano.",
+   "movimiento": "La mano oscila lateralmente con efecto de desenfoque de movimiento."
+  },
+  {
+   "s": 29,
+   "que_se_ve": "El vaso sanguíneo se abre repentinamente liberando los metabolitos.",
+   "texto_pantalla": "Al soltar, la manguera se abre y la sangre entra de golpe.",
+   "movimiento": "Apertura rápida del conducto y torrente de glóbulos rojos arrastrando las partículas."
+  },
+  {
+   "s": 33,
+   "que_se_ve": "Comparativa en pantalla partida: vaso sanguíneo de 'tú' (arriba) vs. 'escalador' (abajo).",
+   "texto_pantalla": "Y aquí está el truco de los que escalan mucho: sus vasos se abren más cuando sueltan.",
+   "movimiento": "El vaso inferior del escalador se ensancha notablemente más, permitiendo el doble de flujo."
+  },
+  {
+   "s": 38,
+   "que_se_ve": "Comparativa de cronómetros en pantalla dividida: 'sin entrenar' vs. 'escaladores' agarrando presas.",
+   "texto_pantalla": "En un estudio, apretando y soltando, los escaladores aguantaron el doble que gente que no entrenaba.",
+   "movimiento": "Los cronómetros avanzan; el de la izquierda se agota y cae en 7:00, mientras el derecho llega a 14:13 con un marcador '×2'."
+  },
+  {
+   "s": 43,
+   "que_se_ve": "Vuelta a la anatomía del brazo y transición a la mano en el muro.",
+   "texto_pantalla": "Así que no te cargas por débil: te cargas porque no dejas pasar la sangre.",
+   "movimiento": "Recreación de la contracción muscular y desvanecimiento hacia la posición de escalada."
+  },
+  {
+   "s": 48,
+   "que_se_ve": "Mano en la presa con bocadillo interactivo animado de llamada a la acción.",
+   "texto_pantalla": "Comenta ANTEBRAZOS y te envío la guía.",
+   "movimiento": "Aparece un botón/etiqueta interactiva con el texto 'ANTEBRAZOS'."
+  }
+ ],
+ "cambios_por_10s": 4,
+ "graficos": [
+  {
+   "s": 17,
+   "tipo": "barra / medidor vertical",
+   "que_muestra": "Porcentaje de fuerza aplicada hasta alcanzar el umbral crítico de oclusión (2/3 de fuerza).",
+   "como_se_anima": "La barra naranja se rellena de abajo a arriba y despliega una etiqueta que indica '2/3'."
+  },
+  {
+   "s": 33,
+   "tipo": "diagrama comparativo / pantalla partida",
+   "que_muestra": "Calibre del vaso sanguíneo y volumen de flujo en una persona normal vs. un escalador adaptado.",
+   "como_se_anima": "Dos cajas horizontales sincronizadas donde el canal inferior se dilata visiblemente más."
+  },
+  {
+   "s": 38,
+   "tipo": "contador / cronómetro comparativo con etiqueta '×2'",
+   "que_muestra": "Tiempo de resistencia intermitente hasta el fallo (7:00 frente a 14:13).",
+   "como_se_anima": "Dígitos corriendo a cámara rápida; el sujeto no entrenado se apaga y cae, mientras el escalador continúa y salta la insignia verde '×2'."
+  },
+  {
+   "s": 49,
+   "tipo": "botón / burbuja de comentario",
+   "que_muestra": "Palabra clave para el bot/automatización ('ANTEBRAZOS').",
+   "como_se_anima": "Emerge con rebote elástico en la parte inferior izquierda."
+  }
+ ],
+ "estudio_o_cifra": "Cita un estudio científico sobre contracciones intermitentes (apretar y soltar), mostrando que los escaladores aguantan el doble de tiempo (7:00 min vs. 14:13 min, reflejado con una medalla '×2') y que el colapso vascular ocurre a los 2/3 de la fuerza máxima.",
+ "estructura_retencion": "expectativa→giro",
+ "bucles": [
+  {
+   "s_abre": 2,
+   "promesa": "Demostrar que el fallo muscular no es por debilidad sino por un fenómeno fisiológico desconocido por la mayoría.",
+   "s_cierra": 26
+  },
+  {
+   "s_abre": 32,
+   "promesa": "Revelar 'el truco' que aplican los escaladores experimentados para resistir el doble.",
+   "s_cierra": 42
+  }
+ ],
+ "cierre_cta": "Cierra con una síntesis concisa ('no te cargas por débil, te cargas porque no dejas pasar la sangre') y una llamada a la acción directa automatizada: 'Comenta ANTEBRAZOS y te envío la guía'.",
+ "estilo_visual": "Animación 2D y motion graphics estilizados con texturas vectoriales limpias, iluminación volumétrica suave (glow), paleta basada en azules oscuros, rojos/rosas anatómicos y toques verdes/naranjas de interfaz gráfica.",
+ "por_que_funciona": "1) 0:02 - Derriba de inmediato una creencia limitante universal ('no es que te falte fuerza'), reteniendo al escalador frustrado con ganas de entender el motivo real. 2) 0:13 - La metáfora visual ultra intuitiva de la manguera simplifica un concepto biomecánico complejo (isquemia intramuscular) haciéndolo comprensible al instante sin jerga médica pesada. 3) 0:38 - El uso de datos empíricos tangibles presentados como carrera de cronómetros (7:00 vs 14:13) aporta autoridad científica indiscutible y gamifica la retención.",
+ "replicable_en_animacion": "La transición fluida de macro (mano escalando en muro) a micro (corte anatómico interno del vaso cerrándose y partículas de desecho acumulándose) mediante zooms coordinados y capas semitransparentes.",
+ "metodo_viral": "Pregunta de dolor universal + giro contra-intuitivo inmediato + analogía cotidiana ultra visual + validación con estudio científico comparativo en pantalla dividida + CTA por palabra clave. Ejemplo: Plantear '¿Por qué se te abren los dedos en regletas pequeñas si haces suspensiones? No es que te falten poleas, es el ángulo de tu muñeca', mostrando con animación interna el cambio de palanca del tendón flexor y comparando en pantalla partida un cronómetro de agarre con muñeca neutra vs. flexionada.",
+ "_modelo": "models/gemini-3.8-flash"
+}

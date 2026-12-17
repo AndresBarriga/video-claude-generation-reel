@@ -1,0 +1,58 @@
+{
+ "fotograma_0": "Plano primer plano cenital de manos ilustradas pasando un bucle de cuerda blanca trenzada a través de un ojete metálico de una lona azul. Fondo superior naranja brillante con logo 'Knotshort | Korly', fondo inferior oscuro con textura gráfica.",
+ "gancho_voz": null,
+ "gancho_texto": null,
+ "primeros_3s": "En el segundo 0 se introduce el seno de la cuerda por el ojete; en el segundo 1 se estira el bucle hacia arriba con los dedos; en el segundo 2 se ajusta la primera gaza sobre el borde del ojete; en el segundo 3 se dobla un extremo para formar un nuevo seno que servirá de cierre rápido.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Manos pasando una cuerda blanca doble a través del orificio reforzado de una lona.",
+   "texto_pantalla": "Knotshort | Korly",
+   "movimiento": "Los dedos empujan y reciben el lazo de cuerda a través del ojete."
+  },
+  {
+   "s": 3,
+   "que_se_ve": "Se genera un nudo corredizo de liberación rápida pasando un nuevo seno por la gaza.",
+   "texto_pantalla": "Knotshort | Korly",
+   "movimiento": "Las manos doblan el cabo de trabajo y lo introducen ajustando la tensión."
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Muestra del nudo completamente asegurado y firme en el ojete.",
+   "texto_pantalla": "Knotshort | Korly",
+   "movimiento": "Breve pausa donde se muestra el nudo tenso y terminado."
+  },
+  {
+   "s": 8,
+   "que_se_ve": "Tirón del cabo libre que deshace el nudo de forma instantánea y limpia.",
+   "texto_pantalla": "Knotshort | Korly",
+   "movimiento": "Una mano tira del extremo y la cuerda se suelta limpiamente sin atascarse."
+  }
+ ],
+ "cambios_por_10s": 12,
+ "graficos": [],
+ "estudio_o_cifra": null,
+ "estructura_retencion": "recompensa progresiva",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Aprender a atar un nudo seguro a un ojete de lona.",
+   "s_cierra": 7
+  },
+  {
+   "s_abre": 7,
+   "promesa": "Comprobar si realmente funciona como nudo de zafado rápido.",
+   "s_cierra": 9
+  }
+ ],
+ "cierre_cta": "Demostración de liberación instantánea tirando del cabo suelto; no incluye CTA verbal ni texto pidiendo interacción.",
+ "estilo_visual": "Animación 2D con rotoscopia/estilo cómic vectorial detallado, líneas negras marcadas, sombras planas, cuerda blanca contrastada sobre lona azul y fondo naranja.",
+ "por_que_funciona": [
+  "00:00: Comienza directamente con la acción física (sin introducciones ni caras hablando), atrapando la atención de inmediato por curiosidad procedimental.",
+  "00:03: El ritmo visual es perfectamente legible y pausado, lo que hace sentir al espectador que es un truco útil y fácil de replicar.",
+  "00:08: El desenlace con liberación instantánea (quick-release) aporta un pico de satisfacción visual que incita a guardar el vídeo o volver a verlo en bucle para memorizarlo."
+ ],
+ "replicable_en_animacion": "Tutorial en bucle de atado de nudos técnicos (como un ocho empotrado, nudo ballestrinque o nudo dinámico) en estilo animación limpia con manos estilizadas, rematando con una prueba de tensión y desbloqueo rápido.",
+ "metodo_viral": "Acción directa sin preámbulos + tutorial paso a paso hiperlegible + clímax satisfactorio de utilidad inmediata (demostración de liberación rápida) en menos de 10 segundos. En escalada: mostrar en 8 segundos cómo deshacer un nudo ocho apretado tras una caída fuerte usando la técnica de 'romper el nudo', terminando con el nudo soltándose sin esfuerzo con una sola mano.",
+ "_modelo": "models/gemini-3.8-flash"
+}

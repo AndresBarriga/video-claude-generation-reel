@@ -1,0 +1,44 @@
+{
+ "fotograma_0": "Plano general de un rocódromo de búlder con amplios ventanales luminosos al fondo; en primer término una mesa baja hecha con un carrete de madera y tumbonas negras; una mujer vestida de negro camina de espaldas hacia la izquierda; en la parte superior texto centrado en blanco con borde negro: 'à partir de quelle cotation tu n'es plus débutant ?'; paleta de tonos neutros con presas de colores vivos (amarillo, turquesa, naranja).",
+ "gancho_voz": null,
+ "gancho_texto": "à partir de quelle cotation tu n'es plus débutant ?",
+ "primeros_3s": "En 0-1 s la cámara inicia un paneo continuo y suave hacia la izquierda mientras la mujer camina alejándose; en 1-2 s el encuadre revela a otra escaladora frente a una pared de búlder gris con presas geométricas azules y amarillas; en 2-3 s la cámara sigue barriendo hacia la izquierda mostrando más módulos y desplomes con presas coloridas sobre colchonetas.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Zona de descanso y muro de escalada con escaladora caminando",
+   "texto_pantalla": "à partir de quelle cotation tu n'es plus débutant ?",
+   "movimiento": "Travelling horizontal continuo hacia la izquierda"
+  },
+  {
+   "s": 2,
+   "que_se_ve": "Escaladora en la base de un bloque gris inspeccionando presas",
+   "texto_pantalla": "à partir de quelle cotation tu n'es plus débutant ?",
+   "movimiento": "Paneo lateral fluido que continúa recorriendo la sala"
+  },
+  {
+   "s": 4,
+   "que_se_ve": "Perspectiva general de los bloques de escalada y colchonetas de caída",
+   "texto_pantalla": "à partir de quelle cotation tu n'es plus débutant ?",
+   "movimiento": "Movimiento panorámico continuo hacia el resto del rocódromo"
+  }
+ ],
+ "cambios_por_10s": 4,
+ "graficos": [],
+ "estudio_o_cifra": null,
+ "estructura_retencion": "bucle abierto",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Conocer a partir de qué grado de escalada dejas de ser considerado principiante",
+   "s_cierra": null
+  }
+ ],
+ "cierre_cta": "No incluye cierre formal ni CTA explícito en audio/pantalla; el vídeo termina abruptamente en un bucle invitando a debatir la respuesta en los comentarios.",
+ "estilo_visual": "Grabación real con estabilización suave (gimbal), luz natural diurna, estética limpia de rocódromo moderno con suelo de madera clara, colchonetas negras y presas geométricas multicolor.",
+ "por_que_funciona": "1. Segundo 0: Plantea un debate de estatus e identidad ('¿en qué grado dejas de ser principiante?') que toca el ego de cualquier escalador y activa el impulso inmediato de opinar.\n2. Segundo 3: Su duración extremadamente corta (6-7 s) hace que el usuario reproduzca el vídeo varias veces en bucle mientras lee o redacta su comentario, disparando la métrica de retención relativa (>100%).\n3. Segundo 6: No ofrece una respuesta cerrada dentro del clip; delega la resolución a la comunidad, convirtiendo la sección de comentarios en un foro de discusión activo.",
+ "replicable_en_animacion": "Un bucle de animación corto (5-7 segundos) de estética satisfactoria o relajante (ej. un personaje calentando o cepillando una presa) con una pregunta fija en texto que plantee un debate identitario o controvertido sobre la escalada, dejando que la audiencia responda en comentarios.",
+ "metodo_viral": "Pregunta de debate sobre estatus/identidad en texto fijo sobre un metraje corto y agradable en loop sin dar la respuesta, trasladando toda la interacción a comentarios. En animación de escalada: loop de 6 segundos de un personaje cayendo de un bloque desplomado con el texto: '¿El 6A de bloque es ya un grado intermedio o sigue siendo de novato?'.",
+ "formato": "debate_comunitario_loop",
+ "_modelo": "models/gemini-3.7-flash"
+}

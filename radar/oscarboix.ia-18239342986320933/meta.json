@@ -7,6 +7,8 @@
  "ratio": 50.2,
  "cta": "promo",
  "com_por_mil": 15.2,
+ "skip": null,
+ "grupo": null,
  "tipo": "formato",
  "cuenta": "oscarboix.ia",
  "seguidores": 14790,

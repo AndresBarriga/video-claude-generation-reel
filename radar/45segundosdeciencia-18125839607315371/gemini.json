@@ -1,0 +1,154 @@
+{
+ "fotograma_0": {
+  "plano": "Plano medio-entero animado del fondo marino",
+  "sujeto": "Un buzo con escafandra iluminada y traje naranja agachado soldando o trabajando en una tubería submarina con cable umbilical",
+  "texto": "Si este buzo / 200 m bajo el mar",
+  "colores": "Fondo degradado púrpura oscuro y azul marino, naranja en el traje del buzo, blanco en textos y luz, amarillo en el cable"
+ },
+ "gancho_voz": "Si este buzo sube, muere.",
+ "gancho_texto": "Si este buzo sube, muere. / 200 m bajo el mar",
+ "primeros_3s": "En 0s se presenta al buzo trabajando a 200 m; en 1s empieza a ascender soltando una nube de burbujas; en 2s la cámara hace un zoom out vertical drástico mostrando el corte completo del océano desde la superficie con el barco nodriza hasta el fondo a 200 metros.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Buzo en el lecho marino trabajando con soplete",
+   "texto_pantalla": "Si este buzo sube, muere. / 200 m bajo el mar",
+   "movimiento": "El buzo se mueve y emite destellos; luego flota hacia arriba con burbujas"
+  },
+  {
+   "s": 2,
+   "que_se_ve": "Corte vertical completo del océano con barco en superficie y escala de profundidad",
+   "texto_pantalla": "Está a doscientos metros, para subir necesita ocho días. / 8 días para subir",
+   "movimiento": "Zoom out rápido vertical; aparece una flecha ascendente indicando el tiempo de subida"
+  },
+  {
+   "s": 6,
+   "que_se_ve": "Buzo trabajando con múltiples flechas de fuerza convergiendo sobre él",
+   "texto_pantalla": "Ahí abajo, el agua aprieta veintiuna veces más que en la superficie. / ×21 de presión",
+   "movimiento": "Las flechas azules parpadean y apuntan hacia el cuerpo del buzo"
+  },
+  {
+   "s": 11,
+   "que_se_ve": "Corte transversal de un vaso sanguíneo con glóbulos rojos y partículas de gas filtrándose",
+   "texto_pantalla": "Con esa presión, el gas que respira se le mete en la sangre.",
+   "movimiento": "Partículas brillantes atraviesan las paredes vasculares y se mezclan con los eritrocitos"
+  },
+  {
+   "s": 14,
+   "que_se_ve": "Botella de refresco de limón cerrada que de repente se destapa",
+   "texto_pantalla": "Como el gas de un refresco cerrado. Si lo abres de golpe, salen burbujas en...",
+   "movimiento": "El tapón se abre y sale una erupción espumosa de gas hacia arriba"
+  },
+  {
+   "s": 18,
+   "que_se_ve": "Vaso sanguíneo donde se forman enormes burbujas de gas que obstruyen el flujo",
+   "texto_pantalla": "Y si él sube de golpe, esas burbujas le salen en las venas.",
+   "movimiento": "Las partículas de gas se expanden y fusionan en burbujas gigantes"
+  },
+  {
+   "s": 22,
+   "que_se_ve": "Corte transversal de la cámara hiperbárica en el interior del barco",
+   "texto_pantalla": "Por eso no sube: vive hasta veintiocho días en una cámara del barco, a la presión del fondo. / 21 bar como a 200 m",
+   "movimiento": "Dos buzos sentados en una mesa dentro de la cámara presurizada"
+  },
+  {
+   "s": 27,
+   "que_se_ve": "Campana de inmersión descendiendo por un cable desde el barco",
+   "texto_pantalla": "Cada día, una campana lo baja como un ascensor a presión.",
+   "movimiento": "La campana amarilla esférica baja verticalmente por el agua"
+  },
+  {
+   "s": 30,
+   "que_se_ve": "Campana en el fondo marino; el buzo sale a trabajar en la tubería",
+   "texto_pantalla": "Pasa ocho horas abajo, / 8 h abajo",
+   "movimiento": "El buzo desciende de la campana y se coloca en la zona de trabajo"
+  },
+  {
+   "s": 33,
+   "que_se_ve": "El buzo reingresa en la campana y asciende de vuelta al barco",
+   "texto_pantalla": "vuelve a su cámara sin salir nunca de la presión.",
+   "movimiento": "La campana sube y se acopla a la cámara del barco"
+  },
+  {
+   "s": 35,
+   "que_se_ve": "Buzos hablando dentro de la cámara con ondas de sonido cómicas",
+   "texto_pantalla": "Respira helio, así que habla con voz de pato. / ¡CUAC, CUAC!",
+   "movimiento": "Bocadillo de diálogo y ondas sonoras emergen del personaje"
+  },
+  {
+   "s": 38,
+   "que_se_ve": "Primer plano de un manómetro de presión bajando gradualmente",
+   "texto_pantalla": "Al terminar, la cámara baja la presión poquito a poco. / 21 bar -> 20 bar -> 19 bar",
+   "movimiento": "La aguja del reloj medidor retrocede y las cifras digitales cambian"
+  },
+  {
+   "s": 42,
+   "que_se_ve": "Transición rápida de días y noches en el barco con medidor de profundidad equivalente",
+   "texto_pantalla": "Ocho días para subir doscientos metros sin moverse del barco. / Día 2 ... Día 8",
+   "movimiento": "El sol y la luna rotan rápidamente mientras la barra de días cambia progresivamente"
+  },
+  {
+   "s": 46,
+   "que_se_ve": "Campana y buzo en el lecho marino",
+   "texto_pantalla": "Sígueme para más. / 200 m bajo el mar",
+   "movimiento": "El buzo trabaja bajo el mar"
+  }
+ ],
+ "cambios_por_10s": 5,
+ "graficos": [
+  {
+   "s": 2,
+   "tipo": "regla de escala vertical",
+   "que_muestra": "Profundidad del océano de 0 m a 200 m",
+   "como_se_anima": "Zoom out progresivo con marcas a 0m, 50m, 100m, 150m, 200m"
+  },
+  {
+   "s": 6,
+   "tipo": "flechas vectoriales de presión",
+   "que_muestra": "Presión hidrostática de 21 atmósferas sobre el cuerpo",
+   "como_se_anima": "Flechas azules apuntando hacia el buzo desde todos los ángulos"
+  },
+  {
+   "s": 11,
+   "tipo": "diagrama biológico",
+   "que_muestra": "Flujo de glóbulos rojos y partículas de gas ingresando a la sangre",
+   "como_se_anima": "Flujo laminar horizontal continuo con esferas brillantes traspasando la pared"
+  },
+  {
+   "s": 38,
+   "tipo": "medidor analógico (manómetro)",
+   "que_muestra": "Descompresión controlada de 21 bar a 19 bar",
+   "como_se_anima": "La aguja gira en sentido antihorario mientras los números cambian"
+  },
+  {
+   "s": 42,
+   "tipo": "contador temporal / calendario",
+   "que_muestra": "El paso de los días de descompresión (Día 1 a Día 8)",
+   "como_se_anima": "Bloque flotante que actualiza el número de día al ritmo del ciclo día/noche"
+  }
+ ],
+ "estudio_o_cifra": "Cifras operativas y físicas: 200 m de profundidad, 8 días de descompresión requeridos, ×21 de presión ambiental (21 bar), estancias de 28 días viviendo en saturación y jornadas de 8 horas de trabajo submarino.",
+ "estructura_retencion": "error→consecuencia→solución",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Descubrir por qué un buzo a 200 m moriría al subir y por qué tarda 8 días en volver",
+   "s_cierra": 21
+  },
+  {
+   "s_abre": 22,
+   "promesa": "Entender cómo consiguen que trabaje abajo sin morir cada día",
+   "s_cierra": 46
+  }
+ ],
+ "cierre_cta": "Llamada directa a la acción en voz y texto: 'Sígueme para más.'",
+ "estilo_visual": "Animación digital 2D vectorial con estilo de infografía divulgativa (Flat Design), fondos con gradientes oscuros submarinos, contrastes cromáticos en amarillo/naranja y visualización esquemática de conceptos médicos y mecánicos.",
+ "por_que_funciona": [
+  "00:00 - Gancho de alto impacto con afirmación mortal y contraintuitiva ('Si sube, muere; necesita 8 días para subir 200 m'), activando curiosidad inmediata.",
+  "00:14 - Uso de una metáfora visual cotidiana y ultra comprensible (la botella de refresco) para explicar un concepto físico/médico complejo (enfermedad descompresiva).",
+  "00:36 - Inserción de un toque de humor inesperado ('habla con voz de pato / ¡CUAC, CUAC!') que alivia la densidad informativa y renueva la atención antes del desenlace."
+ ],
+ "replicable_en_animacion": "El diagrama microscópico de vasos sanguíneos y fluidos corporales con analogía de objetos cotidianos (ej. explicar el edema pulmonar o la hipoxia en altura mostrando cómo reaccionan las células sanguíneas a la falta de oxígeno mediante una metáfora visual).",
+ "metodo_viral": "Plantear una situación límite de supervivencia contraintuitiva con cifra extrema, explicar el peligro físico con una analogía visual cotidiana y desglosar la solución técnica paso a paso. Ejemplo en escalada: 'Si te sueltas de esta cuerda de golpe a 4.000 m, tus pulmones colapsan' -> explicar la aclimatación o el edema pulmonar con animación transversal del cuerpo humano y una analogía de una bolsa de patatas inflándose en altitud.",
+ "_modelo": "models/gemini-3.8-flash"
+}

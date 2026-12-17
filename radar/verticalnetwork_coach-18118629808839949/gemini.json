@@ -1,0 +1,132 @@
+{
+ "fotograma_0": "Plano general de un escalador de espaldas con gorro negro y camiseta marrón en un rocódromo. En la esquina superior izquierda hay una gran cruz roja '✖' y en el centro arriba el texto 'BENT ARMS' en rojo. Su mano derecha está rodeada por un círculo rojo sobre una presa amarilla.",
+ "gancho_voz": "Bent arms, poor positioning, too much pulling. (termina en el segundo 0:03)",
+ "gancho_texto": "BENT ARMS / BAD POSITION / No Position",
+ "primeros_3s": "Segundo 0: aparece el escalador con brazos flexionados, círculo rojo en la mano y texto 'BENT ARMS'. Segundo 1: aparece una línea vertical multicolor (de morado a amarillo/cian) que baja desde la mano derecha hasta el pie para mostrar la mala alineación. Segundo 2: cambia de presa con esfuerzo, la línea vertical se traslada a la izquierda y el texto cambia a 'BAD POSITION' con el subtítulo 'No Position'.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Escalador aficionado mostrando técnica incorrecta con brazos doblados y tirones excesivos.",
+   "texto_pantalla": "BENT ARMS",
+   "movimiento": "El escalador avanza con esfuerzo; círculos y líneas de alineación siguen sus apoyos."
+  },
+  {
+   "s": 2,
+   "que_se_ve": "El escalador pierde equilibrio y balancea el cuerpo ('swing').",
+   "texto_pantalla": "BAD POSITION / No Position / Swing",
+   "movimiento": "El cuerpo oscila bruscamente alejándose de la pared."
+  },
+  {
+   "s": 6,
+   "que_se_ve": "Llega arriba extenuado habiendo gastado demasiada energía.",
+   "texto_pantalla": "WASTED ENERGY",
+   "movimiento": "El escalador alcanza la presa superior descolgado."
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Corte a demostración correcta: entrenador con camiseta azul 'Verticalnetwork Climbing Coach' en la misma ruta.",
+   "texto_pantalla": "STRAIGHT ARMS / Fix",
+   "movimiento": "Aparece un tick verde gigante y una línea vertical de referencia alineando mano y pie."
+  },
+  {
+   "s": 12,
+   "que_se_ve": "El entrenador mantiene cadera baja y brazos extendidos antes de progresar.",
+   "texto_pantalla": "POSITION FIRST",
+   "movimiento": "Desplazamiento lateral fluido y recolocación de pies."
+  },
+  {
+   "s": 17,
+   "que_se_ve": "Alineación vertical perfecta proyectando la cadera bajo la mano de apoyo.",
+   "texto_pantalla": "SHIFT YOUR HIPS",
+   "movimiento": "La línea vertical de gravedad se actualiza a cada nuevo agarre."
+  },
+  {
+   "s": 20,
+   "que_se_ve": "Impulso generado desde las piernas manteniendo brazos estirados.",
+   "texto_pantalla": "PUSH WITH YOUR LEGS",
+   "movimiento": "Extensión controlada de rodilla mientras la mano busca la siguiente presa."
+  },
+  {
+   "s": 30,
+   "que_se_ve": "Técnica de cruce de manos ('cross move') ejecutada con cadera orientada.",
+   "texto_pantalla": "CROSS MOVE / HIPS FIRST / Cross",
+   "movimiento": "Círculo rojo resalta la presa objetivo antes de cruzar el brazo."
+  },
+  {
+   "s": 36,
+   "que_se_ve": "Alcanza la presa alta sin tirar con fuerza de brazos.",
+   "texto_pantalla": "REACH WITHOUT PULLING / LESS EFFORT. BETTER CLIMBING.",
+   "movimiento": "Extensión fluida y agarre sólido sin balanceos."
+  },
+  {
+   "s": 40,
+   "que_se_ve": "Llegada al top con total estabilidad y llamada a la acción.",
+   "texto_pantalla": "FOLLOW FOR STRUCTURED CLIMBING / Verticalnetwork Coach",
+   "movimiento": "El escalador mantiene la postura con control estático."
+  }
+ ],
+ "cambios_por_10s": 7,
+ "graficos": [
+  {
+   "s": 0,
+   "tipo": "✗/✓",
+   "que_muestra": "Cruz roja '✖' en la esquina superior izquierda indicando error de ejecución.",
+   "como_se_anima": "Aparece estática superpuesta en rojo brillante."
+  },
+  {
+   "s": 0,
+   "tipo": "círculo",
+   "que_muestra": "Círculo rojo alrededor de la mano derecha en agarre bloqueado.",
+   "como_se_anima": "Aparece fijo rodeando la presa/mano."
+  },
+  {
+   "s": 1,
+   "tipo": "línea",
+   "que_muestra": "Línea de aplomo vertical multicolor (morado, cian, amarillo) que mide la desalineación entre mano y pie.",
+   "como_se_anima": "Se proyecta verticalmente desde la mano hacia el suelo/pie."
+  },
+  {
+   "s": 7,
+   "tipo": "✗/✓",
+   "que_muestra": "Tick verde '✔' indicando la forma correcta.",
+   "como_se_anima": "Sustituye a la cruz roja mediante corte directo."
+  },
+  {
+   "s": 8,
+   "tipo": "línea",
+   "que_muestra": "Línea vertical recta entre la mano de tracción y el pie de apoyo.",
+   "como_se_anima": "Aparece fija y se desplaza de presa en presa acompañando cada movimiento clave."
+  },
+  {
+   "s": 33,
+   "tipo": "círculo",
+   "que_muestra": "Círculo rojo destacando la presa hacia la que se va a cruzar la mano.",
+   "como_se_anima": "Aparece antes de que la mano se mueva, anticipando el punto de contacto."
+  }
+ ],
+ "estudio_o_cifra": null,
+ "estructura_retencion": "error→consecuencia→solución",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Mostrar el fallo común de escalar con brazos doblados y la inestabilidad que causa.",
+   "s_cierra": 7
+  },
+  {
+   "s_abre": 7,
+   "promesa": "'Here's the fix' (Aquí está la solución paso a paso para no agotarse).",
+   "s_cierra": 39
+  }
+ ],
+ "cierre_cta": "Termina en el segundo 40 mostrando la postura final exitosa con texto superpuesto en verde: 'FOLLOW FOR STRUCTURED CLIMBING / Verticalnetwork Coach' invitando a seguir la cuenta para aprender técnica estructurada.",
+ "estilo_visual": "Grabación real en vertical dentro de rocódromo, con overlays gráficos didácticos de alta visibilidad (cruz roja/tick verde, círculos de atención, líneas de vectores biomecánicos multicolor) y tipografía condensada en mayúsculas.",
+ "por_que_funciona": [
+  "0:00 - Identificación instantánea del problema: el 90% de los principiantes e intermedios cometen el error de escalar con brazos flexionados; el símbolo '✖' y el círculo rojo activan alerta inmediata.",
+  "0:07 - Transición clara al modo solución ('Here's the fix'): contrasta de inmediato el caos del aficionado con la calma y precisión del entrenador.",
+  "0:17 - Visualización biomecánica intuitiva: la línea vertical de plomada hace visible un concepto invisible (el centro de masa y la proyección del peso sobre los pies), volviendo el consejo sumamente accionable."
+ ],
+ "replicable_en_animacion": "Incorporar una 'línea láser' o eje de gravedad multicolor animado que conecte las articulaciones/puntos de apoyo del personaje 2D/3D con el suelo, cambiando de rojo (desalineado/inestable) a verde/cian cuando la postura es mecánicamente óptima.",
+ "metodo_viral": "Fórmula: 'Diagnóstico del fallo típico con gráfico de error (0-7s) + Transición con promesa ('Here's the fix') + Demostración técnica guiada por líneas biomecánicas y micro-instrucciones paso a paso + CTA de autoridad'. Ejemplo animado: En un reel de escalada, animar a un personaje en monigote cayéndose por pisar con la suela plana (rojo '✖' + resbalón), cortar a 'El truco para no resbalar jamás' y animar en verde la puntera exacta clavándose con una flecha de vector de fuerza hacia la pared.",
+ "audio_ritmo": "Voz en off masculina con tono didáctico, calmado y autoritario en inglés, sincronizada con música electrónica rítmica de fondo que sostiene el dinamismo.",
+ "_modelo": "models/gemini-3.8-flash"
+}

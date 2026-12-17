@@ -1,0 +1,138 @@
+{
+ "fotograma_0": "Plano medio vertical de Carl (maniquí 3D estilizado de escalador con camiseta azul y pantalón negro) colgado de presas negras en un rocódromo gris claro. En la parte superior aparece la cartela 'BARN DOOR · PART 1', el titular en negrita blanca 'CARL ISN'T TOO WEAK.' y una barra de resistencia roja/gris que marca 'LEFT ARM 87%'.",
+ "gancho_voz": "Carl isn't too weak. (termina en el segundo 0:01)",
+ "gancho_texto": "BARN DOOR · PART 1 / CARL ISN'T TOO WEAK. / LEFT ARM 87% / CARL IS A DOOR. / LEFT ARM 23% / OFF.",
+ "primeros_3s": "En el segundo 0, Carl aguanta con un brazo y la barra de resistencia empieza a caer rápidamente. En el segundo 1, el texto cambia a 'CARL IS A DOOR.' y el brazo de Carl se pone en rojo. En el segundo 2, Carl se suelta y cae fuera de plano mientras aparece la palabra 'OFF.' en rojo en el centro.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Carl colgando de presas mientras se agota su resistencia.",
+   "texto_pantalla": "BARN DOOR · PART 1 / CARL ISN'T TOO WEAK. / LEFT ARM 87%",
+   "movimiento": "Disminución de la barra de energía y balanceo del muñeco."
+  },
+  {
+   "s": 2,
+   "que_se_ve": "Carl cae al vacío del rocódromo.",
+   "texto_pantalla": "OFF.",
+   "movimiento": "Caída del personaje hacia abajo fuera de pantalla."
+  },
+  {
+   "s": 4,
+   "que_se_ve": "Reaparición de Carl en la pared en la misma posición problemática.",
+   "texto_pantalla": "That's what we call a barn door.",
+   "movimiento": "El personaje se acomoda en los agarres."
+  },
+  {
+   "s": 6,
+   "que_se_ve": "Línea de eje vertical discontinua roja entre la mano izquierda y el pie izquierdo.",
+   "texto_pantalla": "HINGE / Hand + foot on one side = a hinge",
+   "movimiento": "Aparición de la línea de bisagra animada."
+  },
+  {
+   "s": 8,
+   "que_se_ve": "Flecha curva y vector de fuerza hacia abajo sobre el centro de gravedad.",
+   "texto_pantalla": "Gravity swings Carl around that hinge",
+   "movimiento": "Carl gira hacia afuera simulando una puerta que se abre."
+  },
+  {
+   "s": 11,
+   "que_se_ve": "Cálculo de palanca y torque con cota de 50 cm y medidor superior.",
+   "texto_pantalla": "BARN-DOOR TORQUE 175 Nm / 50 cm / Long lever = huge twist. Carl didn't do the math.",
+   "movimiento": "Aparece la cota de 50 cm y el contador en rojo marcando 175 Nm."
+  },
+  {
+   "s": 15,
+   "que_se_ve": "Transición a la solución: Carl extiende la pierna libre en bandera (flagging).",
+   "texto_pantalla": "THE FIX / So we taught Carl a new trick. / Flagging his leg past the hinge.",
+   "movimiento": "La pierna derecha se estira horizontalmente hacia la izquierda."
+  },
+  {
+   "s": 19,
+   "que_se_ve": "Nueva línea de eje verde y reducción de la distancia de palanca a 25 cm.",
+   "texto_pantalla": "BARN-DOOR TORQUE 174 Nm -> 88 Nm / HINGE / 25 cm / Lever halved = half the twist",
+   "movimiento": "El torque baja de 174 a 88 Nm mientras la cota se reduce a 25 cm."
+  },
+  {
+   "s": 22,
+   "que_se_ve": "Vista cenital desde arriba mostrando el contra-torque del pie.",
+   "texto_pantalla": "NET TWIST 88 - 88 = 0 Nm / And his foot pushes back: a counter-twist",
+   "movimiento": "La cámara rota a plano cenital y muestra flechas de fuerzas opuestas equilibrándose en 0 Nm."
+  },
+  {
+   "s": 26,
+   "que_se_ve": "Carl alcanza cómodamente la siguiente presa sin desbalancearse.",
+   "texto_pantalla": "Now the reach is easy. Carl is unbearable.",
+   "movimiento": "Carl mueve la mano derecha con control hacia la siguiente presa."
+  },
+  {
+   "s": 29,
+   "que_se_ve": "Carl colocado para el siguiente movimiento mientras se anuncia la segunda parte.",
+   "texto_pantalla": "Part 2: the rock over. Follow to see Carl try",
+   "movimiento": "Carl sube el pie a una presa alta preparándose para transferir el peso."
+  }
+ ],
+ "cambios_por_10s": 4,
+ "graficos": [
+  {
+   "s": 0,
+   "tipo": "barra",
+   "que_muestra": "Resistencia del brazo izquierdo ('LEFT ARM') bajando del 87% al 23%",
+   "como_se_anima": "Se vacía de derecha a izquierda con degradado rojo."
+  },
+  {
+   "s": 6,
+   "tipo": "línea",
+   "que_muestra": "Eje de rotación (bisagra/hinge) entre agarre de mano y apoyo de pie",
+   "como_se_anima": "Línea roja punteada que se traza entre ambos puntos de contacto."
+  },
+  {
+   "s": 8,
+   "tipo": "flecha",
+   "que_muestra": "Vector de gravedad y arco de rotación centrífugo",
+   "como_se_anima": "Flecha vertical negra hacia abajo y flecha curva roja sobre el cuerpo."
+  },
+  {
+   "s": 11,
+   "tipo": "contador",
+   "que_muestra": "Torque de puerta de granero (175 Nm) y brazo de palanca (50 cm)",
+   "como_se_anima": "Aparece un widget superior tipo velocímetro digital en rojo con 175 Nm y una cota acotada de 50 cm."
+  },
+  {
+   "s": 19,
+   "tipo": "línea",
+   "que_muestra": "Nuevo eje corregido (verde) y reducción de palanca a 25 cm",
+   "como_se_anima": "Línea verde discontinua, cota se contrae a 25 cm y el medidor cae de 174 Nm a 88 Nm."
+  },
+  {
+   "s": 22,
+   "tipo": "diagrama",
+   "que_muestra": "Vista superior de fuerzas con ecuación de torque neto (88 - 88 = 0 Nm)",
+   "como_se_anima": "Flechas verdes vectoriales en la pierna y cadera que cancelan la fuerza y el marcador muestra '0 Nm'."
+  }
+ ],
+ "estudio_o_cifra": "Muestra física aplicada al movimiento: torque de 175 Nm con brazo de momento de 50 cm, que luego se reduce a la mitad (25 cm y 88 Nm), y finalmente se neutraliza aplicando una fuerza reactiva opuesta de -88 Nm para dar un torque neto de 0 Nm. Todo presentado con cifras legibles y dinámicas en widgets tipo videojuego.",
+ "estructura_retencion": "error→consecuencia→solución: Empieza mostrando el error típico (caída por 'puerta de granero'), descompone la causa física (la bisagra y el torque) y aporta la solución técnica aplicable (el flagging) con una demostración visual inmediata de éxito.",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "¿Por qué se cae Carl si no es por falta de fuerza?",
+   "s_cierra": 15
+  },
+  {
+   "s_abre": 15,
+   "promesa": "¿Cómo neutralizar el giro usando la pierna?",
+   "s_cierra": 25
+  },
+  {
+   "s_abre": 29,
+   "promesa": "Parte 2: resolver el siguiente paso técnico ('the rock over')",
+   "s_cierra": null
+  }
+ ],
+ "cierre_cta": "Cierra con Carl dominando el agarre con arrogancia ('Carl is unbearable') y coloca un CTA directo en pantalla anunciando la siguiente técnica: 'Part 2: the rock over. Follow to see Carl try'.",
+ "estilo_visual": "Animación 3D limpia y minimalista tipo física de muñeco de trapo (ragdoll/maniquí) con estética gamificada; paleta neutra (fondo gris pared, presas negras, camiseta azul) con acentos de color funcional (rojo para error/fuerza desestabilizadora, verde para corrección y equilibrio).",
+ "por_que_funciona": "1) Segundo 0-2: Gancho anti-intuitivo ('Carl isn't too weak. Carl is a door') que desmonta la creencia de que las caídas son siempre por falta de fuerza de agarre. 2) Segundo 11-13: Convierte un concepto técnico complejo de escalada en un gráfico de videojuego comprensible con unidades claras (Nm y cm). 3) Segundo 22-24: El cambio de perspectiva de frontal a cenital sorprende visualmente y hace intuitivo el concepto de fuerzas opuestas en 3D.",
+ "replicable_en_animacion": "Usar un personaje maniquí 3D neutral superponiendo cotas métricas, líneas de vector de fuerza (eje rojo vs. eje verde) y contadores digitales de física (Nm / Kg) para explicar biomecánica o errores posturales.",
+ "metodo_viral": "Formula: Afirmar que el fallo común no es físico sino biomecánico + representar el error como un diagrama de física gamificado + cambiar el ángulo de cámara para demostrar la corrección en 0 Nm + CTA enlazado a la Parte 2. Ejemplo práctico: 'No te resbalas por falta de suela, tus caderas están a 40 cm de la pared': mostrar el vector que despega los pies de la tabla y cómo meter la cadera a 10 cm reduce la fuerza requerida a la mitad.",
+ "_modelo": "models/gemini-3.8-flash"
+}
