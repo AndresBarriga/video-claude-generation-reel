@@ -79,6 +79,17 @@
     },
     {
       "tipo": "texto",
+      "visual": "fisio",
+      "texto": "¿Ya te duele? Si en dos semanas de descanso no mejora, fisio. Chasquido con moratón o sin fuerza: médico ya.",
+      "claves": [
+        "duele?",
+        "fisio.",
+        "Chasquido",
+        "médico"
+      ]
+    },
+    {
+      "tipo": "texto",
       "visual": "volumen",
       "texto": "Uno: sube una sola cosa cada vez. Más días o más duro, no las dos.",
       "claves": [
@@ -108,17 +119,6 @@
         "L3"
       ],
       "cambio": "«SEGÚN FISIOS DE ESCALADA»; montaje con contador 1·2·3: muñeca arriba (palma arriba) · abajo (palma abajo) · giro; rótulo 3 × 15 · 2–3 / SEMANA"
-    },
-    {
-      "tipo": "texto",
-      "visual": "fisio",
-      "texto": "¿Ya te duele? Si en dos semanas de descanso no mejora, fisio. Chasquido con moratón o sin fuerza: médico ya.",
-      "claves": [
-        "duele?",
-        "fisio.",
-        "Chasquido",
-        "médico"
-      ]
     },
     {
       "tipo": "texto",

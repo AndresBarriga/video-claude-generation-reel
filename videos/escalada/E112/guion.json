@@ -8,51 +8,54 @@
   "verificado": true,
   "basado_en": "Formato de E108 (Físico) aplicado a pruebas de escalador; propuesta v3 en propuesta.md",
   "fuentes": [
-    "Climbro (2023) «Strength and endurance testing for efficient climbing training»: en un canto de 3 cm (a dos manos), los intermedios aguantan ~20–40 s y los de élite ~90–110 s; tablas de referencia del bloqueo (zona media: hombres 36–54 s, mujeres 28–43 s); hacer las pruebas recuperado y tras calentar.",
+    "Draga, Rokowski, Sutor, Pandurevic y Michailov (2024), Front. Sports Act. Living, doi 10.3389/fspor.2024.1410636: 28 escaladores hombres, IRCRA 19–27 (7a–8b); colgado a dos manos, agarre abierto de 4 dedos, brazos estirados, hasta soltarse. Canto de 2,5 cm: media 61,7 s (DE 17,3; 33–103 s). Relación con el nivel r = 0,54 (moderada; relación, no causa).",
     "Baláš, Pecha, Martin y Cochrane (2012), Eur J Sport Sci 12:16–25: 205 escaladores; el colgado de dedos y el bloqueo se relacionan con el rendimiento en escalada (relación, no causa).",
-    "Revisión de pruebas de fuerza y resistencia en escalada (2022, PMC8931302): bloqueo en barra de ~2,5 cm, agarre prono al ancho de hombros, codos a 90°, barbilla por encima, hasta la fatiga."
+    "Revisión de pruebas de fuerza y resistencia en escalada (2022, PMC8931302): bloqueo en barra de ~2,5 cm, agarre prono al ancho de hombros, codos a 90°, barbilla por encima, hasta la fatiga.",
+    "Rokowski et al. (citado en Draga 2024): la fuerza máxima de dedos relativa al peso se relaciona más con el nivel (r = 0,71) que la resistencia de dedos (r = 0,68)."
   ],
   "bucles": {
     "L1": "¿y yo, cuánto aguanto?",
-    "L2": "¿cuánto aguanta la élite?"
+    "L2": "¿dice esto mi grado?"
   },
   "escenas": [
     {
       "tipo": "gancho",
       "visual": "gancho",
-      "texto": "Cuélgate de un canto de tres centímetros.",
+      "texto": "Cuélgate de un canto de dos centímetros y medio.",
       "claves": [
         "Cuélgate",
-        "tres"
+        "dos",
+        "medio."
       ],
       "abre": [
         "L1"
       ],
-      "nota": "F0: escaladora grande colgada de la tabla, dedos abriéndose; cronómetro en 0:17 corriendo hacia la marca de 20 s (se pone rojo); regla INTERMEDIO 20–40 s. Movimiento desde el F0."
+      "nota": "F0: escaladora colgada de la tabla (canto de 2,5 cm), cronómetro en 0:16 corriendo en rojo. Movimiento desde el F0."
     },
     {
       "tipo": "texto",
       "visual": "regla",
-      "texto": "Un escalador intermedio aguanta de veinte a cuarenta segundos.",
+      "texto": "En un estudio, escaladores de séptimo y octavo grado aguantaron unos sesenta segundos de media.",
       "claves": [
-        "intermedio",
-        "veinte",
-        "cuarenta"
+        "estudio,",
+        "séptimo",
+        "octavo",
+        "sesenta"
       ],
-      "cambio": "el cronómetro pasa los 20 s y aparece la regla INTERMEDIO 20–40 s"
+      "cambio": "entra la regla del estudio (7a–8b, 33–103 s) y el cronómetro sube hasta la marca MEDIA 62 s"
     },
     {
       "tipo": "texto",
       "visual": "promesa",
-      "texto": "Te digo cómo hacerlo bien y cuánto aguanta la élite.",
+      "texto": "Te digo cómo hacerlo bien y si eso dice tu grado.",
       "claves": [
         "bien",
-        "élite."
+        "grado."
       ],
       "abre": [
         "L2"
       ],
-      "cambio": "cronómetro se congela; rótulo ¿Y LA ÉLITE? con candado"
+      "cambio": "cronómetro se congela; rótulo ¿DICE TU GRADO? con candado"
     },
     {
       "tipo": "texto",
@@ -71,18 +74,18 @@
     {
       "tipo": "texto",
       "visual": "elite",
-      "texto": "¿Y la élite, según Climbro? De noventa a ciento diez segundos.",
+      "texto": "¿Y te dice tu grado? Algo sí: más tiempo suele ir con más grado. Pero no lo es todo.",
       "claves": [
-        "élite,",
-        "Climbro?",
-        "noventa",
-        "diez"
+        "grado?",
+        "Algo",
+        "más",
+        "todo."
       ],
       "cierra": [
         "L1",
         "L2"
       ],
-      "cambio": "el cronómetro se dispara a 1:39; la regla se estira hasta ÉLITE 90–110 s"
+      "cambio": "cronómetro sube a 1:43 (el máximo del estudio); MÁS TIEMPO → MÁS GRADO (SUELE), luego NO LO ES TODO: TÉCNICA · PIES · CABEZA"
     },
     {
       "tipo": "cierre",
@@ -93,9 +96,9 @@
         "compañero:",
         "más."
       ],
-      "nota": "pantalla partida: los dos colgados con su cronómetro; lámina para apuntar (MI TIEMPO __ s · intermedio 20–40 · élite 90–110 · repetir en 1 mes); últimos fotogramas = F0"
+      "nota": "pantalla partida: los dos colgados con su cronómetro; lámina (MI TIEMPO __ s · estudio 7a–8b media 62 s, 33–103 · repetir en 1 mes, mismo canto); últimos fotogramas = F0"
     }
   ],
   "molde_gancho": "cifra que te mide (cronómetro en marcha)",
-  "nota_pie": "Pie: «¿Cuánto aguantas colgado de un canto de 3 cm? 🧗 Intermedio: 20–40 s · élite: 90–110 s (cifras de Climbro; no hay medias científicas comunes: cada estudio usa un canto distinto). Cómo: calienta bien, a dos manos, brazos estirados, agarre abierto, hasta soltarte. Si no llegas a 10 s, usa un canto más grande. Para nada si duele un dedo. Apunta tu tiempo y repítelo en un mes. Mándaselo a tu compañero: ¿quién aguanta más? 👇» · Comentario fijado: «Dime tu tiempo 👇 (y en qué canto)»."
+  "nota_pie": "Pie: «¿Cuánto aguantas colgado de un canto de 2,5 cm? 🧗 En un estudio con 28 escaladores (hombres, de 7a a 8b) la media fue 62 s (de 33 a 103 s). Más tiempo suele ir con más grado, pero solo explica una parte: técnica, pies y cabeza cuentan mucho. Cómo: calienta bien, a dos manos, brazos estirados, agarre abierto, hasta soltarte. Si no llegas a 10 s, usa un canto más grande (y apunta cuál). Nada si te duele un dedo. Repítelo en un mes en el mismo canto. Mándaselo a tu compañero: ¿quién aguanta más? 👇 Fuente: Draga et al. 2024, Frontiers in Sports and Active Living.» · Comentario fijado: «Dime tu tiempo y tu grado 👇 (¿cuadra con el estudio?)»."
 }

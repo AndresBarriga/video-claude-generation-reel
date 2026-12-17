@@ -1,4 +1,4 @@
-// E112 · prueba 1 en montaje (un corte por dato: canto de 3 cm, dos manos, brazos estirados, hasta soltarte), élite (el
+// E112 · prueba 1 en montaje (un corte por dato: canto de 2,5 cm, dos manos, brazos estirados, hasta soltarte), élite (el
 // cronómetro se dispara hasta 90–110 s), descanso y prueba 2 (Iker de frente bloqueado; al final, la zona media de Climbro).
 import React from "react";
 import { interpolate, useCurrentFrame } from "remotion";
@@ -35,8 +35,9 @@ export const Prueba1: React.FC<P> = ({ pal }) => {
     </>
   );
 };
+/** «¿Y te dice tu grado? Algo sí: más tiempo suele ir con más grado. Pero no lo es todo.» */
 export const Elite: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), fN = pal("noventa") ?? 30, s = interpolate(f, [0, fN, d], [38, 92, 108], cl), b = enTabla(540);
+  const f = useCurrentFrame(), fA = pal("algo") ?? 30, fT = pal("todo.") ?? Math.round(d * 0.8), s = interpolate(f, [0, fA, fT], [62, 75, 103], cl), b = enTabla(540);
   return (
     <>
       <Svg><Sala />
@@ -46,10 +47,11 @@ export const Elite: React.FC<P> = ({ pal, d }) => {
           <Sudor x={540} y={b.y - 300} f={f} />
         </Cam>
       </Svg>
-      <Etiqueta t="SEGÚN CLIMBRO" k={f + 6} color={C.verde} />
+      <Etiqueta t="¿DICE TU GRADO?" k={f + 6} color={C.verde} />
       <Crono s={s} k={12} color={colorTiempo(s)} />
-      <Regla s={s} k={12} elite={0.4 + 0.6 * Math.min(1, Math.max(0, (f - fN + 8) / 8))} />
-      {s >= 90 && <Cartel t={"ÉLITE: 90–110 s\n(CIFRAS DE CLIMBRO)"} x={540} y={1150} k={f - fN + 4} fondo={C.verde} tam={80} />}
+      <Regla s={s} k={12} media={1} />
+      {f >= fA - 2 && f < fT - 4 && <Cartel t={"MÁS TIEMPO → MÁS GRADO\n(SUELE)"} x={540} y={1150} k={f - fA + 4} fondo={C.verde} tam={64} />}
+      {f >= fT - 4 && <Cartel t={"NO LO ES TODO:\nTÉCNICA · PIES · CABEZA"} x={540} y={1150} k={f - fT + 8} fondo={C.blanco} tam={60} />}
     </>
   );
 };

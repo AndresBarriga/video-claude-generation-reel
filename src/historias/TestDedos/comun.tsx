@@ -27,7 +27,7 @@ export const Sala: React.FC = () => (
   </g>
 );
 /** Tabla de dedos (estilo multipresa): arriba dos cazos en las esquinas y romos en el centro; en medio, los cantos
- * (el central es el de 3 cm, a la altura TABLA, donde van las manos); abajo, agujeros de 3 y 2 dedos. */
+ * (el central es el de 2,5 cm, a la altura TABLA, donde van las manos); abajo, agujeros de 3 y 2 dedos. */
 export const Tabla: React.FC<{ x: number; marca?: number }> = ({ x, marca = 0 }) => {
   const W = 820, top = TABLA - 170, H = 300, lip = (x0: number, w: number, y: number, h: number) => <g><rect x={x0} y={y - h} width={w} height={h} rx={6} fill="#7A4E24" /><rect x={x0} y={y - 4} width={w} height={8} rx={4} fill="#F2CF98" /></g>;
   return (
@@ -73,20 +73,20 @@ export const Etiqueta: React.FC<{ t: string; k: number; color?: string }> = ({ t
 export const Crono: React.FC<{ s: number; k: number; color?: string }> = ({ s, k, color = C.blanco }) => k <= 0 ? null : (
   <div style={{ position: "absolute", right: 50, top: 440, transform: `scale(${pop(k)})`, transformOrigin: "right center", fontFamily: F, fontWeight: 800, fontSize: 110, lineHeight: 1, color: C.tinta, background: color, border: `6px solid ${C.tinta}`, borderRadius: 18, padding: "6px 26px 14px", boxShadow: sombra, fontVariantNumeric: "tabular-nums" }}>{`${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`}</div>
 );
-export const colorTiempo = (s: number) => (s < 20 ? C.rojo : s < 90 ? C.ambar : C.verde);
-/** Regla de 0 a 120 s con los tramos INTERMEDIO (20–40) y ÉLITE (90–110) y un marcador en s. */
-export const Regla: React.FC<{ s: number; k: number; y?: number; elite?: number }> = ({ s, k, y = 1380, elite = 1 }) => {
+export const colorTiempo = (s: number) => (s < 33 ? C.rojo : s < 62 ? C.ambar : C.verde);
+/** Regla de 0 a 120 s con el tramo del estudio (Draga et al. 2024: 28 escaladores de 7a a 8b, canto de 2,5 cm):
+ * de 33 a 103 s, media 62 s; `media` (0–1) hace aparecer la marca de la media. Marcador en s. */
+export const Regla: React.FC<{ s: number; k: number; y?: number; media?: number }> = ({ s, k, y = 1380, media = 1 }) => {
   if (k <= 0) return null;
   const X = (v: number) => 90 + (v / 120) * 900, e = pop(k);
   return (
     <svg viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0, opacity: Math.min(1, e) }}>
       <rect x={60} y={y - 40} width={960} height={200} rx={18} fill={C.blanco} stroke={C.tinta} strokeWidth={6} />
       <rect x={X(0)} y={y + 30} width={900} height={34} rx={8} fill="#DADFE6" />
-      <rect x={X(20)} y={y + 30} width={X(40) - X(20)} height={34} fill={C.ambar} stroke={C.tinta} strokeWidth={4} />
-      <rect x={X(90)} y={y + 30} width={X(110) - X(90)} height={34} fill={C.verde} stroke={C.tinta} strokeWidth={4} opacity={elite} />
-      <text x={(X(20) + X(40)) / 2} y={y + 12} textAnchor="middle" fontFamily={F} fontWeight={800} fontSize={40} fill={C.tinta}>INTERMEDIO</text>
-      <text x={(X(90) + X(110)) / 2} y={y + 12} textAnchor="middle" fontFamily={F} fontWeight={800} fontSize={40} fill={C.tinta} opacity={elite}>ÉLITE</text>
-      {[0, 20, 40, 90, 110].map((v) => <text key={v} x={X(v)} y={y + 110} textAnchor="middle" fontFamily={F} fontWeight={800} fontSize={36} fill={C.tinta} opacity={v >= 90 ? elite : 1}>{v} s</text>)}
+      <rect x={X(33)} y={y + 30} width={X(103) - X(33)} height={34} fill={C.ambar} stroke={C.tinta} strokeWidth={4} />
+      <text x={(X(33) + X(103)) / 2} y={y + 12} textAnchor="middle" fontFamily={F} fontWeight={800} fontSize={38} fill={C.tinta}>ESCALADORES DE 7a A 8b</text>
+      <rect x={X(62) - 6} y={y + 18} width={12} height={58} fill={C.verde} stroke={C.tinta} strokeWidth={4} opacity={media} />
+      {[0, 33, 62, 103].map((v) => <text key={v} x={X(v)} y={y + 110} textAnchor="middle" fontFamily={F} fontWeight={800} fontSize={36} fill={v === 62 ? "#1E8A4E" : C.tinta} opacity={v === 62 ? media : 1}>{v === 62 ? "media 62 s" : `${v} s`}</text>)}
       <g transform={`translate(${X(Math.min(120, s))} ${y + 47})`}><path d="M0 -40 L-18 -64 H18 Z" fill={colorTiempo(s)} stroke={C.tinta} strokeWidth={5} /><rect x={-5} y={-40} width={10} height={56} fill={C.tinta} /></g>
     </svg>
   );
