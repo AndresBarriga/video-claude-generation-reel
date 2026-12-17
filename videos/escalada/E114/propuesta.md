@@ -1,41 +1,57 @@
-# E114 · Truena y te metes debajo del techo (propuesta, puerta 1 · 16-dic)
-Confirmado por Andrés para el jueves 17. Familia: seguridad en roca (alcance). En Latinoamérica (55 % de la audiencia) es temporada de tormentas.
+# E114 · Truena y te metes debajo del techo (propuesta v2, puerta 1 · 17-dic)
+v1 (16-dic) se construyó sin pasar la puerta 2: se trata como borrador. Notas de Andrés (17-dic): más ganchos, bucles y más información general sobre tormentas; el techo no parece el de un sector y los escaladores son casi más altos que la roca.
 
-## Opinión
-Funciona porque prohíbe el gesto instintivo: con lluvia y truenos, todo el mundo corre a refugiarse bajo el techo o en la boca de una cueva, y es de los peores sitios. Segundo mito para el final: quitarse el material porque «el metal atrae el rayo» (no lo atrae; lo que de verdad conduce es la cuerda mojada). Riesgo: dar consejos de «qué hacer» más allá de lo que dicen las fuentes; nos quedamos en lo que dicen NWS, NOLS, BMC y el American Alpine Club.
+## 1 · Opinión
+El tema es bueno y es seguridad pura, pero la v1 era corta en contenido (3 reglas) y su segundo gancho (el metal) choca con NOLS, que sí aconseja apartarse del metal en contacto: el NWS dice que el metal no **atrae** el rayo, pero conduce. Lo cambio por un final más útil y verificado: **cuándo volver** (30 min tras el último trueno), que además es lo que casi todo el mundo hace mal. Y meto un caso real como reenganche (Grand Teton, 2003): un solo rayo alcanzó a varias cordadas → por eso hay que separarse.
 
-## Por qué se pararía
-Le importa: le ha pillado o le puede pillar una tormenta en la pared. No lo sabe: que el techo es una trampa (la chispa salta del borde al suelo a través de ti) y que el metal no atrae el rayo.
+## 2 · Por qué se pararía
+Le importa: cualquiera que escale en roca ha visto llegar una tormenta. No lo sabe: que el techo del sector es una trampa, que separarse salva vidas y que la tormenta no se ha ido cuando deja de llover. **Manda** a su compañero de cordada (es cosa de los dos) y **guarda** la lista de qué hacer.
 
-## Mensaje (uno)
-Con tormenta, el techo de roca no te protege: te pone en el camino del rayo. Al primer trueno, abajo.
+## 3 · Mensaje (uno)
+Con tormenta, el refugio instintivo (el techo, la cueva) es el peor sitio: al primer trueno, abajo, separados, y no volváis hasta media hora después del último.
 
-## Gancho · molde «prohibir el gesto instintivo» (no usado en los últimos vídeos)
-| Apertura | Claridad | Curiosidad | En juego | Verdad |
-|---|---|---|---|---|
-| **«Truena, y corres a meterte debajo del techo. Es justo el peor sitio.» (elegida)** | 5 | 4 | 5 | 5 |
-| «Este refugio parece seguro. Con tormenta, es una trampa.» | 4 | 5 | 4 | 5 |
-| «¿Dónde te metes si te pilla una tormenta en la pared?» | 4 | 3 | 3 | 5 · pregunta de examen: fuera |
-F0: cordada al pie de la pared, cielo negro, el escalador ya corriendo hacia el techo de roca con la cuerda a cuestas; destello lejos. Rótulo fijo: «¿AQUÍ TE REFUGIAS?». A los 2,5 s, el techo se tiñe de rojo: «EL PEOR SITIO». El desenlace (el arco) no se ve hasta el s ~7.
+## 4 · Tres aperturas (mecanismos distintos)
+| | Apertura | Claridad | Curiosidad | En juego | Verdad |
+|---|---|---|---|---|---|
+| **A (elegida)** prohibir el gesto instintivo | «Truena, y corres a meterte debajo del techo del sector. Es justo el peor sitio.» | 5 | 4 | 5 | 5 |
+| B caso real con cifra | «Un solo rayo. Una escaladora muerta y siete heridos, en cordadas distintas.» | 4 | 5 | 5 | 5 |
+| C dilema | «Deja de llover. ¿Vuelves a la vía?» | 4 | 4 | 3 | 5 · pregunta tipo examen y desenlace corto: fuera |
+B se usa como reenganche a mitad (s ~15). A paga el gancho en el s 7–12 (el arco).
 
-## Guion (~40 s)
-| s | Imagen | Voz | Bucle |
+**F0 (A):** según el manual (un solo sujeto grande con algo en juego): **plano cercano** del escalador encogido bajo el borde del techo, empapado, mirando arriba; arriba, la masa de roca del techo ocupando la mitad de la pantalla; destello. Texto: «¿AQUÍ?». A los 2–3 s la cámara se abre y se ve el **sector entero**: un techo de 15–20 m de vuelo sobre la base, los dos escaladores pequeños debajo (escala real: la roca es enorme, ellos no llegan ni a una décima parte). En «peor», el hueco bajo el techo se tiñe de rojo. Sonido: trueno en el F0.
+**Los 4 fallos:** retraso — «truena» y «techo» en las 7 primeras palabras · confusión — «techo del sector» lo entiende cualquiera que escala; quien no, ve la roca encima · irrelevancia — le pasa a todo el que escala fuera · desinterés — casi nadie sabe que el techo es peligroso.
+
+## 5 · Guion (~45 s) y bucles
+| s | Escena | Voz | Bucle |
 |---|---|---|---|
-| 0 | F0 | Truena, y corres a meterte debajo del techo. Es justo el peor sitio. | abre L1 ¿por qué? |
-| 4 | El techo en rojo; icono de cuerda mojada | Y al final, el error que casi todos cometen con el material. | abre L2 |
-| 7 | Corte lateral: rayo en la pared, la corriente baja por la roca y salta del borde del techo al suelo, a través del escalador | Si el rayo cae en la pared, la corriente baja por la roca y salta del borde del techo al suelo. Y el camino más corto… eres tú. | cierra L1 |
-| 15 | Boca de cueva con el mismo arco | Lo mismo en la entrada de una cueva. | |
-| 18 | Tres reglas con iconos (contador 1/3…) | Lo que sí: al primer trueno, bajad. Lejos de techos, crestas y árboles sueltos. Y recoged la cuerda: mojada, conduce. | |
-| 29 | Escalador quitándose el material a toda prisa; ✗ | ¿Y el material? El metal no atrae el rayo. No pierdas tiempo quitándotelo: lo que importa es dónde estás. | cierra L2 |
-| 36 | Vuelta al F0, el techo tachado | Guárdalo para la próxima salida, y mándaselo a tu compañero de cordada. | bucle |
+| 0 | refugio: plano cercano → se abre al sector | Truena, y corres a meterte debajo del techo del sector. Es justo el peor sitio. | abre L1 ¿por qué? |
+| 4 | promesa: el hueco rojo; reloj | Y al final, el error que casi todos cometen cuando deja de llover. | abre L2 |
+| 7 | arco: corte lateral, rayo en la pared, la corriente baja por la roca y salta del borde del techo al suelo a través de él | Si el rayo cae en la pared, la corriente baja por la roca y salta del techo al suelo. Y el camino más corto… eres tú. | cierra L1 · abre L3 ¿y entonces? |
+| 15 | caso: arista, un rayo, la corriente recorre la roca y alcanza a varias cordadas (sin nombres en pantalla, contador de víctimas) | Y no se queda en uno: en el Grand Teton, un solo rayo mató a una escaladora e hirió a siete más. Por eso, separaos. | cambio |
+| 23 | reglas: tarjetas una a una (contador 1/4…) | Lo que sí: si oyes el trueno, ya estás a su alcance: abajo. Lejos de techos, cuevas, crestas y árboles sueltos. Y la cuerda mojada, lejos: conduce. | cierra L3 |
+| 33 | final: deja de llover, sol, escaladores vuelven… ✗ y cuenta atrás de 30:00 | ¿Y cuando para de llover? Espera media hora desde el último trueno. El rayo es lo primero que llega… y lo último que se va. | cierra L2 |
+| 41 | CTA: vuelta al F0, el techo tachado | Guárdalo para la próxima salida, y mándaselo a tu compañero de cordada. | bucle |
 
-## Fuentes
-- BMC: refugiarse bajo un techo o en una cueva es peligroso, el rayo salta el hueco entre la roca de arriba y el suelo; no empezar a rapelar porque la cuerda mojada puede conducir.
-- American Alpine Club, «Lightning Hazards to Mountaineers»: el techo actúa como «spark gap»; el camino más corto puede ir del borde a través del cuerpo.
-- NWS (lightning-outdoors, parks): no refugiarse bajo un techo de roca ni en la boca de una cueva; refugiarse al primer trueno; las entradas de cueva son peligrosas.
-- NWS, mitos: el metal no influye en dónde cae el rayo (altura, forma puntiaguda y aislamiento sí); tumbarse es peor; agacharse no protege de forma significativa.
-- NOLS (Gookin) / National Geographic: el rayo cae más en puntos altos, árboles aislados, cuevas y agua; viaja por cuerdas mojadas y conductores largos; el suelo mojado no es más peligroso.
-- Matiz a respetar: «bajad al primer trueno» es retirarse pronto; con la tormenta encima, BMC desaconseja empezar a rapelar. Por eso la voz dice «al primer trueno», no «rapela».
+Podado: fuera el mito del metal (contradice a NOLS en el matiz de contacto) y «no pierdas tiempo quitándotelo»; la posición de rayo (último recurso) y la regla de los 30 s entre rayo y trueno, al pie (no caben sin alargar).
 
-## Predicción
-Skip 25–30 % (algo en juego en el F0 + orden que contradice el instinto). Seguidores 3–5/1K. Envíos altos (compañero de cordada).
+## 6 · Las 4 preguntas
+- **Qué frena el dedo en 3 s:** el instinto contradicho («el peor sitio») sobre un escalador empapado y un trueno.
+- **Segundo gancho:** s 15, el caso real con cifra (una muerta y siete heridos de un solo rayo).
+- **Qué retiene hasta el final:** la promesa del s 4 (el error al dejar de llover), que se paga en el s 33.
+- **Qué sabe ya la gente:** que no hay que estar en la cima ni bajo un árbol aislado; no sabe lo del techo, lo de separarse ni lo de esperar 30 min.
+
+## 7 · Revisión sí/no
+¿Sin sonido? sí (rótulos y el arco). · ¿Algo en juego en el s 1? sí. · ¿Gancho cada 6–10 s? s 0, 4, 7, 15, 23, 33. · ¿Un mensaje? sí. · ¿Cumple el gancho? sí, en el s 7–12. · ¿Mandarlo a alguien? al compañero de cordada. · ¿Física y seguridad? escala real del sector (nota de Andrés); nada que contradiga NWS/NOLS/BMC. · ¿Se parece a los últimos? no: los últimos fueron historia/reto (68 años, Físico).
+
+## 8 · Fuentes
+- BMC, «How to survive when lightning strikes»: bajo un techo de roca o en una cueva el rayo salta el hueco entre la roca de arriba y el suelo; no empezar a rapelar con la cuerda mojada.
+- American Alpine Club, «Lightning Hazards to Mountaineers»: el techo como «spark gap», el camino más corto puede ir del borde a través del cuerpo.
+- AAC, Accidents 2004 («Lightning, Poor Position—Late Start, Grand Teton»): el 26-jul-2003 un rayo mató a Erica Summers (27) en la Exum Ridge y recorrió la arista hiriendo a siete escaladores, cinco de gravedad.
+- NWS (lightning-outdoors): no refugiarse bajo techos de roca ni en cuevas; en grupo, separarse para que la corriente no pase de uno a otro; esperar 30 min tras el último trueno.
+- NPS: si oyes truenos, estás a alcance del rayo; separarse para que, como mucho, haya una víctima y los demás puedan atenderla; esperar 30 min.
+- NOAA: el rayo es el primer peligro de la tormenta en llegar y el último en irse.
+- NOLS (Gookin) / National Geographic: rayo más probable en puntos altos, árboles aislados y cuevas; viaja por cuerdas mojadas; separar el grupo; posición de rayo como último recurso.
+- Pie (no voz): «30 s entre rayo y trueno = ya» (NOLS/National Geographic); posición de rayo sobre la cuerda o la mochila como último recurso (American Alpine Institute; NWS avisa de que agacharse no te hace estar a salvo).
+
+## 9 · Predicción
+Skip 26–31 %. % visto 45–55 %. Seguidores 3–5/1K a 7 días. Envíos altos (cordada).
