@@ -8,9 +8,9 @@ import { Espalda, Frente } from "./Cuerpo";
 /** Gotas de sudor (mundo) junto a la cabeza. */
 export const Sudor: React.FC<{ x: number; y: number; f: number }> = ({ x, y, f }) => <g>{[0, 1, 2].map((i) => { const t = ((f + i * 9) % 27) / 27; return <path key={i} d={`M${x + (i - 1) * 70} ${y + t * 90} q-10 18 0 26 q10 -8 0 -26 Z`} fill={C.cian} stroke={C.tinta} strokeWidth={3} opacity={1 - t} />; })}</g>;
 
-export const Gancho: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fV = pal("veinte") ?? 86, s = 16 + (4 * f) / fV, b = enTabla(540);
-  const z = interpolate(f, [0, d], [1.0, 1.08], cl);
+/** Vista del gancho: Nora colgada del canto de 3 cm, antebrazos en rojo, cronómetro en s; la regla aparece con `regla`. */
+const Vista: React.FC<{ f: number; s: number; z: number; regla: number }> = ({ f, s, z, regla }) => {
+  const b = enTabla(540);
   return (
     <>
       <Svg><Sala />
@@ -20,27 +20,30 @@ export const Gancho: React.FC<P> = ({ d, pal }) => {
           <Sudor x={540} y={b.y - 330 * S / 2.2} f={f} />
         </Cam>
       </Svg>
-      <Etiqueta t="TEST DE DEDOS" k={12} />
+      <Etiqueta t="CANTO DE 3 cm" k={12} />
       <Crono s={s} k={12} color={colorTiempo(s)} />
-      <Regla s={s} k={12} />
+      <Regla s={s} k={regla} elite={0} />
     </>
   );
 };
+/** «Cuélgate de un canto de tres centímetros.» El cronómetro corre desde 0:16 hacia la marca de 20 s. */
+export const Gancho: React.FC<P> = ({ d }) => {
+  const f = useCurrentFrame();
+  return <Vista f={f} s={16 + (3 * f) / Math.max(1, d)} z={interpolate(f, [0, d], [1.0, 1.04], cl)} regla={0} />;
+};
+/** «Un escalador intermedio aguanta de veinte a cuarenta segundos.» Cruza los 20 s en «veinte»; entra la regla. */
+export const ReglaEsc: React.FC<P> = ({ d, pal }) => {
+  const f = useCurrentFrame(), fI = pal("intermedio") ?? 4, fV = pal("veinte") ?? Math.round(d * 0.5);
+  return <Vista f={f + 60} s={interpolate(f, [0, fV, d], [19, 20.2, 24], cl)} z={interpolate(f, [0, d], [1.04, 1.1], cl)} regla={f - fI + 4} />;
+};
+/** «Te digo cómo hacerlo bien y cuánto aguanta la élite.» El cronómetro se congela; CÓMO · ¿Y LA ÉLITE? 🔒 */
 export const Promesa: React.FC<P> = ({ pal }) => {
-  const f = useCurrentFrame(), fD = pal("dos") ?? 4, fG = pal("grado") ?? 40;
-  const n = enTabla(0), i = enBarra(1250, 1);
+  const f = useCurrentFrame(), fB = pal("bien") ?? 10, fE = pal("élite.") ?? 30;
   return (
     <>
-      <Svg><Sala />
-        <Cam cx={620} cy={950} z={0.66}>
-          <Tabla x={0} /><Espalda x={n.x} y={n.y} s={S} mi={n.mi} md={n.md} l={NORA} arde={0.4} tiembla={Math.sin(f * 2.4) * 2} />
-          <Barra x={1250} /><Frente x={i.x} y={i.y} s={S} mi={i.mi} md={i.md} l={IKER} cara="esfuerzo" tiembla={Math.sin(f * 2.2) * 2} />
-        </Cam>
-      </Svg>
-      <Cartel t="TEST DE ESCALADOR" x={540} y={480} k={f + 8} fondo={C.cian} tam={70} />
-      <Cartel t="1 · DEDOS" x={290} y={1420} k={f - fD + 4} fondo={C.fresa} color="#fff" tam={52} />
-      <Cartel t="2 · BLOQUEO" x={800} y={1420} k={f - fD - 2} fondo={C.mostaza} tam={52} />
-      <Cartel t="↔ TU GRADO" x={540} y={1540} k={f - fG + 2} fondo={C.blanco} tam={46} />
+      <Vista f={70} s={24} z={1.1} regla={12} />
+      <Cartel t="CÓMO HACERLO ✓" x={540} y={760} k={f - fB + 4} fondo={C.cian} tam={64} />
+      <Cartel t={"¿Y LA ÉLITE? 🔒"} x={540} y={880} k={f - fE + 4} fondo={C.verde} tam={64} />
     </>
   );
 };

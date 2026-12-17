@@ -57,13 +57,14 @@
     {
       "tipo": "texto",
       "visual": "prueba1",
-      "texto": "Calienta. Dos manos, brazos estirados, agarre abierto, hasta soltarte. ¿No llegas? Canto más grande.",
+      "texto": "Calienta. Dos manos, brazos estirados, agarre abierto, hasta soltarte. ¿No llegas? Canto más grande, y apúntalo.",
       "claves": [
         "Calienta.",
         "Dos",
         "estirados,",
         "abierto,",
-        "grande."
+        "soltarte.",
+        "grande,"
       ],
       "cambio": "montaje rápido con contador 1·2·3·4·5, un corte por frase: calentar (círculos) · dos manos · brazos estirados (línea verde) · agarre abierto (lupa a los dedos) · canto más grande (la presa crece)"
     },
@@ -78,22 +79,10 @@
         "diez"
       ],
       "cierra": [
+        "L1",
         "L2"
       ],
       "cambio": "el cronómetro se dispara a 1:39; la regla se estira hasta ÉLITE 90–110 s"
-    },
-    {
-      "tipo": "texto",
-      "visual": "grado",
-      "texto": "Y los estudios lo relacionan con tu grado.",
-      "claves": [
-        "estudios",
-        "grado."
-      ],
-      "cierra": [
-        "L1"
-      ],
-      "cambio": "la barra del tiempo y una barra de GRADO suben juntas (6a → 7b)"
     },
     {
       "tipo": "cierre",

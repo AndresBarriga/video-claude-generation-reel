@@ -9,7 +9,7 @@ const Mini: React.FC<{ x: number; s: number; color: string; k: number }> = ({ x,
   <div style={{ position: "absolute", left: x, top: 1250, transform: `translateX(-50%) scale(${pop(k)})`, fontFamily: F, fontWeight: 800, fontSize: 76, color: C.tinta, background: color, border: `6px solid ${C.tinta}`, borderRadius: 16, padding: "2px 22px 8px" }}>{`0:${String(Math.floor(s)).padStart(2, "0")}`}</div>
 );
 export const Cta: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), fM = pal("mes") ?? 40, fE = pal("mándaselo") ?? 70, fQ = pal("quién") ?? 110;
+  const f = useCurrentFrame(), fM = pal("apunta") ?? 2, fE = pal("mándaselo") ?? 40, fQ = pal("quién") ?? 70;
   const sN = interpolate(f, [0, d], [24, 41], cl), sI = interpolate(f, [0, d * 0.75], [22, 33], cl), suelta = f > d * 0.75;
   const n = enTabla(-60), i = enTabla(1060), pi = dePie(1060);
   return (
@@ -23,7 +23,7 @@ export const Cta: React.FC<P> = ({ pal, d }) => {
       </Svg>
       <Mini x={240} s={sN} color={C.fresa} k={f + 4} />
       <Mini x={840} s={sI} color={suelta ? C.rojo : C.mostaza} k={f + 4} />
-      {f >= fM && f < fE && <Cartel t={"HOY: ___ s · ___ s\nEN 1 MES: ___ s · ___ s"} x={540} y={520} k={f - fM + 2} fondo={C.blanco} tam={52} />}
+      {f >= fM && <Cartel t={"MI TIEMPO: ___ s\nINTERMEDIO 20–40 · ÉLITE 90–110\nREPÍTELO EN 1 MES (MISMO CANTO)"} x={540} y={1560} k={f - fM + 2} fondo={C.blanco} tam={40} />}
       {f >= fE && f < fQ && <Cartel t="MÁNDASELO ➤" x={540} y={520} k={f - fE + 2} fondo={C.cian} tam={76} />}
       {f >= fQ && <Cartel t="¿QUIÉN AGUANTA MÁS?" x={540} y={520} k={f - fQ + 2} fondo={C.ambar} tam={72} />}
     </>

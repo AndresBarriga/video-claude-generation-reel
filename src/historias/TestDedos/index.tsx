@@ -5,11 +5,11 @@ import type { Datos } from "../../tipos";
 import { Subtitulos } from "../../Subtitulos";
 import { Sonidos } from "../../Sonidos";
 import type { P } from "./comun";
-import { Gancho, Promesa } from "./Inicio";
+import { Gancho, ReglaEsc, Promesa } from "./Inicio";
 import { Prueba1, Elite, Descanso, Prueba2 } from "./Pruebas";
 import { Cta } from "./Cta";
 
-const ESCENAS: Record<string, React.FC<P>> = { gancho: Gancho, promesa: Promesa, prueba1: Prueba1, elite: Elite, descanso: Descanso, prueba2: Prueba2, cta: Cta };
+const ESCENAS: Record<string, React.FC<P>> = { gancho: Gancho, regla: ReglaEsc, promesa: Promesa, prueba1: Prueba1, elite: Elite, descanso: Descanso, prueba2: Prueba2, cta: Cta };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 export const TestDedos: React.FC<{ datos: Datos }> = ({ datos }) => {
   const { fps, durationInFrames } = useVideoConfig(), n = datos.escenas.length;

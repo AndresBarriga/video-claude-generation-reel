@@ -46,7 +46,7 @@ export const PRevision: React.FC<P> = ({ d, pal }) => {
 };
 
 export const PPromesa: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fD = pal("dos") ?? 2, f2 = pal("segunda") ?? Math.round(d * 0.6);
+  const f = useCurrentFrame(), fD = pal("dos") ?? 8, f2 = pal("segunda") ?? Math.round(d * 0.6);
   const c = (n: number, x: number, k: number, vivo: boolean) => (
     <div style={{ position: "absolute", left: x - 110, top: 640, width: 220, height: 220, borderRadius: 110, background: vivo ? K.amar : "#1A2236", border: `12px solid ${vivo ? "#fff" : "#3A4660"}`, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 120, color: vivo ? K.tinta : "#8D95A3", opacity: k, transform: `scale(${(0.6 + 0.4 * sv(k)) * (vivo ? 1 + 0.08 * Math.abs(Math.sin(f / 4)) : 1)})` }}>{n}</div>);
   return (

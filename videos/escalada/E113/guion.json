@@ -53,9 +53,10 @@
     {
       "tipo": "texto",
       "visual": "promesa",
-      "texto": "Cuentan dos cosas, y la segunda casi nadie la hace.",
+      "texto": "¿Entonces qué haces? Dos cosas, y la segunda casi nadie la hace.",
       "claves": [
-        "dos",
+        "haces?",
+        "Dos",
         "segunda"
       ],
       "abre": [
@@ -65,11 +66,11 @@
     {
       "tipo": "texto",
       "visual": "causa",
-      "texto": "Lo que sí sale: escalar más duro. El músculo se adapta en semanas; el tendón, en meses.",
+      "texto": "Lo que sí sale: más intensidad. Y el tendón se adapta más lento que el músculo.",
       "claves": [
-        "duro.",
-        "semanas;",
-        "meses."
+        "intensidad.",
+        "tendón",
+        "músculo."
       ],
       "cierra": [
         "L1"
@@ -91,14 +92,14 @@
     {
       "tipo": "texto",
       "visual": "ejercicio",
-      "texto": "Dos: antebrazo, lento. Mancuerna ligera: muñeca arriba, abajo y girando; tres por quince, dos o tres veces por semana. Y flexiones.",
+      "texto": "Dos, según fisios de escalada: antebrazo lento con mancuerna ligera. Muñeca arriba, abajo y girando, tres por quince, dos o tres veces por semana.",
       "claves": [
-        "antebrazo,",
+        "fisios",
+        "mancuerna",
         "arriba,",
         "abajo",
-        "girando;",
-        "quince,",
-        "flexiones."
+        "girando,",
+        "quince,"
       ],
       "cierra": [
         "L2"
@@ -106,12 +107,12 @@
       "abre": [
         "L3"
       ],
-      "cambio": "montaje con contador 1·2·3·4: antebrazo en la rodilla, mancuerna: muñeca sube y baja lenta (palma arriba) · palma abajo · giro · flexiones; rótulo 3 × 15 · 2–3 / SEMANA"
+      "cambio": "«SEGÚN FISIOS DE ESCALADA»; montaje con contador 1·2·3: muñeca arriba (palma arriba) · abajo (palma abajo) · giro; rótulo 3 × 15 · 2–3 / SEMANA"
     },
     {
       "tipo": "texto",
       "visual": "fisio",
-      "texto": "¿Ya te duele? Si en dos semanas no mejora, fisio. Chasquido o pérdida de fuerza: médico ya.",
+      "texto": "¿Ya te duele? Si en dos semanas de descanso no mejora, fisio. Chasquido con moratón o sin fuerza: médico ya.",
       "claves": [
         "duele?",
         "fisio.",
@@ -122,16 +123,17 @@
     {
       "tipo": "texto",
       "visual": "ensayo",
-      "texto": "¿Y sirve? En un ensayo con ochenta y cuatro escaladores: cinco lesiones de codo en un año con fuerza; veintinueve sin.",
+      "texto": "¿Y sirve? En un ensayo, un programa de fuerza de quince minutos: cinco lesiones de codo en un año, frente a veintinueve.",
       "claves": [
         "sirve?",
+        "programa",
         "cinco",
-        "veintinueve"
+        "veintinueve."
       ],
       "cierra": [
         "L3"
       ],
-      "cambio": "dos grupos de personitas (40 con fuerza / 44 sin); contador de meses 1→12; aparecen los codos rojos: 5 frente a 29"
+      "cambio": "«UN PROGRAMA (NO ESTOS EJERCICIOS)»: dos grupos de personitas (40 con programa / 44 sin), meses 1→12; aparecen codos rojos: 5 frente a 29"
     },
     {
       "tipo": "cierre",

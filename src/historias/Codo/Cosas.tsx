@@ -1,5 +1,6 @@
-// 5 · cosa uno: controla el volumen (✗ de golpe / ✓ poco a poco) · 6 · cosa dos: muñeca con mancuerna, sube en 2 y baja en 4,
-// palma arriba y abajo · 7 · si tras 2 semanas de descanso sigue: fisio · 8 · el ensayo: 40 con fuerza / 44 sin, un año, 0,5 vs 1,8.
+// 5 · cosa uno: una sola cosa más cada vez (deslizadores DÍAS / DURO) · 6 · cosa dos, según fisios de escalada: antebrazo lento
+// (arriba, abajo, giro) 3×15, 2–3/semana · 7 · ¿2 semanas y no mejora? fisio; chasquido con moratón o sin fuerza: médico ·
+// 8 · el ensayo: un programa de 15 min; 5 lesiones de codo frente a 29 en un año.
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { type P, Caja, Pildora, Personitas, FondoInfo, tramo, sv, K } from "./comun";
@@ -11,24 +12,24 @@ const Num: React.FC<{ n: number; k: number }> = ({ n, k }) => (
 );
 
 export const PVolumen: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fV = pal("volumen.") ?? Math.round(d * 0.3), fG = pal("golpe") ?? Math.round(d * 0.6);
-  const W = 820, X0 = 130, Y0 = 1420, H = 560;
-  const linea = (pts: [number, number][], k: number) => { const n = Math.max(2, Math.ceil(pts.length * k)); return "M" + pts.slice(0, n).map(([x, y]) => `${X0 + x * W} ${Y0 - y * H}`).join(" L"); };
-  const golpeP: [number, number][] = Array.from({ length: 41 }, (_, i) => { const x = i / 40; return [x, x < 0.45 ? 0.25 : 0.9]; });
-  const rampa: [number, number][] = Array.from({ length: 41 }, (_, i) => { const x = i / 40; return [x, 0.25 + 0.5 * x]; });
+  const f = useCurrentFrame(), fS = pal("sola") ?? 6, fD = pal("días") ?? Math.round(d * 0.5), fU = pal("duro,") ?? Math.round(d * 0.7);
+  const dias = 0.2 + 0.6 * sv(tramo(f, fD, fD + 10)), duro = 0.2 + 0.6 * sv(tramo(f, fU, fU + 10)), mal = f >= fU + 6;
+  const slider = (x: number, et: string, v: number, col: string) => (
+    <div style={{ position: "absolute", left: x - 90, top: 760, width: 180 }}>
+      <div style={{ height: 560, borderRadius: 40, background: "#1A2236", border: `8px solid ${K.tinta}`, position: "relative" }}>
+        <div style={{ position: "absolute", bottom: 0, width: "100%", height: `${v * 100}%`, background: col, borderRadius: 32 }} />
+        <div style={{ position: "absolute", left: -20, right: -20, bottom: `calc(${v * 100}% - 30px)`, height: 60, borderRadius: 30, background: "#fff", border: `8px solid ${K.tinta}` }} />
+      </div>
+      <div style={{ textAlign: "center", marginTop: 16, fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 60, color: "#fff" }}>{et}</div>
+    </div>);
   return (
     <AbsoluteFill>
       <FondoInfo />
       <Num n={1} k={tramo(f, 0, 6)} />
-      <Caja texto="CONTROLA EL VOLUMEN" top={650} k={(f - fV) / 6} color="#fff" tinta={K.tinta} tam={78} />
-      <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
-        <path d={`M${X0} ${Y0 - H - 40} V${Y0} H${X0 + W}`} fill="none" stroke="#3A4660" strokeWidth={8} />
-        {f >= fG && <path d={linea(golpeP, tramo(f, fG, fG + 14))} fill="none" stroke={K.rojo} strokeWidth={22} strokeLinejoin="round" strokeLinecap="round" />}
-        {f >= fG + 14 && <path d={linea(rampa, tramo(f, fG + 14, fG + 30))} fill="none" stroke={K.verde} strokeWidth={22} strokeLinecap="round" />}
-      </svg>
-      {f >= fG + 6 && <Pildora x={420} y={880} texto="✗ DE GOLPE" color={K.rojo} k={(f - fG - 6) / 6} tam={54} />}
-      {f >= fG + 22 && <Pildora x={780} y={1120} texto="✓ POCO A POCO" color={K.verde} k={(f - fG - 22) / 6} tam={54} />}
-      <div style={{ position: "absolute", left: X0, top: Y0 + 20, fontFamily: "Figtree", fontWeight: 700, fontSize: 40, color: "#C9D1DC" }}>semanas →</div>
+      <Caja texto="UNA SOLA COSA CADA VEZ" top={640} k={(f - fS + 2) / 6} color="#fff" tinta={K.tinta} tam={70} />
+      {slider(340, "DÍAS", dias, mal ? K.rojo : K.verde)}{slider(740, "DURO", duro, K.rojo)}
+      {f >= fD + 6 && !mal && <Pildora x={340} y={1520} texto="✓" color={K.verde} k={(f - fD - 6) / 6} tam={70} />}
+      {mal && <Pildora x={540} y={1520} texto="✗ NO LAS DOS" color={K.rojo} k={(f - fU - 6) / 6} tam={64} />}
     </AbsoluteFill>
   );
 };
@@ -49,56 +50,78 @@ const Curl: React.FC<{ ang: number; palma: "arriba" | "abajo" }> = ({ ang, palma
   </svg>
 );
 
+/** Giro de antebrazo: la mancuerna vista de frente, rotando despacio. */
+const Giro: React.FC<{ f: number }> = ({ f }) => {
+  const a = 70 * Math.sin(f / 14);
+  return (
+    <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+      <path d="M380 1500 L470 1080 L610 1080 L700 1500 Z" fill="#C99A72" stroke={K.tinta} strokeWidth={10} />
+      <g transform={`rotate(${a} 540 1000)`}>
+        <rect x={470} y={940} width={140} height={150} rx={60} fill="#C99A72" stroke={K.tinta} strokeWidth={10} />
+        <rect x={360} y={985} width={360} height={34} rx={12} fill="#59616C" stroke={K.tinta} strokeWidth={8} />
+        <rect x={320} y={950} width={60} height={104} rx={14} fill="#2A3346" stroke={K.tinta} strokeWidth={8} /><rect x={700} y={950} width={60} height={104} rx={14} fill="#2A3346" stroke={K.tinta} strokeWidth={8} />
+      </g>
+      <path d="M380 860 A200 200 0 0 1 700 860" fill="none" stroke={K.amar} strokeWidth={14} strokeDasharray="20 14" />
+    </svg>
+  );
+};
+
 export const PEjercicio: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fM = pal("mancuerna,") ?? Math.round(d * 0.3), f4 = pal("cuatro,") ?? Math.round(d * 0.6), fB = pal("abajo.") ?? Math.round(d * 0.9);
-  const ciclo = 6 * 30 / 2.5; // sube 2 + baja 4 (a ritmo de vídeo ~2,4 s por repetición)
-  const t = f < fM ? 0 : ((f - fM) % ciclo) / ciclo, sube = t < 1 / 3, ang = sube ? 50 * sv(t * 3) - 25 : 25 - 50 * sv((t - 1 / 3) * 1.5);
-  const cuenta = sube ? `SUBE ${1 + Math.floor(t * 6)}` : `BAJA ${1 + Math.floor((t - 1 / 3) * 6)}`;
-  const palma = f >= fB - 4 ? "abajo" : "arriba";
+  const f = useCurrentFrame(), fF = pal("fisios") ?? 4, fA = pal("arriba,") ?? Math.round(d * 0.4), fB = pal("abajo") ?? Math.round(d * 0.5), fG = pal("girando,") ?? Math.round(d * 0.6), fQ = pal("quince,") ?? Math.round(d * 0.75);
+  const paso = f >= fG ? 3 : f >= fB ? 2 : 1, t = (f % 75) / 75, ang = t < 1 / 3 ? 50 * sv(t * 3) - 25 : 25 - 50 * sv((t - 1 / 3) * 1.5);
   return (
     <AbsoluteFill>
       <FondoInfo />
       <Num n={2} k={tramo(f, 0, 6)} />
-      {f < fM ? <Caja texto="LA QUE CASI NADIE HACE" top={650} k={(f - 4) / 6} color={K.amar} tinta={K.tinta} tam={70} /> : <Caja texto="EJEMPLO: BAJA EN 4 s" top={650} k={1} color="#fff" tinta={K.tinta} tam={70} />}
-      {f >= fM - 6 && <Curl ang={ang} palma={palma} />}
-      {f >= fM && <Pildora x={540} y={900} texto={cuenta} color={sube ? K.verde : K.rojo} k={1} tam={72} />}
-      {f >= f4 && <Pildora x={830} y={1500} texto="3 × 10" color={K.amar} k={(f - f4) / 6} tam={60} />}
+      <Caja texto="SEGÚN FISIOS DE ESCALADA" top={640} k={(f - fF + 2) / 6} color={K.amar} tinta={K.tinta} tam={62} />
+      {paso < 3 ? <Curl ang={ang} palma={paso === 1 ? "arriba" : "abajo"} /> : <Giro f={f} />}
+      {f >= fA - 4 && <Pildora x={540} y={790} texto={["", "1 · MUÑECA ARRIBA", "2 · MUÑECA ABAJO", "3 · GIRANDO"][paso]} color="#fff" k={1} tam={60} />}
+      <Pildora x={830} y={1380} texto="LENTO" color={K.verde} k={(f - fF - 8) / 6} tam={54} />
+      {f >= fQ && <Pildora x={540} y={1530} texto="3 × 15 · 2–3 / SEMANA" color={K.amar} k={(f - fQ) / 6} tam={60} />}
     </AbsoluteFill>
   );
 };
 
 export const PFisio: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fD = pal("descanso") ?? Math.round(d * 0.4), fF = pal("fisio.") ?? Math.round(d * 0.85), n = Math.round(14 * tramo(f, fD - 4, fF - 4));
+  const f = useCurrentFrame(), fD = pal("duele?") ?? 2, fF = pal("fisio.") ?? Math.round(d * 0.5), fC = pal("chasquido") ?? Math.round(d * 0.65), n = Math.round(14 * tramo(f, fD, fF - 4));
+  if (f >= fC - 2) return (
+    <AbsoluteFill>
+      <FondoInfo />
+      <Caja texto="⚠ CHASQUIDO" top={640} k={(f - fC + 2) / 5} color={K.rojo} tam={96} />
+      <Caja texto="+ MORATÓN O SIN FUERZA" top={820} k={(f - fC - 6) / 5} color="#fff" tinta={K.tinta} tam={64} />
+      <Caja texto="→ MÉDICO YA" top={1000} k={(f - fC - 16) / 5} color={K.rojo} tam={96} />
+    </AbsoluteFill>
+  );
   return (
     <AbsoluteFill>
       <FondoInfo />
-      <Caja texto="2 SEMANAS DE DESCANSO" top={560} k={(f - fD + 4) / 6} color="#fff" tinta={K.tinta} tam={66} />
+      <Caja texto="¿YA TE DUELE?" top={560} k={(f - fD + 4) / 6} color="#fff" tinta={K.tinta} tam={80} />
       <div style={{ position: "absolute", top: 780, left: 150, width: 780, display: "grid", gridTemplateColumns: "repeat(7, 1fr)", gap: 16 }}>
-        {Array.from({ length: 14 }, (_, i) => <div key={i} style={{ height: 96, borderRadius: 18, border: `6px solid ${K.tinta}`, background: i < n ? "#3A4660" : "#1A2236", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 50 }}>{i < n ? <div style={{ width: 34, height: 34, borderRadius: 17, background: K.rojo }} /> : null}</div>)}
+        {Array.from({ length: 14 }, (_, i) => <div key={i} style={{ height: 96, borderRadius: 18, border: `6px solid ${K.tinta}`, background: i < n ? "#3A4660" : "#1A2236", display: "flex", alignItems: "center", justifyContent: "center" }}>{i < n ? <div style={{ width: 34, height: 34, borderRadius: 17, background: K.rojo }} /> : null}</div>)}
       </div>
-      {f >= fF && <Caja texto="¿SIGUE? → FISIO" top={1100} k={(f - fF) / 6} color={K.azul} tam={96} />}
+      <div style={{ position: "absolute", top: 1030, width: 1080, textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 50, color: "#C9D1DC" }}>2 SEMANAS DE DESCANSO</div>
+      {f >= fF && <Caja texto="¿NO MEJORA? → FISIO" top={1140} k={(f - fF) / 6} color={K.azul} tam={84} />}
     </AbsoluteFill>
   );
 };
 
 export const PEnsayo: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fE = pal("ensayo") ?? Math.round(d * 0.25), fT = pal("tercio") ?? Math.round(d * 0.85);
-  const anyo = tramo(f, fE, fT - 4), H = 360;
-  const grupo = (x: number, n: number, et: string, col: string, tasa: number, num: string) => (
-    <div style={{ position: "absolute", left: x - 210, top: 640, width: 420 }}>
-      <div style={{ textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 48, color: col }}>{et}</div>
-      <div style={{ position: "relative", height: 300 }}><Personitas total={n} marcados={0} cols={8} x={210} y={10} ancho={400} k={tramo(f, fE - 6, fE + 6)} /></div>
-      <div style={{ position: "relative", height: H }}>
-        <div style={{ position: "absolute", bottom: 0, left: 110, width: 200, height: H * tasa * anyo, background: col, borderRadius: "24px 24px 0 0", border: `8px solid ${K.tinta}` }} />
-        <div style={{ position: "absolute", bottom: H * tasa * anyo + 10, width: "100%", textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 64, color: "#fff", opacity: tramo(f, fT - 6, fT) }}>{num}</div>
+  const f = useCurrentFrame(), fP = pal("programa") ?? Math.round(d * 0.2), fC = pal("cinco") ?? Math.round(d * 0.55), fV = pal("veintinueve.") ?? Math.round(d * 0.85);
+  const anyo = tramo(f, fP, fV), on = (tot: number) => Math.round(tot * anyo);
+  const grupo = (x: number, et: string, col: string, tot: number) => (
+    <div style={{ position: "absolute", left: x - 220, top: 760, width: 440 }}>
+      <div style={{ textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 46, color: col }}>{et}</div>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(6, 1fr)", gap: 12, marginTop: 20, minHeight: 420 }}>
+        {Array.from({ length: on(tot) }, (_, i) => <div key={i} style={{ width: 54, height: 54, borderRadius: 27, background: K.rojo, border: `5px solid ${K.tinta}` }} />)}
       </div>
+      <div style={{ textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 90, color: "#fff", opacity: tramo(f, tot < 10 ? fC : fV, (tot < 10 ? fC : fV) + 6) }}>{tot}</div>
     </div>);
   return (
     <AbsoluteFill>
       <FondoInfo />
-      {f < fT ? <Caja texto={`UN AÑO · ${Math.round(12 * anyo)} MESES`} top={500} k={(f - fE + 2) / 6} color="#fff" tinta={K.tinta} tam={64} /> : <Caja texto="MENOS DE UN TERCIO" top={500} k={(f - fT) / 6} color={K.verde} tam={80} />}
-      {grupo(300, 40, "40 CON FUERZA", K.verde, 0.25, "0,5")}{grupo(780, 44, "44 SIN", K.rojo, 0.9, "1,8")}
-      <Pildora x={540} y={1440} texto="lesiones de codo por cada 1.000 sesiones" color="#C9D1DC" k={(f - fT + 6) / 6} tam={34} />
+      <Caja texto={f < fC ? "UN PROGRAMA DE FUERZA · 15 MIN" : `LESIONES DE CODO · ${Math.max(1, Math.round(12 * anyo))} MESES`} top={500} k={(f - fP + 4) / 6} color="#fff" tinta={K.tinta} tam={54} />
+      <Pildora x={540} y={680} texto="un ensayo · 84 escaladores · no son estos ejercicios" color="#C9D1DC" k={(f - fP) / 8} tam={34} />
+      {grupo(290, "CON PROGRAMA", K.verde, 5)}{grupo(790, "SIN", K.rojo, 29)}
     </AbsoluteFill>
   );
 };

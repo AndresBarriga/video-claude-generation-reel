@@ -1,23 +1,196 @@
 {
   "bajoVoz": 0.4,
   "efectos": [
-    { "nombre": "musica", "inicio": { "escena": 0 }, "fin": { "escena": "cta", "final": true }, "volumen": 0.11, "bucle": true, "fundido": [0.05, 0.8] },
-    { "nombre": "latido", "inicio": { "escena": 0 }, "fin": { "escena": "gancho", "final": true }, "volumen": 0.3, "bucle": true, "fundido": [0.05, 0.3] },
-    { "nombre": "zas", "inicio": { "escena": "gancho", "palabra": "estiras" }, "duracion": 0.4, "volumen": 0.35 },
-    { "nombre": "zas", "inicio": { "escena": "gancho", "palabra": "codo" }, "duracion": 0.4, "volumen": 0.4 },
-    { "nombre": "golpe", "inicio": { "escena": "gancho", "palabra": "igual." }, "duracion": 0.5, "volumen": 0.45 },
-    { "nombre": "golpe", "inicio": { "escena": "revision", "palabra": "calentar" }, "duracion": 0.4, "volumen": 0.35 },
-    { "nombre": "golpe", "inicio": { "escena": "revision", "palabra": "estirar" }, "duracion": 0.4, "volumen": 0.35 },
-    { "nombre": "clic", "inicio": { "escena": "promesa", "palabra": "dos" }, "duracion": 0.3, "volumen": 0.5 },
-    { "nombre": "clic", "inicio": { "escena": "promesa", "palabra": "segunda" }, "duracion": 0.3, "volumen": 0.5 },
-    { "nombre": "zas", "inicio": { "escena": "causa" }, "duracion": 0.4, "volumen": 0.35 },
-    { "nombre": "clic", "inicio": { "escena": "volumen" }, "duracion": 0.3, "volumen": 0.5 },
-    { "nombre": "golpe", "inicio": { "escena": "volumen", "palabra": "golpe" }, "duracion": 0.5, "volumen": 0.4 },
-    { "nombre": "clic", "inicio": { "escena": "ejercicio" }, "duracion": 0.3, "volumen": 0.5 },
-    { "nombre": "clic", "inicio": { "escena": "ejercicio", "palabra": "lentas." }, "duracion": 0.3, "volumen": 0.45 },
-    { "nombre": "clic", "inicio": { "escena": "fisio", "palabra": "fisio." }, "duracion": 0.3, "volumen": 0.55 },
-    { "silencio": true, "inicio": { "escena": "ensayo", "mas": -0.3 }, "duracion": 0.5 },
-    { "nombre": "zas", "inicio": { "escena": "ensayo", "palabra": "tercio" }, "duracion": 0.4, "volumen": 0.45, "ignoraSilencio": true },
-    { "nombre": "zas", "inicio": { "escena": "cta", "palabra": "mándaselo" }, "duracion": 0.4, "volumen": 0.4 }
+    {
+      "nombre": "musica",
+      "inicio": {
+        "escena": 0
+      },
+      "fin": {
+        "escena": "cta",
+        "final": true
+      },
+      "volumen": 0.11,
+      "bucle": true,
+      "fundido": [
+        0.05,
+        0.8
+      ]
+    },
+    {
+      "nombre": "latido",
+      "inicio": {
+        "escena": 0
+      },
+      "fin": {
+        "escena": "gancho",
+        "final": true
+      },
+      "volumen": 0.3,
+      "bucle": true,
+      "fundido": [
+        0.05,
+        0.3
+      ]
+    },
+    {
+      "nombre": "zas",
+      "inicio": {
+        "escena": "gancho",
+        "palabra": "estiras"
+      },
+      "duracion": 0.4,
+      "volumen": 0.35
+    },
+    {
+      "nombre": "zas",
+      "inicio": {
+        "escena": "gancho",
+        "palabra": "codo"
+      },
+      "duracion": 0.4,
+      "volumen": 0.4
+    },
+    {
+      "nombre": "golpe",
+      "inicio": {
+        "escena": "gancho",
+        "palabra": "igual."
+      },
+      "duracion": 0.5,
+      "volumen": 0.45
+    },
+    {
+      "nombre": "golpe",
+      "inicio": {
+        "escena": "revision",
+        "palabra": "calentar"
+      },
+      "duracion": 0.4,
+      "volumen": 0.35
+    },
+    {
+      "nombre": "golpe",
+      "inicio": {
+        "escena": "revision",
+        "palabra": "estirar"
+      },
+      "duracion": 0.4,
+      "volumen": 0.35
+    },
+    {
+      "nombre": "clic",
+      "inicio": {
+        "escena": "promesa",
+        "palabra": "dos"
+      },
+      "duracion": 0.3,
+      "volumen": 0.5
+    },
+    {
+      "nombre": "clic",
+      "inicio": {
+        "escena": "promesa",
+        "palabra": "segunda"
+      },
+      "duracion": 0.3,
+      "volumen": 0.5
+    },
+    {
+      "nombre": "zas",
+      "inicio": {
+        "escena": "causa"
+      },
+      "duracion": 0.4,
+      "volumen": 0.35
+    },
+    {
+      "nombre": "clic",
+      "inicio": {
+        "escena": "volumen"
+      },
+      "duracion": 0.3,
+      "volumen": 0.5
+    },
+    {
+      "nombre": "golpe",
+      "inicio": {
+        "escena": "volumen",
+        "palabra": "duro,"
+      },
+      "duracion": 0.5,
+      "volumen": 0.4
+    },
+    {
+      "nombre": "clic",
+      "inicio": {
+        "escena": "ejercicio"
+      },
+      "duracion": 0.3,
+      "volumen": 0.5
+    },
+    {
+      "nombre": "clic",
+      "inicio": {
+        "escena": "ejercicio",
+        "palabra": "girando,"
+      },
+      "duracion": 0.3,
+      "volumen": 0.45
+    },
+    {
+      "nombre": "clic",
+      "inicio": {
+        "escena": "fisio",
+        "palabra": "fisio."
+      },
+      "duracion": 0.3,
+      "volumen": 0.55
+    },
+    {
+      "silencio": true,
+      "inicio": {
+        "escena": "ensayo",
+        "mas": -0.3
+      },
+      "duracion": 0.5
+    },
+    {
+      "nombre": "zas",
+      "inicio": {
+        "escena": "ensayo",
+        "palabra": "cinco"
+      },
+      "duracion": 0.4,
+      "volumen": 0.45,
+      "ignoraSilencio": true
+    },
+    {
+      "nombre": "golpe",
+      "inicio": {
+        "escena": "fisio",
+        "palabra": "chasquido"
+      },
+      "duracion": 0.5,
+      "volumen": 0.45
+    },
+    {
+      "nombre": "clic",
+      "inicio": {
+        "escena": "ensayo",
+        "palabra": "veintinueve."
+      },
+      "duracion": 0.3,
+      "volumen": 0.5
+    },
+    {
+      "nombre": "zas",
+      "inicio": {
+        "escena": "cta",
+        "palabra": "mándaselo"
+      },
+      "duracion": 0.4,
+      "volumen": 0.4
+    }
   ]
 }

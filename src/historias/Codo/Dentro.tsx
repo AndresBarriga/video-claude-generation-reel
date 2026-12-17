@@ -4,7 +4,7 @@ import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { type P, Caja, Pildora, FondoInfo, tramo, sv, K } from "./comun";
 
 export const PCausa: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fD = pal("duro.") ?? Math.round(d * 0.25), fS = pal("semanas;") ?? Math.round(d * 0.55), fM = pal("meses.") ?? Math.round(d * 0.85);
+  const f = useCurrentFrame(), fD = pal("intensidad.") ?? Math.round(d * 0.25), fS = pal("tendón") ?? Math.round(d * 0.55), fM = pal("músculo.") ?? Math.round(d * 0.85);
   const fR = fD + 8; // empieza la carrera
   const pista = (y: number, et: string, col: string, v: number, k: number) => (
     <div style={{ position: "absolute", left: 80, right: 80, top: y, opacity: k }}>
@@ -20,7 +20,7 @@ export const PCausa: React.FC<P> = ({ d, pal }) => {
           <div style={{ position: "absolute", bottom: 0, width: "100%", height: `${15 + 80 * g}%`, background: K.verde }} />
         </div>
         {["6a", "6c", "7a", "7b"].map((t, i) => <div key={t} style={{ position: "absolute", left: 680, top: 1330 - i * 210, fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 64, color: g * 4 > i ? "#fff" : "#3A4660" }}>{t}</div>)}
-        {f >= fD && <Caja texto="MÁS DURO" k={(f - fD) / 6} color={K.verde} tam={100} />}
+        {f >= fD && <Caja texto="MÁS INTENSIDAD" k={(f - fD) / 6} color={K.verde} tam={100} />}
       </AbsoluteFill>
     );
   }
@@ -29,8 +29,8 @@ export const PCausa: React.FC<P> = ({ d, pal }) => {
       <FondoInfo />
       {pista(620, "MÚSCULO", K.verde, 0.9 * sv(tramo(f, fR, fS + 6)), tramo(f, fR, fR + 4))}
       {pista(940, "TENDÓN", K.amar, 0.3 * sv(tramo(f, fR + 6, d)), tramo(f, fR + 4, fR + 8))}
-      <Pildora x={760} y={560} texto="SEMANAS" color={K.verde} k={(f - fS) / 6} tam={54} />
-      <Pildora x={760} y={880} texto="MESES" color={K.amar} k={(f - fM) / 6} tam={54} />
+      <Pildora x={820} y={830} texto="MÁS RÁPIDO" color={K.verde} k={(f - fM) / 6} tam={54} />
+      <Pildora x={820} y={1150} texto="MÁS LENTO" color={K.amar} k={(f - fS) / 6} tam={54} />
     </AbsoluteFill>
   );
 };

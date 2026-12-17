@@ -52,13 +52,22 @@ export const PReglas: React.FC<P> = ({ d, pal }) => {
 };
 
 export const PCta: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fM = pal("mándaselo") ?? Math.round(d * 0.3);
+  const f = useCurrentFrame(), fM = pal("mándaselo") ?? Math.round(d * 0.35);
   if (f >= d - 12) return <EscenaF0 f={0} circulos={1} rotulo="CALIENTAS" />; // la repetición enlaza con el F0
+  if (f >= fM + 20) return <AbsoluteFill><FondoInfo /><HojaEnviar k={(f - fM - 20) / 14} para="Al que estira mucho y entrena poco" /></AbsoluteFill>;
+  const R: [string, string][] = [["Una sola cosa más cada vez", "más días o más duro, no las dos"], ["Antebrazo lento, mancuerna ligera", "muñeca arriba, abajo y girando · 3 × 15 · 2–3 veces/semana"], ["¿2 semanas y no mejora? Fisio", "chasquido con moratón o sin fuerza: médico ya"]];
   return (
     <AbsoluteFill>
       <FondoInfo />
-      <Guardar k={f < fM ? (f + 4) / 10 : 1 - (f - fM) / 6} y={560} />
-      <HojaEnviar k={(f - fM) / 18} para="Al que estira mucho y entrena poco" />
+      <div style={{ position: "absolute", top: 470, width: 1080, textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 100, color: "#fff" }}>MAÑANA</div>
+      <div style={{ position: "absolute", left: 80, right: 80, top: 640, display: "flex", flexDirection: "column", gap: 44 }}>
+        {R.map(([a, b], i) => <div key={i} style={{ opacity: Math.min(1, Math.max(0, (f - i * 4) / 6)) }}>
+          <div style={{ fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 58, lineHeight: 1.05, color: "#fff" }}>{i + 1} · {a}</div>
+          <div style={{ fontFamily: "Figtree", fontWeight: 700, fontSize: 42, lineHeight: 1.15, color: "#C9D1DC", marginTop: 8 }}>{b}</div>
+        </div>)}
+      </div>
+      <div style={{ position: "absolute", top: 1320, width: 1080, textAlign: "center" }}><Guardar k={(f + 4) / 10} y={0} /></div>
+      <div style={{ position: "absolute", top: 1640, width: 1080, textAlign: "center", fontFamily: "Figtree", fontWeight: 700, fontSize: 34, color: "#8A94A4" }}>No sustituye a un fisio · @ultimo.pegue</div>
     </AbsoluteFill>
   );
 };
