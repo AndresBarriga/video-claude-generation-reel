@@ -62,12 +62,13 @@
   {
    "tipo": "texto",
    "visual": "pasos",
-   "texto": "Uno: pie de canto exterior. Dos: gira la rodilla hacia abajo: el drop knee. Tres: empuja con el otro pie, y la cadera se pega a la pared.",
+   "texto": "Uno: pie de canto exterior. Dos: gira la rodilla hacia abajo: el drop knee. Tres: empuja con el otro pie. Así mantienes la tensión, la cadera se pega a la pared y llegas más alto.",
    "claves": [
     "canto",
     "drop",
     "knee.",
-    "pega"
+    "tensión,",
+    "alto."
    ],
    "cierra": [
     "L2"
