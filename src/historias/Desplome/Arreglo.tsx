@@ -19,7 +19,7 @@ export const Pasos: React.FC<P> = ({ d, pal }) => {
   return (
     <>
       <Svg>
-        <Cam z={1.08} cx={c.h.x} cy={c.h.y - 160}>
+        <Cam z={1.08 + 0.32 * sale((f - t2 + 4) / 16) * (1 - sale((f - t3 - 6) / 16))} cx={c.h.x + 70 * sale((f - t2) / 16)} cy={c.h.y - 160 + 260 * sale((f - t2) / 16) * (1 - sale((f - t3 - 6) / 16))}>
           <Pared presas={PRESAS} />
           <Objetivo f={f} />
           <Fermin x={c.h.x} y={c.h.y} s={1.15} pose={c.pose} cara="esfuerzo" mira={0} tinteBrazos={paso < 2.9 ? rojo : undefined} cuerdaX={c.h.x + 10} sombra />
@@ -28,6 +28,7 @@ export const Pasos: React.FC<P> = ({ d, pal }) => {
           {n === 3 && <><Empuje a={FI} b={{ x: FI.x - 150, y: FI.y + 40 }} k={(kn - 4) / 14} /><Empuje a={FD} b={{ x: FD.x + 130, y: FD.y + 20 }} k={(kn - 4) / 14} /></>}
         </Cam>
         <Lateral x={50} y={1120} s={0.95} cerca={c.cerca} />
+        {c.corte > 0 && <rect width={1080} height={1920} fill="#fff" opacity={0.85 * c.corte} />}
       </Svg>
       <Contador n={n} txt={txt} k={kn + 2} />
     </>

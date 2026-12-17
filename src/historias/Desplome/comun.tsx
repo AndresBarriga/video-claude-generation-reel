@@ -12,12 +12,12 @@ export { Svg, Cam, Pared, Titular, Etiqueta, Anillo, Polvo, COL, T, c01, cl, pop
 export const S = 1.15;
 /** Cadera colgando (H) y cadera con drop knee (H2: más arriba y más cerca de la presa). */
 export const H: Pt = { x: 640, y: 1330 };
-export const H2: Pt = { x: 680, y: 1130 };
+export const H2: Pt = { x: 680, y: 1220 };
 const en = (q: Pt, h = H): Pt => ({ x: h.x + q.x * S, y: h.y + q.y * S });
 /** Presas (escena): MD mano derecha · OBJ objetivo amarillo · pies bajos · FD pie alto del drop knee · FI pie de oposición. */
-export const MD = en({ x: 150, y: -400 }), OBJ = en({ x: -115, y: -564 });
+export const MD = en({ x: 150, y: -400 }), OBJ = en({ x: -110, y: -480 });
 export const PIL = en({ x: -90, y: 240 }), PDL = en({ x: 90, y: 240 });
-export const FD = en({ x: 185, y: -214 }), FI = en({ x: -95, y: -4 });
+export const FD = en({ x: 205, y: -46 }), FI = en({ x: -95, y: -4 });
 export const PRESAS = [
   { p: MD, r: 34, c: COL.verde }, { p: { x: PIL.x, y: PIL.y + 28 }, r: 26, c: COL.gris }, { p: { x: PDL.x, y: PDL.y + 28 }, r: 26, c: COL.gris },
   { p: { x: FD.x + 4, y: FD.y + 30 }, r: 30, c: COL.verde }, { p: { x: FI.x - 6, y: FI.y + 30 }, r: 28, c: COL.verde },
@@ -41,12 +41,14 @@ export const cuerpo = (paso: number, llega = 0, tiembla = 0) => {
   const pieD = lpt(PDL, FD, sale(p1)), pieI = lpt(PIL, FI, sale(p3));
   const quiere = { x: OBJ.x - 10, y: OBJ.y + 115 + tiembla }; // la mano tira hacia la presa
   const manoI = lpt(quiere, OBJ, llega);
-  const pose = poseDesde(h, { manoI, manoD: MD, pieI, pieD }, { dropD: sale(p2), inclina: -9 * sale(p2), mira: 0 });
+  // el drop knee es un CORTE, no un fundido: interpolar la rodilla de fuera a dentro la hace doblarse al revés
+  const dk = p2 >= 0.5 ? 1 : 0;
+  const pose = poseDesde(h, { manoI, manoD: MD, pieI, pieD }, { dropD: dk, inclina: -12 * dk, mira: 0 });
   // rodilla derecha en escena (para señalarla), con el mismo IK que el muñeco
   const loc = { x: (pieD.x - h.x) / S, y: (pieD.y - h.y) / S }, cD = { x: MED.caderaX, y: 4 };
-  const ja = ik(cD, loc, MED.pierna1, MED.pierna2, -1).j, jb = ik(cD, loc, MED.pierna1, MED.pierna2, 1).j, dk = sale(p2);
+  const ja = ik(cD, loc, MED.pierna1, MED.pierna2, -1).j, jb = ik(cD, loc, MED.pierna1, MED.pierna2, 1).j;
   const rodilla = { x: h.x + (ja.x + (jb.x - ja.x) * dk) * S, y: h.y + (ja.y + (jb.y - ja.y) * dk) * S };
-  return { h, pose, cerca: 0.45 * p2 + 0.55 * p3, rodilla };
+  return { h, pose, cerca: 0.45 * p2 + 0.55 * p3, rodilla, corte: Math.max(0, 1 - Math.abs(p2 - 0.5) * 6) };
 };
 
 /** Vista DE LADO (recuadro): pared desplomada, Fermín en perfil y la distancia cadera–pared. `cerca` 0–1. `ang` desplome en grados. */
