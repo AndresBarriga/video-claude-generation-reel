@@ -6,9 +6,9 @@ import { Subtitulos } from "../../Subtitulos";
 import { Grano } from "../../piezas/Grano";
 import { Sonidos } from "../../Sonidos";
 import { C, type P } from "./comun";
-import { PRefugio, PPromesa, PArco, PCueva, PReglas, PMaterial, PCierre } from "./Escenas";
+import { PRefugio, PPromesa, PArco, PCaso, PReglas, PVuelta, PCierre } from "./Escenas";
 
-const ESCENAS: Record<string, React.FC<P>> = { refugio: PRefugio, promesa: PPromesa, arco: PArco, cueva: PCueva, reglas: PReglas, material: PMaterial, cierre: PCierre };
+const ESCENAS: Record<string, React.FC<P>> = { refugio: PRefugio, promesa: PPromesa, arco: PArco, caso: PCaso, reglas: PReglas, vuelta: PVuelta, cierre: PCierre };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 
 export const Tormenta: React.FC<{ datos: Datos }> = ({ datos }) => {

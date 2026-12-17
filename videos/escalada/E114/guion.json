@@ -8,24 +8,24 @@
   "fuentes": [
     "BMC, How to survive when lightning strikes: refugiarse bajo un techo o en una cueva es peligroso, el rayo salta el hueco entre la roca de arriba y el suelo; no empezar a rapelar con la cuerda mojada.",
     "American Alpine Club, Lightning Hazards to Mountaineers: el techo actúa como «spark gap»; el camino más corto puede ir del borde a través del cuerpo.",
-    "NWS (lightning-outdoors, parks): no refugiarse bajo techos de roca ni en bocas de cueva; refugiarse al primer trueno.",
-    "NWS, Lightning Myths: el metal no influye en dónde cae el rayo (altura, forma y aislamiento sí).",
-    "NOLS (Gookin) / National Geographic: el rayo cae más en puntos altos, árboles aislados y cuevas; viaja por cuerdas mojadas."
+    "AAC Accidents 2004, «Lightning, Poor Position—Late Start, Grand Teton»: 26-jul-2003, un rayo mató a Erica Summers (27) e hirió a siete escaladores, cinco de gravedad.",
+    "NWS lightning-tips: «Never use a cliff or rocky overhang for shelter»; fuera no hay sitio seguro: edificio cerrado o vehículo de techo rígido; el terreno bajo solo reduce el riesgo.",
+    "NWS lightning-outdoors: si oyes trueno, estás a su alcance; en grupo, separarse; esperar al menos 30 min tras el último trueno."
   ],
   "cola": 2.0,
   "bucles": {
-    "L1": "¿por qué es el peor sitio?",
-    "L2": "¿qué error con el material?",
-    "L3": "¿entonces qué hago?"
+    "L1": "¿por qué es el peor refugio?",
+    "L2": "¿qué error al dejar de llover?",
+    "L3": "¿entonces dónde me meto?"
   },
   "escenas": [
     {
       "tipo": "gancho",
       "visual": "refugio",
-      "texto": "Truena, y corres a meterte debajo del techo. Es justo el peor sitio.",
+      "texto": "Truena, y corres a meterte debajo del techo de roca. Es justo el peor sitio.",
       "claves": [
         "Truena,",
-        "techo.",
+        "roca.",
         "peor"
       ],
       "abre": [
@@ -35,10 +35,10 @@
     {
       "tipo": "texto",
       "visual": "promesa",
-      "texto": "Y al final, el error que casi todos cometen con el material.",
+      "texto": "Y al final, el error que casi todos cometen cuando deja de llover.",
       "claves": [
         "final,",
-        "material."
+        "llover."
       ],
       "abre": [
         "L2"
@@ -47,12 +47,13 @@
     {
       "tipo": "texto",
       "visual": "arco",
-      "texto": "Si el rayo cae en la pared, la corriente baja por la roca y salta del borde del techo al suelo. Y el camino más corto… eres tú.",
+      "texto": "Si un rayo alcanza la pared, la corriente puede recorrer la roca y saltar por el aire hasta ti. Debajo del techo no estás protegido.",
       "claves": [
         "pared,",
         "roca",
-        "salta",
-        "tú."
+        "saltar",
+        "ti.",
+        "protegido."
       ],
       "cierra": [
         "L1"
@@ -60,46 +61,51 @@
       "abre": [
         "L3"
       ],
-      "cambio": "corte lateral: la corriente baja por la roca y salta del borde",
-      "pausa": 0.4
+      "cambio": "corte: rayo en la cima → corriente por la roca → salto del borde a él",
+      "pausa": 0.3
     },
     {
       "tipo": "texto",
-      "visual": "cueva",
-      "texto": "Lo mismo en la entrada de una cueva.",
+      "visual": "caso",
+      "texto": "Y no se queda en uno: en el Grand Teton, un solo rayo mató a una escaladora e hirió a siete más. Por eso, separaos.",
       "claves": [
-        "cueva."
-      ]
+        "Teton,",
+        "mató",
+        "siete",
+        "separaos."
+      ],
+      "cambio": "arista con cordadas: la corriente baja y las va alcanzando; contador; se separan"
     },
     {
       "tipo": "texto",
       "visual": "reglas",
-      "texto": "Lo que sí: al primer trueno, bajad. Lejos de techos, crestas y árboles sueltos. Y recoged la cuerda: mojada, conduce.",
+      "texto": "Si oyes un trueno, ya estás a su alcance. Deja la vía y vete a un coche o a un edificio. Si no llegas, a terreno menos expuesto: lejos de crestas, árboles sueltos y paredes.",
       "claves": [
         "trueno,",
-        "techos,",
-        "cuerda:",
-        "conduce."
+        "alcance.",
+        "coche",
+        "llegas,",
+        "paredes."
       ],
       "cierra": [
         "L3"
       ],
-      "cambio": "tres reglas con icono, una por frase"
+      "cambio": "coche ✓ SEGURO / terreno bajo ~ MENOS RIESGO"
     },
     {
       "tipo": "texto",
-      "visual": "material",
-      "texto": "¿Y el material? El metal no atrae el rayo. No pierdas tiempo quitándotelo: lo que importa es dónde estás.",
+      "visual": "vuelta",
+      "texto": "¿Y cuando para de llover? La tormenta todavía puede alcanzarte. Espera media hora desde el último trueno antes de volver a escalar.",
       "claves": [
-        "material?",
-        "atrae",
-        "tiempo",
-        "estás."
+        "llover?",
+        "alcanzarte.",
+        "media",
+        "escalar."
       ],
       "cierra": [
         "L2"
       ],
-      "cambio": "se quita las cintas a toda prisa → ✗ gigante en «atrae» → mapa de dónde estás"
+      "cambio": "sale el sol, vuelven a la pared → ✗ → reloj 30:00"
     },
     {
       "tipo": "cta",

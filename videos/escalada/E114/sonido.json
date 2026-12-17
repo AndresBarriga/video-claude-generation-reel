@@ -1,18 +1,134 @@
 {
-  "bajoVoz": 0.4,
-  "efectos": [
-    { "nombre": "musica", "inicio": { "escena": 0 }, "fin": { "escena": "cierre", "final": true }, "volumen": 0.09, "bucle": true, "fundido": [0.05, 0.8] },
-    { "nombre": "viento", "inicio": { "escena": 0 }, "fin": { "escena": "reglas" }, "volumen": 0.25, "bucle": true, "fundido": [0.05, 0.4] },
-    { "nombre": "golpe", "inicio": { "escena": "refugio" }, "duracion": 0.6, "volumen": 0.55, "ignoraSilencio": true },
-    { "nombre": "golpe", "inicio": { "escena": "refugio", "palabra": "peor" }, "duracion": 0.5, "volumen": 0.45 },
-    { "nombre": "clic", "inicio": { "escena": "promesa", "palabra": "material." }, "duracion": 0.3, "volumen": 0.45 },
-    { "nombre": "golpe", "inicio": { "escena": "arco", "palabra": "pared," }, "duracion": 0.6, "volumen": 0.5 },
-    { "nombre": "zas", "inicio": { "escena": "arco", "palabra": "salta" }, "duracion": 0.4, "volumen": 0.45 },
-    { "nombre": "zas", "inicio": { "escena": "cueva" }, "duracion": 0.4, "volumen": 0.4 },
-    { "nombre": "clic", "inicio": { "escena": "reglas", "palabra": "trueno," }, "duracion": 0.3, "volumen": 0.45 },
-    { "nombre": "clic", "inicio": { "escena": "reglas", "palabra": "techos," }, "duracion": 0.3, "volumen": 0.45 },
-    { "nombre": "clic", "inicio": { "escena": "reglas", "palabra": "cuerda:" }, "duracion": 0.3, "volumen": 0.45 },
-    { "nombre": "golpe", "inicio": { "escena": "material", "palabra": "atrae" }, "duracion": 0.5, "volumen": 0.45 },
-    { "nombre": "zas", "inicio": { "escena": "cierre" }, "duracion": 0.4, "volumen": 0.4 }
-  ]
+ "bajoVoz": 0.4,
+ "efectos": [
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "cierre",
+    "final": true
+   },
+   "volumen": 0.09,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.8
+   ]
+  },
+  {
+   "nombre": "viento",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "vuelta"
+   },
+   "volumen": 0.25,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.4
+   ]
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "refugio"
+   },
+   "duracion": 0.6,
+   "volumen": 0.55,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "refugio",
+    "palabra": "peor"
+   },
+   "duracion": 0.5,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "promesa",
+    "palabra": "llover."
+   },
+   "duracion": 0.3,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "arco",
+    "palabra": "pared,"
+   },
+   "duracion": 0.6,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "arco",
+    "palabra": "saltar"
+   },
+   "duracion": 0.4,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "caso",
+    "palabra": "mató"
+   },
+   "duracion": 0.4,
+   "volumen": 0.4
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "reglas",
+    "palabra": "trueno,"
+   },
+   "duracion": 0.3,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "reglas",
+    "palabra": "coche"
+   },
+   "duracion": 0.3,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "reglas",
+    "palabra": "llegas,"
+   },
+   "duracion": 0.3,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "vuelta",
+    "palabra": "alcanzarte."
+   },
+   "duracion": 0.5,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cierre"
+   },
+   "duracion": 0.4,
+   "volumen": 0.4
+  }
+ ]
 }

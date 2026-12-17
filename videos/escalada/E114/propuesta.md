@@ -60,3 +60,6 @@ Skip 26–31 %. % visto 45–55 %. Seguidores 3–5/1K a 7 días. Envíos altos 
 ## Crítico (17-dic)
 Sin obligatorias. Aplicado: «vete al coche» antes de «terreno bajo» (NWS: fuera no hay sitio seguro); «techo de roca» en vez de «del sector»; F0 sin pregunta escrita; caso B «del mismo grupo» (AAC: un grupo de 13).
 Duración estimada ~47 s.
+
+## Revisión externa (17-dic, Andrés de acuerdo = OK puerta 1 con cambios)
+Arco: «la corriente puede recorrer la roca y saltar por el aire hasta ti. Debajo del techo no estás protegido» (fuera «el camino más corto eres tú»). Reglas: jerarquía coche/edificio = seguro; terreno menos expuesto = solo menos riesgo, separado visualmente. Fuera la cuerda mojada de la voz (va al pie). Final: «La tormenta todavía puede alcanzarte. Espera media hora desde el último trueno antes de volver a escalar». Pie: la regla de los 30 s estima distancia, no dice si estás a salvo. Duración ~50 s, se acepta: precisión antes que segundos. Predicciones = hipótesis.
