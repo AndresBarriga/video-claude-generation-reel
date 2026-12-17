@@ -66,3 +66,17 @@ Arco: «la corriente puede recorrer la roca y saltar por el aire hasta ti. Debaj
 
 ## Análisis del borrador v2 (17-dic, a petición de Andrés) → propuesta v3
 Problemas: (1) Grand Teton es una arista, no un techo: rompe el hilo; sustituir por Half Dome (sept-2023, refugiados en una cueva en la cima, el rayo les alcanzó dentro varias veces; SF Chronicle vía Advnture). (2) Estático: 5–9 s (misma imagen + chip), 25–36 s (11 s de rótulos largos sobre un coche quieto = lista con explicación, motivo de caída), 44–50 s. (3) «Volver a escalar» no aplica: con roca mojada casi nadie vuelve a escalar; el error real y propio del escalador es **volver a por el material** (Phil Broscovak, Vedauwoo 13-ago-2005: volvió a la pared a por su material, el rayo cayó a centímetros de su cabeza; lesión cerebral; Climbing.com). (4) Matiz DAV/Lacrux: cuevas grandes con ≥1,5 m de distancia a la pared se aceptan en Alpes; lo peligroso es techo bajo, boca de cueva y pegarse a la roca → el F0 los pone pegados a la pared bajo la parte baja del techo.
+
+## Propuesta v3 (17-dic, corta, ~32 s) — puerta 1
+Mensaje: con truenos, ni bajo el techo ni a por el material. Fuera cuevas (Andrés: no es lo mismo; Lacrux acepta cuevas grandes con distancia) y Grand Teton (arista). Vídeo de alcance (rara vez le pasa en su próxima sesión): se hace sabiéndolo.
+| s | Imagen | Voz | Bucle |
+|---|---|---|---|
+| 0 | Pegados a la pared bajo la parte baja del techo, lluvia, destello; «EL PEOR REFUGIO» | Truena, y te metes debajo del techo de roca. Es justo el peor sitio. | abre L1 |
+| 4 | Rayo lejano; el guía con la cuerda al hombro | Y al final, el error que casi le cuesta la vida a un guía. | abre L2 |
+| 7 | Rayo en la pared, corriente por la roca, salta del borde al suelo, ellos en medio | Si un rayo da en la pared, la corriente baja por la roca y salta del borde al suelo. Y tú estás en medio. | cierra L1 · abre L3 |
+| 14 | Salen corriendo, bajan por el sendero al coche, se separan (rótulo pequeño «fuera no hay sitio seguro») | Lo que sí: sal de debajo, lejos de la pared, y al coche. Y separaos. | cierra L3 |
+| 20 | Broscovak: pone a salvo a los chicos, vuelve a la pared, rapela… rayo a centímetros | En 2005, un guía puso a salvo a los chicos… y volvió a la pared a por su material. El rayo cayó a centímetros de su cabeza. | |
+| 27 | Reloj 30:00 sobre las cintas en la pared | Ni a por las cintas: media hora desde el último trueno. | cierra L2 |
+| 31 | Techo tachado → F0 | Mándaselo a tu compañero de cordada. | bucle |
+Fuentes nuevas: Climbing.com «Learn This: Laws of Lightning» (Phil Broscovak, Edward's Crack, Vedauwoo, 13-ago-2005; lesión cerebral). AAC «Lightning Hazards» (spark gap). NWS (30 min; separarse; no techos de roca; coche/edificio).
+Corrección de Claude (17-dic): Fermín NO es historia, es técnica (la puerta). Lo que convierte: técnica y seguridad de la próxima sesión.
