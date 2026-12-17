@@ -44,7 +44,8 @@ export const PArco: React.FC<P> = ({ d, pal }) => {
   const kC = tramo(f, fRo - 6, fS), salta = f >= fS, yo = f >= fT;
   const z = 1 + 0.25 * sv(tramo(f, fS, fT + 10));
   return (
-    <AbsoluteFill style={{ transform: `scale(${z})`, transformOrigin: `${(LABIO.x + 80) / 10.8}% ${(LABIO.y + 120) / 19.2}%` }}>
+    <AbsoluteFill>
+     <AbsoluteFill style={{ transform: `scale(${z})`, transformOrigin: `${(LABIO.x + 80) / 10.8}% ${(LABIO.y + 120) / 19.2}%` }}>
       <Pantalla>
         <Cielo flash={destello(f, fR) + destello(f, fS) * 0.6} />
         {f >= fR && <Rayo x0={CIMA.x - 80} y0={-30} x1={CIMA.x} y1={CIMA.y} k={tramo(f, fR, fR + 3)} />}
@@ -55,6 +56,7 @@ export const PArco: React.FC<P> = ({ d, pal }) => {
         {salta && <g opacity={0.6 + 0.4 * Math.sin(f * 1.7)}><Rayo x0={LABIO.x + 4} y0={LABIO.y + 6} x1={540} y1={SUELO - 150} k={tramo(f, fS, fS + 3)} w={10} seed={7} /><Rayo x0={540} y0={SUELO - 90} x1={580} y1={SUELO} k={tramo(f, fS + 2, fS + 5)} w={10} seed={9} /></g>}
         {yo && <circle cx={550} cy={SUELO - 120} r={120 + 10 * Math.sin(f / 2)} fill="none" stroke="#E5484D" strokeWidth={12} />}
       </Pantalla>
+     </AbsoluteFill>
       <Etiqueta texto={yo ? "EL CAMINO MÁS CORTO: TÚ" : salta ? "SALTA DEL BORDE AL SUELO" : "LA CORRIENTE BAJA POR LA ROCA"} top={300} tam={72} desde={yo ? fT : salta ? fS : fRo - 6} />
     </AbsoluteFill>
   );
