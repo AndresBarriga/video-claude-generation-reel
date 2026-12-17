@@ -157,9 +157,9 @@ export const BrazoLupa: React.FC<{ fibras: number; grosor: number; tira: number;
           return <path key={i} d={`M${LX - 178} ${y} q60 ${w} 120 0 t120 0 t66 0`} stroke="#C7A877" strokeWidth={Math.max(3, 8 - n * 0.25)} fill="none" strokeLinecap="round" />;
         })}
       </g>
-      <text x={LX - 115} y={LY + 150} textAnchor="middle" fontFamily="Bricolage Grotesque" fontWeight={800} fontSize={28} fill="#2A3346">HUESO</text>
-      <text x={LX} y={LY + 150} textAnchor="middle" fontFamily="Bricolage Grotesque" fontWeight={800} fontSize={28} fill={K.amar}>TENDÓN</text>
-      <text x={LX + 125} y={LY + 150} textAnchor="middle" fontFamily="Bricolage Grotesque" fontWeight={800} fontSize={28} fill="#fff">MÚSCULO</text>
+      <text x={LX - 125} y={LY + 120} textAnchor="middle" fontFamily="Bricolage Grotesque" fontWeight={800} fontSize={24} fill="#fff">HUESO</text>
+      <text x={LX} y={LY + 165} textAnchor="middle" fontFamily="Bricolage Grotesque" fontWeight={800} fontSize={26} fill={K.amar}>TENDÓN</text>
+      <text x={LX + 150} y={LY + 120} textAnchor="middle" fontFamily="Bricolage Grotesque" fontWeight={800} fontSize={24} fill="#fff">MÚSCULO</text>
     </svg>
   );
 };
