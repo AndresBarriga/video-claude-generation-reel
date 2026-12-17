@@ -37,9 +37,11 @@ export type PropsNovato = {
   /** cuerda naranja al arnés desde arriba */ cuerda?: boolean;
   /** colores en rojo/verde sobre un brazo o pierna (barra de esfuerzo) */ tinteBrazoI?: string;
   /** x (escena) donde termina la cuerda por arriba; por defecto, vertical */ cuerdaX?: number;
+  /** drop knee de la pierna derecha 0–1: la rodilla cae hacia abajo y dentro, el pie se pone de canto exterior */ dropD?: number;
+  /** tinte sobre los DOS antebrazos (brazos cargados) */ tinteBrazos?: string;
 };
 
-export const Novato: React.FC<PropsNovato> = ({ x, y, s = 1, aspecto: a, manoI, manoD, pieI, pieD, inclina = 0, mira = 0, cara = "normal", banderaI, cuerda = true, tinteBrazoI, cuerdaX }) => {
+export const Novato: React.FC<PropsNovato> = ({ x, y, s = 1, aspecto: a, manoI, manoD, pieI, pieD, inclina = 0, mira = 0, cara = "normal", banderaI, cuerda = true, tinteBrazoI, cuerdaX, dropD = 0, tinteBrazos }) => {
   const id = "nv" + useId().replace(/[^a-zA-Z0-9]/g, "");
   const loc = (p: Pt): Pt => ({ x: (p.x - x) / s, y: (p.y - y) / s });
   const r = (inclina * Math.PI) / 180;
@@ -48,24 +50,28 @@ export const Novato: React.FC<PropsNovato> = ({ x, y, s = 1, aspecto: a, manoI, 
   const cab = rot({ x: 0, y: MED.cabezaY });
   const cI = { x: -MED.caderaX, y: 4 }, cD = { x: MED.caderaX, y: 4 };
   const bI = ik(hI, loc(manoI), MED.brazo1, MED.brazo2, -1), bD = ik(hD, loc(manoD), MED.brazo1, MED.brazo2, 1);
-  const pI = ik(cI, loc(pieI), MED.pierna1, MED.pierna2, banderaI ? -1 : 1), pD = ik(cD, loc(pieD), MED.pierna1, MED.pierna2, -1);
+  const pI = ik(cI, loc(pieI), MED.pierna1, MED.pierna2, banderaI ? -1 : 1), pD0 = ik(cD, loc(pieD), MED.pierna1, MED.pierna2, -1);
+  const pDd = dropD > 0 ? ik(cD, loc(pieD), MED.pierna1, MED.pierna2, 1) : pD0, dk = Math.max(0, Math.min(1, dropD));
+  const pD = { j: { x: pD0.j.x + (pDd.j.x - pD0.j.x) * dk, y: pD0.j.y + (pDd.j.y - pD0.j.y) * dk }, fin: pD0.fin };
   const st = (w: number, col: string) => ({ stroke: col, strokeWidth: w, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, fill: "none" });
   const L = (...p: Pt[]) => "M" + p.map((q) => `${q.x} ${q.y}`).join(" L");
   const mid = (p: Pt, q: Pt, t: number) => ({ x: p.x + (q.x - p.x) * t, y: p.y + (q.y - p.y) * t });
 
-  const pierna = (c: Pt, k: { j: Pt; fin: Pt }, lado: number) => (
+  const pierna = (c: Pt, k: { j: Pt; fin: Pt }, lado: number, canto = 0) => (
     <g>
       <path d={L(c, k.j, k.fin)} {...st(50, a.pantalon)} />
       {/* talón del pie de gato visto desde atrás + calcetín */}
       <circle cx={k.fin.x} cy={k.fin.y - 6} r={20} fill={a.calcetin ?? "#E9E4D8"} />
-      <ellipse cx={k.fin.x + lado * 4} cy={k.fin.y + 14} rx={26} ry={20} fill={PIE} />
-      <ellipse cx={k.fin.x + lado * 4} cy={k.fin.y + 22} rx={22} ry={8} fill="#B4553C" opacity={0.9} />
+      <g transform={`rotate(${canto * -55} ${k.fin.x} ${k.fin.y})`}>
+        <ellipse cx={k.fin.x + lado * 4} cy={k.fin.y + 14} rx={26} ry={20} fill={PIE} />
+        <ellipse cx={k.fin.x + lado * 4} cy={k.fin.y + 22} rx={22} ry={8} fill="#B4553C" opacity={0.9} />
+      </g>
     </g>
   );
   const brazo = (h: Pt, k: { j: Pt; fin: Pt }, tinte?: string) => (
     <g>
       <path d={L(h, k.j, k.fin)} {...st(38, a.piel)} />
-      {tinte && <path d={L(k.j, k.fin)} {...st(38, tinte)} opacity={0.75} />}
+      {(tinte || tinteBrazos) && <path d={L(k.j, k.fin)} {...st(38, (tinte || tinteBrazos) as string)} opacity={0.75} />}
       <path d={L(h, mid(h, k.j, 0.55))} {...st(46, a.camiseta)} />
       <circle cx={k.fin.x} cy={k.fin.y} r={24} fill={a.piel} />
       <path d={`M${k.fin.x - 16} ${k.fin.y - 10} q16 -14 32 0`} {...st(5, a.pielSombra)} />
@@ -106,7 +112,7 @@ export const Novato: React.FC<PropsNovato> = ({ x, y, s = 1, aspecto: a, manoI, 
       {brazo(hI, bI, tinteBrazoI)}
       {brazo(hD, bD)}
       {!banderaI && pierna(cI, pI, -1)}
-      {pierna(cD, pD, 1)}
+      {pierna(cD, pD, 1, dk)}
       {/* tronco */}
       <g transform={`rotate(${inclina})`}>
         <path d={`M-74 -206 Q0 -226 74 -206 L66 -40 Q62 12 0 14 Q-62 12 -66 -40 Z`} fill={a.camiseta} />

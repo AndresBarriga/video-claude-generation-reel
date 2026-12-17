@@ -12,7 +12,7 @@ import type { Cara } from "./Escalador";
 
 export const FERMIN: AspectoNovato = { camiseta: "#3E6FB0", camisetaSombra: "#2C5288", pantalon: "#4B4F57", piel: "#E9B990", pielSombra: "#C9926A", pelo: "#5A3A22", peinado: "revuelto", gafas: true, calcetin: "#E2533F" };
 
-export type PoseFermin = { manoI: Pt; manoD: Pt; pieI: Pt; pieD: Pt; inclina: number; mira: number; banderaI?: boolean };
+export type PoseFermin = { manoI: Pt; manoD: Pt; pieI: Pt; pieD: Pt; inclina: number; mira: number; banderaI?: boolean; dropD?: number };
 
 /** Poses (relativas a la cadera). Las presas de la vía de E83 cuadran con «puerta» en H y con «bandera» en H + (-50, -45) (s = 1). */
 type Nombres = "colgado" | "agarre" | "puerta" | "bandera" | "rockOver" | "rockOverArriba";
@@ -37,7 +37,7 @@ const lpt = (a: Pt, b: Pt, t: number): Pt => ({ x: lp(a.x, b.x, t), y: lp(a.y, b
 /** Mezcla dos poses (t 0–1). La bandera cambia de capa a mitad de camino. */
 export const mezclaPose = (a: PoseFermin, b: PoseFermin, t: number): PoseFermin => ({
   manoI: lpt(a.manoI, b.manoI, t), manoD: lpt(a.manoD, b.manoD, t), pieI: lpt(a.pieI, b.pieI, t), pieD: lpt(a.pieD, b.pieD, t),
-  inclina: lp(a.inclina, b.inclina, t), mira: lp(a.mira, b.mira, t), banderaI: t < 0.5 ? a.banderaI : b.banderaI,
+  inclina: lp(a.inclina, b.inclina, t), mira: lp(a.mira, b.mira, t), banderaI: t < 0.5 ? a.banderaI : b.banderaI, dropD: lp(a.dropD ?? 0, b.dropD ?? 0, t),
 });
 /** Manos y pies de una pose, en coordenadas de escena. */
 export const enEscena = (p: PoseFermin, x: number, y: number, s: number) => {
@@ -63,7 +63,8 @@ export const Fermin: React.FC<{
   /** puerta 0–1 */ abre?: number; cara?: Cara; mira?: number; cuerda?: boolean; cuerdaX?: number;
   /** sombra del cuerpo sobre la pared (se separa al abrirse) */ sombra?: boolean;
   /** ropa (por defecto la de siempre; las versiones nuevas de un vídeo pueden cambiarla) */ aspecto?: AspectoNovato;
-}> = ({ x, y, s = 1, pose = "agarre", poseB, t = 0, abre = 0, cara = "normal", mira, cuerda = true, cuerdaX, sombra = true, aspecto = FERMIN }) => {
+  /** tinte de esfuerzo sobre los dos antebrazos */ tinteBrazos?: string;
+}> = ({ x, y, s = 1, pose = "agarre", poseB, t = 0, abre = 0, cara = "normal", mira, cuerda = true, cuerdaX, sombra = true, aspecto = FERMIN, tinteBrazos }) => {
   const A = typeof pose === "string" ? POSES_FERMIN[pose] : pose;
   const P = poseB ? mezclaPose(A, typeof poseB === "string" ? POSES_FERMIN[poseB] : poseB, t) : A;
   const w = enEscena(P, x, y, s);
@@ -71,10 +72,10 @@ export const Fermin: React.FC<{
   return (
     <g>
       {sombra && <g transform={`translate(${hx} 0) scale(${c} 1) translate(${-hx} 0) translate(${-(14 + abre * 90) * s} ${16 * s})`} style={{ filter: "brightness(0)" }} opacity={0.1}>
-        <Novato x={x} y={y} s={s} aspecto={aspecto} manoI={w.manoI} manoD={w.manoD} pieI={w.pieI} pieD={w.pieD} inclina={P.inclina} mira={0} banderaI={P.banderaI} cuerda={false} />
+        <Novato x={x} y={y} s={s} aspecto={aspecto} manoI={w.manoI} manoD={w.manoD} pieI={w.pieI} pieD={w.pieD} inclina={P.inclina} mira={0} banderaI={P.banderaI} dropD={P.dropD} cuerda={false} />
       </g>}
       <g transform={`translate(${hx} 0) scale(${c} 1) translate(${-hx} 0)`}>
-        <Novato x={x} y={y} s={s} aspecto={aspecto} manoI={w.manoI} manoD={w.manoD} pieI={w.pieI} pieD={w.pieD} inclina={P.inclina} mira={mira ?? P.mira} cara={cara} banderaI={P.banderaI} cuerda={cuerda} cuerdaX={cuerdaX} />
+        <Novato x={x} y={y} s={s} aspecto={aspecto} manoI={w.manoI} manoD={w.manoD} pieI={w.pieI} pieD={w.pieD} inclina={P.inclina} mira={mira ?? P.mira} cara={cara} banderaI={P.banderaI} dropD={P.dropD} cuerda={cuerda} cuerdaX={cuerdaX} tinteBrazos={tinteBrazos} />
       </g>
     </g>
   );

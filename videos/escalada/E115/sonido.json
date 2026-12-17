@@ -1,0 +1,14 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  { "nombre": "musica", "inicio": { "escena": 0 }, "fin": { "escena": "cierre", "final": true }, "volumen": 0.16, "bucle": true, "fundido": [0.05, 0.8] },
+  { "nombre": "golpe", "inicio": { "escena": "abre", "palabra": "cadera.", "mas": 0.05 }, "duracion": 0.6, "volumen": 0.6, "ignoraSilencio": true },
+  { "nombre": "clic", "inicio": { "escena": "promesa", "palabra": "final,", "mas": 0.05 }, "duracion": 0.3, "volumen": 0.5, "ignoraSilencio": true },
+  { "nombre": "zas", "inicio": { "escena": "porque", "palabra": "desplome,", "mas": 0.2 }, "duracion": 0.8, "volumen": 0.5, "ignoraSilencio": true },
+  { "nombre": "clic", "inicio": { "escena": "pasos", "palabra": "Uno:", "mas": 0.05 }, "duracion": 0.3, "volumen": 0.55, "ignoraSilencio": true },
+  { "nombre": "clic", "inicio": { "escena": "pasos", "palabra": "Dos:", "mas": 0.05 }, "duracion": 0.3, "volumen": 0.55, "ignoraSilencio": true },
+  { "nombre": "clic", "inicio": { "escena": "pasos", "palabra": "Tres:", "mas": 0.05 }, "duracion": 0.3, "volumen": 0.55, "ignoraSilencio": true },
+  { "nombre": "golpe", "inicio": { "escena": "llega", "palabra": "llega,", "mas": 0.1 }, "duracion": 0.6, "volumen": 0.6, "ignoraSilencio": true },
+  { "nombre": "zas", "inicio": { "escena": "ejercicio", "mas": 0.1 }, "duracion": 0.8, "volumen": 0.45, "ignoraSilencio": true }
+ ]
+}
