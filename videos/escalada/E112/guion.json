@@ -8,7 +8,7 @@
   "verificado": true,
   "basado_en": "Formato de E108 (Físico) aplicado a pruebas de escalador; propuesta v3 en propuesta.md",
   "fuentes": [
-    "Draga, Rokowski, Sutor, Pandurevic y Michailov (2024), Front. Sports Act. Living, doi 10.3389/fspor.2024.1410636: 28 escaladores hombres, IRCRA 19–27 (7a–8b); colgado a dos manos, agarre abierto de 4 dedos, brazos estirados, hasta soltarse. Canto de 2,5 cm: media 61,7 s (DE 17,3; 33–103 s). Canto de 4 cm: media 90,1 s (DE 23,2; 45–133 s). Relación con el nivel r = 0,54 (2,5 cm) y 0,57 (4 cm) (moderada; relación, no causa).",
+    "Draga, Rokowski, Sutor, Pandurevic y Michailov (2024), Front. Sports Act. Living, doi 10.3389/fspor.2024.1410636: 28 escaladores hombres, IRCRA 19–27 (7a–8b); colgado a dos manos, agarre abierto de 4 dedos, brazos estirados, hasta soltarse. Canto de 2,5 cm: media 61,7 s (DE 17,3; 33–103 s). Dominadas seguidas hasta el fallo (barra, agarre prono a la anchura de hombros, de brazos estirados a barbilla en la barra, sin balanceo): media 25,4 (DE 7,8; 11–40). Relación con el nivel: colgado 2,5 cm r = 0,54; dominadas r = 0,61 (la más alta, por poco); los autores concluyen que la resistencia de dedos y la del hombro pesan igual en escalada avanzada (moderada; relación, no causa).",
     "Baláš, Pecha, Martin y Cochrane (2012), Eur J Sport Sci 12:16–25: 205 escaladores; el colgado de dedos y el bloqueo se relacionan con el rendimiento en escalada (relación, no causa).",
     "Revisión de pruebas de fuerza y resistencia en escalada (2022, PMC8931302): bloqueo en barra de ~2,5 cm, agarre prono al ancho de hombros, codos a 90°, barbilla por encima, hasta la fatiga.",
     "Rokowski et al. (citado en Draga 2024): la fuerza máxima de dedos relativa al peso se relaciona más con el nivel (r = 0,71) que la resistencia de dedos (r = 0,68)."
@@ -86,45 +86,48 @@
     {
       "tipo": "texto",
       "visual": "prueba2",
-      "texto": "Prueba dos: lo mismo en un canto de cuatro centímetros. Media: noventa segundos.",
+      "texto": "Prueba dos: dominadas seguidas, de brazos estirados a barbilla en la barra, sin balancearte. Media: veinticinco.",
       "claves": [
-        "dos:",
-        "cuatro",
-        "noventa"
+        "dominadas",
+        "estirados",
+        "barbilla",
+        "balancearte.",
+        "veinticinco."
       ],
       "cierra": [
         "L3"
       ],
-      "cambio": "Iker en la tabla; el cronómetro corre; regla del canto de 4 cm (45–133 s) y MEDIA: 90 s"
+      "cambio": "Iker en la barra haciendo dominadas; contador ×n; cortes BRAZOS ESTIRADOS · BARBILLA EN LA BARRA · SIN BALANCEARTE; regla 11–40 y MEDIA: 25"
     },
     {
       "tipo": "texto",
       "visual": "elite",
-      "texto": "¿Y te dice tu grado? Algo sí: más tiempo suele ir con más grado. Pero no lo es todo.",
+      "texto": "¿Y te dice tu grado? Algo sí: las dos suben con el grado, las dominadas tanto como los dedos. Pero no lo es todo.",
       "claves": [
         "grado?",
         "Algo",
-        "más",
+        "dominadas",
+        "dedos.",
         "todo."
       ],
       "cierra": [
         "L1",
         "L2"
       ],
-      "cambio": "cronómetro sube a 1:43 (el máximo del estudio); MÁS TIEMPO → MÁS GRADO (SUELE), luego NO LO ES TODO: TÉCNICA · PIES · CABEZA"
+      "cambio": "cronómetro sube a 1:43; LAS DOS ↑ CON EL GRADO · DOMINADAS ≈ DEDOS; luego NO LO ES TODO"
     },
     {
       "tipo": "cierre",
       "visual": "cta",
-      "texto": "Apunta tus dos tiempos y mándaselo a tu compañero: a ver quién aguanta más.",
+      "texto": "Apunta tus dos marcas y mándaselo a tu compañero: a ver quién puede más.",
       "claves": [
         "Apunta",
         "compañero:",
         "más."
       ],
-      "nota": "pantalla partida: los dos colgados con su cronómetro; lámina (2,5 cm ___ s, media 62 · 4 cm ___ s, media 90 · repetir en 1 mes, mismos cantos); últimos fotogramas = F0"
+      "nota": "pantalla partida: los dos colgados; lámina (canto 2,5 cm ___ s, media 62 · dominadas ___, media 25 · repetir en 1 mes); últimos fotogramas = F0"
     }
   ],
   "molde_gancho": "cifra que te mide (cronómetro en marcha)",
-  "nota_pie": "Pie: «Dos pruebas de dedos 🧗 En un estudio con 28 escaladores (hombres, de 7a a 8b): canto de 2,5 cm, media 62 s (de 33 a 103 s); canto de 4 cm, media 90 s (de 45 a 133 s). Más tiempo suele ir con más grado, pero solo explica una parte: técnica, pies y cabeza cuentan mucho. Cómo: calienta bien, a dos manos, brazos estirados, agarre abierto, hasta soltarte; descansa unos minutos entre pruebas. Si no llegas a 10 s, usa un canto más grande (y apunta cuál). Nada si te duele un dedo. Repítelo en un mes en los mismos cantos. Mándaselo a tu compañero: ¿quién aguanta más? 👇 Fuente: Draga et al. 2024, Frontiers in Sports and Active Living.» · Comentario fijado: «Dime tu tiempo y tu grado 👇 (¿cuadra con el estudio?)»."
+  "nota_pie": "Pie: «Dos pruebas de escalador 🧗 En un estudio con 28 escaladores (hombres, de 7a a 8b): colgado en canto de 2,5 cm, media 62 s (de 33 a 103 s); dominadas seguidas, media 25 (de 11 a 40). Las dos suben con el grado (las dominadas tanto como los dedos), pero solo explican una parte: técnica, pies y cabeza cuentan mucho. Cómo: calienta bien. Colgado: a dos manos, brazos estirados, agarre abierto, hasta soltarte; si no llegas a 10 s, usa un canto más grande (y apunta cuál). Descansa unos minutos. Dominadas: de brazos estirados a barbilla en la barra, sin balancearte, hasta no poder. Nada si te duele un dedo o el hombro. Repítelo en un mes. Mándaselo a tu compañero: ¿quién puede más? 👇 Fuente: Draga et al. 2024, Frontiers in Sports and Active Living.» · Comentario fijado: «Dime tus dos marcas y tu grado 👇 (¿cuadra con el estudio?)»."
 }

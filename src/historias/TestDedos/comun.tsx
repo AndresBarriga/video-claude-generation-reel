@@ -76,7 +76,7 @@ export const Crono: React.FC<{ s: number; k: number; color?: string }> = ({ s, k
 export const colorTiempo = (s: number) => (s < 33 ? C.rojo : s < 62 ? C.ambar : C.verde);
 /** Regla de 0 a 120 s con el tramo del estudio (Draga et al. 2024: 28 escaladores de 7a a 8b, canto de 2,5 cm):
  * de 33 a 103 s, media 62 s; `media` (0–1) hace aparecer la marca de la media. Marcador en s. */
-export const Regla: React.FC<{ s: number; k: number; y?: number; media?: number; lo?: number; hi?: number; med?: number; max?: number }> = ({ s, k, y = 1380, media = 1, lo = 33, hi = 103, med = 62, max = 120 }) => {
+export const Regla: React.FC<{ s: number; k: number; y?: number; media?: number; lo?: number; hi?: number; med?: number; max?: number; u?: string }> = ({ s, k, y = 1380, media = 1, lo = 33, hi = 103, med = 62, max = 120, u = " s" }) => {
   if (k <= 0) return null;
   const X = (v: number) => 90 + (v / max) * 900, e = pop(k);
   return (
@@ -86,7 +86,7 @@ export const Regla: React.FC<{ s: number; k: number; y?: number; media?: number;
       <rect x={X(lo)} y={y + 30} width={X(hi) - X(lo)} height={34} fill={C.ambar} stroke={C.tinta} strokeWidth={4} />
       <text x={(X(lo) + X(hi)) / 2} y={y + 12} textAnchor="middle" fontFamily={F} fontWeight={800} fontSize={38} fill={C.tinta}>ESCALADORES DE 7a A 8b</text>
       <rect x={X(med) - 6} y={y + 18} width={12} height={58} fill={C.verde} stroke={C.tinta} strokeWidth={4} opacity={media} />
-      {[0, lo, med, hi].map((v) => <text key={v} x={X(v)} y={y + 110} textAnchor="middle" fontFamily={F} fontWeight={800} fontSize={36} fill={v === med ? "#1E8A4E" : C.tinta} opacity={v === med ? media : 1}>{v === med ? `media ${med} s` : `${v} s`}</text>)}
+      {[0, lo, med, hi].map((v) => <text key={v} x={X(v)} y={y + 110} textAnchor="middle" fontFamily={F} fontWeight={800} fontSize={36} fill={v === med ? "#1E8A4E" : C.tinta} opacity={v === med ? media : 1}>{v === med ? `media ${med}${u}` : `${v}${u}`}</text>)}
       <g transform={`translate(${X(Math.min(max, s))} ${y + 47})`}><path d="M0 -40 L-18 -64 H18 Z" fill={colorTiempo(s)} stroke={C.tinta} strokeWidth={5} /><rect x={-5} y={-40} width={10} height={56} fill={C.tinta} /></g>
     </svg>
   );
