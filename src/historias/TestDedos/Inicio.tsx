@@ -42,14 +42,15 @@ export const ReglaEsc: React.FC<P> = ({ d, pal }) => {
     </>
   );
 };
-/** «Te digo cómo hacerlo bien y si eso dice tu grado.» El cronómetro se congela; CÓMO ✓ · ¿DICE TU GRADO? 🔒 */
+/** «Te digo cómo hacerlo, la segunda prueba y si dice tu grado.» El cronómetro se congela; CÓMO ✓ · PRUEBA 2 🔒 · ¿DICE TU GRADO? 🔒 */
 export const Promesa: React.FC<P> = ({ pal }) => {
-  const f = useCurrentFrame(), fB = pal("bien") ?? 10, fG = pal("grado.") ?? 30;
+  const f = useCurrentFrame(), fB = pal("hacerlo,") ?? 10, fP = pal("prueba") ?? 22, fG = pal("grado.") ?? 34;
   return (
     <>
       <Vista f={70} s={62} z={1.1} regla={12} media={1} />
-      <Cartel t="CÓMO HACERLO ✓" x={540} y={760} k={f - fB + 4} fondo={C.cian} tam={64} />
-      <Cartel t={"¿DICE TU GRADO? 🔒"} x={540} y={880} k={f - fG + 4} fondo={C.verde} tam={64} />
+      <Cartel t="CÓMO HACERLO ✓" x={540} y={700} k={f - fB + 4} fondo={C.cian} tam={60} />
+      <Cartel t="PRUEBA 2 🔒" x={540} y={810} k={f - fP + 4} fondo={C.ambar} tam={60} />
+      <Cartel t={"¿DICE TU GRADO? 🔒"} x={540} y={920} k={f - fG + 4} fondo={C.verde} tam={60} />
     </>
   );
 };

@@ -12,7 +12,15 @@ const Num: React.FC<{ n: number; k: number }> = ({ n, k }) => (
 );
 
 export const PVolumen: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fS = pal("sola") ?? 6, fD = pal("días") ?? Math.round(d * 0.5), fU = pal("duro,") ?? Math.round(d * 0.7);
+  const f0 = useCurrentFrame(), fN = pal("uno:") ?? Math.round(d * 0.3), f = f0 - fN, fS = (pal("sola") ?? fN + 6) - fN, fD = (pal("días") ?? Math.round(d * 0.6)) - fN, fU = (pal("duro,") ?? Math.round(d * 0.8)) - fN;
+  if (f < -2) return (
+    <AbsoluteFill>
+      <FondoInfo />
+      <Caja texto="PARA QUE NO TE LLEGUE" top={700} k={(f0 + 4) / 6} color="#fff" tinta={K.tinta} tam={70} />
+      <Pildora x={380} y={1000} texto="1" color={K.amar} k={(f0 - fN * 0.55) / 5} tam={120} />
+      <Pildora x={700} y={1000} texto="2" color={K.amar} k={(f0 - fN * 0.65) / 5} tam={120} />
+    </AbsoluteFill>
+  );
   const dias = 0.2 + 0.6 * sv(tramo(f, fD, fD + 10)), duro = 0.2 + 0.6 * sv(tramo(f, fU, fU + 10)), mal = f >= fU + 6;
   const slider = (x: number, et: string, v: number, col: string) => (
     <div style={{ position: "absolute", left: x - 90, top: 760, width: 180 }}>
@@ -67,7 +75,7 @@ const Giro: React.FC<{ f: number }> = ({ f }) => {
 };
 
 export const PEjercicio: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fF = pal("fisios") ?? 4, fA = pal("arriba,") ?? Math.round(d * 0.4), fB = pal("abajo") ?? Math.round(d * 0.5), fG = pal("girando,") ?? Math.round(d * 0.6), fQ = pal("quince,") ?? Math.round(d * 0.75);
+  const f = useCurrentFrame(), fF = 4, fA = pal("arriba,") ?? Math.round(d * 0.4), fB = pal("abajo") ?? Math.round(d * 0.5), fG = pal("girando,") ?? Math.round(d * 0.6), fQ = pal("quince,") ?? Math.round(d * 0.75);
   const paso = f >= fG ? 3 : f >= fB ? 2 : 1, t = (f % 75) / 75, ang = t < 1 / 3 ? 50 * sv(t * 3) - 25 : 25 - 50 * sv((t - 1 / 3) * 1.5);
   return (
     <AbsoluteFill>
@@ -122,6 +130,30 @@ export const PEnsayo: React.FC<P> = ({ d, pal }) => {
       <Caja texto={f < fC ? "UN PROGRAMA DE FUERZA · 15 MIN" : `LESIONES DE CODO · ${Math.max(1, Math.round(12 * anyo))} MESES`} top={500} k={(f - fP + 4) / 6} color="#fff" tinta={K.tinta} tam={54} />
       <Pildora x={540} y={680} texto="un ensayo · 84 escaladores · no son estos ejercicios" color="#C9D1DC" k={(f - fP) / 8} tam={34} />
       {grupo(290, "CON PROGRAMA", K.verde, 5)}{grupo(790, "SIN", K.rojo, 29)}
+    </AbsoluteFill>
+  );
+};
+
+/** «Cargarlo poco a poco hace el tendón más fuerte, y aguanta mejor lo que le pides.» Músculo → tendón → hueso; con cada
+ * carga (1, 2, 3 pesas) el tendón engorda; MÁS FUERTE en «fuerte,»; AGUANTA MÁS en «aguanta». */
+export const PPorque: React.FC<P> = ({ d, pal }) => {
+  const f = useCurrentFrame(), fP = pal("poco") ?? 4, fF = pal("fuerte,") ?? Math.round(d * 0.5), fA = pal("aguanta") ?? Math.round(d * 0.7);
+  const cargas = Math.min(3, Math.max(0, Math.floor((f - fP) / Math.max(4, (fF - fP) / 3)) + 1)), g = 30 + 70 * tramo(f, fP, fF);
+  return (
+    <AbsoluteFill>
+      <FondoInfo />
+      <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}>
+        <ellipse cx={300} cy={1000} rx={200} ry={90} fill="#C8504A" stroke={K.tinta} strokeWidth={10} />
+        <rect x={480} y={1000 - g / 2} width={340} height={g} rx={g / 2} fill="#F1E3C4" stroke={K.tinta} strokeWidth={10} />
+        <rect x={800} y={900} width={120} height={200} rx={40} fill="#EDEDED" stroke={K.tinta} strokeWidth={10} />
+        <text x={300} y={1150} textAnchor="middle" fontFamily="Bricolage Grotesque" fontWeight={800} fontSize={44} fill="#fff">MÚSCULO</text>
+        <text x={650} y={1150} textAnchor="middle" fontFamily="Bricolage Grotesque" fontWeight={800} fontSize={44} fill={K.amar}>TENDÓN</text>
+        <text x={860} y={1150} textAnchor="middle" fontFamily="Bricolage Grotesque" fontWeight={800} fontSize={44} fill="#fff">HUESO</text>
+        {Array.from({ length: cargas }, (_, i) => <g key={i} transform={`translate(${330 + i * 160} 1240) scale(1.7)`}><rect x={0} y={0} width={80} height={60} rx={12} fill="#2A3346" stroke={K.tinta} strokeWidth={6} /><rect x={20} y={-22} width={40} height={26} rx={8} fill="none" stroke="#59616C" strokeWidth={8} /></g>)}
+      </svg>
+      <Caja texto="POCO A POCO" top={640} k={(f - fP + 2) / 6} color={K.amar} tinta={K.tinta} tam={72} />
+      {f >= fF - 2 && <Pildora x={650} y={860} texto="MÁS FUERTE" color={K.verde} k={(f - fF + 2) / 6} tam={60} />}
+      {f >= fA - 2 && <Caja texto="AGUANTA MÁS CARGA" top={1420} k={(f - fA + 2) / 6} color="#fff" tinta={K.tinta} tam={64} />}
     </AbsoluteFill>
   );
 };

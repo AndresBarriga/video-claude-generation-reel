@@ -1,5 +1,5 @@
-// E112 · prueba 1 en montaje (un corte por dato: canto de 2,5 cm, dos manos, brazos estirados, hasta soltarte), élite (el
-// cronómetro se dispara hasta 90–110 s), descanso y prueba 2 (Iker de frente bloqueado; al final, la zona media de Climbro).
+// E112 · prueba 1 en montaje (un corte por dato: canto de 2,5 cm), grado (el cronómetro sube a 103 s), descanso y
+// prueba 2 (canto de 4 cm, media 90 s). Datos: Draga et al. 2024.
 import React from "react";
 import { interpolate, useCurrentFrame } from "remotion";
 import { Svg, Sala, Tabla, Barra, enTabla, enBarra, dePie, Cam, Etiqueta, Crono, Regla, Cartel, colorTiempo, segundos, NORA, IKER, C, S, TABLA, cl, type P } from "./comun";
@@ -24,7 +24,7 @@ export const Prueba1: React.FC<P> = ({ pal }) => {
           </>}
         </Cam>
       </Svg>
-      <Etiqueta t={`CÓMO · ${i + 1}/6`} k={12} />
+      <Etiqueta t={`PRUEBA 1/2 · ${i + 1}/6`} k={12} />
       {i === 4 && <Crono s={s} k={k + 1} color={C.blanco} />}
       {i === 0 && <Cartel t="CALIENTA" x={540} y={760} k={k} fondo={C.ambar} tam={80} />}
       {i === 1 && <Cartel t="A DOS MANOS" x={540} y={1320} k={k} fondo={C.cian} tam={72} />}
@@ -55,38 +55,39 @@ export const Elite: React.FC<P> = ({ pal, d }) => {
     </>
   );
 };
-export const Descanso: React.FC<P> = ({ pal }) => {
-  const f = useCurrentFrame(), fS = pal("segunda") ?? 30, p = dePie(540, Math.sin(f * 0.9) * 26);
+/** «Descansa unos minutos.» Corte corto: Nora de pie, DESCANSA; asoma PRUEBA 2/2 →. */
+export const Descanso: React.FC<P> = () => {
+  const f = useCurrentFrame(), p = dePie(540, Math.sin(f * 0.9) * 26);
   return (
     <>
       <Svg><Sala />
-        <Cam cx={540} cy={1150} z={0.9}>
+        <Cam cx={540} cy={1150} z={0.9 + f * 0.003}>
           <Frente x={p.x} y={p.y} s={S} mi={p.mi} md={p.md} l={NORA} cara="alivio" />
         </Cam>
       </Svg>
-      <Cartel t="DESCANSA" x={540} y={520} k={f + 4} fondo={C.cian} tam={88} />
-      <Cartel t="(O HAZLA OTRO DÍA)" x={540} y={650} k={f - 8} fondo={C.blanco} tam={44} />
-      <Etiqueta t="PRUEBA 2/2 →" k={f - fS + 2} color={C.mostaza} />
+      <Cartel t="DESCANSA UNOS MINUTOS" x={540} y={760} k={f + 4} fondo={C.cian} tam={72} />
+      <Etiqueta t="PRUEBA 2/2 →" k={f - 10} color={C.mostaza} />
     </>
   );
 };
-export const Prueba2: React.FC<P> = ({ pal }) => {
-  const f = useCurrentFrame(), fB = pal("barbilla") ?? 30, fF = pal("baje") ?? 90;
-  const b = enBarra(540, interpolate(f, [fF, fF + 8], [1, 0.75], cl)), s = interpolate(f, [0, fF], [0, 41], cl);
-  const z = interpolate(f, [0, fF], [1.05, 1.2], cl);
+/** «Prueba dos: lo mismo en un canto de cuatro centímetros. Media: noventa segundos.» Iker colgado; el cronómetro corre
+ * rápido; regla del canto de 4 cm (45–133 s, media 90) con la marca en «noventa». */
+export const Prueba2: React.FC<P> = ({ pal, d }) => {
+  const f = useCurrentFrame(), fC = pal("cuatro") ?? Math.round(d * 0.35), fN = pal("noventa") ?? Math.round(d * 0.75), b = enTabla(540);
+  const s = interpolate(f, [0, fN, d], [0, 90, 94], cl);
   return (
     <>
       <Svg><Sala />
-        <Cam cx={540} cy={820} z={f > fF + 14 ? 0.92 : z}>
-          <Barra x={540} />
-          <Frente x={b.x} y={b.y} s={S} mi={b.mi} md={b.md} l={IKER} cara={f > fF ? "dolor" : "esfuerzo"} tiembla={Math.sin(f * 2.4) * (f > fF - 30 ? 4 : 1)} />
-          <path d={`M120 ${TABLA - 4} H960`} stroke={f > fF ? C.rojo : C.verde} strokeWidth={10} strokeDasharray="24 16" opacity={Math.min(1, (f - fB + 4) / 6)} />
+        <Cam cx={540} cy={900} z={interpolate(f, [0, d], [1.12, 1.0], cl)}>
+          <Tabla x={540} />
+          <Espalda x={b.x} y={b.y} s={S} mi={b.mi} md={b.md} l={IKER} arde={Math.min(0.8, s / 110)} tiembla={Math.sin(f * 2.4) * (s > 70 ? 4 : 1)} />
         </Cam>
       </Svg>
-      <Etiqueta t="PRUEBA 2/2 · BLOQUEO" k={12} color={C.mostaza} />
-      <Crono s={s} k={12} color={f > fF ? C.rojo : C.blanco} />
-      {f < fF && <Cartel t={"BARBILLA ARRIBA\nCODOS DOBLADOS"} x={540} y={1330} k={f - fB + 2} fondo={C.verde} tam={56} />}
-      {f >= fF && <Cartel t={"ZONA MEDIA (TABLA DE CLIMBRO)\nCHICOS: 36–54 s\nCHICAS: 28–43 s"} x={540} y={1330} k={f - fF - 6} fondo={C.blanco} tam={54} />}
+      <Etiqueta t={f < fC - 2 ? "PRUEBA 2/2" : "CANTO DE 4 cm"} k={12} color={C.mostaza} />
+      <Crono s={s} k={12} color={s < 45 ? C.rojo : s < 90 ? C.ambar : C.verde} />
+      <Regla s={s} k={f - fC + 4} lo={45} hi={133} med={90} max={150} media={(f - fN + 4) / 6} />
+      {f >= fC - 2 && f < fN - 2 && <Cartel t="LO MISMO · CANTO DE 4 cm" x={540} y={1180} k={f - fC + 4} fondo={C.ambar} tam={60} />}
+      {f >= fN - 2 && <Cartel t="MEDIA: 90 s" x={540} y={1180} k={f - fN + 4} fondo={C.verde} tam={80} />}
     </>
   );
 };

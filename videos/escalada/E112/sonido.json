@@ -109,6 +109,23 @@
   {
    "nombre": "zas",
    "inicio": {
+    "escena": "descanso"
+   },
+   "duracion": 0.4,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "prueba2",
+    "palabra": "noventa"
+   },
+   "duracion": 0.4,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
     "escena": "cta",
     "palabra": "mándaselo"
    },

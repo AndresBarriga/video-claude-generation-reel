@@ -8,10 +8,10 @@ import { Sonidos } from "../../Sonidos";
 import { type P } from "./comun";
 import { PGancho, PRevision, PPromesa } from "./Gancho";
 import { PCausa } from "./Dentro";
-import { PVolumen, PEjercicio, PFisio, PEnsayo } from "./Cosas";
+import { PVolumen, PEjercicio, PPorque, PFisio, PEnsayo } from "./Cosas";
 import { PCta } from "./Final";
 
-const ESCENAS: Record<string, React.FC<P>> = { gancho: PGancho, revision: PRevision, promesa: PPromesa, causa: PCausa, volumen: PVolumen, ejercicio: PEjercicio, fisio: PFisio, ensayo: PEnsayo, cta: PCta };
+const ESCENAS: Record<string, React.FC<P>> = { gancho: PGancho, revision: PRevision, promesa: PPromesa, causa: PCausa, volumen: PVolumen, ejercicio: PEjercicio, porque: PPorque, fisio: PFisio, ensayo: PEnsayo, cta: PCta };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 
 export const Codo: React.FC<{ datos: Datos }> = ({ datos }) => {

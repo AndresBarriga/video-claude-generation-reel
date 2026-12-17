@@ -8,14 +8,15 @@
   "verificado": true,
   "basado_en": "Formato de E108 (Físico) aplicado a pruebas de escalador; propuesta v3 en propuesta.md",
   "fuentes": [
-    "Draga, Rokowski, Sutor, Pandurevic y Michailov (2024), Front. Sports Act. Living, doi 10.3389/fspor.2024.1410636: 28 escaladores hombres, IRCRA 19–27 (7a–8b); colgado a dos manos, agarre abierto de 4 dedos, brazos estirados, hasta soltarse. Canto de 2,5 cm: media 61,7 s (DE 17,3; 33–103 s). Relación con el nivel r = 0,54 (moderada; relación, no causa).",
+    "Draga, Rokowski, Sutor, Pandurevic y Michailov (2024), Front. Sports Act. Living, doi 10.3389/fspor.2024.1410636: 28 escaladores hombres, IRCRA 19–27 (7a–8b); colgado a dos manos, agarre abierto de 4 dedos, brazos estirados, hasta soltarse. Canto de 2,5 cm: media 61,7 s (DE 17,3; 33–103 s). Canto de 4 cm: media 90,1 s (DE 23,2; 45–133 s). Relación con el nivel r = 0,54 (2,5 cm) y 0,57 (4 cm) (moderada; relación, no causa).",
     "Baláš, Pecha, Martin y Cochrane (2012), Eur J Sport Sci 12:16–25: 205 escaladores; el colgado de dedos y el bloqueo se relacionan con el rendimiento en escalada (relación, no causa).",
     "Revisión de pruebas de fuerza y resistencia en escalada (2022, PMC8931302): bloqueo en barra de ~2,5 cm, agarre prono al ancho de hombros, codos a 90°, barbilla por encima, hasta la fatiga.",
     "Rokowski et al. (citado en Draga 2024): la fuerza máxima de dedos relativa al peso se relaciona más con el nivel (r = 0,71) que la resistencia de dedos (r = 0,68)."
   ],
   "bucles": {
     "L1": "¿y yo, cuánto aguanto?",
-    "L2": "¿dice esto mi grado?"
+    "L2": "¿dice esto mi grado?",
+    "L3": "¿cuál es la segunda prueba?"
   },
   "escenas": [
     {
@@ -47,15 +48,17 @@
     {
       "tipo": "texto",
       "visual": "promesa",
-      "texto": "Te digo cómo hacerlo bien y si eso dice tu grado.",
+      "texto": "Te digo cómo hacerlo, la segunda prueba y si dice tu grado.",
       "claves": [
-        "bien",
+        "hacerlo,",
+        "segunda",
         "grado."
       ],
       "abre": [
-        "L2"
+        "L2",
+        "L3"
       ],
-      "cambio": "cronómetro se congela; rótulo ¿DICE TU GRADO? con candado"
+      "cambio": "cronómetro congelado; CÓMO ✓ · PRUEBA 2 🔒 · ¿DICE TU GRADO? 🔒"
     },
     {
       "tipo": "texto",
@@ -70,6 +73,29 @@
         "grande,"
       ],
       "cambio": "montaje rápido con contador 1·2·3·4·5, un corte por frase: calentar (círculos) · dos manos · brazos estirados (línea verde) · agarre abierto (lupa a los dedos) · canto más grande (la presa crece)"
+    },
+    {
+      "tipo": "texto",
+      "visual": "descanso",
+      "texto": "Descansa unos minutos.",
+      "claves": [
+        "Descansa"
+      ],
+      "cambio": "corte: Nora de pie respirando; DESCANSA UNOS MINUTOS"
+    },
+    {
+      "tipo": "texto",
+      "visual": "prueba2",
+      "texto": "Prueba dos: lo mismo en un canto de cuatro centímetros. Media: noventa segundos.",
+      "claves": [
+        "dos:",
+        "cuatro",
+        "noventa"
+      ],
+      "cierra": [
+        "L3"
+      ],
+      "cambio": "Iker en la tabla; el cronómetro corre; regla del canto de 4 cm (45–133 s) y MEDIA: 90 s"
     },
     {
       "tipo": "texto",
@@ -90,15 +116,15 @@
     {
       "tipo": "cierre",
       "visual": "cta",
-      "texto": "Apunta tu tiempo y mándaselo a tu compañero: a ver quién aguanta más.",
+      "texto": "Apunta tus dos tiempos y mándaselo a tu compañero: a ver quién aguanta más.",
       "claves": [
         "Apunta",
         "compañero:",
         "más."
       ],
-      "nota": "pantalla partida: los dos colgados con su cronómetro; lámina (MI TIEMPO __ s · estudio 7a–8b media 62 s, 33–103 · repetir en 1 mes, mismo canto); últimos fotogramas = F0"
+      "nota": "pantalla partida: los dos colgados con su cronómetro; lámina (2,5 cm ___ s, media 62 · 4 cm ___ s, media 90 · repetir en 1 mes, mismos cantos); últimos fotogramas = F0"
     }
   ],
   "molde_gancho": "cifra que te mide (cronómetro en marcha)",
-  "nota_pie": "Pie: «¿Cuánto aguantas colgado de un canto de 2,5 cm? 🧗 En un estudio con 28 escaladores (hombres, de 7a a 8b) la media fue 62 s (de 33 a 103 s). Más tiempo suele ir con más grado, pero solo explica una parte: técnica, pies y cabeza cuentan mucho. Cómo: calienta bien, a dos manos, brazos estirados, agarre abierto, hasta soltarte. Si no llegas a 10 s, usa un canto más grande (y apunta cuál). Nada si te duele un dedo. Repítelo en un mes en el mismo canto. Mándaselo a tu compañero: ¿quién aguanta más? 👇 Fuente: Draga et al. 2024, Frontiers in Sports and Active Living.» · Comentario fijado: «Dime tu tiempo y tu grado 👇 (¿cuadra con el estudio?)»."
+  "nota_pie": "Pie: «Dos pruebas de dedos 🧗 En un estudio con 28 escaladores (hombres, de 7a a 8b): canto de 2,5 cm, media 62 s (de 33 a 103 s); canto de 4 cm, media 90 s (de 45 a 133 s). Más tiempo suele ir con más grado, pero solo explica una parte: técnica, pies y cabeza cuentan mucho. Cómo: calienta bien, a dos manos, brazos estirados, agarre abierto, hasta soltarte; descansa unos minutos entre pruebas. Si no llegas a 10 s, usa un canto más grande (y apunta cuál). Nada si te duele un dedo. Repítelo en un mes en los mismos cantos. Mándaselo a tu compañero: ¿quién aguanta más? 👇 Fuente: Draga et al. 2024, Frontiers in Sports and Active Living.» · Comentario fijado: «Dime tu tiempo y tu grado 👇 (¿cuadra con el estudio?)»."
 }

@@ -14,7 +14,8 @@
     "HSS, Elbow Lateral Pain guideline: evitar aumentos repentinos de actividad.",
     "Kozin et al., Physiotherapy Quarterly 2023 (DOI 10.5114/pq.2023.112871), texto completo: 84 escaladores varones de 18–19 años (40 intervención, 44 control), 1 año; lesiones de codo 5 frente a 29; tasas por 1.000 exposiciones: leves 0,50 vs 1,82, moderadas 0,33 vs 1,52, graves 0 vs 1,06. Programa 15 min, 3–4 veces/semana: flexiones en anillas, dominadas con pies en el suelo, giro excéntrico de muñeca con mancuerna 2–5 kg, FNP con fisio. PEDro 4/10.",
     "Ejercicios de antebrazo (prescripción práctica, no de un ensayo): flexión/extensión y giro de muñeca con mancuerna ligera, 3×15, no más de 3 veces/semana (climbingtechtips, fisioterapeuta de escalada); empujar para equilibrar (UKClimbing, entrevista a fisioterapeuta). Ejercicio en tendinopatía de codo: eficaz frente a tratamientos pasivos, efecto pequeño y certeza baja (BJSM 2020, 30 ensayos).",
-    "Señales de alarma (bíceps distal): chasquido, moratón, hinchazón y pérdida de fuerza → médico pronto (AAOS OrthoInfo, HSS)."
+    "Señales de alarma (bíceps distal): chasquido, moratón, hinchazón y pérdida de fuerza → médico pronto (AAOS OrthoInfo, HSS).",
+    "Adaptación del tendón a la carga progresiva (Magnusson y Kjaer 2019, J Physiol, «The impact of loading, unloading, ageing and injury on the human tendon»): el tendón responde a la carga mantenida aumentando su rigidez y, a largo plazo, su sección; lo hace más despacio que el músculo."
   ],
   "cola": 2.0,
   "bucles": {
@@ -41,7 +42,7 @@
     {
       "tipo": "texto",
       "visual": "revision",
-      "texto": "En la mayor revisión sobre lesiones en escalada, calentar y estirar no salían como protección.",
+      "texto": "En la mayor revisión, calentar y estirar no salían como protección.",
       "claves": [
         "revisión",
         "calentar",
@@ -91,21 +92,22 @@
     {
       "tipo": "texto",
       "visual": "volumen",
-      "texto": "Uno: sube una sola cosa cada vez. Más días o más duro, no las dos.",
+      "texto": "Para que no te llegue, dos cosas. Uno: sube una sola cosa cada vez. Más días o más duro, no las dos.",
       "claves": [
+        "llegue,",
         "Uno:",
         "sola",
         "días",
         "duro,"
       ],
-      "cambio": "dos sliders DÍAS y DURO: suben los dos → ✗ rojo; sube uno → ✓ verde"
+      "cambio": "puente: PARA QUE NO TE LLEGUE · 1 · 2; luego deslizadores DÍAS / DURO"
     },
     {
       "tipo": "texto",
       "visual": "ejercicio",
-      "texto": "Dos, según fisios de escalada: antebrazo lento con mancuerna ligera. Muñeca arriba, abajo y girando, tres por quince, dos o tres veces por semana.",
+      "texto": "Dos: antebrazo lento con mancuerna ligera. Muñeca arriba, abajo y girando, tres por quince, dos o tres veces por semana.",
       "claves": [
-        "fisios",
+        "Dos:",
         "mancuerna",
         "arriba,",
         "abajo",
@@ -119,6 +121,17 @@
         "L3"
       ],
       "cambio": "«SEGÚN FISIOS DE ESCALADA»; montaje con contador 1·2·3: muñeca arriba (palma arriba) · abajo (palma abajo) · giro; rótulo 3 × 15 · 2–3 / SEMANA"
+    },
+    {
+      "tipo": "texto",
+      "visual": "porque",
+      "texto": "Cargarlo poco a poco hace el tendón más fuerte, y aguanta mejor lo que le pides.",
+      "claves": [
+        "poco",
+        "fuerte,",
+        "aguanta"
+      ],
+      "cambio": "músculo → tendón → hueso; con cada pesa el tendón engorda; MÁS FUERTE · AGUANTA MÁS CARGA"
     },
     {
       "tipo": "texto",

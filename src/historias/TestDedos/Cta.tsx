@@ -23,7 +23,7 @@ export const Cta: React.FC<P> = ({ pal, d }) => {
       </Svg>
       <Mini x={240} s={sN} color={C.fresa} k={f + 4} />
       <Mini x={840} s={sI} color={suelta ? C.rojo : C.mostaza} k={f + 4} />
-      {f >= fM && <Cartel t={"MI TIEMPO: ___ s (CANTO 2,5 cm)\nESTUDIO 7a–8b: MEDIA 62 s (33–103)\nREPÍTELO EN 1 MES (MISMO CANTO)"} x={540} y={1560} k={f - fM + 2} fondo={C.blanco} tam={40} />}
+      {f >= fM && <Cartel t={"2,5 cm: ___ s  (media 7a–8b: 62)\n4 cm: ___ s  (media 7a–8b: 90)\nREPÍTELO EN 1 MES (MISMOS CANTOS)"} x={540} y={1560} k={f - fM + 2} fondo={C.blanco} tam={40} />}
       {f >= fE && f < fQ && <Cartel t="MÁNDASELO ➤" x={540} y={520} k={f - fE + 2} fondo={C.cian} tam={76} />}
       {f >= fQ && <Cartel t="¿QUIÉN AGUANTA MÁS?" x={540} y={520} k={f - fQ + 2} fondo={C.ambar} tam={72} />}
     </>

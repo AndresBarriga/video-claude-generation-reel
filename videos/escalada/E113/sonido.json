@@ -184,6 +184,15 @@
       "volumen": 0.5
     },
     {
+      "nombre": "clic",
+      "inicio": {
+        "escena": "porque",
+        "palabra": "fuerte,"
+      },
+      "duracion": 0.3,
+      "volumen": 0.5
+    },
+    {
       "nombre": "zas",
       "inicio": {
         "escena": "cta",
