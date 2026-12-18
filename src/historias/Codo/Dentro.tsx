@@ -4,7 +4,7 @@ import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { type P, Caja, Pildora, FondoInfo, tramo, sv, K } from "./comun";
 
 export const PCausa: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fD = pal("intensidad.") ?? Math.round(d * 0.25), fS = pal("tendón") ?? Math.round(d * 0.55), fM = pal("músculo.") ?? Math.round(d * 0.85);
+  const f = useCurrentFrame(), fD = pal("duro.") ?? Math.round(d * 0.25), fS = pal("tendón") ?? Math.round(d * 0.55), fM = pal("músculo.") ?? Math.round(d * 0.85);
   const fR = fD + 8; // empieza la carrera
   const pista = (y: number, et: string, col: string, v: number, k: number) => (
     <div style={{ position: "absolute", left: 80, right: 80, top: y, opacity: k }}>
@@ -20,7 +20,7 @@ export const PCausa: React.FC<P> = ({ d, pal }) => {
           <div style={{ position: "absolute", bottom: 0, width: "100%", height: `${15 + 80 * g}%`, background: K.verde }} />
         </div>
         {["6a", "6c", "7a", "7b"].map((t, i) => <div key={t} style={{ position: "absolute", left: 680, top: 1330 - i * 210, fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 64, color: g * 4 > i ? "#fff" : "#3A4660" }}>{t}</div>)}
-        {f >= fD && <Caja texto="MÁS INTENSIDAD" k={(f - fD) / 6} color={K.verde} tam={100} />}
+        {f >= fD && <Caja texto="RIESGO: MÁS DURO" k={(f - fD) / 6} color={K.rojo} tam={96} />}
       </AbsoluteFill>
     );
   }

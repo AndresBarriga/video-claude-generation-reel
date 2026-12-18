@@ -8,36 +8,36 @@ import { Sudor } from "./Inicio";
 
 /** Montaje con un corte por instrucción: calienta · dos manos · brazos estirados · agarre abierto · hasta soltarte · canto más grande. */
 export const Prueba1: React.FC<P> = ({ pal }) => {
-  const f = useCurrentFrame(), cortes = [0, pal("dos") ?? 25, pal("estirados,") ?? 45, pal("abierto,") ?? 62, pal("soltarte.") ?? 80, pal("llegas?") ?? 98].map((v, i) => (i ? v - 3 : 0));
+  const f = useCurrentFrame(), cortes = [0, pal("primera") ?? 16, pal("dos") ?? 40, pal("estirados,") ?? 58, pal("abierto,") ?? 74, pal("soltarte.") ?? 92].map((v, i) => (i ? v - 3 : 0));
   let i = 0; cortes.forEach((v, j) => { if (f >= v) i = j; });
-  const k = f - cortes[i], b = enTabla(540), s = segundos(f - cortes[4], 0, 3), p = dePie(540, Math.sin(f * 0.9) * 26);
-  const cam = [{ cx: 540, cy: 1150, z: 0.9 }, { cx: 540, cy: 900, z: 0.95 }, { cx: 540, cy: 900, z: 1.05 }, { cx: 540, cy: TABLA + 60, z: 1.7 }, { cx: 540, cy: 900, z: 1.0 }, { cx: 540, cy: TABLA - 30, z: 1.6 }][i];
+  const k = f - cortes[i], b = enTabla(540), s = segundos(f - cortes[5], 0, 3), p = dePie(540, Math.sin(f * 0.9) * 26);
+  const cam = [{ cx: 540, cy: 1150, z: 0.9 }, { cx: 540, cy: TABLA + 80, z: 1.45 }, { cx: 540, cy: 900, z: 0.95 }, { cx: 540, cy: 900, z: 1.05 }, { cx: 540, cy: TABLA + 60, z: 1.7 }, { cx: 540, cy: 900, z: 1.0 }][i];
   return (
     <>
       <Svg><Sala />
         <Cam cx={cam.cx} cy={cam.cy} z={cam.z * (1 + k * 0.002)}>
           {i === 0 ? <Frente x={p.x} y={p.y} s={S} mi={p.mi} md={p.md} l={NORA} cara="esfuerzo" /> : <>
-            <Tabla x={540} marca={i === 5 ? k / 8 : 0} />
-            {i !== 5 && <Espalda x={b.x} y={b.y} s={S} mi={b.mi} md={b.md} l={NORA} arde={i === 4 ? Math.min(0.8, k / 20) : 0} tiembla={i === 4 ? Math.sin(f * 2.4) * 3 : 0} />}
-            {i === 2 && [-1, 1].map((l) => <path key={l} d={`M${540 + l * 50 * S} ${TABLA + 20} L${540 + l * 54 * S} ${b.y - 92 * S}`} stroke={C.verde} strokeWidth={12} strokeDasharray="22 14" opacity={Math.min(1, k / 6)} />)}
-            {i === 3 && [-1, 1].map((l) => <circle key={l} cx={540 + l * 50 * S} cy={TABLA + 8} r={60} fill="none" stroke={C.cian} strokeWidth={10} opacity={Math.min(1, k / 6)} />)}
+            <Tabla x={540} marca={i === 1 ? k / 8 : 0} />
+            {<Espalda x={b.x} y={b.y} s={S} mi={b.mi} md={b.md} l={NORA} arde={i === 5 ? Math.min(0.8, k / 20) : 0} tiembla={i === 5 ? Math.sin(f * 2.4) * 3 : 0} />}
+            {i === 3 && [-1, 1].map((l) => <path key={l} d={`M${540 + l * 50 * S} ${TABLA + 20} L${540 + l * 54 * S} ${b.y - 92 * S}`} stroke={C.verde} strokeWidth={12} strokeDasharray="22 14" opacity={Math.min(1, k / 6)} />)}
+            {i === 4 && [-1, 1].map((l) => <circle key={l} cx={540 + l * 50 * S} cy={TABLA + 8} r={60} fill="none" stroke={C.cian} strokeWidth={10} opacity={Math.min(1, k / 6)} />)}
           </>}
         </Cam>
       </Svg>
       <Etiqueta t={`PRUEBA 1/2 · ${i + 1}/6`} k={12} />
-      {i === 4 && <Crono s={s} k={k + 1} color={C.blanco} />}
+      {i === 5 && <Crono s={s} k={k + 1} color={C.blanco} />}
       {i === 0 && <Cartel t="CALIENTA" x={540} y={760} k={k} fondo={C.ambar} tam={80} />}
-      {i === 1 && <Cartel t="A DOS MANOS" x={540} y={1320} k={k} fondo={C.cian} tam={72} />}
-      {i === 2 && <Cartel t="BRAZOS ESTIRADOS" x={540} y={1320} k={k} fondo={C.verde} tam={64} />}
-      {i === 3 && <Cartel t="AGARRE ABIERTO" x={540} y={1240} k={k} fondo={C.cian} tam={68} />}
-      {i === 4 && <Cartel t="HASTA SOLTARTE" x={540} y={1320} k={k} fondo={C.rojo} color="#fff" tam={64} />}
-      {i === 5 && <Cartel t={"¿NO LLEGAS? CANTO MÁS GRANDE\n(Y APÚNTALO)"} x={540} y={1180} k={k} fondo={C.ambar} tam={54} />}
+      {i === 1 && <Cartel t={"¿PRIMERA VEZ?\nCANTO MÁS GRANDE"} x={540} y={1250} k={k} fondo={C.ambar} tam={76} />}
+      {i === 2 && <Cartel t="A DOS MANOS" x={540} y={1320} k={k} fondo={C.cian} tam={72} />}
+      {i === 3 && <Cartel t="BRAZOS ESTIRADOS" x={540} y={1320} k={k} fondo={C.verde} tam={64} />}
+      {i === 4 && <Cartel t="AGARRE ABIERTO" x={540} y={1240} k={k} fondo={C.cian} tam={68} />}
+      {i === 5 && <Cartel t={k > 40 ? "Y APÚNTALO ✍" : "HASTA SOLTARTE"} x={540} y={1320} k={k > 40 ? k - 40 : k} fondo={k > 40 ? C.ambar : C.rojo} color={k > 40 ? undefined : "#fff"} tam={64} />}
     </>
   );
 };
 /** «¿Y te dice tu grado? Algo sí: más tiempo suele ir con más grado. Pero no lo es todo.» */
 export const Elite: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), fA = pal("algo") ?? 30, fT = pal("todo.") ?? Math.round(d * 0.8), s = interpolate(f, [0, fA, fT], [62, 75, 103], cl), b = enTabla(540);
+  const f = useCurrentFrame(), fA = pal("trescientos") ?? 30, fT = pal("todo.") ?? Math.round(d * 0.8), s = interpolate(f, [0, fA, fT], [62, 75, 103], cl), b = enTabla(540);
   return (
     <>
       <Svg><Sala />
@@ -50,7 +50,7 @@ export const Elite: React.FC<P> = ({ pal, d }) => {
       <Etiqueta t="¿DICE TU GRADO?" k={f + 6} color={C.verde} />
       <Crono s={s} k={12} color={colorTiempo(s)} />
       <Regla s={s} k={12} media={1} />
-      {f >= fA - 2 && f < fT - 4 && <Cartel t={"LAS DOS ↑ CON EL GRADO\nDOMINADAS ≈ DEDOS"} x={540} y={1150} k={f - fA + 4} fondo={C.verde} tam={64} />}
+      {f >= fA - 2 && f < fT - 4 && <Cartel t={"307 ESCALADORES Y ESCALADORAS\nCOLGARSE ≈ TU GRADO"} x={540} y={1150} k={f - fA + 4} fondo={C.verde} tam={58} />}
       {f >= fT - 4 && <Cartel t={"NO LO ES TODO:\nTÉCNICA · PIES · CABEZA"} x={540} y={1150} k={f - fT + 8} fondo={C.blanco} tam={60} />}
     </>
   );

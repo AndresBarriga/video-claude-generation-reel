@@ -8,8 +8,8 @@ import { type P, Caja, Pildora, FondoInfo, golpe, tramo, sv, K } from "./comun";
 /** Tres planos en ~4 s, cortados con la voz: «Calientas» (círculos) · «estiras» (contra la pared) · «codo… igual» (zoom al codo + golpe). */
 export const PGancho: React.FC<P> = ({ pal }) => {
   const f = useCurrentFrame(), fE = pal("estiras") ?? 22, fC = pal("codo") ?? 60, fI = pal("igual.") ?? 80;
-  if (f < fE) return <EscenaF0 f={f} circulos={1} rotulo="CALIENTAS" rotuloK={(f + 8) / 6} />;
-  if (f < fC) return <EscenaF0 f={f} rotulo="ESTIRAS" rotuloK={(f - fE + 2) / 5} z={1 + 0.06 * sv(tramo(f, fE, fC))} />;
+  if (f < fE) return <EscenaF0 f={f} circulos={1} rotulo="CALIENTAS… Y DUELE IGUAL" rotuloK={(f + 8) / 6} />;
+  if (f < fC) return <EscenaF0 f={f} rotulo="ESTIRAS… Y DUELE IGUAL" rotuloK={(f - fE + 2) / 5} z={1 + 0.06 * sv(tramo(f, fE, fC))} />;
   const g = golpe(f, fI, 8);
   return <div style={{ position: "absolute", inset: 0, transform: `translate(${g * 0.8}px, ${g * 0.5}px)` }}>
     <EscenaF0 f={f} rotulo={f >= fI - 2 ? "Y DUELE IGUAL" : null} rotuloK={(f - fI + 4) / 5} rotuloColor={K.rojo} z={1.06 + 0.9 * sv(tramo(f, fC, fC + 10))} />

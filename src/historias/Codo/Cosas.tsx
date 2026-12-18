@@ -102,7 +102,7 @@ export const PEnsayo: React.FC<P> = ({ d, pal }) => {
     <AbsoluteFill>
       <FondoInfo />
       <Caja texto={f < fC ? "UN PROGRAMA DE FUERZA · 15 MIN" : `LESIONES DE CODO · ${Math.max(1, Math.round(12 * anyo))} MESES`} top={500} k={(f - fP + 4) / 6} color="#fff" tinta={K.tinta} tam={54} />
-      <Pildora x={540} y={680} texto="un ensayo · 84 escaladores · no son estos ejercicios" color="#C9D1DC" k={(f - fP) / 8} tam={34} />
+      <Pildora x={540} y={680} texto="un ensayo · 84 escaladores · programa más completo" color="#C9D1DC" k={(f - fP) / 8} tam={34} />
       {grupo(290, "CON PROGRAMA", K.verde, 5)}{grupo(790, "SIN", K.rojo, 29)}
     </AbsoluteFill>
   );

@@ -26,31 +26,25 @@ const Vista: React.FC<{ f: number; s: number; z: number; regla: number; media?: 
     </>
   );
 };
-/** «Cuélgate de un canto de dos centímetros y medio.» El cronómetro corre desde 0:16. */
-export const Gancho: React.FC<P> = ({ d }) => {
-  const f = useCurrentFrame();
-  return <Vista f={f} s={16 + (3 * f) / Math.max(1, d)} z={interpolate(f, [0, d], [1.0, 1.04], cl)} regla={0} />;
-};
-/** «En un estudio, escaladores de séptimo y octavo grado aguantaron unos sesenta segundos de media.»
- * Entra la regla del estudio en «escaladores»; el cronómetro sube hacia la media y aparece la marca en «sesenta». */
-export const ReglaEsc: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fE = pal("escaladores") ?? 6, fS = pal("sesenta") ?? Math.round(d * 0.7);
+/** «Los de séptimo y octavo aguantan un minuto colgados de este canto. ¿Y tú?» F0: titular completo ¿CUÁNTO AGUANTAS? y el
+ * cronómetro corriendo; la regla del estudio entra en «séptimo» y la media en «minuto». */
+export const Gancho: React.FC<P> = ({ d, pal }) => {
+  const f = useCurrentFrame(), fE = pal("séptimo") ?? 4, fM = pal("minuto") ?? Math.round(d * 0.5);
   return (
     <>
-      <Vista f={f + 60} s={interpolate(f, [0, fS, d], [19, 60, 62], cl)} z={interpolate(f, [0, d], [1.04, 1.1], cl)} regla={f - fE + 4} media={(f - fS + 4) / 6} />
-      <Cartel t="UN ESTUDIO · 28 ESCALADORES" x={540} y={1280} k={f - fE + 6} fondo={C.cian} tam={40} />
+      <Vista f={f} s={interpolate(f, [0, fM, d], [17, 58, 62], cl)} z={interpolate(f, [0, d], [1.0, 1.08], cl)} regla={f - fE + 4} media={(f - fM + 4) / 6} />
+      <Cartel t="¿CUÁNTO AGUANTAS?" x={540} y={1650} k={99} fondo={C.ambar} tam={78} />
     </>
   );
 };
-/** «Te digo cómo hacerlo, la segunda prueba y si dice tu grado.» El cronómetro se congela; CÓMO ✓ · PRUEBA 2 🔒 · ¿DICE TU GRADO? 🔒 */
+export const ReglaEsc = Gancho;
+/** «Al final: ¿dice esto tu grado?» El cronómetro se congela; ¿DICE TU GRADO? 🔒 */
 export const Promesa: React.FC<P> = ({ pal }) => {
-  const f = useCurrentFrame(), fB = pal("hacerlo,") ?? 10, fP = pal("prueba") ?? 22, fG = pal("grado.") ?? 34;
+  const f = useCurrentFrame(), fG = pal("grado?") ?? 14;
   return (
     <>
       <Vista f={70} s={62} z={1.1} regla={12} media={1} />
-      <Cartel t="CÓMO HACERLO ✓" x={540} y={700} k={f - fB + 4} fondo={C.cian} tam={60} />
-      <Cartel t="PRUEBA 2 🔒" x={540} y={810} k={f - fP + 4} fondo={C.ambar} tam={60} />
-      <Cartel t={"¿DICE TU GRADO? 🔒"} x={540} y={920} k={f - fG + 4} fondo={C.verde} tam={60} />
+      <Cartel t={"AL FINAL:\n¿DICE TU GRADO? 🔒"} x={540} y={820} k={f - fG + 10} fondo={C.verde} tam={70} />
     </>
   );
 };

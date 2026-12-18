@@ -7,8 +7,9 @@
     "escena": "gancho"
    },
    "fin": {
-    "escena": "regla",
-    "final": true
+    "escena": "gancho",
+    "final": true,
+    "mas": 1.5
    },
    "volumen": 0.35,
    "bucle": true
@@ -16,8 +17,8 @@
   {
    "nombre": "clic",
    "inicio": {
-    "escena": "regla",
-    "palabra": "sesenta"
+    "escena": "gancho",
+    "mas": 1.5
    },
    "duracion": 0.3,
    "volumen": 0.55

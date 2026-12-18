@@ -41,7 +41,7 @@ export const EscenaF0: React.FC<{ f: number; rotulo?: string | null; rotuloK?: n
           {children}
         </Rocodromo>
       </AbsoluteFill>
-      {rotulo && <Caja texto={rotulo} k={rotuloK} color={rotuloColor} tinta={rotuloColor === "#fff" ? K.tinta : "#fff"} tam={104} />}
+      {rotulo && <Caja texto={rotulo} k={rotuloK} color={rotuloColor} tinta={rotuloColor === "#fff" ? K.tinta : "#fff"} tam={rotulo.length > 14 ? 70 : 104} />}
     </AbsoluteFill>
   );
 };
