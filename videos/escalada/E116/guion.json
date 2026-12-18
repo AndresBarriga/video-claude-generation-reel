@@ -1,0 +1,104 @@
+{
+ "id": "E116",
+ "titulo": "Cuerda y arnés que se rompen por dentro",
+ "nicho": "escalada",
+ "plantilla": "PENDIENTE",
+ "verificado": true,
+ "molde_gancho": "paradoja de comprobación (parece nueva / está rota) + historia como segundo gancho",
+ "fuentes": [
+  "AAC Accidents 2007, «Fall on Rock, Rappel Error—Worn Harness, Belay Loop Broke», Leaning Tower, Yosemite, 23-oct-2006 (anillo ~20 % gastado; arnés nuevo pedido).",
+  "NPS Yosemite (caída de ~150 m); Climbing.com «Todd Skinner: Loss of a Legend» (Hewett vio el anillo 15–20 % deshilachado el 19-oct).",
+  "Petzl, How to inspect your rope (revisión táctil: zonas duras, hinchadas, blandas o aplastadas → retirar).",
+  "Outside/Climbing: una cuerda sana se dobla en U; si se pellizca en punta, daño en el alma; alma a la vista → retirar.",
+  "Informe NPS (Faherty): muy deshilachado donde el anillo pasa por el cinturón y las perneras."
+ ],
+ "cola": 1.5,
+ "bucles": {
+  "L1": "¿cómo sé si la mía está rota?",
+  "L2": "¿qué pieza del arnés?"
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "gancho",
+   "texto": "Tu cuerda parece nueva. Pero si se dobla así, en punta, por dentro está rota.",
+   "claves": [
+    "nueva.",
+    "punta,",
+    "rota."
+   ],
+   "abre": [
+    "L1"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "promesa",
+   "texto": "Y al final, la pieza del arnés que llevamos todos y casi nadie mira.",
+   "claves": [
+    "arnés",
+    "nadie"
+   ],
+   "abre": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "cuerda",
+   "texto": "La funda tapa el alma. Pásala entera por la mano: si notas una zona blanda, plana, o que se dobla de golpe, en punta, retírala. Sana, hace una U.",
+   "claves": [
+    "alma.",
+    "blanda,",
+    "plana,",
+    "retírala.",
+    "U."
+   ],
+   "cierra": [
+    "L1"
+   ],
+   "cambio": true
+  },
+  {
+   "tipo": "texto",
+   "visual": "alma",
+   "texto": "Y si ves lo de dentro, el alma, ni lo dudes.",
+   "claves": [
+    "dudes."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "skinner",
+   "texto": "El arnés. Todd Skinner, uno de los mejores escaladores de su época, bajaba en rápel cuando se le rompió el anillo del arnés. Cayó más de ciento cincuenta metros. Lo había visto gastado días antes. El nuevo ya estaba pedido.",
+   "claves": [
+    "Skinner,",
+    "anillo",
+    "ciento",
+    "pedido."
+   ],
+   "cierra": [
+    "L2"
+   ],
+   "cambio": true
+  },
+  {
+   "tipo": "texto",
+   "visual": "revisa",
+   "texto": "Míralo donde roza: el anillo y por donde te encordas. Si está deshilachado, se cambia hoy, no la semana que viene.",
+   "claves": [
+    "roza:",
+    "deshilachado,",
+    "hoy,"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cierre",
+   "texto": "Mándaselo a tu compañero, y revisad los dos.",
+   "claves": [
+    "dos."
+   ]
+  }
+ ]
+}
