@@ -3,7 +3,7 @@ import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { type P, Pantalla, Mesa, Rotulo, Sello, Lupa, Chip, golpe, tramo, sv, AMBAR, T, ROJO } from "./comun";
 import { AnilloCerca, ArnesPlano } from "./Material";
-import { PlanoGancho } from "./EscenasCuerda";
+import { PlanoGancho } from "./Gancho";
 import { C, Foco } from "../../piezas/kit";
 
 const CUERDA = 380, ANCLA = 1130, SUELO = 1600;
@@ -93,7 +93,7 @@ export const PCierre: React.FC<P> = ({ d, pal }) => {
   const f = useCurrentFrame(), fC = pal("compañero,") ?? 10, fD = pal("dos.") ?? Math.round(d * 0.6), fin = d - 1, fT = fin - 16;
   return (
     <AbsoluteFill>
-      <PlanoGancho f={f - fin} titulo={tramo(f, fT, fT + 10)} aro={tramo(f, fT + 4, fT + 12)} punta={0.9} />
+      <PlanoGancho f={f - fin} titulo={tramo(f, fT, fT + 10)} aro={tramo(f, fT + 4, fT + 12)} punta={1} />
       <Chip texto="Mándaselo a tu compañero" top={1440} tam={58} k={tramo(f, fC - 4, fC + 6) * (1 - tramo(f, Math.max(fD + 6, fT - 8), fT))} />
     </AbsoluteFill>
   );

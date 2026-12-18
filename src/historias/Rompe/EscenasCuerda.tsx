@@ -3,36 +3,16 @@ import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { type P, Pantalla, Mesa, ManoBucle, Titular, Rotulo, Sello, golpe, tramo, sv, cl01, ROJO, Agarre } from "./comun";
 import { CuerdaPerfil, ArnesPlano } from "./Material";
-
-/** Plano del gancho: puño con el bucle en punta, aro rojo, titular. `t` = segundos de escena (para el bucle del cierre). */
-export const PlanoGancho: React.FC<{ f: number; aro?: number; titulo?: number; punta?: number; dim?: number; dx?: number }> = ({ f, aro = 1, titulo = 1, punta = 1, dim = 0, dx = 0 }) => {
-  const empuja = 10 * Math.sin(f / 7);
-  return (
-    <AbsoluteFill>
-      <Pantalla><Mesa />
-        <g transform={`translate(${dx} ${empuja * 0.4})`} opacity={1 - dim}><ManoBucle x={540} y={1500} s={1.25} punta={punta} aro={aro} /></g>
-      </Pantalla>
-      <Titular a="PARECE NUEVA." b="ESTÁ ROTA." k={titulo} />
-    </AbsoluteFill>
-  );
-};
-
-export const PGancho: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fP = pal("punta,") ?? Math.round(d * 0.5), fR = pal("rota.") ?? Math.round(d * 0.85);
-  return (
-    <AbsoluteFill style={{ transform: `translate(${golpe(f, fR, 10)}px, 0) scale(${1 + 0.03 * sv(tramo(f, 0, d))})` }}>
-      <PlanoGancho f={f} aro={f < fP ? 1 : 1 + 0.6 * (1 - tramo(f, fP, fP + 8))} punta={0.9 + 0.1 * sv(tramo(f, 0, 12))} />
-    </AbsoluteFill>
-  );
-};
+import { PlanoGancho } from "./Gancho";
+export { PGancho } from "./Gancho";
 
 /** «Y al final, la pieza del arnés…»: chip de promesa → el anillo del arnés en silueta → «?». */
 export const PPromesa: React.FC<P> = ({ d, pal }) => {
   const f = useCurrentFrame(), fF = pal("final,") ?? 4, fA = pal("arnés") ?? Math.round(d * 0.4), fN = pal("nadie") ?? Math.round(d * 0.75);
-  const k = sv(tramo(f, fA - 4, fA + 10));
+  const k = sv(tramo(f, 0, 8));
   return (
     <AbsoluteFill>
-      <PlanoGancho f={f + 30} titulo={1 - tramo(f, fF - 8, fF - 2)} aro={0} dx={-760 * k} />
+      <PlanoGancho f={f + 30} punta={1} titulo={0} aro={0} dx={-1500 * k} />
       <Pantalla>
         <g transform={`translate(${540 + 760 * (1 - k)} 1000)`}>
           <ArnesPlano cx={0} cy={0} s={1.05} mono="#56657A" />

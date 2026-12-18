@@ -28,29 +28,42 @@ export const Mesa: React.FC = () => (
   </g>
 );
 
-/** Cuerda gruesa de primer plano con trenzado de la funda. `aplasta` 0–1 entre `a` y `b` (índices) = zona plana. */
-export const Cabo: React.FC<{ pts: Pt[]; w?: number; color?: string; sombra?: string; dim?: number }> = ({ pts, w = 58, color = C.cuerda, sombra = C.cuerdaS, dim = 0 }) => {
-  const d = linea(pts);
+/** Cuerda gruesa de primer plano con trenzado de funda (espiga) y trazador azul. */
+export const Cabo: React.FC<{ pts: Pt[]; w?: number; dim?: number }> = ({ pts, w = 58, dim = 0 }) => {
+  const d = linea(pts), marcas: React.ReactNode[] = [];
+  let acc = 0, n = 0;
+  const paso = w * 0.34, hw = w / 2;
+  for (let i = 1; i < pts.length; i++) {
+    const [x0, y0] = pts[i - 1], [x1, y1] = pts[i], L = Math.hypot(x1 - x0, y1 - y0);
+    if (L < 0.01) continue;
+    const tx = (x1 - x0) / L, ty = (y1 - y0) / L, nx = -ty, ny = tx;
+    for (let u = paso - acc; u <= L; u += paso) {
+      const px = x0 + tx * u, py = y0 + ty * u, lado = n % 2 ? 1 : -1, c = n % 6 === 0 ? "#2E5FB8" : C.cuerdaS;
+      const ax = px + nx * lado * hw * 0.86, ay = py + ny * lado * hw * 0.86, bx = px + tx * paso * 0.9, by = py + ty * paso * 0.9;
+      marcas.push(<path key={n} d={`M${ax.toFixed(1)} ${ay.toFixed(1)} Q${(px + nx * lado * hw * 0.3 + tx * paso * 0.6).toFixed(1)} ${(py + ny * lado * hw * 0.3 + ty * paso * 0.6).toFixed(1)} ${bx.toFixed(1)} ${by.toFixed(1)}`} stroke={c} strokeWidth={w * 0.13} strokeLinecap="round" fill="none" opacity={0.85} />);
+      n++;
+    }
+    acc = (acc + L) % paso;
+  }
   return (
     <g opacity={1 - dim * 0.6}>
-      <path d={d} stroke={T} strokeWidth={w + 14} fill="none" strokeLinecap="round" strokeLinejoin="round" />
-      <path d={d} stroke={sombra} strokeWidth={w} fill="none" strokeLinecap="round" strokeLinejoin="round" />
-      <path d={d} stroke={color} strokeWidth={w * 0.78} fill="none" strokeLinecap="round" strokeLinejoin="round" />
-      <path d={d} stroke={sombra} strokeWidth={w * 0.8} fill="none" strokeDasharray={`${w * 0.13} ${w * 0.3}`} opacity={0.55} />
-      <path d={d} stroke="#FFD2B0" strokeWidth={w * 0.32} fill="none" strokeDasharray={`${w * 0.1} ${w * 0.33}`} strokeDashoffset={w * 0.2} opacity={0.5} />
-      <path d={d} transform={`translate(${-w * 0.12} ${-w * 0.16})`} stroke="#FFE6D2" strokeWidth={w * 0.09} fill="none" opacity={0.45} strokeLinecap="round" strokeLinejoin="round" />
+      <path d={d} stroke={T} strokeWidth={w + 12} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      <path d={d} stroke={C.cuerda} strokeWidth={w} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      {marcas}
+      <path d={d} transform={`translate(${w * 0.06} ${w * 0.18})`} stroke="#000" strokeWidth={w * 0.3} fill="none" opacity={0.16} strokeLinecap="round" strokeLinejoin="round" />
+      <path d={d} transform={`translate(${-w * 0.1} ${-w * 0.16})`} stroke="#FFE2CC" strokeWidth={w * 0.1} fill="none" opacity={0.55} strokeLinecap="round" strokeLinejoin="round" />
     </g>
   );
 };
 
 /** Bucle de cuerda que sujeta un puño: `punta` 0 = U redonda (sana) · 1 = doblez en punta (alma rota). Coordenadas locales: puño en (0,0). */
-export const bucle = (punta: number, r = 118, alto = 300, n = 48): Pt[] => {
-  const g = 26, ya = -alto, apice = ya - r * 1.55, out: Pt[] = [];
+export const bucle = (punta: number, r = 118, alto = 300, n = 64, g = 26, yb = 240): Pt[] => {
+  const ya = -alto, apice = ya - r * 1.55, out: Pt[] = [];
   for (let i = 0; i <= n; i++) {
     const t = i / n; // 0 = abajo izq → 0.5 = arriba → 1 = abajo der
     const lado = t < 0.5 ? -1 : 1, u = t < 0.5 ? t * 2 : (1 - t) * 2; // u 0 abajo → 1 arriba
     let uX: number, uY: number, vX: number, vY: number;
-    if (u < 0.55) { const k = u / 0.55; const x = g + (r - g) * sv(k); uX = vX = lado * x; uY = vY = 240 + (ya - 240) * k; }
+    if (u < 0.55) { const k = u / 0.55; const x = g + (r - g) * sv(k); uX = vX = lado * x; uY = vY = yb + (ya - yb) * k; }
     else { const k = (u - 0.55) / 0.45; uX = lado * r * Math.cos(k * Math.PI / 2); uY = ya - r * Math.sin(k * Math.PI / 2); vX = lado * r * (1 - k); vY = ya + (apice - ya) * k; }
     out.push([uX + (vX - uX) * punta, uY + (vY - uY) * punta]);
   }
