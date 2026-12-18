@@ -21,3 +21,9 @@ Predicción: skip 25–28 %, 4–6 seguidores/1K.
 
 v4: perfil como pictograma; «el ejercicio» en vez de «el reto» (frase nueva en parche2/; voz anterior en voz-api-v2.mp3).
 v5: paso 2 «gira el pie, y la rodilla cae sola» (referencia alexvoit.climb: la rodilla no hace el movimiento, lo hace el pie) + diagonal mano–pie contrario; voz anterior en voz-api-v4.mp3.
+
+## Autopsia (18-dic, ~14 h)
+5.861 vistas · skip 41,1 % (mediana de la cuenta 30,6) · visto medio 19 s de 43 · guardados 1,6 % (más alto que lo normal) · envíos 1,1 % (más bajo) · 9 seguidores (1,5/1K). Las vistas se pararon a las ~6 h.
+Curva: 0–2 s 100→60 % · 2–4 s →50 % · 4–12 s →40 % · 12–36 s goteo suave →30 % · final ~20 %.
+**Fuga: el gancho.** El centro y el final aguantan (y se guarda más que nunca): quien entra, lo valora. F0 = muñeco de espaldas colgado, sin nada en juego para alguien que no conoce a Fermín; «A Fermín…» abre con un nombre que al público nuevo no le dice nada, y el titular «NO ES FUERZA:» se lee a medias. Mismo motivo que Fermín E83B (35 %).
+**Cambio (para el siguiente):** primera frase y F0 con el problema del espectador, no del personaje: «Si en el desplome se te revientan los brazos, no es fuerza.» + titular completo legible en el F0.

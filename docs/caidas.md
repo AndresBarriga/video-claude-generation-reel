@@ -11,7 +11,7 @@ Tipos de pérdida (método de yt-retention adaptado a Reels): **gancho** (0–3 
 | Repasar lo que ya se ha enseñado | caída brusca | Físico E108 (11–14 s, 45→35 %) | D | Cada escena aporta algo nuevo; nunca «ahora uno por uno» |
 | Lista de elementos con su explicación | goteo | Físico E108 (14–58 s), La cuerda se acaba E85 (2.ª mitad) | D | Lista solo como montaje rápido con contador o como lámina final |
 | Anunciar una lista larga al principio («son tres razones») | caída brusca | Grados E77 (5–7,5 s, 70→62 %) | D | Entrar directo en la primera con imagen; el «casi nadie lo sabe» como segundo gancho antes de la última |
-| Arranque sin nada en juego (persona u objeto neutro, lista) | gancho | Físico E108 (skip 39–44 %), Antebrazos E106 (40,5 %), Botas E110 (38 %), Fermín E83B (35 %) | B | Riesgo o paradoja en la 1.ª frase |
+| Arranque sin nada en juego (persona u objeto neutro, lista) | gancho | Físico E108 (skip 39–44 %), Antebrazos E106 (40,5 %), Botas E110 (38 %), Fermín E83B (35 %), Fermín parte dos E115 (41 %: nombre propio + muñeco colgado sin riesgo; el resto del vídeo, guardados altos) | B | Riesgo o paradoja en la 1.ª frase |
 | Lo mejor del vídeo enterrado a mitad | goteo hasta que llega | Hitos E107 (la curva se aplana al llegar los rituales, s 22) | D | Empezar al 70 %: lo mejor delante, el desenlace guardado |
 
 ## Lo que sí retiene (contrapunto)
