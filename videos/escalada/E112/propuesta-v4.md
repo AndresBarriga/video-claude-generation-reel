@@ -30,3 +30,14 @@ Reutiliza la plantilla TestDedos (Nora, tabla, cronómetro, regla, ficha). Nuevo
 
 ## Predicción
 Skip 28–32 %. 3–5 seguidores/1K. Guardados altos.
+
+## Crítico (18-dic) y guion v4.1
+Obligatorias aplicadas: decir «tres centímetros» (los tramos son de 3 cm), aviso de dolor en la voz, sin hueco entre 40 y 60 s, «prueba de dedos» (Berta solo comparó pruebas de dedos). Gancho con cifra y nada en juego resuelto: el cronómetro se pone rojo en la marca de 20 s.
+| s | Voz |
+|---|---|
+| 0–5 | Cuélgate de un canto de tres centímetros. Si te sueltas antes de veinte segundos, tus dedos todavía son de principiante. |
+| 5–7 | Al final, en qué nivel estás. |
+| 7–18 | Uno: calienta bien. Dos: dos manos, brazos estirados. Tres: aguanta hasta soltarte y apunta el tiempo. Si te duelen los dedos, para. (pantalla: «¿PRIMERA VEZ? CANTO MÁS GRANDE Y NO LO COMPARES AÚN») |
+| 18–25 | En un estudio con trescientos siete escaladores y escaladoras, esta fue la prueba de dedos que más se parecía a su grado. Y vale igual para chicos y chicas. |
+| 25–34 | Menos de veinte segundos: empezando. De veinte a cuarenta: intermedio. De cuarenta a sesenta: por encima de la media. Más de un minuto: ya escalas duro. |
+| 34–38 | Apúntalo, repítelo en un mes y mándaselo a quien escala contigo, a ver quién aguanta más. |
