@@ -7,18 +7,18 @@ Buena: seguridad de la próxima sesión (revisas tu cuerda y tu arnés antes de 
 Problema: la cuerda y el arnés se gastan por dentro o donde no miras, y por fuera parecen bien. Se lleva: dos comprobaciones de 30 s (la cuerda por la mano; el anillo del arnés donde roza). Se reconoce en 1 s: una mano dobla una cuerda y se queda en pico.
 
 ## Aperturas
-- **A · Comprobación en tu mano (elegida)** 5·4·4·5. F0: mano doblando una cuerda; la cuerda hace un pico (no una U), aro rojo. Titular «¿LA TUYA HACE ESTO?». Voz: «Tu cuerda parece nueva. Pero si se dobla así, por dentro está rota.»
+- **A · Comprobación en tu mano (elegida)** 5·4·4·5. F0: mano doblando una cuerda; la cuerda hace un pico (no una U), aro rojo. Titular «PARECE NUEVA. ESTÁ ROTA.». Voz: «Tu cuerda parece nueva. Pero si se dobla así, en punta, por dentro está rota.»
 - **B · Historia primero** 4·4·5·5. «Su compañero le dijo que el anillo del arnés estaba gastado. Tres días después, se rompió.» Descartada como apertura: nombre/persona que el público no conoce (lo que falló en Fermín); va como segundo gancho.
 - **C · Comparación** 4·3·3·5. Dos cuerdas iguales por fuera; una por dentro rota. Descartada: más lenta de leer.
 
 ## Guion (~35 s)
 | s | Voz | Se ve | Bucles |
 |---|---|---|---|
-| 0–4 | Tu cuerda parece nueva. Pero si se dobla así, por dentro está rota. | mano dobla la cuerda → pico; aro rojo; «¿LA TUYA HACE ESTO?» | abre L1 ¿cómo lo sé? |
-| 4–7 | Y al final, la pieza del arnés que casi nadie mira. | chip «AL FINAL: EL ARNÉS»; anillo del arnés en silueta con «?» | abre L2 ¿qué pieza? |
-| 7–15 | La funda tapa el alma. Pásala entera por la mano: si notas una zona blanda, plana, o que se dobla en pico, retírala. Sana, hace una U. | corte tipo rayos X: alma rota bajo funda sana; mano que recorre; U ✓ / pico ✗ | cierra L1 · cambio |
-| 15–18 | Y si ves el alma blanca, ni lo dudes. | funda abierta, alma blanca, ✗ grande | |
-| 18–28 | El arnés. Dos mil seis, Yosemite: a Todd Skinner se le rompió el anillo del arnés mientras rapelaba. Su compañero lo había visto gastado días antes. El nuevo ya estaba pedido. | El Leaning Tower (silueta), cuerda fija, el anillo que se abre; rótulos «2006 · YOSEMITE» y «EL NUEVO YA ESTABA PEDIDO» | cierra L2 · cambio |
+| 0–4 | Tu cuerda parece nueva. Pero si se dobla así, en punta, por dentro está rota. | mano dobla la cuerda → punta grande; aro rojo; «PARECE NUEVA. ESTÁ ROTA.» | abre L1 ¿cómo lo sé? |
+| 4–7 | Y al final, la pieza del arnés que llevamos todos y casi nadie mira. | chip «AL FINAL: EL ARNÉS»; anillo del arnés en silueta con «?» | abre L2 ¿qué pieza? |
+| 7–15 | La funda tapa el alma. Pásala entera por la mano: si notas una zona blanda, plana, o que se dobla de golpe, en punta, retírala. Sana, hace una U. | corte tipo rayos X: alma rota bajo funda sana; mano que recorre; U ✓ / punta ✗ | cierra L1 · cambio |
+| 15–18 | Y si ves lo de dentro, el alma, ni lo dudes. | funda abierta, alma a la vista, ✗ grande | |
+| 18–29 | El arnés. Todd Skinner, uno de los mejores escaladores de su época, bajaba en rápel cuando se le rompió el anillo del arnés. Cayó más de ciento cincuenta metros. Lo había visto gastado días antes. El nuevo ya estaba pedido. | El Leaning Tower (silueta), cuerda fija, el anillo que se abre; rótulos «2006 · YOSEMITE» y «EL NUEVO YA ESTABA PEDIDO» | cierra L2 · cambio |
 | 28–33 | Míralo donde roza: el anillo y por donde te encordas. Si está deshilachado, se cambia hoy, no la semana que viene. | lupa en el anillo y en los puntos de encordamiento; ✓/✗ | |
 | 33–36 | Mándaselo a tu compañero, y revisad los dos. | vuelve al F0 (la cuerda doblada) | |
 
@@ -29,3 +29,6 @@ Problema: la cuerda y el arnés se gastan por dentro o donde no miras, y por fue
 
 ## Predicción
 Skip 28–33 %. Seguidores 2–4/1K. Envíos altos (CTA a la pareja de cordada).
+
+## Crítico (18-dic)
+Sin obligatorias. Aplicado: titular paradoja «PARECE NUEVA. ESTÁ ROTA.» (no pregunta escrita), «en punta» en vez de «pico» (vulgar en Chile), alma sin color, quién era Skinner y la caída (sin culpar al compañero), promesa «la pieza que llevamos todos».
