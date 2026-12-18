@@ -1,13 +1,13 @@
-# E113 · Calientas, estiras… y el codo te duele igual (final, 16-dic)
-44,7 s, voz de Danny, qa-final OK (−14,5 LUFS, pico limitado a −1,5 dBTP), zonas OK (SSIM 0,99). Plantilla Codo (otra sesión); guion corregido por Claude el 16-dic (revisión, programa de Kozin, mancuerna como ejemplo).
+# E113 · Calientas, estiras… y el codo te duele igual (final v2, 18-dic)
+47,4 s, voz de Danny, qa-final OK, bucles OK, zonas OK (SSIM 0,94). Cambios 18-dic: titular completo en el F0, «riesgo: entrenar más duro», promesa «la segunda la haces en casa», fisio y médico al pie, rótulo del ensayo «programa más completo».
 
 ## Pie
 Calientas, estiras… y el codo te duele igual 💪
-Calentar y estirar está bien, pero en la mayor revisión sobre lesiones por sobrecarga en escalada (Quarmby et al. 2023) no salían como protección (ojo: hay pocos estudios, 2–4).
-Lo que sí se repite: escalar más duro. El músculo se adapta en semanas; el tendón, en meses.
-1 · Sube de grado y de volumen poco a poco.
-2 · Fuerza: 15 min, 3–4 veces por semana, con bajadas lentas y ejercicios con apoyo (por ejemplo, muñeca con mancuerna bajando en 4 s). En un ensayo con 84 escaladores (Kozin et al.), quienes lo hacían tuvieron menos de un tercio de lesiones de codo.
-3 · Si tras 2 semanas sigue doliendo, fisio.
+En la mayor revisión sobre lesiones por sobrecarga en escalada (Quarmby et al. 2023, 34 estudios), calentar y estirar no salían como protección (hay pocos estudios). Lo que sí sale como riesgo: entrenar más duro. Y el tendón se adapta más lento que el músculo.
+1 · Sube una sola cosa cada vez: más días o más duro, no las dos.
+2 · Antebrazo lento con mancuerna ligera: muñeca arriba, abajo y girando, 3×15, 2–3 veces por semana (según fisios de escalada).
+En un ensayo con 84 escaladores (Kozin et al. 2023), un programa de fuerza de 15 minutos que incluía este giro de muñeca: 5 lesiones de codo en un año frente a 29.
+¿Ya te duele? Si tras 2 semanas de descanso no mejora, fisio. Chasquido con moratón o sin fuerza: médico ya.
 No sustituye a un profesional sanitario.
 Guárdalo y mándaselo al que estira mucho y entrena poco 👇
 #escalada #codo #epicondilitis #entrenamientoescalada #lesiones #rocodromo
