@@ -1,0 +1,131 @@
+{
+ "id": "E117",
+ "titulo": "Unos pies de gato de un pueblo de Alicante se agotaron en dos horas en Yosemite (Boreal)",
+ "nicho": "escalada",
+ "plantilla": "Boreal",
+ "formato": "historia",
+ "tipo_publicacion": "normal",
+ "verificado": true,
+ "fuentes": [
+  "Boreal (historia, world.borealoutdoor.com): Gallego y Jesús García desarrollan la goma adherente; Firé, prototipo final 1979; los hermanos Gallego abren con Firé Mediterráneo en El Capitán (Boreal dice 1980); Bachar las prueba en Midnight Lightning.",
+  "8a.nu (Boreal): fundada en 1975 en Villena por Jesús García López; prototipos de goma plana adherente; Miguel Ángel Gallego los prueba en The Nose (1978) y Salathé (1979).",
+  "American Alpine Journal: Mediterráneo, nueva vía en El Capitán de los hermanos José Luis, Miguel Ángel, Carlos y Javier Gallego (octubre de 1982). En pantalla sin año.",
+  "Boreal, Gripped, Climbing.com (ver docs/ideas/escalada.md, 16-dic): primavera de 1983, 265 pares en la Yosemite Mountain Shop agotados en 2 horas.",
+  "UKClimbing (obituario de Bachar, 2009): Bachar y Kauk, primeras ascensiones de Midnight Lightning (1978). No verificado: que Bachar fuera distribuidor de Boreal en EE. UU. (no se dice)."
+ ],
+ "bucles": {
+  "L1": "¿Qué tenían?",
+  "L2": "¿Cómo agarra esa goma?",
+  "L3": "¿Cómo llegaron a agotarse en Yosemite?"
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "gancho3",
+   "bloque": "gancho",
+   "texto": "Unos pies de gato hechos en un pueblo de Alicante se agotaron en dos horas en Yosemite.",
+   "claves": [
+    "Alicante",
+    "agotaron",
+    "dos",
+    "Yosemite."
+   ],
+   "abre": [
+    "L3"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "pregunta",
+   "bloque": "promesa",
+   "texto": "¿Qué tenían? Algo que tú llevas hoy en los pies.",
+   "claves": [
+    "tenían?",
+    "tú",
+    "pies."
+   ],
+   "abre": [
+    "L1"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "dura3",
+   "bloque": "pasos",
+   "texto": "En los setenta, la suela era dura: en placa, el pie se iba.",
+   "claves": [
+    "setenta,",
+    "dura:",
+    "iba."
+   ],
+   "abre": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "goma3",
+   "bloque": "pasos",
+   "texto": "En Villena, Boreal hizo una goma blanda pensada para escalar: se aplasta contra la roca y agarra.",
+   "claves": [
+    "Villena,",
+    "blanda",
+    "aplasta",
+    "agarra."
+   ],
+   "cierra": [
+    "L1",
+    "L2"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "medi",
+   "bloque": "pasos",
+   "texto": "Con ellas, los hermanos Gallego abrieron una vía nueva en El Capitán: Mediterráneo.",
+   "claves": [
+    "Gallego",
+    "Capitán:",
+    "Mediterráneo."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "bachar4",
+   "bloque": "giro",
+   "texto": "Y se las probó John Bachar, la leyenda del búlder de Yosemite.",
+   "claves": [
+    "John",
+    "Bachar,",
+    "leyenda"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "tienda3",
+   "bloque": "pago",
+   "texto": "En 1983 llegaron doscientos sesenta y cinco pares a una tienda de Yosemite… y se agotaron en dos horas.",
+   "claves": [
+    "1983",
+    "doscientos",
+    "tienda",
+    "horas."
+   ],
+   "cambio": "el contador de pares baja a cero",
+   "cierra": [
+    "L3"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cta",
+   "bloque": "cta",
+   "texto": "Mándaselo a quien escala contigo: la goma de sus pies de gato también empezó ahí.",
+   "claves": [
+    "Mándaselo",
+    "goma",
+    "ahí."
+   ]
+  }
+ ]
+}

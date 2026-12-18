@@ -63,27 +63,45 @@ const forma = (L: number, g: number) => {
 };
 
 /** Gato en corte: carcasa (se ve el interior oscuro), goma negra en suela, puntera y talón, dos velcros, tiradores. El pie va como `children`. */
-export const Gato: React.FC<{ L: number; g: number; children?: React.ReactNode; aplasta?: number; hueco?: boolean; dobla?: number; halo?: string; haloO?: number; precio?: number | null }> = ({ L, g, children, aplasta = 0, hueco, dobla = 0, halo, haloO = 0, precio = null }) => {
+export const Gato: React.FC<{ L: number; g: number; children?: React.ReactNode; aplasta?: number; hueco?: boolean; dobla?: number; halo?: string; haloO?: number; precio?: number | null; color?: string; goma?: string; macizo?: boolean; cordones?: boolean }> = ({ L, g, children, aplasta = 0, hueco, dobla = 0, halo, haloO = 0, precio = null, color = G.gato, goma = G.goma, macizo, cordones }) => {
   const { camino, yT, xT, d } = forma(L, g), id = "gt" + useId().replace(/[^a-zA-Z0-9]/g, "");
   const xc = L - 1.7; // por dónde se dobla la punta vacía
   const emp = (t: number) => ({ x: 10.5 + (xT - 10.5) * t, y: -8.7 + (yT + 8.7) * t });
-  const velcro = (a: number, b: number) => { const p = emp(a), q = emp(b); return <g><path d={`M${p.x} ${p.y} L${q.x} ${q.y}`} stroke={G.goma} strokeWidth={1.25} strokeLinecap="round" /><path d={`M${p.x} ${p.y} L${q.x} ${q.y}`} stroke="#3A4250" strokeWidth={0.5} strokeLinecap="round" strokeDasharray="0.3 0.5" /></g>; };
+  const velcro = (a: number, b: number) => { const p = emp(a), q = emp(b); return <g><path d={`M${p.x} ${p.y} L${q.x} ${q.y}`} stroke={goma} strokeWidth={1.25} strokeLinecap="round" /><path d={`M${p.x} ${p.y} L${q.x} ${q.y}`} stroke="#3A4250" strokeWidth={0.5} strokeLinecap="round" strokeDasharray="0.3 0.5" /></g>; };
   const cuerpo = (
     <g transform={`scale(${1 + 0.04 * aplasta} ${1 - 0.07 * aplasta})`}>
       {halo && haloO > 0 && <path d={camino} fill="none" stroke={halo} strokeWidth={2.6} opacity={0.35 * haloO} strokeLinejoin="round" />}
       {/* tiradores del talón */}
       <path d="M0.3 -8 q-2 -3.2 0.5 -3.9 q1.6 0.1 0.9 3.6" stroke={T} strokeWidth={1} fill="none" /><path d="M0.3 -8 q-2 -3.2 0.5 -3.9 q1.6 0.1 0.9 3.6" stroke={G.gatoS} strokeWidth={0.55} fill="none" />
       {/* carcasa: interior oscuro + pared de la zapatilla */}
-      <path d={camino} fill={G.dentro} stroke={T} strokeWidth={1.45} strokeLinejoin="round" />
+      <path d={camino} fill={macizo ? color : G.dentro} stroke={T} strokeWidth={1.45} strokeLinejoin="round" />
+      {macizo && <>
+        <defs><linearGradient id={id + "m"} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#fff" stopOpacity="0.28" /><stop offset="0.45" stopColor="#fff" stopOpacity="0" /><stop offset="1" stopColor="#000" stopOpacity="0.28" /></linearGradient>
+          <clipPath id={id + "c"}><path d={camino} /></clipPath></defs>
+        <path d={camino} fill={color} />
+        <path d={camino} fill={`url(#${id}m)`} />
+        <g clipPath={`url(#${id}c)`}>
+          {/* paneles: talón y puntera de otro tono, costuras */}
+          <path d={`M-2 1 L-2 -9 Q3 -9.5 5.2 -8.6 Q4.2 -4.5 6.4 1 Z`} fill="#000" opacity={0.13} />
+          <path d={`M${L - 6.5} 1 Q${L - 8} -2.4 ${L - 4.6} ${yT + 0.9} L${L + 2} -4 L${L + 2} 1 Z`} fill="#000" opacity={0.1} />
+          <path d={`M5.2 -8.6 Q4.2 -4.5 6.4 0.2`} stroke="#fff" strokeOpacity={0.55} strokeWidth={0.12} strokeDasharray="0.35 0.3" fill="none" />
+          <path d={`M${L - 4.6} ${yT + 0.9} Q${L - 8} -2.4 ${L - 6.5} 0.1`} stroke="#fff" strokeOpacity={0.55} strokeWidth={0.12} strokeDasharray="0.35 0.3" fill="none" />
+          <path d={`M-0.6 -1.1 L${L - 1.5} -1.1`} stroke="#fff" strokeOpacity={0.5} strokeWidth={0.12} strokeDasharray="0.35 0.3" />
+          <path d={`M10.6 -8.2 L${xT - 0.2} ${yT + 0.5}`} stroke="#000" strokeOpacity={0.25} strokeWidth={0.5} />
+        </g>
+        <path d={`M3 -7.2 Q10 -6.6 ${L - 3.4} -3`} stroke="#fff" strokeOpacity={0.3} strokeWidth={0.55} fill="none" strokeLinecap="round" />
+        <path d="M1.8 -8.3 Q6 -10.2 10.4 -8.8" stroke={T} strokeWidth={0.6} fill="none" opacity={0.6} /><ellipse cx={5.8} cy={-8.9} rx={4.2} ry={0.7} fill={T} opacity={0.75} />
+        <path d={`M${L - 3.6} 0.05 Q${L + 0.3} 0.2 ${L + 0.5} -1.6`} stroke="#fff" strokeOpacity={0.35} strokeWidth={0.22} fill="none" strokeLinecap="round" />
+      </>}
       {hueco && <path d={`M27.15 -2.5 L${L - 0.9} -2.6 Q${L + 0.55} -2.2 ${L + 0.5} -0.9 Q${L + 0.5} 0.1 ${L - 0.6} 0.15 L27.15 0.1 Q28.3 -1.2 27.15 -2.5 Z`} fill={G.hueco} opacity={0.85} />}
       {children}
-      <path d={camino} fill="none" stroke={G.gato} strokeWidth={0.92} strokeLinejoin="round" />
+      <path d={camino} fill="none" stroke={color} strokeWidth={0.92} strokeLinejoin="round" />
       <path d={camino} fill="none" stroke="#fff" strokeOpacity={0.22} strokeWidth={0.16} strokeLinejoin="round" transform="translate(0 -0.16)" />
-      {velcro(0.2, 0.44)}{velcro(0.54, 0.8)}
+      {cordones ? [0.12, 0.28, 0.44, 0.6, 0.76].map((t, i) => { const p = emp(t), q = emp(t + 0.16); return <g key={i}><path d={`M${p.x} ${p.y + 0.9} L${q.x} ${q.y - 0.4} M${p.x} ${p.y - 0.4} L${q.x} ${q.y + 0.9}`} stroke="#EFE6D2" strokeWidth={0.35} strokeLinecap="round" /><circle cx={p.x} cy={p.y + 0.9} r={0.28} fill="#D9D2C2" stroke={T} strokeWidth={0.1} /><circle cx={p.x} cy={p.y - 0.4} r={0.28} fill="#D9D2C2" stroke={T} strokeWidth={0.1} /></g>; }) : <>{velcro(0.2, 0.44)}{velcro(0.54, 0.8)}</>}
       {/* goma: suela, puntera y talonera */}
-      <path d={`M-0.9 0.62 L${L - 0.9} 0.62 Q${L + 1} 0.62 ${L + 0.95} -0.95`} stroke={G.goma} strokeWidth={0.95} fill="none" strokeLinecap="round" />
-      <path d={`M${L - 5.2} 0.5 L${L - 0.9} 0.5 Q${L + 0.9} 0.5 ${L + 0.85} -0.95 Q${L + 0.7} -2.6 ${L - 1.1} ${Math.max(yT, -3.3) + 0.25}`} stroke={G.goma} strokeWidth={1.05} fill="none" strokeLinecap="round" />
-      <path d="M2.6 0.5 L-0.9 0.5 Q-1.45 0.3 -1.35 -3 Q-1.6 -5 -0.6 -6.6" stroke={G.goma} strokeWidth={1.05} fill="none" strokeLinecap="round" />
+      <path d={`M-0.9 0.62 L${L - 0.9} 0.62 Q${L + 1} 0.62 ${L + 0.95} -0.95`} stroke={goma} strokeWidth={0.95} fill="none" strokeLinecap="round" />
+      <path d={`M${L - 5.2} 0.5 L${L - 0.9} 0.5 Q${L + 0.9} 0.5 ${L + 0.85} -0.95 Q${L + 0.7} -2.6 ${L - 1.1} ${Math.max(yT, -3.3) + 0.25}`} stroke={goma} strokeWidth={1.05} fill="none" strokeLinecap="round" />
+      <path d="M2.6 0.5 L-0.9 0.5 Q-1.45 0.3 -1.35 -3 Q-1.6 -5 -0.6 -6.6" stroke={goma} strokeWidth={1.05} fill="none" strokeLinecap="round" />
       <path d={`M${L - 4.6} 0.1 L${L - 1} 0.1`} stroke="#fff" strokeOpacity={0.18} strokeWidth={0.14} strokeLinecap="round" />
       {precio !== null && <g transform={`translate(0.9 -11.7) rotate(${precio + 10})`}>
         <path d="M0 0 L0.3 3.2" stroke="#E9E2D0" strokeWidth={0.14} />

@@ -1,0 +1,19 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  { "nombre": "tintineo", "inicio": { "escena": "gancho3" }, "duracion": 1.2, "volumen": 0.45 },
+  { "nombre": "golpe", "inicio": { "escena": "gancho3", "palabra": "Alicante" }, "duracion": 0.4, "volumen": 0.4 },
+  { "nombre": "zas", "inicio": { "escena": "gancho3", "palabra": "Alicante" }, "duracion": 0.6, "volumen": 0.45 },
+  { "nombre": "golpe", "inicio": { "escena": "pregunta", "mas": 0.3 }, "duracion": 0.4, "volumen": 0.5 },
+  { "nombre": "caida", "inicio": { "escena": "dura3", "palabra": "iba." }, "duracion": 0.6, "volumen": 0.4 },
+  { "nombre": "clic", "inicio": { "escena": "goma3", "palabra": "aplasta" }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "chasquido", "inicio": { "escena": "goma3", "palabra": "agarra." }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "zas", "inicio": { "escena": "medi" }, "duracion": 0.4, "volumen": 0.35 },
+  { "nombre": "pajaros", "inicio": { "escena": "medi" }, "fin": { "escena": "medi", "final": true }, "volumen": 0.1, "bucle": true },
+  { "nombre": "zas", "inicio": { "escena": "bachar4", "palabra": "John" }, "duracion": 0.4, "volumen": 0.35 },
+  { "nombre": "clic", "inicio": { "escena": "tienda3", "palabra": "doscientos" }, "duracion": 0.3, "volumen": 0.5 },
+  { "silencio": true, "inicio": { "escena": "tienda3", "palabra": "horas." }, "duracion": 0.6 },
+  { "nombre": "golpe", "inicio": { "escena": "tienda3", "palabra": "horas.", "mas": 0.5 }, "duracion": 0.5, "volumen": 0.6, "ignoraSilencio": true },
+  { "nombre": "zas", "inicio": { "escena": "cta" }, "duracion": 0.5, "volumen": 0.4 }
+ ]
+}
