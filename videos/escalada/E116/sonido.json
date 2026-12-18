@@ -1,0 +1,189 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "cierre",
+    "final": true
+   },
+   "volumen": 0.1,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.8
+   ]
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "gancho"
+   },
+   "duracion": 0.6,
+   "volumen": 0.55,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "rota."
+   },
+   "duracion": 0.5,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "promesa",
+    "palabra": "final,"
+   },
+   "duracion": 0.3,
+   "volumen": 0.4
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "promesa",
+    "palabra": "arnés"
+   },
+   "duracion": 0.4,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cuerda",
+    "palabra": "alma."
+   },
+   "duracion": 0.4,
+   "volumen": 0.4
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "cuerda",
+    "palabra": "Pásala"
+   },
+   "duracion": 1.6,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "cuerda",
+    "palabra": "retírala."
+   },
+   "duracion": 0.3,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "cuerda",
+    "palabra": "U."
+   },
+   "duracion": 0.3,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "desgarro",
+   "inicio": {
+    "escena": "alma",
+    "palabra": "ves"
+   },
+   "duracion": 0.7,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "viento",
+   "inicio": {
+    "escena": "skinner"
+   },
+   "fin": {
+    "escena": "revisa"
+   },
+   "volumen": 0.22,
+   "bucle": true,
+   "fundido": [
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "skinner",
+    "palabra": "cuando"
+   },
+   "duracion": 0.7
+  },
+  {
+   "nombre": "desgarro",
+   "inicio": {
+    "escena": "skinner",
+    "palabra": "rompió"
+   },
+   "duracion": 0.6,
+   "volumen": 0.5,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "skinner",
+    "palabra": "rompió"
+   },
+   "duracion": 0.5,
+   "volumen": 0.4,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "skinner",
+    "palabra": "pedido."
+   },
+   "duracion": 0.3,
+   "volumen": 0.4
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "revisa",
+    "palabra": "anillo"
+   },
+   "duracion": 0.3,
+   "volumen": 0.4
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "revisa",
+    "palabra": "encordas."
+   },
+   "duracion": 0.3,
+   "volumen": 0.4
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "revisa",
+    "palabra": "hoy,"
+   },
+   "duracion": 0.5,
+   "volumen": 0.4
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cierre"
+   },
+   "duracion": 0.4,
+   "volumen": 0.35
+  }
+ ]
+}
