@@ -1,6 +1,6 @@
 {
  "id": "E112",
- "titulo": "Test de escalador: ¿cuánto aguantas colgado?",
+ "titulo": "Test de escalador: una sola prueba",
  "nicho": "escalada",
  "plantilla": "TestDedos",
  "formato": "reto",
@@ -8,100 +8,80 @@
  "verificado": true,
  "basado_en": "Formato de E108 (Físico) aplicado a pruebas de escalador; propuesta v3 en propuesta.md",
  "fuentes": [
-  "Draga, Rokowski, Sutor, Pandurevic y Michailov (2024), Front. Sports Act. Living, doi 10.3389/fspor.2024.1410636: 28 escaladores hombres, IRCRA 19–27 (7a–8b); colgado a dos manos, agarre abierto de 4 dedos, brazos estirados, hasta soltarse. Canto de 2,5 cm: media 61,7 s (DE 17,3; 33–103 s). Dominadas seguidas hasta el fallo (barra, agarre prono a la anchura de hombros, de brazos estirados a barbilla en la barra, sin balanceo): media 25,4 (DE 7,8; 11–40). Relación con el nivel: colgado 2,5 cm r = 0,54; dominadas r = 0,61 (la más alta, por poco); los autores concluyen que la resistencia de dedos y la del hombro pesan igual en escalada avanzada (moderada; relación, no causa).",
-  "Baláš, Pecha, Martin y Cochrane (2012), Eur J Sport Sci 12:16–25: 205 escaladores; el colgado de dedos y el bloqueo se relacionan con el rendimiento en escalada (relación, no causa).",
-  "Revisión de pruebas de fuerza y resistencia en escalada (2022, PMC8931302): bloqueo en barra de ~2,5 cm, agarre prono al ancho de hombros, codos a 90°, barbilla por encima, hasta la fatiga.",
-  "Rokowski et al. (citado en Draga 2024): la fuerza máxima de dedos relativa al peso se relaciona más con el nivel (r = 0,71) que la resistencia de dedos (r = 0,68).",
-  "Berta, Michailov, Kaško, Gajdošík, Běhounek y Baláš, J Sports Sci 2025;43(3):245-255 (doi 10.1080/02640414.2024.2449316): 185 escaladores y 122 escaladoras; el test de colgarse fue el que más se relacionó con el grado en ambos sexos (R≈0,75)."
+  "Berta et al., J Sports Sci 2025;43(3):245-255: 185 escaladores y 122 escaladoras; el test de colgarse fue el que más se relacionó con el grado en ambos sexos (R≈0,75); sin diferencias entre sexos al normalizar por peso.",
+  "Climbro (2023), «Strength and endurance testing for efficient climbing training»: canto de 3 cm a dos manos, intermedio ~20–40 s, élite ~90–110 s; tabla común a hombres y mujeres (<4 / 4–22 / 23–32 / 33–52 / 53–61 / 62–80 / >80 s)."
  ],
  "bucles": {
-  "L1": "¿y yo, cuánto aguanto?",
-  "L2": "¿dice esto mi grado?"
+  "L1": "¿en qué nivel estoy?"
  },
  "escenas": [
   {
    "tipo": "gancho",
-   "visual": "gancho",
-   "texto": "Los de séptimo y octavo aguantan un minuto colgados de este canto. ¿Y tú?",
+   "visual": "gancho4",
+   "texto": "Cuélgate de un canto de tres centímetros. Si te sueltas antes de veinte segundos, tus dedos todavía son de principiante.",
    "claves": [
-    "minuto",
-    "tú?"
+    "tres",
+    "veinte",
+    "principiante."
    ],
    "abre": [
     "L1"
-   ],
-   "nota": "F0: escaladora colgada de la tabla (canto de 2,5 cm), cronómetro en 0:16 corriendo en rojo. Movimiento desde el F0."
+   ]
   },
   {
    "tipo": "texto",
-   "visual": "promesa",
-   "texto": "Al final: ¿dice esto tu grado?",
+   "visual": "promesa4",
+   "texto": "Al final, en qué nivel estás.",
    "claves": [
-    "grado?"
-   ],
-   "abre": [
-    "L2"
-   ],
-   "cambio": "cronómetro congelado; CÓMO ✓ · PRUEBA 2 🔒 · ¿DICE TU GRADO? 🔒"
+    "nivel"
+   ]
   },
   {
    "tipo": "texto",
-   "visual": "prueba1",
-   "texto": "Calienta. ¿Primera vez? Canto más grande. Dos manos, brazos estirados, agarre abierto, hasta soltarte. Y apúntalo.",
+   "visual": "pasos4",
+   "texto": "Uno: calienta bien. Dos: dos manos, brazos estirados. Tres: aguanta hasta soltarte y apunta el tiempo. Si te duelen los dedos, para.",
    "claves": [
-    "Calienta.",
-    "grande.",
-    "soltarte."
+    "calienta",
+    "estirados.",
+    "soltarte",
+    "para."
    ],
-   "cambio": "montaje rápido con contador 1·2·3·4·5, un corte por frase: calentar (círculos) · dos manos · brazos estirados (línea verde) · agarre abierto (lupa a los dedos) · canto más grande (la presa crece)"
+   "cambio": true
   },
   {
    "tipo": "texto",
-   "visual": "descanso",
-   "texto": "Descansa unos minutos.",
-   "claves": [
-    "Descansa"
-   ],
-   "cambio": "corte: Nora de pie respirando; DESCANSA UNOS MINUTOS"
-  },
-  {
-   "tipo": "texto",
-   "visual": "prueba2",
-   "texto": "Prueba dos: dominadas seguidas, de brazos estirados a barbilla en la barra, sin balancearte. Media: veinticinco.",
-   "claves": [
-    "dominadas",
-    "estirados",
-    "barbilla",
-    "balancearte.",
-    "veinticinco."
-   ],
-   "cambio": "Iker en la barra haciendo dominadas; contador ×n; cortes BRAZOS ESTIRADOS · BARBILLA EN LA BARRA · SIN BALANCEARTE; regla 11–40 y MEDIA: 25"
-  },
-  {
-   "tipo": "texto",
-   "visual": "elite",
-   "texto": "¿Y te dice tu grado? En el mayor estudio, con trescientos siete escaladores y escaladoras, colgarse es la prueba que más se parece al grado. Pero no lo es todo.",
+   "visual": "estudio4",
+   "texto": "En un estudio con trescientos siete escaladores y escaladoras, esta fue la prueba de dedos que más se parecía a su grado. Y vale igual para chicos y chicas.",
    "claves": [
     "trescientos",
-    "colgarse",
-    "todo."
+    "grado.",
+    "chicas."
+   ],
+   "cambio": true
+  },
+  {
+   "tipo": "texto",
+   "visual": "niveles4",
+   "texto": "Menos de veinte segundos: empezando. De veinte a cuarenta: intermedio. De cuarenta a sesenta: por encima de la media. Más de un minuto: ya escalas duro.",
+   "claves": [
+    "empezando.",
+    "intermedio.",
+    "media.",
+    "duro."
    ],
    "cierra": [
-    "L1",
-    "L2"
+    "L1"
    ],
-   "cambio": "cronómetro sube a 1:43; LAS DOS ↑ CON EL GRADO · DOMINADAS ≈ DEDOS; luego NO LO ES TODO"
+   "cambio": true
   },
   {
    "tipo": "cierre",
-   "visual": "cta",
-   "texto": "Apunta tus dos marcas y mándaselo a tu compañero: a ver quién puede más.",
+   "visual": "cta4",
+   "texto": "Apúntalo, repítelo en un mes y mándaselo a quien escala contigo, a ver quién aguanta más.",
    "claves": [
-    "Apunta",
-    "compañero:",
+    "Apúntalo,",
     "más."
-   ],
-   "nota": "pantalla partida: los dos colgados; lámina (canto 2,5 cm ___ s, media 62 · dominadas ___, media 25 · repetir en 1 mes); últimos fotogramas = F0"
+   ]
   }
  ],
  "molde_gancho": "cifra que te mide (cronómetro en marcha)",
