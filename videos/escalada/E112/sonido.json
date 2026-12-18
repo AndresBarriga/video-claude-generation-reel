@@ -15,86 +15,78 @@
    "bucle": true
   },
   {
-   "nombre": "clic",
-   "inicio": {
-    "escena": "gancho4",
-    "mas": 1.5
-   },
-   "duracion": 0.3,
-   "volumen": 0.55
-  },
-  {
    "nombre": "zas",
    "inicio": {
     "escena": "promesa4"
    },
    "duracion": 0.4,
-   "volumen": 0.4
+   "volumen": 0.4,
+   "ignoraSilencio": true
   },
   {
    "nombre": "clic",
    "inicio": {
-    "escena": "pasos4"
+    "escena": "pasos4",
+    "palabra": "Uno:"
    },
    "duracion": 0.3,
-   "volumen": 0.45
+   "volumen": 0.45,
+   "ignoraSilencio": true
   },
   {
    "nombre": "clic",
    "inicio": {
-    "escena": "pasos4"
+    "escena": "pasos4",
+    "palabra": "Dos:"
    },
    "duracion": 0.3,
-   "volumen": 0.45
+   "volumen": 0.45,
+   "ignoraSilencio": true
   },
   {
    "nombre": "clic",
    "inicio": {
-    "escena": "pasos4"
+    "escena": "pasos4",
+    "palabra": "Tres:"
    },
    "duracion": 0.3,
-   "volumen": 0.45
-  },
-  {
-   "nombre": "clic",
-   "inicio": {
-    "escena": "pasos4"
-   },
-   "duracion": 0.3,
-   "volumen": 0.45
-  },
-  {
-   "nombre": "clic",
-   "inicio": {
-    "escena": "pasos4"
-   },
-   "duracion": 0.3,
-   "volumen": 0.45
+   "volumen": 0.45,
+   "ignoraSilencio": true
   },
   {
    "nombre": "tintineo",
    "inicio": {
     "escena": "estudio4"
    },
-   "fin": {
-    "escena": "estudio4",
-    "final": true
-   },
-   "volumen": 0.3,
-   "bucle": true
-  },
-  {
-   "silencio": true,
-   "inicio": {
-    "escena": "estudio4",
-    "mas": -0.5
-   },
-   "duracion": 0.5
+   "duracion": 0.9,
+   "volumen": 0.25,
+   "ignoraSilencio": true
   },
   {
    "nombre": "golpe",
    "inicio": {
-    "escena": "estudio4"
+    "escena": "estudio4",
+    "palabra": "chicas."
+   },
+   "duracion": 0.4,
+   "volumen": 0.5,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "niveles4",
+    "palabra": "intermedio."
+   },
+   "duracion": 0.35,
+   "volumen": 0.45,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "niveles4",
+    "palabra": "duro."
    },
    "duracion": 0.4,
    "volumen": 0.55,
@@ -103,26 +95,11 @@
   {
    "nombre": "zas",
    "inicio": {
-    "escena": "estudio4"
-   },
-   "duracion": 0.4,
-   "volumen": 0.35
-  },
-  {
-   "nombre": "golpe",
-   "inicio": {
-    "escena": "niveles4"
-   },
-   "duracion": 0.4,
-   "volumen": 0.5
-  },
-  {
-   "nombre": "zas",
-   "inicio": {
     "escena": "cta4"
    },
    "duracion": 0.4,
-   "volumen": 0.4
+   "volumen": 0.4,
+   "ignoraSilencio": true
   }
  ]
 }

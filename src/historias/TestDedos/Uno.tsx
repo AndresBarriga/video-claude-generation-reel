@@ -116,18 +116,28 @@ export const Pasos4: React.FC<P> = ({ d, pal }) => {
  * Y vale igual para chicos y chicas.» Cuadrícula de 307 escaladores; se marca la prueba; ♀ = ♂. */
 export const Estudio4: React.FC<P> = ({ d, pal }) => {
   const f = useCurrentFrame(), tP = pal("prueba") ?? Math.round(d * 0.5), tC = pal("chicos") ?? Math.round(d * 0.8);
-  const cols = 20, filas = 16, n = Math.min(307, Math.round(interpolate(f, [0, 30], [0, 307], cl)));
+  // 24 escaladores dibujados (6×4), chicas y chicos; el contador sube hasta 307
+  const n = Math.min(307, Math.round(interpolate(f, [0, 28], [0, 307], cl)));
   const dots = [];
-  for (let i = 0; i < n && i < cols * filas; i++) {
-    const cx = 122 + (i % cols) * 44, cy = 660 + Math.floor(i / cols) * 56, chica = i % 5 < 2;
-    dots.push(<g key={i} transform={`translate(${cx} ${cy})`}><circle r={10} cy={-12} fill={chica ? C.fresa : C.mostaza} /><rect x={-11} y={0} width={22} height={22} rx={8} fill={chica ? C.fresa : C.mostaza} /></g>);
+  for (let i = 0; i < 24; i++) {
+    const cx = 150 + (i % 6) * 156, cy = 720 + Math.floor(i / 6) * 190, chica = [0, 2, 3, 7, 9, 10, 14, 16, 19, 21, 22].includes(i);
+    const e = pop(f - i * 1.1 + 2), col = chica ? C.fresa : C.mostaza, piel = ["#F0C5A0", "#9C6644", "#D9A47C", "#C68A5E"][i % 4];
+    if (e <= 0) continue;
+    dots.push(<g key={i} transform={`translate(${cx} ${cy}) scale(${e})`}>
+      <path d="M-34 -58 L-46 -96 M34 -58 L46 -96" stroke={piel} strokeWidth={13} strokeLinecap="round" />
+      <rect x={-34} y={-66} width={68} height={70} rx={22} fill={col} stroke={C.tinta} strokeWidth={4} />
+      <rect x={-28} y={2} width={24} height={52} rx={10} fill="#2A2F3A" /><rect x={4} y={2} width={24} height={52} rx={10} fill="#2A2F3A" />
+      <circle cy={-88} r={24} fill={piel} stroke={C.tinta} strokeWidth={4} />
+      <path d={chica ? "M-24 -96 Q0 -124 24 -96 L26 -70 Q30 -60 20 -62 L18 -90 Q0 -100 -18 -90 L-20 -62 Q-30 -60 -26 -70 Z" : "M-24 -94 Q0 -122 24 -94 Q0 -104 -24 -94 Z"} fill="#3A2618" />
+    </g>);
   }
   return (
     <>
       <Svg><Sala /><rect width={1080} height={1920} fill="#1E242C" opacity={0.6} />{dots}</Svg>
+      <Cartel t={`×${Math.max(1, Math.round(n / 24))}`} x={960} y={1480} k={f - 20} fondo={C.blanco} tam={44} />
       <Cartel t={`${n} ESCALADORES Y ESCALADORAS`} x={540} y={560} k={f + 3} fondo={C.blanco} tam={50} />
-      {f >= tP && f < tC && <Cartel t={"COLGARSE:\nLA PRUEBA DE DEDOS\nQUE MÁS SE PARECE A TU GRADO"} x={540} y={1150} k={f - tP + 2} fondo={C.verde} tam={56} />}
-      {f >= tC && <Cartel t={"CHICAS = CHICOS\nMISMA TABLA"} x={540} y={1150} k={f - tC + 2} fondo={C.ambar} tam={72} />}
+      {f >= tP && f < tC && <Cartel t={"COLGARSE:\nLA PRUEBA DE DEDOS\nQUE MÁS SE PARECE A TU GRADO"} x={540} y={1610} k={f - tP + 2} fondo={C.verde} tam={52} />}
+      {f >= tC && <Cartel t={"CHICAS = CHICOS\nMISMA TABLA"} x={540} y={1610} k={f - tC + 2} fondo={C.ambar} tam={68} />}
     </>
   );
 };
