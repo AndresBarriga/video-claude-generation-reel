@@ -525,3 +525,6 @@ Material o cuerpo (alcance, menos seguidores): pies de gato con juanetes o pie a
 - **Estado:** Idea (comprobación mínima OK: fórmula del DAV `Sturzhöhe = 2 × Sturzpotenzial + Schlappseil + Bremsweg` y «tras el clip, recoger el exceso enseguida»; falta confirmar «9 de 15» de la estadística 2025).
 - **Por qué aparcada:** solapa con E109 (3.er vídeo de asegurar en ~7 días). Sacarla en versión reducida a lo nuevo, tras leer E109 a 7 días (22-dic); hipótesis: encaja con la vuelta a seguridad del lunes 21 o después.
 - **Gancho elegido:** protegido-y-falla (E64): «Acaba de chapar. La chapa está perfecta… y aun así, si cae ahora, toca el suelo.»
+
+## 18-dic · Candidato domingo/lunes (Andrés): «Es la misma pared. ¿Por qué de primero se te acelera el corazón?»
+Ref: carrusel @ps.camilachia (psicóloga). Cifras que citan (VERIFICAR en la fuente): 46 % ansiedad alta de primero vs 9 % en polea (~100 escaladores); ~179 vs 167 ppm en el punto más alto (Fryer 2012, Draper 2010); en avanzados la ansiedad se iguala, en intermedios de primero es más exigente; reinterpretar la activación (Brooks 2014). Nuestro ángulo: pantalla partida misma vía polea/primero con pulsómetro que sube al chapar; salida útil «el corazón acelerado es tu cuerpo preparándose». No duplica Miedo (E11/E47/E72): esos van de caer; esto, de la diferencia primero/polea.
