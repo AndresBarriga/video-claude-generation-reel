@@ -22,7 +22,7 @@ Descartadas: «Los de séptimo y octavo aguantan un minuto…» (habla de otros)
 
 ## Fuentes y lo que falta verificar
 - Berta et al., J Sports Sci 2025 (185 escaladores, 122 escaladoras): el test de colgarse fue el que más se relacionó con el grado en ambos sexos (R≈0,75); sin diferencias significativas entre sexos en fuerza/resistencia de dedos al normalizar por peso.
-- Tramos: Climbro (2023), canto de 3 cm, dos manos: intermedio 20–40 s, élite 90–110 s (de la propuesta v1). **Falta confirmar** «menos de 20 = empezando» y «más de un minuto = ya escalas duro» con la misma tabla; si no cuadra, se dice «intermedio 20–40, élite 90 o más» y se cambia la frase.
+- Tramos: Climbro (2023), canto de 3 cm a dos manos. Texto: intermedio ~20–40 s, élite ~90–110 s. Tabla (misma para hombres y mujeres, refs. Baláš 2012): <4 / 4–22 / 23–32 / 33–52 (media) / 53–61 / 62–80 / >80 s. Por tanto «menos de 20: empezando» (por debajo del intermedio) y «más de un minuto: ya escalas duro» (tramos altos de la tabla) se sostienen; la tabla común para los dos sexos cuadra con Berta.
 - Seguridad: calentar; canto más grande la primera vez; en el pie, «si te duelen los dedos o el codo, no lo hagas hasta soltarte».
 
 ## Producción
