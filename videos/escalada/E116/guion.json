@@ -2,7 +2,7 @@
  "id": "E116",
  "titulo": "Cuerda y arnés que se rompen por dentro",
  "nicho": "escalada",
- "plantilla": "PENDIENTE",
+ "plantilla": "Rompe",
  "verificado": true,
  "molde_gancho": "paradoja de comprobación (parece nueva / está rota) + historia como segundo gancho",
  "fuentes": [
@@ -15,7 +15,8 @@
  "cola": 1.5,
  "bucles": {
   "L1": "¿cómo sé si la mía está rota?",
-  "L2": "¿qué pieza del arnés?"
+  "L2": "¿qué pieza del arnés?",
+  "L3": "¿y el mío, cómo lo miro?"
  },
  "escenas": [
   {
@@ -80,7 +81,10 @@
    "cierra": [
     "L2"
    ],
-   "cambio": true
+   "cambio": true,
+   "abre": [
+    "L3"
+   ]
   },
   {
    "tipo": "texto",
@@ -90,6 +94,9 @@
     "roza:",
     "deshilachado,",
     "hoy,"
+   ],
+   "cierra": [
+    "L3"
    ]
   },
   {
