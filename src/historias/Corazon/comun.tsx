@@ -29,12 +29,12 @@ export const Vineta: React.FC<{ k: number }> = ({ k }) => {
 };
 
 /** Línea de pulso (ECG) que corre de derecha a izquierda; los picos son los latidos. */
-export const Ecg: React.FC<{ y: number; amp?: number; ancho?: number; t: number; op?: number; grosor?: number; tension?: number }> = ({ y, amp = 150, t, op = 1, grosor = 8, tension }) => {
-  const r = useRitmo(), V = 2.6, n = 240;
+export const Ecg: React.FC<{ y: number; amp?: number; t: number; op?: number; grosor?: number; tension?: number; latidos?: number[]; x0?: number; x1?: number; cintas?: boolean }> = ({ y, amp = 150, t, op = 1, grosor = 8, tension, latidos, x0 = 0, x1 = 1080, cintas }) => {
+  const r = useRitmo(), V = 2.6, n = 240, lats = latidos ?? r.latidos, W = x1 - x0;
   const g = (a: number, s: number) => Math.exp(-(a * a) / (2 * s * s));
   const val = (tau: number) => {
     let v = 0;
-    for (const b of r.latidos) {
+    for (const b of lats) {
       const a = tau - b;
       if (a < -0.3) break;
       if (a > 0.6) continue;
@@ -43,20 +43,21 @@ export const Ecg: React.FC<{ y: number; amp?: number; ancho?: number; t: number;
     }
     return v;
   };
-  const pts = Array.from({ length: n + 1 }, (_, i) => { const x = (i / n) * 1080, tau = t - ((1080 - x) / 1080) * V; return `${i ? "L" : "M"}${x.toFixed(1)} ${(y - val(tau)).toFixed(1)}`; }).join(" ");
+  const pts = Array.from({ length: n + 1 }, (_, i) => { const x = x0 + (i / n) * W, tau = t - ((x1 - x) / W) * V; return `${i ? "L" : "M"}${x.toFixed(1)} ${(y - val(tau)).toFixed(1)}`; }).join(" ");
   const col = colorTension(tension ?? r.tension(t));
   return (
     <g opacity={op}>
       <path d={pts} stroke={col} strokeWidth={grosor * 2.6} fill="none" opacity={0.18} strokeLinejoin="round" />
       <path d={pts} stroke={col} strokeWidth={grosor} fill="none" strokeLinejoin="round" strokeLinecap="round" />
-      <circle cx={1080} cy={y - val(t)} r={grosor * 1.4} fill="#fff" />
+      <circle cx={x1} cy={y - val(t)} r={grosor * 1.4} fill="#fff" />
+      {cintas && lats.filter((b) => b <= t && t - b < V * 0.97).map((b) => { const x = x1 - ((t - b) / V) * W, yy = y - val(b) - 26; return <g key={b} transform={`translate(${x} ${yy - 70})`}><ellipse rx={12} ry={21} fill="none" stroke="#050B14" strokeWidth={13} /><ellipse rx={12} ry={21} fill="none" stroke={AMBAR} strokeWidth={6} /><rect x={-6} y={19} width={12} height={22} rx={5} fill="#4A90E2" stroke="#050B14" strokeWidth={4} /><ellipse cy={58} rx={13} ry={22} fill="none" stroke="#050B14" strokeWidth={13} /><ellipse cy={58} rx={13} ry={22} fill="none" stroke={AMBAR} strokeWidth={6} /></g>; })}
     </g>
   );
 };
 
 /** Corazón que late con el ritmo del vídeo. */
-export const Corazon: React.FC<{ x: number; y: number; s?: number; t: number; color?: string }> = ({ x, y, s = 1, t, color = ROJO }) => {
-  const r = useRitmo(), p = pulso(r, t), z = s * (1 + 0.16 * p);
+export const Corazon: React.FC<{ x: number; y: number; s?: number; t: number; color?: string; latidos?: number[] }> = ({ x, y, s = 1, t, color = ROJO, latidos }) => {
+  const r = useRitmo(), p = pulso(latidos ? { ...r, latidos } : r, t), z = s * (1 + 0.16 * p);
   return (
     <g transform={`translate(${x} ${y}) scale(${z})`}>
       <defs><radialGradient id="rp-halo"><stop offset="0" stopColor={color} stopOpacity={0.35} /><stop offset="1" stopColor={color} stopOpacity={0} /></radialGradient></defs>

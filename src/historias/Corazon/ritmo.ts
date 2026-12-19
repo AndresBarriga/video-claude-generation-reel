@@ -3,7 +3,7 @@
 import type { Datos } from "../../tipos";
 
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
-export type Ritmo = { latidos: number[]; tb: number; tsol: number; tc: number; fin: number; tension: (t: number) => number; lento: (t: number) => boolean };
+export type Ritmo = { latidos: number[]; calma: number[]; tb: number; tsol: number; tc: number; fin: number; tension: (t: number) => number; lento: (t: number) => boolean };
 
 /** tb = «entrena» (respiro) · tsol = empiezan los trucos · tc = cierre · fin = último fotograma (cae en latido, como el 0). */
 export const ritmo = (d: Datos, fps: number, total: number): Ritmo => {
@@ -25,7 +25,9 @@ export const ritmo = (d: Datos, fps: number, total: number): Ritmo => {
     if (t < tc) return Math.max(0, 1 - (t - tb) / 0.25) * 0.9;
     return 0.18 * Math.min(1, (t - tc) / Math.max(0.5, fin - tc));
   };
-  return { latidos: lat, tb, tsol, tc, fin, tension, lento: (t) => t >= tb && t < tc };
+  const P = fin / Math.max(1, Math.round(fin / 1.05)), calma: number[] = [];
+  for (let k = -3; k * P < fin + 1; k++) calma.push(k * P); // línea verde: 57 ppm, cae en latido en el 0 y en el final
+  return { latidos: lat, calma, tb, tsol, tc, fin, tension, lento: (t) => t >= tb && t < tc };
 };
 
 /** Pulso 0–1 del corazón en t: golpe («lub») en el latido y otro menor («dub») 0,26 s después. */
