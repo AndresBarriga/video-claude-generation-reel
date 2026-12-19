@@ -2,7 +2,8 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { golpe } from "../../piezas/kit";
-import { type P, Pantalla, Ecg, Corazon, Titular, Rotulo, Numero, Candado, Persona, useRitmo, useT, tramo, sv, cl01, ROJO, VERDE, AMBAR, PICTO } from "./comun";
+import { ParedEstudio, Columna, Alcance, Presas, Tiempo } from "./Piezas";
+import { type P, Pantalla, Ecg, Corazon, Titular, Rotulo, Numero, Candado, Persona, Escalador, useRitmo, useT, tramo, sv, cl01, ROJO, VERDE, AMBAR, PICTO } from "./comun";
 
 const Etq: React.FC<{ texto: string; top: number; color: string; k?: number }> = ({ texto, top, color, k = 1 }) => <div style={{ position: "absolute", left: 250, top, fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 50, color, opacity: k }}>{texto}</div>;
 
@@ -27,11 +28,26 @@ export const PlanoF0: React.FC<{ t: number; capa: P["capa"]; titulo?: number; op
   );
 };
 
+/** Plano del F0 anterior: escalador chapando grande, corazón encima, línea roja que salta en la chapa. */
+export const PlanoChapa: React.FC<{ t: number; k: number }> = ({ t, k }) => (
+  <Pantalla op={cl01(k * 3)}>
+    <Ecg y={1530} x0={60} x1={900} amp={140} t={t} grosor={10} tension={0.95} />
+    <Escalador x={560} y={1250} s={0.95 * (0.9 + 0.1 * sv(k))} />
+    <Corazon x={380} y={820} s={0.9} t={t} />
+  </Pantalla>
+);
+
 export const PGancho: React.FC<P> = ({ d, pal, capa, ini }) => {
   const f = useCurrentFrame(), t = useT(ini);
   const fTr = pal("tranquilo.") ?? 30, fPr = pal("primero,") ?? Math.round(d * 0.45), fCh = pal("chapa.") ?? Math.round(d * 0.9);
-  const luzV = tramo(f, fTr - 6, fTr + 2) * (1 - tramo(f, fPr - 4, fPr + 4)), luzR = tramo(f, fPr - 2, fPr + 6);
-  return <AbsoluteFill style={{ transform: capa === "dibujo" ? `translate(${golpe(f, fCh, 8)}px, 0)` : undefined }}><PlanoF0 t={t} capa={capa} luzV={luzV} luzR={luzR} /></AbsoluteFill>;
+  const luzV = tramo(f, fTr - 6, fTr + 2), dos = tramo(f, fPr - 3, fPr + 3);
+  if (capa === "texto") return <AbsoluteFill><PlanoF0 t={t} capa="texto" op={1 - dos} /><AbsoluteFill style={{ opacity: dos }}><Titular a="MISMA VÍA." b="OTRO CORAZÓN." top={440} tam={104} /></AbsoluteFill></AbsoluteFill>;
+  return (
+    <AbsoluteFill style={{ transform: `translate(${golpe(f, fCh, 9)}px, 0)` }}>
+      {dos < 1 && <PlanoF0 t={t} capa="dibujo" luzV={luzV} op={1 - dos} />}
+      {dos > 0 && <PlanoChapa t={t} k={dos} />}
+    </AbsoluteFill>
+  );
 };
 
 export const PPromesa: React.FC<P> = ({ d, pal, capa }) => {
@@ -40,55 +56,45 @@ export const PPromesa: React.FC<P> = ({ d, pal, capa }) => {
   return <AbsoluteFill><Pantalla>{[0, 1, 2].map((i) => { const k = tramo(f, fT + i * 4, fT + i * 4 + 8); return k > 0 && <g key={i} opacity={cl01(k * 3)}><Candado x={230 + i * 280} y={1150} s={2.0 * (0.6 + 0.4 * sv(k * 1.4))} /></g>; })}</Pantalla></AbsoluteFill>;
 };
 
-const orden = Array.from({ length: 100 }, (_, i) => i).sort((a, b) => ((a * 7919) % 101) - ((b * 7919) % 101));
-export const PEstudio: React.FC<P> = ({ d, pal, capa }) => {
-  const f = useCurrentFrame(), fE = pal("estudio") ?? 3, fM = pal("mitad,") ?? Math.round(d * 0.4), fD = pal("diez.") ?? Math.round(d * 0.85), fTR = pal("top") ?? Math.round(d * 0.7);
-  const rojos = f < fTR ? Math.round(46 * sv(tramo(f, fM, fM + 14))) : Math.round(46 - 37 * sv(tramo(f, fTR, fD + 4)));
+export const PEstudio: React.FC<P> = ({ d, pal, capa, ini }) => {
+  const f = useCurrentFrame(), t = useT(ini), fE = pal("estudio") ?? 3, fM = pal("mitad,") ?? Math.round(d * 0.4), fTR = pal("top") ?? Math.round(d * 0.7);
+  const kP = tramo(f, fE, fE + 14), rP = Math.round(5 * sv(tramo(f, fM, fM + 10))), rT = f < fTR ? 0 : 1;
   if (capa === "texto") return (
     <AbsoluteFill>
-      {f < fTR + 2 ? <Numero texto="46 %" top={440} k={tramo(f, fM, fM + 8)} sub="DE PRIMERO" /> : <Numero texto="9 %" top={440} k={tramo(f, fTR + 2, fTR + 10)} color={AMBAR} sub="EN TOP ROPE" />}
-      <div style={{ position: "absolute", top: 1500, left: 0, right: 0, textAlign: "center", fontFamily: "Figtree", fontWeight: 700, fontSize: 30, color: "#AEB8C6", opacity: tramo(f, fE, fE + 8) }}>test de ansiedad estándar · 100 escaladores de rocódromo</div>
+      <div style={{ position: "absolute", top: 470, left: 60, right: 140, textAlign: "center", fontFamily: "Figtree", fontWeight: 800, fontSize: 36, letterSpacing: 2, color: "#D5DCE6", opacity: tramo(f, fE, fE + 8) }}>100 ESCALADORES · TEST DE ANSIEDAD</div>
+      <div style={{ position: "absolute", top: 560, left: 60, width: 420, textAlign: "center", fontFamily: "Figtree", fontWeight: 800, fontSize: 40, color: VERDE, opacity: kP }}>TOP ROPE</div>
+      <div style={{ position: "absolute", top: 560, left: 520, width: 420, textAlign: "center", fontFamily: "Figtree", fontWeight: 800, fontSize: 40, color: ROJO, opacity: kP }}>DE PRIMERO</div>
+      <Numero texto="46 %" top={1250} cx={730} k={tramo(f, fM, fM + 8)} tam={150} />
+      <Numero texto="9 %" top={1250} cx={270} k={tramo(f, fTR + 2, fTR + 10)} color={AMBAR} tam={150} />
+      <div style={{ position: "absolute", top: 1450, left: 60, right: 140, textAlign: "center", fontFamily: "Figtree", fontWeight: 700, fontSize: 30, color: "#AEB8C6", opacity: tramo(f, fE, fE + 8) }}>con ansiedad alta, en cada situación</div>
     </AbsoluteFill>
   );
   return (
     <AbsoluteFill><Pantalla>
-      {orden.map((idx, n) => { const r = Math.floor(idx / 10), c = idx % 10, k = tramo(f, fE - 4 + (r + c) * 0.8, fE + 4 + (r + c) * 0.8); const rojo = n < rojos; return k > 0 && <Persona key={idx} x={110 + c * 84} y={810 + r * 70} s={1.25 * (0.7 + 0.3 * sv(k))} color={rojo ? (f < fTR ? ROJO : AMBAR) : "#4B5A70"} />; })}
+      <ParedEstudio x={60} y={620} modo="top" rojos={rT} k={kP} t={t} color={VERDE} />
+      <ParedEstudio x={520} y={620} modo="primero" rojos={rP} k={kP} t={t} color={ROJO} />
     </Pantalla></AbsoluteFill>
   );
 };
 
-/** Tarjeta de la escena «peor»: icono a la izquierda, texto a la derecha. */
-const Tarjeta: React.FC<{ y: number; k: number; children: React.ReactNode }> = ({ y, k, children }) => k <= 0 ? null : (
-  <g transform={`translate(${-200 * (1 - sv(k * 1.5))} 0)`} opacity={cl01(k * 3)}><rect x={70} y={y} width={840} height={240} rx={28} fill="#121D31" stroke={ROJO} strokeWidth={4} />{children}</g>
-);
-export const PPeor: React.FC<P> = ({ d, pal, capa, ini }) => {
-  const t = useT(ini), f = useCurrentFrame(), fP = pal("peor:") ?? 4, fX = pal("experimentos,") ?? 30, fA = pal("alto,") ?? 60, fPr = pal("presas") ?? 90, fL = pal("lenta.") ?? 120;
-  const kA = tramo(f, fA - 4, fA + 8), kP = tramo(f, fPr - 4, fPr + 8), kL = tramo(f, fL - 4, fL + 8);
-  const ys = [610, 880, 1150];
+export const PPeor: React.FC<P> = ({ d, pal, capa }) => {
+  const f = useCurrentFrame(), fP = pal("peor:") ?? 4, fX = pal("experimentos,") ?? 30, fA = pal("alto,") ?? 60, fPr = pal("presas") ?? 90, fL = pal("lenta.") ?? 120;
+  const fase = f < fPr - 4 ? 0 : f < fL - 4 ? 1 : 2, ini = [fA - 8, fPr - 4, fL - 4][fase], k = tramo(f, ini, ini + 22);
+  const rot = ["MENOS ALTO", "MÁS PRESAS", "MÁS LENTA"][fase];
   if (capa === "texto") return (
     <AbsoluteFill>
-      <Rotulo texto="CON MIEDO" top={470} k={tramo(f, fP - 3, fP + 6)} color={ROJO} tam={70} />
-      {[["MENOS ALTO", kA], ["MÁS PRESAS", kP], ["MÁS LENTA", kL]].map(([s, k], i) => (k as number) > 0 && <div key={i} style={{ position: "absolute", left: 400, top: ys[i] + 78, fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 66, color: "#fff", opacity: cl01((k as number) * 3) }}>{s as string}</div>)}
-      <div style={{ position: "absolute", top: 1420, left: 60, right: 140, textAlign: "center", fontFamily: "Figtree", fontWeight: 700, fontSize: 38, color: "#D5DCE6", opacity: tramo(f, fX, fX + 8) }}>en experimentos de escalada a distinta altura</div>
+      <div style={{ position: "absolute", top: 470, left: 60, width: 410, textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 50, color: VERDE, opacity: tramo(f, fP - 3, fP + 6) }}>TRANQUILO</div>
+      <div style={{ position: "absolute", top: 470, left: 530, width: 410, textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 50, color: ROJO, opacity: tramo(f, fP - 3, fP + 6) }}>CON MIEDO</div>
+      <Rotulo texto={rot} top={1460} cx={735} k={tramo(f, ini + 4, ini + 12)} color={ROJO} tam={50} />
+      <div style={{ position: "absolute", top: 560, left: 60, right: 140, textAlign: "center", fontFamily: "Figtree", fontWeight: 700, fontSize: 30, color: "#AEB8C6", opacity: tramo(f, fX, fX + 8) }}>en experimentos de escalada a distinta altura</div>
     </AbsoluteFill>
   );
-  const giro = (f - fL) * 0.5, kC = 1 - tramo(f, fA - 6, fA + 2);
+  const kc = tramo(f, fP - 3, fP + 8), kk = f < fA - 8 ? 0 : k;
+  const Comp = [Alcance, Presas, Tiempo][fase];
   return (
     <AbsoluteFill><Pantalla>
-      {kC > 0 && <g opacity={kC * tramo(f, 0, 6)}><Corazon x={540} y={1000} s={1.5} t={t} /></g>}
-      <Tarjeta y={ys[0]} k={kA}><g transform={`translate(240 ${ys[0] + 120}) scale(1.3) translate(-240 ${-ys[0] - 120})`}>
-        <ellipse cx={230} cy={ys[0] + 50} rx={30} ry={18} fill="#7D8899" />
-        <path d={`M200 ${ys[0] + 210} L230 ${ys[0] + 120 + 30 * (1 - sv(kA))}`} stroke={PICTO} strokeWidth={26} strokeLinecap="round" /><circle cx={230} cy={ys[0] + 112 + 30 * (1 - sv(kA))} r={20} fill={PICTO} />
-        <path d={`M290 ${ys[0] + 60} V${ys[0] + 110}`} stroke={ROJO} strokeWidth={6} strokeDasharray="8 7" /><path d={`M278 ${ys[0] + 100} l12 14 l12 -14`} stroke={ROJO} strokeWidth={6} fill="none" />
-      </g></Tarjeta>
-      <Tarjeta y={ys[1]} k={kP}><g transform={`translate(240 ${ys[1] + 120}) scale(1.3) translate(-240 ${-ys[1] - 120})`}>
-        <rect x={150} y={ys[1] + 25} width={170} height={170} rx={14} fill="#1E2B42" />
-        {Array.from({ length: 10 }, (_, i) => i < 3 + Math.floor(7 * sv(tramo(f, fPr, fPr + 24))) && <ellipse key={i} cx={175 + ((i * 53) % 130)} cy={ys[1] + 45 + ((i * 37) % 130)} rx={14} ry={10} fill={i < 3 ? "#7D8899" : ROJO} />)}
-      </g></Tarjeta>
-      <Tarjeta y={ys[2]} k={kL}><g transform={`translate(240 ${ys[2] + 120}) scale(1.3) translate(-240 ${-ys[2] - 120})`}>
-        <circle cx={235} cy={ys[2] + 118} r={74} fill="#1E2B42" stroke={PICTO} strokeWidth={12} /><rect x={222} y={ys[2] + 18} width={26} height={18} rx={4} fill={PICTO} />
-        <path d={`M235 ${ys[2] + 118} L${235 + 55 * Math.sin(giro)} ${ys[2] + 118 - 55 * Math.cos(giro)}`} stroke={ROJO} strokeWidth={10} strokeLinecap="round" />
-      </g></Tarjeta>
+      <Columna x={60} color={VERDE} k={kc}><Comp x={60} miedo={false} k={kk} /></Columna>
+      <Columna x={530} color={ROJO} k={kc}><Comp x={530} miedo k={kk} /></Columna>
     </Pantalla></AbsoluteFill>
   );
 };
