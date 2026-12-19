@@ -14,7 +14,7 @@ export const PBisagra: React.FC<P> = ({ d, pal, capa, ini }) => {
     <AbsoluteFill>
       <Rotulo texto="AVANZADOS: IGUAL" top={470} k={tramo(f, fAv - 2, fAv + 8)} color={VERDE} tam={66} />
       <div style={{ position: "absolute", left: 100, top: 715, fontFamily: "Figtree", fontWeight: 800, fontSize: 38, color: VERDE }}>TOP ROPE</div>
-      <div style={{ position: "absolute", left: 100, top: yR - 190, fontFamily: "Figtree", fontWeight: 800, fontSize: 38, color: igual > 0.6 ? VERDE : ROJO, opacity: 1 - sv(tramo(f, fAp - 4, fAp + 6)) }}>DE PRIMERO</div>
+      <div style={{ position: "absolute", left: 100, top: yR - 190, fontFamily: "Figtree", fontWeight: 800, fontSize: 38, color: igual > 0.6 ? VERDE : ROJO, opacity: 1 - sv((igual - 0.55) / 0.3) }}>DE PRIMERO</div>
       <Numero texto="SE ENTRENA" top={1330} k={tramo(f, fE - 2, fE + 8)} color={VERDE} tam={130} sub="LA CABEZA · POCO A POCO" />
     </AbsoluteFill>
   );

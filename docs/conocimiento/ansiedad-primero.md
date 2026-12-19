@@ -20,3 +20,5 @@
 - Swinarska 2025: entrenar la gestión del miedo, exposición progresiva (caídas controladas), hablar del miedo. **Ya contado** en Miedo 2 (E47) y Aprende a volar (E72).
 - Mock lead / «cuerda fantasma» (REI, MEC, Movement Gyms, OS): escalar con top rope de seguridad mientras chapas otra cuerda; practicar a chapar en el suelo con las dos manos. Recomendación de práctica, no estudio.
 - Reinterpretar la activación (carrusel: Brooks 2014; Moore et al. 2015): estudios en otras tareas, **no en escalada**. Si se usa, decirlo como idea, no como dato de escalada.
+
+- **Vídeo:** E118 «Misma vía, otro corazón» (19-dic): 46 % vs 9 % (Swinarska 2025), efectos en experimentos (Pijpers, Nieuwenhuys), avanzados sin diferencia (Fryer, Dickson), trucos: grados por debajo, conocer la vía en top rope, chapar en el suelo.
