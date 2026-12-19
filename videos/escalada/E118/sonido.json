@@ -1,0 +1,132 @@
+{
+ "bajoVoz": 0.3,
+ "efectos": [
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "estudio",
+    "final": true
+   },
+   "volumen": 0.09,
+   "bucle": true,
+   "fundido": [
+    0.1,
+    5
+   ]
+  },
+  {
+   "nombre": "latido",
+   "inicio": {
+    "escena": 0
+   },
+   "volumen": 0.75,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "respira",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "bisagra",
+    "palabra": "entrena."
+   },
+   "volumen": 0.28,
+   "fundido": [
+    0.8,
+    0.1
+   ]
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "bisagra",
+    "palabra": "entrena.",
+    "mas": -0.3
+   },
+   "duracion": 0.3
+  },
+  {
+   "nombre": "exhala",
+   "inicio": {
+    "escena": "bisagra",
+    "palabra": "entrena.",
+    "mas": 0.05
+   },
+   "duracion": 2.4,
+   "volumen": 0.55,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": "bisagra",
+    "palabra": "entrena.",
+    "mas": 0.4
+   },
+   "volumen": 0.12,
+   "bucle": true,
+   "fundido": [
+    1.5,
+    0.8
+   ]
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "estudio",
+    "palabra": "mitad,"
+   },
+   "duracion": 0.5,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "peor",
+    "palabra": "peor:"
+   },
+   "duracion": 0.5,
+   "volumen": 0.3
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "promesa",
+    "palabra": "tres"
+   },
+   "duracion": 0.3,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "trucos",
+    "palabra": "Uno:"
+   },
+   "duracion": 0.3,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "trucos",
+    "palabra": "Dos:"
+   },
+   "duracion": 0.3,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "trucos",
+    "palabra": "Tres,"
+   },
+   "duracion": 0.3,
+   "volumen": 0.45
+  }
+ ]
+}

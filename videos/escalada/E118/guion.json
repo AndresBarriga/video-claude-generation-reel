@@ -1,0 +1,115 @@
+{
+ "id": "E118",
+ "titulo": "Misma vía, otro corazón (ansiedad de primero vs top rope)",
+ "nicho": "escalada",
+ "plantilla": "Corazon",
+ "formato": "fijo",
+ "tipo_publicacion": "normal",
+ "verificado": true,
+ "fuentes": [
+  "Swinarska et al. 2025, BMC Sports Sci Med Rehabil (doi 10.1186/s13102-025-01493-9): 100 escaladores de rocódromo; ansiedad alta 46 % de primero vs 9 % en top rope; picos de pulso al chapar; recomiendan exposición progresiva. Transversal, muestra de conveniencia.",
+  "Pijpers et al. 2003 y 2006; Nieuwenhuys et al. 2008: con ansiedad (travesía alta vs baja) más tiempo, menos alcance, más presas, atención más estrecha.",
+  "Fryer et al. 2012 (avanzados) y Dickson et al. 2012 (élite): sin diferencias entre primero y top rope.",
+  "Trucos: chapar en el suelo (OS, Movement Gyms); primeras de primero por debajo de tu nivel (MEC); conocer la vía antes (E72). Ver docs/conocimiento/ansiedad-primero.md."
+ ],
+ "bucles": {
+  "L1": "¿Por qué me pasa y qué me hace?",
+  "L2": "¿Qué tres trucos?"
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "gancho",
+   "bloque": "gancho",
+   "texto": "En top rope subes tranquilo. De primero, el corazón se te sale en cada chapa.",
+   "claves": [
+    "tranquilo.",
+    "corazón",
+    "chapa."
+   ],
+   "abre": [
+    "L1"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "promesa",
+   "bloque": "promesa",
+   "texto": "Y al final, tres trucos para que deje de pasarte.",
+   "claves": [
+    "tres",
+    "trucos"
+   ],
+   "abre": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "estudio",
+   "bloque": "estudio",
+   "texto": "En un estudio con cien escaladores, casi la mitad tenía ansiedad alta de primero. En top rope, uno de cada diez.",
+   "claves": [
+    "cien",
+    "mitad",
+    "diez."
+   ],
+   "cifras": [
+    "46 %",
+    "9 %"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "peor",
+   "bloque": "peor",
+   "texto": "Y eso te hace escalar peor: en experimentos, con miedo la gente llega menos alto, usa más presas y va más lenta.",
+   "claves": [
+    "peor:",
+    "alto,",
+    "presas",
+    "lenta."
+   ],
+   "cierra": [
+    "L1"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "bisagra",
+   "bloque": "bisagra",
+   "texto": "Lo bueno: en escaladores avanzados, esa diferencia ya no aparece. Y se entrena.",
+   "claves": [
+    "avanzados,",
+    "entrena."
+   ]
+  },
+  {
+   "tipo": "pasos",
+   "visual": "trucos",
+   "bloque": "pasos",
+   "texto": "Uno: tus primeras de primero, un par de grados por debajo. Dos: súbela antes en top rope y apréndete dónde chapar. Tres, el que casi nadie hace: practica a chapar en el suelo, con las dos manos.",
+   "claves": [
+    "grados",
+    "chapar.",
+    "suelo,"
+   ],
+   "cifras": [
+    "6b → 6a"
+   ],
+   "cierra": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cierre",
+   "bloque": "cta",
+   "texto": "Mándaselo a quien en top rope vuela y de primero se queda tieso.",
+   "claves": [
+    "vuela",
+    "tieso."
+   ]
+  }
+ ]
+}
