@@ -548,3 +548,16 @@ Ref: carrusel @ps.camilachia (psicóloga). Cifras que citan (VERIFICAR en la fue
 - **Draper et al. 2010** (9 intermedios, misma 6a): de primero más FC, ansiedad y tiempo. **Fryer et al. 2012** (21 avanzados) y **Dickson et al.** (élite): sin diferencias. Lectura: la diferencia se va con la experiencia de primero (exposición a caídas seguras). **Draper 2012** (19 intermedios, a vista): sin diferencias → no es universal.
 - ⚠️ No hay estudio que mida «un grado menos de primero»: no decirlo como dato.
 - ⚠️ Duplicado: «se quita cayendo» ya está en Miedo 2 (E47) y Aprende a volar (E72). Este vídeo va de la comparación (misma vía, mismo corazón, otra cabeza) y de la solución que no hemos dado: practicar a chapar (primero simulado con top rope de seguridad).
+
+## 19-dic · Idea nueva (Andrés): tape y cuidado de manos (poleas, piel) — serie desarrollable
+Tema: cómo poner el tape, para qué sirve, proteger poleas y piel. Hay para varios vídeos independientes; cada uno entra por un problema que se siente, no por la lista.
+**Ángulos (puerta de entrada → mensaje):**
+1. **«¿Te protege el tape del dedo o te engaña?»** (mito) — qué hace el tape en la polea (apoyo y sensación) y qué no (prevención sin evidencia clara). VERIFICAR en la literatura (Schöffl, Schweizer, Warme) antes de afirmar nada; no prometer que previene.
+2. **«Lo estás poniendo donde no es»** — error de colocación (anillo sobre la falange correcta, tensión, qué tape). Seguridad: demasiado apretado corta la circulación. Procedimiento puro baja el alcance (T3): entrar por el error.
+3. **Piel: «se te abre en el cuarto intento»** — limar, hidratar, cuándo parar, cómo se cura, tape de piel. Ojo: «piel de los dedos» la descartó Andrés el 6-nov; vale como ángulo nuevo si va por el momento de la sesión, no por el consejo suelto.
+4. **Tape de fisura (dorso de la mano)** — otro público (roca, Latinoamérica); vídeo aparte.
+5. **Cuándo parar** — señales de polea (chasquido, hinchazón) y cuándo ver a un fisio; sin diagnosticar. Solo con fuente.
+6. **Recurso gratis** (cuidado de manos de una página: tape, piel, señales) con palabra clave; encaja con la web de recursos.
+**Dónde funciona:** utilidad universal, se guarda y se envía (como Físico y el Test del canto), sirve a cualquier nivel y a ambos sexos.
+**Dónde pesa:** (a) nuestros dos vídeos de poleas fallaron: «Poleas: el crac del invierno» 1,9K y «Tus antebrazos ponen la fuerza» 5K con skip 45 % y 10 seguidores (decisión 23-nov: fotograma 0 no oscuro ni rayos X; rehacer con una persona colgada de una regleta en un rocódromo claro); (b) @diariodeescalada_ sí funciona con dedos (403K, «Comenta DEDOS»); (c) el tape tiene evidencia débil: decir lo que se sabe y lo que no; (d) salud: sin diagnóstico.
+**Siguiente paso (sin OK no se produce):** propuesta del ángulo 1 o 2 con las 4 preguntas.
