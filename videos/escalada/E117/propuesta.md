@@ -1,42 +1,34 @@
-# E117 · Boreal: las zapatillas de Yosemite salían de Villena (propuesta, puerta 1, 17-dic)
-Idea de Andrés (16-dic), verificada en docs/ideas/escalada.md. Molde Fermín (historia real de personas, 7,6 seg/1K).
+# E117 · De primero, tu corazón hace esto (ansiedad de primero vs top rope) — propuesta v1 (19-dic)
 
 ## Opinión
-Buena: historia real, orgullo y un contraste que se puede ver (el pie resbala / el pie pega). Riesgos: que parezca un anuncio de marca (protagonistas los hermanos García Gallego y la goma, no el logo) y que no haya nada en juego (lo pone la paradoja Yosemite–Villena y el pie que resbala).
-Corrección: Mediterráneo en El Capitán fue en octubre de 1982 (AAJ), no en 1980/81. El origen de los Gallego (¿Murcia?) solo sale en un blog: no decirlo.
+Buena: problema sentido (en top rope subes, de primero te bloqueas), con datos (Swinarska 2025, Pijpers 2003/2006, Nieuwenhuys 2008, Fryer 2012) y soluciones de la próxima sesión. Andrés (19-dic): que no se parezca a ninguno de los anteriores; estructura problema → estudio → solución; con bucles abiertos; mock lead no; soluciones: súbela antes en top rope, practica a chapar en el suelo, practica en el roco.
 
-## Por qué se pararía
-Le importa: lleva pies de gato y no sabe de dónde viene lo que hace que peguen. No lo sabe ya: casi nadie sabe que la goma adherente salió de Alicante.
+## Formato nuevo (no usado antes): la pantalla es un pulsómetro
+La línea del electrocardiograma dibuja la vía: cada pico es una chapa. Arriba a la derecha, el pulso en grande (lpm). La mitad del vídeo se ve «dentro del pulsómetro»; el escalador es un pictograma (estilo del perfil de Fermín parte dos) que sube por la línea. Nada de personaje con nombre, ni pantalla partida de comparación clásica, ni test.
 
 ## Mensaje
-El pie de gato que pega, el que hoy llevas, nace de una goma hecha en Villena a finales de los 70 y probada por escaladores españoles en El Capitán.
+Problema: de primero se te dispara el corazón y escalas peor que en top rope. Se lleva: le pasa a casi la mitad, se nota en cómo te mueves, y se entrena con tres cosas. Se reconoce en 1 s: pulsómetro con picos enormes justo al chapar.
 
-## Aperturas (claridad · curiosidad · en juego · verdad)
-1. **Paradoja (elegida).** F0: tienda de Yosemite con cola, cartel «AGOTADO EN 2 h» y la caja con «VILLENA (ALICANTE)». Voz: «Las zapatillas que se agotaron en dos horas en Yosemite se fabricaban en un pueblo de Alicante». 5 · 5 · 4 · 5.
-2. Contraste físico: F0 el pie resbalando en una placa, «1978». Voz: «Hasta finales de los setenta, en El Capitán los pies resbalaban así». 5 · 4 · 4 · 4 (lo de «así» hay que matizarlo).
-3. Dato curioso: «Casi todos lo pronuncian mal: no es "fire", es Firé». 4 · 4 · 2 · 5 → mejor como segundo gancho.
-
-Se paga en el s ~10 (la goma) y del todo en el s ~30 (agotadas en 2 h).
+## Apertura
+F0: línea del pulso con un pico enorme y el pictograma chapando en lo alto del pico; número «179» rojo; titular «MISMA VÍA. OTRO CORAZÓN.». Voz: «Misma vía. En top rope subes tranquilo. De primero, tu corazón hace esto.» (el pico salta en «esto»).
 
 ## Guion (~38 s)
-| s | Voz | Imagen | Bucle |
+| s | Voz | Se ve | Bucles |
 |---|---|---|---|
-| 0–3 | Las zapatillas que se agotaron en dos horas en Yosemite se fabricaban en un pueblo de Alicante. | cola en la tienda, «AGOTADO EN 2 h», caja «VILLENA» | abre L1: ¿por qué? |
-| 3–6 | Y no fue por la forma: fue por la goma. | zoom a la suela | abre L2: ¿qué tenía la goma? |
-| 6–12 | En los setenta, los pies de gato tenían suela dura. En una placa, el pie se iba. | pie resbalando en placa, rojo | |
-| 12–19 | En Villena, Boreal hizo una goma blanda pensada para escalar. Y la probaron los hermanos García Gallego, en la Nariz de El Capitán y en la Salathé. | fábrica → pared de El Capitán con dos escaladores; el pie ahora pega, verde | cierra L2 |
-| 19–24 | Las llamaron Firé, por un mallo de Riglos. Firé, no «fire». | Mallo Firé; «FIRÉ ≠ FIRE» | reenganche |
-| 24–32 | John Bachar las probó en Yosemite. Llegaron doscientos sesenta y cinco pares a una tienda… y se agotaron en dos horas. | contador de pares bajando a 0, reloj 2 h | cierra L1 |
-| 32–38 | Mándaselo a quien escala contigo: sus pies de gato también vienen de aquí. | mapa Villena → Yosemite; pie de gato de hoy | — |
-
-## Las 4 preguntas
-Frena el dedo: la paradoja y la cola en la tienda en F0. Segundo gancho: «Firé, no fire» (s 19). Retiene: ¿cómo se agotaron? Qué sabe ya: que hay pies de gato; no de dónde viene la goma.
-
-## Revisión
-Sin sonido: sí (cartel AGOTADO + VILLENA). Un mensaje: sí. Sin examen: sí. Publicidad: el logo no sale; hablan los hechos. Seguridad: no aplica.
+| 0–4 | Misma vía. En top rope subes tranquilo. De primero, tu corazón hace esto. | línea suave verde (top rope) → corte → línea con picos rojos (primero); 167 → 179 | abre L1 ¿por qué? |
+| 4–7 | Y al final, tres trucos para que deje de pasarte. | tres candados «1 2 3» | abre L2 ¿qué trucos? |
+| 7–14 | En un estudio con cien escaladores, casi la mitad tenía ansiedad alta de primero. En top rope, uno de cada diez. | 100 pictogramas: se encienden 46 en rojo; luego 9 | |
+| 14–21 | Y se nota en cómo escalas: con miedo llegas menos alto, usas más presas y vas más lento. | el pictograma se encoge: mano que no llega, presas extra marcadas, reloj que corre | cierra L1 · cambio |
+| 21–25 | Lo bueno: en escaladores avanzados, esa diferencia desaparece. Se entrena. | la línea roja se suaviza hasta parecer la verde | |
+| 25–35 | Uno: súbela antes en top rope y apréndete dónde chapar. Dos: practica a chapar en el suelo, con las dos manos. Tres: tus primeras de primero, un par de grados por debajo. | contador 1/3–3/3: chapas marcadas en la vía · manos chapando junto al suelo · grado que baja | cierra L2 · cambio |
+| 35–38 | Mándaselo a quien en top rope vuela y de primero se queda tieso. | vuelve al F0 | |
 
 ## Fuentes
-Boreal (historia), 8a.nu, Gripped, Climbing.com (ver docs/ideas/escalada.md, 16-dic): goma adherente en los 70, prototipos en The Nose (1978) y la Salathé (1979), Firé a finales de los 70, nombre por el Mallo Firé, Bachar en Midnight Lightning, 265 pares agotados en 2 horas en la Yosemite Mountain Shop (primavera de 1983). AAJ: los hermanos José Luis, Miguel Ángel, Carlos y Javier Gallego abrieron Mediterráneo en El Capitán en octubre de 1982.
+- Swinarska et al. 2025, BMC Sports Sci Med Rehabil: 100 escaladores de rocódromo; ansiedad alta 46 % de primero vs 9 % en top rope; FC máx 179 vs 167; picos al chapar. Límites: transversal, conveniencia.
+- Pijpers et al. 2003 y 2006; Nieuwenhuys et al. 2008 (con altura como fuente de ansiedad): más tiempo y menos fluidez, alcance máximo percibido y real menor, más presas. Se dice «con miedo», no «de primero».
+- Fryer et al. 2012 (avanzados) y Dickson et al. 2012 (élite): sin diferencias entre primero y top rope. Draper 2012 (intermedios a vista) tampoco: «en avanzados» es la frase segura.
+- Soluciones: práctica de chapaje en el suelo (OS, Movement Gyms), parar en una posición equilibrada para chapar y elegir vías por debajo de tu nivel para empezar de primero (MEC), conocer la vía antes. Recomendaciones de práctica, no estudios.
+- Ver docs/conocimiento/ansiedad-primero.md. No duplica Miedo 2 (E47) ni Aprende a volar (E72): no habla de caer.
 
-## Predicción (apuesta, 7 días)
-Skip 30 % · seguidores 3/1K · envíos ≥ 9/1K · guardados 3/1K (historia: se guarda poco).
+## Predicción
+Skip 27–32 %. 3–5 seguidores/1K (familia Cabeza 3,6). Envíos altos.
