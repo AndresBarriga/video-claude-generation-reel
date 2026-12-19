@@ -73,3 +73,4 @@ Sirve para calibrar: comparar la nota con el resultado real (`docs/registro/resu
 | 17-dic | E115 Fermín parte dos (desplome, drop knee) | propuesta v1 | «Fermín no es débil» repite gancho y molde de E83 | ninguna obligatoria; ejercicio: drop knee solo si el pie gira |
 | 18-dic | E116 Cuerda y arnés rotos por dentro (Skinner) | propuesta v1 | pico sin señal de peligro; titular «¿LA TUYA HACE ESTO?» es pregunta escrita | ninguna obligatoria; Skinner sin quién ni caída; «pico» vulgar en Chile |
 | 2026-12-18 | E112 Test de escalador | propuesta-v4 | instrucción sin nada en juego («cuélgate y cuenta»); poner la cifra de 20 s en el F0 | decir canto de 3 cm, aviso en voz, quitar «cualquier otra» |
+| 19-dic | E117 Pulsómetro: ansiedad de primero vs top rope | propuesta v1 | 167→179 contradice «subes tranquilo»; enseñar forma (rampa vs picos), no cifras | ninguna obligatoria; truco top rope repite E72; quitar «se entrena» |
