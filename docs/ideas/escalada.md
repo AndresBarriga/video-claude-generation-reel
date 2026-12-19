@@ -528,3 +528,9 @@ Material o cuerpo (alcance, menos seguidores): pies de gato con juanetes o pie a
 
 ## 18-dic · Candidato domingo/lunes (Andrés): «Es la misma pared. ¿Por qué de primero se te acelera el corazón?»
 Ref: carrusel @ps.camilachia (psicóloga). Cifras que citan (VERIFICAR en la fuente): 46 % ansiedad alta de primero vs 9 % en polea (~100 escaladores); ~179 vs 167 ppm en el punto más alto (Fryer 2012, Draper 2010); en avanzados la ansiedad se iguala, en intermedios de primero es más exigente; reinterpretar la activación (Brooks 2014). Nuestro ángulo: pantalla partida misma vía polea/primero con pulsómetro que sube al chapar; salida útil «el corazón acelerado es tu cuerpo preparándose». No duplica Miedo (E11/E47/E72): esos van de caer; esto, de la diferencia primero/polea.
+
+## 19-dic · Cuatro ideas nuevas (Andrés: cuatro vídeos independientes; él explicará cómo darles la vuelta)
+1. **Tu primer día en roca: encontrar tu vía y recursos** (croquis, guías/apps). Una sola regla por reel; gancho = el momento de no saber dónde estás, no una lista. Ojo: no repetir «6b en el roco».
+2. **Cómo se equipan las vías** (detrás de las cámaras: parabolt, taladro, tiempo, coste). Curiosidad; exige exactitud técnica.
+3. **La tradicional como una locura, en gracioso** (friends y empotradores). Riesgo: catálogo de material y tono; animación difícil; trad minoritaria en nuestro público. Como prueba.
+4. **Guías e historia: cómo se financia el reequipamiento** («la chapa de la que cuelgas puede tener 30 años, ¿quién la cambia?»). Datos de financiación a verificar para España. Relacionada con «¿te fías de este anclaje?».
