@@ -2,7 +2,7 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { golpe } from "../../piezas/kit";
-import { ParedEstudio, Columna, Alcance, Presas, Tiempo } from "./Piezas";
+import { ParedEstudio, Columna, Ruta } from "./Piezas";
 import { type P, Pantalla, Ecg, Corazon, Titular, Rotulo, Numero, Candado, Persona, Escalador, useRitmo, useT, tramo, sv, cl01, ROJO, VERDE, AMBAR, PICTO } from "./comun";
 
 const Etq: React.FC<{ texto: string; top: number; color: string; k?: number }> = ({ texto, top, color, k = 1 }) => <div style={{ position: "absolute", left: 250, top, fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 50, color, opacity: k }}>{texto}</div>;
@@ -77,24 +77,22 @@ export const PEstudio: React.FC<P> = ({ d, pal, capa, ini }) => {
   );
 };
 
-export const PPeor: React.FC<P> = ({ d, pal, capa }) => {
-  const f = useCurrentFrame(), fP = pal("peor:") ?? 4, fX = pal("experimentos,") ?? 30, fA = pal("alto,") ?? 60, fPr = pal("presas") ?? 90, fL = pal("lenta.") ?? 120;
-  const fase = f < fPr - 4 ? 0 : f < fL - 4 ? 1 : 2, ini = [fA - 8, fPr - 4, fL - 4][fase], k = tramo(f, ini, ini + 22);
-  const rot = ["MENOS ALTO", "MÁS PRESAS", "MÁS LENTA"][fase];
+export const PPeor: React.FC<P> = ({ d, pal, capa, ini }) => {
+  const f = useCurrentFrame(), t = useT(ini), fP = pal("peor:") ?? 4, fX = pal("experimentos,") ?? 30, fA = pal("alto,") ?? 60, fPr = pal("presas") ?? 90, fL = pal("lenta.") ?? 120;
+  const marca = f < fA - 4 ? 0 : f < fPr - 4 ? 1 : f < fL - 4 ? 2 : 3, p = tramo(f, fP, d - 4);
   if (capa === "texto") return (
     <AbsoluteFill>
       <div style={{ position: "absolute", top: 470, left: 60, width: 410, textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 50, color: VERDE, opacity: tramo(f, fP - 3, fP + 6) }}>TRANQUILO</div>
       <div style={{ position: "absolute", top: 470, left: 530, width: 410, textAlign: "center", fontFamily: "Bricolage Grotesque", fontWeight: 800, fontSize: 50, color: ROJO, opacity: tramo(f, fP - 3, fP + 6) }}>CON MIEDO</div>
-      <Rotulo texto={rot} top={1460} cx={735} k={tramo(f, ini + 4, ini + 12)} color={ROJO} tam={50} />
       <div style={{ position: "absolute", top: 560, left: 60, right: 140, textAlign: "center", fontFamily: "Figtree", fontWeight: 700, fontSize: 30, color: "#AEB8C6", opacity: tramo(f, fX, fX + 8) }}>en experimentos de escalada a distinta altura</div>
+      {[["MENOS ALTO", fA], ["MÁS PRESAS", fPr], ["MÁS LENTA", fL]].map(([s2, w], i) => <Rotulo key={i} texto={s2 as string} top={1320 + i * 78} cx={500} k={tramo(f, (w as number) - 3, (w as number) + 7)} color={ROJO} tam={46} />)}
     </AbsoluteFill>
   );
-  const kc = tramo(f, fP - 3, fP + 8), kk = f < fA - 8 ? 0 : k;
-  const Comp = [Alcance, Presas, Tiempo][fase];
+  const kc = tramo(f, fP - 3, fP + 8);
   return (
     <AbsoluteFill><Pantalla>
-      <Columna x={60} color={VERDE} k={kc}><Comp x={60} miedo={false} k={kk} /></Columna>
-      <Columna x={530} color={ROJO} k={kc}><Comp x={530} miedo k={kk} /></Columna>
+      <Columna x={60} color={VERDE} k={kc}><Ruta x={60} miedo={false} p={p} marca={marca} t={t} /></Columna>
+      <Columna x={530} color={ROJO} k={kc}><Ruta x={530} miedo p={p} marca={marca} t={t} /></Columna>
     </Pantalla></AbsoluteFill>
   );
 };

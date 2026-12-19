@@ -3,7 +3,8 @@ import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { type P, Pantalla, Ecg, Rotulo, Numero, Candado, useRitmo, useT, tramo, sv, cl01, ROJO, VERDE, AMBAR, PICTO, CUERDA } from "./comun";
 import { PlanoF0 } from "./EscenasA";
-import { ExpresGrande, Agarre, CuerdaGrande } from "../../piezas/kit";
+import { ExpresGrande } from "../../piezas/kit";
+import { ChapajeReal } from "./Piezas";
 
 export const PBisagra: React.FC<P> = ({ d, pal, capa, ini }) => {
   const r = useRitmo(), f = useCurrentFrame(), t = useT(ini), fAv = pal("avanzados,") ?? 10, fAp = pal("aparece.") ?? Math.round(d * 0.6), fE = pal("entrena.") ?? Math.round(d * 0.85);
@@ -38,20 +39,12 @@ const Croquis: React.FC<{ k: number; marca: number }> = ({ k, marca }) => {
   );
 };
 /** Truco 3: técnica de chapar, repetida y alternando mano y lado del gatillo. Cinta exprés y mano del kit. */
-const Chapaje: React.FC<{ k: number; f: number; per?: number }> = ({ k, f, per = 60 }) => {
-  const u = (f % per) / per, n = Math.floor(f / per), izq = n % 2 === 0, lado = izq ? -1 : 1;
-  const ap = sv(u / 0.55), abre = u < 0.42 ? 0 : u < 0.72 ? Math.sin(((u - 0.42) / 0.3) * Math.PI) : 0, dentro = u >= 0.62;
-  const EX = 540, EY = 1250, S = 0.9, gx = EX + lado * 44 * S, gy = EY - 10;
-  const dx = -lado, dy = -0.3, L = Math.hypot(dx, dy), ux = dx / L, uy = dy / L; // hacia el gatillo
-  const tx = gx - ux * (170 * (1 - ap) + 10), ty = gy - uy * (170 * (1 - ap) + 10), hx = tx - ux * 120, hy = ty - uy * 120;
-  const rot = (Math.atan2(uy, ux) * 180) / Math.PI + 90, px = -uy * 13, py = ux * 13;
-  const cab = `M${-ux * 420 + px} ${-uy * 420 + py} L${ux * 120 + px} ${uy * 120 + py} Q${ux * 172} ${uy * 172} ${ux * 120 - px} ${uy * 120 - py} L${-ux * 420 - px} ${-uy * 420 - py}`;
+const Chapaje: React.FC<{ k: number; f: number }> = ({ k, f }) => {
+  const n = Math.floor(f / 75), izq = n % 2 === 0;
   return (
     <g opacity={cl01(k * 3)}>
       <rect x={60} y={660} width={880} height={780} rx={30} fill="#0F1A2C" stroke="#22324D" strokeWidth={4} />
-      <ExpresGrande x={EX} y={EY} s={S} abre={dentro ? 0 : abre} gatillo={izq ? "izq" : "der"} cuerda={dentro} />
-      {!dentro && <Agarre x={hx} y={hy} s={0.9} rot={rot} espejo={!izq} cierra={1} piel="#C98E66" pielS="#9E6A47" manga="#3B5B8C"><CuerdaGrande d={cab} w={30} /></Agarre>}
-      {u > 0.62 && u < 0.85 && <circle cx={gx} cy={gy} r={40 + 160 * (u - 0.62)} fill="none" stroke="#fff" strokeWidth={6} opacity={1 - (u - 0.62) / 0.23} />}
+      <ChapajeReal f={f} Expres={ExpresGrande} />
       <text x={880} y={740} textAnchor="end" fontFamily="Bricolage Grotesque" fontWeight={800} fontSize={60} fill={VERDE}>×{n + 1}</text>
       <text x={120} y={740} fontFamily="Figtree" fontWeight={800} fontSize={36} fill={izq ? PICTO : AMBAR}>{izq ? "MANO IZQ." : "MANO DCHA."}</text>
     </g>
@@ -77,7 +70,7 @@ export const PTrucos: React.FC<P> = ({ d, pal, capa, ini }) => {
     <AbsoluteFill><Pantalla>
       {[0, 1, 2].map((i) => <Candado key={i} x={420 + i * 120} y={600} s={0.55} abierto={tramo(f, [f1, f2, f3][i] + 2, [f1, f2, f3][i] + 10)} />)}
       {n === 2 && <Croquis k={tramo(f, f2, f2 + 10)} marca={sv(tramo(f, fCh - 6, fCh + 14))} />}
-      {n === 3 && <Chapaje k={tramo(f, f3, f3 + 10)} f={Math.max(0, f - f3 + 20)} />}
+      {n === 3 && <Chapaje k={tramo(f, f3, f3 + 10)} f={Math.max(0, f - f3)} />}
     </Pantalla></AbsoluteFill>
   );
 };
