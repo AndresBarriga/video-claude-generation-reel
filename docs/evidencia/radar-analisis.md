@@ -1,3 +1,5 @@
+> ⚠️ 2026-12-21: sin análisis esta semana todavía. `docs/radar.md` es del 17-dic: la Action «Radar de virales» de hoy no había arrancado a las 09:23 (el lunes 14 arrancó a las 00:22 del martes). Quedan 8 carpetas de `radar/` sin `analisis.md`.
+
 # Análisis del radar (lo más nuevo arriba)
 
 ## Resumen vigente (se actualiza cada lunes)
