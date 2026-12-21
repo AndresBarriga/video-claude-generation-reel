@@ -431,3 +431,14 @@ Tema: cómo poner el tape, para qué sirve, proteger poleas y piel. Hay para var
 ## 21-dic · Lista corta para decidir (orden propuesto por Claude)
 1. Hoy te asegura alguien que no conoces (seguridad) · 2. Si quita esa cinta, se lleva a su asegurador (seguridad) · 3. Route setter (alcance) · 4. Talón en el desplome (técnica, enero) · 5. Te cuelgas de siete centímetros (alcance) · 6. Le sumas kilos, a tus dedos no les has preguntado (cuerpo, riesgo de skip) · 7. Escala con más cuidado que tú y se cae antes (técnica, prueba floja). «Misma mochila. Mismo peso.» va antes que todas: ya está aprobada.
 
+
+## 21-dic · Elegidas por Andrés para esta tanda (sin orden decidido; falta puerta 1 de cada una)
+- **Si quita esa cinta, se lleva a su asegurador** (seguridad con compañero; condicional con causa oculta; verificado Petzl/AAC).
+- **Limpiar desplomes (idea nueva de Andrés):** al limpiar una vía en desplome, soltar según qué cintas deja un péndulo largo (te llevas una buena caída lateral). Qué cintas quitar y en qué orden, y con qué tener cuidado. *Verificar con fuente de equipadores/guías antes del guion; encaja con «Si quita esa cinta…» como pareja de seguridad.*
+- **Llegas al nudo y no tocas el suelo** (qué hace el asegurador).
+- **La caída que puede cortar tu cuerda (arista), con algún caso real.**
+- **Le sumas kilos. A tus dedos no les has preguntado** (verificar plazos de adaptación del tendón).
+- **La puerta y cómo frenarla.** Preferencia de Andrés: **Talón en el desplome** (va primero de los dos).
+- **Route setter.**
+- **Locales que no ponen sectores / guías de escalada en general: investigar primero** (cómo se financian guías, reequipamiento, quién decide qué sale en los mapas). Andrés: «hay que mirar eso».
+- Radar: consejos, no temas (ver manual §3). Pendiente decidir cómo se hacen obligatorios para quien produzca.
