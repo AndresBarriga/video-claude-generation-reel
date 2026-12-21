@@ -22,7 +22,7 @@
 ## Base técnica (verificada)
 - El talón tira con el isquiotibial y quita carga a los brazos; puede ser la única forma de soltar una mano para chapar o magnesio en un desplome (Neil Gresham, UKClimbing «Technique – Heel Hooking»).
 - Te mantiene pegado a la pared y quita peso de los brazos (Climbing Magazine vía TrainingBeta; Training for Climbing).
-- **Punta hacia abajo:** Climbing.com lo dice para cuando el talón está bajo o al final de un movimiento de compresión, no como regla universal. Las notas de Andrés lo dan como «por regla general» (theclimb.es y vídeos). En voz: «en casi todos los talones», no «siempre».
+- **Punta del pie (Climbing.com, «How to Heel Hook», talones de compresión):** talón alto → punta hacia arriba; a media altura → punta hacia fuera; talón bajo → punta hacia abajo «to maintain contact». **Choca con la nota de Andrés** («por regla general, hacia abajo; el error es la punta al techo»): solo es cierto con el talón bajo. En voz: «cuando el talón te queda bajo». **Pendiente de que Andrés lo confirme con su experiencia.**
 - Errores (notas de Andrés): talón sin fuerza (solo apoyado); cadera lejos de la pared; forzar ángulos en presas minúsculas.
 
 ## Mensaje
@@ -53,12 +53,12 @@ Molde: «fallo que sientes + promesa de un gesto». No repite los 4 últimos (re
 | s | Voz | Se ve | Bucles |
 |---|---|---|---|
 | 0–3 | «Se te escapan los pies. Y cuelgas de los brazos.» | F0. Los pies terminan de despegarse; corte al s 2 a primer plano de los antebrazos tensos (2.ª imagen). | |
-| 3–6 | «Hay un gesto que lo cambia: el talón.» | 3.ª imagen: el pie sube hacia una presa alta, a cámara lenta; rótulo «EL TALÓN». | abre L1 |
-| 6–11 | «En un desplome, la gravedad te despega de la pared, y el tirón se lo llevan las manos.» | Flecha de gravedad que separa el cuerpo; la barra «BRAZOS» al máximo. | |
-| 11–18 | «Engancha el talón en una presa alta y tira con la pierna, como si lo llevaras al culo. La cadera se pega a la pared.» | Talón encima de la presa (no el tobillo); flecha del isquiotibial; la cadera entra; la barra «BRAZOS» baja (sin número). | |
-| 18–21 | «Y ahora sí: puedes soltar una mano.» | Premio: suelta una mano, se magnesia o chapa. | cierra L1 |
-| 21–30 | «El fallo de casi todos: la punta mirando al techo. Bájala, como si pisaras el acelerador. Así el talón muerde.» | Pie con la punta arriba que resbala ✗ → punta abajo ✓, con un pedal de acelerador dibujado al lado un instante. Rótulo «PUNTA ABAJO». | abre y cierra L2 |
-| 30–35 | «Mándaselo a quien en los desplomes va colgado de los brazos.» | Vuelve al F0 (bucle), sin logo. | |
+| 3–6 | «Hay un gesto que lo cambia.» | 3.ª imagen: el pie sube hacia una presa alta, a cámara lenta; sin rótulo todavía (la respuesta no se escribe antes del s 8). | abre L1 |
+| 6–11 | «En una pared que se te echa encima, el cuerpo se despega y todo el tirón se lo llevan las manos.» | Flecha de gravedad que separa el cuerpo; la barra «BRAZOS» al máximo. | |
+| 11–18 | «El talón: engánchalo en una presa alta y tira con la pierna, como si lo llevaras al culo. La cadera se pega a la pared.» | Rótulo «EL TALÓN» (aquí sí). Talón encima de la presa (no el tobillo), punta hacia arriba como dice la fuente; flecha rotulada «PIERNA» (no «isquiotibial»); la cadera entra; la barra «BRAZOS» baja (sin número). | |
+| 18–21 | «Y así, a veces, puedes soltar una mano.» | Premio: suelta una mano y se magnesia; la pierna del talón queda doblada, no estirada. | cierra L1 |
+| 21–29 | «El fallo de casi todos: apoyar el talón sin tirar. Y cuando el talón te queda bajo, punta hacia abajo, como si pisaras el acelerador.» | Talón apoyado y flojo que resbala ✗ → talón bajo con la punta abajo ✓ y un pedal de acelerador un instante. Rótulo «TIRA · PUNTA ABAJO SI ESTÁ BAJO». | abre y cierra L2 |
+| 29–34 | «Mándaselo a quien en los desplomes va colgado de los brazos.» | Vuelve al F0 (bucle), sin logo. | |
 Bloques ≤ 9 s; 3 imágenes distintas en los 5 primeros s; sin lista numerada.
 
 ## Las 4 preguntas
@@ -79,6 +79,6 @@ Sin sonido: sí (rótulos «EL TALÓN», «PUNTA ABAJO», barra). Algo en juego 
 Objetivo: skip < 30 %. Predicción honesta: 28–36 % (fallo que sientes en el s 0 y premio visible; 5 de 6 predicciones salieron peor). Guardados altos (técnica que se prueba hoy). Seguidores 2–4/1K.
 
 ## Crítico
-Pendiente.
+v1 (21-dic): «punta abajo» como regla general contradice Climbing.com con el talón alto (obligatorio) → el guion usa la punta arriba en el talón alto y «punta abajo» solo con el talón bajo; **pendiente de confirmación de Andrés**. «El talón» dicho en el s 3 da la respuesta antes del s 8 → se nombra en el s 11. «Puedes soltar una mano» promete de más → «a veces», pierna doblada. Jerga («desplome», «isquiotibial» en voz) → «pared que se te echa encima», rótulo «PIERNA». Aplicado. Sin comprobar: el artículo de Gresham (no abrió).
 
 OK de Andrés (puerta 1): (pendiente)

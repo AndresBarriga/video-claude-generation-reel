@@ -79,3 +79,4 @@ _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ign
 | 21-dic | E119 Si quitas esa cinta (limpiar desplome) | propuesta v1 | F0 con 2 sujetos pequeños y titular en pregunta; sin teleférico visible | (oblig.) F0 un sujeto + teleférico visible; «puede desequilibrar»; condiciones de dejar la última cinta → aplicadas en v2 |
 | 21-dic | E119 la cinta (limpiar desplome bajando) v4 | propuesta | cota «SUELO · 3 m» inventada rompe medidor fijo; dos «cintas» sin distinguir | (oblig.) sin cifra; rótulos «EXPRÉS DE LA PARED» / «TU CINTA» → aplicadas |
 | 21-dic | E119 la cinta v4.1 | propuesta | «limpias» sin explicar | (oblig.) «Suéltala» imperativo; enseñar con qué te unes a la chapa sin fuente → aplicadas |
+| 21-dic | E120 Talón en el desplome | propuesta v1 | s 3 nombra la técnica antes del s 8 | (oblig.) punta abajo solo con talón bajo (Climbing.com) → aplicada, pendiente de Andrés |
