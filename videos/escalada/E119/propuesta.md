@@ -11,6 +11,7 @@
 - 21-dic 11:57 · «No llegas a la chapa. Y no es por bajito» es otro tema: no mezclar.
 - Gustos que aplican (`docs/registro/gustos.md`): nada de pictogramas ni texto+emoji como visual; personaje con cara; escenario nuevo (desplome de roca, no el bloque exterior de siempre); objetos bien colocados con el esqueleto (la cinta en el anillo del arnés, no a ojo); cierre que no sea flojo.
 - 21-dic 12:03 · Correcciones: la 1.ª frase «esta cinta… de la pared» no se entiende; «lo más fácil, de segundo» tiene que decir que es para limpiar el desplome; **la transición debe verse en dos pasos: primero te aseguras DIRECTO a la chapa y después sueltas la exprés del tram** (estar cerca de la pared no basta; lo importante es la conexión directa); rótulos **«EXPRÉS DE LA VÍA»** (las que quitas de las chapas) y **«EXPRÉS DEL TRAM»** (la que une tu arnés con la cuerda del asegurador), para que nadie piense en un anclaje personal (PAS). Skip: aplicar lo aprendido esta semana; tema útil y poco explicado, espera guardados, reposts y envíos.
+- 21-dic 12:05 · **El gancho con situación de riesgo funciona: mantenerlo.** Nada de jerga grande (el «tram» se dice una vez, se explica y se rotula; el resto en palabras normales). **Animación: vía MUY desplomada**, pared tipo **Kalymnos**: caliza naranja y gris con chorreras, tufas y estalactitas colgando de un techo grande (tipo cueva), mar o cielo al fondo. Es escenario nuevo para la cuenta.
 - Al hablar con Andrés: «el vídeo de la cinta», no el código.
 
 ## Contexto para quien produzca
