@@ -19,3 +19,12 @@ Mándaselo a quien en top rope vuela y de primero se queda tieso 👇
 
 ## Medir (48 h y 7 días)
 Predicción (propuesta): skip 27–32 %, 3–5 seguidores/1K, envíos altos.
+
+## Autopsia (21-dic, ~2 días; curva medida de la captura)
+Vistas 8,607 · skip 46,4 % (la peor de la cuenta; mediana ~30 %) · visto medio 16 s · 7 seguidores (0,8/1K) · guardados 55 · 226 me gusta · Reels 61 %, Feed 28 %.
+Curva (s → %): 0→98 · 2→70 · 4→55 · 6→47 · 10→39 · 20→33 · 30→29 · 38→25 · 40→15.
+- **Gancho:** −43 puntos en 0–4 s. El F0 son los pictogramas «9 % / 46 %» y la frase «En top rope subes tranquilo. De primero, el corazón se te sale en cada chapa» no tiene suelo, ni caída, ni persona en peligro a la vista: es dato abstracto. Es lo que le criticamos al storyboard antes de producirlo.
+- **Cuerpo:** meseta casi plana de 10 a 38 s (~−0,3 pt/s): el contenido retiene. Es lo mejor de la curva.
+- **Caída final:** 25→15 % entre 38 y 40 s, en «Mándaselo a quien…». Normal en cierres.
+- **Fuga:** el gancho. **Cambio:** F0 con el gemelo (verde en top rope / rojo de primero) con el suelo visible, y titular «MISMA CHAPA. DE PRIMERO TE BLOQUEAS.»; los dos números pasan al s5.
+- **Seguidores:** 0,8/1K con 8,6 K vistas; con el skip a ~30 % la lectura sería otra. No sacar conclusión del formato «gemelos» con este dato.

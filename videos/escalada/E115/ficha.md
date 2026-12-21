@@ -27,3 +27,9 @@ v5: paso 2 «gira el pie, y la rodilla cae sola» (referencia alexvoit.climb: la
 Curva: 0–2 s 100→60 % · 2–4 s →50 % · 4–12 s →40 % · 12–36 s goteo suave →30 % · final ~20 %.
 **Fuga: el gancho.** El centro y el final aguantan (y se guarda más que nunca): quien entra, lo valora. F0 = muñeco de espaldas colgado, sin nada en juego para alguien que no conoce a Fermín; «A Fermín…» abre con un nombre que al público nuevo no le dice nada, y el titular «NO ES FUERZA:» se lee a medias. Mismo motivo que Fermín E83B (35 %).
 **Cambio (para el siguiente):** primera frase y F0 con el problema del espectador, no del personaje: «Si en el desplome se te revientan los brazos, no es fuerza.» + titular completo legible en el F0.
+
+### Actualización (21-dic, curva completa)
+Skip 39,5 % · 44,6 % Reels / 43,7 % Feed · ~8–9 K vistas, por debajo del «reel típico».
+Curva (s → %): 0→99 · 2→76 · 4→61 · 6→55 · 10→47 · 20→41 · 28→36 · 34→28 · 42→17.
+- Gancho: −38 puntos en 0–4 s (igual que en la autopsia del 18-dic).
+- **Nuevo:** a partir del s28 la pendiente se triplica (de −0,4 a −1,4 pt/s, 36→17 %): es el tramo «Misma presa, mismo Fermín… El ejercicio, para que te salga solo: dos semanas…». Aquí hay un segundo problema (el ejercicio largo y el cierre pierden gente), no solo el gancho.

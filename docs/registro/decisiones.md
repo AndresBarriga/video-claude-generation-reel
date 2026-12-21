@@ -128,3 +128,9 @@ Lo vigente está resumido en `docs/estado.md`.
 ## 2026-12-13 · E108 y prohibido de la prueba física
 - E108 «¿Tienes el físico de un escalador?»: copia casi literal de @elprofefibra (como Fermín con @boldr). Andrés: «copia casi todo, lo hace todo el mundo». Sustituye a «La palabra» el lunes 14.
 - Andrés retira el prohibido «pedir una prueba física» (E11): se puede retar al espectador.
+
+## 2026-12-21 · Propuesta para la revisión del lunes (skip alto)
+- Autopsia con curva medida de E113 (43,1 %), E118 (46,4 %) y E115 (39,5 %): las tres pierden ~40 puntos en los primeros 4 s y luego la curva es casi plana. El motivo «arranque sin nada en juego» (caidas.md) ya es nivel B con 7 vídeos.
+- Propuesta: F0 con la consecuencia o el objeto real (suelo, caída, persona), nunca solo gráficos o pictogramas; 1.ª frase ≤ 5 palabras con número, riesgo o un acto que se pida al espectador (E112 «Cuélgate…» tiene el precipicio más tardío, 10 s, con skip 35,7 %).
+- Medir con guardados + envíos y seguidores/1K, con el skip como señal secundaria (E117 Villena: skip 21,5 % pero 0,9 seg/1K y 0,2 % guardados; E112: skip 35,7 % y 2,9 seg/1K).
+- E115: segundo punto de fuga, s28–42 (ejercicio largo + cierre).
