@@ -84,4 +84,4 @@ Objetivo: skip < 30 %. Predicción honesta: 28–36 % (fallo que sientes en el s
 v2 (12:18): Andrés pide la estructura de @betaclimblab: se aceptan a sabiendas «talón» en el s 4 y la lista de 3 claves (12 s, contador visible). La punta ya no es orientación sino gesto de tensar (consejo de Andrés). Si la curva cae en el s 25–37, es la cola larga: apuntarlo en la autopsia.
 v1 (21-dic): «punta abajo» como regla general contradice Climbing.com con el talón alto (obligatorio) → el guion usa la punta arriba en el talón alto y «punta abajo» solo con el talón bajo; **pendiente de confirmación de Andrés**. «El talón» dicho en el s 3 da la respuesta antes del s 8 → se nombra en el s 11. «Puedes soltar una mano» promete de más → «a veces», pierna doblada. Jerga («desplome», «isquiotibial» en voz) → «pared que se te echa encima», rótulo «PIERNA». Aplicado. Sin comprobar: el artículo de Gresham (no abrió).
 
-OK de Andrés (puerta 1): (pendiente)
+OK de Andrés (puerta 1): 2026-12-21 12:27
