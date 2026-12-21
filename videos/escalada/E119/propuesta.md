@@ -1,6 +1,6 @@
-# E119 · Esta cinta (limpiar un desplome bajando) — propuesta v5.2 (21-dic, tras el borrador mudo v1 y el crítico)
+# E119 · Esta cinta (limpiar un desplome bajando) — propuesta v5.3 (21-dic, tras el borrador v5.2: opción B)
 
-**Estado: v5.2 con OK de Andrés (puerta 1, 21-dic 14:29); en producción (borrador mudo). El OK de la v4 ya no vale: cambia el texto. No producir hasta que aparezca abajo una línea nueva «OK de Andrés (puerta 1)» con fecha.**
+**Estado: v5.3 (texto cambiado: opción B) para el OK de Andrés (puerta 1). El OK de la v5.2 ya no vale. El OK de la v4 ya no vale: cambia el texto. No producir hasta que aparezca abajo una línea nueva «OK de Andrés (puerta 1)» con fecha.**
 
 ## Decisiones de Andrés (no se pierden; léelas antes de tocar nada)
 - 21-dic · Está en su top de ideas (cinta · puerta · talón en el desplome · Le sumas kilos · route setter). Las otras van en otros chats. El orden de la semana lo decide él.
@@ -19,11 +19,14 @@
 - 21-dic 12:57 · Pasó una opinión externa (no la tomes por verdad): **tres bloques narrativos** (peligro · explicación · solución) + cierre de 3–4 s; en planos mecánicos no cortar a la fuerza cada 1–2 s. Recordatorio suyo: aplicar su feedback nunca es saltarse el proceso.
 - 21-dic 12:59 · v5.1 → crítico y formato → su OK → borrador mudo. **Lo que no cabe puede ser otro vídeo** (p. ej. la última exprés con el procedimiento de AAC, el teleférico en el lado equivocado).
 
+- 21-dic 15:31 · Sobre el borrador v5.2: (1) **la lupa del F0 lo hace más confuso** y puede subir el skip → fuera; (2) **las siluetas fantasma no se notan** → ~1 s de consecuencia real, sin sombras; (3) **el bloque «¿y si tienes que soltarla en la pared?» tiene un problema**: tras chaparte directo y soltar la de la cuerda, al soltarte de la chapa pendulas mucho (puede pasar algo o no).
+- 21-dic 16:16 · Elige la **B**: fuera el bloque 8; la promesa pasa a «Y hay una forma de evitarlo»; el vídeo acaba en «si puedes, nunca… se recoge desde el suelo» y el cierre. **La última exprés de un desplome será otro vídeo** (autónomo, no «parte 2»): `docs/ideas/ultima-expres-desplome.md`.
+
 ## Contexto para quien produzca
 1. Lee `docs/conocimiento/limpiar-y-bajar-riesgos.md` (tram/teleférico: AAC «Know the Ropes» con el detalle de 21-dic, Petzl, Alpine Savvy). Ahí está lo que dicen las fuentes y lo que **no** dicen.
-2. **Sin término** (decisión 12:52): ni «tram» ni «teleférico». Se dice y se rotula lo que es: «exprés de tu arnés a la cuerda de tu asegurador». Rótulos: «ESTA EXPRÉS» (F0, lo que dice la voz) · «TU ARNÉS» / «CUERDA DE TU ASEGURADOR» · «EXPRÉS DE LA PARED» (las que quitas) · «OTRA EXPRÉS A LA CHAPA» (la conexión directa, otro color). Nunca «cinta» a secas (se confunde con un PAS).
-3. **Aviso, no curso:** se enseña **con qué** te unes a la chapa (otra exprés del anillo a la chapa: AAC lo dice así) porque sin eso el paso 1 no se entiende (Andrés, 12:36); no se enseñan mosquetones de seguro, nudos ni el montaje paso a paso. Cierre de seguridad en el pie.
-4. **Física que tiene que verse bien:** (a) sin la exprés a su cuerda, en un desplome cuelgas a plomo bajo la reunión, lejos de las chapas; (b) con ella vas deslizando por la cuerda del asegurador, pegado a la línea; (c) tu peso dobla esa cuerda en una V; al soltar lejos de la pared se endereza, el sobrante pasa por la reunión a tu lado y caes de golpe mientras pendulas (AAC dice «entra holgura y caes de golpe»; la V es nuestra explicación, coherente con su «cuerda del asegurador en ángulo cerrado»); (d) pegado a la pared y ya con otra exprés a la chapa, soltar casi no te mueve; (e) bajada final con la exprés a su cuerda puesta por encima de la última de la pared (AAC, opción 1): llegas a ella y te bajan; la última se queda en la chapa. **Sin palo.**
+2. **Sin término** (decisión 12:52): ni «tram» ni «teleférico». Se dice y se rotula lo que es: «exprés de tu arnés a la cuerda de tu asegurador». Rótulos: «ESTA EXPRÉS» (F0, lo que dice la voz) · «TU ARNÉS» / «CUERDA DE TU ASEGURADOR» · «EXPRÉS DE LA PARED» (las que quitas). Nunca «cinta» a secas (se confunde con un PAS). · «SI PUEDES, NUNCA» · «LA ÚLTIMA SE QUEDA».
+3. **Aviso, no curso:** v5.3 ya no enseña la conexión directa a la chapa ni la maniobra de la última (eso va al vídeo «La última exprés de un desplome»). No se enseñan mosquetones de seguro, nudos ni el montaje paso a paso. Cierre de seguridad en el pie.
+4. **Física que tiene que verse bien:** (a) sin la exprés a su cuerda, en un desplome cuelgas a plomo bajo la reunión, lejos de las chapas; (b) con ella vas deslizando por la cuerda del asegurador, pegado a la línea; (c) tu peso dobla esa cuerda en una V; al soltar lejos de la pared se endereza, el sobrante pasa por la reunión a tu lado y caes de golpe mientras pendulas (AAC dice «entra holgura y caes de golpe»; la V es nuestra explicación, coherente con su «cuerda del asegurador en ángulo cerrado»); (d) bajada final con la exprés a su cuerda puesta por encima de la última de la pared (AAC, opción 1): llegas a ella y te bajan; la última se queda en la chapa. **Sin palo.**
 5. **La caída se enseña, no en el s 1** (12:52): en el s ~24, como trayectoria en discontinua y silueta fantasma que pendula y baja hasta «SUELO»; sin impacto ni cuerpo en el suelo.
 6. **Visual:** pared de caliza curada (agujeros, grietas, manchas negras y grises de chorrera, magnesio en las presas de la vía, tufas pegadas a la roca, sombra bajo el techo, estalactitas); personajes grandes en los planos medios; los planos mecánicos duran 4–8 s pero cambian algo dentro cada 1–2 s (V, flecha, medidor, rótulo); el plano general del s 3 dura ≥ 1,5 s.
 7. **Lo que no se afirma:** que sea más fácil bajar que segundar (es al revés, lo dice Andrés); cifras de accidentes; que el asegurador «sale volando»; ninguna altura en metros (no hay dato).
@@ -34,7 +37,7 @@
 ¿Le importa? Quien escala desplomes limpia bajando a menudo y se juega el suelo. ¿No lo sabe ya? Casi todos saben engancharse a la cuerda para ir pegados; pocos saben que **soltarla lejos** es lo que te tira, ni por qué.
 
 ## Mensaje
-Problema: bajas limpiando un desplome enganchado con una exprés a la cuerda de tu asegurador, y la sueltas colgando lejos de la pared. Se lleva **un gesto**: esa exprés solo se suelta pegado a la pared y **ya unido a la chapa con otra exprés**; y la última de la pared se deja y se recoge desde el suelo. Se reconoce en 1 s: alguien colgado bajo un techo con la mano en una exprés, el suelo a la vista.
+Problema: bajas limpiando un desplome enganchado con una exprés a la cuerda de tu asegurador, y la sueltas colgando lejos de la pared. Se lleva **un gesto**: esa exprés no se suelta lejos de la pared; si puedes, te bajan con ella puesta y la última exprés de la pared se queda y se recoge desde el suelo. Se reconoce en 1 s: alguien colgado bajo un techo con la mano en una exprés, el suelo a la vista.
 
 ## Gancho
 | | Apertura | Mecanismo | Claridad · curiosidad · en juego · verdad |
@@ -42,7 +45,7 @@ Problema: bajas limpiando un desplome enganchado con una exprés a la cuerda de 
 | **A (elegida)** | F0: primer plano grande de la escaladora colgada **lejos** de la pared bajo el techo, la mano en la exprés que une su arnés con la cuerda tensa del asegurador; rótulo «ESTA EXPRÉS» con flecha; abajo, el suelo a la vista con la flecha «SUELO», sin cifra. Voz: «Limpias un desplome. Sueltas esta exprés. Caes.» Sonido: viento y un clic metálico en «exprés». | Peligro en marcha, desenlace oculto (radar 1) | 5 · 5 · 5 · 5 (AAC: si la sueltas lejos de la pared, caes de golpe) |
 | B | Gemelos: dos escaladoras sueltan la misma exprés, una pegada a la pared (no pasa nada) y otra lejos (se desploma). | Gemelos (radar 2) | 4 · 4 · 4 · 5 (más lento de leer en 1 s) |
 | C | «No sueltes esta exprés» con la mano a punto, primer plano. | Prohibir el gesto instintivo (radar 4) | 4 · 3 · 4 · 5 |
-Molde no repetido: los 4 últimos (maestra.csv) son consecuencia + cifra, animal, seguridad en asegurar y paradoja; Misma vía, comparación. Se paga en el s ~24 (por qué caes) y en el s ~32 (el orden).
+Molde no repetido: los 4 últimos (maestra.csv) son consecuencia + cifra, animal, seguridad en asegurar y paradoja; Misma vía, comparación. Se paga en el s ~24 (por qué caes) y en el s ~33 (cómo evitarlo).
 
 ## Prueba del fotograma 0 (manual §3)
 1. ¿Persona u objeto real con algo en juego? **Sí**: un solo sujeto grande (escaladora colgada con la mano en la exprés), el suelo a la vista; quien asegura, pequeño o fuera.
@@ -52,29 +55,29 @@ Molde no repetido: los 4 últimos (maestra.csv) son consecuencia + cifra, animal
 
 ## Bucles
 - L1 ¿por qué caes si la sueltas? — abre 0 s · cierra ~25 s (la V y la polea).
-- L2 ¿qué orden lo evita? — abre 0 s («y hay un orden que lo evita») · reengancha en el s ~27 («¿entonces cuándo?») y ~33 («¿y si tienes que soltarla?») · cierra ~41 s (el orden).
-Siempre hay uno abierto entre 0 y 41 s.
+- L2 ¿cómo se evita? — abre 3 s («y hay una forma de evitarlo») · reengancha en el s ~27 («¿entonces cuándo?») · cierra ~33 s (si puedes, nunca: la última se queda).
+Siempre hay uno abierto entre 0 y 33 s.
 
-## Guion (v5.2, ~45 s, tres bloques; v5.1 + notas del crítico)
+## Guion (v5.3, ~40 s, tres bloques; v5.2 sin el bloque «¿y si tienes que soltarla?»)
 | Bloque | s | Voz | Se ve | Bucles |
 |---|---|---|---|---|
 | **1 · Peligro** | 0–3 | «Limpias un desplome. Sueltas esta exprés. Caes.» | F0 (ver gancho A), en las últimas chapas, con el suelo cerca (AAC: «muy peligroso cerca del suelo»). | abre L1 |
-| | 3–5 | «Y hay un orden que lo evita.» | Plano general de la cueva, ≥ 1,5 s sin corte: la distancia a la pared y al suelo; la flecha «SUELO» parpadea. | abre L2 |
+| | 3–5 | «Y hay una forma de evitarlo.» | Plano general de la cueva, ≥ 1,5 s sin corte: la distancia a la pared y al suelo; la flecha «SUELO» parpadea. | abre L2 |
 | **2 · Explicación** | 5–12 | «Lo más fácil es que alguien suba de segundo a quitarlas. Si no hay quien, bajas quitándolas, y en un desplome cuelgas a plomo, lejos de las chapas. ¿Cómo llegas a ellas?» | Un plano que cambia por dentro: otra persona sube de segundo quitando exprés (2 s) → la escaladora bajando sin nada, a plomo bajo la reunión, con la línea de chapas marcada lejos (cota sin número). | rehook (pregunta) |
 | | 12–17 | «Con una exprés de tu arnés a la cuerda de tu asegurador: te lleva pegado a la vía.» | La engancha (primer plano) y baja deslizando por esa cuerda junto a la línea; rótulos «TU ARNÉS» → «CUERDA DE TU ASEGURADOR» al decirlo. | |
 | | 17–20 | «Con la cuerda tensa, tiras hasta cada chapa y quitas la exprés de la pared.» | Asegurador tensa; ella tira de la cuerda; primer plano de la mano que saca la exprés de la chapa y la cuelga del arnés; rótulo «EXPRÉS DE LA PARED». La de la cuerda sigue puesta. | |
 | | 20–27 | «Pero lejos de la pared, esa no. Tu peso dobla su cuerda en una V. Si la sueltas, esa cuerda pasa por la reunión y caes de golpe.» | En las últimas chapas, suelo cerca. Plano medio-largo de ~6 s, sin cortar, que cambia cada 1–2 s: aro rojo en la exprés («esa no») → la V marcada en la cuerda del asegurador → la reunión como polea con flechas y un medidor «CUERDA GUARDADA» que se vacía → trayectoria en discontinua y silueta fantasma que pendula y baja hasta «SUELO» (sin impacto). | cierra L1 |
-| **3 · Solución** | 27–33 | «¿Entonces cuándo se suelta? Si puedes, nunca: te bajan con ella puesta por encima de la última exprés de la pared, y esa se queda. Se recoge desde el suelo.» | La bajada con física real (AAC, opción 1): la exprés de su arnés sigue en la cuerda del asegurador por encima de la última; llega a ella y la bajan al suelo; la última se queda en la chapa (rótulo «SE QUEDA»). Sin palo. | reengancha L2 |
-| | 33–41 | «¿Y si tienes que soltarla en la pared? Primero, otra exprés de tu arnés a la chapa. Después, y solo después, la de la cuerda.» | Plano medio de ~8 s en dos tiempos: tira hasta la chapa y entra la segunda exprés (otro color) del anillo a la chapa, rótulo «1 · OTRA EXPRÉS A LA CHAPA» → pegada a la pared suelta la de la cuerda; apenas se mueve; «2 · AHORA LA DE LA CUERDA» ✓. | cierra L2 |
-| **Cierre** | 41–45 | «Mándaselo a quien te asegura cuando limpias.» | Vuelve al F0 (bucle), sin logo. | |
-Ganchos: 0 (peligro), 3 (promesa), 11 («¿cómo llegas?»), 20 («pero… esa no»), 27 («¿entonces cuándo?»), 33 («¿y si tienes que…?»). La exprés a la cuerda del asegurador va puesta de chapa a chapa; solo se suelta al final, y si hay que soltarla en la pared, con el orden. Ninguna lista: un gesto con su orden.
+| **3 · Solución** | 27–33 | «¿Entonces cuándo se suelta? Si puedes, nunca: te bajan con ella puesta por encima de la última exprés de la pared, y esa se queda. Se recoge desde el suelo.» | La bajada con física real (AAC, opción 1): la exprés de su arnés sigue en la cuerda del asegurador por encima de la última; llega a ella y la bajan al suelo; la última se queda en la chapa (rótulo «SE QUEDA»). Sin palo. | cierra L2 |
+| **Cierre** | 33–37 | «Mándaselo a quien te asegura cuando limpias.» | Vuelve al F0 (bucle), sin logo. | |
+Ganchos: 0 (peligro), 3 (promesa), 11 («¿cómo llegas?»), 20 («pero… esa no»), 27 («¿entonces cuándo?»). La exprés a la cuerda del asegurador va puesta de chapa a chapa hasta el suelo; la última de la pared se queda. Un gesto, sin lista. Cómo quitar la última (directo, holgura, péndulo) es otro vídeo.
+**Visual (15:31):** F0 sin lupa: primer plano más cerrado, la exprés más grande y de color que destaque, un solo rótulo «ESTA EXPRÉS» y «SUELO». En «caes de golpe», ~1 s de caída real (cae y pendula) cortada justo antes del suelo (fogonazo + «SUELO»), sin siluetas fantasma.
 
 ## Poda (`/podar`, 21-dic)
-Mensaje: no sueltes la exprés de tu arnés a la cuerda del asegurador lejos de la pared; primero otra exprés a la chapa.
+Mensaje: no sueltes la exprés de tu arnés a la cuerda del asegurador lejos de la pared; si puedes, baja con ella puesta y deja la última.
 | nº | línea | qué entiende el espectador | decisión |
 |---|---|---|---|
 | 1 | Limpias un desplome. Sueltas esta exprés. Caes. | el peligro | queda (gancho) |
-| 2 | Y hay un orden que lo evita. | promesa: hay solución | queda (bucle L2) |
+| 2 | Y hay una forma de evitarlo. | promesa: hay solución | queda (bucle L2) |
 | 3 | Lo más fácil es que alguien suba de segundo a quitarlas. | la alternativa segura (decisión 11:54) | queda |
 | 4 | Si no hay quien, bajas quitándolas, y en un desplome cuelgas a plomo, lejos de las chapas. | por qué hace falta algo | queda; antes «Limpiar es quitar las exprés al bajar» (fuera: «quitándolas» ya lo explica) |
 | 4b | ¿Cómo llegas a ellas? | rehook | queda (nota del crítico) |
@@ -83,18 +86,17 @@ Mensaje: no sueltes la exprés de tu arnés a la cuerda del asegurador lejos de 
 | 7 | Pero lejos de la pared, esa no. | rehook | queda |
 | 8 | Tu peso dobla su cuerda en una V. Si la sueltas, esa cuerda pasa por la reunión y caes de golpe. | la causa | queda (pedida por Andrés) |
 | 9 | ¿Entonces cuándo se suelta? Si puedes, nunca: te bajan con ella puesta por encima de la última exprés de la pared, y esa se queda. Se recoge desde el suelo. | cuándo (la respuesta segura) | queda (nota del crítico) |
-| 10 | ¿Y si tienes que soltarla en la pared? Primero, otra exprés de tu arnés a la chapa. Después, y solo después, la de la cuerda. | el gesto y su orden | queda |
 | 11 | Mándaselo a quien te asegura cuando limpias. | envío | queda; «Esto se aprende con quien sepa» → al pie |
-~145 palabras (v4.1: 134), ~45 s.
+~120 palabras, ~40 s (v5.3: fuera el bloque 8, a otro vídeo).
 
 ## Las 4 preguntas
 - Qué frena el dedo en 3 s: alguien colgado, la mano en lo que la sujeta, suelo a la vista y «caes».
-- Segundo gancho: s 11, «¿cómo llegas a ellas?»; después s 20 «pero lejos de la pared, esa no», s 27 «¿entonces cuándo?» y s 33 «¿y si tienes que soltarla?».
-- Qué retiene hasta el final: por qué caes (s 25) y el orden (s 41), prometido en el s 3.
+- Segundo gancho: s 11, «¿cómo llegas a ellas?»; después s 20 «pero lejos de la pared, esa no», s 27 «¿entonces cuándo?» .
+- Qué retiene hasta el final: por qué caes (s 25) y cómo evitarlo (s 33), prometido en el s 3.
 - Qué sabe ya la gente: engancharse para ir pegado; no que soltarlo lejos es lo que tira, ni el porqué.
 
 ## Revisión sí/no
-Sin sonido: sí (rótulos «ESTA EXPRÉS», «CUERDA DE TU ASEGURADOR», «EXPRÉS DE LA PARED», «1 · OTRA EXPRÉS A LA CHAPA», «2 · AHORA LA DE LA CUERDA»). Algo en juego en el s 1: sí. Gancho cada 6–10 s: sí (0, 3, 11, 20, 27, 33). Un solo mensaje: sí. Se cumple el gancho: sí (s 20–27 por qué; s 27–41 cómo evitarlo). Motivo para mandarlo: sí, al asegurador. Física y seguridad: sí, AAC + Petzl; la V es explicación nuestra coherente con AAC. Se parece a los últimos: no (escenario nuevo, molde distinto).
+Sin sonido: sí (rótulos «ESTA EXPRÉS», «CUERDA DE TU ASEGURADOR», «EXPRÉS DE LA PARED», «SI PUEDES, NUNCA», «LA ÚLTIMA SE QUEDA»). Algo en juego en el s 1: sí. Gancho cada 6–10 s: sí (0, 3, 11, 20, 27). Un solo mensaje: sí. Se cumple el gancho: sí (s 20–27 por qué; s 27–33 cómo evitarlo). Motivo para mandarlo: sí, al asegurador. Física y seguridad: sí, AAC + Petzl; la V es explicación nuestra coherente con AAC. Se parece a los últimos: no (escenario nuevo, molde distinto).
 
 ## Fuentes (en el pie)
 - AAC, «Know the Ropes: Cleaning Sport Routes» (Accidents in North American Climbing 2021): exprés del arnés a la cuerda del asegurador; el asegurador te mantiene tenso y tú tiras; chaparte directo a la chapa con otra exprés o cinta; quitarla solo cerca de la pared, normalmente ya directo; si no, entra holgura y caes de golpe; la última: dejarla y recogerla desde el suelo, o el procedimiento completo.
@@ -113,4 +115,4 @@ v1–v2: F0 con dos sujetos y pregunta escrita; afirmaciones más fuertes que Pe
 
 Histórico: la v4.1 tuvo el OK de Andrés el 21-dic a las 12:05 (dijo «sí»; después se aplicaron las notas del crítico v4.1: condicional en el s 18, sin enseñar con qué te unes a la chapa, «limpiar» explicado, «última exprés de la vía»). **No vale para la v5.x: falta su OK nuevo.**
 
-OK de Andrés (puerta 1): 2026-12-21 14:29 (v5.2, «tienes el ok»)
+Histórico: la v5.2 tuvo OK de Andrés el 21-dic a las 14:29; no vale para la v5.3.

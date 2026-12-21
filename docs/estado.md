@@ -42,6 +42,7 @@ Cada uno con un mecanismo de gancho distinto y su `molde_gancho` en `maestra.csv
 6. Altos vs bajos (debate)
 7. Z-clip + CTA del test de chapaje
 8. Pies en roca: «solo miras arriba»
+9. **La última exprés de un desplome** (idea de Andrés 21-dic, sale del vídeo de la cinta; autónomo, no «parte 2») → `docs/ideas/ultima-expres-desplome.md`
 Después: Llevas 2 años en 6b · Cómo coger cada agarre · Mito: después de los 40 · Factor de caída (ángulo nuevo) · Mito: campus · Los seguros de la vía · Mito: roca en el roco · Mito: magnesio · Mito: pies de gato. Aparcados: Brazos estirados, Alargar cintas, placa. Fuera: tercera chapa, Siurana vs roco, Reuniones E93 (solo recurso).
 
 ## Pendientes

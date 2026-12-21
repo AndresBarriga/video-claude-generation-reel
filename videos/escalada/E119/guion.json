@@ -17,7 +17,7 @@
  "verificado": true,
  "bucles": {
   "L1": "¿Por qué caes si la sueltas?",
-  "L2": "¿Qué orden lo evita?",
+  "L2": "¿Cómo se evita?",
   "L3": "¿Cómo llegas a las chapas?"
  },
  "escenas": [
@@ -39,9 +39,9 @@
    "tipo": "texto",
    "visual": "general",
    "bloque": "promesa",
-   "texto": "Y hay un orden que lo evita.",
+   "texto": "Y hay una forma de evitarlo.",
    "claves": [
-    "orden"
+    "evitarlo."
    ],
    "abre": [
     "L2"
@@ -111,21 +111,10 @@
     "queda.",
     "suelo."
    ],
-   "cambio": "baja por la cuerda → llega a la última → al suelo"
-  },
-  {
-   "tipo": "pasos",
-   "visual": "orden",
-   "bloque": "pasos",
-   "texto": "¿Y si tienes que soltarla en la pared? Primero, otra exprés de tu arnés a la chapa. Después, y solo después, la de la cuerda.",
-   "claves": [
-    "primero,",
-    "después,"
-   ],
+   "cambio": "baja por la cuerda → llega a la última → al suelo",
    "cierra": [
     "L2"
-   ],
-   "cambio": "otra exprés a la chapa → suelta la de la cuerda"
+   ]
   },
   {
    "tipo": "cierre",
