@@ -26,7 +26,7 @@ Problema: con la regleta, en un mes ya aguantas más y le metes kilos; tus dedos
 ## Gancho
 | | Apertura | Mecanismo | Claridad · curiosidad · en juego · verdad |
 |---|---|---|---|
-| **A (elegida)** | F0: escalador en la regleta, colgándose un disco de 10 kg del arnés; la polea del dedo, a la vista, en rojo y tensa. Voz: «Le sumas kilos a la regleta. A tus dedos no les has preguntado.» | Peligro en marcha (radar 1) + gesto instintivo | 5 · 4 · 5 · 5 |
+| **A (elegida)** | F0: escalador en la regleta, colgándose un disco del arnés (sin cifra ni etiqueta de peso); la polea del dedo, a la vista, en rojo y tensa. Voz: «Le sumas kilos a la regleta. A tus dedos no les has preguntado.» | Peligro en marcha (radar 1) + gesto instintivo | 5 · 4 · 5 · 5 |
 | B | «Si en un mes ya cuelgas más, cuidado: tus dedos van tres meses por detrás.» | Cifra que te mide (como Test del canto) | 4 · 4 · 4 · 3 (el «tres meses» es de piernas) |
 | C | Gemelos: músculo (barra verde que sube) y tendón (barra gris quieta) en el mismo antebrazo. | Gemelos | 4 · 4 · 3 · 5 |
 
@@ -41,9 +41,9 @@ Problema: con la regleta, en un mes ya aguantas más y le metes kilos; tus dedos
 |---|---|---|
 | 0–4 | «Le sumas kilos a la regleta. A tus dedos no les has preguntado.» | F0; el disco cae y tira; la polea brilla en rojo. |
 | 4–7 | «Al final, la regla para subir sin romperte.» | Promesa: regleta con tres casillas vacías. |
-| 7–17 | «En un estudio de fuerza de piernas, en dos meses la fuerza subió casi un treinta por ciento. El tendón, en esos dos meses, no cambió.» | Antebrazo partido: barra MÚSCULO que sube (+30 %) y barra TENDÓN quieta. Rótulo «2 MESES». |
-| 17–22 | «En los dedos pasa lo mismo: el músculo tira, y lo aguantan las poleas.» | Primer plano: tendón y polea en la regleta; la polea se tensa. |
-| 22–33 | «La regla: uno, sube poco a poco. Dos, para un par de segundos antes de caerte. Tres, si te duelen los dedos, ese día no.» | Contador 1/3–3/3 con el mismo escalador: disco pequeño · se suelta antes del fallo · se mira el dedo y se baja. |
+| 7–17 | «En un estudio de fuerza de piernas, en dos meses la fuerza subió casi un treinta por ciento. La rigidez del tendón, en esos dos meses, no cambió.» | Antebrazo partido: barra MÚSCULO que sube (+30 %) y barra TENDÓN quieta. Rótulo «2 MESES». |
+| 17–22 | «En los dedos, lo lógico es parecido: el músculo tira, y lo aguantan las poleas.» | Primer plano: tendón y polea en la regleta; la polea se tensa. |
+| 22–33 | «La regla: uno, sube poco a poco. Dos, para antes de fallar: que te queden un par de segundos de fuerza. Tres, si te duelen los dedos, ese día no.» | Contador 1/3–3/3 con el mismo escalador: disco pequeño sin cifra · baja con el brazo aún firme, sin que se le abra la mano · se mira el dedo y se baja. |
 | 33–38 | «Guárdalo y mándaselo a quien ya va con lastre.» | Vuelve al F0 (bucle), sin logo. |
 
 ## Las 4 preguntas
@@ -62,6 +62,6 @@ Kubo et al. 2010 (J Strength Cond Res); Bohm et al. 2015 (Sports Med – Open); 
 Objetivo: skip < 30 %. Predicción honesta: 30–38 %. Seguidores 2–4/1K. Guardados altos.
 
 ## Crítico
-Pendiente.
+v1 (21-dic): «antes de caerte» → «antes de fallar» (obligatorio, aplicado) · sin «10 kg» en el F0 ni en el contador (obligatorio, aplicado) · «la rigidez del tendón» y «lo lógico es parecido» (aplicado). Riesgo señalado y aceptado por ser la estructura de Andrés: el estudio llega en el s 7, tras la promesa.
 
 OK de Andrés (puerta 1): (pendiente)
