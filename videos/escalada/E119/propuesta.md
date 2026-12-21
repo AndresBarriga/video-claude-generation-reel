@@ -3,6 +3,7 @@
 **Estado: pendiente de nota del crítico y del OK de Andrés (puerta 1). No producir hasta que aparezca abajo la línea «OK de Andrés (puerta 1)».**
 
 ## Decisiones de Andrés (no se pierden; léelas antes de tocar nada)
+- **21-dic 11:49: «No me gusta tanto la propuesta»** (la v2 se centraba en el péndulo de la última cinta). Su idea: limpiar en desplome (es más fácil limpiar de top) se puede hacer descendiendo, pero implica «remar»; te atas a la cuerda que baja con una exprés para mantenerte pegado; **si quitas cierta cinta puedes soltar la holgura que había y llegar a tocar el suelo.** Verificado en AAC: esa cinta es la del tram. La v3 sigue esa idea. «Más fácil de top» NO se afirma (fuentes discrepan).
 - Le gustó la frase «Si quita esa cinta, se lleva a su asegurador». **Matiz honesto:** Petzl dice «puede desequilibrar al asegurador» (y péndulo), no «se lo lleva». Gancho redactado con «puede desequilibrar a quien le asegura»; no subir a «se lo lleva».
 - «Limpiar desplomes» y la cinta son **un solo vídeo** (decidido 21-dic).
 - Es el nº 1 de su top de ideas del 21-dic (cinta · puerta · talón en el desplome · Le sumas kilos · route setter). Las otras van en otros chats.
@@ -17,19 +18,15 @@
 4. Skips de los últimos vídeos de arranque flojo: Calientas 43 %, Misma vía 46 %. Aquí el F0 es una persona con algo en juego y la 1.ª frase lleva un riesgo.
 5. Métricas: tras publicar, rellenar `datos/ig-map.json` el mismo día.
 
-## Mensaje
-Problema: bajas limpiando un desplome y no sabes que cada cinta que sueltas te lanza de péndulo, y que la última se quita de otra manera. Se lleva: tres momentos que cuidar (péndulo, última cinta, obstáculo detrás) y una alternativa (dejar la última cinta). Se reconoce en 1 s: un escalador colgado bajo el techo con la mano en la última cinta y su asegurador abajo.
+## Mensaje (v3, idea de Andrés, 21-dic 11:49)
+Problema: bajas limpiando un desplome con una cinta que te une a la cuerda del asegurador, y la quitas en mal momento. Se lleva: esa cinta lleva la holgura del sistema; quitarla lejos de la pared te hace caer de golpe (peligrosísimo cerca del suelo); se suelta solo pegado a la pared; la cinta más baja se puede dejar y recoger desde el suelo. Se reconoce en 1 s: escalador colgando bajo el techo, mano en una cinta pequeña que lo une a la cuerda.
 
 ## Por qué se pararía
 ¿Le importa? Sí: lo ha hecho o lo hará (limpiar al bajar es habitual) y hay un compañero abajo que se juega algo. ¿No lo sabe ya? Mucha gente no sabe del teleférico ni de qué se hace con la última cinta; es probable que sepa que «hay que limpiar», no el cómo.
 
-## Gancho (3 aperturas, mecanismos distintos)
-| | Apertura | Mecanismo (radar) | Claridad · curiosidad · en juego · verdad |
-|---|---|---|---|
-| **A (elegida, v2 tras crítico)** | F0: primer plano de la mano agarrando la última cinta bajo el techo; entre arnés y cuerda, una cinta pequeña marcada con un aro rojo (el teleférico, puesto); de ahí baja una cuerda tensa que vibra y sale del cuadro; el asegurador, diminuto, solo en el borde inferior. Rótulo grande de 2 palabras: «ÚLTIMA CINTA» (sin pregunta escrita). Voz: «Si quita esa cinta, puede desequilibrar a quien le asegura.» Desenlace oculto: no se ve el péndulo. | 1 peligro en marcha con desenlace oculto | 5 · 4 · 5 · 4 |
-| B | Gemelos: dos escaladores quitan la última cinta de la misma vía; a uno le sale bien y al otro no (causa oculta, el teleférico). «Misma cinta. Resultado distinto.» | 2 gemelos | 4 · 4 · 4 · 5 (el «no sale bien» tendría que enseñarse sin consumar) |
-| C | Prohibir el gesto instintivo: «No quites la última cinta sin esto» con la cinta del teleférico en primer plano, grande. | 4 gesto instintivo | 4 · 3 · 4 · 5 |
-Elegida A (se mantiene la frase que le gustó a Andrés, con la verdad corregida). Se paga a los ~20 s (la última cinta). Segundo gancho a los 4 s: «tres momentos de riesgo» (rótulo 1/3 al ocurrir el primero).
+## Gancho (v3)
+Elegida: F0 = primer plano de la mano agarrando una cinta pequeña que une el arnés con la cuerda tensa que baja; el escalador cuelga **lejos de la pared**, bajo el techo; abajo, el suelo cerca y el asegurador diminuto. Rótulo grande: «ESTA CINTA» con flecha. Voz: «Si quitas esta cinta lejos de la pared, caes de golpe.» Desenlace oculto (no se ve la caída). Mecanismo: peligro en marcha + gesto instintivo (quitar la cinta). Verdad: AAC («slack… you will drop suddenly», muy peligroso cerca del suelo).
+Alternativas descartadas: gemelos (dos escaladores, uno quita la cinta pegado a la pared y el otro lejos; causa oculta) · cifra/medidor (no hay cifra con fuente).
 
 ## Prueba del fotograma 0 (manual §3)
 1. ¿F0 con persona/objeto real y algo en juego? **Sí** (un solo sujeto grande: mano, cinta y cuerda tensa; asegurador diminuto abajo). Personaje del kit, no pictograma.
@@ -39,33 +36,31 @@ Elegida A (se mantiene la frase que le gustó a Andrés, con la verdad corregida
 `molde_gancho`: «peligro en marcha, desenlace oculto». `motor_radar`: regla 1. `f0_prueba`: true (solo cuando el crítico no lo marque).
 
 ## Bucles
-- L1 ¿qué pasa si quita esa cinta? — abre 0 s · cierra ~20 s.
-- L2 ¿cuáles son los tres momentos? — abre ~4 s · cierra uno a uno hasta ~32 s.
-Siempre hay una abierta entre 4 y 32 s.
+- L1 ¿qué pasa si la quitas? — abre 0 s · cierra ~20 s. · L2 ¿cuándo sí se puede quitar? — abre ~15 s · cierra ~31 s.
 
-## Guion (~38 s)
-| s | Voz | Se ve | Bucles |
-|---|---|---|---|
-| 0–4 | «Si quita esa cinta, puede desequilibrar a quien le asegura.» | F0 v2 (arriba). Cámara fija; la cuerda vibra. | abre L1 |
-| 4–7 | «Al bajar limpiando un desplome, hay tres momentos que cuidar.» | Sin contador vacío: el rótulo «1/3 · PÉNDULO» aparece cuando el escalador suelta la primera cinta y se balancea. | abre L2 |
-| 7–14 | «Uno: al soltar una cinta pendulas, más cuanto más desplome. Tu asegurador, bien plantado.» | Escalador suelta una cinta y se balancea hacia fuera; abajo, el asegurador con los pies abiertos y la cuerda recogida. | |
-| 14–22 | «Dos: la última. Antes de soltarla se deshace el teleférico: si no, puedes desequilibrar a tu asegurador.» | Se ve la cinta que une arnés y cuerda; se desengancha; ahora sí se quita la última. Rótulo: «Pide que te lo enseñen». | cierra L1 |
-| 22–29 | «Tres: mira detrás de ti. Ahí es donde vas a pendular.» | Cámara al revés: lo que hay detrás (roca, una mochila, un árbol) con una zona marcada. | |
-| 29–34 | «Si hay un obstáculo que no puedes evitar y la cinta se alcanza desde el suelo: baja dejándola y recógela después. Si no, no es opción.» | Escalador baja y la cinta queda colgada; desde el suelo la recoge. | cierra L2 |
-| 34–38 | «Y esto se aprende con quien sepa. Mándaselo a quien limpia desplomes.» | Vuelve al F0 (bucle) con el escalador ya en el suelo. | |
-
-Nota de ritmo: cada bloque de ≤ 8 s (regla de cola larga). Sin ejercicios ni listas de más de 8 s.
+## Guion (v3, ~40 s)
+| s | Voz | Se ve |
+|---|---|---|
+| 0–4 | «Si quitas esta cinta lejos de la pared, caes de golpe.» | F0 v3. |
+| 4–9 | «En un desplome, bajas limpiando con una cinta que te une a la cuerda de tu asegurador. Así no te vas al vacío.» | La cinta une arnés y cuerda; el escalador cerca de la pared. |
+| 9–15 | «Tiras de esa cuerda, remas hasta cada cinta y la sueltas.» | Escalador tirando hacia la chapa, casi horizontal. |
+| 15–23 | «Pero esa cinta lleva toda la holgura del sistema. Si la quitas colgando lejos, la holgura entra y caes. Cerca del suelo, es lo peor.» | Cuerda que se afloja; el escalador cae un tramo (sin consumar: corte antes del suelo); rótulo «LEJOS = HOLGURA». |
+| 23–31 | «Quítala solo pegado a la pared, ya enganchado directo a la chapa.» | Escalador pegado, mosquetón en la chapa, y entonces se suelta la cinta. |
+| 31–36 | «Y la cinta más baja: déjala y recógela desde el suelo.» | Escalador baja; la cinta queda; desde abajo la recoge con una pértiga. |
+| 36–40 | «Esto se aprende con quien sepa. Mándaselo a quien limpia desplomes.» | Vuelve al F0 (bucle). |
+Cada bloque ≤ 8 s. Nota: el crítico (v1) pidió no tener contador vacío al principio y no poner pregunta escrita como titular; se mantiene.
 
 ## Las 4 preguntas
 - Qué frena el dedo en 3 s: alguien a punto de quitar una cinta con su asegurador abajo.
-- Segundo gancho: s 4 (1/3 al pendular).
-- Qué retiene: la última cinta sin resolver hasta el s 22 y la alternativa al final.
+- Segundo gancho: s 15 («pero…»).
+- Qué retiene: el «qué pasa si la quitas» hasta el s 20 y el «cuándo sí» hasta el s 31.
 - Qué sabe ya la gente: que hay que limpiar; no el teleférico ni el péndulo.
 
 ## Revisión sí/no
 Sin sonido: sí (rótulos). Algo en juego en el s 1: sí. Gancho cada 6–10 s: sí (s 4, 7, 14, 22, 29). Un solo mensaje: sí. Se cumple el gancho: sí, aplicadas las notas del crítico (teleférico visible en el F0 y condicionales «puede»). Motivo para mandarlo: sí (el que sube al desplome contigo). Física y seguridad: **ver verificación abajo**. Se parece a los últimos: no (escenario nuevo; ojo con el talón).
 
 ## Fuentes (en el pie del vídeo)
+- AAC, «Know the Ropes: Cleaning Sport Routes» (tram, holgura, última cinta, dejar la inferior) y The Prescription oct. 2021 (belayer dragged). Es la fuente principal de v3.
 - Petzl, «Recuperar las cintas exprés de un desplome durante el descenso» (petzl.com, sección Escalada deportiva). Todo lo anterior sale de ahí; lo que no dice, no se afirma.
 - AAC, Red River Gorge: quitar la última cinta al bajar de una vía desplomada es potencialmente peligroso porque el escalador se balancea.
 
@@ -78,6 +73,7 @@ Sin sonido: sí (rótulos). Algo en juego en el s 1: sí. Gancho cada 6–10 s: 
 Skip 35–42 % con este F0; bajar de 35 solo si sale con un solo sujeto grande (crítico: los arranques flojos dieron 40–46 % y 5 de 6 predicciones salieron peor). Seguidores 1,5–3/1K. Envíos altos (se manda al compañero de desplome). Si sale por debajo de 1/1K, el tema «técnica de seguridad con cuerda» pierde puntos otra vez.
 
 ## Crítico
+**v3 (21-dic, 11:50): reescrita por la corrección de Andrés; el crítico NO la ha visto. Pasar el crítico antes de pedir el OK.** Lo de abajo es de la v1/v2.
 21-dic, v1: F0 con dos sujetos pequeños y titular en pregunta (obligatorio, aplicado → F0 v2); afirmaciones más fuertes que Petzl (obligatorio, aplicado: «puede», «más cuanto más desplome», condiciones de dejar la cinta, «Pide que te lo enseñen»); contador 0/3 vacío y predicción (aplicado). **Antes de la puerta 1: mirar el molde de E113–E115 en `maestra.csv`** (el crítico no pudo verlos).
 
 OK de Andrés (puerta 1): (pendiente)
