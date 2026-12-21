@@ -51,12 +51,12 @@ Siempre hay uno abierto entre 0 y 32 s.
 | s | Voz | Se ve | Bucles |
 |---|---|---|---|
 | 0–3 | «Limpias un desplome. Sueltas esta exprés. Caes.» | F0: primer plano, mano en la exprés que une el arnés con la cuerda tensa; rótulo «EXPRÉS DEL TRAM» con flecha; suelo a la vista con flecha «SUELO». Corte a los 2 s a plano general del desplome (2.ª imagen). | abre L1 |
-| 3–8 | «Para limpiar un desplome, lo más fácil es que alguien suba de segundo. Si no hay quien, bajas con una exprés que une tu arnés a la cuerda de tu asegurador: el tram.» | 3.ª imagen: esquema arnés → exprés → cuerda que baja al asegurador; rótulo «EXPRÉS DEL TRAM». | |
+| 3–8 | «Limpiar es quitar las exprés al bajar. En un desplome, lo más fácil es que alguien suba de segundo. Si no hay quien, bajas con una exprés que une tu arnés a la cuerda de tu asegurador: el tram.» | 3.ª imagen: esquema arnés → exprés → cuerda que baja al asegurador; rótulo «EXPRÉS DEL TRAM». | |
 | 8–13 | «Tiras de esa cuerda, remas hasta cada chapa y quitas las exprés de la vía.» | Escalador casi horizontal; saca una exprés de la chapa; rótulo «EXPRÉS DE LA VÍA». | |
 | 13–18 | «Pero la del tram, esa no. Te mantiene pegado y guarda la holgura.» | Rótulo «EXPRÉS DEL TRAM» sobre el arnés; la cuerda de sobra se marca en rojo. | abre L2 |
-| 18–23 | «Suéltala colgando lejos de la pared, y toda esa holgura entra de golpe.» | Vuelve al F0: la mano suelta la exprés del tram lejos → corte a negro antes de la caída (decir, no enseñar); la flecha «SUELO» parpadea. | cierra L1 |
-| 23–32 | «El orden: primero te aseguras directo a la chapa. Después, y solo después, sueltas el tram.» | Dos pasos, uno por plano: «1 · DIRECTO A LA CHAPA» (mosquetón del arnés a la chapa, se ve tensar) → «2 · AHORA EL TRAM» (se suelta la exprés del tram). Estar cerca de la pared sin el paso 1 no vale: no se enseña así. | cierra L2 |
-| 32–37 | «Y la exprés más baja, déjala. Se recoge desde el suelo.» | La exprés queda en la chapa; desde abajo, una pértiga la recoge. | |
+| 18–23 | «Si la sueltas colgando lejos de la pared, toda esa holgura entra de golpe.» | Vuelve al F0: la mano suelta la exprés del tram lejos → corte a negro antes de la caída (decir, no enseñar); la flecha «SUELO» parpadea. | cierra L1 |
+| 23–32 | «El orden: primero te aseguras directo a la chapa. Después, y solo después, sueltas el tram.» | Dos pasos, uno por plano: «1 · DIRECTO A LA CHAPA» (el escalador cuelga de la chapa, el peso sobre ella, sin mostrar con qué la une: aviso, no tutorial) → «2 · AHORA EL TRAM» (se suelta la exprés del tram). Estar cerca de la pared sin el paso 1 no vale: no se enseña así. | cierra L2 |
+| 32–37 | «Y la última exprés de la vía, la de abajo, déjala puesta. Se recoge desde el suelo.» | Rótulo «EXPRÉS DE LA VÍA»; la exprés queda en la chapa; desde abajo, una pértiga la recoge. | |
 | 37–41 | «Esto se aprende con quien sepa. Mándaselo a quien te asegura cuando limpias.» | Vuelve al F0 (bucle), sin logo. | |
 3 imágenes distintas antes del s 5; bloques ≤ 9 s; ninguna lista.
 
@@ -79,6 +79,7 @@ Sin sonido: sí (rótulos «EXPRÉS DEL TRAM», «EXPRÉS DE LA VÍA», «1 · D
 **Objetivo (Andrés): skip bajo, < 30 %**, con lo aprendido esta semana (riesgo en la 1.ª frase, «desplome» antes del s 2, 3 imágenes en 5 s, nada que explicar antes del s 5). **Predicción honesta: 30–38 %** (5 de 6 predicciones salieron peor que el rango; si baja de 30, lo que cambió es el arranque). Guardados y envíos altos: tema útil y poco explicado. Seguidores 1,5–3/1K. Envíos altos.
 
 ## Crítico
+v4.1 (21-dic): «Suéltala» era imperativo sobre el gesto peligroso → condicional; «mosquetón del arnés a la chapa» era un cómo sin fuente → no se enseña con qué; «limpiar» sin explicar y «exprés más baja» ambigua → aclarado. Aplicado.
 v1–v2: F0 con dos sujetos y pregunta escrita; afirmaciones más fuertes que Petzl; contador vacío → corregido. v4 (21-dic): cota «SUELO · 3 m» inventada rompía el medidor fijo → quitada, motor solo 1 · dos «cintas» sin distinguir (riesgo de entender «no quites las exprés») → rótulos y voz separadas · «lo más fácil» → condicionado a «si no hay quien» (coincide con Andrés y con AAC) · predicción subida. Aplicado todo.
 
-OK de Andrés (puerta 1): (pendiente)
+OK de Andrés (puerta 1): 2026-12-21 12:05 (dijo «sí»; después se aplicaron las notas del crítico v4.1: condicional en el s 18, sin enseñar con qué te unes a la chapa, «limpiar» explicado, «última exprés de la vía»)
