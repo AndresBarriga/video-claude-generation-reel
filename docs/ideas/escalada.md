@@ -442,4 +442,6 @@ Tema: cómo poner el tape, para qué sirve, proteger poleas y piel. Hay para var
 - **Route setter.**
 - **Locales que no ponen sectores / guías de escalada en general: investigar primero** (cómo se financian guías, reequipamiento, quién decide qué sale en los mapas). Andrés: «hay que mirar eso».
 - Radar: consejos, no temas (ver manual §3). Pendiente decidir cómo se hacen obligatorios para quien produzca.
-- **Añadida tras estudiar @betaclimblab entera:** **«No llegas a la chapa. Y no es por bajito»** (técnica con cuerda; su reel de altos y bajitos hizo 113K). Yo la pondría 3.ª, por delante del route setter. Detalle en `docs/evidencia/betaclimblab.md`.
+
+## 21-dic · Propuesta de Claude, pendiente de Andrés
+- Tras estudiar @betaclimblab entera: **«No llegas a la chapa. Y no es por bajito»** (técnica con cuerda; su reel de altos y bajitos hizo 113K). Detalle en `docs/evidencia/betaclimblab.md`.
