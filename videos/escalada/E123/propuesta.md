@@ -7,6 +7,7 @@
 - 21-dic 16:52 · El 4x4 solo no le gusta tanto (E122 descartada). Quiere **vías por debajo de tu grado en autoseguro o con compañero para resistencia, otro día de máximos, etc.**
 - 21-dic 16:55 · Elegida la opción A: **«Tu semana de escalador»**, con el 1-sí-1-no como día de resistencia y el 4x4 como día de potencia.
 - Del 21-dic, para todos: gancho con situación que el espectador siente; nada de jerga grande; consejos que firme un escalador experto; animación trabajada, escenario con vida; subtítulos de siempre (arriba); sin logo final; envío con nombre.
+- 21-dic 16:57 · «Los gemelos aun así funcionan bien»: probar el arranque en gemelos (v1.2).
 - Con Andrés: «el vídeo de la semana».
 
 ## Contexto para quien produzca
@@ -28,27 +29,28 @@ Problema: vas al roco tres días y los tres haces lo mismo. Se lleva: una semana
 ## Gancho
 | | Apertura | Mecanismo | Claridad · curiosidad · en juego · verdad |
 |---|---|---|---|
-| **A (elegida, v1.1 tras crítico)** | F0: un solo escalador, grande, de frente, colgado del mismo bloque con los brazos temblando. Arriba, la tira L M X J V S D con L, X y V marcadas con el mismo icono repetido y una rayita roja de progreso que no sube. Rótulo «MISMO BLOQUE. TRES DÍAS.» Voz: «Tres días. El mismo bloque.» | Fallo que sientes + medidor fijo (tira de la semana) | 5 · 4 · 4 · 5 |
+| **A (elegida, v1.2: gemelos, Andrés 16:57)** | F0: pantalla partida en dos mitades grandes (como «Dos formas de llegar a los 68», 4,0 seg./1K). Mismo roco, misma ropa salvo el color, la misma tira L–D arriba con lunes, miércoles y viernes marcados. Izquierda: colgado del mismo bloque, brazos temblando, rayita de progreso plana. Derecha: en un bloque más alto, la rayita sube. Rótulo «MISMOS TRES DÍAS». Voz: «Los dos van tres días al roco. Solo uno mejora.» La causa (qué hace cada día) se esconde hasta el s 4. | Gemelos (radar 2: todo igual menos una cosa, resultado dicho, causa oculta) + medidor fijo (tira) | 5 · 5 · 4 · 5 |
+| A2 (v1.1) | Un solo escalador grande colgado del mismo bloque; «Tres días. El mismo bloque.» | Fallo que sientes + medidor fijo | 5 · 4 · 4 · 5 |
 | B | «Si entrenas tres días, dale a cada uno un trabajo.» | Orden directa | 4 · 3 · 3 · 5 |
 | C | Tira de la semana vacía L–D y un dedo que va a rellenarla. «Guárdate esta semana.» | Promesa | 4 · 3 · 2 · 5 |
 Molde: «fallo que sientes» (como el talón) pero con pantalla triple; los 4 últimos: cinta (peligro en marcha), talón (fallo + promesa), 4x4 (no publicado). Ojo: se repite «fallo que sientes» con el talón dos días seguidos: separar en el calendario.
 
 ## Prueba del fotograma 0 (manual §3)
-1. ¿Persona real con algo en juego? **Sí**: un solo escalador grande, brazos temblando, la rayita de progreso que no sube (en juego: estancarse).
-2. ¿1.ª frase ≤ 5 palabras clave? **Sí**: «Tres días. El mismo bloque.»
-3. ¿Un desconocido sabe en el s 1 qué pasa? **Sí**: el mismo bloque en tres días marcados y el progreso plano.
+1. ¿Persona real con algo en juego? **Sí**: dos mitades grandes (no figuras pequeñas), una estancada (brazos temblando, progreso plano) y otra que sube.
+2. ¿1.ª frase ≤ 5 palabras clave? **Sí**: «tres días · solo uno · mejora».
+3. ¿Un desconocido sabe en el s 1 qué pasa? **Sí**: dos iguales, uno avanza y otro no.
 4. ¿Aviso previo sin cambiar? **No**.
 
 ## Guion (~40 s)
 | s | Voz | Se ve |
 |---|---|---|
-| 0–4 | «Tres días. El mismo bloque.» | F0 (un solo escalador grande); la rayita de progreso no sube. |
-| 4–7 | «Dale a cada día un trabajo. Guárdate esta semana.» | La tira se vacía y se prepara para rellenarse. |
+| 0–4 | «Los dos van tres días al roco. Solo uno mejora.» | F0 gemelos; la rayita de la izquierda plana, la de la derecha sube. |
+| 4–7 | «La diferencia: él le da a cada día un trabajo. Guárdate su semana.» | La mitad izquierda se apaga; la derecha se queda y su tira se vacía para rellenarse. |
 | 7–14 | «Lunes, máximos: bloque al límite o suspensiones cortas. Para antes de fallar.» | Casilla L en rojo. Regleta en casa: cuelga, suelta con margen; corte a bloque duro. |
 | 14–22 | «Miércoles, resistencia: un minuto escalando y uno descansando, diez veces, dos grados por debajo de lo que haces a vista.» | Casilla X en azul. Autoseguro: reloj 1:00/1:00 y contador 1→10 en cortes rápidos. |
 | 22–30 | «Viernes, potencia: cuatro bloques seguidos, cuatro rondas. Que el pump llegue en las dos últimas.» | Casilla V en naranja. Zona de bloque: 1/4→4/4, «RONDA 4/4 · SIN CAERTE», antebrazos al rojo. |
 | 30–35 | «Y entre medias, descanso: ahí tu cuerpo asimila lo que has entrenado.» | Martes, jueves, fin de semana en verde: sofá, paseo; la barra «recuperado» sube mientras descansa; la rayita de progreso del F0 por fin sube. |
-| 35–40 | «Es un ejemplo, no una ley. Guárdalo y mándaselo a con quien entrenas.» | La tira entera rellena; vuelve al F0 (bucle), sin logo. |
+| 35–40 | «Es un ejemplo, no una ley. Guárdalo y mándaselo a con quien entrenas.» | La tira entera rellena; vuelve la pantalla partida del F0 (bucle), sin logo. |
 Ritmo: nada quieto > 1,5 s; cada día cambia de escenario.
 
 ## Las 4 preguntas
@@ -67,6 +69,7 @@ Lattice Training («How to Structure Your Training»; «How many days should I t
 Objetivo: skip < 30 %. Predicción honesta: 30–38 %. Guardados altos. Seguidores 2–4/1K.
 
 ## Crítico
+v1.2: arranque en gemelos por decisión de Andrés. Con una sola diferencia y la causa oculta cumple la regla 2 del radar (lo que el crítico echaba en falta en la pantalla triple). No pasado por el crítico de nuevo.
 v1 (21-dic): F0 triple y pequeño, sin nada en juego → un sujeto grande + tira como medidor fijo (obligatorio, aplicado) · «que duelan» → «que el pump llegue», «SIN CAERTE» (obligatorio, aplicado) · «ahí te haces fuerte» sin fuente → «tu cuerpo asimila» (aplicado). Riesgo aceptado: 7–35 s son tres días de ~8 s (cola larga); cada día cambia de escenario. Molde «fallo que sientes» igual que el talón: no publicarlos seguidos.
 
 OK de Andrés (puerta 1): (pendiente)
