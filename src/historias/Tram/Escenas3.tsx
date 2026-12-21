@@ -49,7 +49,7 @@ export const PCierre: React.FC<P> = ({ d, pal }) => {
   return (
     <AbsoluteFill>
       <PlanoF0 f={f - fin} bal={bal} rotulos={tramo(f, fR, fR + 10)} suelo={tramo(f, fR, fR + 10)} />
-      <Chip texto="Mándaselo a quien te asegura cuando limpias" top={470} tam={40} k={tramo(f, fA - 6, fA + 2) * (1 - tramo(f, fR - 8, fR))} />
+      <Chip texto="Mándaselo a quien te asegura cuando limpias" top={1290} tam={40} k={tramo(f, fA - 6, fA + 2) * (1 - tramo(f, fR - 8, fR))} />
     </AbsoluteFill>
   );
 };

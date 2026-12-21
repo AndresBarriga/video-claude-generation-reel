@@ -1,6 +1,6 @@
 # E119 · Esta cinta (limpiar un desplome bajando) — propuesta v5.3 (21-dic, tras el borrador v5.2: opción B)
 
-**Estado: v5.3 (texto cambiado: opción B) para el OK de Andrés (puerta 1). El OK de la v5.2 ya no vale. El OK de la v4 ya no vale: cambia el texto. No producir hasta que aparezca abajo una línea nueva «OK de Andrés (puerta 1)» con fecha.**
+**Estado: v5.4 (texto grabado por Andrés) con su OK (21-dic 16:32, «termina el vídeo»); final. El OK de la v4 ya no vale: cambia el texto. No producir hasta que aparezca abajo una línea nueva «OK de Andrés (puerta 1)» con fecha.**
 
 ## Decisiones de Andrés (no se pierden; léelas antes de tocar nada)
 - 21-dic · Está en su top de ideas (cinta · puerta · talón en el desplome · Le sumas kilos · route setter). Las otras van en otros chats. El orden de la semana lo decide él.
@@ -23,6 +23,9 @@
 - 21-dic 16:16 · Elige la **B**: fuera el bloque 8; la promesa pasa a «Y hay una forma de evitarlo»; el vídeo acaba en «si puedes, nunca… se recoge desde el suelo» y el cierre. **La última exprés de un desplome será otro vídeo** (autónomo, no «parte 2»): `docs/ideas/ultima-expres-desplome.md`.
 
 - 21-dic 16:23 · Andrés **grabó la voz con su propio texto** (v5.4, retoques de la v5.3): «te quedas colgando debajo de la reunión, lejos de las chapas» · «te lleva hasta la línea de chapas» · «Si la sueltas, la cuerda se endereza, aparece holgura de golpe y caes» · «¿Y cómo evitas soltarla? Si puedes, nunca: te bajan con ella puesta, por encima de la última exprés, y esa se queda». Paró el segundo pase del crítico. Texto de la voz = `guion.json`.
+
+- 21-dic 16:31 · No entiende «Pero lejos de la pared, esa no» (a qué se refiere) → primer plano de la misma exprés verde con aro y «NO SUELTES ESTA». El F0 parece «ya bajando del todo, sin chapas, sin chicha» → F0 a media altura con 3 exprés de la pared puestas, la mano en el gatillo de la exprés verde y el suelo abajo.
+- 21-dic 16:32 · «Termina el vídeo y luego ya me pasas el bundle».
 
 ## Contexto para quien produzca
 1. Lee `docs/conocimiento/limpiar-y-bajar-riesgos.md` (tram/teleférico: AAC «Know the Ropes» con el detalle de 21-dic, Petzl, Alpine Savvy). Ahí está lo que dicen las fuentes y lo que **no** dicen.
@@ -118,3 +121,5 @@ v1–v2: F0 con dos sujetos y pregunta escrita; afirmaciones más fuertes que Pe
 Histórico: la v4.1 tuvo el OK de Andrés el 21-dic a las 12:05 (dijo «sí»; después se aplicaron las notas del crítico v4.1: condicional en el s 18, sin enseñar con qué te unes a la chapa, «limpiar» explicado, «última exprés de la vía»). **No vale para la v5.x: falta su OK nuevo.**
 
 Histórico: la v5.2 tuvo OK de Andrés el 21-dic a las 14:29; no vale para la v5.3.
+
+OK de Andrés (puerta 1): 2026-12-21 16:32 (v5.4, texto y voz suyos; «termina el vídeo»)

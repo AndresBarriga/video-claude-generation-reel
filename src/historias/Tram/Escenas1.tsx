@@ -7,8 +7,8 @@ import { VIA, ANCLA, Rotulo, aPantalla, tramo, sv, lerp, local, CintaEntre } fro
 
 export const AMBAR = "#FFC83D", ROJO = "#FF4D4F";
 /** F0 (y cierre): en las últimas chapas, colgada lejos de la pared, la mano en la exprés que une su arnés a la cuerda del asegurador. */
-export const F0: Estado = { n: 1, s: 0.2, tram: true, manos: "tram", cara: "miedo", grande: true };
-export const camF0 = () => { const { p } = sistema(F0); return { cx: p.x - 40, cy: p.y + 170, z: 1.7 }; };
+export const F0: Estado = { n: 3, s: 0.3, tram: true, manos: "tram", cara: "miedo", grande: true, suelta: 0.06 };
+export const camF0 = (cerca = false) => { const { p, an } = sistema(F0); return cerca ? { cx: an.x + 40, cy: an.y + 60, z: 1.9 } : { cx: p.x + 170, cy: p.y + 300, z: 1.05 }; };
 export const camAncha = { cx: 60, cy: 1800, z: 0.42 };
 
 /** Detalle de la lupa: anillo del arnés, la exprés y la cuerda del asegurador que pasa por su mosquetón. */
@@ -27,21 +27,23 @@ const Detalle: React.FC<{ suelta?: number }> = ({ suelta = 0 }) => (
 );
 
 /** Plano del F0 con lupa y rótulos. `bal` = balanceo (0 en el F0 y en el último fotograma). */
-export const PlanoF0: React.FC<{ f: number; bal?: number; suelta?: number; rotulos?: number; suelo?: number }> = ({ f, bal = 0, suelta = 0, rotulos = 1, suelo = 1 }) => {
-  const c = camF0(), e = { ...F0, balanceo: bal, suelta }, { an, T } = sistema(e), m = aPantalla(lerp(an, T, 0.5), c.cx, c.cy, c.z);
+export const PlanoF0: React.FC<{ f: number; bal?: number; suelta?: number; rotulos?: number; suelo?: number; aro?: number; cerca?: boolean }> = ({ f, bal = 0, suelta = 0, rotulos = 1, suelo = 1, aro = 0, cerca = false }) => {
+  const c = camF0(cerca), e = { ...F0, balanceo: bal, suelta: Math.max(F0.suelta ?? 0, suelta) }, { an, T } = sistema(e), m = aPantalla(lerp(an, T, 0.5), c.cx, c.cy, c.z);
   return (
     <AbsoluteFill>
       <Mundo e={e} {...c} />
-      <Rotulo texto="ESTA EXPRÉS" x={m.x - 250} y={m.y - 260} k={rotulos} color={AMBAR} tam={56} flecha={{ x: m.x - 30, y: m.y - 30 }} />
+      <Rotulo texto="ESTA EXPRÉS" x={m.x + 220} y={m.y + 150} k={rotulos} color={AMBAR} tam={56} flecha={{ x: m.x + 14, y: m.y + 14 }} />
+      {aro > 0 && <div style={{ position: "absolute", left: m.x - 80, top: m.y - 80, width: 160, height: 160, borderRadius: "50%", border: "11px solid #FF4D4F", opacity: aro, transform: `scale(${1 + 0.06 * Math.sin(f / 4)})` }} />}
       <Rotulo texto="SUELO" x={540} y={1390} k={suelo} flecha={{ x: 540, y: 1560 }} fondo={`rgba(5,11,20,${0.7 + 0.18 * Math.cos(f / 4)})`} />
     </AbsoluteFill>
   );
 };
 
 export const PGancho: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fE = pal("exprés.") ?? Math.round(d * 0.4), fC = pal("caes.") ?? Math.round(d * 0.75);
-  const bal = 2.5 * Math.sin(f / 9) * (1 - Math.cos((Math.min(f, 30) / 30) * Math.PI)) / 2;
-  return <AbsoluteFill style={{ transform: `translate(${golpe(f, fE, 4) + golpe(f, fC, 9)}px,0)` }}><PlanoF0 f={f} bal={bal} suelo={tramo(f, 12, 18)} suelta={0.12 * tramo(f, fC - 2, fC + 3)} /></AbsoluteFill>;
+  const f = useCurrentFrame(), fS = pal("sueltas") ?? Math.round(d * 0.3), fE = pal("exprés.") ?? Math.round(d * 0.45), fC = pal("caes.") ?? Math.round(d * 0.8);
+  const bal = 4 * Math.sin(f / 7) * (1 - Math.cos((Math.min(f, 24) / 24) * Math.PI)) / 2;
+  const abre = 0.06 + 0.22 * sv(tramo(f, fS, fE + 4)), tiron = 46 * sv(tramo(f, fC - 1, fC + 4));
+  return <AbsoluteFill style={{ transform: `translate(${golpe(f, fE, 5) + golpe(f, fC, 12)}px, ${tiron}px) scale(${1 + 0.07 * tramo(f, fC - 1, fC + 4)})` }}><PlanoF0 f={f} bal={bal + 6 * tramo(f, fC, fC + 4)} suelo={tramo(f, 12, 18)} suelta={abre} /></AbsoluteFill>;
 };
 
 /** «Y hay un orden que lo evita»: plano general sostenido; distancia a la pared y al suelo. */

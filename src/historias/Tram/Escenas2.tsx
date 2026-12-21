@@ -3,7 +3,7 @@ import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { golpe, type P } from "../../piezas/kit";
 import { Mundo, sistema, type Estado } from "./Mundo";
-import { F0 } from "./Escenas1";
+import { F0, PlanoF0 } from "./Escenas1";
 import { VIA, ANCLA, SUELO, Rotulo, aPantalla, tramo, sv, type Pt } from "./comun";
 
 const ROJO = "#FF4D4F", AMBAR = "#FFC83D";
@@ -26,7 +26,7 @@ export const PQuita: React.FC<P> = ({ d, pal }) => {
 const largo = (pts: Pt[]) => pts.slice(1).reduce((s, q, i) => s + Math.hypot(q.x - pts[i].x, q.y - pts[i].y), 0);
 /** Por qué caes: aro en la exprés → la V en la cuerda del asegurador → la reunión hace de polea y la cuerda guardada pasa a tu lado → trayectoria fantasma hasta el suelo. */
 export const PPolea: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fN = pal("no.") ?? 10, fV = pal("v.") ?? Math.round(d * 0.4), fR = pal("endereza,") ?? Math.round(d * 0.7), fG = pal("golpe") ?? Math.round(d * 0.85);
+  const f = useCurrentFrame(), fN = pal("esa") ?? 10, fV = pal("v.") ?? Math.round(d * 0.4), fR = pal("endereza,") ?? Math.round(d * 0.7), fG = pal("golpe") ?? Math.round(d * 0.85);
   const { base, T, nu, p, rot } = sistema(F0), guardada = largo([base, T, ANCLA]) - largo([base, ANCLA]);
   const vacia = sv(tramo(f, fR, fG + 6)), c = { cx: 120, cy: 1820, z: 0.45 };
   // destino: cuelga bajo la reunión con la cuerda alargada por la guardada (sin pasar del suelo)
@@ -34,6 +34,12 @@ export const PPolea: React.FC<P> = ({ d, pal }) => {
   const cae = tramo(f, fG, fG + 20), traza = cae, negro = f >= fG + 20;
   const pos = (k: number) => { const t = k * k, a0 = Math.atan2(p.x - ANCLA.x, p.y - ANCLA.y), r0 = Math.hypot(p.x - ANCLA.x, p.y - ANCLA.y), a = a0 * (1 - t), r = r0 + (fin.y - ANCLA.y - r0) * t; return { x: ANCLA.x + Math.sin(a) * r, y: ANCLA.y + Math.cos(a) * r }; };
   const e: Estado = cae > 0 ? { n: 1, libre: pos(cae), manos: "colgado", cara: "miedo", balanceo: -20 * cae } : { ...F0, manos: "tram" };
+  if (f >= fN - 4 && f < fV - 4) return (
+    <AbsoluteFill>
+      <PlanoF0 f={f} rotulos={0} suelo={0} aro={tramo(f, fN - 4, fN + 2)} cerca />
+      <Rotulo texto="NO SUELTES ESTA" x={540} y={470} k={tramo(f, fN - 2, fN + 6)} color={ROJO} tam={60} />
+    </AbsoluteFill>
+  );
   if (negro) return (
     <AbsoluteFill style={{ background: "#05070B" }}>
       <AbsoluteFill style={{ background: "#fff", opacity: Math.max(0, 1 - (f - fG - 20) / 5) * 0.7 }} />
@@ -51,7 +57,6 @@ export const PPolea: React.FC<P> = ({ d, pal }) => {
         {kR > 0 && <g opacity={kR}><circle cx={sA.x} cy={sA.y} r={36} fill="none" stroke={AMBAR} strokeWidth={8} /><path d={`M${sA.x - 60} ${sA.y - 20} a60 60 0 0 1 120 0`} stroke={AMBAR} strokeWidth={7} fill="none" markerEnd="url(#tr-pf)" /><defs><marker id="tr-pf" viewBox="0 0 10 10" refX={6} refY={5} markerWidth={5} markerHeight={5} orient="auto"><path d="M0 0 L10 5 L0 10 z" fill={AMBAR} /></marker></defs></g>}
         {traza > 0 && <path d={`M${s(p).x} ${s(p).y} ${Array.from({ length: 8 }, (_, i) => pos(((i + 1) / 8) * cae)).map((q) => `L${s(q).x} ${s(q).y - 60}`).join(" ")}`} stroke="#fff" strokeWidth={6} strokeDasharray="6 10" fill="none" opacity={0.7} />}
       </svg>
-      <Rotulo texto="ESA NO" x={540} y={470} k={tramo(f, fN - 3, fN + 5) * (f < fV - 4 ? 1 : 0)} color={ROJO} tam={56} />
       <Rotulo texto="TU PESO DOBLA SU CUERDA EN V" x={540} y={470} k={tramo(f, fV - 4, fV + 6) * (f < fR - 4 ? 1 : 0)} color={AMBAR} tam={46} />
       {kR > 0 && <div style={{ position: "absolute", left: 120, top: 470, width: 620, opacity: kR }}>
         <div style={{ fontFamily: "Figtree", fontWeight: 800, fontSize: 36, color: "#fff", textShadow: "0 0 8px #000" }}>CUERDA GUARDADA EN LA V</div>
