@@ -2,9 +2,117 @@
  "id": "E120",
  "titulo": "Talón en el desplome (se te escapan los pies)",
  "nicho": "escalada",
- "estado": "propuesta v1, sin OK",
  "molde_gancho": "fallo que sientes + promesa de un gesto",
  "motor_radar": "8 técnica con culpa del espectador",
  "f0_prueba": true,
- "fuentes": ["Gresham UKClimbing Heel Hooking", "Climbing Magazine How to Heel Hook", "Training for Climbing heel and toe hooks"]
+ "fuentes": [
+  "Neil Gresham, UKClimbing «Technique – Heel Hooking»: tirar con el isquiotibial quita carga de los brazos; el talón puede ser la forma de soltar una mano para chapar o magnesio.",
+  "Climbing Magazine «How to Heel Hook» (Ellison y Williams): el talón tira y te mantiene pegado; al ganar altura la punta gira hacia fuera.",
+  "Training for Climbing (Hörst): talón y gancho de punta quitan peso de los brazos.",
+  "Consejo de Andrés (21-dic): gira el pie de lado y baja la punta para clavar la goma; recto y flojo, resbala."
+ ],
+ "plantilla": "Talon",
+ "tipo_publicacion": "normal",
+ "verificado": true,
+ "replica": "@betaclimblab «Se te escapan los pies: talón» (radar/cuenta-betaclimblab/17969092994964656), estructura copiada a propósito (Andrés 21-dic)",
+ "bucles": {
+  "L1": "¿Cómo dejo de colgar de los brazos?",
+  "L2": "¿Cómo hago que el talón no se escape?"
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "abre",
+   "texto": "¿En los desplomes se te escapan los pies? Y acabas colgado de los brazos.",
+   "claves": [
+    "pies?",
+    "brazos."
+   ],
+   "abre": [
+    "L1"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "gesto",
+   "texto": "Hay un gesto que lo cambia todo: el talón.",
+   "claves": [
+    "talón."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "porque",
+   "texto": "En un desplome la gravedad te despega de la pared, y las manos cargan con todo.",
+   "claves": [
+    "despega",
+    "manos"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "tira",
+   "texto": "Si enganchas el talón en una presa alta, la pierna tira de tu cadera hacia la pared. Y las manos descansan.",
+   "claves": [
+    "tira",
+    "cadera",
+    "descansan."
+   ],
+   "cambio": "la cadera entra y la barra baja"
+  },
+  {
+   "tipo": "texto",
+   "visual": "suelta",
+   "texto": "Tanto, que puedes hasta soltar una mano.",
+   "claves": [
+    "soltar"
+   ],
+   "cierra": [
+    "L1"
+   ],
+   "abre": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "clave1",
+   "texto": "Para que no se escape, tres claves. Una: el talón encima de la presa, no el tobillo.",
+   "claves": [
+    "tres",
+    "talón",
+    "tobillo."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "clave2",
+   "texto": "Dos: gira el pie de lado y baja la punta, para clavar la goma. Recto y flojo, resbala.",
+   "claves": [
+    "gira",
+    "punta,",
+    "resbala."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "clave3",
+   "texto": "Tres: tira, como si quisieras llevar el talón al culo. Solo apoyado, no hace nada.",
+   "claves": [
+    "tira,",
+    "culo."
+   ],
+   "cierra": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cierre",
+   "texto": "Mándaselo a quien en los desplomes va colgado de los brazos.",
+   "claves": [
+    "Mándaselo"
+   ]
+  }
+ ]
 }

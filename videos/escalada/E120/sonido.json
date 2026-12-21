@@ -1,0 +1,8 @@
+{ "bajoVoz": 0.3, "efectos": [
+  { "nombre": "musica", "inicio": { "escena": 0 }, "fin": { "escena": "cierre", "final": true }, "volumen": 0.09, "bucle": true, "fundido": [0.1, 3] },
+  { "nombre": "zas", "inicio": { "escena": 0 }, "volumen": 0.7, "ignoraSilencio": true },
+  { "nombre": "chasquido", "inicio": { "escena": "tira", "palabra": "enganchas", "mas": 0.4 }, "duracion": 0.6, "volumen": 0.5 },
+  { "silencio": true, "inicio": { "escena": "suelta", "palabra": "soltar", "mas": -0.35 }, "duracion": 0.6 },
+  { "nombre": "zas", "inicio": { "escena": "clave2", "palabra": "resbala.", "mas": 0.1 }, "volumen": 0.6 },
+  { "nombre": "zas", "inicio": { "escena": "clave3", "palabra": "Solo", "mas": 0.3 }, "volumen": 0.5 }
+] }
