@@ -28,26 +28,26 @@ Problema: vas al roco tres días y los tres haces lo mismo. Se lleva: una semana
 ## Gancho
 | | Apertura | Mecanismo | Claridad · curiosidad · en juego · verdad |
 |---|---|---|---|
-| **A (elegida)** | F0: el escalador frente al mismo bloque, tres veces en pantalla partida (LUNES · MIÉRCOLES · VIERNES), mismo gesto, misma cara de cansado. Voz: «Tres días de roco. Y los tres haces lo mismo.» | Fallo que sientes + gemelos (triple) | 5 · 4 · 3 · 5 |
+| **A (elegida, v1.1 tras crítico)** | F0: un solo escalador, grande, de frente, colgado del mismo bloque con los brazos temblando. Arriba, la tira L M X J V S D con L, X y V marcadas con el mismo icono repetido y una rayita roja de progreso que no sube. Rótulo «MISMO BLOQUE. TRES DÍAS.» Voz: «Tres días. El mismo bloque.» | Fallo que sientes + medidor fijo (tira de la semana) | 5 · 4 · 4 · 5 |
 | B | «Si entrenas tres días, dale a cada uno un trabajo.» | Orden directa | 4 · 3 · 3 · 5 |
 | C | Tira de la semana vacía L–D y un dedo que va a rellenarla. «Guárdate esta semana.» | Promesa | 4 · 3 · 2 · 5 |
 Molde: «fallo que sientes» (como el talón) pero con pantalla triple; los 4 últimos: cinta (peligro en marcha), talón (fallo + promesa), 4x4 (no publicado). Ojo: se repite «fallo que sientes» con el talón dos días seguidos: separar en el calendario.
 
 ## Prueba del fotograma 0 (manual §3)
-1. ¿Persona real con algo en juego? **Sí**: el mismo escalador estancado tres veces (en juego: no mejorar, no riesgo físico).
-2. ¿1.ª frase ≤ 5 palabras clave? **Sí**: «tres días · roco · lo mismo».
-3. ¿Un desconocido sabe en el s 1 qué pasa? **Sí**: la misma escena repetida con tres días.
+1. ¿Persona real con algo en juego? **Sí**: un solo escalador grande, brazos temblando, la rayita de progreso que no sube (en juego: estancarse).
+2. ¿1.ª frase ≤ 5 palabras clave? **Sí**: «Tres días. El mismo bloque.»
+3. ¿Un desconocido sabe en el s 1 qué pasa? **Sí**: el mismo bloque en tres días marcados y el progreso plano.
 4. ¿Aviso previo sin cambiar? **No**.
 
 ## Guion (~40 s)
 | s | Voz | Se ve |
 |---|---|---|
-| 0–4 | «Tres días de roco. Y los tres haces lo mismo.» | F0 triple; las tres caras iguales. |
-| 4–7 | «Dale a cada día un trabajo. Guárdate esta semana.» | Las tres pantallas se funden en la tira L–D vacía. |
+| 0–4 | «Tres días. El mismo bloque.» | F0 (un solo escalador grande); la rayita de progreso no sube. |
+| 4–7 | «Dale a cada día un trabajo. Guárdate esta semana.» | La tira se vacía y se prepara para rellenarse. |
 | 7–14 | «Lunes, máximos: bloque al límite o suspensiones cortas. Para antes de fallar.» | Casilla L en rojo. Regleta en casa: cuelga, suelta con margen; corte a bloque duro. |
 | 14–22 | «Miércoles, resistencia: un minuto escalando y uno descansando, diez veces, dos grados por debajo de lo que haces a vista.» | Casilla X en azul. Autoseguro: reloj 1:00/1:00 y contador 1→10 en cortes rápidos. |
-| 22–30 | «Viernes, potencia: cuatro bloques seguidos, cuatro rondas. Que duelan las dos últimas.» | Casilla V en naranja. Zona de bloque: 1/4→4/4, «RONDA 4/4», antebrazos al rojo. |
-| 30–35 | «Y entre medias, descanso. Ahí es cuando te haces fuerte.» | Martes, jueves, fin de semana en verde: sofá, paseo; la barra de «fuerza» sube mientras descansa. |
+| 22–30 | «Viernes, potencia: cuatro bloques seguidos, cuatro rondas. Que el pump llegue en las dos últimas.» | Casilla V en naranja. Zona de bloque: 1/4→4/4, «RONDA 4/4 · SIN CAERTE», antebrazos al rojo. |
+| 30–35 | «Y entre medias, descanso: ahí tu cuerpo asimila lo que has entrenado.» | Martes, jueves, fin de semana en verde: sofá, paseo; la barra «recuperado» sube mientras descansa; la rayita de progreso del F0 por fin sube. |
 | 35–40 | «Es un ejemplo, no una ley. Guárdalo y mándaselo a con quien entrenas.» | La tira entera rellena; vuelve al F0 (bucle), sin logo. |
 Ritmo: nada quieto > 1,5 s; cada día cambia de escenario.
 
@@ -67,6 +67,6 @@ Lattice Training («How to Structure Your Training»; «How many days should I t
 Objetivo: skip < 30 %. Predicción honesta: 30–38 %. Guardados altos. Seguidores 2–4/1K.
 
 ## Crítico
-Pendiente.
+v1 (21-dic): F0 triple y pequeño, sin nada en juego → un sujeto grande + tira como medidor fijo (obligatorio, aplicado) · «que duelan» → «que el pump llegue», «SIN CAERTE» (obligatorio, aplicado) · «ahí te haces fuerte» sin fuente → «tu cuerpo asimila» (aplicado). Riesgo aceptado: 7–35 s son tres días de ~8 s (cola larga); cada día cambia de escenario. Molde «fallo que sientes» igual que el talón: no publicarlos seguidos.
 
 OK de Andrés (puerta 1): (pendiente)

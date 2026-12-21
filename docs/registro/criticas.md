@@ -83,3 +83,4 @@ _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ign
 | 21-dic | E119 el vídeo de la cinta v5.1 | propuesta | F0 pide primer plano, pared lejos y suelo con dos rótulos | (oblig.) exprés a la cuerda: no soltarla en cada chapa (AAC/Petzl) → aplicada en v5.2 |
 | 21-dic | E121 Le sumas kilos | propuesta v1 | estudio de piernas de 10 s tras la promesa | (oblig.) «antes de caerte» → «antes de fallar»; sin «10 kg» → aplicadas |
 | 21-dic | E122 El 4x4 | propuesta v1 | «ya tienes resistencia» sobrepromete | (oblig.) beneficio en la 1.ª frase; «veinte minutos» sin fuente → aplicadas |
+| 21-dic | E123 Tu semana de escalador | propuesta v1 | F0 triple y pequeño; molde repetido con E120 | (oblig.) F0 un sujeto + motor 3; «duelan» → «pump llegue» → aplicadas |
