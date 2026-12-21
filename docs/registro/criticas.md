@@ -76,3 +76,4 @@ Sirve para calibrar: comparar la nota con el resultado real (`docs/registro/resu
 | 19-dic | E117 Pulsómetro: ansiedad de primero vs top rope | propuesta v1 | 167→179 contradice «subes tranquilo»; enseñar forma (rampa vs picos), no cifras | ninguna obligatoria; truco top rope repite E72; quitar «se entrena» |
 
 _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ignorada». `/autopsia` cruza las ignoradas con cómo salió el vídeo (Codo, Cuerda y Fermín 2 tenían avisos de F0 o de molde escritos y salieron con skip alto; no consta en estas filas si se aplicaron)._
+| 21-dic | E119 Si quitas esa cinta (limpiar desplome) | propuesta v1 | F0 con 2 sujetos pequeños y titular en pregunta; sin teleférico visible | (oblig.) F0 un sujeto + teleférico visible; «puede desequilibrar»; condiciones de dejar la última cinta → aplicadas en v2 |

@@ -158,3 +158,5 @@ Lo vigente está resumido en `docs/estado.md`.
 - Lectura: 39 % escala con quien salga o con gente del roco (72 de 185) → el compañero que no conoces es un tema real. 29 personas viven algo de la escalada → lista para escribirles una a una.
 - Límites: contestan los seguidores más fieles; «favorito» no es donde más escalan (la encuesta anterior daba 43 % rocódromo). Se pierde un 36 % de gente de la primera historia a la cuarta: la pregunta que importe va primero.
 
+
+- 2026-12-21 · **Relevo entre chats (pedido por Andrés: «cómo nos aseguramos de que otra sesión no pierda contexto»).** Toda propuesta lleva «Decisiones de Andrés» y «Contexto para quien produzca»; lo investigado va a `docs/conocimiento/` con fuentes y con lo que la fuente no dice; `tools/puerta.mjs` falla si faltan (desde E119); `/producir` empieza leyendo ambas. Lo dicho en un chat y no escrito no existe.
