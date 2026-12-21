@@ -33,3 +33,11 @@ Aviso de Andrés ya apuntado: los monitores y el público general no premian el 
 
 ## Siguiente paso (si Andrés quiere seguir con guías)
 Buscar un caso español con nombre y comprobarlo con la federación territorial o el grupo local antes de proponer; después, propuesta (puerta 1).
+
+## 21-dic 16:45 · Casos españoles con nombre (Andrés: «lo de las guías es conocido, busca»)
+- **Cuenca:** el 25 % de los derechos de autor de la guía de escalada de Cuenca va al **Proyecto REC (Reequipa Cuenca)**; el Colectivo Escaladores Cuenca reequipa con ese material (p. ej. sector Gena). Fuente: cuencaclimb.com/blog. **Este es el caso concreto que faltaba: comprar la guía SÍ paga reequipamiento.**
+- **Castellón/Valencia (climbmaps):** en theCrag, región Valencia: «al comprar la guía local apoyas el reequipamiento de las zonas del libro» (Montanejos, Olba, Oropesa, Pinet…).
+- **Andalucía (FADMES):** convocatoria 2026 de ayudas al reequipamiento de vías y barrancos: **6.000 € en total** para toda la comunidad, en material, no en dinero.
+- **La Pirca (app):** lo que pagas por una guía va al equipador/autor, menos pasarela (4 % + 0,40 €) e IVA.
+- **Wogu Climbing:** cómo se financia el equipamiento: de su bolsillo, o con parte o todo el beneficio de una guía local.
+- Ángulo: «La chapa de la que cuelgas la pagó alguien»: ~100 € la vía (El Chorro) · 6.000 € para toda Andalucía en 2026 · en Cuenca, 1 de cada 4 euros de la guía vuelve a la pared. Cierre útil: compra la guía local (o la de la app que paga al equipador) en vez de la foto del croquis.
