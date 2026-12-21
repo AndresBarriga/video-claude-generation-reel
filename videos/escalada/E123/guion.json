@@ -4,5 +4,100 @@
  "nicho": "escalada",
  "molde_gancho": "gemelos (mismos tres días, solo uno mejora) + medidor fijo",
  "motor_radar": "2 gemelos + 3 medidor fijo",
- "f0_prueba": true
+ "f0_prueba": true,
+ "plantilla": "Semana",
+ "tipo_publicacion": "normal",
+ "verificado": true,
+ "fuentes": [
+  "Lattice Training, «How to Structure Your Training»: lo principal es no mezclar estímulos.",
+  "Tom Randall (Lattice) en UKClimbing, «Part 1: Endurance»: 10 × 1 min escalando / 1 min descanso, 2 grados por debajo de tu a vista.",
+  "Gripped, «Bouldering 4x4s»: 4 bloques seguidos, 4 rondas, ~4 min de descanso, 48–72 h entre sesiones.",
+  "Eva López: parar 1–5 s antes del fallo en suspensiones máximas."
+ ],
+ "bucles": {
+  "L1": "¿Qué hace distinto el que mejora?",
+  "L2": "¿Qué toca cada día?"
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "abre",
+   "texto": "Los dos van tres días al roco. Solo uno mejora.",
+   "claves": [
+    "tres",
+    "mejora."
+   ],
+   "abre": [
+    "L1"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "diferencia",
+   "texto": "La diferencia: él le da a cada día un trabajo. Guárdate su semana.",
+   "claves": [
+    "trabajo.",
+    "Guárdate"
+   ],
+   "cierra": [
+    "L1"
+   ],
+   "abre": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "lunes",
+   "texto": "Lunes, máximos: bloque al límite o suspensiones cortas. Para antes de fallar.",
+   "claves": [
+    "Lunes,",
+    "máximos:",
+    "fallar."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "miercoles",
+   "texto": "Miércoles, resistencia: un minuto escalando y uno descansando, diez veces, dos grados por debajo de lo que haces a vista.",
+   "claves": [
+    "Miércoles,",
+    "resistencia:",
+    "diez",
+    "dos"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "viernes",
+   "texto": "Viernes, potencia: cuatro bloques seguidos, cuatro rondas. Que el pump llegue en las dos últimas.",
+   "claves": [
+    "Viernes,",
+    "potencia:",
+    "cuatro",
+    "pump"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "descanso",
+   "texto": "Y entre medias, descanso: ahí tu cuerpo asimila lo que has entrenado.",
+   "claves": [
+    "descanso:",
+    "asimila"
+   ],
+   "cierra": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cierre",
+   "texto": "Es un ejemplo, no una ley. Guárdalo y mándaselo a con quien entrenas.",
+   "claves": [
+    "ejemplo,",
+    "mándaselo"
+   ]
+  }
+ ]
 }

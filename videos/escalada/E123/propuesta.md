@@ -72,4 +72,4 @@ Objetivo: skip < 30 %. Predicción honesta: 30–38 %. Guardados altos. Seguidor
 v1.2: arranque en gemelos por decisión de Andrés. Con una sola diferencia y la causa oculta cumple la regla 2 del radar (lo que el crítico echaba en falta en la pantalla triple). No pasado por el crítico de nuevo.
 v1 (21-dic): F0 triple y pequeño, sin nada en juego → un sujeto grande + tira como medidor fijo (obligatorio, aplicado) · «que duelan» → «que el pump llegue», «SIN CAERTE» (obligatorio, aplicado) · «ahí te haces fuerte» sin fuente → «tu cuerpo asimila» (aplicado). Riesgo aceptado: 7–35 s son tres días de ~8 s (cola larga); cada día cambia de escenario. Molde «fallo que sientes» igual que el talón: no publicarlos seguidos.
 
-OK de Andrés (puerta 1): (pendiente)
+OK de Andrés (puerta 1): 2026-12-21 16:59 (v1.2, arranque en gemelos)
