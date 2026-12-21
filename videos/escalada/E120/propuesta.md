@@ -9,6 +9,7 @@
 - 21-dic 12:11 · Añadir **otro consejo** suyo: la punta del pie **hacia abajo**, «como si pisaras el acelerador»; el error común es la punta mirando al techo (la goma del talón se relaja y resbala). Sus notas completas, abajo en «Base técnica».
 - Del 21-dic, para todos: gancho con situación de riesgo/fallo que el espectador siente; nada de jerga grande; un gesto, no una lista; sin logo final; envío con nombre.
 - Gustos (`docs/registro/gustos.md`): personaje con cara, nada de pictogramas; pie y presa bien colocados con el esqueleto (no a ojo); **no** macros feas de mano de perfil.
+- 21-dic 12:18 · **Copiar la estructura del de @betaclimblab tal cual** (incluido nombrar el talón en el s 4 y las tres claves rápidas, aunque choque con nuestras reglas «respuesta no antes del s 8» y «cola larga»: excepción decidida por Andrés porque ese vídeo funcionó). «Puedes hasta soltar una mano» (no «a veces»). **Su consejo de la punta, aclarado:** no es hacia dónde mira el pie según la altura, es el gesto de **tirar la punta hacia abajo** (como pisar el acelerador) para que el talón deje de estar flojo y muerda. Si solo metes el talón, queda flojo.
 - Con Andrés se dice «el vídeo del talón», no el código.
 
 ## Contexto para quien produzca
@@ -22,7 +23,7 @@
 ## Base técnica (verificada)
 - El talón tira con el isquiotibial y quita carga a los brazos; puede ser la única forma de soltar una mano para chapar o magnesio en un desplome (Neil Gresham, UKClimbing «Technique – Heel Hooking»).
 - Te mantiene pegado a la pared y quita peso de los brazos (Climbing Magazine vía TrainingBeta; Training for Climbing).
-- **Punta del pie (Climbing.com, «How to Heel Hook», talones de compresión):** talón alto → punta hacia arriba; a media altura → punta hacia fuera; talón bajo → punta hacia abajo «to maintain contact». **Choca con la nota de Andrés** («por regla general, hacia abajo; el error es la punta al techo»): solo es cierto con el talón bajo. En voz: «cuando el talón te queda bajo». **Pendiente de que Andrés lo confirme con su experiencia.**
+- **Punta del pie (Climbing.com, «How to Heel Hook», talones de compresión):** talón alto → punta hacia arriba; a media altura → punta hacia fuera; talón bajo → punta hacia abajo «to maintain contact». **Choca con la nota de Andrés** («por regla general, hacia abajo; el error es la punta al techo»): solo es cierto con el talón bajo. **Aclarado por Andrés (12:18):** su consejo no es la orientación sino el gesto de tensar: tirar la punta hacia abajo (flexión, «pisar el acelerador») para que el talón muerda; solo apoyado queda flojo. Compatible con la fuente (el talón «tira» con isquio y gemelo; UKClimbing habla del «toe down heel hook» y su carga en el gemelo). No dibujar el pie apuntando al suelo en un talón alto: dibujar el gesto de empujar la punta.
 - Errores (notas de Andrés): talón sin fuerza (solo apoyado); cadera lejos de la pared; forzar ángulos en presas minúsculas.
 
 ## Mensaje
@@ -37,33 +38,33 @@ Problema: en los desplomes se te escapan los pies y acabas colgado de los brazos
 | **A (elegida)** | F0: escalador grande en un desplome de rocódromo, **los pies saliendo de la pared** en ese instante, brazos estirados; barra «BRAZOS» llena en rojo en una esquina. Voz: «Se te escapan los pies. Y cuelgas de los brazos.» | Fallo en marcha con culpa del espectador (radar 8) | 5 · 4 · 4 · 5 |
 | B | Gemelos: mismo desplome, uno colgado y otro que suelta una mano tranquilo; causa oculta hasta el s 8. | Gemelos (radar 2) | 4 · 5 · 3 · 5 (molde usado en «Misma vía») |
 | C | Premio primero: una mano que se suelta en pleno techo, «¿cómo suelta la mano aquí?». | Curiosidad | 4 · 4 · 3 · 5 (pregunta escrita: prohibido) |
-Molde: «fallo que sientes + promesa de un gesto». No repite los 4 últimos (reatribución, paradoja, ninguno, comparación) ni el de la cinta (peligro en marcha). Se paga en el s 18 (suelta la mano).
+Molde: «fallo que sientes + promesa de un gesto» (el de @betaclimblab). No repite los 4 últimos (reatribución, paradoja, ninguno, comparación) ni el de la cinta (peligro en marcha). Se paga en el s 18 (suelta la mano).
 
 ## Prueba del fotograma 0 (manual §3)
 1. ¿Persona u objeto real con algo en juego? **Sí**: escalador grande, pies despegándose, a punto de quedarse colgado.
-2. ¿1.ª frase ≤ 5 palabras clave con riesgo u orden? **Sí**: «escapan · pies · cuelgas · brazos».
+2. ¿1.ª frase ≤ 5 palabras clave con riesgo u orden? **Sí**: «desplomes · escapan · pies · colgado · brazos». Es pregunta en voz (la de @betaclimblab), no escrita como titular.
 3. ¿Un desconocido sabe en el s 1 qué se juega? **Sí**: se le van los pies; se ve que va a caer o colgarse.
 4. ¿Aviso previo sobre este F0 sin cambiar? **No** (primera versión).
 
 ## Bucles
-- L1 ¿qué gesto? — abre 3 s · cierra 18 s (soltar la mano lo demuestra).
-- L2 ¿en qué fallan casi todos? — abre 21 s · cierra 30 s.
+- L1 ¿cómo dejo de colgar de los brazos? — abre 0 s · cierra 25 s.
+- L2 ¿cómo hago que no se escape? — abre 25 s · cierra 37 s (contador).
 
-## Guion (~35 s)
+## Guion (v2, ~40 s; estructura de @betaclimblab, decisión de Andrés)
 | s | Voz | Se ve | Bucles |
 |---|---|---|---|
-| 0–3 | «Se te escapan los pies. Y cuelgas de los brazos.» | F0. Los pies terminan de despegarse; corte al s 2 a primer plano de los antebrazos tensos (2.ª imagen). | |
-| 3–6 | «Hay un gesto que lo cambia.» | 3.ª imagen: el pie sube hacia una presa alta, a cámara lenta; sin rótulo todavía (la respuesta no se escribe antes del s 8). | abre L1 |
-| 6–11 | «En una pared que se te echa encima, el cuerpo se despega y todo el tirón se lo llevan las manos.» | Flecha de gravedad que separa el cuerpo; la barra «BRAZOS» al máximo. | |
-| 11–18 | «El talón: engánchalo en una presa alta y tira con la pierna, como si lo llevaras al culo. La cadera se pega a la pared.» | Rótulo «EL TALÓN» (aquí sí). Talón encima de la presa (no el tobillo), punta hacia arriba como dice la fuente; flecha rotulada «PIERNA» (no «isquiotibial»); la cadera entra; la barra «BRAZOS» baja (sin número). | |
-| 18–21 | «Y así, a veces, puedes soltar una mano.» | Premio: suelta una mano y se magnesia; la pierna del talón queda doblada, no estirada. | cierra L1 |
-| 21–29 | «El fallo de casi todos: apoyar el talón sin tirar. Y cuando el talón te queda bajo, punta hacia abajo, como si pisaras el acelerador.» | Talón apoyado y flojo que resbala ✗ → talón bajo con la punta abajo ✓ y un pedal de acelerador un instante. Rótulo «TIRA · PUNTA ABAJO SI ESTÁ BAJO». | abre y cierra L2 |
-| 29–34 | «Mándaselo a quien en los desplomes va colgado de los brazos.» | Vuelve al F0 (bucle), sin logo. | |
-Bloques ≤ 9 s; 3 imágenes distintas en los 5 primeros s; sin lista numerada.
+| 0–4 | «¿En los desplomes se te escapan los pies? Y acabas colgado de los brazos.» | F0: los pies se despegan; barra «BRAZOS» llena (sin cifra). Corte al s 2 a los antebrazos tensos. | abre L1 |
+| 4–8 | «Hay un gesto que lo cambia todo: el talón.» | El pie sube a una presa alta; rótulo «EL TALÓN». | |
+| 8–14 | «En un desplome la gravedad te despega de la pared, y las manos cargan con todo.» | Flecha de gravedad; la barra al máximo. | |
+| 14–21 | «Si enganchas el talón en una presa alta, la pierna tira de tu cadera hacia la pared. Y las manos descansan.» | Talón engancha; flecha «PIERNA» y la cadera entra; la barra baja. | |
+| 21–25 | «Tanto, que puedes hasta soltar una mano.» | Premio: suelta una mano y se magnesia. | cierra L1 |
+| 25–37 | «Para que no se escape, tres claves. Una: el talón encima de la presa, no el tobillo. Dos: tira la punta hacia abajo, como si pisaras el acelerador; si solo lo apoyas, queda flojo. Tres: cadera pegada; si se separa, el talón se va.» | Contador 1/3–3/3, ~4 s cada una: talón ✓ / tobillo ✗ · pie que empuja la punta + pedal de acelerador un instante · cadera pegada vs. separada (el talón resbala). | |
+| 37–40 | «Mándaselo a quien en los desplomes va colgado de los brazos.» | Vuelve al F0 (bucle), sin logo. | |
+Diferencias con el suyo: nuestro dibujo y escenario, barra sin cifras (las suyas no tienen fuente), la clave 2 es el consejo de Andrés, y cierre con envío en vez de pregunta y logo.
 
 ## Las 4 preguntas
 - Qué frena el dedo en 3 s: los pies saliendo de la pared, algo que le ha pasado.
-- Segundo gancho: s 21, «el fallo de casi todos».
+- Segundo gancho: s 25, «tres claves».
 - Qué retiene: el gesto prometido (s 3) y el premio de soltar la mano (s 18).
 - Qué sabe ya la gente: que existe el talón; no el porqué ni la punta.
 
@@ -79,6 +80,7 @@ Sin sonido: sí (rótulos «EL TALÓN», «PUNTA ABAJO», barra). Algo en juego 
 Objetivo: skip < 30 %. Predicción honesta: 28–36 % (fallo que sientes en el s 0 y premio visible; 5 de 6 predicciones salieron peor). Guardados altos (técnica que se prueba hoy). Seguidores 2–4/1K.
 
 ## Crítico
+v2 (12:18): Andrés pide la estructura de @betaclimblab: se aceptan a sabiendas «talón» en el s 4 y la lista de 3 claves (12 s, contador visible). La punta ya no es orientación sino gesto de tensar (consejo de Andrés). Si la curva cae en el s 25–37, es la cola larga: apuntarlo en la autopsia.
 v1 (21-dic): «punta abajo» como regla general contradice Climbing.com con el talón alto (obligatorio) → el guion usa la punta arriba en el talón alto y «punta abajo» solo con el talón bajo; **pendiente de confirmación de Andrés**. «El talón» dicho en el s 3 da la respuesta antes del s 8 → se nombra en el s 11. «Puedes soltar una mano» promete de más → «a veces», pierna doblada. Jerga («desplome», «isquiotibial» en voz) → «pared que se te echa encima», rótulo «PIERNA». Aplicado. Sin comprobar: el artículo de Gresham (no abrió).
 
 OK de Andrés (puerta 1): (pendiente)
