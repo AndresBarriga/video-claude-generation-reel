@@ -1,0 +1,10 @@
+[  0.2–  5.2] Dos caídas de 4 metros, una se olvida, la otra puede acabar muy mal.
+[  5.2– 11.2] No es la altura, es el factor de caída, metros caídos entre metros de cuerda disponibles.
+[ 11.2– 19.6] 4 metros con 2 de cuerda, factor 2. 4 metros con 20 de cuerda, factor 0,2.
+[ 19.6– 25.9] Mismo altura, 10 veces menos factor. Cuanta más cuerda más suave la frenada.
+[ 25.9– 30.9] El máximo en escalada es 2. Caer antes del primer seguro.
+[ 30.9– 35.9] Y cuenta en tu peso lo que absorbe la cuerda, el roce y el aseguramiento dinámico.
+[ 35.9– 42.9] Una cuerda simple se homologa con 80 kilos, en una caída de factor 2 y un frenazo de menos de 12 kilonewtons.
+[ 42.9– 46.9] Cuéntame, ¿cuál ha sido tu caída más larga? te leo en comentarios.
+[ 46.9– 50.9] Protégete pronto y la cuerda trabajará a tu favor.
+[ 50.9– 53.9] Suscríbete y sigamos aprendiendo juntos.
