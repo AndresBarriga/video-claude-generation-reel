@@ -75,4 +75,4 @@ Sirve para calibrar: comparar la nota con el resultado real (`docs/registro/resu
 | 2026-12-18 | E112 Test de escalador | propuesta-v4 | instrucción sin nada en juego («cuélgate y cuenta»); poner la cifra de 20 s en el F0 | decir canto de 3 cm, aviso en voz, quitar «cualquier otra» |
 | 19-dic | E117 Pulsómetro: ansiedad de primero vs top rope | propuesta v1 | 167→179 contradice «subes tranquilo»; enseñar forma (rampa vs picos), no cifras | ninguna obligatoria; truco top rope repite E72; quitar «se entrena» |
 
-_Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ignorada». `/autopsia` cruza las ignoradas con cómo salió el vídeo (los avisos de F0 de Codo, Cuerda y Fermín 2 se escribieron y no se aplicaron: los tres salieron con skip alto)._
+_Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ignorada». `/autopsia` cruza las ignoradas con cómo salió el vídeo (Codo, Cuerda y Fermín 2 tenían avisos de F0 o de molde escritos y salieron con skip alto; no consta en estas filas si se aplicaron)._
