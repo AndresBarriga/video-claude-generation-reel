@@ -146,3 +146,15 @@ Lo vigente está resumido en `docs/estado.md`.
 - «Misma mochila. Mismo peso.» (E105): OK, sigue primera en la cola.
 - Las tres ideas del radar (última cinta y asegurador · siete centímetros · con más cuidado y se cae antes): buenas; se miran a fondo antes de proponer.
 - Estudiar todos los vídeos de @betaclimblab para copiar lo que funciona (con la regla del 25-nov: estructura, gancho, tema y ritmo; no texto, dibujos ni secuencia).
+
+## 2026-12-21 · Historias del 19-dic: resultados (captura de Andrés; solo totales)
+| Historia | La vieron | Respondieron | Resultado |
+|---|---|---|---|
+| Excusa favorita cuando no encadenas | 1.300 | 176 (14 %) | Hoy no era mi día 65 % · no he dormido 16 % · calor 11 % · presa sucia 7 % |
+| ¿Con quién escalas? | 1.097 | 185 (17 %) | Amigos de siempre 45 % · lo que salga 23 % · gente del roco 16 % · pareja 16 % |
+| ¿Vives (un poco) de la escalada? | 908 | 209 (23 %) | No 86 % (180) · entrenador 12 · guía/monitor 9 · tienda, roco o fisio 8 |
+| Sitio favorito (respuesta libre) | 829 | 46 (6 %) | Casi todo roca; Pedriza 4, La Huasteca 2; unos 26 de España y 10 de Latinoamérica |
+
+- Lectura: 39 % escala con quien salga o con gente del roco (72 de 185) → el compañero que no conoces es un tema real. 29 personas viven algo de la escalada → lista para escribirles una a una.
+- Límites: contestan los seguidores más fieles; «favorito» no es donde más escalan (la encuesta anterior daba 43 % rocódromo). Se pierde un 36 % de gente de la primera historia a la cuarta: la pregunta que importe va primero.
+
