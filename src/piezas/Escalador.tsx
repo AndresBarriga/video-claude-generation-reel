@@ -125,12 +125,13 @@ export type PropsEscalador = {
   /** Complexión: ancho del torso (px), largo de brazos (factor), radio de manos, grosor de brazos/piernas. */ cuerpo?: { torso?: number; brazos?: number; manos?: number; grosor?: number; /** color de los brazos (camiseta sin mangas = piel) */ mangas?: string; mangasSombra?: string; /** brazo delantero dibujado detrás de la cabeza y el torso (barra, superman: no tapa la cara) */ brazoDetras?: boolean };
   /** Pies de gato (zapatilla ajustada en punta, color) en vez de bota. */ pies?: string;
   /** Bolsa de magnesio a la cintura (color). */ bolsa?: string;
+  /** No dibujar el pie delantero (para poner encima un pie detallado, E120). */ sinPieA?: boolean;
   /** Prismáticos: se dibujan entre los ojos y la mano delantera (siguen a la pose). */ prismaticos?: boolean;
   /** Cabeza propia (caricatura de una persona concreta); sustituye a la cabeza genérica. Mismo sistema: radio 30, mira a +x. */ Cabeza?: React.FC<{ cara: Cara }>;
 };
 
 /** Escalador. (x, y) = cadera. `sombra` = y del suelo donde proyectar sombra. */
-export const Escalador: React.FC<PropsEscalador> = ({ x, y, quien, pose = "pie", poseB, t = 0, angulos, cara = "normal", s = 1, rot = 0, mira = 1, sombra, mochila, navaja, frontal, aspecto = {}, objeto, Cabeza, cuerpo = {}, pies, bolsa, prismaticos }) => {
+export const Escalador: React.FC<PropsEscalador> = ({ x, y, quien, pose = "pie", poseB, t = 0, angulos, cara = "normal", s = 1, rot = 0, mira = 1, sombra, mochila, navaja, frontal, aspecto = {}, objeto, Cabeza, cuerpo = {}, pies, bolsa, prismaticos, sinPieA }) => {
   const TW = cuerpo.torso ?? 52, KB = cuerpo.brazos ?? 1, RM = cuerpo.manos ?? 13, GR = cuerpo.grosor ?? 1;
   const c = { ...PERSONAJES[quien], ...aspecto } as typeof PERSONAJES.joe & Aspecto;
   const clip = "cara" + useId().replace(/[^a-zA-Z0-9]/g, "");
@@ -173,7 +174,7 @@ export const Escalador: React.FC<PropsEscalador> = ({ x, y, quien, pose = "pie",
         </g>
         {/* delante */}
         <path d={lin([[0, 0], pA.r, pA.p])} {...st(30 * GR, c.pantalon)} />
-        {bota(pA, BOTA)}
+        {!sinPieA && bota(pA, BOTA)}
         {/* cabeza */}
         <g transform={`translate(${cab[0]} ${cab[1]}) rotate(${a.torso * 0.6 + a.cabeza})`}>
           {Cabeza ? <Cabeza cara={cara} /> : <>

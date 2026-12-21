@@ -25,7 +25,7 @@ export const Talon: React.FC<{ datos: Datos }> = ({ datos }) => {
         const Comp = ESCENAS[e.visual ?? ""] ?? Abre;
         return <Sequence key={i} from={ini} durationInFrames={d}><EscenaCtx.Provider value={i}><Comp e={e} d={d} pal={pal} /></EscenaCtx.Provider></Sequence>;
       })}
-      <Subtitulos palabras={datos.palabras} acento="#F2C230" estilo="caja" claves={datos.escenas.flatMap((e) => e.claves ?? [])} />
+      <Subtitulos palabras={datos.palabras} acento="#fff" estilo="arriba" claves={datos.escenas.flatMap((e) => e.claves ?? [])} />
     </AbsoluteFill>
   );
 };

@@ -41,7 +41,7 @@ export const cuerpo = (t: number, o: { pieA?: number; suelta?: number; escapa?: 
   const torso = lp(-4, -32, t);
   let a: Angulos = { torso, cabeza: lp(-30, -40, t), brazoA: [160, 178], brazoB: [150, 170], piernaA: [0, 0], piernaB: [0, 0] };
   a = conMano(a, MA.x - h.x, MA.y - h.y, true);
-  const mb = suelta > 0 ? lpt(MB, { x: h.x - 26, y: h.y - 30 }, suelta) : MB; // la mano B baja a la bolsa de magnesio
+  const mb = suelta > 0 ? lpt(MB, bolsa(h, torso), suelta) : MB; // la mano B baja a la bolsa de magnesio
   a = conManoB(a, mb.x - h.x, mb.y - h.y, suelta < 0.5);
   const cuelgaA = { x: h.x + 26, y: h.y + 126 }, cuelgaB = { x: h.x - 4, y: h.y + 129 };
   const fA = lpt(lpt(PIE_VUELA, cuelgaA, e), TAL, pieA);
@@ -52,22 +52,50 @@ export const cuerpo = (t: number, o: { pieA?: number; suelta?: number; escapa?: 
 };
 const c01v = (v: number) => Math.max(0, Math.min(1, v));
 
-/** Quien escala, de lado, mirando a la pared. `rojo` 0–1 tiñe los antebrazos (bombeo). */
-export const Tu: React.FC<{ h: Pt; a: Angulos; cara?: "normal" | "esfuerzo" | "miedo" | "contento" }> = ({ h, a, cara = "esfuerzo" }) => (
-  <Escalador x={h.x} y={h.y} quien="joe" angulos={a} cara={cara as any} aspecto={ASPECTO} pies={PIES} mira={1} />
-);
+/** Quien escala, de lado, mirando a la pared. Con `pg` se dibuja el pie de gato detallado en el pie A (para la lupa). */
+export const Tu: React.FC<{ h: Pt; a: Angulos; cara?: "normal" | "esfuerzo" | "miedo" | "contento"; pg?: { gira?: number; lado?: number; goma?: number; dx?: number; dy?: number } }> = ({ h, a, cara = "esfuerzo", pg }) => {
+  const f = pieA(h, a);
+  return <g>
+    <Escalador x={h.x} y={h.y} quien="joe" angulos={a} cara={cara as any} aspecto={ASPECTO} pies={PIES} bolsa="#E8E3D6" mira={1} sinPieA={!!pg} />
+    {pg && <PieGato p={{ x: f.p.x + (pg.dx ?? 0), y: f.p.y + (pg.dy ?? 0) }} ang={f.ang} gira={pg.gira} lado={pg.lado} goma={pg.goma} />}
+  </g>;
+};
 
-/** Presa de resina (vista de lado, pegada al canto). */
-export const Presa: React.FC<{ p: Pt; r?: number; c?: string; brillo?: number }> = ({ p, r = 26, c = "#3FA76A", brillo = 0 }) => (
+/** Presa de roca (canto de caliza con magnesio), saliendo del canto del desplome. */
+export const Presa: React.FC<{ p: Pt; r?: number; brillo?: number }> = ({ p, r = 22, brillo = 0 }) => (
   <g transform={`rotate(-44 ${p.x} ${p.y})`}>
-    {brillo > 0 && <ellipse cx={p.x + 8} cy={p.y} rx={r + 22} ry={r * 0.6 + 22} fill="#FFE27A" opacity={0.5 * brillo} />}
-    <ellipse cx={p.x + 8} cy={p.y} rx={r} ry={r * 0.6} fill={c} stroke="#141B26" strokeWidth={4} />
-    <ellipse cx={p.x + 4} cy={p.y - 5} rx={r * 0.55} ry={r * 0.18} fill="#fff" opacity={0.4} />
+    {brillo > 0 && <ellipse cx={p.x - 4} cy={p.y + 6} rx={r + 26} ry={r * 0.7 + 22} fill="#FFE27A" opacity={0.55 * brillo} />}
+    <path d={`M${p.x - r} ${p.y - 2} Q${p.x - r * 0.6} ${p.y + r * 0.75} ${p.x + 2} ${p.y + r * 0.7} Q${p.x + r} ${p.y + r * 0.5} ${p.x + r} ${p.y - 2} Z`} fill="#A89272" stroke="#4A3D2E" strokeWidth={3.5} strokeLinejoin="round" />
+    <path d={`M${p.x - r * 0.8} ${p.y + 1} Q${p.x} ${p.y + r * 0.35} ${p.x + r * 0.8} ${p.y + 1}`} stroke="#fff" strokeWidth={5} fill="none" opacity={0.7} strokeLinecap="round" />
   </g>
 );
 export const PresasVia: React.FC<{ brilloTal?: number }> = ({ brilloTal = 0 }) => (
   <g>
-    {[560, 650, 1060, 1160, 1270].map((y, i) => <Presa key={y} p={{ x: W(y) + 2, y }} r={22 + (i % 2) * 6} />)}
-    <Presa p={MA} r={28} /><Presa p={MB} r={24} /><Presa p={TAL} r={30} brillo={brilloTal} /><Presa p={PIE} r={22} c="#E3A33B" />
+    {[560, 650, 1060, 1160, 1270].map((y, i) => <Presa key={y} p={{ x: W(y), y }} r={16 + (i % 2) * 5} />)}
+    <Presa p={MA} r={24} /><Presa p={MB} r={20} /><Presa p={TAL} r={28} brillo={brilloTal} /><Presa p={PIE} r={16} />
   </g>
 );
+
+/** Punto del pie A (talón) y ángulo de la espinilla, en mundo (misma geometría que Escalador). */
+export const pieA = (h: Pt, a: Angulos) => {
+  const r = (d: number) => (d * Math.PI) / 180, k = { x: h.x + Math.sin(r(a.piernaA[0])) * 66, y: h.y + Math.cos(r(a.piernaA[0])) * 66 };
+  return { k, p: { x: k.x + Math.sin(r(a.piernaA[1])) * 64, y: k.y + Math.cos(r(a.piernaA[1])) * 64 }, ang: a.piernaA[1] };
+};
+/** Bolsa de magnesio (mundo), para llevar la mano. */
+export const bolsa = (h: Pt, torso: number) => { const g = (torso * Math.PI) / 180, x = -31, y = -22; return { x: h.x + x * Math.cos(g) - y * Math.sin(g), y: h.y + x * Math.sin(g) + y * Math.cos(g) }; };
+
+/** Pie de gato detallado, dibujado encima del pie del muñeco (se ve en la lupa). Talón en `p`.
+ *  `gira` grados extra (+ = punta hacia abajo) · `lado` 0–1 = pie de lado (asoma la goma del canto) · `goma` 0–1 destello de la goma clavada. */
+export const PieGato: React.FC<{ p: Pt; ang: number; gira?: number; lado?: number; goma?: number }> = ({ p, ang, gira = 0, lado = 0, goma = 0 }) => {
+  const dir = ang + 90 - gira, th = (Math.atan2(Math.cos((dir * Math.PI) / 180), Math.sin((dir * Math.PI) / 180)) * 180) / Math.PI;
+  return (
+    <g transform={`translate(${p.x} ${p.y}) rotate(${th})`}>
+      {goma > 0 && <circle cx={-2} cy={2} r={14 + 6 * goma} fill="#FFE27A" opacity={0.6 * goma} />}
+      <path d="M-6 -7 Q-11 2 -4 6 L22 7 Q31 6 30 0 Q28 -5 18 -7 L4 -11 Z" fill={PIES} stroke="#141B26" strokeWidth={1.8} strokeLinejoin="round" />
+      <path d="M-7 -4 Q-11 3 -3 6 L5 6 Q-2 2 -2 -6 Z" fill="#1E222B" />
+      <path d={`M-3 6 L22 7 Q31 6 30 0`} stroke="#1E222B" strokeWidth={2.4 + 2.6 * lado} fill="none" strokeLinecap="round" />
+      <path d="M8 -9 L15 -4 M12 -10 L19 -6" stroke="#141B26" strokeWidth={1.2} opacity={0.6} />
+      <path d="M-4 -8 Q2 -13 8 -10" stroke="#F4F1EA" strokeWidth={1.6} fill="none" opacity={0.8} />
+    </g>
+  );
+};

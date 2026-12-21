@@ -6,7 +6,7 @@ import { pop, c01 } from "./comun";
 const mezclaCol = (v: number) => (v > 0.72 ? "#E2533F" : v > 0.5 ? "#E3A33B" : "#2FA866");
 /** Barra arriba a la izquierda (como la de @betaclimblab, sin número). v 0–1. `pulso` hace latir el borde. */
 export const Barra: React.FC<{ v: number; o?: number; pulso?: number }> = ({ v, o = 1, pulso = 0 }) => (
-  <div style={{ position: "absolute", top: 230, left: 70, width: 430, opacity: o, background: "#141B26", borderRadius: 18, padding: "14px 22px 18px", borderLeft: `10px solid ${mezclaCol(v)}`, boxShadow: `0 0 ${18 * pulso}px ${mezclaCol(v)}` }}>
+  <div style={{ position: "absolute", top: 450, left: 70, width: 430, opacity: o, background: "#141B26", borderRadius: 18, padding: "14px 22px 18px", borderLeft: `10px solid ${mezclaCol(v)}`, boxShadow: `0 0 ${18 * pulso}px ${mezclaCol(v)}` }}>
     <div style={{ fontFamily: fuenteTexto, fontWeight: 800, fontSize: 28, letterSpacing: 3, color: "#C9D2DE", marginBottom: 10 }}>PESO EN LAS MANOS</div>
     <div style={{ height: 26, borderRadius: 13, background: "#2A3342", overflow: "hidden" }}>
       <div style={{ width: `${c01(v) * 100}%`, height: "100%", borderRadius: 13, background: mezclaCol(v) }} />
@@ -15,7 +15,7 @@ export const Barra: React.FC<{ v: number; o?: number; pulso?: number }> = ({ v, 
 );
 
 /** Rótulo grande centrado (p. ej. «EL TALÓN»). k = fotogramas desde que aparece. */
-export const Rotulo: React.FC<{ t: string; k: number; top?: number; c?: string; sub?: string }> = ({ t, k, top = 470, c = "#fff", sub }) => {
+export const Rotulo: React.FC<{ t: string; k: number; top?: number; c?: string; sub?: string }> = ({ t, k, top = 640, c = "#fff", sub }) => {
   const e = pop(k);
   if (e <= 0) return null;
   return (
@@ -31,7 +31,7 @@ export const Clave: React.FC<{ n: number; t: string; k: number; c: string }> = (
   const e = pop(k);
   if (e <= 0) return null;
   return (
-    <div style={{ position: "absolute", top: 440, width: "100%", textAlign: "center", transform: `scale(${e})` }}>
+    <div style={{ position: "absolute", top: 450, width: "100%", textAlign: "center", transform: `scale(${e})` }}>
       <div style={{ display: "inline-block", background: "#141B26", borderLeft: `12px solid ${c}`, borderRadius: 16, padding: "10px 34px 14px" }}>
         <div style={{ fontFamily: fuenteTexto, fontWeight: 800, fontSize: 28, letterSpacing: 4, color: "#C9D2DE" }}>CLAVE {n}/3</div>
         <div style={{ fontFamily: fuenteTexto, fontWeight: 900, fontSize: 72, color: c, lineHeight: 1.05 }}>{t}</div>
