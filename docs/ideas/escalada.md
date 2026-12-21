@@ -573,3 +573,15 @@ Tema: cómo poner el tape, para qué sirve, proteger poleas y piel. Hay para var
 2. **«Le sumas kilos. A tus dedos no les has preguntado»** — une «Tus músculos ya pueden. Tus dedos todavía no» con la idea del lastre. Caen discos y el antebrazo se pone verde; la polea, en rojo. Salida: cuándo empezar con la tabla y cómo subir. Verificar plazos y cifras con estudios antes del guion. Riesgo: E113 (codo, tendón) tuvo skip 43 % y las dos piezas de poleas fallaron; el F0 es la persona colgada, no el dedo por dentro.
 3. **«Hoy te asegura alguien que no conoces»** — de la encuesta del 19-dic: 39 % escala con quien salga o con gente del roco. Qué compruebas antes de despegar los pies. Mismo contenido que el partner check (8,4K vistas), otra entrada: la persona. Comprobar que no repite aquel guion.
 
+## 21-dic · Route setter: «No eres torpe. Alguien lo ha montado para que falles» (Andrés: buen tema; lo podemos hacer nosotros)
+- **Vídeo de alcance**, rocódromo; que sirva a quien escala con cuerda (vía, no solo bloque). Decir «quien monta las vías» la primera vez; «route setter» en el rótulo. No «equipador» (es el de roca).
+- **Gancho:** el escalador llega con todo a la presa que parecía buena y se le va la mano; al lado, la llave que la había girado unos grados. Se dice que va a fallar; no abrir con la caída ya hecha (T18).
+- **Tres trucos, el tercero al final:** 1) la presa girada unos grados: ya no se coge como crees, te obliga a mover el cuerpo · 2) el pie cambiado de sitio: alto y cerca te hace lanzar; bajo o a un lado te deja ir en estático · 3) la presa del paso duro que se parece a otra buena, pero agarra mucho menos.
+- **Pago útil:** cómo leerlo antes de subir: el magnesio enseña dónde se agarra, la goma debajo de una presa sugiere puntera y la goma en el lateral, talón. Antes de tirar: «¿por qué ha puesto esto aquí?».
+- **Cierre:** «Mándaselo a quien dice que la vía está mal montada».
+- **Verificado:** Louie Anderson en Climbing Business Journal («Ask a Setter: Tricks for Setting Harder Climbs»: los tres trucos) y Vertical Endeavors («Think Like a Route Setter»: magnesio y goma). Matiz obligatorio: quien monta quiere que lo resuelvas, no fastidiarte.
+- **Con o sin Nacho:** sale igual sin él. Con él gana una anécdota propia y la publicación conjunta. Darle unos días; si no contesta, adelante.
+
+## 21-dic · Lista corta para decidir (orden propuesto por Claude)
+1. Hoy te asegura alguien que no conoces (seguridad) · 2. Si quita esa cinta, se lleva a su asegurador (seguridad) · 3. Route setter (alcance) · 4. Talón en el desplome (técnica, enero) · 5. Te cuelgas de siete centímetros (alcance) · 6. Le sumas kilos, a tus dedos no les has preguntado (cuerpo, riesgo de skip) · 7. Escala con más cuidado que tú y se cae antes (técnica, prueba floja). «Misma mochila. Mismo peso.» va antes que todas: ya está aprobada.
+
