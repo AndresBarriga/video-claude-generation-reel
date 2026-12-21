@@ -1,15 +1,18 @@
 {
  "url": "https://www.instagram.com/reel/DfGyBncCVEw/",
  "fecha": "2026-10-30",
- "vistas": 919078,
+ "vistas": 922020,
  "likes": 340,
  "comentarios": 0,
- "ratio": 21.3,
+ "ratio": 23.7,
  "cta": null,
  "com_por_mil": 0,
+ "skip": null,
+ "grupo": null,
  "tipo": "nicho",
  "cuenta": "knot.cartoon",
- "seguidores": 133490,
- "mediana_cuenta": 43160,
- "sin_video": true
+ "seguidores": 134084,
+ "mediana_cuenta": 38872,
+ "duracion_s": 10.2,
+ "idioma": "en"
 }
