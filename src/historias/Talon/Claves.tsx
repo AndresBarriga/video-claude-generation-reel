@@ -3,7 +3,7 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { Plano } from "../../piezas/kit";
-import { type P, cuerpo, Tu, PresasVia, VIA, W, lpt, suave, c01, sale, pieA, type Pt } from "./comun";
+import { type P, Escenario, cuerpo, Tu, PresasVia, VIA, W, lpt, suave, c01, sale, pieA, type Pt } from "./comun";
 import { Clave, Marca } from "./Hud";
 import { Lupa } from "./Lupa";
 
@@ -11,7 +11,7 @@ const DEC = "roca" as const;
 type Cuerpo = ReturnType<typeof cuerpo>;
 type PG = { gira?: number; lado?: number; goma?: number; dx?: number; dy?: number };
 const Mundo: React.FC<{ c: Cuerpo; pg?: PG; cx: number; cy: number; z: number; extra?: React.ReactNode }> = ({ c, pg, cx, cy, z, extra }) => (
-  <Plano via={VIA} cx={cx} cy={cy} z={z} decorado={DEC} cintas={false}><PresasVia /><Tu h={c.h} a={c.a} pg={pg} />{extra}</Plano>
+  <Escenario cx={cx} cy={cy} z={z} h={c.h}><Tu h={c.h} a={c.a} pg={pg} />{extra}</Escenario>
 );
 const enPantalla = (q: Pt, cam: { cx: number; cy: number; z: number }) => ({ px: (q.x - cam.cx) * cam.z + 540, py: (q.y - cam.cy) * cam.z + 960 });
 const CAM = { cx: 500, cy: 880, z: 1.6 };
@@ -41,7 +41,7 @@ export const Clave2: React.FC<P> = ({ pal, d }) => {
   const goma = c01((f - kG - 16) / 8) * (1 - c01((f - kM + 4) / 6));
   return <AbsoluteFill>
     <Mundo c={c} cx={CAM.cx} cy={CAM.cy} z={CAM.z} />
-    <Lupa {...LUPA} {...enPantalla(fp, CAM)} k={f + 10} gira={-85 * bien} lado={bien} goma={goma} cae={cae} />
+    <Lupa {...LUPA} {...enPantalla(fp, CAM)} k={f + 10} gira={75 * bien} lado={bien} goma={goma} cae={cae} />
     <Clave n={2} t="DE LADO · PUNTA ABAJO" k={f - 2} c="#E2533F" />
     <Marca x={540} y={MY} ok t="LA GOMA SE CLAVA" k={f < kM ? f - kG - 18 : -1} />
     <Marca x={540} y={MY} ok={false} t="RECTO Y FLOJO" k={f - kM} />

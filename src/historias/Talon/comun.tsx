@@ -2,14 +2,15 @@
 // vista DE LADO de un desplome fuerte de rocódromo, un solo escalador grande, barra «PESO EN LAS MANOS» SIN cifras (las suyas no tienen fuente).
 // Estado del cuerpo con `cuerpo(t)`: t 0 = colgado con los pies fuera · 1 = talón enganchado, cadera pegada · `suelta` 0–1 suelta la mano B.
 import React from "react";
-import { REPARTO, type Angulos, conMano, conManoB, crearVia, type Via } from "../../piezas/kit";
+import { AbsoluteFill, useCurrentFrame } from "remotion";
+import { REPARTO, type Angulos, conMano, conManoB, crearVia, type Via, Plano, FondoDia, Soga, porChapas } from "../../piezas/kit";
 import { Escalador } from "../../piezas/Escalador";
 export { EscenaCtx, type P, pop, sale, suave, c01, COL, T, Etiqueta } from "../LaPuerta/comun";
 
 export type Pt = { x: number; y: number };
 /** Canto del desplome: ~43° (cada 100 px que baja, 95 px hacia la derecha). Arriba queda más a la izquierda. */
 export const W = (y: number) => 700 + (y - 1000) * 0.95;
-export const VIA: Via = crearVia({ perfil: W, suelo: 4600, chapas: [], presas: [] }) // suelo muy abajo: las presas «de la vía» de Sala quedan fuera de plano;
+export const VIA: Via = crearVia({ perfil: W, suelo: 4600, chapas: [1330, 1160, 990, 820], presas: [] }) // suelo muy abajo: las presas «de la vía» de Sala quedan fuera de plano;
 /** Presas: manos (A delantera, B trasera), talón (a la altura de la cadera, sobre el canto), pies de antes de escaparse. */
 export const MA: Pt = { x: W(745), y: 745 }, MB: Pt = { x: W(790), y: 790 };
 export const TAL: Pt = { x: W(850) + 4, y: 850 };
@@ -99,3 +100,21 @@ export const PieGato: React.FC<{ p: Pt; ang: number; gira?: number; lado?: numbe
     </g>
   );
 };
+
+/** Vida en el fondo (pantalla): nubes que se mueven y dos pájaros. */
+const Vida: React.FC = () => {
+  const f = useCurrentFrame();
+  return <g>
+    {[[120, 380, 1.1, 0.35], [760, 560, 0.8, 0.25], [420, 820, 1.3, 0.2]].map(([x, y, k, v], i) => { const xx = ((x + f * v) % 1400) - 200; return <g key={i} opacity={0.9}><ellipse cx={xx} cy={y} rx={110 * k} ry={30 * k} fill="#fff" /><ellipse cx={xx + 50 * k} cy={y - 22 * k} rx={60 * k} ry={34 * k} fill="#fff" /></g>; })}
+    {[0, 1].map((i) => { const x = 140 + ((f * (1.6 + i * 0.5) + i * 300) % 900), y = 300 + i * 90 + Math.sin(f / 14 + i) * 18, a = Math.sin(f / 3 + i * 2) * 9; return <path key={i} d={`M${x - 16} ${y + a} Q${x - 7} ${y - 6} ${x} ${y} Q${x + 7} ${y - 6} ${x + 16} ${y + a}`} stroke="#3B4A5A" strokeWidth={4} fill="none" strokeLinecap="round" />; })}
+  </g>;
+};
+/** El escenario de todas las escenas: roca de día, nubes y pájaros, cintas en la pared y la cuerda hasta el arnés. */
+export const Escenario: React.FC<{ cx: number; cy: number; z: number; sh?: number; h?: Pt; brillo?: number; children?: React.ReactNode }> = ({ cx, cy, z, sh = 0, h, brillo = 0, children }) => (
+  <Plano via={VIA} cx={cx} cy={cy} z={z} sh={sh} decorado="roca" cintas fondo={<g><FondoDia cx={cx} cy={cy} z={z} /><Vida /></g>}>
+    <PresasVia brilloTal={brillo} />
+    {h && <Soga pts={porChapas(VIA, { x: 260, y: 2300 }, 4, h, { comba: 40, floja: 10 })} w={7} />}
+    {children}
+  </Plano>
+);
+export { AbsoluteFill };

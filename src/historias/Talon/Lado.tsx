@@ -2,7 +2,7 @@
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { Plano, Envio } from "../../piezas/kit";
-import { type P, cuerpo, Tu, PresasVia, VIA, MA, TAL, PIE_VUELA, W, lpt, sale, suave, c01, bolsa, type Pt } from "./comun";
+import { type P, Escenario, cuerpo, Tu, PresasVia, VIA, MA, TAL, PIE_VUELA, W, lpt, sale, suave, c01, bolsa, type Pt } from "./comun";
 import { Barra, Rotulo } from "./Hud";
 
 const Flecha: React.FC<{ a: Pt; b: Pt; k: number; c?: string; w?: number; dash?: boolean }> = ({ a, b, k, c = "#F2C230", w = 12, dash }) => {
@@ -25,9 +25,7 @@ const Hueco: React.FC<{ h: Pt; o: number }> = ({ h, o }) => {
   return o <= 0 ? null : <g opacity={o}><path d={`M${h.x + 14} ${h.y} L${q.x - 6} ${q.y}`} stroke={c} strokeWidth={8} strokeDasharray="14 10" strokeLinecap="round" /></g>;
 };
 
-const Escena: React.FC<{ cx: number; cy: number; z: number; sh?: number; brillo?: number; children?: React.ReactNode }> = ({ cx, cy, z, sh = 0, brillo = 0, children }) => (
-  <Plano via={VIA} cx={cx} cy={cy} z={z} sh={sh} decorado="roca" cintas={false}><PresasVia brilloTal={brillo} />{children}</Plano>
-);
+const Escena = Escenario;
 
 /** Líneas de velocidad junto a los pies que se escapan (F0). */
 const Rayas: React.FC<{ p: Pt; o: number }> = ({ p, o }) => o <= 0 ? null : (
@@ -41,7 +39,7 @@ export const Abre: React.FC<P> = ({ d }) => {
   const tramo = f < 60 ? 0 : f < 105 ? 1 : 2;
   const cam = [{ cx: 500, cy: 870, z: 2.35 }, { cx: 440, cy: 780, z: 3.6 }, { cx: 640, cy: 960, z: 1.2 }][tramo];
   return <AbsoluteFill>
-    <Escena {...cam} sh={sh}>
+    <Escena h={h} {...cam} sh={sh}>
       <Polvo p={PIE_VUELA} k={f + 4} />
       <Tu h={h} a={a} cara="miedo" />
       <Rayas p={PIE_VUELA} o={tramo === 0 ? 1 - c01((f - 14) / 10) : 0} />
@@ -55,7 +53,7 @@ export const Gesto: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), kT = pal("talón.") ?? Math.round(d * 0.6);
   const { h, a } = cuerpo(0, { pieA: suave((f - 6) / (kT - 6)) * 0.92 });
   return <AbsoluteFill>
-    <Escena cx={580} cy={880} z={2.0} brillo={c01((f - kT + 10) / 8)}><Tu h={h} a={a} /></Escena>
+    <Escena h={h} cx={580} cy={880} z={2.0} brillo={c01((f - kT + 10) / 8)}><Tu h={h} a={a} /></Escena>
     <Barra v={1} /><Rotulo t="EL TALÓN" k={f - kT} c="#F2C230" />
   </AbsoluteFill>;
 };
@@ -65,7 +63,7 @@ export const Porque: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), kD = pal("despega") ?? 20, kM = pal("manos") ?? Math.round(d * 0.7);
   const { h, a } = cuerpo(0);
   return <AbsoluteFill>
-    <Escena cx={540} cy={930} z={1.85}>
+    <Escena h={h} cx={540} cy={930} z={1.85}>
       <Tu h={h} a={a} />
       <Flecha a={{ x: h.x, y: h.y + 10 }} b={{ x: h.x, y: h.y + 190 }} k={(f - 6) / 12} w={14} />
       <Txt p={{ x: h.x + 26, y: h.y + 175 }} t="GRAVEDAD" c="#F2C230" o={c01((f - 12) / 6)} an="start" />
@@ -82,11 +80,11 @@ export const Tira: React.FC<P> = ({ pal, d }) => {
   const pieA = c01(0.9 + f / 30), t = suave((f - kT) / 30);
   const { h, a } = cuerpo(t, { pieA });
   return <AbsoluteFill>
-    <Escena cx={590} cy={880} z={2.2} brillo={c01(1 - f / 20)}>
+    <Escena h={h} cx={590} cy={880} z={2.2} brillo={c01(1 - f / 20)}>
       <Tu h={h} a={a} />
       <Hueco h={h} o={1} />
       <Flecha a={{ x: TAL.x - 10, y: TAL.y + 20 }} b={{ x: h.x + 10, y: h.y + 10 }} k={(f - kT) / 14} c="#2FA866" w={14} />
-      <Txt p={{ x: TAL.x + 30, y: TAL.y + 96 }} t="TIRA DE LA CADERA" c="#5FD3C2" o={c01((f - kT - 6) / 6)} s={34} />
+      <Txt p={{ x: 590, y: TAL.y + 200 }} t="TIRA DE LA CADERA" c="#F2C230" o={c01((f - kT - 6) / 6)} s={27} />
     </Escena>
     <Barra v={1 - 0.55 * suave((f - kT - 10) / (kD - kT))} />
   </AbsoluteFill>;
@@ -97,7 +95,7 @@ export const Suelta: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), kS = pal("soltar") ?? 15;
   const s = suave((f - kS + 4) / 14), { h, a } = cuerpo(1, { suelta: s }), b = bolsa(h, a.torso), nube = f - kS - 12;
   return <AbsoluteFill>
-    <Escena cx={540} cy={860} z={2.4}>
+    <Escena h={h} cx={540} cy={860} z={2.4}>
       <Tu h={h} a={a} cara={s > 0.5 ? "contento" : "esfuerzo"} />
       {nube > 0 && nube < 30 && <g opacity={1 - nube / 30}>{[0, 1, 2, 3, 4, 5].map((i) => <circle key={i} cx={b.x - 6 + Math.cos(i * 1.1) * nube * 1.2} cy={b.y - 10 - nube * 0.9 + Math.sin(i * 1.7) * 6} r={6 + nube * 0.35} fill="#fff" />)}</g>}
       <circle cx={b.x} cy={b.y} r={34} fill="none" stroke="#2FA866" strokeWidth={6} strokeDasharray="10 8" opacity={c01((f - kS - 6) / 6)} />
@@ -112,7 +110,7 @@ export const Cierre: React.FC<P> = ({ d }) => {
   const f = useCurrentFrame(), vuelve = c01((f - (d - 14)) / 12);
   const { h, a } = cuerpo(1 - vuelve, { escapa: vuelve > 0.9 ? 0.4 : 1, pieA: 1 - vuelve });
   return <AbsoluteFill>
-    <Escena cx={500} cy={880} z={1.85}><Tu h={h} a={a} cara={vuelve > 0.5 ? "miedo" : "contento"} /></Escena>
+    <Escena h={h} cx={500} cy={880} z={1.85}><Tu h={h} a={a} cara={vuelve > 0.5 ? "miedo" : "contento"} /></Escena>
     <Barra v={0.4 + 0.6 * vuelve} />
     {vuelve < 0.3 && <Envio a="quien va colgado de los brazos" k={f / 12} top={560} />}
   </AbsoluteFill>;
