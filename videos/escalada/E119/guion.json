@@ -16,8 +16,9 @@
  "tipo_publicacion": "normal",
  "verificado": true,
  "bucles": {
-  "L1": "¿Por qué caes si la quitas?",
-  "L2": "¿Cuándo sí se puede quitar?"
+  "L1": "¿Por qué caes si la sueltas?",
+  "L2": "¿Qué orden lo evita?",
+  "L3": "¿Cómo llegas a las chapas?"
  },
  "escenas": [
   {
@@ -36,33 +37,11 @@
   },
   {
    "tipo": "texto",
-   "visual": "tram",
-   "bloque": "contexto",
-   "texto": "Limpiar es quitar las exprés al bajar. En un desplome, lo más fácil es que alguien suba de segundo. Si no hay quien, bajas con una exprés que une tu arnés a la cuerda de tu asegurador: el tram.",
+   "visual": "general",
+   "bloque": "promesa",
+   "texto": "Y hay un orden que lo evita.",
    "claves": [
-    "Limpiar",
-    "segundo.",
-    "tram."
-   ]
-  },
-  {
-   "tipo": "texto",
-   "visual": "rema",
-   "bloque": "contexto",
-   "texto": "Tiras de esa cuerda, remas hasta cada chapa y quitas las exprés de la vía.",
-   "claves": [
-    "remas",
-    "vía."
-   ]
-  },
-  {
-   "tipo": "texto",
-   "visual": "esano",
-   "bloque": "rehook",
-   "texto": "Pero la del tram, esa no. Te mantiene pegado y guarda la holgura.",
-   "claves": [
-    "no.",
-    "holgura."
+    "orden"
    ],
    "abre": [
     "L2"
@@ -70,47 +49,90 @@
   },
   {
    "tipo": "texto",
-   "visual": "suelta",
-   "bloque": "payoff",
-   "texto": "Si la sueltas colgando lejos de la pared, toda esa holgura entra de golpe.",
+   "visual": "plomo",
+   "bloque": "contexto",
+   "texto": "Lo más fácil es que alguien suba de segundo a quitarlas. Si no hay quien, bajas quitándolas, y en un desplome cuelgas a plomo, lejos de las chapas. ¿Cómo llegas a ellas?",
    "claves": [
-    "lejos",
+    "segundo",
+    "plomo,",
+    "llegas"
+   ],
+   "abre": [
+    "L3"
+   ],
+   "cambio": "segundo → a plomo con la cota"
+  },
+  {
+   "tipo": "texto",
+   "visual": "engancha",
+   "bloque": "contexto",
+   "texto": "Con una exprés de tu arnés a la cuerda de tu asegurador: te lleva pegado a la vía.",
+   "claves": [
+    "arnés",
+    "asegurador:",
+    "pegado"
+   ],
+   "cierra": [
+    "L3"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "quita",
+   "bloque": "contexto",
+   "texto": "Con la cuerda tensa, tiras hasta cada chapa y quitas la exprés de la pared.",
+   "claves": [
+    "tensa,",
+    "pared."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "polea",
+   "bloque": "payoff",
+   "texto": "Pero lejos de la pared, esa no. Tu peso dobla su cuerda en una V. Si la sueltas, esa cuerda pasa por la reunión y caes de golpe.",
+   "claves": [
+    "no.",
+    "V.",
     "golpe."
    ],
    "cierra": [
     "L1"
-   ]
+   ],
+   "cambio": "aro → V → polea y medidor → trayectoria"
+  },
+  {
+   "tipo": "pasos",
+   "visual": "nunca",
+   "bloque": "pasos",
+   "texto": "¿Entonces cuándo se suelta? Si puedes, nunca: te bajan con ella puesta por encima de la última exprés de la pared, y esa se queda. Se recoge desde el suelo.",
+   "claves": [
+    "nunca:",
+    "queda.",
+    "suelo."
+   ],
+   "cambio": "baja por la cuerda → llega a la última → al suelo"
   },
   {
    "tipo": "pasos",
    "visual": "orden",
    "bloque": "pasos",
-   "texto": "El orden: primero te aseguras directo a la chapa. Después, y solo después, sueltas el tram.",
+   "texto": "¿Y si tienes que soltarla en la pared? Primero, otra exprés de tu arnés a la chapa. Después, y solo después, la de la cuerda.",
    "claves": [
-    "directo",
+    "primero,",
     "después,"
-   ]
-  },
-  {
-   "tipo": "texto",
-   "visual": "ultima",
-   "bloque": "pasos",
-   "texto": "Y la última exprés de la vía, la de abajo, déjala puesta. Se recoge desde el suelo.",
-   "claves": [
-    "última",
-    "suelo."
    ],
    "cierra": [
     "L2"
-   ]
+   ],
+   "cambio": "otra exprés a la chapa → suelta la de la cuerda"
   },
   {
    "tipo": "cierre",
    "visual": "cierre",
    "bloque": "cta",
-   "texto": "Esto se aprende con quien sepa. Mándaselo a quien te asegura cuando limpias.",
+   "texto": "Mándaselo a quien te asegura cuando limpias.",
    "claves": [
-    "sepa.",
     "asegura"
    ]
   }

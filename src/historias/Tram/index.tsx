@@ -6,10 +6,11 @@ import { Subtitulos } from "../../Subtitulos";
 import { Grano } from "../../piezas/Grano";
 import { Sonidos } from "../../Sonidos";
 import type { P } from "../../piezas/kit";
-import { PGancho, PTram, PRema } from "./Escenas1";
-import { PEsaNo, PSuelta, POrden, PUltima, PCierre } from "./Escenas2";
+import { PGancho, PGeneral, PPlomo, PEngancha } from "./Escenas1";
+import { PQuita, PPolea } from "./Escenas2";
+import { PNunca, POrden, PCierre } from "./Escenas3";
 
-const ESCENAS: Record<string, React.FC<P>> = { gancho: PGancho, tram: PTram, rema: PRema, esano: PEsaNo, suelta: PSuelta, orden: POrden, ultima: PUltima, cierre: PCierre };
+const ESCENAS: Record<string, React.FC<P>> = { gancho: PGancho, general: PGeneral, plomo: PPlomo, engancha: PEngancha, quita: PQuita, polea: PPolea, nunca: PNunca, orden: POrden, cierre: PCierre };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 
 export const Tram: React.FC<{ datos: Datos }> = ({ datos }) => {

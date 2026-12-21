@@ -1,6 +1,6 @@
 # E119 · Esta cinta (limpiar un desplome bajando) — propuesta v5.2 (21-dic, tras el borrador mudo v1 y el crítico)
 
-**Estado: v5.2 para que Andrés la revise (puerta 1). El OK de la v4 ya no vale: cambia el texto. No producir hasta que aparezca abajo una línea nueva «OK de Andrés (puerta 1)» con fecha.**
+**Estado: v5.2 con OK de Andrés (puerta 1, 21-dic 14:29); en producción (borrador mudo). El OK de la v4 ya no vale: cambia el texto. No producir hasta que aparezca abajo una línea nueva «OK de Andrés (puerta 1)» con fecha.**
 
 ## Decisiones de Andrés (no se pierden; léelas antes de tocar nada)
 - 21-dic · Está en su top de ideas (cinta · puerta · talón en el desplome · Le sumas kilos · route setter). Las otras van en otros chats. El orden de la semana lo decide él.
@@ -112,3 +112,5 @@ v4.1 (21-dic): «Suéltala» era imperativo sobre el gesto peligroso → condici
 v1–v2: F0 con dos sujetos y pregunta escrita; afirmaciones más fuertes que Petzl; contador vacío → corregido. v4 (21-dic): cota «SUELO · 3 m» inventada rompía el medidor fijo → quitada, motor solo 1 · dos «cintas» sin distinguir (riesgo de entender «no quites las exprés») → rótulos y voz separadas · «lo más fácil» → condicionado a «si no hay quien» (coincide con Andrés y con AAC) · predicción subida. Aplicado todo.
 
 Histórico: la v4.1 tuvo el OK de Andrés el 21-dic a las 12:05 (dijo «sí»; después se aplicaron las notas del crítico v4.1: condicional en el s 18, sin enseñar con qué te unes a la chapa, «limpiar» explicado, «última exprés de la vía»). **No vale para la v5.x: falta su OK nuevo.**
+
+OK de Andrés (puerta 1): 2026-12-21 14:29 (v5.2, «tienes el ok»)

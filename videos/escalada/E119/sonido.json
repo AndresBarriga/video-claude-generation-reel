@@ -55,8 +55,8 @@
   {
    "nombre": "zas",
    "inicio": {
-    "escena": "tram",
-    "palabra": "segundo."
+    "escena": "plomo",
+    "palabra": "plomo,"
    },
    "duracion": 0.4,
    "volumen": 0.3
@@ -64,17 +64,17 @@
   {
    "nombre": "clic",
    "inicio": {
-    "escena": "tram",
-    "palabra": "tram."
+    "escena": "engancha",
+    "palabra": "arnés"
    },
    "duracion": 0.3,
-   "volumen": 0.4
+   "volumen": 0.45
   },
   {
    "nombre": "roce",
    "inicio": {
-    "escena": "rema",
-    "palabra": "remas"
+    "escena": "quita",
+    "palabra": "tensa,"
    },
    "duracion": 1.2,
    "volumen": 0.3
@@ -82,34 +82,34 @@
   {
    "nombre": "clic",
    "inicio": {
-    "escena": "rema",
-    "palabra": "vía."
+    "escena": "quita",
+    "palabra": "pared."
    },
    "duracion": 0.3,
    "volumen": 0.45
   },
   {
-   "nombre": "clic",
+   "nombre": "zas",
    "inicio": {
-    "escena": "suelta",
-    "palabra": "sueltas"
+    "escena": "polea",
+    "palabra": "V."
    },
-   "duracion": 0.3,
-   "volumen": 0.45
+   "duracion": 0.4,
+   "volumen": 0.3
   },
   {
    "silencio": true,
    "inicio": {
-    "escena": "suelta",
+    "escena": "polea",
     "palabra": "golpe.",
-    "mas": -0.5
+    "mas": -0.45
    },
-   "duracion": 0.5
+   "duracion": 0.45
   },
   {
    "nombre": "golpe",
    "inicio": {
-    "escena": "suelta",
+    "escena": "polea",
     "palabra": "golpe."
    },
    "duracion": 0.6,
@@ -119,29 +119,29 @@
   {
    "nombre": "clic",
    "inicio": {
-    "escena": "orden",
-    "palabra": "directo"
-   },
-   "duracion": 0.3,
-   "volumen": 0.45
-  },
-  {
-   "nombre": "clic",
-   "inicio": {
-    "escena": "orden",
-    "palabra": "tram."
-   },
-   "duracion": 0.3,
-   "volumen": 0.45
-  },
-  {
-   "nombre": "clic",
-   "inicio": {
-    "escena": "ultima",
-    "palabra": "suelo."
+    "escena": "nunca",
+    "palabra": "queda."
    },
    "duracion": 0.3,
    "volumen": 0.4
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "orden",
+    "palabra": "primero,"
+   },
+   "duracion": 0.3,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "orden",
+    "palabra": "cuerda."
+   },
+   "duracion": 0.3,
+   "volumen": 0.45
   },
   {
    "nombre": "zas",
