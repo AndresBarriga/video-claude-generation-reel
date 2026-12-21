@@ -12,3 +12,5 @@ Pasa `/podar` al texto y después el agente `critico` (una vez); aplica sus nota
 
 
 **Ganchos y bucles (15-dic):** las 3 aperturas, puntuadas de 1 a 5 en claridad, curiosidad, qué está en juego y **verdad**; se descarta cualquiera con verdad < 4 (promete algo que el vídeo no cumple). Di en qué segundo se paga el gancho elegido. El guion marca por escena `abre` / `cierra` (preguntas en `bucles`) y `cambio` si una escena pasa de 6 s; `npm run bucles -- <id>` tiene que salir sin FALLO antes de pedir la voz.
+
+**Campos obligatorios (decisión 21-dic):** (1) sección «Prueba del fotograma 0» en `propuesta.md`, con las 4 preguntas del manual §3 contestadas sí/no y el F0 descrito como **quién, haciendo qué y qué se juega** (no vale «pantalla partida» a secas); (2) `molde_gancho` y `motor_radar` en `guion.json` (una de las reglas del radar del manual §3, o «ninguno» con motivo) y `f0_prueba: true` solo si las 4 son sí; (3) la línea «OK de Andrés (puerta 1): <fecha>» solo la escribe Andrés o tú con su OK explícito. `node tools/puerta.mjs <id>` lo comprueba.

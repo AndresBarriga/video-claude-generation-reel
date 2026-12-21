@@ -58,6 +58,18 @@ Tres canales a la vez: **imagen** (fotograma 0), **voz** (1.ª frase), **texto**
   3. ¿Un desconocido que no escala sabe **en el segundo 1** qué se juega? Si el dato necesita explicación, va en el s5, no en el s0.
   4. ¿Una nota de `critico` o de la hoja de storyboard ya marcó el F0 como flojo y **sigue igual**? Entonces es un fallo duro: no pasa a producir.
 - **Prohibido:** abrir con pictogramas o gráficos como protagonista; abrir con un nombre propio y un muñeco sin riesgo; abrir con «calientas / estiras / sabes que…» sin consecuencia visible; producir un vídeo cuyo F0 ya se criticó sin cambiarlo; **rehacer un vídeo solo para arreglar el F0** (los rehechos han flopeado: se aplica a los nuevos).
+- **Reglas del radar (solo las de confianza alta; detalle y evidencia en `docs/evidencia/radar-analisis.md`; se copia el mecanismo, no la frase).** Cada propuesta declara cuál usa en `motor_radar`:
+  1. **Peligro en marcha en 0–3 s con el desenlace oculto.** Se puede *decir* la consecuencia, no *enseñarla consumada* ni escribir la respuesta (6 de nuestros 9 peores skips la dan en el s 0; ninguno de los 10 mejores).
+  2. **Gemelos:** dos muñecos con una sola diferencia; el resultado se anuncia antes del s 10 y la causa se esconde.
+  3. **Medidor fijo en pantalla** (barra, reloj, contador con valores reales).
+  4. **Prohibir el gesto instintivo** («no te agaches») cuando es verdad y hay fuente.
+  5. **Cifra imposible hecha objeto conocido** (el número se ve como cosa, no como texto).
+  6. **Estudio hecho gráfico:** uno por vídeo, del deporte que se dice, con la fuente en pantalla.
+  7. **Quitar la capa que tapa la causa** tras anunciar al culpable (roca, cuerda, piel): se resuelve mirando.
+  8. **Técnica con culpa del espectador,** no con el nombre de la técnica («tu cadera», no «drop knee»).
+  9. **Cierre que vuelve a la imagen o frase del principio;** tampoco se da la respuesta antes del s 8.
+  - No copiar: vídeo largo, persona a cámara, morbo o actualidad, montaje cinematográfico, cuentas de animación general.
+- **Las puertas se comprueban con script** (`node tools/puerta.mjs <id>`, también dentro de `qa` y `render`, desde E119): `guion.json` debe llevar `molde_gancho`, `motor_radar` y `f0_prueba: true`, y `propuesta.md` la línea «OK de Andrés (puerta 1): <fecha>» y la sección «Prueba del fotograma 0». El script solo comprueba que están; que el F0 sea bueno lo juzgan `critico`, `revisor` y Andrés. Solo Andrés fuerza con `PUERTA_FORZAR=1`.
 - **Cola larga:** tras un bloque de ejercicio o lista de > 8 s la curva se hunde (E115: 36→17 % entre s28 y s42). El ejercicio, en una sola frase; el resto va al pie.
 
 ## 4. Retención (herramientas, cuando encajen)

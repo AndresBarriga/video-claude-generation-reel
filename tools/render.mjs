@@ -7,6 +7,9 @@ import { carpetaVideo } from "./rutas.mjs";
 const id = process.argv[2];
 if (!id) { console.error("Falta el id. Ej: npm run render -- E1"); process.exit(1); }
 const raiz = path.resolve(import.meta.dirname, "..");
+import { puerta } from "./puerta.mjs";
+const _pf = puerta(id);
+if (_pf.length && !process.env.PUERTA_FORZAR) { _pf.forEach((m) => console.error("  ✗ PUERTA:", m)); console.error("No se renderiza sin las puertas escritas (manual §2–3). Solo Andrés puede forzar: PUERTA_FORZAR=1."); process.exit(1); }
 fs.mkdirSync(path.join(raiz, "out"), { recursive: true });
 // Efectos de sonido al día (generados o propios) antes de renderizar
 spawnSync("node", [path.join(raiz, "tools/sonido.mjs"), id], { cwd: raiz, stdio: "inherit" });

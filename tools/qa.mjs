@@ -4,6 +4,7 @@ import fs from "node:fs";
 import { spawnSync } from "node:child_process";
 import path from "node:path";
 import { carpetaVideo, raiz as _raiz } from "./rutas.mjs";
+import { puerta } from "./puerta.mjs";
 
 const id = process.argv[2];
 if (!id) { console.error("Falta el id. Ej: npm run qa -- E1"); process.exit(1); }
@@ -16,6 +17,7 @@ const fallos = [], avisos = [];
 const F = (m) => fallos.push(m), A = (m) => avisos.push(m);
 
 if (g.escenas[0]?.tipo !== "gancho") F("La primera escena debe ser un gancho.");
+puerta(id).forEach((m) => F("Puerta: " + m));
 if (g.escenas.at(-1)?.tipo !== "cierre") A("La última escena debería ser un cierre (loop/compartir).");
 const primera = g.escenas[0]?.texto ?? "";
 if (primera.split(/\s+/).length > 14) A("Gancho demasiado largo (>14 palabras): debe entenderse en 3 s.");
