@@ -22,6 +22,8 @@
 - 21-dic 15:31 · Sobre el borrador v5.2: (1) **la lupa del F0 lo hace más confuso** y puede subir el skip → fuera; (2) **las siluetas fantasma no se notan** → ~1 s de consecuencia real, sin sombras; (3) **el bloque «¿y si tienes que soltarla en la pared?» tiene un problema**: tras chaparte directo y soltar la de la cuerda, al soltarte de la chapa pendulas mucho (puede pasar algo o no).
 - 21-dic 16:16 · Elige la **B**: fuera el bloque 8; la promesa pasa a «Y hay una forma de evitarlo»; el vídeo acaba en «si puedes, nunca… se recoge desde el suelo» y el cierre. **La última exprés de un desplome será otro vídeo** (autónomo, no «parte 2»): `docs/ideas/ultima-expres-desplome.md`.
 
+- 21-dic 16:23 · Andrés **grabó la voz con su propio texto** (v5.4, retoques de la v5.3): «te quedas colgando debajo de la reunión, lejos de las chapas» · «te lleva hasta la línea de chapas» · «Si la sueltas, la cuerda se endereza, aparece holgura de golpe y caes» · «¿Y cómo evitas soltarla? Si puedes, nunca: te bajan con ella puesta, por encima de la última exprés, y esa se queda». Paró el segundo pase del crítico. Texto de la voz = `guion.json`.
+
 ## Contexto para quien produzca
 1. Lee `docs/conocimiento/limpiar-y-bajar-riesgos.md` (tram/teleférico: AAC «Know the Ropes» con el detalle de 21-dic, Petzl, Alpine Savvy). Ahí está lo que dicen las fuentes y lo que **no** dicen.
 2. **Sin término** (decisión 12:52): ni «tram» ni «teleférico». Se dice y se rotula lo que es: «exprés de tu arnés a la cuerda de tu asegurador». Rótulos: «ESTA EXPRÉS» (F0, lo que dice la voz) · «TU ARNÉS» / «CUERDA DE TU ASEGURADOR» · «EXPRÉS DE LA PARED» (las que quitas). Nunca «cinta» a secas (se confunde con un PAS). · «SI PUEDES, NUNCA» · «LA ÚLTIMA SE QUEDA».

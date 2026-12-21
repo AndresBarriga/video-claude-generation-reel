@@ -56,7 +56,7 @@
    "nombre": "zas",
    "inicio": {
     "escena": "plomo",
-    "palabra": "plomo,"
+    "palabra": "reunión,"
    },
    "duracion": 0.4,
    "volumen": 0.3
@@ -101,7 +101,7 @@
    "silencio": true,
    "inicio": {
     "escena": "polea",
-    "palabra": "golpe.",
+    "palabra": "golpe",
     "mas": -0.45
    },
    "duracion": 0.45
@@ -110,7 +110,7 @@
    "nombre": "golpe",
    "inicio": {
     "escena": "polea",
-    "palabra": "golpe."
+    "palabra": "golpe"
    },
    "duracion": 0.6,
    "volumen": 0.55,
@@ -124,24 +124,6 @@
    },
    "duracion": 0.3,
    "volumen": 0.4
-  },
-  {
-   "nombre": "clic",
-   "inicio": {
-    "escena": "orden",
-    "palabra": "primero,"
-   },
-   "duracion": 0.3,
-   "volumen": 0.45
-  },
-  {
-   "nombre": "clic",
-   "inicio": {
-    "escena": "orden",
-    "palabra": "cuerda."
-   },
-   "duracion": 0.3,
-   "volumen": 0.45
   },
   {
    "nombre": "zas",

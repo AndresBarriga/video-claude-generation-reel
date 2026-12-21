@@ -51,10 +51,10 @@
    "tipo": "texto",
    "visual": "plomo",
    "bloque": "contexto",
-   "texto": "Lo más fácil es que alguien suba de segundo a quitarlas. Si no hay quien, bajas quitándolas, y en un desplome cuelgas a plomo, lejos de las chapas. ¿Cómo llegas a ellas?",
+   "texto": "Lo más fácil es que alguien suba de segundo a quitarlas. Si no hay quien, bajas quitándolas, pero en un desplome te quedas colgando debajo de la reunión, lejos de las chapas. ¿Cómo llegas a ellas?",
    "claves": [
     "segundo",
-    "plomo,",
+    "reunión,",
     "llegas"
    ],
    "abre": [
@@ -66,11 +66,11 @@
    "tipo": "texto",
    "visual": "engancha",
    "bloque": "contexto",
-   "texto": "Con una exprés de tu arnés a la cuerda de tu asegurador: te lleva pegado a la vía.",
+   "texto": "Con una exprés de tu arnés a la cuerda de tu asegurador: te lleva hasta la línea de chapas.",
    "claves": [
     "arnés",
     "asegurador:",
-    "pegado"
+    "chapas."
    ],
    "cierra": [
     "L3"
@@ -90,11 +90,11 @@
    "tipo": "texto",
    "visual": "polea",
    "bloque": "payoff",
-   "texto": "Pero lejos de la pared, esa no. Tu peso dobla su cuerda en una V. Si la sueltas, esa cuerda pasa por la reunión y caes de golpe.",
+   "texto": "Pero lejos de la pared, esa no. Tu peso dobla su cuerda en una V. Si la sueltas, la cuerda se endereza, aparece holgura de golpe y caes.",
    "claves": [
     "no.",
     "V.",
-    "golpe."
+    "caes."
    ],
    "cierra": [
     "L1"
@@ -105,7 +105,7 @@
    "tipo": "pasos",
    "visual": "nunca",
    "bloque": "pasos",
-   "texto": "¿Entonces cuándo se suelta? Si puedes, nunca: te bajan con ella puesta por encima de la última exprés de la pared, y esa se queda. Se recoge desde el suelo.",
+   "texto": "¿Y cómo evitas soltarla? Si puedes, nunca: te bajan con ella puesta, por encima de la última exprés, y esa se queda. Se recoge desde el suelo.",
    "claves": [
     "nunca:",
     "queda.",

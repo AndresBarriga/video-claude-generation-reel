@@ -7,8 +7,8 @@ import { VIA, ANCLA, Rotulo, aPantalla, tramo, sv, lerp, local, CintaEntre } fro
 
 export const AMBAR = "#FFC83D", ROJO = "#FF4D4F";
 /** F0 (y cierre): en las últimas chapas, colgada lejos de la pared, la mano en la exprés que une su arnés a la cuerda del asegurador. */
-export const F0: Estado = { n: 1, s: 0.2, tram: true, manos: "tram", cara: "miedo" };
-export const camF0 = () => { const { p } = sistema(F0); return { cx: p.x - 90, cy: p.y + 130, z: 1.5 }; };
+export const F0: Estado = { n: 1, s: 0.2, tram: true, manos: "tram", cara: "miedo", grande: true };
+export const camF0 = () => { const { p } = sistema(F0); return { cx: p.x - 40, cy: p.y + 170, z: 1.7 }; };
 export const camAncha = { cx: 60, cy: 1800, z: 0.42 };
 
 /** Detalle de la lupa: anillo del arnés, la exprés y la cuerda del asegurador que pasa por su mosquetón. */
@@ -32,9 +32,7 @@ export const PlanoF0: React.FC<{ f: number; bal?: number; suelta?: number; rotul
   return (
     <AbsoluteFill>
       <Mundo e={e} {...c} />
-      <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, opacity: rotulos }}><path d={`M${m.x + 10} ${m.y - 10} L330 860`} stroke="#FFE3A0" strokeWidth={6} strokeDasharray="12 9" /></svg>
-      <Lupa x={300} y={700} r={180} k={rotulos}><Detalle suelta={suelta} /></Lupa>
-      <Rotulo texto="ESTA EXPRÉS" x={300} y={440} k={rotulos} color={AMBAR} />
+      <Rotulo texto="ESTA EXPRÉS" x={m.x - 250} y={m.y - 260} k={rotulos} color={AMBAR} tam={56} flecha={{ x: m.x - 30, y: m.y - 30 }} />
       <Rotulo texto="SUELO" x={540} y={1390} k={suelo} flecha={{ x: 540, y: 1560 }} fondo={`rgba(5,11,20,${0.7 + 0.18 * Math.cos(f / 4)})`} />
     </AbsoluteFill>
   );
@@ -61,7 +59,7 @@ export const PGeneral: React.FC<P> = () => {
 
 /** De segundo (2 s) → bajando sin nada: cuelga a plomo bajo la reunión, lejos de las chapas → «¿cómo llegas?» (la mano no llega). */
 export const PPlomo: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fQ = pal("quien,") ?? Math.round(d * 0.35), fP = pal("plomo,") ?? Math.round(d * 0.7), fL = pal("llegas") ?? Math.round(d * 0.88);
+  const f = useCurrentFrame(), fQ = pal("quien,") ?? Math.round(d * 0.35), fP = pal("reunión,") ?? Math.round(d * 0.7), fL = pal("llegas") ?? Math.round(d * 0.88);
   if (f < fQ - 4) {
     const k = tramo(f, 0, fQ), y = VIA.chapas[0] + 220 - k * 520, p = VIA.cadera(y), desde = VIA.chapas.filter((c) => c + 54 > y - 40).length;
     const sube = [ANCLA, ...VIA.chapas.map((_, i) => VIA.mos(i)).filter((_, i) => i >= desde).reverse(), { x: p.x + 18, y: p.y - 6, sag: 6 }];
@@ -83,14 +81,14 @@ export const PPlomo: React.FC<P> = ({ d, pal }) => {
       <svg width={1080} height={1920} style={{ position: "absolute", inset: 0, opacity: tramo(f, fP - 4, fP + 6) }}>
         <path d={`M${a.x} ${a.y} L${b.x} ${b.y}`} stroke="#fff" strokeWidth={7} strokeDasharray="14 10" /><circle cx={b.x} cy={b.y} r={10} fill="#fff" />
       </svg>
-      <Rotulo texto="A PLOMO, LEJOS DE LAS CHAPAS" x={540} y={470} k={tramo(f, fP - 4, fP + 6)} tam={44} />
+      <Rotulo texto="LEJOS DE LAS CHAPAS" x={540} y={470} k={tramo(f, fP - 4, fP + 6)} tam={44} />
     </AbsoluteFill>
   );
 };
 
 /** La engancha a la cuerda del asegurador (primer plano, en la reunión) y baja deslizando pegada a la vía. */
 export const PEngancha: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fA = pal("arnés") ?? 8, fS = pal("asegurador:") ?? Math.round(d * 0.5), fP = pal("pegado") ?? Math.round(d * 0.8);
+  const f = useCurrentFrame(), fA = pal("arnés") ?? 8, fS = pal("asegurador:") ?? Math.round(d * 0.5), fP = pal("línea") ?? Math.round(d * 0.8);
   const clip = tramo(f, fA - 2, fS + 4), baja = sv(tramo(f, fS + 4, d - 4));
   const e: Estado = { n: 5, s: 0.85 - 0.7 * baja, tram: clip > 0.6, manos: baja > 0 ? "colgado" : "tram", cara: "normal", brillo: f >= fS - 2 ? "cuerda" : undefined };
   const { p, an } = sistema(e), z = 1.5 - 0.6 * baja, c = { cx: p.x + 100, cy: p.y + 160, z }, a = aPantalla(an, c.cx, c.cy, c.z);
@@ -99,7 +97,7 @@ export const PEngancha: React.FC<P> = ({ d, pal }) => {
       <Mundo e={e} {...c} />
       <Rotulo texto="TU ARNÉS" x={a.x - 170} y={a.y + 110} k={tramo(f, fA - 2, fA + 6) * (1 - baja)} tam={40} flecha={{ x: a.x - 14, y: a.y + 12 }} />
       <Rotulo texto="CUERDA DE TU ASEGURADOR" x={540} y={470} k={tramo(f, fS - 2, fS + 6)} color="#FFB27F" tam={42} />
-      <Rotulo texto="PEGADO A LA VÍA" x={540} y={1360} k={tramo(f, fP - 2, fP + 6)} color="#8FE0AE" tam={44} />
+      <Rotulo texto="HASTA LA LÍNEA DE CHAPAS" x={540} y={1360} k={tramo(f, fP - 2, fP + 6)} color="#8FE0AE" tam={44} />
     </AbsoluteFill>
   );
 };

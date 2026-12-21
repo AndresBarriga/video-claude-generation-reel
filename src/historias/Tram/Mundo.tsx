@@ -9,7 +9,7 @@ export type Estado = {
   tram?: boolean; /** 0–1: la exprés del tram se separa de la cuerda (soltada). */ suelta?: number;
   /** sin tram: cadera explícita. */ libre?: Pt;
   manos?: "tram" | "rema" | "chapa" | "colgado"; rema?: number; cara?: Cara; balanceo?: number;
-  /** resalta: «cuerda» del asegurador · «holgura». */ brillo?: "cuerda" | "holgura"; /** pose a mano (sustituye a `manos`) */ pose?: Angulos; /** otra exprés del anillo a la chapa i (conexión directa) */ directa?: number; directaK?: number;
+  /** resalta: «cuerda» del asegurador · «holgura». */ brillo?: "cuerda" | "holgura"; /** exprés a la cuerda dibujada más grande (F0) */ grande?: boolean; /** pose a mano (sustituye a `manos`) */ pose?: Angulos; /** otra exprés del anillo a la chapa i (conexión directa) */ directa?: number; directaK?: number;
   /** la exprés de la pared i se va de la chapa al arnés (k 0–1) */ quitando?: { i: number; k: number }; /** silueta fantasma (trayectoria de caída) */ fantasma?: { p: Pt; rot: number; op: number }[]; /** sin la escaladora (escena de segundo) */ oculto?: boolean; /** primera exprés que queda (de segundo se quitan las de abajo) */ desde?: number;
 };
 
@@ -47,7 +47,7 @@ export const Mundo: React.FC<{ e: Estado; cx: number; cy: number; z: number; sh?
       <Soga pts={cuerdaAse} brillo={e.brillo === "cuerda" ? 1 : 0} />
       {e.brillo === "holgura" && <Soga pts={[base, { ...T, sag: 0 }, ANCLA]} fantasma />}
       {e.fantasma?.map((g, i) => <g key={`f${i}`} opacity={g.op}><Persona p={g.p} ang={POSE.colgado} rot={g.rot} aspecto={REPARTO.ella} cara="miedo" /></g>)}
-      {!e.oculto && <><Soga pts={cuerdaEsc} /><Persona p={p} ang={ang} rot={rot} aspecto={REPARTO.ella} cara={e.cara ?? "esfuerzo"} />{conTram && <CintaEntre a={an} b={su > 0 ? bT : T} />}{e.directa !== undefined && (e.directaK ?? 1) > 0 && <CintaEntre a={an} b={lerp(an, VIA.mos(e.directa), e.directaK ?? 1)} color="#8E5BD8" />}</>}
+      {!e.oculto && <><Soga pts={cuerdaEsc} /><Persona p={p} ang={ang} rot={rot} aspecto={REPARTO.ella} cara={e.cara ?? "esfuerzo"} />{conTram && <CintaEntre a={an} b={su > 0 ? bT : T} s={e.grande ? 1.6 : 1} color={e.grande ? "#2BD47A" : undefined} />}{e.directa !== undefined && (e.directaK ?? 1) > 0 && <CintaEntre a={an} b={lerp(an, VIA.mos(e.directa), e.directaK ?? 1)} color="#8E5BD8" />}</>}
       {delante}
     </Plano>
   );
