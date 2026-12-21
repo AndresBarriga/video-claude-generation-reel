@@ -55,6 +55,27 @@ async function cuenta(user, formato) {
     ...(posts ? { posts: reels.map((r) => ({ url: r.permalink, fecha: r.timestamp.slice(0, 10), tipo: r.media_type, likes: r.like_count, comentarios: r.comments_count, imagen: r.imagen || null, pie: r.caption || '' })) } : {}) };
 }
 
+// RADAR_CUENTAS="cuenta:todo": cuenta entera (todos sus reels, hasta 300 publicaciones) → radar/<cuenta>.json; no toca radar.json ni docs/radar.md
+const ENTERA = (process.env.RADAR_CUENTAS || '').match(/^\s*@?([\w.]+):todo\s*$/i)?.[1].toLowerCase();
+if (ENTERA) {
+  const campos = 'id,caption,media_type,media_product_type,media_url,permalink,timestamp,like_count,comments_count,view_count';
+  let after = '', base; const todo = [];
+  for (let pag = 0; pag < 6; pag++) {
+    base = (await get({ fields: `business_discovery.username(${ENTERA}){username,name,biography,followers_count,media_count,media${after ? `.after(${after})` : ''}.limit(50){${campos}}}` })).business_discovery;
+    todo.push(...(base.media?.data || [])); after = base.media?.paging?.cursors?.after;
+    if (!after || !base.media.data.length) break;
+  }
+  const fila = (m) => ({ id: m.id, url: m.permalink, video: m.media_url || null, fecha: m.timestamp.slice(0, 10), vistas: m.view_count ?? null, likes: m.like_count, comentarios: m.comments_count, cta: ctaDe(m.caption), pie_completo: m.caption || '' });
+  const reels = todo.filter((m) => m.media_product_type === 'REELS').map(fila);
+  const med = mediana(reels.map((x) => x.vistas).filter((v) => v > 0));
+  for (const x of reels) { x.ratio = med && x.vistas ? +(x.vistas / med).toFixed(1) : null; x.com_por_mil = x.vistas ? +(1000 * x.comentarios / x.vistas).toFixed(1) : null; }
+  reels.sort((a, b) => (b.vistas || 0) - (a.vistas || 0));
+  const otros = todo.filter((m) => m.media_product_type !== 'REELS').map((m) => ({ ...fila(m), video: undefined, tipo: m.media_type }));
+  fs.writeFileSync(`radar/${ENTERA}.json`, JSON.stringify({ fecha: new Date().toISOString().slice(0, 10), cuentas: [{ user: base.username, bio: base.biography, seguidores: base.followers_count, publicaciones: base.media_count, reels: reels.length, mediana: Math.round(med), tipo: 'nicho', top: reels, otros }] }, null, 1) + '\n');
+  console.log(`@${ENTERA}: ${reels.length} reels y ${otros.length} posts → radar/${ENTERA}.json`);
+  process.exit(0);
+}
+
 const todas = leer('datos/radar-cuentas.json', { cuentas: [] }).cuentas;
 // RADAR_CUENTAS="a,b": solo lee esas cuentas (menos llamadas a la API); las demás conservan su último dato
 const SOLO = (process.env.RADAR_CUENTAS || '').split(',').map((x) => x.trim().replace(/^@/, '').toLowerCase()).filter(Boolean);

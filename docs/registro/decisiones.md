@@ -140,3 +140,9 @@ Lo vigente está resumido en `docs/estado.md`.
 - El skip sigue sin número objetivo (decisión 13-dic): la prueba comprueba el F0, no persigue un porcentaje. Se mide con guardados, envíos y seguidores/1K.
 - `ig-map.json` se rellena el día de publicar (§2). Sin eso, el reel no se mide.
 - Se aplica a vídeos nuevos; no se rehacen E113, E118 ni E115.
+
+## 2026-12-21 · Radar: respuestas de Andrés
+- «Decir la consecuencia en 0–3 s, no enseñarla ya ocurrida»: le convence → `docs/teorias.md` T18, como hipótesis.
+- «Misma mochila. Mismo peso.» (E105): OK, sigue primera en la cola.
+- Las tres ideas del radar (última cinta y asegurador · siete centímetros · con más cuidado y se cae antes): buenas; se miran a fondo antes de proponer.
+- Estudiar todos los vídeos de @betaclimblab para copiar lo que funciona (con la regla del 25-nov: estructura, gancho, tema y ritmo; no texto, dibujos ni secuencia).

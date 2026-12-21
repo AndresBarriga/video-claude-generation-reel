@@ -5,7 +5,7 @@ Guarda radar/<cuenta>-<id>/: f_XXs.jpg, transcripcion.txt (con tiempos), pie.txt
 Uso (lo corre la Action «Radar de virales»): pip install faster-whisper && python3 tools/radar-media.py
 Si el dueño desactivó descargas, la API no da el vídeo: queda meta.json con "sin_video": true.
 """
-import json, os, subprocess, sys, time, urllib.request
+import json, os, subprocess, sys, tempfile, time, urllib.request
 
 MAX, RATIO = int(os.environ.get("RADAR_MAX", "8")), 3
 # RADAR_CUENTAS="a,b": procesa los RADAR_TOP mejores reels de esas cuentas aunque no lleguen a 3× (cuentas de formato con vistas siempre altas)
@@ -14,6 +14,11 @@ TOP_N = int(os.environ.get("RADAR_TOP", "3"))
 # RADAR_IDS="id1,id2" (o códigos de reel como DfNQfA0NE1o): procesa esos reels aunque no entren en los 8 mejores
 PEDIDOS = [x.strip() for x in os.environ.get("RADAR_IDS", "").split(",") if x.strip()]
 GEMINI = os.environ.get("GEMINI_API_KEY", "")
+# RADAR_CUENTAS="cuenta:todo": todos sus reels (radar/<cuenta>.json) → radar/cuenta-<cuenta>/<id>/ con una hoja de contacto en vez de fotogramas.
+# Para a los RADAR_MINUTOS para que dé tiempo al commit; se relanza y sigue por donde iba.
+ENTERA = SOLO[0].split(":")[0] if len(SOLO) == 1 and SOLO[0].endswith(":todo") else None
+if ENTERA: SOLO, TOP_N = [ENTERA], 10**6
+FIN = time.time() + 60 * int(os.environ.get("RADAR_MINUTOS", "110"))
 import shutil
 YTDLP = shutil.which("yt-dlp")  # si la API no da el MP4 (música con derechos, descargas cerradas), se baja el reel público con yt-dlp
 
@@ -27,11 +32,11 @@ def bajar(t, mp4):
         print(f"yt-dlp falló {t['url']}: {(r.stderr or '')[-200:]}")
     return False
 GEMINI_MAX = int(os.environ.get("GEMINI_MAX", "10"))  # vídeos ya procesados a los que añadir la ficha de Gemini por ejecución
-radar = json.load(open(os.environ.get("RADAR_JSON", "datos/radar.json")))
+radar = json.load(open(f"radar/{ENTERA}.json" if ENTERA else os.environ.get("RADAR_JSON", "datos/radar.json")))
 pendientes, pedidos, solo_gemini = [], [], []
 for c in radar["cuentas"]:
     for t in c["top"]:
-        d = f"radar/{c['user']}-{t['id']}"
+        d = f"radar/cuenta-{c['user']}/{t['id']}" if ENTERA else f"radar/{c['user']}-{t['id']}"
         sin_v = os.path.exists(f"{d}/meta.json") and json.load(open(f"{d}/meta.json")).get("sin_video")
         if os.path.exists(f"{d}/meta.json") and not (sin_v and YTDLP and (not SOLO or c["user"].lower() in SOLO)):
             if GEMINI and t.get("video") and not os.path.exists(f"{d}/gemini.json") and (c["user"].lower() in SOLO if SOLO else t.get("ratio") and t["ratio"] >= RATIO):
@@ -114,8 +119,13 @@ def gemini_ficha(mp4, modelo_g):
     except Exception: pass
     return out
 
+GEMINI_ENTERA = 15  # cuenta entera: ficha de Gemini solo para los más vistos (límite del plan gratis)
 def con_gemini(d, mp4):
+    global GEMINI_ENTERA
     if not GEMINI: return
+    if ENTERA:
+        if GEMINI_ENTERA <= 0: return
+        GEMINI_ENTERA -= 1
     # 503 = modelo saturado: se prueba el siguiente modelo flash; 429 = límite: una espera y otro intento
     intentos = [(m, w) for m in gemini_modelos()[:2] for w in (0,)]  # máx. 2 intentos: si Gemini está saturado, se rellena luego con solo_gemini
     for i, (m, espera) in enumerate(intentos):
@@ -148,7 +158,18 @@ def transcribir(mp4):
     segs, info = modelo.transcribe(mp4, beam_size=5, vad_filter=True)
     return info.language, "\n".join(f"[{s.start:5.1f}–{s.end:5.1f}] {s.text.strip()}" for s in segs)
 
+def hoja(mp4, dur, destino):
+    """Hoja de contacto 5×3: 0,3 · 1 · 2 · 3 · 5 s y diez repartidos hasta el final."""
+    ms = [0.3, 1, 2, 3, 5] + [round(5 + (dur - 5.5) * i / 10, 1) for i in range(1, 11)]
+    with tempfile.TemporaryDirectory() as tmp:
+        for i, s in enumerate(ms):
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(s), "-i", mp4, "-frames:v", "1", "-vf", "scale=300:534:force_original_aspect_ratio=decrease,pad=300:534:(ow-iw)/2:(oh-ih)/2", f"{tmp}/{i:02d}.png"], check=False)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{tmp}/%02d.png", "-vf", "tile=5x3", "-frames:v", "1", "-q:v", "5", destino], check=False)
+    return ms
+
 for d, c, t in pendientes:
+    if ENTERA and time.time() > FIN:
+        print("Tiempo agotado: relanzar para seguir"); break
     os.makedirs(d, exist_ok=True)
     meta = {k: t.get(k) for k in ("url", "fecha", "vistas", "likes", "comentarios", "ratio", "cta", "com_por_mil", "skip", "grupo")}
     meta.update(tipo=c.get("tipo", "nicho"), cuenta=c["user"], seguidores=c["seguidores"], mediana_cuenta=c["mediana"])
@@ -164,7 +185,8 @@ for d, c, t in pendientes:
                                        capture_output=True, text=True).stdout or 0)
             meta["duracion_s"] = round(dur, 1)
             momentos = [0.3, 1, 2, 3, 4, 5] + [x for x in range(8, int(dur), 3)] + ([round(dur - 0.5, 1)] if dur > 6 else [])
-            for s in momentos[:24]:
+            if ENTERA: meta["hoja_s"] = hoja(mp4, dur, f"{d}/hoja.jpg")
+            for s in [] if ENTERA else momentos[:24]:
                 subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(s), "-i", mp4, "-frames:v", "1", "-vf", "scale=360:-2",
                                 "-q:v", "6", f"{d}/f_{s:05.1f}s.jpg"], check=False)
             lang, txt = transcribir(mp4)

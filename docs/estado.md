@@ -33,7 +33,7 @@ Siguientes: leer la vía · factor de caída · llegas al nudo y no tocas el sue
 Cada uno con un mecanismo de gancho distinto y su `molde_gancho` en `maestra.csv`.
 
 ## Cola (en orden; almacén en `docs/ideas/`)
-0. **PRODUCIR PRONTO — «Misma mochila. Mismo peso.»** (E105, cuerpo/divulgativo, primera prueba del formato): guion v2 aprobado por Andrés 12-dic → `videos/escalada/E105/propuesta.md`. Falta escenario nuevo, escenas y render.
+0. **PRODUCIR PRONTO — «Misma mochila. Mismo peso.»** (Andrés lo confirma el 21-dic; @reinodecumbres sacó 69K con «no es la mochila… es cómo la armaste», 5,4×) (E105, cuerpo/divulgativo, primera prueba del formato): guion v2 aprobado por Andrés 12-dic → `videos/escalada/E105/propuesta.md`. Falta escenario nuevo, escenas y render.
 1. ~~Comba en las primeras chapas~~ (aparcado: chapaje ya salió 4 veces; solo por otra puerta)
 2. Mito: más dominadas / una a un brazo
 3. Mano de freno suelta (+ mito «con grigri no puedo fallar»)

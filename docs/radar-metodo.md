@@ -5,6 +5,8 @@
 3. **Lunes 09:23 — tarea programada de Claude**: lee `docs/radar.md` y `radar/`, desmonta cada outlier con el método de abajo, apunta en `docs/evidencia/referencias.md`, propone 3 ideas en `docs/ideas/escalada.md` (sección «Del radar») y añade a `datos/radar-cuentas.json` las candidatas que sean de divulgación. Commit + push.
 Andrés solo: leer las ideas del lunes y, si quiere, mirar en el móvil los reels enlazados. Límites: sin retención ni comentarios de cuentas ajenas; sin vídeo de las que desactivan descargas (queda pie + cifras).
 
+**Cuenta entera (21-dic):** lanzar la Action con `cuentas` = `usuario:todo` → `radar/<usuario>.json` (todos los reels y posts con cifras) y `radar/cuenta-<usuario>/<id>/` (hoja de contacto, voz, pie; Gemini en los 15 más vistos). Para a los 110 min; si falta, se relanza y sigue. No toca el radar semanal.
+
 ## 1. Encontrar cuentas (el radar propone candidatas por @menciones; a mano, 10 min, para arrancar)
 - **Sugeridas de Instagram:** en el perfil de cada referencia, flecha ▾ junto a «Seguir» → apuntar las de divulgación de escalada. Es la mejor fuente: el algoritmo ya agrupa el nicho.
 - **Explorar y Reels con @ultimo.pegue**: las cuentas que salgan 2+ veces.
