@@ -433,13 +433,12 @@ Tema: cómo poner el tape, para qué sirve, proteger poleas y piel. Hay para var
 
 
 ## 21-dic · Elegidas por Andrés para esta tanda (sin orden decidido; falta puerta 1 de cada una)
-- **Si quita esa cinta, se lleva a su asegurador** (seguridad con compañero; condicional con causa oculta; verificado Petzl/AAC).
-- **Limpiar desplomes (idea nueva de Andrés):** al limpiar una vía en desplome, soltar según qué cintas deja un péndulo largo (te llevas una buena caída lateral). Qué cintas quitar y en qué orden, y con qué tener cuidado. *Verificar con fuente de equipadores/guías antes del guion; encaja con «Si quita esa cinta…» como pareja de seguridad.*
+- **Si quita esa cinta, se lleva a su asegurador** (= limpiar desplomes, Andrés 21-dic: es el mismo vídeo; verificado en Petzl «Recuperar las cintas exprés de un desplome», ver `docs/ideas/investigacion-guias-y-sectores-2026-12-21.md`). Con qué tener cuidado: el péndulo, el teleférico antes de la última cinta y el obstáculo al llegar al suelo. Petzl dice péndulo y desequilibrar al asegurador, no «caer mucho».
 - **Llegas al nudo y no tocas el suelo** (qué hace el asegurador).
 - **La caída que puede cortar tu cuerda (arista), con algún caso real.**
 - **Le sumas kilos. A tus dedos no les has preguntado** (verificar plazos de adaptación del tendón).
 - **La puerta y cómo frenarla.** Preferencia de Andrés: **Talón en el desplome** (va primero de los dos).
 - **Route setter.**
 - **No llegas a la chapa. Y no es por bajito** (técnica con cuerda: te falta un palmo, se arregla girando la cadera; envío al más alto del grupo). *Verificar Mermier y otros (2000) y que no choque con «no chapes estirado».* Sale de `docs/evidencia/betaclimblab.md`.
-- **Locales que no ponen sectores / guías de escalada en general: investigar primero** (cómo se financian guías, reequipamiento, quién decide qué sale en los mapas). Andrés: «hay que mirar eso».
+- **Locales que no ponen sectores / guías de escalada en general:** investigado a medias el 21-dic en `docs/ideas/investigacion-guias-y-sectores-2026-12-21.md` (coste de reequipar, quién lo paga, acuerdos de guía y propietario). Falta un caso español con nombre y confirmar si comprar la guía financia el reequipamiento (no está probado).
 - Radar: consejos, no temas (ver manual §3). Pendiente decidir cómo se hacen obligatorios para quien produzca.
