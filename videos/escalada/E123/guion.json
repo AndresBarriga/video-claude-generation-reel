@@ -12,7 +12,8 @@
   "Lattice Training, «How to Structure Your Training»: lo principal es no mezclar estímulos.",
   "Tom Randall (Lattice) en UKClimbing, «Part 1: Endurance»: 10 × 1 min escalando / 1 min descanso, 2 grados por debajo de tu a vista.",
   "Gripped, «Bouldering 4x4s»: 4 bloques seguidos, 4 rondas, ~4 min de descanso, 48–72 h entre sesiones.",
-  "Eva López: parar 1–5 s antes del fallo en suspensiones máximas."
+  "Eva López: parar 1–5 s antes del fallo en suspensiones máximas.",
+  "Eric Hörst (Training for Climbing), bloque al límite: 3–5 movimientos al máximo, unos minutos de descanso entre intentos, nunca dos días seguidos."
  ],
  "bucles": {
   "L1": "¿Qué hace distinto el que mejora?",
@@ -22,10 +23,10 @@
   {
    "tipo": "gancho",
    "visual": "abre",
-   "texto": "Los dos van tres días al roco. Solo uno mejora.",
+   "texto": "Los dos van tres días al roco. Uno escala. El otro entrena.",
    "claves": [
-    "tres",
-    "mejora."
+    "escala.",
+    "entrena."
    ],
    "abre": [
     "L1"
@@ -34,9 +35,10 @@
   {
    "tipo": "texto",
    "visual": "diferencia",
-   "texto": "La diferencia: él le da a cada día un trabajo. Guárdate su semana.",
+   "texto": "Este hace lo de siempre: bloques al azar y el móvil entre medias. El otro, cada día una cosa. Guárdate su semana.",
    "claves": [
-    "trabajo.",
+    "azar",
+    "móvil",
     "Guárdate"
    ],
    "cierra": [
@@ -49,42 +51,44 @@
   {
    "tipo": "texto",
    "visual": "lunes",
-   "texto": "Lunes, máximos: bloque al límite o suspensiones cortas. Para antes de fallar.",
+   "texto": "Lunes, fuerza, en bloque: tres a cinco movimientos que te cuesten un mundo. Y descansa unos minutos entre intento e intento.",
    "claves": [
     "Lunes,",
-    "máximos:",
-    "fallar."
+    "fuerza,",
+    "bloque:",
+    "minutos"
    ]
   },
   {
    "tipo": "texto",
    "visual": "miercoles",
-   "texto": "Miércoles, resistencia: un minuto escalando y uno descansando, diez veces, dos grados por debajo de lo que haces a vista.",
+   "texto": "Miércoles, resistencia, en vía: con autoseguro o con compañero. Un minuto escalando y uno descansando, diez veces, dos grados por debajo de tu a vista. Parece fácil… hasta la séptima.",
    "claves": [
     "Miércoles,",
-    "resistencia:",
+    "resistencia,",
+    "vía:",
     "diez",
-    "dos"
+    "séptima."
    ]
   },
   {
    "tipo": "texto",
    "visual": "viernes",
-   "texto": "Viernes, potencia: cuatro bloques seguidos, cuatro rondas. Que el pump llegue en las dos últimas.",
+   "texto": "Viernes, potencia, otra vez en bloque: cuatro seguidos, cuatro rondas. En la cuarta ya no sabes ni cómo te llamas.",
    "claves": [
     "Viernes,",
-    "potencia:",
+    "potencia,",
     "cuatro",
-    "pump"
+    "llamas."
    ]
   },
   {
    "tipo": "texto",
    "visual": "descanso",
-   "texto": "Y entre medias, descanso: ahí tu cuerpo asimila lo que has entrenado.",
+   "texto": "¿Y martes y jueves? Descanso. Sí, el sofá también cuenta.",
    "claves": [
-    "descanso:",
-    "asimila"
+    "Descanso.",
+    "sofá"
    ],
    "cierra": [
     "L2"
@@ -93,10 +97,10 @@
   {
    "tipo": "cierre",
    "visual": "cierre",
-   "texto": "Es un ejemplo, no una ley. Guárdalo y mándaselo a con quien entrenas.",
+   "texto": "Es un ejemplo, no una ley. Mándaselo al que lleva tres años haciendo los mismos bloques.",
    "claves": [
     "ejemplo,",
-    "mándaselo"
+    "Mándaselo"
    ]
   }
  ]

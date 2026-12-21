@@ -49,7 +49,7 @@ export const Colgado: React.FC<{ h: Pt; ma: Pt; mb: Pt; piernas?: [[number, numb
 export const DIAS = ["L", "M", "X", "J", "V", "S", "D"] as const;
 export type Tipo = "max" | "res" | "pot" | "desc" | "igual" | "";
 export const TIPO: Record<Exclude<Tipo, "">, { c: string; t: string }> = {
-  max: { c: "#E2533F", t: "MÁX" }, res: { c: "#4F7FD0", t: "RES" }, pot: { c: "#E3A33B", t: "POT" }, desc: { c: "#2FA866", t: "DESC" }, igual: { c: "#8A95A6", t: "IGUAL" },
+  max: { c: "#E2533F", t: "FUERZA" }, res: { c: "#4F7FD0", t: "RESIST" }, pot: { c: "#E3A33B", t: "POTENC" }, desc: { c: "#2FA866", t: "DESC" }, igual: { c: "#8A95A6", t: "IGUAL" },
 };
 /** Tira de la semana. `dias[i]` = tipo de ese día; `k[i]` = fotogramas desde que se rellenó (para el «pop»). */
 export const Tira: React.FC<{ dias: Tipo[]; k?: number[]; top?: number; o?: number; ancho?: number; left?: number }> = ({ dias, k = [], top = 430, o = 1, ancho = 980, left = 50 }) => {
@@ -61,7 +61,7 @@ export const Tira: React.FC<{ dias: Tipo[]; k?: number[]; top?: number; o?: numb
         return (
           <div key={d} style={{ flex: 1, borderRadius: 14, background: "#141B26", border: `5px solid ${col}`, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", transform: `scale(${0.85 + 0.15 * e})` }}>
             <div style={{ fontFamily: fuenteTexto, fontWeight: 900, fontSize: w * 0.32, color: "#C9D2DE", lineHeight: 1 }}>{d}</div>
-            <div style={{ fontFamily: fuenteTexto, fontWeight: 800, fontSize: w * 0.2, color: col, minHeight: w * 0.22, lineHeight: 1.1 }}>{tp ? TIPO[tp].t : ""}</div>
+            <div style={{ fontFamily: fuenteTexto, fontWeight: 800, fontSize: w * 0.16, color: col, minHeight: w * 0.22, lineHeight: 1.1 }}>{tp ? TIPO[tp].t : ""}</div>
           </div>
         );
       })}
@@ -79,7 +79,7 @@ export const Progreso: React.FC<{ x: number; y: number; w: number; v: number; c:
 );
 
 /** Ficha del día, arriba al centro (como las claves del talón). */
-export const Ficha: React.FC<{ dia: string; t: string; c: string; k: number; top?: number }> = ({ dia, t, c, k, top = 590 }) => {
+export const Ficha: React.FC<{ dia: string; t: string; c: string; k: number; top?: number; donde?: string }> = ({ dia, t, c, k, top = 590, donde }) => {
   const e = pop(k);
   if (e <= 0) return null;
   return (
@@ -87,6 +87,7 @@ export const Ficha: React.FC<{ dia: string; t: string; c: string; k: number; top
       <div style={{ display: "inline-block", background: "#141B26", borderLeft: `12px solid ${c}`, borderRadius: 16, padding: "10px 34px 14px" }}>
         <div style={{ fontFamily: fuenteTexto, fontWeight: 800, fontSize: 28, letterSpacing: 4, color: "#C9D2DE" }}>{dia}</div>
         <div style={{ fontFamily: fuenteTexto, fontWeight: 900, fontSize: 72, color: c, lineHeight: 1.05 }}>{t}</div>
+        {donde && <div style={{ fontFamily: fuenteTexto, fontWeight: 900, fontSize: 34, color: "#fff", letterSpacing: 2, marginTop: 4 }}>{donde}</div>}
       </div>
     </div>
   );

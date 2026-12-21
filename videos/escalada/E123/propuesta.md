@@ -8,6 +8,7 @@
 - 21-dic 16:55 · Elegida la opción A: **«Tu semana de escalador»**, con el 1-sí-1-no como día de resistencia y el 4x4 como día de potencia.
 - Del 21-dic, para todos: gancho con situación que el espectador siente; nada de jerga grande; consejos que firme un escalador experto; animación trabajada, escenario con vida; subtítulos de siempre (arriba); sin logo final; envío con nombre.
 - 21-dic 16:57 · «Los gemelos aun así funcionan bien»: probar el arranque en gemelos (v1.2).
+- 21-dic 17:07 · Tras el borrador: **contrastar que esto es entrenar** (no solo escalar); **más específico: bloque, vía…**; «máximos» no se entiende → explicarlo; **más gracioso y más caña**. «En general está bien pero se puede mejorar mucho.» → guion v2 en `guion.json` (uno escala / el otro entrena; el del móvil; fuerza en bloque 3–5 movimientos; resistencia en vía; «hasta la séptima»; «ni cómo te llamas»; «el sofá también cuenta»; «al que lleva tres años haciendo los mismos bloques»).
 - Con Andrés: «el vídeo de la semana».
 
 ## Contexto para quien produzca
