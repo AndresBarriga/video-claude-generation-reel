@@ -10,3 +10,8 @@
 - **Puerta, remate (E83, réplica de un reel en inglés):** para cerrar la bisagra, la pierna libre pasa más allá de la bisagra («flag»).
 - **Dedos:** los músculos que cierran los dedos están en el antebrazo, «casi en el codo»: la yema se mueve a control remoto (E38, propuesta; ver E39/E68).
 - **Lo que hace un 7c (E102).** 1) Leer la vía antes: 3 min de inspección → menos paradas y más cortas (Sanchez 2012, n = 29; no cambia el encadene). 2) Cargar los pies: las principiantes cargan menos los pies y gastan más oxígeno (Baláš 2014, n = 11). 3) El pie a la primera: los expertos tantean menos (Seifert 2017). Ejercicio: pies en silencio en el calentamiento. Vídeo: E102.
+
+## Talón en el desplome (E120, 21-dic)
+- Tirar con el isquiotibial quita carga de los brazos y puede permitir soltar una mano para magnesio o chapar (Gresham, UKClimbing «Heel Hooking»).
+- Claves (firmadas por Andrés): talón encima de la presa, no el tobillo · gira el pie de lado y baja la punta para clavar la goma (recto y flojo resbala) · tira como si llevaras el talón al culo. La cadera pegada es el efecto del talón, no una clave.
+- Climbing.com: con el talón alto la punta va hacia arriba; al ganar altura gira hacia fuera; bajo, hacia abajo (talones de compresión).
