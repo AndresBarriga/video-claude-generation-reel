@@ -3,7 +3,7 @@
 **Estado: pendiente de nota del crítico y del OK de Andrés (puerta 1). No producir hasta que aparezca abajo la línea «OK de Andrés (puerta 1)».**
 
 ## Decisiones de Andrés (no se pierden; léelas antes de tocar nada)
-- **21-dic 11:49: «No me gusta tanto la propuesta»** (la v2 se centraba en el péndulo de la última cinta). Su idea: limpiar en desplome (es más fácil limpiar de top) se puede hacer descendiendo, pero implica «remar»; te atas a la cuerda que baja con una exprés para mantenerte pegado; **si quitas cierta cinta puedes soltar la holgura que había y llegar a tocar el suelo.** Verificado en AAC: esa cinta es la del tram. La v3 sigue esa idea. «Más fácil de top» NO se afirma (fuentes discrepan).
+- **21-dic 11:49: «No me gusta tanto la propuesta»** (la v2 se centraba en el péndulo de la última cinta). Su idea: limpiar en desplome (es más fácil limpiar de top) se puede hacer descendiendo, pero implica «remar»; te atas a la cuerda que baja con una exprés para mantenerte pegado; **si quitas cierta cinta puedes soltar la holgura que había y llegar a tocar el suelo.** Verificado en AAC: esa cinta es la del tram. La v3 sigue esa idea. **21-dic 11:54: lo más fácil, con su experiencia, es subir de segundo (aunque implica volver a escalar).** Cuadra con Gripped («lo más fácil suele ser limpiar al segundar») y con el AAC, que habla de bajar limpiando «si nadie la segunda»: no hay contradicción. El vídeo parte de ahí: «lo más fácil es subir de segundo; si no, bajas con una cinta que te une a la cuerda». Pidió mirar `docs/evidencia/betaclimblab.md` y darle otra vuelta (v4).
 - Le gustó la frase «Si quita esa cinta, se lleva a su asegurador». **Matiz honesto:** Petzl dice «puede desequilibrar al asegurador» (y péndulo), no «se lo lleva». Gancho redactado con «puede desequilibrar a quien le asegura»; no subir a «se lo lleva».
 - «Limpiar desplomes» y la cinta son **un solo vídeo** (decidido 21-dic).
 - Es el nº 1 de su top de ideas del 21-dic (cinta · puerta · talón en el desplome · Le sumas kilos · route setter). Las otras van en otros chats.
@@ -38,17 +38,17 @@ Alternativas descartadas: gemelos (dos escaladores, uno quita la cinta pegado a 
 ## Bucles
 - L1 ¿qué pasa si la quitas? — abre 0 s · cierra ~20 s. · L2 ¿cuándo sí se puede quitar? — abre ~15 s · cierra ~31 s.
 
-## Guion (v3, ~40 s)
+## Guion (v4 borrador, ~41 s; ideas de @betaclimblab: un gesto, una cota fija, decir sin enseñar, envío con nombre)
 | s | Voz | Se ve |
 |---|---|---|
-| 0–4 | «Si quitas esta cinta lejos de la pared, caes de golpe.» | F0 v3. |
-| 4–9 | «En un desplome, bajas limpiando con una cinta que te une a la cuerda de tu asegurador. Así no te vas al vacío.» | La cinta une arnés y cuerda; el escalador cerca de la pared. |
-| 9–15 | «Tiras de esa cuerda, remas hasta cada cinta y la sueltas.» | Escalador tirando hacia la chapa, casi horizontal. |
-| 15–23 | «Pero esa cinta lleva toda la holgura del sistema. Si la quitas colgando lejos, la holgura entra y caes. Cerca del suelo, es lo peor.» | Cuerda que se afloja; el escalador cae un tramo (sin consumar: corte antes del suelo); rótulo «LEJOS = HOLGURA». |
-| 23–31 | «Quítala solo pegado a la pared, ya enganchado directo a la chapa.» | Escalador pegado, mosquetón en la chapa, y entonces se suelta la cinta. |
-| 31–36 | «Y la cinta más baja: déjala y recógela desde el suelo.» | Escalador baja; la cinta queda; desde abajo la recoge con una pértiga. |
-| 36–40 | «Esto se aprende con quien sepa. Mándaselo a quien limpia desplomes.» | Vuelve al F0 (bucle). |
-Cada bloque ≤ 8 s. Nota: el crítico (v1) pidió no tener contador vacío al principio y no poner pregunta escrita como titular; se mantiene.
+| 0–4 | «Si quitas esta cinta lejos de la pared, caes de golpe.» | F0 v3 + **cota fija «SUELO · 3 m» en una esquina** (ilustrativa; medidor fijo, regla 3 del radar). |
+| 4–9 | «Lo más fácil es subir de segundo. Si no, bajas limpiando con una cinta que te une a la cuerda de tu asegurador.» | La cinta une arnés y cuerda; el escalador cerca de la pared. |
+| 9–14 | «Tiras de la cuerda, remas hasta cada cinta y la sueltas.» | Escalador tirando hacia la chapa. |
+| 14–24 | «Pero esa cinta lleva toda la holgura del sistema. Quítala colgando lejos y la holgura entra: caes de golpe.» | Rebobina al F0: mano soltando la cinta lejos de la pared; **corte antes de la caída** (decir, no enseñar); la cota «SUELO · 3 m» parpadea. |
+| 24–32 | «El gesto: suéltala solo pegado a la pared, ya enganchado a la chapa.» | **Un solo gesto grande**: mosquetón a la chapa, y entonces la cinta se suelta. |
+| 32–37 | «Y la más baja, déjala y recógela desde el suelo.» | La cinta queda; desde abajo, pértiga. |
+| 37–41 | «Esto se aprende con quien sepa. Mándaselo a quien te asegura cuando limpias.» | Vuelve al F0 (bucle, sin pantalla de logo). |
+Cada bloque ≤ 8 s salvo s 14–24 (10 s, es el nudo del vídeo: partir con un corte a los 19 s). Sin lista numerada, sin tabla, sin estadística (lo que de @betaclimblab no copiamos).
 
 ## Las 4 preguntas
 - Qué frena el dedo en 3 s: alguien a punto de quitar una cinta con su asegurador abajo.
