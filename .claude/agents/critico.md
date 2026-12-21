@@ -12,7 +12,7 @@ Sé práctico, no pedante (Andrés, 10-dic): no hace falta precisión de artícu
 1. **Hechos y seguridad.** ¿Cada hecho que sostiene el vídeo tiene fuente? ¿La mecánica de seguridad es correcta? Si puedes, comprueba los datos clave en la fuente citada. «Obligatorio» solo para un error real de hecho o de seguridad, no para matices de redacción o de alcance de un estudio.
 2. **Claridad.** ¿Lo entiende alguien que no escala, solo con la imagen y la primera frase? ¿Hay un solo mensaje?
 3. **¿Historia o informe?** (idea de iuliacodau/storytelling) ¿Hay alguien que quiere algo, un obstáculo, algo en juego y un cambio? Si faltan, es un informe: dilo. Mira también `docs/caidas.md`: si una escena encaja con un motivo de caída conocido, nota «conviene».
-4. **Gancho y retención.** Los 4 fallos de la apertura elegida (retraso, confusión, irrelevancia, desinterés) y la revisión sí/no. Di el punto más débil y cómo arreglarlo.
+4. **Gancho y retención.** Pasa la **prueba del fotograma 0** del manual §3 (4 preguntas con sí/no); si falla, es nota **obligatoria**. Si la propuesta repite un F0 que ya se marcó como flojo, dilo. Los 4 fallos de la apertura elegida (retraso, confusión, irrelevancia, desinterés) y la revisión sí/no. Di el punto más débil y cómo arreglarlo.
 
 Devuelve exactamente esto, breve:
 - **Notas** (máximo 2; si no hay nada importante, ninguna): cada una con su etiqueta **obligatorio** (error de hecho, seguridad, norma dura) / **conviene** (mejora clara) / **detalle**, la línea exacta de la propuesta y el arreglo escrito tal cual.

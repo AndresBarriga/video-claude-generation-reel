@@ -134,3 +134,9 @@ Lo vigente está resumido en `docs/estado.md`.
 - Propuesta: F0 con la consecuencia o el objeto real (suelo, caída, persona), nunca solo gráficos o pictogramas; 1.ª frase ≤ 5 palabras con número, riesgo o un acto que se pida al espectador (E112 «Cuélgate…» tiene el precipicio más tardío, 10 s, con skip 35,7 %).
 - Medir con guardados + envíos y seguidores/1K, con el skip como señal secundaria (E117 Villena: skip 21,5 % pero 0,9 seg/1K y 0,2 % guardados; E112: skip 35,7 % y 2,9 seg/1K).
 - E115: segundo punto de fuga, s28–42 (ejercicio largo + cierre).
+
+## 2026-12-21 · Decidido con Andrés (revisión del lunes): prueba del fotograma 0
+- Entra en `docs/manual.md` §3: prueba del F0 obligatoria (4 preguntas), prohibidos de apertura y regla de cola larga. `critico` y `revisor` la pasan antes que nada.
+- El skip sigue sin número objetivo (decisión 13-dic): la prueba comprueba el F0, no persigue un porcentaje. Se mide con guardados, envíos y seguidores/1K.
+- `ig-map.json` se rellena el día de publicar (§2). Sin eso, el reel no se mide.
+- Se aplica a vídeos nuevos; no se rehacen E113, E118 ni E115.

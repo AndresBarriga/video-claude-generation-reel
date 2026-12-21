@@ -40,7 +40,7 @@ Pasa `/podar` al texto antes de enseñarlo.
 
 **Hecho =** `qa` y `qa-final` sin fallos · revisor sin «obligatorio» abierto · ficha · consejos en `docs/conocimiento/` · fila en `datos/maestra.csv` con tema, molde, primeras palabras, duración y predicción · preview · commit (push con OK).
 
-**Después de publicar:** el enlace del reel a `datos/ig-map.json`. Métricas solas cada mañana. Lectura a 48 h y a 7 días en la ficha (con la curva de retención si hay captura: dónde cae y qué había en ese segundo). Seguidores reales: Muse, cada lunes.
+**Después de publicar (el mismo día, no «luego»):** el enlace del reel a `datos/ig-map.json` con el `video` relleno y commit; sin eso no hay métricas (19–20 dic: 9 reels quedaron sin medir). Al empezar un chat, si `ig-map.json` tiene `"video": ""`, se rellena antes de nada. Métricas solas cada mañana. Lectura a 48 h y a 7 días en la ficha (con la curva de retención si hay captura: dónde cae y qué había en ese segundo). Seguidores reales: Muse, cada lunes.
 
 ## 3. Gancho (los primeros 3 segundos)
 Tres canales a la vez: **imagen** (fotograma 0), **voz** (1.ª frase), **texto** en pantalla. Tiene que entenderse sin sonido.
@@ -52,6 +52,13 @@ Tres canales a la vez: **imagen** (fotograma 0), **voz** (1.ª frase), **texto**
 - **Los 4 fallos** de la apertura elegida (voz + texto + fotograma 0 juntos): **retraso** (¿en qué palabra sabe un desconocido de qué va?) · **confusión** (¿lo repite alguien cansado que no escala?; sin jerga en la 1.ª frase) · **irrelevancia** (¿le pasa a él?) · **desinterés** (¿hay algo que no sepa ya?).
 - **Fotograma 0:** que pase algo (acción, consecuencia, algo raro); lo importante grande. El texto acompaña, no engancha.
 - **Fotograma 0, lo que mejor ha funcionado en lo nuestro** (T14, probable, prueba en curso): **un solo sujeto grande** con algo en juego (la mano, el pie, la cuerda, el escalador colgado) + **una cifra o 2–4 palabras** grandes; contraste y nada de decorado alrededor; movimiento desde el fotograma 0. Lo que peor: escena clara llena, personaje pequeño entero, pregunta o cita escrita como gancho.
+- **Prueba del fotograma 0 (obligatoria, Andrés 21-dic; sale de las curvas de E113 43 %, E118 46 %, E115 40 %: las tres pierden ~40 puntos en los 4 primeros segundos y luego la curva es casi plana, o sea, el cuerpo retiene y la entrada falla).** Se pasa en la propuesta (`critico`) y en el vídeo (`revisor`), y **si falla, no se enseña ni se publica**; se corrige antes. Las 4 preguntas, con sí/no escrito:
+  1. ¿El fotograma 0 enseña **una persona u objeto real con algo en juego** (suelo, caída, cuerda, mano que falla)? Un gráfico, pictograma, cifra suelta o texto sobre fondo neutro **no** vale.
+  2. ¿La 1.ª frase tiene **≤ 5 palabras clave** y lleva un **número, un riesgo o una orden al espectador**? (Con «Cuélgate de un canto» la curva cae tarde, ~10 s; con «Calientas, estiras…» cae 40 puntos en 4 s.)
+  3. ¿Un desconocido que no escala sabe **en el segundo 1** qué se juega? Si el dato necesita explicación, va en el s5, no en el s0.
+  4. ¿Una nota de `critico` o de la hoja de storyboard ya marcó el F0 como flojo y **sigue igual**? Entonces es un fallo duro: no pasa a producir.
+- **Prohibido:** abrir con pictogramas o gráficos como protagonista; abrir con un nombre propio y un muñeco sin riesgo; abrir con «calientas / estiras / sabes que…» sin consecuencia visible; producir un vídeo cuyo F0 ya se criticó sin cambiarlo; **rehacer un vídeo solo para arreglar el F0** (los rehechos han flopeado: se aplica a los nuevos).
+- **Cola larga:** tras un bloque de ejercicio o lista de > 8 s la curva se hunde (E115: 36→17 % entre s28 y s42). El ejercicio, en una sola frase; el resto va al pie.
 
 ## 4. Retención (herramientas, cuando encajen)
 - **Obligatorio (Andrés, 14-dic): enganchar durante todo el vídeo, no solo al principio.** No es una historia lineal: un gancho detrás de otro. Cada 6–10 s algo nuevo que abre o cierra un bucle (pregunta, contador, «pero…», consecuencia, giro). **Empezar al 70 %** = en el momento de más tensión, **justo antes del desenlace: el desenlace (la caída, el golpe, la respuesta) no se ve antes del s 3** (radar 14-dic: 6 de los 9 peores arranques lo enseñaban; ninguno de los 10 mejores); luego ◀◀ o «así llegó aquí» y dejar lo mejor anunciado para el final. En la propuesta, el guion marca dónde está cada gancho (s). Objetivo: % visto ≥ 55 % (los de más alcance: Zapatillas 55, Segunda chapa 61, E15 66; Hitos 37 %: skip 25 % y aun así se paró).
