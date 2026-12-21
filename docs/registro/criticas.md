@@ -81,3 +81,4 @@ _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ign
 | 21-dic | E119 la cinta v4.1 | propuesta | «limpias» sin explicar | (oblig.) «Suéltala» imperativo; enseñar con qué te unes a la chapa sin fuente → aplicadas |
 | 21-dic | E120 Talón en el desplome | propuesta v1 | s 3 nombra la técnica antes del s 8 | (oblig.) punta abajo solo con talón bajo (Climbing.com) → aplicada, pendiente de Andrés |
 | 21-dic | E121 Le sumas kilos | propuesta v1 | estudio de piernas de 10 s tras la promesa | (oblig.) «antes de caerte» → «antes de fallar»; sin «10 kg» → aplicadas |
+| 21-dic | E122 El 4x4 | propuesta v1 | «ya tienes resistencia» sobrepromete | (oblig.) beneficio en la 1.ª frase; «veinte minutos» sin fuente → aplicadas |
