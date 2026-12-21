@@ -1,6 +1,6 @@
 # E122 · El 4x4 (cuatro bloques, cuatro veces) — propuesta v1 (21-dic, chat de ideas)
 
-**Estado: para revisión de Andrés (puerta 1). No producir hasta «OK de Andrés (puerta 1): <fecha>».**
+**Estado: DESCARTADA (Andrés 21-dic 16:52: no le gusta tanto el 4x4 solo). El 4x4 entra como el día de potencia de E123 «Tu semana de escalador».**
 
 ## Decisiones de Andrés (léelas antes de tocar nada)
 - 21-dic 16:35 · En la línea de entrenamiento quiere un vídeo **muy rápido y dinámico, con un circuito que la gente repita y guarde**. Descartó «Le sumas kilos» tal como estaba («no lo veo tan útil»).

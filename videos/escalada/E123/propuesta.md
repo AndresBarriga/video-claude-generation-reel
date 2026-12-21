@@ -1,0 +1,72 @@
+# E123 · Tu semana de escalador (cada día, un trabajo) — propuesta v1 (21-dic, chat de ideas)
+
+**Estado: para revisión de Andrés (puerta 1). No producir hasta «OK de Andrés (puerta 1): <fecha>».**
+
+## Decisiones de Andrés (léelas antes de tocar nada)
+- 21-dic 16:35 · Entrenamiento: vídeo **muy rápido y dinámico, algo que la gente repita y guarde** (gym, dominadas, colgarse, spray wall…).
+- 21-dic 16:52 · El 4x4 solo no le gusta tanto (E122 descartada). Quiere **vías por debajo de tu grado en autoseguro o con compañero para resistencia, otro día de máximos, etc.**
+- 21-dic 16:55 · Elegida la opción A: **«Tu semana de escalador»**, con el 1-sí-1-no como día de resistencia y el 4x4 como día de potencia.
+- Del 21-dic, para todos: gancho con situación que el espectador siente; nada de jerga grande; consejos que firme un escalador experto; animación trabajada, escenario con vida; subtítulos de siempre (arriba); sin logo final; envío con nombre.
+- Con Andrés: «el vídeo de la semana».
+
+## Contexto para quien produzca
+1. Estructura del Físico (E108): una escena corta por día, ritmo rápido, cierre con «guárdalo». En pantalla, fijo: una tira de la semana L M X J V S D que se va rellenando (cada día con su color e icono). Es el medidor fijo.
+2. Escenarios distintos por día para que no aburra: regleta en casa (máximos), pared con autoseguro (resistencia), zona de bloque (potencia), sofá o paseo (descanso). El mismo escalador en todos.
+3. **Es un ejemplo de semana, no un plan para todos.** Decirlo. No dar cargas en kilos ni grados concretos («dos grados por debajo de lo que haces a vista» sí: es relativo).
+4. Seguridad: máximos con margen (parar antes de fallar), calentar, si duelen los dedos ese día no; el 4x4 con 48–72 h entre sesiones.
+
+## Base (verificada)
+- Lattice («How to structure your training»): lo principal que hay que evitar es mezclar estímulos. Lattice («Data dive», abr. 2026): un V4 registra de media 3 días de entreno a la semana y un V12+ 4; separan cada parte en su día (p. ej. máximos en regleta, bloque al límite, fuerza).
+- Resistencia (Lattice/UKC, Tom Randall, «Part 1: Endurance»): 10 repeticiones de 1 min escalando y 1 min de descanso, 2 grados por debajo de tu a vista; el pump solo alto al final. Un escalador de vía que entrena 3 veces por semana debería tener al menos 2 sesiones con algo de resistencia.
+- Potencia-resistencia (Gripped, 4x4): cuatro bloques seguidos, ~4 min de descanso, cuatro rondas; difícil pero sin caerte a menudo; 48–72 h entre sesiones, máximo dos por semana.
+- Máximos (Eva López vía UKC/TPM): suspensiones cortas al máximo, parando 1–5 s antes del fallo (ganancias parecidas y menos riesgo de lesión).
+- Descanso (Lattice, deload): bloques de 3–4 semanas con una semana de descarga.
+
+## Mensaje
+Problema: vas al roco tres días y los tres haces lo mismo. Se lleva: una semana de ejemplo con un trabajo por día (máximos, resistencia, potencia y descanso). Se reconoce en 1 s: tres calendarios iguales tachados, el mismo escalador haciendo el mismo bloque.
+
+## Gancho
+| | Apertura | Mecanismo | Claridad · curiosidad · en juego · verdad |
+|---|---|---|---|
+| **A (elegida)** | F0: el escalador frente al mismo bloque, tres veces en pantalla partida (LUNES · MIÉRCOLES · VIERNES), mismo gesto, misma cara de cansado. Voz: «Tres días de roco. Y los tres haces lo mismo.» | Fallo que sientes + gemelos (triple) | 5 · 4 · 3 · 5 |
+| B | «Si entrenas tres días, dale a cada uno un trabajo.» | Orden directa | 4 · 3 · 3 · 5 |
+| C | Tira de la semana vacía L–D y un dedo que va a rellenarla. «Guárdate esta semana.» | Promesa | 4 · 3 · 2 · 5 |
+Molde: «fallo que sientes» (como el talón) pero con pantalla triple; los 4 últimos: cinta (peligro en marcha), talón (fallo + promesa), 4x4 (no publicado). Ojo: se repite «fallo que sientes» con el talón dos días seguidos: separar en el calendario.
+
+## Prueba del fotograma 0 (manual §3)
+1. ¿Persona real con algo en juego? **Sí**: el mismo escalador estancado tres veces (en juego: no mejorar, no riesgo físico).
+2. ¿1.ª frase ≤ 5 palabras clave? **Sí**: «tres días · roco · lo mismo».
+3. ¿Un desconocido sabe en el s 1 qué pasa? **Sí**: la misma escena repetida con tres días.
+4. ¿Aviso previo sin cambiar? **No**.
+
+## Guion (~40 s)
+| s | Voz | Se ve |
+|---|---|---|
+| 0–4 | «Tres días de roco. Y los tres haces lo mismo.» | F0 triple; las tres caras iguales. |
+| 4–7 | «Dale a cada día un trabajo. Guárdate esta semana.» | Las tres pantallas se funden en la tira L–D vacía. |
+| 7–14 | «Lunes, máximos: bloque al límite o suspensiones cortas. Para antes de fallar.» | Casilla L en rojo. Regleta en casa: cuelga, suelta con margen; corte a bloque duro. |
+| 14–22 | «Miércoles, resistencia: un minuto escalando y uno descansando, diez veces, dos grados por debajo de lo que haces a vista.» | Casilla X en azul. Autoseguro: reloj 1:00/1:00 y contador 1→10 en cortes rápidos. |
+| 22–30 | «Viernes, potencia: cuatro bloques seguidos, cuatro rondas. Que duelan las dos últimas.» | Casilla V en naranja. Zona de bloque: 1/4→4/4, «RONDA 4/4», antebrazos al rojo. |
+| 30–35 | «Y entre medias, descanso. Ahí es cuando te haces fuerte.» | Martes, jueves, fin de semana en verde: sofá, paseo; la barra de «fuerza» sube mientras descansa. |
+| 35–40 | «Es un ejemplo, no una ley. Guárdalo y mándaselo a con quien entrenas.» | La tira entera rellena; vuelve al F0 (bucle), sin logo. |
+Ritmo: nada quieto > 1,5 s; cada día cambia de escenario.
+
+## Las 4 preguntas
+- Qué frena el dedo en 3 s: verse repetido tres veces (lo hace casi todo el mundo).
+- Segundo gancho: s 4, «guárdate esta semana».
+- Qué retiene: la tira que se va rellenando (¿qué toca el viernes?).
+- Qué sabe ya la gente: que hay que «entrenar»; no cómo repartirlo.
+
+## Revisión sí/no
+Sin sonido: sí (tira de la semana, relojes, rótulos). Algo en juego en el s 1: sí (estancarse). Un solo mensaje: sí. Se cumple el gancho: sí. Para guardar: sí. Para mandar: sí. Física y seguridad: sí (margen, descansos; «es un ejemplo»). Se parece a los últimos: estructura del Físico a propósito.
+
+## Fuentes (pie)
+Lattice Training («How to Structure Your Training»; «How many days should I train per week»); Tom Randall/Lattice en UKClimbing («Part 1: Endurance»); Gripped («Bouldering 4x4s»); Eva López (margen antes del fallo).
+
+## Predicción
+Objetivo: skip < 30 %. Predicción honesta: 30–38 %. Guardados altos. Seguidores 2–4/1K.
+
+## Crítico
+Pendiente.
+
+OK de Andrés (puerta 1): (pendiente)
