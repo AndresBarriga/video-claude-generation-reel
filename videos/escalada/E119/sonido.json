@@ -1,0 +1,155 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "cierre",
+    "final": true
+   },
+   "volumen": 0.09,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.8
+   ]
+  },
+  {
+   "nombre": "viento",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "cierre",
+    "final": true
+   },
+   "volumen": 0.12,
+   "bucle": true,
+   "fundido": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "exprés."
+   },
+   "duracion": 0.3,
+   "volumen": 0.45,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "Caes."
+   },
+   "duracion": 0.5,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "tram",
+    "palabra": "segundo."
+   },
+   "duracion": 0.4,
+   "volumen": 0.3
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "tram",
+    "palabra": "tram."
+   },
+   "duracion": 0.3,
+   "volumen": 0.4
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "rema",
+    "palabra": "remas"
+   },
+   "duracion": 1.2,
+   "volumen": 0.3
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "rema",
+    "palabra": "vía."
+   },
+   "duracion": 0.3,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "suelta",
+    "palabra": "sueltas"
+   },
+   "duracion": 0.3,
+   "volumen": 0.45
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "suelta",
+    "palabra": "golpe.",
+    "mas": -0.5
+   },
+   "duracion": 0.5
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "suelta",
+    "palabra": "golpe."
+   },
+   "duracion": 0.6,
+   "volumen": 0.55,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "orden",
+    "palabra": "directo"
+   },
+   "duracion": 0.3,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "orden",
+    "palabra": "tram."
+   },
+   "duracion": 0.3,
+   "volumen": 0.45
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "ultima",
+    "palabra": "suelo."
+   },
+   "duracion": 0.3,
+   "volumen": 0.4
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cierre"
+   },
+   "duracion": 0.4,
+   "volumen": 0.3
+  }
+ ]
+}

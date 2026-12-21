@@ -2,7 +2,6 @@
  "id": "E119",
  "titulo": "Esta cinta (limpiar un desplome bajando)",
  "nicho": "escalada",
- "estado": "propuesta v4, sin OK",
  "molde_gancho": "peligro en marcha, desenlace oculto",
  "motor_radar": "1 peligro en marcha con desenlace oculto",
  "f0_prueba": true,
@@ -11,5 +10,109 @@
   "AAC Prescription oct. 2021",
   "Petzl Recuperar cintas en desplome",
   "Gripped 2016"
+ ],
+ "plantilla": "Tram",
+ "formato": "fijo",
+ "tipo_publicacion": "normal",
+ "verificado": true,
+ "bucles": {
+  "L1": "¿Por qué caes si la quitas?",
+  "L2": "¿Cuándo sí se puede quitar?"
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "gancho",
+   "bloque": "gancho",
+   "texto": "Limpias un desplome. Sueltas esta exprés. Caes.",
+   "claves": [
+    "desplome.",
+    "exprés.",
+    "Caes."
+   ],
+   "abre": [
+    "L1"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "tram",
+   "bloque": "contexto",
+   "texto": "Limpiar es quitar las exprés al bajar. En un desplome, lo más fácil es que alguien suba de segundo. Si no hay quien, bajas con una exprés que une tu arnés a la cuerda de tu asegurador: el tram.",
+   "claves": [
+    "Limpiar",
+    "segundo.",
+    "tram."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "rema",
+   "bloque": "contexto",
+   "texto": "Tiras de esa cuerda, remas hasta cada chapa y quitas las exprés de la vía.",
+   "claves": [
+    "remas",
+    "vía."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "esano",
+   "bloque": "rehook",
+   "texto": "Pero la del tram, esa no. Te mantiene pegado y guarda la holgura.",
+   "claves": [
+    "no.",
+    "holgura."
+   ],
+   "abre": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "suelta",
+   "bloque": "payoff",
+   "texto": "Si la sueltas colgando lejos de la pared, toda esa holgura entra de golpe.",
+   "claves": [
+    "lejos",
+    "golpe."
+   ],
+   "cierra": [
+    "L1"
+   ]
+  },
+  {
+   "tipo": "pasos",
+   "visual": "orden",
+   "bloque": "pasos",
+   "texto": "El orden: primero te aseguras directo a la chapa. Después, y solo después, sueltas el tram.",
+   "claves": [
+    "directo",
+    "después,"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "ultima",
+   "bloque": "pasos",
+   "texto": "Y la última exprés de la vía, la de abajo, déjala puesta. Se recoge desde el suelo.",
+   "claves": [
+    "última",
+    "suelo."
+   ],
+   "cierra": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cierre",
+   "bloque": "cta",
+   "texto": "Esto se aprende con quien sepa. Mándaselo a quien te asegura cuando limpias.",
+   "claves": [
+    "sepa.",
+    "asegura"
+   ]
+  }
  ]
 }
