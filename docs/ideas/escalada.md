@@ -440,8 +440,6 @@ Tema: cómo poner el tape, para qué sirve, proteger poleas y piel. Hay para var
 - **Le sumas kilos. A tus dedos no les has preguntado** (verificar plazos de adaptación del tendón).
 - **La puerta y cómo frenarla.** Preferencia de Andrés: **Talón en el desplome** (va primero de los dos).
 - **Route setter.**
+- **No llegas a la chapa. Y no es por bajito** (técnica con cuerda: te falta un palmo, se arregla girando la cadera; envío al más alto del grupo). *Verificar Mermier y otros (2000) y que no choque con «no chapes estirado».* Sale de `docs/evidencia/betaclimblab.md`.
 - **Locales que no ponen sectores / guías de escalada en general: investigar primero** (cómo se financian guías, reequipamiento, quién decide qué sale en los mapas). Andrés: «hay que mirar eso».
 - Radar: consejos, no temas (ver manual §3). Pendiente decidir cómo se hacen obligatorios para quien produzca.
-
-## 21-dic · Propuesta de Claude, pendiente de Andrés
-- Tras estudiar @betaclimblab entera: **«No llegas a la chapa. Y no es por bajito»** (técnica con cuerda; su reel de altos y bajitos hizo 113K). Detalle en `docs/evidencia/betaclimblab.md`.
