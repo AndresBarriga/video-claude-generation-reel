@@ -1,0 +1,15 @@
+{
+ "id": "E119",
+ "titulo": "Esta cinta (limpiar un desplome bajando)",
+ "nicho": "escalada",
+ "estado": "propuesta v4, sin OK",
+ "molde_gancho": "peligro en marcha, desenlace oculto",
+ "motor_radar": "1 peligro en marcha con desenlace oculto",
+ "f0_prueba": true,
+ "fuentes": [
+  "AAC Know the Ropes: Cleaning Sport Routes",
+  "AAC Prescription oct. 2021",
+  "Petzl Recuperar cintas en desplome",
+  "Gripped 2016"
+ ]
+}

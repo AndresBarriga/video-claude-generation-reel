@@ -21,7 +21,7 @@ export function puerta(id) {
   if (!fs.existsSync(pp)) f.push("falta propuesta.md");
   else {
     const t = fs.readFileSync(pp, "utf8");
-    if (!/OK de Andrés \(puerta 1\)\s*:/i.test(t)) f.push('propuesta.md: falta la línea "OK de Andrés (puerta 1): <fecha>".');
+    if (!/OK de Andrés \(puerta 1\)\s*:\s*\d/i.test(t)) f.push('propuesta.md: falta la línea "OK de Andrés (puerta 1): <fecha>".');
     if (!/prueba del fotograma 0/i.test(t)) f.push('propuesta.md: falta la sección "Prueba del fotograma 0" con las 4 respuestas sí/no.');
     if (!/^#+\s*Decisiones de Andrés/im.test(t)) f.push('propuesta.md: falta la sección "Decisiones de Andrés" (todo lo que dijo en el chat: gustos, cambios, matices; la otra sesión no lo ha visto).');
     if (!/^#+\s*Contexto para quien produzca/im.test(t)) f.push('propuesta.md: falta la sección "Contexto para quien produzca" (qué leer, qué evitar, por qué se arriesga el F0).');
