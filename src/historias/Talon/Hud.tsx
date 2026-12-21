@@ -46,9 +46,9 @@ export const Marca: React.FC<{ x: number; y: number; ok: boolean; t: string; k: 
   if (e <= 0) return null;
   const c = ok ? "#2FA866" : "#E2533F";
   return (
-    <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%, -50%) scale(${e})`, display: "flex", alignItems: "center", gap: 14 }}>
-      <div style={{ width: 78, height: 78, borderRadius: 39, background: c, border: "7px solid #141B26", color: "#fff", fontFamily: fuenteTexto, fontWeight: 900, fontSize: 52, display: "flex", alignItems: "center", justifyContent: "center" }}>{ok ? "✓" : "✕"}</div>
-      <div style={{ fontFamily: fuenteTexto, fontWeight: 900, fontSize: 60, color: c, WebkitTextStroke: "8px #141B26", paintOrder: "stroke" as any, whiteSpace: "nowrap" }}>{t}</div>
+    <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%, -50%) scale(${e})`, display: "flex", alignItems: "center", gap: 14, background: "#141B26", borderRadius: 50, padding: "8px 30px 8px 10px" }}>
+      <div style={{ width: 64, height: 64, borderRadius: 32, background: c, border: "5px solid #141B26", color: "#fff", fontFamily: fuenteTexto, fontWeight: 900, fontSize: 52, display: "flex", alignItems: "center", justifyContent: "center" }}>{ok ? "✓" : "✕"}</div>
+      <div style={{ fontFamily: fuenteTexto, fontWeight: 900, fontSize: 50, color: c, WebkitTextStroke: "0px #141B26", paintOrder: "stroke" as any, whiteSpace: "nowrap" }}>{t}</div>
     </div>
   );
 };

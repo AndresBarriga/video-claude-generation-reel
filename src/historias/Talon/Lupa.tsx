@@ -6,7 +6,7 @@ import { PIES, ASPECTO, sale, type Pt } from "./comun";
 
 export type EstadoPie = { gira?: number; lado?: number; goma?: number; cae?: number; tobillo?: number; anillo?: { c: string; o: number } };
 const S = 470; // lado del dibujo (se escala al radio real)
-const TALON: Pt = { x: 262, y: 262 }; // punto de apoyo del talón sobre la presa
+const TALON: Pt = { x: 262, y: 236 }; // punto de apoyo del talón sobre la presa
 
 const Dibujo: React.FC<EstadoPie> = ({ gira = 0, lado = 0, goma = 0, cae = 0, tobillo = 0, anillo }) => {
   // el pie: rotación base (punta hacia arriba e izquierda) + gira (+ = baja la punta hacia la pared)
@@ -22,8 +22,10 @@ const Dibujo: React.FC<EstadoPie> = ({ gira = 0, lado = 0, goma = 0, cae = 0, to
       <ellipse cx={420} cy={110} rx={16} ry={10} fill="#8E7E66" /><ellipse cx={380} cy={300} rx={12} ry={8} fill="#8E7E66" />
       <path d="M90 -20 L560 470" stroke="#FFF8E6" strokeWidth={10} opacity={0.8} />
       {/* la presa: canto de caliza que sale del desplome, con magnesio arriba */}
-      <path d="M238 244 Q214 262 226 300 Q246 340 300 338 Q336 334 352 314 L300 262 Z" fill="#A89272" stroke="#4A3D2E" strokeWidth={6} strokeLinejoin="round" />
-      <path d="M232 262 Q262 248 300 262" stroke="#fff" strokeWidth={9} fill="none" opacity={0.75} strokeLinecap="round" />
+      <g transform="translate(290 300) scale(1.55) translate(-290 -300)">
+        <path d="M238 244 Q214 262 226 300 Q246 340 300 338 Q336 334 352 314 L300 262 Z" fill="#A89272" stroke="#4A3D2E" strokeWidth={5} strokeLinejoin="round" />
+        <path d="M232 262 Q262 248 300 262" stroke="#fff" strokeWidth={8} fill="none" opacity={0.8} strokeLinecap="round" />
+      </g>
       {/* pantorrilla que va a la cadera (fuera de la lupa, a la izquierda) */}
       <path d={`M-60 ${300 + dy * 0.6} L${hx - 26} ${hy - 30}`} stroke="#141B26" strokeWidth={104} strokeLinecap="round" />
       <path d={`M-60 ${300 + dy * 0.6} L${hx - 26} ${hy - 30}`} stroke={ASPECTO.pantalon ?? "#2B2F3A"} strokeWidth={90} strokeLinecap="round" />
@@ -37,7 +39,7 @@ const Dibujo: React.FC<EstadoPie> = ({ gira = 0, lado = 0, goma = 0, cae = 0, to
         <path d="M54 -44 L76 -2 M88 -36 L108 2 M122 -26 L138 6" stroke="#F4F1EA" strokeWidth={9} opacity={0.85} strokeLinecap="round" /><path d="M54 -44 L76 -2 M88 -36 L108 2 M122 -26 L138 6" stroke="#141B26" strokeWidth={3} opacity={0.5} strokeLinecap="round" />
         <path d="M-8 -58 Q30 -70 62 -44" stroke="#F4F1EA" strokeWidth={6} fill="none" opacity={0.7} strokeLinecap="round" />
       </g>
-      {anillo && anillo.o > 0 && <circle cx={hx - 4 + (tobillo > 0.5 ? -30 : 0)} cy={hy + 6 + (tobillo > 0.5 ? -26 : 0)} r={52} fill="none" stroke={anillo.c} strokeWidth={9} opacity={anillo.o} />}
+      {anillo && anillo.o > 0 && <circle cx={hx + 8 + (tobillo > 0.5 ? -30 : 0)} cy={hy + 22 + (tobillo > 0.5 ? -40 : 0)} r={48} fill="none" stroke={anillo.c} strokeWidth={9} opacity={anillo.o} />}
     </svg>
   );
 };

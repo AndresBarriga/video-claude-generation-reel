@@ -14,9 +14,9 @@ const Mundo: React.FC<{ c: Cuerpo; pg?: PG; cx: number; cy: number; z: number; e
   <Escenario cx={cx} cy={cy} z={z} h={c.h}><Tu h={c.h} a={c.a} pg={pg} />{extra}</Escenario>
 );
 const enPantalla = (q: Pt, cam: { cx: number; cy: number; z: number }) => ({ px: (q.x - cam.cx) * cam.z + 540, py: (q.y - cam.cy) * cam.z + 960 });
-const CAM = { cx: 500, cy: 880, z: 1.6 };
-const LUPA = { sx: 600, sy: 1410, R: 235 };
-const MY = 1590; // la marca ✓/✗ va sobre el borde de abajo de la lupa
+const CAM = { cx: 500, cy: 940, z: 1.6 };
+const LUPA = { sx: 600, sy: 1290, R: 205 };
+const MY = 1550; // la marca ✓/✗ va sobre el borde de abajo de la lupa
 
 /** 23–29 s · Clave 1: el talón encima de la presa, no el tobillo. */
 export const Clave1: React.FC<P> = ({ pal, d }) => {
@@ -34,16 +34,17 @@ export const Clave1: React.FC<P> = ({ pal, d }) => {
 
 /** 29–35 s · Clave 2: gira el pie de lado y baja la punta → la goma se clava. «Recto y flojo» → resbala. */
 export const Clave2: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), kG = pal("gira") ?? 8, kM = pal("Recto") ?? Math.round(d * 0.62), kR = pal("resbala.") ?? Math.round(d * 0.85);
-  const bien = suave((f - kG) / 16) * (1 - suave((f - kM) / 8)), cae = sale((f - kR) / 12);
+  const f = useCurrentFrame(), kG = pal("gira") ?? 8, kB = pal("baja") ?? Math.round(d * 0.3), kM = pal("Recto") ?? Math.round(d * 0.62), kR = pal("resbala.") ?? Math.round(d * 0.85);
+  // de lado en cuanto sale la tarjeta («gira el pie de lado») · la punta baja con «baja la punta» · con «recto» vuelve a recto
+  const malo = suave((f - kM) / 8), lado = suave((f - 2) / 10) * (1 - malo), bien = suave((f - kB) / 12) * (1 - malo), cae = sale((f - kR) / 12);
   const c = cuerpo(1 - 0.5 * cae, { pieA: 1 - 0.35 * cae }), c1 = cuerpo(1);
   const fp = pieA(c1.h, c1.a).p;
-  const goma = c01((f - kG - 16) / 8) * (1 - c01((f - kM + 4) / 6));
+  const goma = c01((f - kB - 12) / 8) * (1 - c01((f - kM + 4) / 6));
   return <AbsoluteFill>
     <Mundo c={c} cx={CAM.cx} cy={CAM.cy} z={CAM.z} />
-    <Lupa {...LUPA} {...enPantalla(fp, CAM)} k={f + 10} gira={75 * bien} lado={bien} goma={goma} cae={cae} />
+    <Lupa {...LUPA} {...enPantalla(fp, CAM)} k={f + 10} gira={75 * bien} lado={lado} goma={goma} cae={cae} />
     <Clave n={2} t="DE LADO · PUNTA ABAJO" k={f - 2} c="#E2533F" />
-    <Marca x={540} y={MY} ok t="LA GOMA SE CLAVA" k={f < kM ? f - kG - 18 : -1} />
+    <Marca x={540} y={MY} ok t="LA GOMA SE CLAVA" k={f < kM ? f - kB - 14 : -1} />
     <Marca x={540} y={MY} ok={false} t="RECTO Y FLOJO" k={f - kM} />
   </AbsoluteFill>;
 };
