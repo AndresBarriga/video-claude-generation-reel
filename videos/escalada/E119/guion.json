@@ -2,7 +2,6 @@
  "id": "E119",
  "titulo": "Esta cinta (limpiar un desplome bajando)",
  "nicho": "escalada",
- "estado": "propuesta v4, sin OK",
  "molde_gancho": "peligro en marcha, desenlace oculto",
  "motor_radar": "1 peligro en marcha con desenlace oculto",
  "f0_prueba": true,
@@ -11,5 +10,120 @@
   "AAC Prescription oct. 2021",
   "Petzl Recuperar cintas en desplome",
   "Gripped 2016"
+ ],
+ "plantilla": "Tram",
+ "formato": "fijo",
+ "tipo_publicacion": "normal",
+ "verificado": true,
+ "bucles": {
+  "L1": "¿Por qué caes si la sueltas?",
+  "L2": "¿Cómo se evita?",
+  "L3": "¿Cómo llegas a las chapas?"
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "gancho",
+   "bloque": "gancho",
+   "texto": "Limpias un desplome. Sueltas esta exprés. Caes.",
+   "claves": [
+    "desplome.",
+    "exprés.",
+    "Caes."
+   ],
+   "abre": [
+    "L1"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "general",
+   "bloque": "promesa",
+   "texto": "Y hay una forma de evitarlo.",
+   "claves": [
+    "evitarlo."
+   ],
+   "abre": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "plomo",
+   "bloque": "contexto",
+   "texto": "Lo más fácil es que alguien suba de segundo a quitarlas. Si no hay quien, bajas quitándolas, pero en un desplome te quedas colgando debajo de la reunión, lejos de las chapas. ¿Cómo llegas a ellas?",
+   "claves": [
+    "segundo",
+    "reunión,",
+    "llegas"
+   ],
+   "abre": [
+    "L3"
+   ],
+   "cambio": "segundo → a plomo con la cota"
+  },
+  {
+   "tipo": "texto",
+   "visual": "engancha",
+   "bloque": "contexto",
+   "texto": "Con una exprés de tu arnés a la cuerda de tu asegurador: te lleva hasta la línea de chapas.",
+   "claves": [
+    "arnés",
+    "asegurador:",
+    "chapas."
+   ],
+   "cierra": [
+    "L3"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "quita",
+   "bloque": "contexto",
+   "texto": "Con la cuerda tensa, tiras hasta cada chapa y quitas la exprés de la pared.",
+   "claves": [
+    "tensa,",
+    "pared."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "polea",
+   "bloque": "payoff",
+   "texto": "Pero lejos de la pared, esa no. Tu peso dobla su cuerda en una V. Si la sueltas, la cuerda se endereza, aparece holgura de golpe y caes.",
+   "claves": [
+    "no.",
+    "V.",
+    "caes."
+   ],
+   "cierra": [
+    "L1"
+   ],
+   "cambio": "aro → V → polea y medidor → trayectoria"
+  },
+  {
+   "tipo": "pasos",
+   "visual": "nunca",
+   "bloque": "pasos",
+   "texto": "¿Y cómo evitas soltarla? Si puedes, nunca: te bajan con ella puesta, por encima de la última exprés, y esa se queda. Se recoge desde el suelo.",
+   "claves": [
+    "nunca:",
+    "queda.",
+    "suelo."
+   ],
+   "cambio": "baja por la cuerda → llega a la última → al suelo",
+   "cierra": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cierre",
+   "bloque": "cta",
+   "texto": "Mándaselo a quien te asegura cuando limpias.",
+   "claves": [
+    "asegura"
+   ]
+  }
  ]
 }
