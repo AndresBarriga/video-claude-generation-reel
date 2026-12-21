@@ -1,0 +1,163 @@
+{
+ "fotograma_0": "Plano general animado de dos personajes de escalada sobre un balancín de madera con fondo amarillo de rayos estilo cómic. A la izquierda, una chica sentada sobre presas de escalada; a la derecha, un hombre calvo con cinta naranja y arnés saltando en el aire. Texto inferior: '¿Qué músculos'.",
+ "gancho_voz": "¿Qué músculos no entrena escalar?",
+ "gancho_texto": "¿Qué músculos no entrena escalar?",
+ "primeros_3s": "En el segundo 0 aparece la pregunta con los personajes en el balancín; en el segundo 1 el hombre cae y rebota en el balancín mientras el texto completa 'no entrena escalar?'; en el segundo 2-3 el balancín bascula, la voz arranca con 'Escalar es tirar y agarrar' y aparecen círculos naranjas de atención en los pies.",
+ "planos": [
+  {
+   "s": 0,
+   "que_se_ve": "Dos escaladores en un balancín con fondo amarillo radiante.",
+   "texto_pantalla": "¿Qué músculos no entrena escalar?",
+   "movimiento": "El personaje de la derecha cae sobre el balancín y hace contrapeso."
+  },
+  {
+   "s": 3,
+   "que_se_ve": "El balancín se desequilibra; círculos naranjas señalan manos y pies.",
+   "texto_pantalla": "Escalar es tirar y agarrar y los que empujan y abren trabajan mucho menos",
+   "movimiento": "Círculos concéntricos parpadean sobre las extremidades de los personajes."
+  },
+  {
+   "s": 7,
+   "que_se_ve": "Matriz de 78 avatares de escaladores que se multiplican en pantalla.",
+   "texto_pantalla": "con 78 escaladores",
+   "movimiento": "Efecto zoom y multiplicación rápida de filas de monigotes."
+  },
+  {
+   "s": 10,
+   "que_se_ve": "Balanza de dos platos comparando fuerza de flexores (6 cubos y puño cerrado) frente a extensores (1 cubo y mano abierta).",
+   "texto_pantalla": "los dedos cerraban con unas seis veces más fuerza de la que abrían.",
+   "movimiento": "La balanza se inclina bruscamente hacia el lado de los 6 bloques."
+  },
+  {
+   "s": 13,
+   "que_se_ve": "Lupa gigante mostrando corte anatómico de hombro con dos músculos y flechas de rotación opuestas.",
+   "texto_pantalla": "Y en otro, los músculos que giran el hombro hacia fuera estaban más flojos que los que lo giran hacia dentro.",
+   "movimiento": "El músculo externo parpadea con icono de cansancio/flojera."
+  },
+  {
+   "s": 19,
+   "que_se_ve": "Personaje saludando junto a una lista numerada del 1 al 3 con barras y mancuernas.",
+   "texto_pantalla": "Por eso, tres ejercicios sencillos.",
+   "movimiento": "Aparecen secuencialmente los tres números y sus barras gráficas."
+  },
+  {
+   "s": 22,
+   "que_se_ve": "Ejercicio 1: monigote haciendo flexiones en el suelo con lupa anatómica sobre el tríceps/pectoral.",
+   "texto_pantalla": "El primero, flexiones, que empujan con pecho, hombro y tríceps.",
+   "movimiento": "El monigote sube y baja haciendo flexiones mientras el músculo de la lupa se contrae."
+  },
+  {
+   "s": 26,
+   "que_se_ve": "Ejercicio 2: brazo apoyado sobre una mesa haciendo extensión de muñeca con mancuerna bajo una lupa anatómica.",
+   "texto_pantalla": "El segundo, extensiones de muñeca con una mancuerna ligera, para la parte de arriba del antebrazo.",
+   "movimiento": "La muñeca sube y baja la mancuerna rítmicamente."
+  },
+  {
+   "s": 32,
+   "que_se_ve": "Ejercicio 3: press militar con mancuernas comparado en paralelo con colgarse en barra de dominadas.",
+   "texto_pantalla": "El tercero, press de hombro, que empuja hacia arriba, al revés que colgarte.",
+   "movimiento": "Flechas en sentidos contrarios (naranja hacia arriba para press, azul hacia abajo para colgarse)."
+  },
+  {
+   "s": 37,
+   "que_se_ve": "Varita mágica tachada con una cruz roja y lluvia de documentos de investigación científica.",
+   "texto_pantalla": "No son magia, una revisión de estudios solo encontró que un programa de fuerza",
+   "movimiento": "Aparece la cruz roja y caen hojas de papel con estudios científicos."
+  },
+  {
+   "s": 40,
+   "que_se_ve": "Lupa anatómica sobre articulación con un escudo verde de verificación de protección.",
+   "texto_pantalla": "previno lesiones de hombro y codo.",
+   "movimiento": "El escudo verde con el 'check' pulsa sobre la articulación."
+  },
+  {
+   "s": 43,
+   "que_se_ve": "Primer plano de la lupa mostrando un músculo con icono de sueño 'Z z z' y círculo de alerta.",
+   "texto_pantalla": "Así que escalar no deja dormidos esos músculos por falta de ganas, sino porque nunca les toca.",
+   "movimiento": "Las letras 'Z z z' flotan animadas y un destello blanco marca la reactivación."
+  },
+  {
+   "s": 48,
+   "que_se_ve": "Los dos escaladores chocando los cinco con una estrella de impacto entre sus manos.",
+   "texto_pantalla": "Comenta EMPUJA y te mando una guía de fuerza para escaladores.",
+   "movimiento": "Los brazos se levantan al unísono y chocan la palma generando una estrella brillante."
+  }
+ ],
+ "cambios_por_10s": 7,
+ "graficos": [
+  {
+   "s": 3,
+   "tipo": "círculos concéntricos de atención",
+   "que_muestra": "Puntos de tracción y apoyo de los pies y manos.",
+   "como_se_anima": "Pulso continuo naranja alrededor de los pies."
+  },
+  {
+   "s": 10,
+   "tipo": "diagrama",
+   "que_muestra": "Balanza de fuerza comparando 6 bloques de agarre vs 1 bloque de apertura.",
+   "como_se_anima": "El plato izquierdo cae pesadamente por la diferencia 6:1."
+  },
+  {
+   "s": 14,
+   "tipo": "flecha circular y corte anatómico",
+   "que_muestra": "Rotación interna vs externa del hombro.",
+   "como_se_anima": "Flechas curvas girando en sentidos opuestos alrededor de la cabeza humeral."
+  },
+  {
+   "s": 20,
+   "tipo": "lista / medidor",
+   "que_muestra": "Lista numerada 1, 2, 3 con siluetas de mancuernas.",
+   "como_se_anima": "Aparición escalonada de arriba abajo."
+  },
+  {
+   "s": 25,
+   "tipo": "lupa anatómica",
+   "que_muestra": "Activación muscular de tríceps y hombro durante la flexión.",
+   "como_se_anima": "El haz de fibras se ilumina en naranja al extender el codo."
+  },
+  {
+   "s": 28,
+   "tipo": "lupa anatómica",
+   "que_muestra": "Activación del extensor radial y cubital en el antebrazo.",
+   "como_se_anima": "El músculo superior se hincha y cambia de color al subir la mancuerna."
+  },
+  {
+   "s": 34,
+   "tipo": "flecha",
+   "que_muestra": "Vector de fuerza de empuje vertical vs tracción vertical.",
+   "como_se_anima": "Flecha naranja sube mientras la flecha azul baja simultáneamente."
+  },
+  {
+   "s": 37,
+   "tipo": "✗/✓",
+   "que_muestra": "Una cruz roja 'X' sobre una varita mágica descartando soluciones milagro.",
+   "como_se_anima": "Aparece con golpe de escala sobre la varita."
+  },
+  {
+   "s": 41,
+   "tipo": "✗/✓ y escudo",
+   "que_muestra": "Escudo de protección articular con check verde.",
+   "como_se_anima": "Aparece con rebote pop-up sobre el codo."
+  }
+ ],
+ "estudio_o_cifra": "Presenta dos evidencias empíricas: 1) 'Estudio con 78 escaladores' donde la fuerza de flexión de dedos superaba 6 a 1 a la de extensión (visualizado con 78 monigotes y una balanza de 6 cubos contra 1). 2) 'Una revisión de estudios' que demostró que el entrenamiento de fuerza de empuje/antagonistas previno lesiones de hombro y codo (representado con documentos científicos y un escudo verde de protección).",
+ "estructura_retencion": "error→consecuencia→solución",
+ "bucles": [
+  {
+   "s_abre": 0,
+   "promesa": "Descubrir qué músculos no entrena escalar y cómo compensarlo.",
+   "s_cierra": 48
+  },
+  {
+   "s_abre": 20,
+   "promesa": "Tres ejercicios sencillos para solucionar la descompensación.",
+   "s_cierra": 37
+  }
+ ],
+ "cierre_cta": "Cierre directo a cámara animada con choque de manos y CTA de 'palabra clave': pide comentar la palabra 'EMPUJA' en comentarios a cambio de enviar por mensaje directo una guía gratuita de fuerza para escaladores (automatización con bot/ManyChat).",
+ "estilo_visual": "Animación digital 2D cutout/vectorial, trazos negros gruesos estilo cómic desenfadado, fondo amarillo radial dinámico con rayos de luz, paleta de colores planos muy contrastados (naranja, cian, verde) e inserción constante de lupas con anatomía interna simplificada.",
+ "por_que_funciona": "1) En el segundo 00:00 rompe una creencia muy extendida entre deportistas ('escalar lo entrena todo') con una metáfora visual instantánea (un balancín desequilibrado). 2) En el segundo 00:10 traduce datos científicos áridos en una balanza intuitiva 6 a 1, eliminando la fricción cognitiva. 3) En el segundo 00:20 retiene a la audiencia transformando la teoría en una lista rápida y accionable de solo 3 ejercicios mostrados con lupa anatómica explicativa.",
+ "replicable_en_animacion": "El recurso de la 'lupa anatómica en tiempo real': superponer un círculo flotante que actúa como lupa de rayos X mostrando qué músculo interno exacto se contrae (cambiando a color naranja/activo) mientras el personaje exterior ejecuta el movimiento deportivo.",
+ "metodo_viral": "Fórmula: Gancho con pregunta de mito/carencia deportiva + demostración con metáfora visual y datos de estudios + lista rápida de 3 soluciones anatómicas animadas + CTA con palabra clave para lead magnet. Ejemplo de aplicación: '¿Qué articulación destruye hacer rápel sin machard?', mostrando un balancín de seguridad, datos de accidentes con monigotes, 3 nudos autobloqueantes sencillos y CTA 'Comenta NUDO'.",
+ "_modelo": "models/gemini-3.8-flash"
+}
