@@ -10,13 +10,14 @@
 - 21-dic 11:54 · Pidió aplicar `docs/evidencia/betaclimblab.md`: un gesto, no una lista; distancia a la vista; decir la caída sin enseñarla; envío con nombre; sin pantalla de logo.
 - 21-dic 11:57 · «No llegas a la chapa. Y no es por bajito» es otro tema: no mezclar.
 - Gustos que aplican (`docs/registro/gustos.md`): nada de pictogramas ni texto+emoji como visual; personaje con cara; escenario nuevo (desplome de roca, no el bloque exterior de siempre); objetos bien colocados con el esqueleto (la cinta en el anillo del arnés, no a ojo); cierre que no sea flojo.
+- 21-dic 12:03 · Correcciones: la 1.ª frase «esta cinta… de la pared» no se entiende; «lo más fácil, de segundo» tiene que decir que es para limpiar el desplome; **la transición debe verse en dos pasos: primero te aseguras DIRECTO a la chapa y después sueltas la exprés del tram** (estar cerca de la pared no basta; lo importante es la conexión directa); rótulos **«EXPRÉS DE LA VÍA»** (las que quitas de las chapas) y **«EXPRÉS DEL TRAM»** (la que une tu arnés con la cuerda del asegurador), para que nadie piense en un anclaje personal (PAS). Skip: aplicar lo aprendido esta semana; tema útil y poco explicado, espera guardados, reposts y envíos.
 - Al hablar con Andrés: «el vídeo de la cinta», no el código.
 
 ## Contexto para quien produzca
 1. Lee `docs/conocimiento/limpiar-y-bajar-riesgos.md` (secciones del tram y de Petzl). Ahí está lo que dicen las fuentes y lo que **no** dicen.
 2. **Seguridad estricta:** es un aviso, no un tutorial. No se enseña cómo montar el tram paso a paso ni con qué mosquetón; solo «una cinta entre tu arnés y la cuerda de tu asegurador». Cierre: se aprende con quien sepa.
 3. **Lo que no se afirma:** que sea más fácil bajar que segundar (es al revés, lo dice Andrés); cifras de accidentes (no hay); «el asegurador sale volando».
-4. **Dos «cintas» distintas:** las exprés de la pared se quitan (eso está bien); la que no se suelta lejos es **tu cinta del arnés** (tram). Rotular siempre «EXPRÉS DE LA PARED» y «TU CINTA». Sin cifras en el suelo (no hay dato real).
+4. **Dos exprés distintas:** las de la vía se quitan (bien); la que no se suelta lejos es la **exprés del tram** (Petzl la llama «teleférico»). Rotular siempre «EXPRÉS DE LA VÍA» y «EXPRÉS DEL TRAM»; nunca «cinta» a secas (se confunde con un PAS). Sin cifras en el suelo (no hay dato real).
 5. Riesgos de familia: el tema cuerda/bajar dio flojo (1,1–1,5 seguidores/1K). El talón en el desplome comparte escenario: este vídeo no habla de pies.
 6. Tras publicar: enlace en `datos/ig-map.json` el mismo día.
 
@@ -29,43 +30,43 @@ Problema: bajas limpiando un desplome con una cinta que te une a la cuerda de tu
 ## Gancho
 | | Apertura | Mecanismo | Claridad · curiosidad · en juego · verdad |
 |---|---|---|---|
-| **A (elegida)** | F0: primer plano del escalador (cabeza, mano y arnés llenan el cuadro) colgando **lejos** bajo un techo, la mano en la cinta que une su arnés con la cuerda tensa; abajo, el suelo a la vista con una flecha y el rótulo «SUELO», sin cifra. Rótulo «ESTA CINTA» con flecha. Voz: «Si quitas esta cinta lejos de la pared, caes de golpe.» | Peligro en marcha, desenlace oculto (radar 1) | 5 · 5 · 5 · 5 (AAC: «slack will be introduced… you will drop suddenly») |
+| **A (elegida)** | F0: primer plano del escalador (cabeza, mano y arnés llenan el cuadro) colgando **lejos** bajo un techo, la mano en la cinta que une su arnés con la cuerda tensa; abajo, el suelo a la vista con una flecha y el rótulo «SUELO», sin cifra. Rótulo «EXPRÉS DEL TRAM» con flecha. Voz: «Limpias un desplome. Sueltas esta exprés. Caes.» | Peligro en marcha, desenlace oculto (radar 1) | 5 · 5 · 5 · 5 (AAC: «slack will be introduced… you will drop suddenly») |
 | B | Gemelos: dos escaladores quitan la misma cinta, uno pegado a la pared y otro lejos; uno baja tranquilo, el otro se desploma (causa oculta). | Gemelos (radar 2) | 4 · 4 · 4 · 5 (más lento de leer en 1 s) |
 | C | «No sueltes esta cinta» con la mano a punto, primer plano. | Prohibir el gesto instintivo (radar 4) | 4 · 3 · 4 · 5 |
 Molde no repetido: los 4 últimos fueron reatribución (Fermín 2), paradoja (Cuerda), ninguno (Villena) y comparación con estudio (Misma vía). Se paga en el s 24 (cuándo sí se quita). Segundo gancho en el s 14 («pero…»).
 
 ## Prueba del fotograma 0 (manual §3)
 1. ¿Persona u objeto real con algo en juego? **Sí**: un solo sujeto grande (escalador con la mano en la cinta), el suelo a la vista. Asegurador fuera de cuadro o diminuto.
-2. ¿1.ª frase ≤5 palabras clave con riesgo? **Sí**: «quitas · cinta · lejos · pared · caes».
+2. ¿1.ª frase ≤5 palabras clave con riesgo? **Sí**: «limpias · desplome · sueltas · exprés · caes» (tres frases cortas; «desplome» sitúa antes del s 2).
 3. ¿Un desconocido sabe en el s 1 qué se juega? **Sí**: está colgado, tiene el suelo debajo y una mano en algo que lo sujeta.
 4. ¿Aviso previo sobre este F0 sin cambiar? **No**: la v1 tenía dos sujetos y pregunta escrita; corregido.
 
 ## Bucles
-- L1 ¿por qué caes si la quitas? — abre 0 s · cierra ~24 s.
+- L1 ¿por qué caes si la quitas? — abre 0 s · cierra ~23 s.
 - L2 ¿cuándo sí se puede quitar? — abre ~14 s · cierra ~32 s.
 Siempre hay uno abierto entre 0 y 32 s.
 
-## Guion (~40 s)
+## Guion (v4.1, ~41 s)
 | s | Voz | Se ve | Bucles |
 |---|---|---|---|
-| 0–4 | «Si quitas esta cinta lejos de la pared, caes de golpe.» | F0. La cuerda vibra; corte a los 3 s a plano general del desplome (2.ª imagen). | abre L1 |
-| 4–9 | «Lo más fácil: subir de segundo. Si no hay quien, bajas limpiando con una cinta que te une a la cuerda de tu asegurador.» | Rótulo «SI NO HAY SEGUNDO» (sin tachar) → plano de la cinta: arnés–cinta–cuerda que baja al asegurador. | |
-| 9–14 | «Tiras de esa cuerda, remas hasta cada chapa y sacas la exprés de la pared.» | Escalador casi horizontal tirando hacia la chapa, saca la exprés; rótulo «EXPRÉS DE LA PARED». | |
-| 14–19 | «Pero tu cinta del arnés es la que te mantiene tirando de la cuerda tensa. Esa no.» | Rótulo «TU CINTA» sobre el arnés; la cuerda entre el escalador y su asegurador se marca en rojo: hay un tramo «de sobra». | abre L2 |
-| 19–24 | «Suéltala colgando lejos, y toda la holgura entra de golpe.» | Rebobina al F0: la mano suelta la cinta lejos de la pared → **corte en negro antes de la caída** (decir, no enseñar); la flecha «SUELO» parpadea. | cierra L1 |
-| 24–32 | «El gesto: suéltala solo pegado a la pared, ya enganchado a la chapa.» | Un solo gesto, grande: mosquetón a la chapa → ahora sí, la cinta fuera. Rótulo «PEGADO + CHAPA». | |
-| 32–36 | «Y la exprés más baja, déjala. Se recoge desde el suelo.» | La exprés queda en la pared; desde abajo, una pértiga la recoge. | cierra L2 |
-| 36–40 | «Esto se aprende con quien sepa. Mándaselo a quien te asegura cuando limpias.» | Vuelve al F0 (bucle), sin logo. | |
-Bloques ≤ 8 s; 3 imágenes distintas en los 5 primeros s; nada de listas numeradas.
+| 0–3 | «Limpias un desplome. Sueltas esta exprés. Caes.» | F0: primer plano, mano en la exprés que une el arnés con la cuerda tensa; rótulo «EXPRÉS DEL TRAM» con flecha; suelo a la vista con flecha «SUELO». Corte a los 2 s a plano general del desplome (2.ª imagen). | abre L1 |
+| 3–8 | «Para limpiar un desplome, lo más fácil es que alguien suba de segundo. Si no hay quien, bajas con una exprés que une tu arnés a la cuerda de tu asegurador: el tram.» | 3.ª imagen: esquema arnés → exprés → cuerda que baja al asegurador; rótulo «EXPRÉS DEL TRAM». | |
+| 8–13 | «Tiras de esa cuerda, remas hasta cada chapa y quitas las exprés de la vía.» | Escalador casi horizontal; saca una exprés de la chapa; rótulo «EXPRÉS DE LA VÍA». | |
+| 13–18 | «Pero la del tram, esa no. Te mantiene pegado y guarda la holgura.» | Rótulo «EXPRÉS DEL TRAM» sobre el arnés; la cuerda de sobra se marca en rojo. | abre L2 |
+| 18–23 | «Suéltala colgando lejos de la pared, y toda esa holgura entra de golpe.» | Vuelve al F0: la mano suelta la exprés del tram lejos → corte a negro antes de la caída (decir, no enseñar); la flecha «SUELO» parpadea. | cierra L1 |
+| 23–32 | «El orden: primero te aseguras directo a la chapa. Después, y solo después, sueltas el tram.» | Dos pasos, uno por plano: «1 · DIRECTO A LA CHAPA» (mosquetón del arnés a la chapa, se ve tensar) → «2 · AHORA EL TRAM» (se suelta la exprés del tram). Estar cerca de la pared sin el paso 1 no vale: no se enseña así. | cierra L2 |
+| 32–37 | «Y la exprés más baja, déjala. Se recoge desde el suelo.» | La exprés queda en la chapa; desde abajo, una pértiga la recoge. | |
+| 37–41 | «Esto se aprende con quien sepa. Mándaselo a quien te asegura cuando limpias.» | Vuelve al F0 (bucle), sin logo. | |
+3 imágenes distintas antes del s 5; bloques ≤ 9 s; ninguna lista.
 
 ## Las 4 preguntas
 - Qué frena el dedo en 3 s: alguien colgado, mano en lo que lo sujeta, suelo a la vista y «caes de golpe».
-- Segundo gancho: s 14, «Esa no» (abre ¿y cuándo sí?).
+- Segundo gancho: s 13, «esa no» (abre ¿y cuándo sí?).
 - Qué retiene hasta el final: «¿cuándo sí se quita?» (s 24) y la exprés que se queda (s 32).
 - Qué sabe ya la gente: usar la cinta para pegarse; no que quitarla es lo peligroso.
 
 ## Revisión sí/no
-Sin sonido: sí (rótulos «ESTA CINTA», «EXPRÉS DE LA PARED», «TU CINTA», «PEGADO + CHAPA»). Algo en juego en el s 1: sí. Gancho cada 6–10 s: sí (0, 4, 14, 19, 24, 32). Un solo mensaje: sí. Se cumple el gancho: sí (s 19–24 explica por qué caes). Motivo para mandarlo: sí, al asegurador. Física y seguridad: sí, todo en AAC; sin tutorial. Se parece a los últimos: no.
+Sin sonido: sí (rótulos «EXPRÉS DEL TRAM», «EXPRÉS DE LA VÍA», «1 · DIRECTO A LA CHAPA», «2 · AHORA EL TRAM»). Algo en juego en el s 1: sí. Gancho cada 6–10 s: sí (0, 3, 13, 18, 23, 32). Un solo mensaje: sí. Se cumple el gancho: sí (s 19–24 explica por qué caes). Motivo para mandarlo: sí, al asegurador. Física y seguridad: sí, todo en AAC; sin tutorial. Se parece a los últimos: no.
 
 ## Fuentes (en el pie)
 - AAC, «Know the Ropes: Cleaning Sport Routes» (Accidents in North American Climbing 2021): tram; soltarlo lejos de la pared mete holgura y caes de golpe, muy peligroso cerca del suelo; soltarlo cerca de la pared, ya en la chapa; dejar la exprés más baja y recogerla desde el suelo.
@@ -74,7 +75,7 @@ Sin sonido: sí (rótulos «ESTA CINTA», «EXPRÉS DE LA PARED», «TU CINTA»,
 - Gripped (2016): lo más fácil suele ser limpiar al segundar.
 
 ## Predicción (a `maestra.csv`)
-Skip 38–46 % (F0 con riesgo, pero 5 de 6 predicciones salieron peor que el rango y la familia cuerda/bajar rinde flojo). Seguidores 1,5–3/1K. Envíos altos.
+**Objetivo (Andrés): skip bajo, < 30 %**, con lo aprendido esta semana (riesgo en la 1.ª frase, «desplome» antes del s 2, 3 imágenes en 5 s, nada que explicar antes del s 5). **Predicción honesta: 30–38 %** (5 de 6 predicciones salieron peor que el rango; si baja de 30, lo que cambió es el arranque). Guardados y envíos altos: tema útil y poco explicado. Seguidores 1,5–3/1K. Envíos altos.
 
 ## Crítico
 v1–v2: F0 con dos sujetos y pregunta escrita; afirmaciones más fuertes que Petzl; contador vacío → corregido. v4 (21-dic): cota «SUELO · 3 m» inventada rompía el medidor fijo → quitada, motor solo 1 · dos «cintas» sin distinguir (riesgo de entender «no quites las exprés») → rótulos y voz separadas · «lo más fácil» → condicionado a «si no hay quien» (coincide con Andrés y con AAC) · predicción subida. Aplicado todo.
