@@ -4,7 +4,7 @@
  "nicho": "escalada",
  "plantilla": "Circuito",
  "formato": "reto",
- "verificado": false,
+ "verificado": true,
  "molde_gancho": "reto con cifras (gancho de E108 calcado; solo cambia el tema)",
  "motor_radar": "3 medidor fijo (contadores con las cifras reales, montaje rápido como E108 s 6–11); 6 estudio hecho gráfico",
  "f0_prueba": true,
@@ -35,7 +35,8 @@
    "abre": [
     "L1",
     "L2"
-   ]
+   ],
+   "tipo": "gancho"
   },
   {
    "visual": "colgadas",
@@ -47,7 +48,8 @@
    ],
    "cierra": [
     "L1"
-   ]
+   ],
+   "tipo": "texto"
   },
   {
    "visual": "dominadas",
@@ -55,21 +57,24 @@
    "claves": [
     "rápido,",
     "despacio."
-   ]
+   ],
+   "tipo": "texto"
   },
   {
    "visual": "piernas",
    "texto": "Piernas: colgado, sin balancearte.",
    "claves": [
     "balancearte."
-   ]
+   ],
+   "tipo": "texto"
   },
   {
    "visual": "flexiones",
    "texto": "Flexiones, porque escalar solo tira.",
    "claves": [
     "tira."
-   ]
+   ],
+   "tipo": "texto"
   },
   {
    "visual": "travesia",
@@ -78,7 +83,8 @@
     "fácil",
     "bajar."
    ],
-   "cambio": "corte a los pies y el reloj acelera"
+   "cambio": "corte a los pies y el reloj acelera",
+   "tipo": "texto"
   },
   {
    "visual": "rondas",
@@ -86,7 +92,8 @@
    "claves": [
     "Tres",
     "rondas."
-   ]
+   ],
+   "tipo": "texto"
   },
   {
    "visual": "dato",
@@ -99,7 +106,8 @@
    ],
    "abre": [
     "L3"
-   ]
+   ],
+   "tipo": "texto"
   },
   {
    "visual": "aviso",
@@ -111,7 +119,8 @@
    ],
    "cierra": [
     "L3"
-   ]
+   ],
+   "tipo": "texto"
   },
   {
    "visual": "cta",
@@ -122,7 +131,8 @@
    ],
    "cierra": [
     "L2"
-   ]
+   ],
+   "tipo": "cierre"
   }
  ]
 }

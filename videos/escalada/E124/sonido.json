@@ -1,0 +1,24 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  { "nombre": "musica", "inicio": { "escena": 0 }, "fin": { "escena": "cta", "final": true }, "volumen": 0.12, "bucle": true, "fundido": [0.05, 0.8] },
+  { "nombre": "roce", "inicio": { "escena": 0 }, "duracion": 0.6, "volumen": 0.4 },
+  { "nombre": "zas", "inicio": { "escena": 0, "palabra": "ocho" }, "duracion": 0.4, "volumen": 0.3 },
+  { "nombre": "zas", "inicio": { "escena": 0, "palabra": "diez" }, "duracion": 0.4, "volumen": 0.3 },
+  { "nombre": "zas", "inicio": { "escena": 0, "palabra": "quince" }, "duracion": 0.4, "volumen": 0.3 },
+  { "nombre": "zas", "inicio": { "escena": 0, "palabra": "travesía" }, "duracion": 0.4, "volumen": 0.3 },
+  { "nombre": "zas", "inicio": { "escena": 0, "palabra": "repites" }, "duracion": 0.4, "volumen": 0.3 },
+  { "nombre": "golpe", "inicio": { "escena": 0, "palabra": "escalador.", "mas": -0.05 }, "duracion": 0.8, "volumen": 0.5 },
+  { "nombre": "clic", "inicio": { "escena": "colgadas", "palabra": "apoyados." }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "clic", "inicio": { "escena": "dominadas", "palabra": "despacio." }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "clic", "inicio": { "escena": "piernas", "palabra": "balancearte." }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "clic", "inicio": { "escena": "flexiones", "palabra": "tira." }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "clic", "inicio": { "escena": "travesia", "palabra": "bajar." }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "golpe", "inicio": { "escena": "rondas", "palabra": "rondas.", "mas": -0.05 }, "duracion": 0.8, "volumen": 0.55 },
+  { "silencio": true, "inicio": { "escena": "dato", "mas": -0.35 }, "duracion": 0.6 },
+  { "nombre": "zas", "inicio": { "escena": "dato" }, "duracion": 0.4, "volumen": 0.4, "ignoraSilencio": true },
+  { "nombre": "clic", "inicio": { "escena": "dato", "palabra": "grado." }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "clic", "inicio": { "escena": "aviso", "palabra": "adelante." }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "zas", "inicio": { "escena": "cta" }, "duracion": 0.4, "volumen": 0.4 }
+ ]
+}

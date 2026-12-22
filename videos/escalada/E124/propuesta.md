@@ -1,6 +1,7 @@
 # E124 · Circuito de escalador (réplica del ritmo de «Físico», E108, solo con ejercicios de escalada)
 
-**Estado: para revisión de Andrés (puerta 1). No producir hasta «OK de Andrés (puerta 1)».**
+**Estado: aprobada (v2).**
+OK de Andrés (puerta 1): 2026-12-22 10:13 («Ok» a la v2: gancho de E108, pies apoyados como opción fácil).
 Con Andrés: «el vídeo del circuito».
 
 ## Opinión
