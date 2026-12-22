@@ -2,6 +2,18 @@
 
 **Estado: OK de puerta 1 (abajo). En borrador sin voz.**
 
+## PENDIENTE 23-dic · cambiar SOLO el arranque (pedido por Andrés, 22-dic 23:59)
+**Antes de empezar: comprobar que no está publicado. Si ya lo está, no se rehace** (las versiones rehechas se quedan en ~2K).
+
+- **Voz nueva (solo esta frase, empalmada):** «La misma mano: aquí te sujeta… aquí te tira.» Sustituye a «Aprietas con todas tus fuerzas… y la mano se te va igual.»
+- **0–2 s:** mano 3D grande cerrada en el cazo, con peso colgando, firme.
+- **2–4 s:** corte a la misma mano, con el mismo gesto, en el romo verde: resbala. Se corta antes de que se suelte del todo. Sin decir ni escribir «romo» ni cómo se coge.
+- **El romo tiene que ser la última imagen del arranque:** «A esta volvemos al final» y «¿Ves la presa del principio?» se refieren a él.
+- **No se toca nada más** desde «Cada presa pide una mano distinta…». Revisar solo lo que depende del arranque: empalme de audio y duración, bucle (el cierre rimaba con el F0 antiguo) y 1.ª línea del pie.
+- **Pasos:** borrador sin voz del arranque → OK de Andrés → frase de voz → empalme, sin render completo. El OK de puerta 1 de abajo es del arranque anterior.
+- **Por qué:** comparación con pregunta abierta («¿por qué aquí no?»). Desde el 20-nov, los arranques de «parece una cosa y es otra» hacen 42K de mediana (n = 12) y los de diagnóstico, 17K (n = 8).
+- **Duda honesta:** esa clasificación se hizo sabiendo los resultados, y el arranque actual no es un diagnóstico puro: se parece al de Tres errores al chapar (91K), contado como «parece una cosa y es otra». La mejora es una apuesta, no un hecho. Enseñar a Andrés los dos arranques juntos y que elija.
+
 ## Decisiones de Andrés (léelas antes de tocar nada)
 - 22-dic 08:28 · Manda como idea un carrusel de @climbpals.app («5 climbing holds and how to use them»). Quiere «un vídeo muy dinámico, uno detrás de otro y enganchando a la gente».
 - 22-dic 08:28 · Duda: «no sé si molaría también poner ejemplos de estos mismos en roca». Resuelto a las 08:40.

@@ -33,6 +33,7 @@ Siguientes: leer la vía · factor de caída · llegas al nudo y no tocas el sue
 Cada uno con un mecanismo de gancho distinto y su `molde_gancho` en `maestra.csv`.
 
 ## Cola (en orden; almacén en `docs/ideas/`)
+- **23-dic, lo primero — Cinco presas (E125): cambiar solo el arranque** (Andrés, 22-dic). Instrucciones arriba en `videos/escalada/E125/propuesta.md`. Si ya está publicado, no se toca.
 0. **PRODUCIR PRONTO — «Misma mochila. Mismo peso.»** (Andrés lo confirma el 21-dic; @reinodecumbres sacó 69K con «no es la mochila… es cómo la armaste», 5,4×) (E105, cuerpo/divulgativo, primera prueba del formato): guion v2 aprobado por Andrés 12-dic → `videos/escalada/E105/propuesta.md`. Falta escenario nuevo, escenas y render.
 1. ~~Comba en las primeras chapas~~ (aparcado: chapaje ya salió 4 veces; solo por otra puerta)
 2. Mito: más dominadas / una a un brazo
