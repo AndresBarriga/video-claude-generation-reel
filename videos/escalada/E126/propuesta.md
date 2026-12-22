@@ -1,4 +1,4 @@
-# E125 · El route setter (quien monta las vías)
+# E126 · El route setter (quien monta las vías)
 
 **Estado: aprobada (v2, gags).**
 OK de Andrés (puerta 1): 2026-12-22 13:36 («Venga sí. Dale a ver» a la v2 de gags).
@@ -99,7 +99,7 @@ Fuentes nuevas: CBJ «Blocking: stack a blocker over a hold… slot that demands
 
 ## Decisiones de Andrés
 - 22-dic 13:31: darle una vuelta: gags de «presa buena que estropean» (regleta bloqueada, cazo invertido…). 13:33: «Reescribe, sí».
-- 22-dic 13:31: propone serie de presas para después: tipos (cazo, regleta, pinza, agujero, romo como revelación) y dirección de tracción (invertido, lateral, gastón; vertical). Serían E126/E127 (E119/E120 ya existen). Orden acordado: route setter mañana con la semana; serie de presas después de Navidad.
+- 22-dic 13:31: propone serie de presas para después: tipos (cazo, regleta, pinza, agujero, romo como revelación) y dirección de tracción (invertido, lateral, gastón; vertical). Tipos de presa salió como E125 en la otra sesión; dirección de tracción sería E127 (route setter pasó a E126). Orden acordado: route setter mañana con la semana; serie de presas después de Navidad.
 - 21-dic: «Route setter puede quedar gracioso.» Buen tema; lo podemos hacer nosotros. Sirve también para vía, no solo bloque.
 - 21-dic (idea): con o sin Nacho. Sale igual sin él.
 - 22-dic 11:08: calendario: el 23 sale «la semana» + uno nuevo. Este es el nuevo.
