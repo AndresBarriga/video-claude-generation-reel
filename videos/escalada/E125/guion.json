@@ -5,12 +5,12 @@
  "plantilla": "Setter",
  "formato": "explicativo",
  "verificado": true,
- "molde_gancho": "peligro en marcha + culpable revelado en el s3 (quien monta)",
- "motor_radar": "1 peligro en marcha (la mano que se va, sin caída); 9 cierre que vuelve al F0",
+ "molde_gancho": "algo bueno a punto de estropearse (culpable entra en el F0)",
+ "motor_radar": "1 peligro en marcha (la regleta a punto de estropearse); 9 cierre que vuelve al F0",
  "f0_prueba": true,
  "bucles": {
-  "L1": "¿Quién la ha girado?",
-  "L2": "¿Cuáles son los tres trucos?",
+  "L1": "¿Qué le va a hacer?",
+  "L2": "¿Cuál es el peor?",
   "L3": "¿La vía está mal montada?"
  },
  "fuentes": [
@@ -20,11 +20,11 @@
  "escenas": [
   {
    "visual": "gancho",
-   "texto": "Se te va a ir la mano: han girado la presa.",
+   "texto": "Tenías una regleta perfecta. Hasta que llegó quien monta las vías.",
    "claves": [
-    "mano:",
-    "girado",
-    "presa."
+    "perfecta.",
+    "llegó",
+    "vías."
    ],
    "tipo": "gancho",
    "abre": [
@@ -33,13 +33,12 @@
    ]
   },
   {
-   "visual": "quien",
-   "texto": "Ha sido quien monta la vía. Ya no la coges igual: te toca mover la cadera. Y le quedan dos trucos.",
+   "visual": "gag1",
+   "texto": "Le pone un bloque encima. Ahora solo cabe la punta de los dedos: entras preciso o no entras.",
    "claves": [
-    "monta",
-    "igual:",
-    "cadera.",
-    "dos"
+    "bloque",
+    "punta",
+    "preciso"
    ],
    "tipo": "texto",
    "cierra": [
@@ -50,22 +49,31 @@
    ]
   },
   {
-   "visual": "truco2",
-   "texto": "Dos: mueve los pies. Altos y cerca, el paso pide impulso. Bajos o lejos, vas en estático y tirando de abdomen.",
+   "visual": "gag2",
+   "texto": "¿Un cazo? Le da la vuelta. Ahora es un invertido: sube los pies y tira hacia arriba.",
    "claves": [
-    "Dos:",
-    "impulso.",
+    "cazo?",
+    "vuelta.",
+    "invertido:",
+    "arriba."
+   ],
+   "tipo": "texto"
+  },
+  {
+   "visual": "gag3",
+   "texto": "¿El pie bueno? Lo aleja. Adiós a lanzar: vas en estático y tirando de abdomen.",
+   "claves": [
+    "pie",
+    "aleja.",
     "estático",
     "abdomen."
    ],
-   "tipo": "texto",
-   "cambio": "pantalla partida impulso / estático"
+   "tipo": "texto"
   },
   {
-   "visual": "truco3",
-   "texto": "Tres, el más malo: en el paso duro, una presa que parece buena… y no lo es.",
+   "visual": "gag4",
+   "texto": "Y el más malo: una presa que parece buena… y no lo es.",
    "claves": [
-    "Tres,",
     "malo:",
     "buena…",
     "es."
@@ -77,12 +85,12 @@
   },
   {
    "visual": "leer",
-   "texto": "¿Y cómo lo lees antes de subir? Mira el magnesio: marca dónde se agarra. ¿Goma debajo de una presa? Puntera. ¿En el lateral? Talón.",
+   "texto": "¿Cómo lo lees antes de subir? El magnesio marca dónde se agarra. Goma debajo de una presa: puntera. En el lateral: talón.",
    "claves": [
     "subir?",
-    "magnesio:",
-    "Puntera.",
-    "Talón."
+    "magnesio",
+    "puntera.",
+    "talón."
    ],
    "tipo": "texto",
    "cambio": "lupa magnesio → goma"

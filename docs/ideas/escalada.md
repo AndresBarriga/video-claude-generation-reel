@@ -455,3 +455,7 @@ Tema: cómo poner el tape, para qué sirve, proteger poleas y piel. Hay para var
 - **B · «1 minuto sí, 1 minuto no»** (Lattice/UKC, capacidad aeróbica): 10 repeticiones de 1 min escalando y 1 min de descanso, 2 grados por debajo de tu a vista; pump alto solo al final. En autoseguro o con compañero. Regeneración: 4 grados por debajo, 3 min de descanso, «tan fácil que puedas charlar».
 - **C · Vueltas de primero** (Gripped): vía 1–2 grados por debajo de tu máximo a vista; si caes, te bajan y vuelves a subir enseguida. Autoseguro (Gripped): una vía que puedas subir y destrepar 5 veces.
 - Para resistencia, un vía-escalador que entrena 3 veces a la semana debería tener al menos 2 sesiones de resistencia (UKC/Lattice).
+
+## 22-dic 13:31 · Serie de presas (Andrés), después de Navidad
+- E126 «Cómo agarrar cada tipo de presa»: cazo, regleta, pinza, agujero y romo (revelación final). Mantener los cinco.
+- E127 «La presa no siempre tira hacia donde crees» (= «Presas y dirección de carga», 6-nov): invertido, lateral, gastón (vertical como punto de partida). Gancho con riesgo, no «parece imposible hasta que…».
