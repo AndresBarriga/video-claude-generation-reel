@@ -33,6 +33,8 @@ export const ESTADOS: Partial<Record<Tipo, Record<string, Estado>>> = {
   romo: {
     agarra: { pos: [-0.05, -0.28, 1.54], rot: [-54, 0, 8], ap: { index: [-0.5, 0.36, 0.2, 0, 0, "pega"], middle: [-0.1, 0.38, 0.15, 0, 0, "pega"], ring: [0.3, 0.36, 0.15, 0, 0, "pega"], pinky: [0.68, 0.25, 0.25, 0, 0, "pega"], thumb: [-0.95, -0.1, 0.6] } },
     garra: { pos: [-0.05, -0.36, 1.44], rot: [-40, 0, 0], ap: { index: [-0.42, 0.35, 0.35], middle: [-0.06, 0.42, 0.3], ring: [0.27, 0.38, 0.3], pinky: [0.56, 0.28, 0.4], thumb: [-0.85, -0.05, 0.75] } },
+    // solo aguantan las yemas: dedos tensos y palma en el aire
+    despega: { pos: [0.02, -0.42, 1.9], rot: [-24, 0, 0], ap: { index: [-0.42, 0.2, 0.6, 0, 62], middle: [-0.06, 0.28, 0.55, 0, 66], ring: [0.27, 0.22, 0.56, 0, 62], pinky: [0.54, 0.08, 0.6, 0, 50] }, fijo: { thumb: [-14, 6, 6, 10] } },
     escurre: { pos: [0, -0.8, 1.66], rot: [-26, 0, 0], ap: { index: [-0.4, 0.02, 0.78], middle: [-0.05, 0.1, 0.75], ring: [0.26, 0.04, 0.76], pinky: [0.5, -0.08, 0.76], thumb: [-0.7, -0.5, 0.95] } },
     fuera: { pos: [0.12, -1.9, 2.1], rot: [-6, 0, 0], fijo: { index: [35, 55, 30, -4], middle: [35, 55, 30, 0], ring: [35, 55, 30, 3], pinky: [35, 55, 30, 6], thumb: [10, 5, 20, 25] } },
   },

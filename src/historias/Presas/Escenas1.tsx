@@ -3,7 +3,8 @@ import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { Sello, golpe, type P } from "../../piezas/kit";
 import { Mano3D } from "../../piezas/mano3d/Mano3D";
-import { BL, Bloque, CAMARA, CAM_PULGAR, Cambio, Marcador, PresaLado, Roce, acerca, mezclaC, sv, tramo, type Cuerpo } from "./comun";
+import { fuenteTitulo } from "../../tema";
+import { BL, Bloque, CAMARA, CAM_LAZO, CAM_PULGAR, CAM_RAS, Cambio, Marcador, PresaLado, Roce, acerca, mezclaC, sv, tramo, type Cuerpo } from "./comun";
 
 const ROMO = 2080, xR = BL.xF(ROMO);
 export const MANO_R = { x: xR - 46, y: ROMO - 62 };
@@ -17,17 +18,14 @@ export const MEDIO: Cuerpo = { ...BAJO, hip: { x: xR - 128, y: ROMO + 106 }, tor
 export const presasRomo = (roca?: boolean) => <><PresaLado t="romo" y={ROMO} roca={roca} />{[2190, 2230, 2300, 2330].map((y) => <PresaLado key={y} t="pie" y={y} roca={roca} />)}</>;
 export const tembl = (f: number, a: number) => ({ dx: Math.sin(f * 2.3) * a, dy: Math.cos(f * 3.1) * a * 0.7 });
 
-/** Plano del F0 (y del último fotograma): aprieta el romo del roco y los dedos ya se le van. */
-export const PlanoF0: React.FC<{ t: number; amp: number; f: number; z?: number }> = ({ t, amp, f, z = 0 }) => <Mano3D tipo="romo" de="garra" a="escurre" t={t} {...tembl(f, amp)} cam={acerca(CAMARA.romo!, 0.18 + z)} />;
+/** «?» sobre la presa. */
+const Duda: React.FC<{ x: number; y: number; s?: number; f: number }> = ({ x, y, s = 250, f }) => <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }}><text x={x} y={y - 12 * Math.sin(f / 6)} textAnchor="middle" fontFamily={fuenteTitulo} fontWeight={800} fontSize={s} fill="#fff" stroke="#081120" strokeWidth={24} paintOrder="stroke" transform={`rotate(${4 * Math.sin(f / 9)} ${x} ${y})`}>?</text></svg>;
 
+/** Gancho: solo la mano. F0 = mismo plano que el último fotograma del cierre, pero fallando. */
 export const PGancho: React.FC<P> = ({ d, pal }) => {
   const f = useCurrentFrame(), f2 = (pal("fuerzas…") ?? Math.round(d * 0.45)) + 9, f3 = pal("va") ?? Math.round(d * 0.78);
-  if (f < f2) return <PlanoF0 f={f} t={0.12 + 0.3 * sv(tramo(f, 4, 11)) + 0.3 * sv(tramo(f, 17, 24)) + 0.28 * sv(tramo(f, 31, f2))} amp={0.012 * tramo(f, 0, 8)} z={0.1 * tramo(f, 0, f2)} />;
-  if (f < f3) {
-    const g = f - f2, s = sv(tramo(g, 2, 12)), b = 20 * Math.sin(g / 4.5) * Math.exp(-g / 40);
-    const c: Cuerpo = { ...ALTO, hip: { x: ALTO.hip.x - 26 * s + b, y: ALTO.hip.y + 84 * s }, pieA: s < 0.15 ? ALTO.pieA : null, pieB: s < 0.5 ? ALTO.pieB : null, sueltaA: [30 - 44 * s, -10 - 24 * s], sueltaB: [6 - 30 * s, -20 - 26 * s], torso: 8 - 12 * s, cara: "miedo", brazoB: [60 - 150 * s, 130 - 210 * s], tiembla: Math.sin(f * 2) * 2 };
-    return <Bloque c={c} cam={{ cx: xR - 90, cy: 2190, z: 2.05 }} sh={golpe(g, 4, 7)} detras={presasRomo()} />;
-  }
+  if (f < f2) return <><Mano3D tipo="romo" de="despega" a="escurre" t={0.3 * sv(tramo(f, 4, 11)) + 0.3 * sv(tramo(f, 17, 24)) + 0.3 * sv(tramo(f, 31, f2))} dx={tembl(f, 0.014 * tramo(f, 0, 6)).dx} dy={tembl(f, 0.014 * tramo(f, 0, 6)).dy - 0.1 * sv(tramo(f, 4, 11)) - 0.12 * sv(tramo(f, 17, 24)) - 0.16 * sv(tramo(f, 31, f2))} cam={acerca(CAM_LAZO, 0.08 * tramo(f, 0, f2))} /><Duda x={560} y={780} s={300} f={f} /></>;
+  if (f < f3) { const g = f - f2, L = f3 - f2; return <AbsoluteFill style={{ transform: `translate(${golpe(g, 2, 7)}px,0)` }}><Mano3D tipo="romo" de="despega" a="escurre" t={0.15 + 0.35 * sv(tramo(g, 3, 11)) + 0.4 * sv(tramo(g, 17, L))} {...tembl(f, 0.018)} cam={acerca(CAM_RAS, 0.06 + 0.1 * tramo(g, 0, L))} /></AbsoluteFill>; }
   const g = f - f3, L = d - f3;
   return <Mano3D tipo="romo" roca de="escurre" a="fuera" t={0.42 * tramo(g, L * 0.35, L) ** 2} {...tembl(f, 0.016)} dy={-0.16 * tramo(g, 0, L * 0.5)} cam={acerca(CAMARA.romo!, 0.16 + 0.12 * tramo(g, 0, L))} />;
 };

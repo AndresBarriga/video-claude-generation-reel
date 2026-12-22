@@ -15,6 +15,10 @@ export const CAMARA: Partial<Record<Tipo, Cam>> = {
   pinza: { pos: [-1.2, 2.9, 10.2], mira: [0.2, 0.2, 0.4] }, agujero: { pos: [1.1, 3.4, 8.8], mira: [0, 0.05, 0.5] },
   mono: { pos: [1.1, 3.4, 8.8], mira: [0, 0.05, 0.5] }, romo: { pos: [1.4, 4.6, 10.2], mira: [-0.1, 0.05, 0.6] },
 };
+/** Plano del bucle: el F0 (la mano se va) y el último fotograma (bien puesta) comparten esta cámara. */
+export const CAM_LAZO: Cam = { pos: [1.4, 5.0, 9.6], mira: [-0.05, 0.62, 0.6] };
+/** El mismo romo desde el lado del pulgar, a ras: se ve la palma en el aire. */
+export const CAM_RAS: Cam = { pos: [-6.4, 1.9, 5.6], mira: [0.05, 0.05, 0.75] };
 /** Desde el lado del pulgar: se ve si monta sobre el índice. */
 export const CAM_PULGAR: Cam = { pos: [-5.6, 3.9, 6.2], mira: [0.1, 0.1, 0.35] };
 /** Punto del mundo 3D → pantalla, con la misma cámara que Mano3D. */

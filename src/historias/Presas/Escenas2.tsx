@@ -1,10 +1,11 @@
 // E125 · bloque 2: pinza, agujero, la pared sin colores, romo y cierre.
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
-import { Chip, Sello, golpe, type P } from "../../piezas/kit";
+import { Sello, type P } from "../../piezas/kit";
 import { Mano3D, type Cam } from "../../piezas/mano3d/Mano3D";
-import { Bloque, CAMARA, proyecta3, Cambio, Marcador, Roce, VERDE, acerca, mezclaC, sv, tramo } from "./comun";
-import { ALTO, BAJO, MEDIO, MANO_R, PlanoF0, presasRomo, tembl } from "./Escenas1";
+import { fuenteTitulo } from "../../tema";
+import { Bloque, CAMARA, CAM_LAZO, proyecta3, Cambio, Marcador, Roce, VERDE, acerca, mezclaC, sv, tramo } from "./comun";
+import { ALTO, BAJO, MEDIO, MANO_R, presasRomo, tembl } from "./Escenas1";
 
 export const PPinza: React.FC<P> = ({ d, pal }) => {
   const f = useCurrentFrame(), fM = pal("manda") ?? 16, fP = pal("pulgar.") ?? Math.round(d * 0.4), fA = pal("Apriétalo") ?? Math.round(d * 0.5), fC = pal("contra") ?? Math.round(d * 0.65);
@@ -59,8 +60,16 @@ export const PRomo: React.FC<P> = ({ d, pal }) => {
   return <><Cambio tipo="romo" inversa w={tramo(f, fR - 2, fR + 7)} cam={acerca(CAM_ROMO2, 0.14 - 0.08 * tramo(f, fS, d))} centro={{ x: 520, y: 800 }} />{m}{barra}<Sello x={850} y={1330} ok k={tramo(f, fR + 5, fR + 13)} s={0.9} /></>;
 };
 
+/** Cierre: la mano bien puesta, en el plano del F0. El envío va grande en la pared, por encima de la mano (en esta escena no hay subtítulos: lo dice el rótulo). */
 export const PCierre: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fin = d - 1, fT = pal("todo") ?? Math.round(d * 0.4), cerca = tramo(fin - f, 0, 10);
-  const t = 0.12 + (0.5 * (0.5 - 0.5 * Math.cos((f - fT) / 5))) * cerca * tramo(f, fT, fT + 8);
-  return <AbsoluteFill style={{ transform: `translate(${golpe(f, fT, 4)}px,0)` }}><PlanoF0 f={f} t={t} amp={0.014 * cerca} /><Chip texto="Mándaselo a ese que todo lo arregla apretando" top={1300} tam={40} k={tramo(f, 2, 10) * (1 - tramo(f, fin - 10, fin - 3))} /></AbsoluteFill>;
+  const f = useCurrentFrame(), fin = d - 1, fT = pal("todo") ?? Math.round(d * 0.3), fA = pal("arregla") ?? Math.round(d * 0.4);
+  const aprieta = Math.sin(Math.min(1, tramo(f, fT, fT + 16)) * Math.PI), sale = 1 - tramo(f, fin - 6, fin);
+  return (
+    <AbsoluteFill>
+      <Mano3D tipo="romo" dz={-0.03 * aprieta} dy={-0.03 * aprieta} cam={acerca(CAM_LAZO, 0.09 * (1 - sv(tramo(f, 0, fin))))} />
+      <div style={{ position: "absolute", top: 250, left: 50, right: 90, textAlign: "center", fontFamily: fuenteTitulo, fontWeight: 800, lineHeight: 1.14, letterSpacing: "0.015em", wordSpacing: "0.08em", color: "#fff", WebkitTextStroke: "16px #081120", paintOrder: "stroke fill", opacity: sale }}>
+        {([["Mándaselo", 142, 0], ["a ese que todo lo", 92, pal("a") ?? 12], ["arregla apretando", 92, fA]] as const).map(([t, tam, ini]) => { const k = sv(tramo(f, ini, ini + 7)); return <div key={t} style={{ fontSize: tam, opacity: k, transform: `scale(${0.8 + 0.2 * k})` }}>{t}</div>; })}
+      </div>
+    </AbsoluteFill>
+  );
 };

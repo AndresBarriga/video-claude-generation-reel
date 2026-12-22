@@ -23,3 +23,6 @@ Predicción: skip 30–37 % · guardados 12–20/1K · envíos 12–20/1K · seg
 ## Revisor (22-dic)
 43,5 s · qa-final OK (−14,6 LUFS, pico −1,3 dBTP) · bucle SSIM 0,97 · 0 fotogramas partidos.
 Obligatorias, aplicadas: el pulgar no montaba de verdad sobre el índice (s 14,8–19,4) y en el agujero de un dedo parecía que entraban varios (s 25). También se marcó más el resbalón del F0. Sin aplicar (menores): el rótulo ROMO roza el pelo en el s 34; la píldora del CTA repite el subtítulo.
+
+## Retoque del gancho y el envío (22-dic, tarde)
+Gancho: mano 3D fallando en el romo verde (`despega` → `escurre`), segundo plano a ras con la palma en el aire y el romo de roca de antes. Cierre: la mano bien puesta con la cámara del F0 (`CAM_LAZO`); envío grande arriba y sin subtítulos en esa escena (dirían lo mismo). Empalme en 107 y 1184: 1.304 fotogramas, 43,5 s, audio idéntico. Bucle SSIM 0,86 (la mano cambia a propósito).

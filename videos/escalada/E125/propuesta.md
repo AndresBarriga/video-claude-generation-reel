@@ -15,6 +15,7 @@
 - 22-dic 13:23 · Borrador: el consejo del pulgar era raro («no hay que abusar, pero a veces hace falta»); la mano del romo salía mal (meñique hundido). Pasa una review externa: «dime si cambiarías algo».
 - 22-dic · Nació como E123; pasa a **E125** porque E123 y E124 ya eran otros vídeos en GitHub.
 - 22-dic 13:24 · «Ok a todo»: textos nuevos de cazo, regleta, agujero y romo (peso bajo **y cerca de la pared**), aviso ámbar en vez de ✗ en el pulgar. Voz suya a las 13:25: un solo render, directo al final.
+- 22-dic 15:14 · Gancho solo con la mano 3D resbalando del romo verde y «?» encima; fuera la escaladora de lado. Rima con el último plano (misma cámara): fallando → bien. Envío del final grande, en la pared, por encima de la mano. Sin re-render completo: dos tramos (0–106 y 1184–1303) empalmados, audio intacto.
 
 ## Contexto para quien produzca
 1. Referencia: carrusel de 9 láminas, presa sola sobre negro, texto y huella de magnesio. 118 me gusta en un día (visto en su captura). Se coge la idea (cinco presas), **no** su diseño: ni fondo negro, ni presas sueltas, ni huellas de magnesio.
