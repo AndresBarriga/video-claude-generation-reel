@@ -10,7 +10,10 @@ import { pop, c01 } from "../LaPuerta/comun";
 
 export type Pt = { x: number; y: number };
 export const lpt = (a: Pt, b: Pt, t: number): Pt => ({ x: a.x + (b.x - a.x) * t, y: a.y + (b.y - a.y) * t });
-export const ASPECTO = REPARTO.tu;
+export const ASPECTO = { ...REPARTO.tu, casco: null } as any;
+/** En bloque y en casa: sin casco ni arnés. */
+export const ASPECTO_B = { ...REPARTO.tu, casco: null, arnes: false } as any;
+export const SIN = { casco: null, arnes: false } as any;
 export const PIES = "#D9472F";
 
 /** Muro de bloque desplomado (rocódromo) y muro vertical de autoseguro. */

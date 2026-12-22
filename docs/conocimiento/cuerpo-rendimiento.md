@@ -15,3 +15,8 @@
 - Tirar con el isquiotibial quita carga de los brazos y puede permitir soltar una mano para magnesio o chapar (Gresham, UKClimbing «Heel Hooking»).
 - Claves (firmadas por Andrés): talón encima de la presa, no el tobillo · gira el pie de lado y baja la punta para clavar la goma (recto y flojo resbala) · tira como si llevaras el talón al culo. La cadera pegada es el efecto del talón, no una clave.
 - Climbing.com: con el talón alto la punta va hacia arriba; al ganar altura gira hacia fuera; bajo, hacia abajo (talones de compresión).
+
+## Semana de 3 días (E123, 22-dic)
+- Eterna Climb: movimiento (10–14 bloques a la 1.ª–2.ª / vías: muchos metros fáciles), límite (5 bloques × 3 intentos, 2 min entre intentos y 4 entre bloques / vías: 2–3 cerca del máximo, 10–15 min), aguante (4×4 2–3 grados por debajo, 3 min entre rondas / vías: dobles, 1 min entre subidas, 4–6 dobles). Principiantes: límite y 4×4 tras 6–12 meses; con 2 días, quitar el 4×4.
+- Lattice/UKC: con 3 días, el de vías mete ≥2 sesiones de resistencia; el de bloque ≥1.
+- James Lucas: el bloque al límite se puede hacer en Moonboard (V3–V5) o en bloques comerciales.
