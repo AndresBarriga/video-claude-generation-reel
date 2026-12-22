@@ -1,0 +1,246 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "cierre",
+    "final": true
+   },
+   "volumen": 0.1,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.8
+   ]
+  },
+  {
+   "nombre": "viento",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "cierre",
+    "final": true
+   },
+   "volumen": 0.07,
+   "bucle": true,
+   "fundido": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "gancho"
+   },
+   "volumen": 0.7,
+   "duracion": 1.6
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "fuerzas…",
+    "mas": 0.3
+   },
+   "volumen": 0.6
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "va"
+   },
+   "volumen": 0.9,
+   "duracion": 1.2
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "igual.",
+    "mas": 0.25
+   },
+   "duracion": 0.25
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "promesa"
+   },
+   "volumen": 0.7
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "promesa",
+    "palabra": "pide"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "promesa",
+    "palabra": "mano"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "promesa",
+    "palabra": "distinta."
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cazo",
+    "mas": 0.33
+   },
+   "volumen": 0.55
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "regleta",
+    "palabra": "yemas.",
+    "mas": 0.1
+   },
+   "volumen": 0.55
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "regleta",
+    "palabra": "pies."
+   },
+   "volumen": 0.5,
+   "duracion": 0.7
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "regleta",
+    "palabra": "guárdalo",
+    "mas": 0.2
+   },
+   "volumen": 0.6
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "pinza"
+   },
+   "volumen": 0.7,
+   "duracion": 0.7
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "pinza",
+    "palabra": "pulgar."
+   },
+   "volumen": 0.7
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "pinza",
+    "palabra": "contra"
+   },
+   "volumen": 0.55
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "agujero",
+    "palabra": "mete"
+   },
+   "volumen": 0.5,
+   "duracion": 0.6
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "agujero",
+    "palabra": "entren."
+   },
+   "volumen": 0.55
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "agujero",
+    "palabra": "no"
+   },
+   "volumen": 0.6
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "roca",
+    "palabra": "sin"
+   },
+   "volumen": 0.8
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "romo"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "romo",
+    "palabra": "No"
+   },
+   "volumen": 0.8,
+   "duracion": 1.2
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "romo",
+    "palabra": "palma…"
+   },
+   "volumen": 0.45,
+   "duracion": 0.6
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "romo",
+    "palabra": "roce"
+   },
+   "volumen": 0.6
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "romo",
+    "palabra": "roce",
+    "mas": 0.25
+   },
+   "volumen": 0.7
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "todo"
+   },
+   "volumen": 0.6,
+   "duracion": 1.0
+  }
+ ]
+}

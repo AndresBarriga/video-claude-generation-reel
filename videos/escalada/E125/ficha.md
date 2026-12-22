@@ -1,0 +1,25 @@
+# E125 · Cinco presas, cinco manos — final 22-dic
+Voz de Danny con el texto v2.2 (pegada por Andrés, 126/126 palabras alineadas). Plantilla `Presas`: primeros planos de mano en 3D (`src/piezas/mano3d`), cuerpo entero con el kit. OK de puerta 1 el 22-dic 10:07; textos y arreglos del borrador, 13:24.
+
+## Pie
+Aprietas con todas tus fuerzas… y la mano se te va igual. 🤚
+En un romo no hay borde que agarrar: te sujeta sobre todo el roce. Y el roce sube si apoyas toda la palma y dejas el peso bajo.
+Guárdalo para tu próxima sesión:
+· Cazo (jug): estira el brazo y descarga.
+· Regleta (crimp): yemas y pies. El pulgar encima ayuda, pero carga más los dedos: úsalo cuando haga falta.
+· Pinza (pinch): aprieta el pulgar contra los dedos.
+· Agujero (pocket): los dedos que entren. Un monodedo no se fuerza.
+· Romo (sloper): mano abierta, toda la palma, peso bajo y cerca de la pared.
+Fuentes: UKClimbing, «Handholds and Grip Technique» 1 y 2; REI, «How to Use Rock Climbing Holds»; Climbing, «How to Climb Slopers»; Gripped, «Protect Your Lumbricals While Pulling Pockets».
+Mándaselo a ese que todo lo arregla apretando 👇
+#escalada #boulder #tecnicadeescalada #rocodromo #ultimopegue
+
+## Comentario fijado
+¿Cuál se te da peor: cazo, regleta, pinza, agujero o romo? 👇
+
+## Medir (48 h y 7 días)
+Predicción: skip 30–37 % · guardados 12–20/1K · envíos 12–20/1K · seguidores 3–5/1K.
+
+## Revisor (22-dic)
+43,5 s · qa-final OK (−14,6 LUFS, pico −1,3 dBTP) · bucle SSIM 0,97 · 0 fotogramas partidos.
+Obligatorias, aplicadas: el pulgar no montaba de verdad sobre el índice (s 14,8–19,4) y en el agujero de un dedo parecía que entraban varios (s 25). También se marcó más el resbalón del F0. Sin aplicar (menores): el rótulo ROMO roza el pelo en el s 34; la píldora del CTA repite el subtítulo.

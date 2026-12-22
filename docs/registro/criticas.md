@@ -86,3 +86,5 @@ _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ign
 | 21-dic | E123 Tu semana de escalador | propuesta v1 | F0 triple y pequeño; molde repetido con E120 | (oblig.) F0 un sujeto + motor 3; «duelan» → «pump llegue» → aplicadas |
 | 2026-12-22 | E124 Circuito de escalador | propuesta v1 | F0 parecido a E120 (desplome + barra llena); PUMP jerga | (oblig.) calentar y pies apoyados; quitar «casi uno a uno» — aplicado |
 | 2026-12-22 | E126 Route setter | propuesta v1 | 1.ª frase sin riesgo; llave y mano compiten | (oblig.) F0: mano que resbala, voz con riesgo, sin «+3°» — aplicado |
+| 22-dic | E125 Cinco presas | propuesta v1 | F0 enseña el romo y contesta «¿en cuál?»; rebobina a plano quieto | (oblig.) bloque bajo con colchoneta; escaladora alta sin cuerda → aplicadas |
+| 22-dic | E125 Cinco presas | propuesta v2 | F0 ambiguo: mano grande o escaladora entera con colchoneta | sin obligatorias; 2 convienen (segundo gancho, voz pulgar) → aplicadas |

@@ -8,6 +8,7 @@ export type Estado = {
   /** con tram: posición en la cuerda del asegurador, 0 = última exprés puesta · 1 = reunión. */ s?: number;
   tram?: boolean; /** 0–1: la exprés del tram se separa de la cuerda (soltada). */ suelta?: number;
   /** sin tram: cadera explícita. */ libre?: Pt;
+  /** con tram puesto pero cadera explícita (pisa el suelo sin desengancharse). */ pie?: Pt;
   manos?: "tram" | "rema" | "chapa" | "colgado"; rema?: number; cara?: Cara; balanceo?: number;
   /** resalta: «cuerda» del asegurador · «holgura». */ brillo?: "cuerda" | "holgura"; /** exprés a la cuerda dibujada más grande (F0) */ grande?: boolean; /** pose a mano (sustituye a `manos`) */ pose?: Angulos; /** otra exprés del anillo a la chapa i (conexión directa) */ directa?: number; directaK?: number;
   /** la exprés de la pared i se va de la chapa al arnés (k 0–1) */ quitando?: { i: number; k: number }; /** silueta fantasma (trayectoria de caída) */ fantasma?: { p: Pt; rot: number; op: number }[]; /** sin la escaladora (escena de segundo) */ oculto?: boolean; /** primera exprés que queda (de segundo se quitan las de abajo) */ desde?: number;
@@ -18,9 +19,9 @@ export const sistema = (e: Estado) => {
   const base = e.n > 0 ? VIA.mos(e.n - 1) : aparato(VIA, ASE_X);
   const T0 = lerp(base, ANCLA, e.s ?? 0.2); const T: Pt = { x: T0.x, y: T0.y + 200 * Math.sin(Math.PI * (e.s ?? 0.2)) };
   let an: Pt, rot: number;
-  if (e.libre) { rot = -8 + (e.balanceo ?? 0); an = anillo(e.libre, rot); }
-  else { an = { x: T.x - 10, y: T.y + 64 }; const d = { x: ANCLA.x - an.x, y: ANCLA.y - an.y }; rot = Math.max(-38, Math.min(20, 0.55 * (Math.atan2(d.x, -d.y) * 180) / Math.PI)) + (e.balanceo ?? 0); }
-  const off = anillo({ x: 0, y: 0 }, rot), p: Pt = e.libre ?? { x: an.x - off.x, y: an.y - off.y };
+  if (e.libre || e.pie) { rot = -8 + (e.balanceo ?? 0); an = anillo((e.libre ?? e.pie)!, rot); }
+  else { an = { x: T.x - 12, y: T.y + 100 }; const d = { x: ANCLA.x - an.x, y: ANCLA.y - an.y }; rot = Math.max(-38, Math.min(20, 0.55 * (Math.atan2(d.x, -d.y) * 180) / Math.PI)) + (e.balanceo ?? 0); }
+  const off = anillo({ x: 0, y: 0 }, rot), p: Pt = e.libre ?? e.pie ?? { x: an.x - off.x, y: an.y - off.y };
   const nu = (() => { const v = rotar(nudo({ x: 0, y: 0 }), rot); return { x: p.x + v.x, y: p.y + v.y }; })();
   return { base, T, an, rot, p, nu };
 };
@@ -47,7 +48,7 @@ export const Mundo: React.FC<{ e: Estado; cx: number; cy: number; z: number; sh?
       <Soga pts={cuerdaAse} brillo={e.brillo === "cuerda" ? 1 : 0} />
       {e.brillo === "holgura" && <Soga pts={[base, { ...T, sag: 0 }, ANCLA]} fantasma />}
       {e.fantasma?.map((g, i) => <g key={`f${i}`} opacity={g.op}><Persona p={g.p} ang={POSE.colgado} rot={g.rot} aspecto={REPARTO.ella} cara="miedo" /></g>)}
-      {!e.oculto && <><Soga pts={cuerdaEsc} /><Persona p={p} ang={ang} rot={rot} aspecto={REPARTO.ella} cara={e.cara ?? "esfuerzo"} />{conTram && <CintaEntre a={an} b={su > 0 ? bT : T} s={e.grande ? 1.6 : 1} color={e.grande ? "#2BD47A" : undefined} />}{e.directa !== undefined && (e.directaK ?? 1) > 0 && <CintaEntre a={an} b={lerp(an, VIA.mos(e.directa), e.directaK ?? 1)} color="#8E5BD8" />}</>}
+      {!e.oculto && <><Soga pts={cuerdaEsc} /><Persona p={p} ang={ang} rot={rot} aspecto={REPARTO.ella} cara={e.cara ?? "esfuerzo"} />{conTram && <CintaEntre a={an} b={su > 0 ? bT : T} s={e.grande ? 1.6 : 1.25} color="#2BD47A" />}{e.directa !== undefined && (e.directaK ?? 1) > 0 && <CintaEntre a={an} b={lerp(an, VIA.mos(e.directa), e.directaK ?? 1)} color="#8E5BD8" />}</>}
       {delante}
     </Plano>
   );
