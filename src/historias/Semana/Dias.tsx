@@ -122,16 +122,29 @@ export const Dia2: React.FC<P> = ({ pal, d }) => {
 export const Dia3: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), kA = pal("aguante:") ?? 10, kL = pal("llamas.") ?? Math.round(d * 0.5), kD = pal("dobles:") ?? Math.round(d * 0.6), kS = pal("seguidas.") ?? Math.round(d * 0.9);
   if (f < kD - 4) {
-    const fin = kL, r = c01(f / Math.max(1, fin)), bloque = 1 + (Math.floor(f / 6) % 4), ronda = Math.min(4, 1 + Math.floor(r * 4));
-    const ko = f >= kL - 4;
+    // explicación del 4×4: cuatro bloques encadenados = una ronda → 3 min de descanso → cuatro rondas → KO
+    const kE = pal("encadenas") ?? Math.round(d * 0.25), kR = pal("ronda.") ?? Math.round(d * 0.4), kMi = pal("minutos") ?? Math.round(d * 0.5), kRe = pal("repites") ?? Math.round(d * 0.55);
+    const kEl = pal("Eliges") ?? Math.round(d * 0.12);
+    const enRonda = f >= kEl && f < kMi - 4, sentado = f >= kMi - 4 && f < kRe + 6, final = f >= kRe + 6;
+    const bloque = enRonda ? (f < kE - 4 ? 0 : Math.min(4, 1 + Math.floor((f - kE + 4) / Math.max(4, (kR - kE + 4) / 4)))) : 4;
+    const ronda = final ? Math.min(4, 2 + Math.floor((f - kRe - 6) / Math.max(4, (kL - kRe - 6) / 3))) : 1;
+    const ko = f >= kL - 4, r = final ? c01((f - kRe) / Math.max(1, kL - kRe)) : enRonda ? 0.1 + 0.25 * (bloque / 4) : 0.15;
+    const COLS = ["#E0B63C", "#D4533F", "#4FA06F", "#4F7FD0"];
     return <AbsoluteFill style={{ background: "#2E3948" }}>
-      <EnBloque p={2 + ((f * 0.11) % 5)} esf={0.3 + 0.7 * r} cara={ko ? "ko" : undefined} />
+      {sentado ? <Plano via={VB} cx={WB(SB) - 120} cy={SB - 300} z={1.5} decorado="sala" cintas={false}>
+          <Escalador x={WB(SB) - 120} y={SB - 60} quien="joe" pose="sentadoSuelo" aspecto={ASPECTO_B} pies={PIES} mira={1} cara="cerrados" />
+        </Plano>
+        : <EnBloque p={2 + ((f * 0.11) % 5)} esf={0.3 + 0.7 * r} cara={ko ? "ko" : undefined} />}
       <Tira dias={SEM(5)} k={[99, 99, 99, 99, 99, f - 2]} />
       <Ficha dia="DÍA 3" t="AGUANTE" c="#E3A33B" k={f - 4} donde="EN BLOQUE · 4×4" />
-      <Pildora x={540} y={800} t="2–3 GRADOS POR DEBAJO · 3 MIN ENTRE RONDAS" c="#C9D2DE" s={28} k={f - kA - 8} />
-      <Pildora x={300} y={1420} t={`BLOQUE ${ko ? 4 : bloque}/4`} s={44} k={f - kA} />
-      <Pildora x={780} y={1420} t={`RONDA ${ko ? 4 : ronda}/4`} c="#E3A33B" s={44} k={f - kA - 4} />
-      <Barra v={0.1 + 0.9 * r} t="PUMP" c="#E2533F" top={1480} />
+      <Pildora x={540} y={800} t="2–3 GRADOS POR DEBAJO DE TU LÍMITE" c="#C9D2DE" s={30} k={f - kE + 10} />
+      {f >= kEl && <div style={{ position: "absolute", top: 1360, width: "100%", display: "flex", justifyContent: "center", gap: 16 }}>
+        {COLS.map((c, i) => <div key={i} style={{ width: 120, height: 92, borderRadius: 16, background: i < bloque || !enRonda ? c : "#2A3342", border: "5px solid #141B26", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "Figtree", fontWeight: 900, fontSize: 46, color: "#141B26" }}>{i + 1}</div>)}
+      </div>}
+      {f >= kR - 2 && !final && <Pildora x={540} y={1510} t="= 1 RONDA" c="#E3A33B" s={46} k={f - kR + 2} />}
+      {sentado && <Pildora x={540} y={980} t="DESCANSO 3 MIN" c="#2FA866" s={56} k={f - kMi + 4} />}
+      {final && <Pildora x={540} y={1510} t={`RONDA ${ko ? 4 : ronda}/4`} c="#E3A33B" s={50} />}
+      {final && <Barra v={0.2 + 0.8 * r} t="PUMP" c="#E2533F" top={1040} />}
       <Pildora x={540} y={1620} t="¿CÓMO ME LLAMABA?" c="#F2C230" s={46} k={f - kL + 2} />
     </AbsoluteFill>;
   }

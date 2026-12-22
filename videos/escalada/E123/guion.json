@@ -84,10 +84,14 @@
     "L1"
    ],
    "visual": "dia3",
-   "texto": "Día tres, aguante: cuatro por cuatro. En la cuarta ronda ya no sabes ni cómo te llamas. En vías, dobles: la misma vía dos veces seguidas.",
+   "texto": "Día tres, aguante: cuatro por cuatro. Eliges cuatro bloques, dos o tres grados por debajo de tu límite, y los encadenas uno detrás de otro, casi sin descanso. Eso es una ronda. Descansas tres minutos y repites hasta hacer cuatro. En la cuarta ya no sabes ni cómo te llamas. En vías, dobles: la misma vía dos veces seguidas.",
    "claves": [
     "tres,",
     "aguante:",
+    "cuatro",
+    "encadenas",
+    "ronda.",
+    "minutos",
     "llamas.",
     "dobles:",
     "seguidas."
