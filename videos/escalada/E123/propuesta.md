@@ -74,3 +74,15 @@ v1.2: arranque en gemelos por decisión de Andrés. Con una sola diferencia y la
 v1 (21-dic): F0 triple y pequeño, sin nada en juego → un sujeto grande + tira como medidor fijo (obligatorio, aplicado) · «que duelan» → «que el pump llegue», «SIN CAERTE» (obligatorio, aplicado) · «ahí te haces fuerte» sin fuente → «tu cuerpo asimila» (aplicado). Riesgo aceptado: 7–35 s son tres días de ~8 s (cola larga); cada día cambia de escenario. Molde «fallo que sientes» igual que el talón: no publicarlos seguidos.
 
 OK de Andrés (puerta 1): 2026-12-21 16:59 (v1.2, arranque en gemelos)
+
+## v2 (22-dic 07:40) — semana para bloque y para vías
+Decisiones de Andrés (22-dic): dudas con los consejos → mirar Eterna y Lattice; bloque ≠ vías; info útil en vídeo corto; el «que solo escala» va con amigos y coge cualquier bloque (no móvil); día de máximos en **Moonboard**, visualmente distinto y llamativo. «Como tú quieras» sobre bloque+vías → elijo semana contada dos veces.
+Estructura (Eterna Climb, «Rutina de entrenamiento»; Lattice/UKC: vías ≥2 sesiones de resistencia, bloque ≥1; Clucas: límite en Moonboard):
+- Día 1 Movimiento — bloque: 10–14 bloques que salgan a la 1.ª–2.ª, 1–2 min · vías: muchos metros fáciles.
+- Día 2 Límite — bloque: tablero tipo Moonboard (LEDs, 40°), 5 bloques × 3 intentos, 2 min · vías: 2–3 cerca del máximo, 10–15 min.
+- Día 3 Aguante — bloque: 4×4, 2–3 grados por debajo, 3 min entre rondas · vías: dobles, 1 min entre subidas, 4–6 dobles.
+- Cierre de seguridad: menos de un año → solo el día 1 (Eterna: límite y 4×4 tras 6–12 meses).
+Visual: día 2 = cambio fuerte de luz (sala oscura, tablero con cuadrícula y presas que se encienden azul/verde/rojo; sin logo ni marca dibujada). Cada día, pantalla partida BLOQUE | VÍAS con 1–2 cifras grandes.
+Texto voz v2:
+> Los dos van tres días al roco. Uno va con los colegas y se mete en lo primero que ve. El otro lleva un plan. Guárdatelo: vale para bloque y para vías. Día uno, movimiento: diez a catorce bloques que te salgan a la primera o a la segunda. En vías, muchos metros fáciles. Día dos, límite. Tablero tipo Moonboard: se encienden las presas y vas a muerte. Cinco bloques, tres intentos, dos minutos entre intento e intento. En vías, dos o tres cerca de tu máximo, con diez minutos entre una y otra. Día tres, aguante: cuatro por cuatro. En la cuarta ronda ya no sabes ni cómo te llamas. En vías, dobles: la misma vía dos veces seguidas. Y entre medias, descanso. Sí, el sofá también cuenta. ¿Llevas menos de un año escalando? Quédate con el día uno. Mándaselo al que lleva tres años haciendo los mismos bloques.
+OK de Andrés (puerta 1) v2: pendiente
