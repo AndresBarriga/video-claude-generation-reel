@@ -1,0 +1,113 @@
+{
+ "id": "E125",
+ "titulo": "El route setter",
+ "nicho": "escalada",
+ "plantilla": "Setter",
+ "formato": "explicativo",
+ "verificado": true,
+ "molde_gancho": "peligro en marcha + culpable revelado en el s3 (quien monta)",
+ "motor_radar": "1 peligro en marcha (la mano que se va, sin caída); 9 cierre que vuelve al F0",
+ "f0_prueba": true,
+ "bucles": {
+  "L1": "¿Quién la ha girado?",
+  "L2": "¿Cuáles son los tres trucos?",
+  "L3": "¿La vía está mal montada?"
+ },
+ "fuentes": [
+  "Louie Anderson, Climbing Business Journal, «Ask a Setter: Tricks for Setting Harder Climbs»",
+  "Vertical Endeavors, «Hack the System, Think Like a Route Setter»"
+ ],
+ "escenas": [
+  {
+   "visual": "gancho",
+   "texto": "Se te va a ir la mano: han girado la presa.",
+   "claves": [
+    "mano:",
+    "girado",
+    "presa."
+   ],
+   "tipo": "gancho",
+   "abre": [
+    "L1",
+    "L3"
+   ]
+  },
+  {
+   "visual": "quien",
+   "texto": "Ha sido quien monta la vía. Ya no la coges igual: te toca mover la cadera. Y le quedan dos trucos.",
+   "claves": [
+    "monta",
+    "igual:",
+    "cadera.",
+    "dos"
+   ],
+   "tipo": "texto",
+   "cierra": [
+    "L1"
+   ],
+   "abre": [
+    "L2"
+   ]
+  },
+  {
+   "visual": "truco2",
+   "texto": "Dos: mueve los pies. Altos y cerca, el paso pide impulso. Bajos o lejos, vas en estático y tirando de abdomen.",
+   "claves": [
+    "Dos:",
+    "impulso.",
+    "estático",
+    "abdomen."
+   ],
+   "tipo": "texto",
+   "cambio": "pantalla partida impulso / estático"
+  },
+  {
+   "visual": "truco3",
+   "texto": "Tres, el más malo: en el paso duro, una presa que parece buena… y no lo es.",
+   "claves": [
+    "Tres,",
+    "malo:",
+    "buena…",
+    "es."
+   ],
+   "tipo": "texto",
+   "cierra": [
+    "L2"
+   ]
+  },
+  {
+   "visual": "leer",
+   "texto": "¿Y cómo lo lees antes de subir? Mira el magnesio: marca dónde se agarra. ¿Goma debajo de una presa? Puntera. ¿En el lateral? Talón.",
+   "claves": [
+    "subir?",
+    "magnesio:",
+    "Puntera.",
+    "Talón."
+   ],
+   "tipo": "texto",
+   "cambio": "lupa magnesio → goma"
+  },
+  {
+   "visual": "giro",
+   "texto": "Y no lo hace por fastidiar: quiere que te rasques la cabeza… y lo saques.",
+   "claves": [
+    "fastidiar:",
+    "cabeza…",
+    "saques."
+   ],
+   "tipo": "texto"
+  },
+  {
+   "visual": "cta",
+   "texto": "Mándaselo a quien dice que la vía está mal montada.",
+   "claves": [
+    "Mándaselo",
+    "montada."
+   ],
+   "tipo": "cierre",
+   "cierra": [
+    "L3"
+   ]
+  }
+ ]
+}
