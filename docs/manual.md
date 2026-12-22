@@ -21,12 +21,12 @@ Tres capas, que no se mezclan:
 ## 2. Cómo se hace un vídeo (puertas y pasos)
 Carpeta: `videos/escalada/<id>/`. Un chat por vídeo.
 
-**De dónde sale la idea:** de Andrés, de la cola de `estado.md` o de Claude, que puede proponer por su cuenta a partir de lo que está funcionando (`maestra.csv`, `teorias.md`), del radar o de una lluvia de ideas sencilla. Claude propone 2–3 con una línea cada una (por qué ahora y qué riesgo); Andrés elige.
+**De dónde sale la idea:** de Andrés, de la cola de `estado.md` o de Claude, que puede proponer por su cuenta a partir de lo que está funcionando (`maestra.csv`, `teorias.md`), del radar o de una lluvia de ideas sencilla. Para cada tanda, Claude lleva unas 10 ideas (de la cola, del radar o nuevas) con sus datos en una línea y se quedan unas 4, **elegidas entre los dos** (Andrés, 23-dic).
 
 **Propuesta (`/propuesta`, puerta 1).** Un mensaje y `propuesta.md`, en este orden:
 1. **Opinión** en 2–3 líneas: ¿es buena?, riesgo principal, qué cambiarías. Si no funciona, «no» y por qué.
 2. **Mensaje** (antes que nada): qué problema tiene el espectador, qué se lleva, cómo le ayuda y en qué situación se reconoce en 1 s. Si no sale, no hay vídeo.
-3. **Gancho:** 3 aperturas con **formas** distintas (sección 3) y la elegida, con imagen del fotograma 0 y sonido, y sus **tres líneas**: qué se pregunta el espectador en el s 2 · en qué segundo se responde · a quién se lo manda.
+3. **Gancho:** 3 aperturas con **formas** distintas (sección 3) y la elegida, con imagen del fotograma 0 y sonido, y sus **tres líneas**: qué se pregunta el espectador en el s 2 · en qué segundo se responde · a quién se lo manda. **Los 3 arranques se enseñan dibujados** (Andrés, 23-dic): por cada uno, los fotogramas 0, 1, 2, 3 y 5 s en imagen fija, sin sonido y a tamaño de móvil, en una sola hoja. **Andrés elige viéndolos, no leyéndolos**, y solo se anima el elegido. Son bocetos con el kit para decidir: es lo único que se dibuja antes del OK de la puerta 1.
 4. **Guion** escena a escena: qué se dice · qué se ve (la imagen más impactante posible, no ilustrar la frase). Duración estimada.
 5. **Las 4 preguntas:** qué frena el dedo en 3 s · segundo gancho (cuándo y cuál) · qué retiene hasta el final · qué sabe o busca ya la gente.
 6. **Revisión sí/no** (sección 5) y nota del **crítico** (sección 6).
