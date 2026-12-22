@@ -39,12 +39,10 @@
   },
   {
    "visual": "colgadas",
-   "texto": "Ya en caliente: seis colgadas de siete segundos, con tres de descanso. Regleta grande, codos sin bloquear; si cuesta, pies apoyados.",
+   "texto": "Las colgadas, ya en caliente: regleta grande y codos sin bloquear. Si cuesta, pies apoyados.",
    "claves": [
     "caliente:",
-    "Seis",
-    "siete",
-    "tres",
+    "grande",
     "apoyados."
    ],
    "cierra": [
@@ -53,46 +51,41 @@
   },
   {
    "visual": "dominadas",
-   "texto": "Ocho dominadas: subes rápido, bajas despacio.",
+   "texto": "Dominadas: subes rápido, bajas despacio.",
    "claves": [
-    "Ocho",
     "rápido,",
     "despacio."
    ]
   },
   {
    "visual": "piernas",
-   "texto": "Diez elevaciones de piernas: colgado, sin balancearte.",
+   "texto": "Piernas: colgado, sin balancearte.",
    "claves": [
-    "Diez",
     "balancearte."
    ]
   },
   {
    "visual": "flexiones",
-   "texto": "Quince flexiones, porque escalar solo tira.",
+   "texto": "Flexiones, porque escalar solo tira.",
    "claves": [
-    "Quince",
     "tira."
    ]
   },
   {
    "visual": "travesia",
-   "texto": "Y tres minutos de travesía fácil sin tocar el suelo.",
+   "texto": "Y la travesía, fácil y sin bajar.",
    "claves": [
-    "tres",
-    "minutos",
-    "suelo."
+    "fácil",
+    "bajar."
    ],
    "cambio": "corte a los pies y el reloj acelera"
   },
   {
    "visual": "rondas",
-   "texto": "Tres minutos de descanso y otra ronda. Tres rondas, y hecho.",
+   "texto": "Tres minutos de descanso entre rondas.",
    "claves": [
-    "descanso",
-    "ronda.",
-    "hecho."
+    "Tres",
+    "rondas."
    ]
   },
   {
