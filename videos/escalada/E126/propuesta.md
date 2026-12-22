@@ -1,5 +1,7 @@
 # E126 · El route setter (quien monta las vías)
 
+**DESCARTADO por Andrés el 22-dic («tan malo, no me gusta nada»). La idea sigue en E127 (la presa que gira).**
+
 **Estado: aprobada (v2, gags).**
 OK de Andrés (puerta 1): 2026-12-22 13:36 («Venga sí. Dale a ver» a la v2 de gags).
 Con Andrés: «el vídeo del route setter».

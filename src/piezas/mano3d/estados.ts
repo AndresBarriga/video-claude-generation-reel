@@ -2,8 +2,8 @@
 // ap: [x, y, z, libre?, pip mín?, "pega"?] · fijo: ángulos a mano [mcp, pip, dip, abre] (pulgar: [flexión, oposición, mcp, ip]).
 type Ap = (number | string)[];
 export type Estado = { pos: number[]; rot: number[]; ap?: Record<string, Ap>; fijo?: Record<string, number[]>; brazo?: number[] };
-export type Tipo = "cazo" | "regleta" | "pinza" | "agujero" | "mono" | "romo" | "pared";
-export const COLOR: Record<Tipo, string> = { cazo: "#2F7DE0", regleta: "#F2B01E", pinza: "#E8507F", agujero: "#7A55D6", mono: "#7A55D6", romo: "#167A4E", pared: "#167A4E" };
+export type Tipo = "cazo" | "regleta" | "pinza" | "agujero" | "mono" | "romo" | "canto" | "pared";
+export const COLOR: Record<Tipo, string> = { cazo: "#2F7DE0", regleta: "#F2B01E", pinza: "#E8507F", agujero: "#7A55D6", mono: "#7A55D6", romo: "#167A4E", canto: "#F0642F", pared: "#167A4E" };
 const suelta = { index: [12, 28, 16, -4], middle: [16, 30, 18, 0], ring: [18, 32, 18, 3], pinky: [20, 32, 18, 8], thumb: [8, 8, 12, 14] };
 export const ESTADOS: Partial<Record<Tipo, Record<string, Estado>>> = {
   cazo: {
@@ -23,6 +23,15 @@ export const ESTADOS: Partial<Record<Tipo, Record<string, Estado>>> = {
   agujero: {
     agarra: { pos: [-0.12, -1.15, 1.2], rot: [-8, 0, 0], ap: { index: [-0.44, -0.02, 0.9], middle: [-0.1, 0.02, 0.3, 1], ring: [0.12, 0.02, 0.3, 1], pinky: [0.48, -0.1, 0.88], thumb: [-0.75, -0.35, 0.7] } },
     fuera: { pos: [-0.12, -1.55, 1.95], rot: [-4, 0, 0], fijo: { index: [30, 50, 30, -4], middle: [8, 14, 8, 0], ring: [8, 14, 8, 0], pinky: [32, 50, 30, 6], thumb: [10, 10, 12, 14] } },
+  },
+  // E127: UN solo canto útil; los otros lados caen en rampa hasta la pared (no se puede pinzar). Todo en el marco de la PRESA:
+  // la presa y la mano giran juntas con `giro` (0 arriba · −90 lateral · 180 invertido · 90 gastón). `brazo` también va en ese marco.
+  canto: {
+    agarra: { pos: [-0.1, -1.0, 1.2], rot: [-12, 0, 0], ap: { index: [-0.36, 0.14, 0.32], middle: [-0.1, 0.14, 0.3], ring: [0.16, 0.14, 0.3], pinky: [0.37, 0.14, 0.33], thumb: [-0.66, -0.35, 0.5] } },
+    lateral: { pos: [-0.1, -1.0, 1.2], rot: [-12, 0, 0], ap: { index: [-0.36, 0.14, 0.32], middle: [-0.1, 0.14, 0.3], ring: [0.16, 0.14, 0.3], pinky: [0.37, 0.14, 0.33], thumb: [-0.66, -0.35, 0.5] }, brazo: [0.62, -0.78, 0.2] },
+    invertido: { pos: [0.0, 1.0, 1.54], rot: [-114, 0, 0], ap: { index: [-0.33, 0.2, 0.4], middle: [-0.09, 0.2, 0.38], ring: [0.15, 0.2, 0.38], pinky: [0.37, 0.2, 0.4] }, fijo: { thumb: [0, 0, 6, 8] }, brazo: [0.1, 1, 0.45] },
+    gaston: { pos: [-0.1, -1.0, 1.2], rot: [-12, 0, 0], ap: { index: [-0.36, 0.14, 0.32], middle: [-0.1, 0.14, 0.3], ring: [0.16, 0.14, 0.3], pinky: [0.37, 0.14, 0.33], thumb: [-0.66, -0.35, 0.5] }, brazo: [-0.4, -0.85, 0.4] },
+    fuera: { pos: [-0.1, -1.6, 2.0], rot: [-4, 0, 0], fijo: suelta },
   },
   // con el ÍNDICE: con el corazón solo parece una peineta
   mono: {

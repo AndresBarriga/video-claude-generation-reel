@@ -76,6 +76,7 @@ import { Rompe } from "./historias/Rompe";
 import { Corazon } from "./historias/Corazon";
 import { Tram } from "./historias/Tram";
 import { Presas } from "./historias/Presas";
+import { Hoja as HojaGiro } from "./historias/Giro/Hoja";
 import { Boreal } from "./historias/Boreal";
 import { Fuerza } from "./historias/Fuerza";
 import { PoleasV2 } from "./historias/PoleasV2";
@@ -100,7 +101,8 @@ const vacio: Datos = { id: "_ejemplo", titulo: "", nicho: "otro", fps: 30, durac
 
 export const Root: React.FC = () => (
   <>
-  <Still id="GuiaDib" component={GuiaDib as any} width={1080} height={1300} defaultProps={{ id: "abierta" }} />
+  <Still id="HojaGiro" component={HojaGiro} width={2160} height={1606} />
+      <Still id="GuiaDib" component={GuiaDib as any} width={1080} height={1300} defaultProps={{ id: "abierta" }} />
   <Still id="CalcoDebug" component={CalcoDebug as any} width={739} height={1600} defaultProps={{ k: 1, mal: true }} />
   <Still id="CarruselPierna" component={CarruselPierna as any} width={1080} height={1350} defaultProps={{ n: 1 }} />
   <Composition

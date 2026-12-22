@@ -1,0 +1,114 @@
+{
+ "id": "E127",
+ "titulo": "La presa que gira",
+ "nicho": "escalada",
+ "plantilla": "Giro",
+ "formato": "explicativo",
+ "gl": "swangle",
+ "verificado": true,
+ "molde_gancho": "algo bueno a punto de estropearse",
+ "motor_radar": "1 peligro en marcha (la presa empieza a girar bajo la mano); 9 cierre que vuelve al F0",
+ "f0_prueba": true,
+ "bucles": {
+  "L1": "¿Qué pasa cuando la gira?",
+  "L2": "¿Cuál es la peor?",
+  "L3": "¿Hay una regla para todas?"
+ },
+ "fuentes": [
+  "VDiff, Climbing Technique: Movement",
+  "99Boulders, tipos de presa",
+  "Nicros, posiciones de brazo y pie contrario"
+ ],
+ "escenas": [
+  {
+   "visual": "gancho",
+   "texto": "Esta presa es buenísima… hasta que alguien la gira.",
+   "claves": [
+    "buenísima…",
+    "gira."
+   ],
+   "tipo": "gancho",
+   "abre": [
+    "L1"
+   ]
+  },
+  {
+   "visual": "arriba",
+   "texto": "Canto arriba: te cuelgas y listo.",
+   "claves": [
+    "arriba:",
+    "listo."
+   ],
+   "tipo": "texto"
+  },
+  {
+   "visual": "lateral",
+   "texto": "Un giro. El canto mira hacia fuera, lejos de tu cuerpo: si tiras hacia abajo, se te va. Échate al otro lado, brazo estirado, y empuja con los pies. Es un lateral.",
+   "claves": [
+    "giro.",
+    "fuera,",
+    "va.",
+    "empuja",
+    "lateral."
+   ],
+   "tipo": "texto",
+   "cambio": "falla → cuerpo inclinado",
+   "cierra": [
+    "L1"
+   ],
+   "abre": [
+    "L2",
+    "L3"
+   ]
+  },
+  {
+   "visual": "invertido",
+   "texto": "Otro giro. Canto abajo: palma hacia arriba, sube los pies y tira hacia arriba. Es un invertido.",
+   "claves": [
+    "abajo:",
+    "palma",
+    "pies",
+    "invertido."
+   ],
+   "tipo": "texto",
+   "cambio": "mano 3D → cuerpo"
+  },
+  {
+   "visual": "gaston",
+   "texto": "Y el que nadie quiere: el canto mira hacia tu cuerpo. Codo fuera y empuja, como si abrieras las puertas de un ascensor. Es un gastón.",
+   "claves": [
+    "nadie",
+    "cuerpo.",
+    "empuja,",
+    "ascensor.",
+    "gastón."
+   ],
+   "tipo": "texto",
+   "cierra": [
+    "L2"
+   ],
+   "cambio": "puertas de ascensor"
+  },
+  {
+   "visual": "regla",
+   "texto": "Misma presa, cuatro direcciones. Antes de tirar, busca el canto.",
+   "claves": [
+    "cuatro",
+    "canto."
+   ],
+   "tipo": "texto",
+   "cierra": [
+    "L3"
+   ]
+  },
+  {
+   "visual": "cta",
+   "texto": "Mándaselo a quien tira de todo hacia abajo.",
+   "claves": [
+    "Mándaselo",
+    "abajo."
+   ],
+   "tipo": "cierre"
+  }
+ ]
+}

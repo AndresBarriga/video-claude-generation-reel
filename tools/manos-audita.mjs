@@ -11,9 +11,9 @@ const base = m.geo(m.fk(Q())), nb = base.attributes.normal, dorsal = m.v.map((_,
 const MET = m.v.map((_, i) => { let s = 0; for (let j = 0; j < 4; j++) if (/metacarpal|wrist/.test(m.nom[m.j[i][j]])) s += m.w[i][j]; return s > 0.5; });
 const pose = (t, r, e) => { const E = ESTADOS[t][e], q = Q(); Object.assign(q, JSON.parse(JSON.stringify(E.fijo || {}))); if (E.ap) apoya(m, q, E.ap, presa(t, r), HM(E.pos, E.rot)); return { q, pos: E.pos, rot: E.rot }; };
 const L = (a, b, t) => a.map((x, i) => x + (b[i] - x) * t);
-const PASOS = { cazo: [["fuera", "agarra"]], regleta: [["fuera", "agarra"], ["agarra", "pulgar"]], pinza: [["sinpulgar", "agarra"], ["sinpulgar", "resbala"]], agujero: [["fuera", "agarra"]], mono: [["fuera", "agarra"], ["agarra", "lejos"]], romo: [["garra", "escurre"], ["escurre", "fuera"], ["fuera", "agarra"]] };
+const PASOS = { cazo: [["fuera", "agarra"]], regleta: [["fuera", "agarra"], ["agarra", "pulgar"]], pinza: [["sinpulgar", "agarra"], ["sinpulgar", "resbala"]], agujero: [["fuera", "agarra"]], canto: [["fuera", "agarra"], ["invertido", "invertido"]], mono: [["fuera", "agarra"], ["agarra", "lejos"]], romo: [["garra", "escurre"], ["escurre", "fuera"], ["fuera", "agarra"]] };
 let mal = 0;
-for (const t in PASOS) for (const r of [false, true]) for (const [A, B] of PASOS[t]) { const a = pose(t, r, A), c = pose(t, r, B), f = presa(t, r);
+for (const t in PASOS) for (const r of t === "canto" ? [false] : [false, true]) for (const [A, B] of PASOS[t]) { const a = pose(t, r, A), c = pose(t, r, B), f = presa(t, r);
   for (const k of [0, 0.25, 0.5, 0.75, 1]) { const q = {}; for (const d in a.q) q[d] = L(a.q[d], c.q[d], k); const sp = saca(m, { q, pos: L(a.pos, c.pos, k), rot: L(a.rot, c.rot, k) }, t, f, HM); const G = m.geo(m.fk(q)).applyMatrix4(HM(sp.pos, sp.rot)).attributes.position; const S = {};
     for (let i = 0; i < m.v.length; i++) { if (!dorsal[i]) continue; const d = MET[i] ? "palma" : dueno[i]; (S[d] ??= [0, 0]); S[d][1]++; if (f(G.getX(i), G.getY(i), G.getZ(i)) < -0.01) S[d][0]++; }
     const p = Object.entries(S).map(([d, [x, n]]) => [d, Math.round((100 * x) / n)]).filter(([d, x]) => x > 3 && !(ENTRA[t] || []).includes(d)); if (p.length) { mal++; console.log(`✗ ${t} ${r ? "roca" : "roco"} ${A}→${B} ${k}: ${p.map(([d, x]) => `${d} ${x}%`).join(", ")}`); } } }

@@ -17,7 +17,9 @@ const forma={
  pinza:(x,y,z,r)=>{const w=.27+.06*Math.cos(y*2.2)+(r?.05*Math.sin(y*3.1+1):.10*y*y*.6);return rbox(x-(r?.06*Math.sin(y*1.7):0),y,z-.1,w,r?4:1.15,.85,.2)},
  agujero:(x,y,z,r)=>ell(x,y,z,1.05,.95,.75),
  mono:(x,y,z,r)=>ell(x,y,z,.95,.85,.7),
- romo:(x,y,z,r)=>ell(x,y+.75,z,r?1.6:1.3,1.12,1.05)};
+ romo:(x,y,z,r)=>ell(x,y+.75,z,r?1.6:1.3,1.12,1.05),
+ // canto arriba, algo metido hacia la pared; frente y lados en rampa
+ canto:(x,y,z)=>{const k=.12,top=(y-.02-.2*z)*.98,frente=(z-.56-.42*(y-.1))*.92,lado=(Math.abs(x)-1.16+.62*z+.42*Math.max(0,-y-.1))*.8;return smax(smax(top,frente,k),smax(lado,(-y-1.2+.62*z)*.85,k),k)}};
 const hueco={
  cazo:(x,y,z)=>ell(x,y-.2,z-.42,.92,.72,.42),
  mono:(x,y,z)=>ell(x,y-.05,z-.35,.165,.15,.7),
