@@ -1,0 +1,131 @@
+{
+ "id": "E124",
+ "titulo": "Circuito de escalador",
+ "nicho": "escalada",
+ "plantilla": "Circuito",
+ "formato": "reto",
+ "verificado": false,
+ "molde_gancho": "fallo que sientes + medidor (antebrazos) → reto con cifras (ritmo de E108)",
+ "motor_radar": "3 medidor fijo (barra ANTEBRAZOS + contadores con las cifras del circuito); 6 estudio hecho gráfico; 9 cierre que vuelve al F0",
+ "f0_prueba": true,
+ "bucles": {
+  "L1": "¿Qué hago para no llegar reventado?",
+  "L2": "¿Se le pasa el pump al de la vía?",
+  "L3": "¿Por qué tanta regleta?"
+ },
+ "fuentes": [
+  "Lattice/Crimpd 7:3 repeaters (series de 6: 7 s colgado, 3 s descanso)",
+  "Lattice/UKC Tom Randall, Continuity 5x3 (5 min seguidos, 3 min descanso, ≥4 grados por debajo)",
+  "PMC12479556: fuerza de dedos en regleta de 22 mm y grado de bloque r=0,89, vía r=0,67 (hombres; asociación)",
+  "Lattice, Why do we train half crimp: 6–12 meses de escalada antes de regleta fácil"
+ ],
+ "escenas": [
+  {
+   "visual": "gancho",
+   "texto": "¿Llegas reventado a la mitad de la vía? Haz esto tres rondas.",
+   "claves": [
+    "reventado",
+    "mitad",
+    "tres"
+   ],
+   "abre": [
+    "L1",
+    "L2"
+   ]
+  },
+  {
+   "visual": "colgadas",
+   "texto": "Ya en caliente: seis colgadas de siete segundos, con tres de descanso. Regleta grande, codos sin bloquear; si cuesta, pies apoyados.",
+   "claves": [
+    "caliente:",
+    "Seis",
+    "siete",
+    "tres",
+    "apoyados."
+   ],
+   "cierra": [
+    "L1"
+   ]
+  },
+  {
+   "visual": "dominadas",
+   "texto": "Ocho dominadas: subes rápido, bajas despacio.",
+   "claves": [
+    "Ocho",
+    "rápido,",
+    "despacio."
+   ]
+  },
+  {
+   "visual": "piernas",
+   "texto": "Diez elevaciones de piernas: colgado, sin balancearte.",
+   "claves": [
+    "Diez",
+    "balancearte."
+   ]
+  },
+  {
+   "visual": "flexiones",
+   "texto": "Quince flexiones, porque escalar solo tira.",
+   "claves": [
+    "Quince",
+    "tira."
+   ]
+  },
+  {
+   "visual": "travesia",
+   "texto": "Y tres minutos de travesía fácil sin tocar el suelo.",
+   "claves": [
+    "tres",
+    "minutos",
+    "suelo."
+   ],
+   "cambio": "corte a los pies y el reloj acelera"
+  },
+  {
+   "visual": "rondas",
+   "texto": "Tres minutos de descanso y otra ronda. Tres rondas, y hecho.",
+   "claves": [
+    "descanso",
+    "ronda.",
+    "hecho."
+   ]
+  },
+  {
+   "visual": "dato",
+   "texto": "¿Por qué tanta regleta? En un estudio, los escaladores con más fuerza colgados de una regleta solían escalar más grado.",
+   "claves": [
+    "regleta?",
+    "estudio,",
+    "fuerza",
+    "grado."
+   ],
+   "abre": [
+    "L3"
+   ]
+  },
+  {
+   "visual": "aviso",
+   "texto": "¿Llevas menos de un año escalando? La regleta, más adelante. El resto, ya.",
+   "claves": [
+    "año",
+    "adelante.",
+    "ya."
+   ],
+   "cierra": [
+    "L3"
+   ]
+  },
+  {
+   "visual": "cta",
+   "texto": "Mándaselo a quien siempre se revienta en la mitad de la vía.",
+   "claves": [
+    "Mándaselo",
+    "revienta"
+   ],
+   "cierra": [
+    "L2"
+   ]
+  }
+ ]
+}
