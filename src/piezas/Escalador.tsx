@@ -127,11 +127,12 @@ export type PropsEscalador = {
   /** Bolsa de magnesio a la cintura (color). */ bolsa?: string;
   /** No dibujar el pie delantero (para poner encima un pie detallado, E120). */ sinPieA?: boolean;
   /** Prismáticos: se dibujan entre los ojos y la mano delantera (siguen a la pose). */ prismaticos?: boolean;
+  /** Contorno de tinta (px) y sombra propia en cada parte, para que case con los primeros planos 3D (E125). 0 = plano, como siempre. */ tinta?: number;
   /** Cabeza propia (caricatura de una persona concreta); sustituye a la cabeza genérica. Mismo sistema: radio 30, mira a +x. */ Cabeza?: React.FC<{ cara: Cara }>;
 };
 
 /** Escalador. (x, y) = cadera. `sombra` = y del suelo donde proyectar sombra. */
-export const Escalador: React.FC<PropsEscalador> = ({ x, y, quien, pose = "pie", poseB, t = 0, angulos, cara = "normal", s = 1, rot = 0, mira = 1, sombra, mochila, navaja, frontal, aspecto = {}, objeto, Cabeza, cuerpo = {}, pies, bolsa, prismaticos, sinPieA }) => {
+export const Escalador: React.FC<PropsEscalador> = ({ x, y, quien, pose = "pie", poseB, t = 0, angulos, cara = "normal", s = 1, rot = 0, mira = 1, sombra, mochila, navaja, frontal, aspecto = {}, objeto, Cabeza, cuerpo = {}, pies, bolsa, prismaticos, sinPieA, tinta = 0 }) => {
   const TW = cuerpo.torso ?? 52, KB = cuerpo.brazos ?? 1, RM = cuerpo.manos ?? 13, GR = cuerpo.grosor ?? 1;
   const c = { ...PERSONAJES[quien], ...aspecto } as typeof PERSONAJES.joe & Aspecto;
   const clip = "cara" + useId().replace(/[^a-zA-Z0-9]/g, "");
@@ -147,39 +148,44 @@ export const Escalador: React.FC<PropsEscalador> = ({ x, y, quien, pose = "pie",
   const bA = brazo(a.brazoA), bB = brazo(a.brazoB), pA = pierna(a.piernaA), pB = pierna(a.piernaB);
   const lin = (pts: [number, number][]) => "M" + pts.map((p) => p.join(" ")).join(" L");
   const st = (w: number, col: string) => ({ stroke: col, strokeWidth: w, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, fill: "none" });
+  // Miembro con tinta: contorno debajo, color y una franja de sombra en el lado de abajo.
+  const miembro = (pts: [number, number][], w: number, col: string) => { const d = lin(pts); return !tinta ? <path d={d} {...st(w, col)} /> : <g><path d={d} {...st(w + tinta * 2, TINTA)} /><path d={d} {...st(w, col)} /><path d={d} {...st(w * 0.34, "#0B1424")} opacity={0.2} transform={`translate(${-w * 0.27} ${w * 0.2})`} /></g>; };
+  const puno = (p: [number, number], r: number, col: string, ang: number) => !tinta ? <circle cx={p[0]} cy={p[1]} r={r} fill={col} /> : <g transform={`translate(${p[0]} ${p[1]}) rotate(${180 - ang})`}><path d={`M${-r} ${r * 0.7} V${-r * 0.5} Q${-r} ${-r * 1.25} 0 ${-r * 1.25} Q${r} ${-r * 1.25} ${r} ${-r * 0.5} V${r * 0.7} Q0 ${r * 1.25} ${-r} ${r * 0.7} Z`} fill={col} stroke={TINTA} strokeWidth={tinta} strokeLinejoin="round" />{[-0.42, 0.02, 0.46].map((k) => <path key={k} d={`M${r * k} ${-r * 1.1} V${-r * 0.25}`} stroke={TINTA} strokeWidth={tinta * 0.62} strokeLinecap="round" />)}</g>;
+  const ink = tinta ? { stroke: TINTA, strokeWidth: tinta * 1.0 } : {};
   const bota = (p: { r: [number, number]; p: [number, number]; punta: [number, number] }, col: string) => pies
-    ? <g><path d={lin([p.p, p.punta])} {...st(16, pies)} /><path d={lin([[p.p[0], p.p[1] + 7], [p.punta[0] + 4, p.punta[1] + 6]])} {...st(5, "#141B26")} /></g>
+    ? <g>{tinta > 0 && <path d={lin([p.p, p.punta])} {...st(25 + tinta * 2, TINTA)} />}<path d={lin([p.p, p.punta])} {...st(tinta ? 25 : 16, pies)} />{tinta ? <path d={lin([p.p, ext(p.punta[0], p.punta[1], 0, 0)])} {...st(6, "#fff")} opacity={0.22} transform="translate(0 -6)" /> : <path d={lin([[p.p[0], p.p[1] + 7], [p.punta[0] + 4, p.punta[1] + 6]])} {...st(5, "#141B26")} />}</g>
     : <path d={lin([p.p, p.punta])} {...st(22, col)} />;
   return (
     <g>
       {sombra !== undefined && <ellipse cx={x} cy={sombra} rx={90 * s} ry={14 * s} fill="#000" opacity={0.18} />}
       <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s * mira} ${s})`}>
         {/* detrás */}
-        <path d={lin([[0, 0], pB.r, pB.p])} {...st(30 * GR, "#1D2532")} />
+        {miembro([[0, 0], pB.r, pB.p], 30 * GR, "#1D2532")}
         {bota(pB, "#0F141C")}
-        <path d={lin([hombro, bB.e, bB.m])} {...st(24 * GR, cuerpo.mangasSombra ?? c.chaquetaSombra)} />
-        <circle cx={bB.m[0]} cy={bB.m[1]} r={RM - 1} fill={aspecto.manos === "piel" ? pielS : "#0F141C"} />
+        {miembro([hombro, bB.e, bB.m], 24 * GR, cuerpo.mangasSombra ?? c.chaquetaSombra)}
+        {puno(bB.m, RM - 1, aspecto.manos === "piel" ? pielS : "#0F141C", a.brazoB[1])}
         {cuerpo.brazoDetras && <><path d={lin([hombro, bA.e, bA.m])} {...st(24 * GR, cuerpo.mangas ?? c.chaqueta)} /><circle cx={bA.m[0]} cy={bA.m[1]} r={RM} fill={mano} /></>}
         {mochila && <rect x={-50} y={-100} width={36} height={74} rx={12} fill={typeof mochila === "string" ? mochila : "#3A4656"} transform={`rotate(${a.torso})`} />}
         {/* torso: chaqueta, pantalón y arnés en un mismo bloque girado */}
         <g transform={`rotate(${a.torso})`}>
           {cuerpo.torso ? <><path d={`M${-TW / 2 - 9} ${-L.torso + 4} Q${-TW / 2 - 6} ${-L.torso - 8} 0 ${-L.torso - 8} Q${TW / 2 + 6} ${-L.torso - 8} ${TW / 2 + 9} ${-L.torso + 4} L${TW / 2 - 2} -40 L${TW / 2} 10 L${-TW / 2} 10 L${-TW / 2 + 2} -40 Z`} fill={c.chaqueta} />
           <path d={`M${-TW / 4} ${-L.torso + 30} Q0 ${-L.torso + 44} ${TW / 4} ${-L.torso + 34} M${-TW / 4 + 4} -52 Q4 -44 ${TW / 4} -56`} stroke={c.chaquetaSombra} strokeWidth={4} fill="none" strokeLinecap="round" /></>
-          : <rect x={-TW / 2} y={-L.torso - 6} width={TW} height={L.torso + 16} rx={TW / 2 - 2} fill={c.chaqueta} />}
+          : <rect x={-TW / 2} y={-L.torso - 6} width={TW} height={L.torso + 16} rx={TW / 2 - 2} fill={c.chaqueta} {...ink} />}
+          {tinta > 0 && <rect x={-TW / 2 + 3} y={-L.torso + 8} width={13} height={L.torso - 30} rx={6} fill="#0B1424" opacity={0.18} />}
           <rect x={6} y={-L.torso + 4} width={10} height={L.torso - 34} rx={5} fill="#fff" opacity={0.14} />
-          <rect x={-TW / 2 + 1} y={-30} width={TW - 2} height={42} rx={18} fill={c.pantalon} />
+          <rect x={-TW / 2 + 1} y={-30} width={TW - 2} height={42} rx={18} fill={c.pantalon} {...ink} />
           {bolsa && <g><rect x={-TW / 2 - 18} y={-40} width={26} height={30} rx={9} fill={bolsa} /><path d={`M${-TW / 2 - 18} -38 Q${-TW / 2 - 5} -46 ${-TW / 2 + 8} -38`} stroke="#fff" strokeWidth={5} fill="none" opacity={0.8} /><circle cx={-TW / 2 - 8} cy={-30} r={3} fill="#fff" opacity={0.6} /></g>}
           {aspecto.arnes !== false && <><rect x={-27} y={-36} width={54} height={10} rx={4} fill={ARNES} />
           <circle cx={20} cy={-22} r={7} fill="none" stroke="#9AA6B2" strokeWidth={4} /></>}
         </g>
         {/* delante */}
-        <path d={lin([[0, 0], pA.r, pA.p])} {...st(30 * GR, c.pantalon)} />
+        {miembro([[0, 0], pA.r, pA.p], 30 * GR, c.pantalon)}
         {!sinPieA && bota(pA, BOTA)}
         {/* cabeza */}
         <g transform={`translate(${cab[0]} ${cab[1]}) rotate(${a.torso * 0.6 + a.cabeza})`}>
           {Cabeza ? <Cabeza cara={cara} /> : <>
-          {aspecto.peinado === "melena" && <path d={`M${-L.cabeza + 4} -14 Q${-L.cabeza - 16} 20 ${-L.cabeza - 6} 70 Q-6 82 8 58 Q4 30 6 6 Z`} fill={aspecto.pelo ?? "#5A3A22"} />}
-          <circle r={L.cabeza} fill={piel} />
+          {aspecto.peinado === "melena" && <path d={`M${-L.cabeza + 4} -14 Q${-L.cabeza - 16} 20 ${-L.cabeza - 6} 70 Q-6 82 8 58 Q4 30 6 6 Z`} fill={aspecto.pelo ?? "#5A3A22"} {...ink} />}
+          <circle r={L.cabeza} fill={piel} {...ink} />
           <path d={`M${-L.cabeza} 2 A${L.cabeza} ${L.cabeza} 0 0 0 ${-L.cabeza * 0.2} ${L.cabeza}`} fill={pielS} opacity={0.6} />
           {/* capas: barba → ojos y gafas (recortados a la cara) → pelo/gorro/casco encima */}
           {c.casco === null && <Tocado a={aspecto} capa="debajo" />}
@@ -209,8 +215,8 @@ export const Escalador: React.FC<PropsEscalador> = ({ x, y, quien, pose = "pie",
             </g>
           );
         })()}
-        {!cuerpo.brazoDetras && <><path d={lin([hombro, bA.e, bA.m])} {...st(24 * GR, cuerpo.mangas ?? c.chaqueta)} />
-        <circle cx={bA.m[0]} cy={bA.m[1]} r={RM} fill={mano} /></>}
+        {!cuerpo.brazoDetras && <>{miembro([hombro, bA.e, bA.m], 24 * GR, cuerpo.mangas ?? c.chaqueta)}
+        {puno(bA.m, RM, mano, a.brazoA[1])}</>}
         {objeto && <g transform={`translate(${bA.m[0]} ${bA.m[1]}) rotate(0)`}><ObjetoMano o={objeto} /></g>}
         {navaja && (
           <g transform={`translate(${bA.m[0]} ${bA.m[1]}) rotate(${a.brazoA[1] - 90})`}>

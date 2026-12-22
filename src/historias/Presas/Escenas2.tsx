@@ -14,7 +14,7 @@ export const PPinza: React.FC<P> = ({ d, pal }) => {
   return (
     <AbsoluteFill>
       {f < fM + 2 ? <Mano3D tipo="pinza" de="sinpulgar" a="resbala" t={cae} cam={cam} /> : <Cambio tipo="pinza" de="sinpulgar" a="agarra" t={pon} w={tramo(f, fC, fC + 8)} cam={cam} centro={{ x: 480, y: 760 }} />}
-      {ap > 0 && <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }} opacity={ap}>{[[215 + 24 * pul, 1215, 1], [850 - 24 * pul, 990, -1]].map(([x, y, s], i) => <g key={i} transform={`translate(${x} ${y}) scale(${s} 1)`}><path d="M-80 0 H20 M-14 -30 L22 0 L-14 30" stroke="#081120" strokeWidth={34} fill="none" strokeLinecap="round" strokeLinejoin="round" /><path d="M-80 0 H20 M-14 -30 L22 0 L-14 30" stroke="#fff" strokeWidth={18} fill="none" strokeLinecap="round" strokeLinejoin="round" /></g>)}</svg>}
+      {ap > 0 && <svg width={1080} height={1920} style={{ position: "absolute", inset: 0 }} opacity={ap}>{[[215 + 24 * pul, 1290, 1], [850 - 24 * pul, 1070, -1]].map(([x, y, s], i) => <g key={i} transform={`translate(${x} ${y}) scale(${s} 1)`}><path d="M-80 0 H20 M-14 -30 L22 0 L-14 30" stroke="#081120" strokeWidth={34} fill="none" strokeLinecap="round" strokeLinejoin="round" /><path d="M-80 0 H20 M-14 -30 L22 0 L-14 30" stroke="#fff" strokeWidth={18} fill="none" strokeLinecap="round" strokeLinejoin="round" /></g>)}</svg>}
       <Marcador n={2} nombre="PINZA" kn={tramo(f, 0, 6)} />
     </AbsoluteFill>
   );

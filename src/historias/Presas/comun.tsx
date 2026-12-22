@@ -1,7 +1,8 @@
 // E125 · piezas comunes: marcador de presas, barra de roce, cambio roco → roca y el bloque visto de lado con el kit.
 import React from "react";
 import { AbsoluteFill } from "remotion";
-import { Plano, Persona, REPARTO, crearVia, conMano, conManoB, PC, type Angulos, type Cara } from "../../piezas/kit";
+import { Plano, REPARTO, crearVia, conMano, conManoB, PC, type Angulos, type Cara } from "../../piezas/kit";
+import { Escalador } from "../../piezas/Escalador";
 import { Mano3D, type Cam } from "../../piezas/mano3d/Mano3D";
 import { COLOR, type Tipo } from "../../piezas/mano3d/estados";
 import { fuenteTitulo } from "../../tema";
@@ -12,15 +13,15 @@ export const VERDE = "#3FD07F", ROJO = "#FF4D4F", TINTA = "#081120";
 export const ORDEN: Tipo[] = ["cazo", "regleta", "pinza", "agujero", "romo"];
 export const CAMARA: Partial<Record<Tipo, Cam>> = {
   cazo: { pos: [1.6, 4.0, 9.7], mira: [0, -0.1, 0.5] }, regleta: { pos: [1.5, 3.7, 8.6], mira: [-0.05, 0.05, 0.4] },
-  pinza: { pos: [-1.2, 2.9, 10.2], mira: [0.2, 0.2, 0.4] }, agujero: { pos: [1.1, 3.4, 8.8], mira: [0, 0.05, 0.5] },
+  pinza: { pos: [-0.2, 5.65, 8.6], mira: [0.1, 0.35, 0.4] }, agujero: { pos: [1.1, 3.4, 8.8], mira: [0, 0.05, 0.5] },
   mono: { pos: [1.1, 3.4, 8.8], mira: [0, 0.05, 0.5] }, romo: { pos: [1.4, 4.6, 10.2], mira: [-0.1, 0.05, 0.6] },
 };
 /** Plano del bucle: el F0 (la mano se va) y el último fotograma (bien puesta) comparten esta cámara. */
 export const CAM_LAZO: Cam = { pos: [1.4, 5.0, 9.6], mira: [-0.05, 0.62, 0.6] };
 /** El mismo romo desde el lado del pulgar, a ras: se ve la palma en el aire. */
 export const CAM_RAS: Cam = { pos: [-6.4, 1.9, 5.6], mira: [0.05, 0.05, 0.75] };
-/** Desde el lado del pulgar: se ve si monta sobre el índice. */
-export const CAM_PULGAR: Cam = { pos: [-5.6, 3.9, 6.2], mira: [0.1, 0.1, 0.35] };
+/** Desde arriba, algo hacia el pulgar: se ven los cuatro dedos separados y el pulgar montando sobre el índice. */
+export const CAM_PULGAR: Cam = { pos: [-2.5, 6.9, 5.0], mira: [-0.05, 0.1, 0.4] };
 /** Punto del mundo 3D → pantalla, con la misma cámara que Mano3D. */
 export const proyecta3 = (p: number[], c: Cam) => {
   const r = (a: number[], b: number[]) => a.map((v, i) => v - b[i]), cr = (a: number[], b: number[]) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]], dot = (a: number[], b: number[]) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2], un = (a: number[]) => a.map((v) => v / Math.hypot(...a));
@@ -92,7 +93,8 @@ const rad = Math.PI / 180;
 export const ikPierna = (dx: number, dy: number): [number, number] => { const L1 = 66, L2 = 64, d = Math.min(L1 + L2 - 1, Math.max(20, Math.hypot(dx, dy))), b = Math.atan2(dx, dy), al = Math.acos(Math.max(-1, Math.min(1, (L1 * L1 + d * d - L2 * L2) / (2 * L1 * d)))), a = b + al; return [a / rad, Math.atan2(dx - Math.sin(a) * L1, dy - Math.cos(a) * L1) / rad]; };
 export type Pt2 = { x: number; y: number };
 export type Cuerpo = { hip: Pt2; mano: Pt2; manoB?: Pt2 | null; pieA?: Pt2 | null; pieB?: Pt2 | null; torso?: number; cabeza?: number; cara?: Cara; sueltaA?: [number, number]; sueltaB?: [number, number]; brazoB?: [number, number]; tiembla?: number };
-export const ELLA = { ...REPARTO.ella, casco: null };
+/** Bloque: sin casco ni arnés, con pies de gato. Con tinta, para que case con las manos en 3D. */
+export const ELLA = { ...REPARTO.ella, casco: null, arnes: false as const, manos: "piel" as const };
 export const Bloque: React.FC<{ c: Cuerpo; roca?: boolean; cam: { cx: number; cy: number; z: number }; sh?: number; detras?: React.ReactNode; children?: React.ReactNode }> = ({ c, roca, cam, sh = 0, detras, children }) => {
   let a: Angulos = { torso: c.torso ?? 6, cabeza: c.cabeza ?? -20, brazoA: [160, 175], brazoB: c.brazoB ?? [-14, 6], piernaA: c.pieA ? ikPierna(c.pieA.x - c.hip.x, c.pieA.y - c.hip.y) : c.sueltaA ?? [14, -4], piernaB: c.pieB ? ikPierna(c.pieB.x - c.hip.x, c.pieB.y - c.hip.y) : c.sueltaB ?? [-6, -14] };
   a = conMano(a, c.mano.x - c.hip.x, c.mano.y - c.hip.y, true); if (c.manoB) a = conManoB(a, c.manoB.x - c.hip.x, c.manoB.y - c.hip.y, true);
@@ -105,7 +107,7 @@ export const Bloque: React.FC<{ c: Cuerpo; roca?: boolean; cam: { cx: number; cy
       {/* colchoneta (roco) o colchonetas portátiles (roca) */}
       {[0, 1].map((i) => <g key={i} transform={`translate(${130 + i * 262} ${MATY + (roca ? i * 3 : 0)})`}><rect width={258} height={66} rx={12} fill={roca ? ["#C2553F", "#2F6F8F"][i] : "#2F5C96"} stroke={PC.tinta} strokeWidth={5} /><rect x={5} y={5} width={248} height={14} rx={7} fill="#fff" opacity={0.22} />{roca && <path d="M129 4 V62" stroke={PC.tinta} strokeWidth={4} opacity={0.6} />}</g>)}
       {detras}
-      <Persona p={c.hip} ang={a} aspecto={ELLA} cara={c.cara ?? "esfuerzo"} tiembla={c.tiembla} />
+      <Escalador x={c.hip.x + (c.tiembla ?? 0)} y={c.hip.y} quien="joe" angulos={a} aspecto={ELLA} cara={c.cara ?? "esfuerzo"} tinta={3.2} pies="#D8453C" />
       {children}
     </Plano>
   );
