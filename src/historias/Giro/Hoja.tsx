@@ -43,7 +43,7 @@ export const Hoja: React.FC = () => (
           <defs><radialGradient id="luz" cx=".4" cy=".35" r=".8"><stop offset=".45" stopColor="#fff" stopOpacity={0.1} /><stop offset="1" stopColor="#2A2F45" stopOpacity={0.42} /></radialGradient></defs>
           <Muro />{OTRAS[g.e].map(([x, y], k) => <PresaR key={k} x={x} y={y} c={AZ} />)}
           <PresaChica x={540} y={700} giro={g.giro} />
-          <Espalda p={POSTURAS[g.e]} />
+          <Espalda p={POSTURAS[g.e]} gesto={g.e === "agarra" ? "alivio" : g.e === "invertido" ? "normal" : "esfuerzo"} />
           <Flecha x={FUERZAS[g.e].mano[0]} y={FUERZAS[g.e].mano[1]} ang={FUERZAS[g.e].mano[2]} c="#FFC83D" />
           {g.e !== "agarra" && <Flecha x={FUERZAS[g.e].op[0]} y={FUERZAS[g.e].op[1]} ang={FUERZAS[g.e].op[2]} c="#3FD07F" />}
         </svg>

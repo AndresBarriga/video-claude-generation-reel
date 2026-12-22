@@ -66,6 +66,8 @@ Skip 30–36 % · guardados 10–18/1K · envíos 10–18/1K · seguidores 3–5
 
 - 22-dic 15:56 (hoja v1): «los dibujos son medio cutres, más esfuerzo a todo» → cuerpos rehechos (músculo, sombra propia y en la pared, manos, pies de gato, roco con volúmenes): ESE es el mínimo. «El gastón y el side pull es casi lo mismo» → la voz lo dice: misma mano, cuerpo al otro lado; tirar contra empujar. «En el invertido hay que dar consejo: sube los pies para que se haga bueno» → en la voz (99Boulders: con el cuerpo por encima, se sujeta mejor).
 
+- 22-dic 16:54: «cuando no hay 3D, puedes usar los personajes de siempre, aunque salgan algo mejorados» → `Espalda.tsx` es la escaladora del kit (REPARTO.ella) vista de espaldas; el cuerpo realista de la v2 se quitó.
+
 ## Contexto para quien produzca
 - Hoja aprobable: `manos/hoja.png` (Still `HojaGiro`). Posturas: `canto` en `estados.ts`; presa y mano giran juntas con `giro` (0 · −90 · 180 · 90). Orden de giros en pantalla: 0 → −90 → −180 → −270 → −360 (siempre el mismo sentido).
 - Cuerpo SIEMPRE de espaldas (`src/historias/Giro/Espalda.tsx`): de lado no se ven lateral ni gastón.
