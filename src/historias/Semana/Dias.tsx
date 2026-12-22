@@ -1,89 +1,173 @@
-// E123 · los días: lunes máximos (bloque al límite → regleta en casa, para con margen) · miércoles resistencia (autoseguro, 1 min sí / 1 no, ×10)
-// · viernes potencia (4 bloques × 4 rondas, pump al final, sin caerte) · descanso (sofá: la barra «recuperado» y el progreso suben).
+// E123 v2 · los tres días (Eterna Climb): 1 movimiento · 2 límite (tablero tipo Moonboard) · 3 aguante (4×4 / dobles) · descanso · aviso.
+// Cada día: bloque y vías. El escalador sube de verdad (Trepa): la cadera empuja, la mano llega en arco, los pies suben uno a uno.
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
-import { Plano } from "../../piezas/kit";
+import { Plano, Soga } from "../../piezas/kit";
 import { Escalador } from "../../piezas/Escalador";
-import { type P, MuroBloque, Colgado, WB, VIA_V, WV, Resina, Tira, Ficha, Pildora, Barra, Progreso, ASPECTO, PIES, BLOQUES, type Tipo, c01, suave } from "./comun";
+import { type P, WB, WV, Tira, Ficha, Pildora, Barra, Progreso, ASPECTO, PIES, type Tipo, c01, suave, Trepa, posTrepa, presasSala, viaB, viaV, type Pt } from "./comun";
 import { Casa } from "./Casa";
-export {};
 
-const SEM = (hasta: number): Tipo[] => (["max", "", "res", "", "pot", "", ""] as Tipo[]).map((t, i) => (i <= hasta ? t : ""));
+const SEM = (hasta: number): Tipo[] => (["mov", "", "lim", "", "", "agu", ""] as Tipo[]).map((t, i) => (i <= hasta ? t : ""));
+const SB = 1300, SV = 1500; // suelos de bloque y vía
+const PB = presasSala(WB, SB), PV = presasSala(WV, SV);
+const VB = viaB(SB), VV = viaV(SV);
 
-/** Lunes, fuerza, en bloque: 3–5 movimientos al máximo (contador de movimientos) → descanso de unos minutos entre intentos. */
-export const Lunes: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), kM = pal("minutos") ?? Math.round(d * 0.75);
-  const desc = f >= kM - 6, mov = Math.min(5, 1 + Math.floor(f / 14)), paso = (f % 14) / 14;
-  const y0 = 860 - mov * 22 - paso * 22;
-  return <AbsoluteFill>
-    <MuroBloque cx={desc ? 560 : 600} cy={desc ? 900 : 760} z={desc ? 2 : 2.7} resalta={1} sh={!desc ? Math.sin(f * 1.7) * 3 : 0}>
-      {desc ? <Escalador x={470} y={1210} quien="joe" pose="sentadoSuelo" aspecto={ASPECTO} pies={PIES} mira={1} cara="alivio" />
-        : <Colgado h={{ x: 548, y: y0 + 120 }} ma={{ x: WB(y0 - 70) + 70, y: y0 - 70 }} mb={{ x: WB(y0 - 20) + 110, y: y0 - 20 }} tiembla={1} piernas={[[96, -30], [60, -10]]} cara="esfuerzo" />}
-    </MuroBloque>
+/** Media pantalla (0 izq · 1 der) con su propio plano. */
+const Media: React.FC<{ lado: 0 | 1; o?: number; children: React.ReactNode }> = ({ lado, o = 1, children }) => (
+  <div style={{ position: "absolute", left: lado * 540, top: 0, width: 540, height: 1920, overflow: "hidden", opacity: o }}>
+    <div style={{ position: "absolute", left: -270, top: 0, width: 1080, height: 1920 }}>{children}</div>
+  </div>
+);
+const Raya: React.FC = () => <div style={{ position: "absolute", left: 534, top: 0, width: 12, height: 1920, background: "#141B26" }} />;
+/** Etiqueta grande de la mitad: BLOQUE / VÍAS. */
+const Cabecera: React.FC<{ x: number; t: string; c: string; k?: number }> = ({ x, t, c, k = 99 }) => <Pildora x={x} y={800} t={t} c={c} s={50} k={k} />;
+
+/** Un escalador subiendo en bloque (pared desplomada), con la cámara siguiéndole. */
+const EnBloque: React.FC<{ p: number; esf: number; z?: number; cara?: string; dx?: number; Y?: number; hijos?: React.ReactNode }> = ({ p, esf, z = 1.45, cara, dx = 0, Y = 1130, hijos }) => {
+  const s = posTrepa(WB, PB, p);
+  return <Plano via={VB} cx={s.h.x + 40 + dx} cy={s.h.y - (Y - 960) / z} z={z} decorado="sala" cintas={false}>
+    {hijos}
+    <Trepa muro={WB} presas={PB} p={p} esf={esf} cara={cara} />
+  </Plano>;
+};
+/** Un escalador en vía (pared vertical) con su cuerda. */
+const EnVia: React.FC<{ p: number; esf: number; z?: number; cara?: string; dx?: number; Y?: number }> = ({ p, esf, z = 1.45, cara, dx = 0, Y = 1130 }) => {
+  const s = posTrepa(WV, PV, p, 50);
+  return <Plano via={VV} cx={s.h.x + 60 + dx} cy={s.h.y - (Y - 960) / z} z={z} decorado="sala" cintas={false}>
+    <Soga pts={[{ x: WV(0) - 6, y: s.h.y - 900 }, { x: WV(0) - 10, y: s.h.y - 40 }, { x: s.h.x + 8, y: s.h.y + 4 }, { x: s.h.x - 30, y: s.h.y + 300 }, { x: s.h.x - 140, y: SV + 200 }]} w={7} />
+    <Trepa muro={WV} presas={PV} p={p} esf={esf} cara={cara} sep={50} />
+  </Plano>;
+};
+
+/** Día 1 · movimiento. Bloque: 10–14 bloques a la 1.ª o 2.ª · Vías: muchos metros fáciles. */
+export const Dia1: React.FC<P> = ({ pal, d }) => {
+  const f = useCurrentFrame(), kC = pal("catorce") ?? 30, kPr = pal("primera") ?? 60, kV = pal("metros") ?? Math.round(d * 0.75);
+  const nb = 1 + Math.floor(13 * c01((f - kC) / Math.max(1, d - kC - 8)));
+  const vOn = c01((f - kV + 14) / 10);
+  return <AbsoluteFill style={{ background: "#2E3948" }}>
+    <Media lado={0}><EnBloque p={2 + (f % 70) / 14} esf={0.1} cara="normal" /></Media>
+    <Media lado={1} o={0.35 + 0.65 * vOn}><EnVia p={2 + f / 22} esf={0.1} cara="alivio" /></Media>
+    <Raya />
     <Tira dias={SEM(0)} k={[f - 2]} />
-    <Ficha dia="LUNES" t="FUERZA" c="#E2533F" k={f - 4} donde="EN BLOQUE" />
-    {!desc && <Pildora x={540} y={1320} t={`MOVIMIENTO ${mov}/5`} s={50} />}
-    {!desc && <Pildora x={540} y={1430} t="AL MÁXIMO" c="#E2533F" s={40} k={f - 12} />}
-    {desc && <Pildora x={540} y={1320} t="DESCANSO 3–5 MIN" c="#2FA866" s={56} />}
+    <Ficha dia="DÍA 1" t="MOVIMIENTO" c="#2FA8A0" k={f - 4} />
+    <Cabecera x={270} t="BLOQUE" c="#fff" k={f - 6} />
+    <Cabecera x={810} t="VÍAS" c="#fff" k={f - kV + 14} />
+    <Pildora x={270} y={1420} t={`${nb} / 14 BLOQUES`} s={44} k={f - kC} />
+    <Pildora x={270} y={1520} t="A LA 1.ª O 2.ª" c="#2FA8A0" s={38} k={f - kPr} />
+    <Pildora x={810} y={1420} t="MUCHOS METROS" s={44} k={f - kV} />
+    <Pildora x={810} y={1520} t="FÁCILES" c="#2FA8A0" s={38} k={f - kV - 6} />
   </AbsoluteFill>;
 };
 
-/** 13,1–21,2 s · Miércoles, resistencia en autoseguro. */
-export const Miercoles: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), kD = pal("descansando,") ?? Math.round(d * 0.35), kX = pal("diez") ?? Math.round(d * 0.5), kG = pal("dos") ?? Math.round(d * 0.65);
-  const kS = pal("séptima.") ?? Math.round(d * 0.9);
-  const desc = f >= kD && f < kX, rep = f >= kS ? 7 : f < kX ? 1 : Math.min(6, 1 + Math.floor((f - kX) / 4));
-  const sube = (f % 60) / 60, hy = 1100 - 260 * (desc ? 0 : sube), lado = Math.sin(f / 5);
-  const ang = { torso: 4, cabeza: -18, brazoA: [150 + 14 * lado, 175] as [number, number], brazoB: [130 - 14 * lado, 162] as [number, number], piernaA: [62 - 20 * lado, -12] as [number, number], piernaB: [24 + 20 * lado, -22] as [number, number] };
-  return <AbsoluteFill>
-    <Plano via={VIA_V} cx={600} cy={desc ? 1000 : hy - 80} z={2} decorado="sala" cintas={false}>
-      {Array.from({ length: 16 }).map((_, i) => <Resina key={i} p={{ x: WV(0) + 4, y: 300 + i * 70 }} c="#4F7FD0" r={13} ang={0} />)}
-      {/* autoseguro: caja arriba y cable hasta el arnés */}
-      <rect x={WV(0) - 70} y={160} width={60} height={70} rx={10} fill="#2A3342" stroke="#141B26" strokeWidth={4} />
-      {!desc && <path d={`M${WV(0) - 40} 230 L${620} ${hy - 30}`} stroke="#9AA6B2" strokeWidth={5} />}
-      {desc ? <Escalador x={520} y={1230} quien="joe" pose="sentadoSuelo" aspecto={ASPECTO} pies={PIES} mira={1} cara="alivio" />
-        : <Escalador x={620} y={hy} quien="joe" angulos={ang} aspecto={ASPECTO} pies={PIES} mira={1} cara="normal" />}
-    </Plano>
-    <Tira dias={SEM(2)} k={[99, 99, f - 2]} />
-    <Ficha dia="MIÉRCOLES" t="RESISTENCIA" c="#4F7FD0" k={f - 4} donde="EN VÍA · AUTOSEGURO O COMPAÑERO" />
-    <Pildora x={540} y={1300} t={desc ? "1:00 DESCANSO" : "1:00 ESCALANDO"} c={desc ? "#C9D2DE" : "#7FA8F0"} s={52} />
-    <Pildora x={540} y={1420} t={`${rep} / 10`} s={64} c={rep === 7 ? "#E2533F" : "#fff"} k={f - 6} />
-    <Pildora x={540} y={1690} t="AQUÍ LLEGA EL PUMP" c="#E2533F" s={40} k={f - kS} />
-    <Pildora x={540} y={1560} t="2 GRADOS POR DEBAJO DE TU A VISTA" c="#F2C230" s={34} k={f - kG} />
+/** El tablero (tipo Moonboard, sin marca): rejilla de presas sobre la pared; las del bloque se encienden (verde salida, azul, rojo arriba). */
+const Tablero: React.FC<{ on: number; presas: Pt[] }> = ({ on, presas }) => {
+  const ys = Array.from({ length: 12 }, (_, i) => 1180 - i * 66);
+  const quad = `M${WB(1210)} 1210 L${WB(1210) + 470} 1210 L${WB(380) + 470} 380 L${WB(380)} 380 Z`;
+  return <g>
+    <path d={quad} fill="#2B241D" stroke="#141B26" strokeWidth={8} />
+    {ys.map((y, r) => Array.from({ length: 7 }, (_, c) => <g key={`${r}-${c}`}>
+      <circle cx={WB(y) + 70 + c * 62} cy={y} r={5} fill="#0E1116" />
+      <path d={`M${WB(y) + 58 + c * 62} ${y - 12} q 14 -10 26 2 q -2 14 -14 16 q -14 -2 -12 -18 Z`} fill={(r + c) % 3 ? "#D8C9A4" : "#1E1E22"} opacity={0.85} />
+    </g>))}
+    {presas.map((q, i) => {
+      const e = c01((on - i * 2) / 6); if (e <= 0) return null;
+      const col = i < 2 ? "#3BE07A" : i === presas.length - 1 ? "#FF4A4A" : "#3EA7FF";
+      return <g key={i} opacity={e}>
+        <circle cx={q.x + 6} cy={q.y} r={34} fill={col} opacity={0.28} />
+        <circle cx={q.x + 6} cy={q.y} r={24} fill="none" stroke={col} strokeWidth={7} />
+        <ellipse cx={q.x + 6} cy={q.y} rx={15} ry={10} fill="#D8C9A4" stroke="#141B26" strokeWidth={3} />
+      </g>;
+    })}
+  </g>;
+};
+/** Día 2 · límite. Tablero que se enciende, tres intentos con caída y 2 min sentado; luego vías cerca del máximo. */
+export const Dia2: React.FC<P> = ({ pal, d }) => {
+  const f = useCurrentFrame();
+  const kP = pal("presas") ?? 50, kM = pal("muerte.") ?? 80, kC = pal("Cinco") ?? 110, kMin = pal("minutos") ?? 150, kV = pal("vías,") ?? Math.round(d * 0.65), kX = pal("máximo,") ?? kV + 30, kD = pal("diez") ?? kV + 50;
+  const PM = PB.slice(2, 9); // el bloque del tablero: 7 presas
+  if (f < kV - 4) {
+    // intento 1: arranca con «muerte», se cae en el 3.er movimiento; sentado 2 min; intento 2 arranca tras «minutos»
+    const i1 = (f - (kM - 8)) / 16, i2 = (f - (kMin + 22)) / 16;
+    const caeK = kM - 8 + 16 * 2.6, cae = f >= caeK && f < kMin + 22, enSuelo = f >= caeK + 9;
+    const intento = f < kMin + 22 ? 1 : 2;
+    const p = f < kM - 8 ? 0 : intento === 2 ? Math.min(4.2, Math.max(0, i2)) : Math.min(2.6, i1);
+    const s = posTrepa(WB, PM, p);
+    return <AbsoluteFill style={{ background: "#0F131A" }}>
+      <Plano via={VB} cx={640} cy={860} z={1.55} decorado="sala" cintas={false} sh={cae && !enSuelo ? Math.sin(f * 3) * 6 : 0}>
+        <Tablero on={f - kP} presas={PM} />
+        {!cae ? <Trepa muro={WB} presas={PM} p={p} esf={p > 0.5 ? 1 : 0.3} cara={p > 0.5 ? "esfuerzo" : "serio"} />
+          : enSuelo ? <Escalador x={WB(1200) - 120} y={SB - 60} quien="joe" pose="sentadoSuelo" aspecto={ASPECTO} pies={PIES} mira={1} cara="dolor" />
+            : <Escalador x={s.h.x - 20} y={s.h.y + (f - caeK) * 32} quien="joe" pose="cayendo" aspecto={ASPECTO} pies={PIES} mira={1} cara="miedo" />}
+      </Plano>
+      <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse 62% 44% at 58% 46%, rgba(0,0,0,0) 55%, rgba(6,9,14,0.88) 100%)" }} />
+      <Tira dias={SEM(2)} k={[99, 99, f - 2]} />
+      <Ficha dia="DÍA 2" t="LÍMITE" c="#E2533F" k={f - 4} donde="TABLERO TIPO MOONBOARD" />
+      <Pildora x={540} y={820} t="O TUS BLOQUES MÁS DUROS" c="#C9D2DE" s={32} k={f - kP - 20} />
+      <Pildora x={540} y={1330} t="5 BLOQUES × 3 INTENTOS" s={46} k={f - kC} />
+      {f >= kM - 8 && <Pildora x={540} y={1440} t={`INTENTO ${intento}/3`} c="#E2533F" s={44} />}
+      {enSuelo && f < kMin + 22 && <Pildora x={540} y={1550} t="2 MIN ENTRE INTENTOS" c="#2FA866" s={42} k={f - kMin} />}
+    </AbsoluteFill>;
+  }
+  const g = f - kV;
+  return <AbsoluteFill style={{ background: "#2E3948" }}>
+    <EnVia p={6 + g / 30} esf={0.9} cara="esfuerzo" />
+    <Tira dias={SEM(2)} />
+    <Ficha dia="DÍA 2" t="LÍMITE" c="#E2533F" k={g} donde="EN VÍAS" />
+    <Pildora x={540} y={1420} t="2–3 VÍAS CERCA DE TU MÁXIMO" s={44} k={f - kX + 10} />
+    <Pildora x={540} y={1530} t="10–15 MIN ENTRE VÍAS" c="#2FA866" s={42} k={f - kD} />
   </AbsoluteFill>;
 };
 
-/** 21,2–27,7 s · Viernes, potencia: 4 bloques seguidos × 4 rondas. */
-export const Viernes: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), kR = pal("rondas.") ?? Math.round(d * 0.4), kP = pal("pump") ?? Math.round(d * 0.75);
-  const corte = Math.floor(f / 12), n = corte % 4, ronda = f < kR ? 1 : Math.min(4, 1 + Math.floor((f - kR) / 10));
-  const b = BLOQUES[n], y = b.ys[2];
-  return <AbsoluteFill>
-    <MuroBloque cx={WB(y) + 20 + n * 30} cy={y + 90} z={2.5} resalta={n} sh={ronda === 4 ? Math.sin(f * 2) * 3 : 0}>
-      <Colgado h={{ x: WB(y) + n * 70 - 20, y: y + 160 }} ma={{ x: WB(b.ys[1]) + 40 + n * 70, y: b.ys[1] }} mb={{ x: WB(b.ys[2]) + 58 + n * 70, y: b.ys[2] }} tiembla={ronda >= 3 ? 1 : 0} piernas={[[90, -30], [60, -20]]} cara={f > kP ? "ko" : "esfuerzo"} />
-    </MuroBloque>
-    <Tira dias={SEM(4)} k={[99, 99, 99, 99, f - 2]} />
-    <Ficha dia="VIERNES" t="POTENCIA" c="#E3A33B" k={f - 4} donde="EN BLOQUE · 4×4" />
-    <Pildora x={540} y={1180} t={`BLOQUE ${n + 1}/4`} s={52} />
-    <Pildora x={540} y={1300} t={`RONDA ${ronda}/4`} c="#E3A33B" s={60} k={f - kR} />
-    <Barra v={0.2 + 0.2 * ronda} t="PUMP" c="#E2533F" top={1420} />
-    <Pildora x={760} y={1480} t="SIN CAERTE" c="#2FA866" s={40} k={f - kR - 10} />
-    <Pildora x={540} y={1600} t="¿CÓMO ME LLAMABA?" c="#F2C230" s={40} k={f - kP} />
+/** Día 3 · aguante. Bloque: 4×4 (sube el pump, acaba KO). Vías: dobles (la misma vía dos veces). */
+export const Dia3: React.FC<P> = ({ pal, d }) => {
+  const f = useCurrentFrame(), kA = pal("aguante:") ?? 10, kL = pal("llamas.") ?? Math.round(d * 0.5), kD = pal("dobles:") ?? Math.round(d * 0.6), kS = pal("seguidas.") ?? Math.round(d * 0.9);
+  if (f < kD - 4) {
+    const fin = kL, r = c01(f / Math.max(1, fin)), bloque = 1 + (Math.floor(f / 6) % 4), ronda = Math.min(4, 1 + Math.floor(r * 4));
+    const ko = f >= kL - 4;
+    return <AbsoluteFill style={{ background: "#2E3948" }}>
+      <EnBloque p={2 + ((f * 0.11) % 5)} esf={0.3 + 0.7 * r} cara={ko ? "ko" : undefined} />
+      <Tira dias={SEM(5)} k={[99, 99, 99, 99, 99, f - 2]} />
+      <Ficha dia="DÍA 3" t="AGUANTE" c="#E3A33B" k={f - 4} donde="EN BLOQUE · 4×4" />
+      <Pildora x={300} y={1420} t={`BLOQUE ${ko ? 4 : bloque}/4`} s={44} k={f - kA} />
+      <Pildora x={780} y={1420} t={`RONDA ${ko ? 4 : ronda}/4`} c="#E3A33B" s={44} k={f - kA - 4} />
+      <Barra v={0.1 + 0.9 * r} t="PUMP" c="#E2533F" top={1480} />
+      <Pildora x={540} y={1620} t="¿CÓMO ME LLAMABA?" c="#F2C230" s={46} k={f - kL + 2} />
+    </AbsoluteFill>;
+  }
+  const g = f - kD, dos = f >= kS - 6;
+  return <AbsoluteFill style={{ background: "#2E3948" }}>
+    <EnVia p={dos ? 2 + (f - kS + 6) / 14 : 6 + g / 14} esf={dos ? 0.8 : 0.4} />
+    <Tira dias={SEM(5)} />
+    <Ficha dia="DÍA 3" t="AGUANTE" c="#E3A33B" k={g} donde="EN VÍAS · DOBLES" />
+    <Pildora x={540} y={1420} t="LA MISMA VÍA, 2 VECES SEGUIDAS" s={42} k={g + 4} />
+    <Pildora x={540} y={1530} t={`SUBIDA ${dos ? 2 : 1}/2`} c="#E3A33B" s={48} k={dos ? f - kS + 6 : g} />
   </AbsoluteFill>;
 };
 
-/** 27,7–32,4 s · Descanso: sofá; recuperado y progreso suben. */
+/** Descanso: sofá; recuperado y progreso suben. */
 export const Descanso: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), r = suave(f / (d * 0.8)), kS = pal("sofá") ?? Math.round(d * 0.6);
-  const dias: Tipo[] = ["max", "desc", "res", "desc", "pot", "desc", "desc"];
+  const dias: Tipo[] = ["mov", "desc", "lim", "desc", "desc", "agu", "desc"];
   return <AbsoluteFill>
     <Casa sofa>
       <Escalador x={420} y={1320} quien="joe" s={2.2} pose="sentado" aspecto={ASPECTO} pies={PIES} mira={1} cara="alivio" />
     </Casa>
-    <Tira dias={dias} k={[99, f - 4, 99, f - 10, 99, f - 16, f - 22]} />
-    <Ficha dia="MARTES Y JUEVES" t="DESCANSO" c="#2FA866" k={f - 4} />
+    <Tira dias={dias} k={[99, f - 4, 99, f - 10, f - 14, 99, f - 20]} />
+    <Ficha dia="ENTRE MEDIAS" t="DESCANSO" c="#2FA866" k={f - 4} />
     <Pildora x={330} y={830} t="EL SOFÁ TAMBIÉN CUENTA" c="#F2C230" s={42} k={f - kS} />
     <Barra v={0.15 + 0.85 * r} t="RECUPERADO" c="#2FA866" top={1580} />
     <Progreso x={560} y={1700} w={440} v={c01(0.2 + r)} c="#2FA866" />
+  </AbsoluteFill>;
+};
+
+/** Aviso: menos de un año → solo el día 1 (Eterna: límite y 4×4 tras 6–12 meses). */
+export const Aviso: React.FC<P> = ({ pal }) => {
+  const f = useCurrentFrame(), kU = pal("uno.") ?? 40;
+  const solo = f >= kU - 4;
+  return <AbsoluteFill style={{ background: "#2E3948" }}>
+    <EnBloque p={2 + f / 18} esf={0.05} cara="alivio" Y={1250} />
+    <Tira dias={solo ? ["mov", "", "", "", "", "", ""] : ["mov", "desc", "lim", "desc", "desc", "agu", "desc"]} k={[solo ? f - kU + 4 : 99]} o={1} />
+    <Pildora x={540} y={640} t="¿MENOS DE 1 AÑO ESCALANDO?" s={50} k={f - 2} />
+    <Pildora x={540} y={760} t="SOLO EL DÍA 1" c="#2FA8A0" s={64} k={f - kU + 4} />
   </AbsoluteFill>;
 };

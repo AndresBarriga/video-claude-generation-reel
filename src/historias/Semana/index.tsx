@@ -7,9 +7,9 @@ import { Subtitulos } from "../../Subtitulos";
 import { Sonidos } from "../../Sonidos";
 import { type P, EscenaCtx } from "./comun";
 import { Abre, Diferencia, Cierre } from "./Gemelos";
-import { Lunes, Miercoles, Viernes, Descanso } from "./Dias";
+import { Dia1, Dia2, Dia3, Descanso, Aviso } from "./Dias";
 
-const ESCENAS: Record<string, React.FC<P>> = { abre: Abre, diferencia: Diferencia, lunes: Lunes, miercoles: Miercoles, viernes: Viernes, descanso: Descanso, cierre: Cierre };
+const ESCENAS: Record<string, React.FC<P>> = { abre: Abre, diferencia: Diferencia, dia1: Dia1, dia2: Dia2, dia3: Dia3, descanso: Descanso, aviso: Aviso, cierre: Cierre };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 export const Semana: React.FC<{ datos: Datos }> = ({ datos }) => {
   const { fps, durationInFrames } = useVideoConfig(), n = datos.escenas.length;

@@ -1,9 +1,9 @@
 { "bajoVoz": 0.3, "efectos": [
   { "nombre": "musica", "inicio": { "escena": 0 }, "fin": { "escena": "cierre", "final": true }, "volumen": 0.1, "bucle": true, "fundido": [0.1, 3] },
   { "nombre": "zas", "inicio": { "escena": "diferencia" }, "volumen": 0.5 },
-  { "nombre": "zas", "inicio": { "escena": "lunes" }, "volumen": 0.45 },
-  { "nombre": "zas", "inicio": { "escena": "miercoles" }, "volumen": 0.45 },
-  { "nombre": "zas", "inicio": { "escena": "viernes" }, "volumen": 0.45 },
+  { "nombre": "zas", "inicio": { "escena": "dia1" }, "volumen": 0.45 },
+  { "nombre": "zas", "inicio": { "escena": "dia2" }, "volumen": 0.45 },
+  { "nombre": "zas", "inicio": { "escena": "dia3" }, "volumen": 0.45 },
   { "silencio": true, "inicio": { "escena": "descanso", "mas": -0.3 }, "duracion": 0.6 },
   { "nombre": "zas", "inicio": { "escena": "cierre" }, "volumen": 0.5 }
 ] }

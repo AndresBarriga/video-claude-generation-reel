@@ -47,9 +47,10 @@ export const Colgado: React.FC<{ h: Pt; ma: Pt; mb: Pt; piernas?: [[number, numb
 
 // ——— Pantalla (HTML) ———
 export const DIAS = ["L", "M", "X", "J", "V", "S", "D"] as const;
-export type Tipo = "max" | "res" | "pot" | "desc" | "igual" | "";
+export type Tipo = "max" | "res" | "pot" | "desc" | "igual" | "mov" | "lim" | "agu" | "";
 export const TIPO: Record<Exclude<Tipo, "">, { c: string; t: string }> = {
   max: { c: "#E2533F", t: "FUERZA" }, res: { c: "#4F7FD0", t: "RESIST" }, pot: { c: "#E3A33B", t: "POTENC" }, desc: { c: "#2FA866", t: "DESC" }, igual: { c: "#8A95A6", t: "IGUAL" },
+  mov: { c: "#2FA8A0", t: "MOVIM" }, lim: { c: "#E2533F", t: "LÍMITE" }, agu: { c: "#E3A33B", t: "AGUANTE" },
 };
 /** Tira de la semana. `dias[i]` = tipo de ese día; `k[i]` = fotogramas desde que se rellenó (para el «pop»). */
 export const Tira: React.FC<{ dias: Tipo[]; k?: number[]; top?: number; o?: number; ancho?: number; left?: number }> = ({ dias, k = [], top = 430, o = 1, ancho = 980, left = 50 }) => {
@@ -105,3 +106,48 @@ export const Barra: React.FC<{ v: number; t: string; c: string; top?: number }> 
     <div style={{ height: 24, borderRadius: 12, background: "#2A3342", overflow: "hidden" }}><div style={{ width: `${c01(v) * 100}%`, height: "100%", background: c }} /></div>
   </div>
 );
+
+const lpN = (a: number, b: number, t: number) => a + (b - a) * t;
+const degN = (r: number) => (r * 180) / Math.PI;
+/** IK de pierna (copiada de Talon): ángulos [muslo, espinilla] para llevar el pie a (dx,dy) desde la cadera. */
+export const ikPierna = (dx: number, dy: number, dobla: 1 | -1): [number, number] => {
+  const L1 = 66, L2 = 64, d = Math.min(L1 + L2 - 0.5, Math.hypot(dx, dy));
+  const base = Math.atan2(dx, dy), al = Math.acos(Math.max(-1, Math.min(1, (L1 * L1 + d * d - L2 * L2) / (2 * L1 * d))));
+  const a1 = base + dobla * al, kx = Math.sin(a1) * L1, ky = Math.cos(a1) * L1;
+  return [degN(a1), degN(Math.atan2(dx - kx, dy - ky))];
+};
+const ease = (v: number) => { const x = Math.max(0, Math.min(1, v)); return x * x * (3 - 2 * x); };
+/** Escalada natural: p = movimientos hechos (0…n). Mano A en presas pares, B en impares; la cadera empuja antes de que llegue la mano, los pies suben uno a uno.
+ *  `muro(y)` = canto de la pared a esa altura. `esf` 0–1 = cuánto le cuesta (temblor, cadera pegada, cara). */
+export const posTrepa = (muro: (y: number) => number, presas: Pt[], p: number, sep = 46) => {
+  const n = presas.length, m = Math.max(0, Math.min(n - 3, Math.floor(p))), u = Math.max(0, Math.min(1, p - m));
+  const sube = ease(u / 0.6), alcanza = ease((u - 0.25) / 0.55);
+  const A0 = presas[m], A1 = presas[m + 1], A2 = presas[m + 2];
+  const vuela = { x: lpN(A0.x, A2.x, alcanza) - 46 * Math.sin(Math.PI * alcanza), y: lpN(A0.y, A2.y, alcanza) };
+  const par = m % 2 === 0;
+  const ma = par ? vuela : A1, mb = par ? A1 : vuela;
+  const mid0 = (A0.y + A1.y) / 2, mid1 = (A1.y + A2.y) / 2;
+  const hy = lpN(mid0, mid1, sube) + 235, hx = muro(hy) - sep;
+  const pa = (k: number) => { const y = k + 80; return { x: muro(y) + 4, y }; };
+  const pieA = lpN(mid0, mid1, ease((u - 0.02) / 0.3)) + 235, pieB = lpN(mid0, mid1, ease((u - 0.68) / 0.3)) + 235;
+  return { h: { x: hx, y: hy }, ma, mb, fa: pa(pieA - 12), fb: pa(pieB + 14), u };
+};
+export const Trepa: React.FC<{ muro: (y: number) => number; presas: Pt[]; p: number; esf?: number; cara?: string; sep?: number; aspecto?: any; quien?: "joe" | "simon" }> = ({ muro, presas, p, esf = 0, cara, sep, aspecto = ASPECTO, quien = "joe" }) => {
+  const f = useCurrentFrame(), s = posTrepa(muro, presas, p, sep), j = esf * Math.sin(f * 2.1) * 2.4;
+  const h = { x: s.h.x + j, y: s.h.y };
+  let a: Angulos = { torso: 6 + 8 * esf, cabeza: -26, brazoA: [160, 178], brazoB: [150, 170], piernaA: [90, 0], piernaB: [80, 0] };
+  a = conMano(a, s.ma.x - h.x, s.ma.y - h.y, true);
+  a = conManoB(a, s.mb.x - h.x, s.mb.y - h.y, true);
+  a.piernaA = ikPierna(s.fa.x - h.x, s.fa.y - h.y, 1);
+  a.piernaB = ikPierna(s.fb.x - h.x, s.fb.y - h.y, 1);
+  const c = cara ?? (esf > 0.6 ? "esfuerzo" : esf > 0.2 ? "serio" : "normal");
+  return <Escalador x={h.x} y={h.y} quien={quien} angulos={a} cara={c as any} aspecto={aspecto} pies={PIES} bolsa="#E8E3D6" mira={1} />;
+};
+/** Presas en zigzag por el canto (para Trepa). */
+export const zigzag = (muro: (y: number) => number, y0: number, paso: number, n: number, dx = 26): Pt[] =>
+  Array.from({ length: n }, (_, i) => { const y = y0 - i * paso; return { x: muro(y) + 18 + (i % 2) * dx, y }; });
+/** Las presas de la vía propia que dibuja la `Sala` del kit (mismo cálculo), para que Trepa agarre lo que se ve. */
+export const presasSala = (muro: (y: number) => number, suelo: number): Pt[] =>
+  Array.from({ length: 30 }, (_, i) => { const y = suelo - 150 - i * 84 - (i % 3) * 10; return { x: muro(y) + 36 + (i % 2) * 14, y }; });
+export const viaB = (suelo: number) => crearVia({ perfil: WB, suelo, chapas: [], presas: [] });
+export const viaV = (suelo: number) => crearVia({ perfil: WV, suelo, chapas: [], presas: [] });

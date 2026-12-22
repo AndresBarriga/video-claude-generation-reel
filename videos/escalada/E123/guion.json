@@ -9,11 +9,9 @@
  "tipo_publicacion": "normal",
  "verificado": true,
  "fuentes": [
-  "Lattice Training, «How to Structure Your Training»: lo principal es no mezclar estímulos.",
-  "Tom Randall (Lattice) en UKClimbing, «Part 1: Endurance»: 10 × 1 min escalando / 1 min descanso, 2 grados por debajo de tu a vista.",
-  "Gripped, «Bouldering 4x4s»: 4 bloques seguidos, 4 rondas, ~4 min de descanso, 48–72 h entre sesiones.",
-  "Eva López: parar 1–5 s antes del fallo en suspensiones máximas.",
-  "Eric Hörst (Training for Climbing), bloque al límite: 3–5 movimientos al máximo, unos minutos de descanso entre intentos, nunca dos días seguidos."
+  "Eterna Climb, «Rutina de entrenamiento de escalada» (3 días: movimiento, límite, 4x4; vías: metros fáciles, 2–3 vías cerca del máximo con 10–15 min, dobles; principiantes: límite y 4x4 tras 6–12 meses).",
+  "Lattice / UKClimbing (Tom Randall): con 3 días, vías ≥2 sesiones de resistencia, bloque ≥1.",
+  "James Lucas, «Moonboard Your Way to Max Power»: bloque al límite en Moonboard."
  ],
  "bucles": {
   "L1": "¿Qué hace distinto el que mejora?",
@@ -22,85 +20,113 @@
  "escenas": [
   {
    "tipo": "gancho",
+   "abre": [
+    "L1"
+   ],
    "visual": "abre",
-   "texto": "Los dos van tres días al roco. Uno escala. El otro entrena.",
+   "texto": "Los dos van tres días al roco. Uno va con los colegas y se mete en lo primero que ve.",
    "claves": [
-    "escala.",
-    "entrena."
-   ],
-   "abre": [
-    "L1"
+    "roco.",
+    "colegas",
+    "primero"
    ]
   },
   {
-   "tipo": "texto",
+   "tipo": "gancho",
+   "abre": [
+    "L1"
+   ],
    "visual": "diferencia",
-   "texto": "Este hace lo de siempre: bloques al azar y el móvil entre medias. El otro, cada día una cosa. Guárdate su semana.",
+   "texto": "El otro lleva un plan. Guárdatelo: vale para bloque y para vías.",
    "claves": [
-    "azar",
-    "móvil",
-    "Guárdate"
-   ],
-   "cierra": [
+    "plan.",
+    "Guárdatelo:",
+    "bloque",
+    "vías."
+   ]
+  },
+  {
+   "tipo": "gancho",
+   "abre": [
     "L1"
    ],
+   "visual": "dia1",
+   "texto": "Día uno, movimiento: diez a catorce bloques que te salgan a la primera o a la segunda. En vías, muchos metros fáciles.",
+   "claves": [
+    "uno,",
+    "movimiento:",
+    "catorce",
+    "primera",
+    "metros"
+   ]
+  },
+  {
+   "tipo": "gancho",
    "abre": [
-    "L2"
-   ]
-  },
-  {
-   "tipo": "texto",
-   "visual": "lunes",
-   "texto": "Lunes, fuerza, en bloque: tres a cinco movimientos que te cuesten un mundo. Y descansa unos minutos entre intento e intento.",
-   "claves": [
-    "Lunes,",
-    "fuerza,",
-    "bloque:",
-    "minutos"
-   ]
-  },
-  {
-   "tipo": "texto",
-   "visual": "miercoles",
-   "texto": "Miércoles, resistencia, en vía: con autoseguro o con compañero. Un minuto escalando y uno descansando, diez veces, dos grados por debajo de tu a vista. Parece fácil… hasta la séptima.",
-   "claves": [
-    "Miércoles,",
-    "resistencia,",
-    "vía:",
-    "diez",
-    "séptima."
-   ]
-  },
-  {
-   "tipo": "texto",
-   "visual": "viernes",
-   "texto": "Viernes, potencia, otra vez en bloque: cuatro seguidos, cuatro rondas. En la cuarta ya no sabes ni cómo te llamas.",
-   "claves": [
-    "Viernes,",
-    "potencia,",
-    "cuatro",
-    "llamas."
-   ]
-  },
-  {
-   "tipo": "texto",
-   "visual": "descanso",
-   "texto": "¿Y martes y jueves? Descanso. Sí, el sofá también cuenta.",
-   "claves": [
-    "Descanso.",
-    "sofá"
+    "L1"
    ],
-   "cierra": [
-    "L2"
+   "visual": "dia2",
+   "texto": "Día dos, límite. Tablero tipo Moonboard: se encienden las presas y vas a muerte. Cinco bloques, tres intentos, dos minutos entre intento e intento. En vías, dos o tres cerca de tu máximo, con diez minutos entre una y otra.",
+   "claves": [
+    "dos,",
+    "límite.",
+    "Moonboard:",
+    "muerte.",
+    "Cinco",
+    "minutos",
+    "máximo,",
+    "diez"
    ]
   },
   {
-   "tipo": "cierre",
-   "visual": "cierre",
-   "texto": "Es un ejemplo, no una ley. Mándaselo al que lleva tres años haciendo los mismos bloques.",
+   "tipo": "gancho",
+   "abre": [
+    "L1"
+   ],
+   "visual": "dia3",
+   "texto": "Día tres, aguante: cuatro por cuatro. En la cuarta ronda ya no sabes ni cómo te llamas. En vías, dobles: la misma vía dos veces seguidas.",
    "claves": [
-    "ejemplo,",
-    "Mándaselo"
+    "tres,",
+    "aguante:",
+    "llamas.",
+    "dobles:",
+    "seguidas."
+   ]
+  },
+  {
+   "tipo": "gancho",
+   "abre": [
+    "L1"
+   ],
+   "visual": "descanso",
+   "texto": "Y entre medias, descanso. Sí, el sofá también cuenta.",
+   "claves": [
+    "descanso.",
+    "sofá"
+   ]
+  },
+  {
+   "tipo": "gancho",
+   "abre": [
+    "L1"
+   ],
+   "visual": "aviso",
+   "texto": "¿Llevas menos de un año escalando? Quédate con el día uno.",
+   "claves": [
+    "año",
+    "uno."
+   ]
+  },
+  {
+   "tipo": "gancho",
+   "abre": [
+    "L1"
+   ],
+   "visual": "cierre",
+   "texto": "Mándaselo al que lleva tres años haciendo los mismos bloques.",
+   "claves": [
+    "Mándaselo",
+    "bloques."
    ]
   }
  ]
