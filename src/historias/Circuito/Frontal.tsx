@@ -30,16 +30,16 @@ const Cara: React.FC<{ cara: string }> = ({ cara }) => {
 };
 
 /** Atleta de frente. (x, y) = cadera; manos en coordenadas de mundo. `rodillas` 0–1 sube las rodillas (vistas de frente). */
-export const Frontal: React.FC<{ x: number; y: number; s: number; mi: Pt; md: Pt; cara?: string; rojo?: Musculo[]; f: number; rodillas?: number; tiembla?: number }> = ({ x, y, s, mi, md, cara = "esfuerzo", rojo = [], f, rodillas = 0, tiembla = 0 }) => {
+export const Frontal: React.FC<{ x: number; y: number; s: number; mi: Pt; md: Pt; cara?: string; rojo?: Musculo[]; f: number; rodillas?: number; tiembla?: number; abre?: number }> = ({ x, y, s, mi, md, cara = "esfuerzo", rojo = [], f, rodillas = 0, tiembla = 0, abre = 0 }) => {
   const loc = (p: Pt) => ({ x: (p.x - x - tiembla) / s, y: (p.y - y) / s });
   const hi = { x: -56, y: -92 }, hd = { x: 56, y: -92 }, Mi = alcanza(hi, loc(mi)), Md = alcanza(hd, loc(md));
   const ci = codo(hi, Mi, -1), cd = codo(hd, Md, 1);
   const lat = 0.45 + 0.3 * (0.5 + 0.5 * Math.sin(f * 0.32)), R = (m: Musculo) => rojo.includes(m);
-  const rod = (lado: number) => ({ x: lado * 22 + lado * 10 * rodillas, y: 66 - 70 * rodillas }), pie = (lado: number) => ({ x: lado * 24, y: 130 - 64 * rodillas });
+  const rod = (lado: number) => ({ x: lado * (22 + 10 * rodillas + 50 * abre), y: 66 - 70 * rodillas - 6 * abre }), pie = (lado: number) => ({ x: lado * (24 + 74 * abre), y: 130 - 64 * rodillas });
   const brazo = (h: Pt, c: Pt, m: Pt) => <g>{capsula(h, c, 30, PIEL)}{capsula(c, m, 27, PIEL)}<circle cx={m.x} cy={m.y} r={15} fill={PIEL} /></g>;
   return (
     <g transform={`translate(${x + tiembla} ${y}) scale(${s})`}>
-      {[-1, 1].map((l) => <g key={l}>{capsula({ x: l * 20, y: 10 }, rod(l), 32, "#1D2532")}{capsula(rod(l), pie(l), 28, PIEL)}<path d={`M${pie(l).x - 18} ${pie(l).y + 6} h36`} stroke="#F4F6F9" strokeWidth={22} strokeLinecap="round" /></g>)}
+      {[-1, 1].map((l) => <g key={l}>{capsula({ x: l * 20, y: 10 }, rod(l), 32, ATLETA.pantalon!)}{capsula(rod(l), pie(l), 28, ATLETA.pantalon!)}<path d={`M${pie(l).x - 18} ${pie(l).y + 6} h36`} stroke="#D9472F" strokeWidth={22} strokeLinecap="round" /></g>)}
       {/* torso en V (piel) + camiseta de tirantes */}
       <path d="M-66 -96 Q0 -112 66 -96 L44 -6 L-44 -6 Z" fill={PIEL} />
       <path d="M-40 -98 Q0 -84 40 -98 L50 -60 L40 -6 L-40 -6 L-50 -60 Z" fill={ATLETA.chaqueta} />
@@ -54,8 +54,10 @@ export const Frontal: React.FC<{ x: number; y: number; s: number; mi: Pt; md: Pt
       {R("antebrazo") && <g>{capsula(ci, Mi, 20, COL.rojo, lat)}{capsula(cd, Md, 20, COL.rojo, lat)}</g>}
       <rect x={-12} y={-112} width={24} height={20} fill={PIELS} />
       <g transform="translate(0 -138)">
+        {ATLETA.peinado === "coleta" && <path d="M-31 -4 Q-34 26 -22 34 L-14 6 Z M31 -4 Q34 26 22 34 L14 6 Z" fill={ATLETA.pelo} />}
         <circle r={31} fill={PIEL} />
-        <path d="M-30 4 Q-28 34 0 36 Q28 34 30 4 Q20 18 0 18 Q-20 18 -30 4 Z" fill={ATLETA.barba} />
+        {ATLETA.barba && <path d="M-30 4 Q-28 34 0 36 Q28 34 30 4 Q20 18 0 18 Q-20 18 -30 4 Z" fill={ATLETA.barba} />}
+        {ATLETA.peinado === "coleta" && <g><circle cx={0} cy={-40} r={17} fill={ATLETA.pelo} /><rect x={-14} y={-30} width={28} height={7} rx={3} fill="#E5484D" /></g>}
         <path d="M-30 -6 Q-30 -32 0 -33 Q30 -32 30 -6 Q24 -22 0 -24 Q-24 -22 -30 -6 Z" fill={ATLETA.pelo} />
         <g transform="translate(0 4)"><Cara cara={cara} /></g>
       </g>

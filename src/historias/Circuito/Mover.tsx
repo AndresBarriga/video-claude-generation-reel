@@ -40,15 +40,27 @@ export const Mover: React.FC<{ e: Ejer; v: number; f: number; x?: number; arde?:
     return <Frontal x={x} y={y} s={S} mi={{ x: x - 70 * S, y: y - 20 * S + sac }} md={{ x: x + 70 * S, y: y - 20 * S - sac }} cara={cara ?? "alivio"} f={f} />;
   }
   if (e === "travesia") {
-    // de frente, se desplaza de lado por una fila de presas; las manos van de presa en presa (u = presas avanzadas)
-    const H = (i: number) => ({ x: 120 + i * 150, y: 860 + (i % 2) * 40 });
+    // De frente, colgada de la pared con los pies en presas y el suelo lejos; se desplaza de lado: primero cruza la cadera,
+    // luego la mano de delante va a la siguiente presa en arco, la otra la sigue; la cadera baja y sube con cada paso.
+    const H = (i: number) => ({ x: 120 + i * 170, y: 770 + ((i * 37) % 3) * 22 });
     const u = v, m = Math.floor(u), r = u - m, ez = (q: number) => { const z = Math.max(0, Math.min(1, q)); return z * z * (3 - 2 * z); };
-    const lp = (a: { x: number; y: number }, b: { x: number; y: number }, q: number) => ({ x: a.x + (b.x - a.x) * q, y: a.y + (b.y - a.y) * q - 40 * Math.sin(Math.PI * q) });
+    const lp = (a: { x: number; y: number }, b: { x: number; y: number }, q: number) => ({ x: a.x + (b.x - a.x) * q, y: a.y + (b.y - a.y) * q - 55 * Math.sin(Math.PI * q) });
     const md = r < 0.5 ? lp(H(m + 1), H(m + 2), ez(r * 2)) : H(m + 2), mi = r < 0.5 ? H(m) : lp(H(m), H(m + 1), ez((r - 0.5) * 2));
-    const hx = (mi.x + md.x) / 2, hy = 1090, dx = 540 - hx;
+    const hx = (mi.x + md.x) / 2 + 26 * Math.sin(r * Math.PI * 2), hy = Math.max(mi.y, md.y) + 430 - 26 * Math.sin(r * Math.PI), dx = 540 - hx;
+    const COLS = ["#E5484D", "#2FB36B", "#F2C230", "#3D7BE0", "#8E7CC3"];
     return <g transform={`translate(${dx} 0)`}>
-      {Array.from({ length: 40 }, (_, i) => { const q = H(i); return <g key={i}><ellipse cx={q.x} cy={q.y - 8} rx={34} ry={22} fill={["#E5484D", "#2FB36B", "#F2C230", "#3D7BE0"][i % 4]} stroke="#14213A" strokeWidth={5} /><ellipse cx={q.x + 20} cy={1390} rx={24} ry={14} fill="#F2C230" stroke="#14213A" strokeWidth={4} /></g>; })}
-      <Frontal x={hx} y={hy} s={S} mi={mi} md={md} cara={cara ?? "normal"} f={f} rojo={arde > 0.4 ? ["antebrazo"] : []} />
+      <rect x={-600} y={0} width={9000} height={1760} fill="#D9E4E8" />
+      {Array.from({ length: 26 }, (_, i) => <line key={"p" + i} x1={-600 + i * 360} y1={0} x2={-600 + i * 360} y2={SUELO} stroke="#C3D1D6" strokeWidth={5} />)}
+      {[480, 960].map((y) => <line key={y} x1={-600} y1={y} x2={8400} y2={y} stroke="#C3D1D6" strokeWidth={5} />)}
+      {Array.from({ length: 220 }, (_, i) => <circle key={"t" + i} cx={-560 + (i % 55) * 160} cy={260 + Math.floor(i / 55) * 300} r={5} fill="#B3C3C9" />)}
+      <rect x={-600} y={1760} width={9000} height={300} fill="#B9553A" /><rect x={-600} y={1760} width={9000} height={16} fill="#D06A4C" />
+      {Array.from({ length: 50 }, (_, i) => { const q = H(i); return <g key={i}>
+        <ellipse cx={q.x} cy={q.y - 6} rx={40} ry={26} fill={COLS[i % 5]} stroke="#14213A" strokeWidth={5} />
+        <ellipse cx={q.x - 8} cy={q.y - 14} rx={14} ry={6} fill="#fff" opacity={0.45} />
+        <ellipse cx={120 + i * 85} cy={1420 + (i % 2) * 14} rx={26} ry={15} fill={COLS[(i + 2) % 5]} stroke="#14213A" strokeWidth={4} />
+      </g>; })}
+      <Frontal x={hx} y={hy} s={S} mi={mi} md={md} rodillas={0.5} abre={0.85} cara={cara ?? (arde > 0.5 ? "esfuerzo" : "normal")} f={f} rojo={arde > 0.4 ? ["antebrazo"] : []} tiembla={arde > 0.6 ? Math.sin(f * 2.4) * 2 : 0} />
+      {[-1, 1].map((l) => <Arde key={l} x={hx + l * 80 * S} y={hy - 300} k={Math.max(0, arde - 0.5) * 2} f={f + l * 7} />)}
     </g>;
   }
   if (e === "rodillas") { const b = barra(x, 0.05, v); return <g><Atleta detras p={b.p} a={b.a} cara={cara ?? "esfuerzo"} /><Rayos p={b.p} a={b.a} zonas={["abdomen", "muslo"]} f={f} /></g>; }

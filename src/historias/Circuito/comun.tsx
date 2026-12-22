@@ -10,32 +10,33 @@ export { Svg, type P } from "../Pegue/comun";
 export { cl, c01, sale, pop, F } from "../Miedo/comun";
 import { pop, F, cl } from "../Miedo/comun";
 
-export const COL = { fondo: "#EEF1F5", pared: "#E3E8EF", suelo: "#C9D1DC", tinta: "#14213A", rojo: "#E5484D", verde: "#2FB36B", acero: "#3A4454", chip: "#D9542B", crema: "#FFFFFF" };
+export const COL = { fondo: "#E6EEF0", pared: "#DCE6E9", suelo: "#C9D1DC", tinta: "#14213A", rojo: "#E5484D", verde: "#2FB36B", acero: "#3A4454", chip: "#6B4FD8", crema: "#FFFFFF" };
 export const SUELO = 1500, BARRA = 640, S = 2.3;
 
 /** El atleta: camiseta azul, piel morena, pies de zapatilla blanca. Sin casco ni arnés (gimnasio). */
-export const ATLETA: Aspecto = { chaqueta: "#2F6FD6", chaquetaSombra: "#1F4E9E", pantalon: "#1B2230", casco: null, pelo: "#17110D", peinado: "rapado", piel: "#A86B45", pielSombra: "#85502F", manos: "piel", arnes: false, barba: "#17110D" };
-const CUERPO = { torso: 64, grosor: 1.18, manos: 14, mangas: "#A86B45", mangasSombra: "#85502F" };
+/** E124: otra protagonista (no el atleta de E108): chica de coleta, camiseta verde, mallas moradas. */
+export const ATLETA: Aspecto = { chaqueta: "#2FA88A", chaquetaSombra: "#1F7A64", pantalon: "#4A3560", casco: null, pelo: "#5A2E1A", peinado: "coleta", piel: "#D9A07A", pielSombra: "#B57E5A", manos: "piel", arnes: false };
+const CUERPO = { torso: 62, grosor: 1.0, manos: 13, mangas: "#D9A07A", mangasSombra: "#B57E5A" };
 type Pt = { x: number; y: number };
 
 /** Dibuja al atleta con la cadera en p (mundo). */
 export const Atleta: React.FC<{ p: Pt; a: Angulos; cara?: Cara; rot?: number; s?: number; tiembla?: number; detras?: boolean }> = ({ p, a, cara = "esfuerzo", rot = 0, s = S, tiembla = 0, detras }) =>
-  <Escalador x={p.x + tiembla} y={p.y} quien="joe" angulos={a} cara={cara} aspecto={ATLETA} cuerpo={{ ...CUERPO, brazoDetras: detras }} pies="#F4F6F9" s={s} rot={rot} />;
+  <Escalador x={p.x + tiembla} y={p.y} quien="joe" angulos={a} cara={cara} aspecto={ATLETA} cuerpo={{ ...CUERPO, brazoDetras: detras }} pies="#D9472F" s={s} rot={rot} />;
 
 /** Fondo de rocódromo (pálido para que el atleta destaque): paneles con juntas, presas y volúmenes, colchoneta azul. */
 const PRESAS = Array.from({ length: 46 }, (_, i) => ({ x: (i * 197) % 1040 + 20, y: 260 + ((i * 331) % 1180), r: 14 + ((i * 7) % 4) * 6, c: ["#E5484D", "#2FB36B", "#F2C230", "#3D7BE0", "#8E7CC3", "#F08C3A"][i % 6], g: (i * 53) % 360 }));
 const Roco: React.FC = () => (
   <g>
-    <rect width={1080} height={1920} fill="#E9E4DA" />
-    {[0, 360, 720].map((x) => <rect key={x} x={x} y={0} width={360} height={SUELO} fill="none" stroke="#D6CFC2" strokeWidth={4} />)}
-    {[480, 960].map((y) => <line key={y} x1={0} y1={y} x2={1080} y2={y} stroke="#D6CFC2" strokeWidth={4} />)}
+    <rect width={1080} height={1920} fill="#D9E4E8" />
+    {[0, 360, 720].map((x) => <rect key={x} x={x} y={0} width={360} height={SUELO} fill="none" stroke="#C3D1D6" strokeWidth={4} />)}
+    {[480, 960].map((y) => <line key={y} x1={0} y1={y} x2={1080} y2={y} stroke="#C3D1D6" strokeWidth={4} />)}
     {Array.from({ length: 60 }, (_, i) => <circle key={"t" + i} cx={40 + (i % 12) * 90} cy={300 + Math.floor(i / 12) * 240} r={4} fill="#CFC6B6" />)}
     <path d="M60 820 L240 700 L250 980 Z" fill="#C9D3DE" opacity={0.8} />
     <path d="M820 380 L1020 300 L980 560 Z" fill="#E8C9A8" opacity={0.8} />
     <g opacity={0.5}>{PRESAS.map((p, i) => <ellipse key={i} cx={p.x} cy={p.y} rx={p.r} ry={p.r * 0.72} transform={`rotate(${p.g} ${p.x} ${p.y})`} fill={p.c} />)}</g>
-    <rect y={SUELO} width={1080} height={420} fill="#2E5FA8" />
-    <rect y={SUELO} width={1080} height={16} fill="#3A70C2" />
-    {[270, 540, 810].map((x) => <line key={x} x1={x} y1={SUELO + 16} x2={x} y2={1920} stroke="#24508F" strokeWidth={5} />)}
+    <rect y={SUELO} width={1080} height={420} fill="#B9553A" />
+    <rect y={SUELO} width={1080} height={16} fill="#D06A4C" />
+    {[270, 540, 810].map((x) => <line key={x} x1={x} y1={SUELO + 16} x2={x} y2={1920} stroke="#94412B" strokeWidth={5} />)}
   </g>
 );
 
