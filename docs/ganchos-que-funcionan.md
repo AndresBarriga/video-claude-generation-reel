@@ -6,7 +6,7 @@ Regla (Andrés, 14-dic): **cuando un gancho funciona, se guarda aquí como plant
 - **Entra** un reel con ≥ 7 días y ≥ 6 seguidores reales por 1.000 vistas **totales** (`seguidores_real` / `vistas_muse`; no usar `vistas_7d`, que a veces es de pocas horas), o con guardados+envíos/1K por encima de la mediana y skip por debajo.
 - Se guarda **la primera frase literal**, la **plantilla con huecos**, sus números y dónde probarla.
 - Cada prueba se apunta en su fila (vídeo, resultado). **Dos pruebas flojas seguidas → se baja a «quemada»**. Nunca dos vídeos seguidos con la misma plantilla (T7: el «¿pregunta? No es X» repetido hundió el skip).
-- `molde_gancho` en `maestra.csv` = el nombre de la plantilla (columna Nombre).
+- Desde el 23-dic, `molde_gancho` en `maestra.csv` = la `forma` (lista cerrada del manual §3); si se usa una plantilla de aquí, su nombre va en `notas`.
 
 | Nombre | Primera frase (original) | Plantilla | Datos (7 d) | Probar en | Pruebas |
 |---|---|---|---|---|---|

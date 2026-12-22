@@ -1,4 +1,5 @@
 # Construye datos/maestra.csv (una fila por reel): Muse (seguidores reales) + publicados.csv (métricas a ~7 días) + guion (primeras palabras).
+# molde_gancho = la `forma` de guion.json (lista cerrada, manual §3) desde el 23-dic-2026.
 # Las columnas tema, molde_gancho, f0, titular_f0, cta y las predicciones se rellenan a mano ANTES de ver resultados. Uso: python3 tools/maestra.py
 # OJO: regenerar pisa las columnas manuales; si ya hay datos a mano, editar el CSV en lugar de regenerar.
 import csv, json, os, re, sys, unicodedata

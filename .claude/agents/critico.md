@@ -17,9 +17,10 @@ Sé práctico, no pedante (Andrés, 10-dic): no hace falta precisión de artícu
 Además, en el punto 4:
 - **El F0 debe estar descrito como quién, haciendo qué y qué se juega.** Si dice solo «pantalla partida», «pictogramas» o «gráfico», devuélvela: no se puede juzgar.
 - **Fallos de la apertura que ya nos costaron skip** (21-dic): respuesta escrita o dicha antes del s 8 · biografía, definición o estudio justo tras la promesa · pantallas de números, candados o contadores vacíos en los 10 primeros s · la misma imagen fija > 3 s · alguien que no escala (estirando, de espaldas) como protagonista.
-- **Molde:** compara `molde_gancho` con los últimos 4 vídeos de `datos/maestra.csv` (no de memoria) y dilo si se repite.
+- **Forma:** ¿la `forma` declarada es la que de verdad tiene la apertura? Compárala con los `guion.json` y `datos/maestra.csv` de los últimos 4 vídeos (no de memoria) y dilo si se repite la del anterior.
 - **Predicción de skip:** de 6 medidos, 5 salieron peor que el rango (3–14 puntos). Si predice < 30 % sin una razón concreta, dilo.
-- **Motor del radar:** comprueba que `motor_radar` es una regla real del manual §3 y que la propuesta la cumple; «ninguno» necesita motivo.
+- **Tres líneas:** ¿la `pregunta` es la que se haría de verdad un desconocido en el s 2? ¿El guion la contesta en `se_responde_s` y no antes (mira voz, rótulos e imagen)? ¿El `envio` es una persona concreta?
+- **Algo en juego no es solo peligro:** dinero, orgullo, el proyecto o «¿yo podría?» valen igual. No pidas añadir una caída a un vídeo que ya tiene una pregunta abierta.
 Tú no vetas: marcas «obligatorio» y Andrés decide en la puerta 1, pero la propuesta le llega con el F0 corregido o con el fallo señalado en la primera línea.
 
 Devuelve exactamente esto, breve:

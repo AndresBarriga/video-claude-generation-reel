@@ -30,7 +30,7 @@ Recursos obligatorios en todos (lo aprendido 13–15 dic): algo en juego en la 1
 Siguiente semana: tormenta, no te metas debajo del techo (alcance) · ¿quién puso la primera chapa? · mano plana · codo · mochila (E105) · desplome caderas · colaboración Sistema Cima (retrasada).
 Reserva: nudo al final de la cuerda por la puerta rocódromo/roca («en el rocódromo te sobra, en la roca no te llega», visto en @betaclimblab) · tus músculos ya pueden, tus dedos no · en polea también llegas al suelo · desplome: te cuelgan las caderas.
 Siguientes: leer la vía · factor de caída · llegas al nudo y no tocas el suelo.
-Cada uno con un mecanismo de gancho distinto y su `molde_gancho` en `maestra.csv`.
+Cada uno con una `forma` de gancho distinta a la del anterior (manual §3), apuntada en `molde_gancho` de `maestra.csv`.
 
 ## Cola (en orden; almacén en `docs/ideas/`)
 - **23-dic, lo primero — Cinco presas (E125): cambiar solo el arranque** (Andrés, 22-dic). Instrucciones arriba en `videos/escalada/E125/propuesta.md`. Si ya está publicado, no se toca.

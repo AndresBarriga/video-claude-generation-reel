@@ -26,7 +26,7 @@ Carpeta: `videos/escalada/<id>/`. Un chat por vídeo.
 **Propuesta (`/propuesta`, puerta 1).** Un mensaje y `propuesta.md`, en este orden:
 1. **Opinión** en 2–3 líneas: ¿es buena?, riesgo principal, qué cambiarías. Si no funciona, «no» y por qué.
 2. **Mensaje** (antes que nada): qué problema tiene el espectador, qué se lleva, cómo le ayuda y en qué situación se reconoce en 1 s. Si no sale, no hay vídeo.
-3. **Gancho:** 3 aperturas con mecanismos distintos (sección 3) y la elegida, con imagen del fotograma 0 y sonido. Si es el «uno de cada cuatro» fuera de moldes, dilo.
+3. **Gancho:** 3 aperturas con **formas** distintas (sección 3) y la elegida, con imagen del fotograma 0 y sonido, y sus **tres líneas**: qué se pregunta el espectador en el s 2 · en qué segundo se responde · a quién se lo manda.
 4. **Guion** escena a escena: qué se dice · qué se ve (la imagen más impactante posible, no ilustrar la frase). Duración estimada.
 5. **Las 4 preguntas:** qué frena el dedo en 3 s · segundo gancho (cuándo y cuál) · qué retiene hasta el final · qué sabe o busca ya la gente.
 6. **Revisión sí/no** (sección 5) y nota del **crítico** (sección 6).
@@ -46,19 +46,30 @@ Pasa `/podar` al texto antes de enseñarlo.
 Tres canales a la vez: **imagen** (fotograma 0), **voz** (1.ª frase), **texto** en pantalla. Tiene que entenderse sin sonido.
 - **Primero, por qué se pararía** (antes de buscar mecanismo; escrito en una frase): **¿le importa?** y **¿no lo sabe ya?** Las dos siempre. Le puede importar porque lo ha vivido (chapar la segunda, el pump a mitad de vía), porque le da curiosidad algo que no conocía (cómo baja una grúa, qué pasa dentro del grigri), porque se juega algo (el suelo, una lesión, dinero, quedar mal) o porque le sirve en su próxima sesión; no hacen falta todas. Lo que ya sabe («mira los pies») no para a nadie por bien hecho que esté. Ese motivo tiene que verse en el fotograma 0 y la 1.ª frase.
 - **De dónde salen:** nuestros vídeos que funcionaron · las fichas del radar (`radar/<cuenta-id>/gemini.json` y `analisis.md`: qué hacen los vídeos que multiplican su media) · el banco de inspiración (`docs/evidencia/banco-ganchos.md`, `banco-100-ganchos-2026-12-10.md`). Se copia el mecanismo, no la frase.
-- **Mecanismos (ejemplos, no una lista cerrada: vale cualquier otro que encaje con el tema):** escena que el espectador ha vivido · consecuencia ya ocurriendo · cifra que choca con algo cotidiano · dilema con coste · comparación lado a lado · frase que el escalador dice o piensa · pregunta que describe lo que estás haciendo · reatribución («no es X: es Y») **encima de la imagen del problema** · imagen sola sin voz al principio.
+- **Forma del gancho: una de esta lista cerrada** (Andrés, 23-dic; hipótesis, se revisa tras 8 vídeos medidos). Lo que retiene es una **pregunta abierta**; el peligro es solo una forma de abrirla, y repetido cansa. Va en `forma` de `guion.json`:
+  | `forma` | El espectador piensa | Ejemplo nuestro |
+  |---|---|---|
+  | `choque` | «¿cómo que…?» (parece una cosa y es otra) | 150 € en unos zapatos que te van a doler |
+  | `misterio` | «¿qué tenían?» | Pies de gato de Villena |
+  | `fases` | «¿cuál viene ahora?» | La pierna de Elvis |
+  | `decision` | «¿qué haría yo?» | ¿Cortas? |
+  | `cuenta-atras` | «¿le va a llegar?» | ¿Llega tu cuerda? |
+  | `comparacion` | «¿quién gana y por qué?» | Caes dos metros o diez |
+  | `reto` | «¿yo podría?» | Cuélgate 20 segundos |
+  | `peligro` | «¿se va a caer?» | La segunda chapa |
+- **Tres líneas obligatorias** (en la propuesta y en `guion.json`): `pregunta` (la que se hace el espectador en el s 2, escrita como la pensaría él) · `se_responde_s` (segundo en que se contesta; nunca antes del 8, y si es antes de la mitad hace falta otra pregunta abierta que tire hasta el final) · `envio` (a quién se lo manda, una persona concreta).
 - **Ganchos que funcionaron:** `docs/ganchos-que-funcionan.md`. Si un reel entra en el cuartil alto, su primera frase se guarda allí como plantilla y se prueba en otros temas (Andrés, 14-dic).
-- **Variedad:** 3 aperturas con mecanismos distintos por vídeo; nunca dos vídeos seguidos con el mismo (se apunta `molde_gancho` en `maestra.csv` antes de publicar: el «¿pregunta? No es X» repetido ~8 veces a finales de noviembre dio los peores skips, T7); **uno de cada cuatro, fuera del menú** (como «180 € para sufrir»), con la predicción de skip apuntada.
+- **Variedad:** 3 aperturas con formas distintas por vídeo; nunca dos vídeos seguidos con la misma (`tools/puerta.mjs` avisa; se apunta en `molde_gancho` de `maestra.csv` antes de publicar: el «¿pregunta? No es X» repetido ~8 veces a finales de noviembre dio los peores skips, T7); **uno de cada cuatro, con una frase y una imagen que no salgan de ninguna plantilla** (como «180 € para sufrir»), con la predicción de skip apuntada.
 - **Los 4 fallos** de la apertura elegida (voz + texto + fotograma 0 juntos): **retraso** (¿en qué palabra sabe un desconocido de qué va?) · **confusión** (¿lo repite alguien cansado que no escala?; sin jerga en la 1.ª frase) · **irrelevancia** (¿le pasa a él?) · **desinterés** (¿hay algo que no sepa ya?).
 - **Fotograma 0:** que pase algo (acción, consecuencia, algo raro); lo importante grande. El texto acompaña, no engancha.
 - **Fotograma 0, lo que mejor ha funcionado en lo nuestro** (T14, probable, prueba en curso): **un solo sujeto grande** con algo en juego (la mano, el pie, la cuerda, el escalador colgado) + **una cifra o 2–4 palabras** grandes; contraste y nada de decorado alrededor; movimiento desde el fotograma 0. Lo que peor: escena clara llena, personaje pequeño entero, pregunta o cita escrita como gancho.
 - **Prueba del fotograma 0 (obligatoria, Andrés 21-dic; sale de las curvas de E113 43 %, E118 46 %, E115 40 %: las tres pierden ~40 puntos en los 4 primeros segundos y luego la curva es casi plana, o sea, el cuerpo retiene y la entrada falla).** Se pasa en la propuesta (`critico`) y en el vídeo (`revisor`), y **si falla, no se enseña ni se publica**; se corrige antes. Las 4 preguntas, con sí/no escrito:
-  1. ¿El fotograma 0 enseña **una persona u objeto real con algo en juego** (suelo, caída, cuerda, mano que falla)? Un gráfico, pictograma, cifra suelta o texto sobre fondo neutro **no** vale.
-  2. ¿La 1.ª frase tiene **≤ 5 palabras clave** y lleva un **número, un riesgo o una orden al espectador**? (Con «Cuélgate de un canto» la curva cae tarde, ~10 s; con «Calientas, estiras…» cae 40 puntos en 4 s.)
+  1. ¿El fotograma 0 enseña **una persona u objeto real con algo en juego**? Vale el cuerpo (suelo, caída, cuerda, mano que falla) y vale igual **el dinero, el orgullo (quedar mal), el proyecto que se escapa o «¿yo podría?»** (Andrés, 23-dic: solo con caídas, todo tira hacia el peligro). Un gráfico, pictograma, cifra suelta o texto sobre fondo neutro **no** vale.
+  2. ¿La 1.ª frase tiene **≤ 5 palabras clave** y lleva un **número, algo en juego (de los de la 1), una contradicción o una orden al espectador**? (Con «Cuélgate de un canto» la curva cae tarde, ~10 s; con «Calientas, estiras…» cae 40 puntos en 4 s.)
   3. ¿Un desconocido que no escala sabe **en el segundo 1** qué se juega? Si el dato necesita explicación, va en el s5, no en el s0.
   4. ¿Una nota de `critico` o de la hoja de storyboard ya marcó el F0 como flojo y **sigue igual**? Entonces es un fallo duro: no pasa a producir.
 - **Prohibido:** abrir con pictogramas o gráficos como protagonista; abrir con un nombre propio y un muñeco sin riesgo; abrir con «calientas / estiras / sabes que…» sin consecuencia visible; producir un vídeo cuyo F0 ya se criticó sin cambiarlo; **rehacer un vídeo solo para arreglar el F0** (los rehechos han flopeado: se aplica a los nuevos).
-- **Reglas del radar (solo las de confianza alta; detalle y evidencia en `docs/evidencia/radar-analisis.md`; se copia el mecanismo, no la frase).** Cada propuesta declara cuál usa en `motor_radar`:
+- **Reglas del radar (solo las de confianza alta; detalle y evidencia en `docs/evidencia/radar-analisis.md`; se copia el mecanismo, no la frase).** Son herramientas para construir la forma elegida; ya no se declaran en un campo aparte:
   1. **Peligro en marcha en 0–3 s con el desenlace oculto.** Se puede *decir* la consecuencia, no *enseñarla consumada* ni escribir la respuesta (6 de nuestros 9 peores skips la dan en el s 0; ninguno de los 10 mejores).
   2. **Gemelos:** dos muñecos con una sola diferencia; el resultado se anuncia antes del s 10 y la causa se esconde.
   3. **Medidor fijo en pantalla** (barra, reloj, contador con valores reales).
@@ -69,7 +80,7 @@ Tres canales a la vez: **imagen** (fotograma 0), **voz** (1.ª frase), **texto**
   8. **Técnica con culpa del espectador,** no con el nombre de la técnica («tu cadera», no «drop knee»).
   9. **Cierre que vuelve a la imagen o frase del principio;** tampoco se da la respuesta antes del s 8.
   - No copiar: vídeo largo, persona a cámara, morbo o actualidad, montaje cinematográfico, cuentas de animación general.
-- **Las puertas se comprueban con script** (`node tools/puerta.mjs <id>`, también dentro de `qa` y `render`, desde E119): `guion.json` debe llevar `molde_gancho`, `motor_radar` y `f0_prueba: true`, y `propuesta.md` la línea «OK de Andrés (puerta 1): <fecha>» y la sección «Prueba del fotograma 0». El script solo comprueba que están; que el F0 sea bueno lo juzgan `critico`, `revisor` y Andrés. Solo Andrés fuerza con `PUERTA_FORZAR=1`.
+- **Las puertas se comprueban con script** (`node tools/puerta.mjs <id>`, también dentro de `qa` y `render`, desde E119): `guion.json` debe llevar `forma`, `pregunta`, `se_responde_s`, `envio` y `f0_prueba: true` (desde E128; de E119 a E127 valen los campos antiguos `molde_gancho` y `motor_radar`), y `propuesta.md` la línea «OK de Andrés (puerta 1): <fecha>» y la sección «Prueba del fotograma 0». El script solo comprueba que están; que el F0 sea bueno lo juzgan `critico`, `revisor` y Andrés. Solo Andrés fuerza con `PUERTA_FORZAR=1`.
 - **Cola larga:** tras un bloque de ejercicio o lista de > 8 s la curva se hunde (E115: 36→17 % entre s28 y s42). El ejercicio, en una sola frase; el resto va al pie.
 
 ## 4. Retención (herramientas, cuando encajen)
@@ -82,7 +93,7 @@ Tres canales a la vez: **imagen** (fotograma 0), **voz** (1.ª frase), **texto**
 - Primera palabra hablada pronto; nada quieto más de 1 s en el gancho ni 1,5 s después.
 
 ## 5. Revisión sí/no (antes de enseñar la propuesta y el vídeo)
-¿Se entiende sin sonido? · ¿Algo en juego en el segundo 1? · ¿Hay un gancho nuevo cada 6–10 s y nada de exposición lineal? · ¿Un solo mensaje? · ¿Se cumple lo que promete el gancho? · ¿Hay un motivo para mandarlo a alguien concreto o guardarlo? · ¿Física y seguridad bien? · ¿Se parece demasiado a los últimos vídeos? Un «no» se arregla o se explica.
+¿Se entiende sin sonido? · ¿Algo en juego en el segundo 1 (cuerpo, dinero, orgullo, proyecto o «¿yo podría?»)? · ¿Queda abierta la pregunta del s 2 hasta donde dice la propuesta? · ¿Hay un gancho nuevo cada 6–10 s y nada de exposición lineal? · ¿Un solo mensaje? · ¿Se cumple lo que promete el gancho? · ¿Hay un motivo para mandarlo a alguien concreto o guardarlo? · ¿Física y seguridad bien? · ¿Se parece demasiado a los últimos vídeos? Un «no» se arregla o se explica.
 
 ## 6. Críticos (agentes que no han hecho el vídeo)
 - **`critico`** (propuesta): hechos y seguridad, claridad, revisión sí/no. Máx. 3 notas **obligatorio / conviene / detalle** con el arreglo escrito. Como un editor: no pone nota ni frena; decide Andrés.
