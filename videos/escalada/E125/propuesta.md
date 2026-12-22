@@ -1,6 +1,7 @@
 # E125 · El route setter (quien monta las vías)
 
-**Estado: para revisión de Andrés (puerta 1). No producir hasta «OK de Andrés (puerta 1)».**
+**Estado: aprobada (v2, gags).**
+OK de Andrés (puerta 1): 2026-12-22 13:36 («Venga sí. Dale a ver» a la v2 de gags).
 Con Andrés: «el vídeo del route setter».
 
 ## Opinión
