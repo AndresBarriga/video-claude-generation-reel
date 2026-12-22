@@ -24,7 +24,7 @@ const FrenteBarra: React.FC<{ x: number; sube: number; f: number; cara: string; 
 };
 
 /** Dibuja el ejercicio. v = fase del movimiento; arde = antebrazos que queman (colgado). Rojo latiendo = músculo que trabaja. */
-export const Mover: React.FC<{ e: Ejer; v: number; f: number; x?: number; arde?: number; cara?: "esfuerzo" | "normal" | "dolor" | "risa" | "alivio" | "miedo" }> = ({ e, v, f, x = 540, arde = 0, cara }) => {
+export const Mover: React.FC<{ e: Ejer; v: number; f: number; x?: number; arde?: number; apoya?: number; cara?: "esfuerzo" | "normal" | "dolor" | "risa" | "alivio" | "miedo" }> = ({ e, v, f, x = 540, arde = 0, apoya = 0, cara }) => {
   if (e === "dominadas") return <FrenteBarra x={x} sube={v} f={f} cara={cara ?? (v > 0.5 ? "esfuerzo" : "normal")} rojo={["dorsal", "biceps"]} tiembla={v > 0.6 ? Math.sin(f * 2.2) * 2 : 0} />;
   if (e === "colgado") return <g>
     <FrenteBarra x={x} sube={0.02 * Math.sin(f * 0.3)} f={f} cara={cara ?? (arde > 0.5 ? "dolor" : "esfuerzo")} rojo={["antebrazo"]} tiembla={arde * Math.sin(f * 2.6) * 3} />
@@ -32,6 +32,7 @@ export const Mover: React.FC<{ e: Ejer; v: number; f: number; x?: number; arde?:
   </g>;
   if (e === "colgadas") {
     // v < 0,7 colgado (7 s) · v ≥ 0,7 suelta y sacude las manos (3 s)
+    if (apoya > 0.5) { const y = BARRA + 178 * S, by = BARRA + 4; return <Frontal x={x} y={y} s={S} mi={{ x: x - 110 * S, y: by }} md={{ x: x + 110 * S, y: by }} rodillas={0.35} cara={cara ?? "esfuerzo"} rojo={["antebrazo"]} f={f} />; }
     if (v < 0.7) return <g>
       <FrenteBarra x={x} sube={0.02 * Math.sin(f * 0.3)} f={f} cara={cara ?? (arde > 0.5 ? "dolor" : "esfuerzo")} rojo={["antebrazo"]} tiembla={(0.3 + arde) * Math.sin(f * 2.6) * 2} />
       {[-1, 1].map((l) => <Arde key={l} x={x + l * 96 * S} y={BARRA + 60} k={arde} f={f + l * 7} />)}
@@ -54,6 +55,7 @@ export const Mover: React.FC<{ e: Ejer; v: number; f: number; x?: number; arde?:
       {[480, 960].map((y) => <line key={y} x1={-600} y1={y} x2={8400} y2={y} stroke="#C3D1D6" strokeWidth={5} />)}
       {Array.from({ length: 220 }, (_, i) => <circle key={"t" + i} cx={-560 + (i % 55) * 160} cy={260 + Math.floor(i / 55) * 300} r={5} fill="#B3C3C9" />)}
       <rect x={-600} y={1760} width={9000} height={300} fill="#B9553A" /><rect x={-600} y={1760} width={9000} height={16} fill="#D06A4C" />
+      {Array.from({ length: 60 }, (_, i) => <ellipse key={"d" + i} cx={-500 + i * 140 + (i % 3) * 30} cy={1500 + ((i * 41) % 5) * 45} rx={20 + (i % 3) * 6} ry={13} fill={COLS[(i + 1) % 5]} opacity={0.45} />)}
       {Array.from({ length: 50 }, (_, i) => { const q = H(i); return <g key={i}>
         <ellipse cx={q.x} cy={q.y - 6} rx={40} ry={26} fill={COLS[i % 5]} stroke="#14213A" strokeWidth={5} />
         <ellipse cx={q.x - 8} cy={q.y - 14} rx={14} ry={6} fill="#fff" opacity={0.45} />

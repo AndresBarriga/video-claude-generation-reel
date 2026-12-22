@@ -51,8 +51,8 @@ export const Sala: React.FC<{ barra?: boolean; x?: number; regleta?: boolean; ca
       <rect x={x - 6} y={BARRA - 260} width={12} height={190} fill="#8A95A6" />
     </g>}
     {caja > 0 && <g transform={`translate(0 ${(1 - caja) * 400})`} opacity={Math.min(1, caja * 2)}>
-      <rect x={x - 150} y={1348} width={300} height={SUELO - 1348} rx={10} fill="#3A4454" stroke="#14213A" strokeWidth={6} />
-      <rect x={x - 150} y={1348} width={300} height={18} rx={8} fill="#5A6578" />
+      <rect x={x - 190} y={1300} width={380} height={SUELO - 1300} rx={10} fill="#3A4454" stroke="#14213A" strokeWidth={6} />
+      <rect x={x - 190} y={1300} width={380} height={18} rx={8} fill="#5A6578" />
     </g>}
     {barra && !regleta && <g>
       <rect x={x - 330} y={BARRA - 20} width={26} height={SUELO - BARRA + 20} rx={8} fill={COL.acero} />
@@ -111,7 +111,7 @@ export const Contador: React.FC<{ n: number; k: number; dk?: number; color?: str
   <div style={{ position: "absolute", right: 60, top: 530, transform: `scale(${pop(k) * (1 + 0.14 * Math.max(0, 1 - dk / 5))})`, transformOrigin: "right center", fontFamily: F, fontWeight: 800, fontSize: 104, lineHeight: 1, color, background: COL.crema, borderRadius: 30, padding: "8px 30px 16px", boxShadow: sombra }}>{texto ?? `×${n}`}</div>
 );
 /** Insignia verde con ✓ (abajo, sobre la figura). */
-export const Check: React.FC<{ texto: string; k: number; top?: number; color?: string; icono?: string }> = ({ texto, k, top = 1580, color = COL.verde, icono = "✓" }) => k <= 0 ? null : (
+export const Check: React.FC<{ texto: string; k: number; top?: number; color?: string; icono?: string }> = ({ texto, k, top = 1360, color = COL.verde, icono = "✓" }) => k <= 0 ? null : (
   <div style={{ position: "absolute", left: 0, right: 0, top, display: "flex", justifyContent: "center", transform: `scale(${pop(k)})` }}>
     <div style={{ display: "flex", alignItems: "center", gap: 18, fontFamily: F, fontWeight: 800, fontSize: 60, color: "#fff", background: color, borderRadius: 50, padding: "8px 40px 12px 14px", boxShadow: sombra }}>
       <span style={{ width: 78, height: 78, borderRadius: 40, background: "#fff", color, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 54 }}>{icono}</span>{texto}

@@ -12,7 +12,7 @@ const CONF: Record<string, Conf> = {
   travesia: { e: "travesia", de: 0, a: 0, w: "bajar.", ok: "FÁCIL Y SIN BAJAR", periodo: 1, m: ["ANTEBRAZOS", "PIES"] },
   dominadas: { e: "dominadas", de: 0, a: 8, w: "despacio.", ok: "SUBES RÁPIDO · BAJAS DESPACIO", periodo: 16, m: ["ESPALDA", "BÍCEPS"] },
   rodillas: { e: "rodillas", de: 18, a: 20, w: "balancearte", ok: "SIN BALANCEO", periodo: 34 , m: ["ABDOMINALES"] },
-  flexiones: { e: "flexiones", de: 0, a: 15, w: "tira.", ok: "COMPENSA: ESCALAR SOLO TIRA", periodo: 8, m: ["PECHO", "TRÍCEPS"] },
+  flexiones: { e: "flexiones", de: 0, a: 15, w: "tira.", ok: "ESCALAR SOLO TIRA", periodo: 8, m: ["PECHO", "TRÍCEPS"] },
   superman: { e: "superman", de: 38, a: 40, w: "segundo", ok: "1 SEGUNDO ARRIBA", periodo: 44 , m: ["LUMBARES", "GLÚTEOS"] },
   colgado: { e: "colgado", de: 0, a: 59, w: "ardan", ok: "", periodo: 1 , m: ["ANTEBRAZOS"] },
 };
@@ -55,14 +55,14 @@ export const Ejercicio: React.FC<P> = ({ e, d, pal }) => {
     <>
       <Svg>
         <Camara e={c.e}><Sala barra={conBarra(c.e)} regleta={conRegleta(c.e)} caja={caja} />
-        <Mover e={c.e} v={v} f={f} arde={arde} />
+        <Mover e={c.e} v={v} f={f} arde={arde} apoya={caja} />
         <Guia e={c.e} k={f - fw + 2} /></Camara>
       </Svg>
       <Chip texto={ETIQUETA[c.e]} k={12} />
       <Musculos nombres={c.m} k={f - 6} f={f} />
       <Contador n={n} texto={txt} k={12} dk={dk} color={n >= c.a && c.a > 0 ? COL.verde : COL.tinta} />
-      {c.ok && <Check texto={c.ok} k={f - (c.e === "colgadas" ? 8 : fw - 2)} />}
-      {c.e === "colgadas" && caja > 0.3 && <Check texto="SI CUESTA: PIES APOYADOS" k={f - (pal("apoyados.") ?? d) + 12} top={1700} color={COL.acero} icono="↓" />}
+      {c.ok && !(c.e === "colgadas" && caja > 0.3) && <Check texto={c.ok} k={f - (c.e === "colgadas" ? 8 : fw - 2)} top={c.e === "flexiones" ? 800 : c.e === "colgadas" ? 1180 : 1360} />}
+      {c.e === "colgadas" && caja > 0.3 && <Check texto="SI CUESTA: PIES APOYADOS" k={f - (pal("apoyados.") ?? d) + 12} top={1180} color={COL.acero} icono="↓" />}
     </>
   );
 };

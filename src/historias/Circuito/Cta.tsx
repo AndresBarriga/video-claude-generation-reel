@@ -20,9 +20,6 @@ export const Cta: React.FC<P> = ({ d, pal }) => {
       <div style={{ position: "absolute", left: 0, right: 0, top: 560, display: "flex", justifyContent: "center", transform: `scale(${pop(f + 1)})` }}>
         <div style={{ fontFamily: F, fontWeight: 800, fontSize: 88, color: "#fff", background: COL.tinta, borderRadius: 50, padding: "10px 48px 16px", display: "flex", alignItems: "center", gap: 22 }}>MÁNDASELO <span style={{ fontSize: 80 }}>➤</span></div>
       </div>
-      {k > 0 && <div style={{ position: "absolute", left: 590, top: 700, transform: `scale(${pop(k)})`, transformOrigin: "left bottom" }}>
-        <div style={{ fontFamily: F, fontWeight: 800, fontSize: 56, whiteSpace: "nowrap", color: COL.chip, background: "#fff", border: `6px solid ${COL.tinta}`, borderRadius: 40, padding: "8px 34px 14px" }}>¡PILLAAA!</div>
-      </div>}
       <div style={{ position: "absolute", inset: 0, background: "#EEF1F5", opacity: interpolate(f, [d - 8, d], [0, 0.0], cl) }} />
     </>
   );

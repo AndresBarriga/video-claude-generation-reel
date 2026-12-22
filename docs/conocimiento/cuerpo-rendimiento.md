@@ -20,3 +20,8 @@
 - Eterna Climb: movimiento (10–14 bloques a la 1.ª–2.ª / vías: muchos metros fáciles), límite (5 bloques × 3 intentos, 2 min entre intentos y 4 entre bloques / vías: 2–3 cerca del máximo, 10–15 min), aguante (4×4 2–3 grados por debajo, 3 min entre rondas / vías: dobles, 1 min entre subidas, 4–6 dobles). Principiantes: límite y 4×4 tras 6–12 meses; con 2 días, quitar el 4×4.
 - Lattice/UKC: con 3 días, el de vías mete ≥2 sesiones de resistencia; el de bloque ≥1.
 - James Lucas: el bloque al límite se puede hacer en Moonboard (V3–V5) o en bloques comerciales.
+
+## Circuito de escalador (E124, 22-dic)
+- Repeticiones 7:3 (Lattice/Crimpd): series de 6 (7 s colgado, 3 s de descanso). Para resistencia, Lattice (vía Climbing.com) usa 30–45 % del máximo y 50–70 % para fuerza-resistencia: a peso corporal es mucho para muchos → regleta grande, en caliente y pies apoyados si cuesta.
+- Lattice: 6–12 meses de escalada constante antes de empezar con regleta fácil.
+- PMC12479556 (hombres, regleta de 22 mm): fuerza de dedos y grado de bloque r = 0,89; de vía r = 0,67. Asociación, no causa.
