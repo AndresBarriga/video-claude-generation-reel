@@ -1,0 +1,126 @@
+{
+ "id": "E125",
+ "titulo": "Cinco presas, cinco manos (aprietas y se te va igual)",
+ "nicho": "escalada",
+ "plantilla": "Presas",
+ "formato": "tecnica",
+ "gl": "swangle",
+ "verificado": true,
+ "molde_gancho": "protegido-y-falla (de Tres errores al chapar): haces lo que crees que te sujeta… y se te va igual",
+ "motor_radar": "4 gesto instintivo que falla (apretar más) + 1 desenlace oculto + 3 medidor fijo (barra ROCE y contador 1–5)",
+ "f0_prueba": true,
+ "fuentes": [
+  "UKClimbing, «Handholds and Grip Technique» partes 1 y 2 (regleta, romo, pinza, agujero; evitar monodedos).",
+  "REI Expert Advice, «How to Use Rock Climbing Holds» (cazo para descansar; agarre abierto en regleta por defecto).",
+  "Climbing Magazine, J. P. Whitehead, «How to Climb Slopers» (mano abierta, peso bajo; no va de tirar más fuerte).",
+  "Gripped, «Protect Your Lumbricals While Pulling Pockets» (no encoger los dedos de fuera contra la palma)."
+ ],
+ "bucles": {
+  "L1": "¿Por qué se me va si aprieto? ¿Cómo se coge esa?",
+  "L2": "¿Sabrías encontrarla en roca, sin color?"
+ },
+ "cola": 1.0,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "gancho",
+   "abre": [
+    "L1"
+   ],
+   "texto": "Aprietas con todas tus fuerzas… y la mano se te va igual.",
+   "claves": [
+    "fuerzas…",
+    "igual."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "promesa",
+   "texto": "Cada presa pide una mano distinta. A esta volvemos al final.",
+   "claves": [
+    "distinta.",
+    "final."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "cazo",
+   "texto": "Cazo: con el brazo doblado te cansas antes. Estíralo y descarga.",
+   "claves": [
+    "Cazo:",
+    "Estíralo"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "regleta",
+   "texto": "Regleta: apoya las yemas y empuja con los pies. Montar el pulgar ayuda, pero carga más los dedos: guárdalo para cuando haga falta.",
+   "claves": [
+    "Regleta:",
+    "pies.",
+    "pulgar",
+    "carga",
+    "falta."
+   ],
+   "cambio": "yemas → pies → el pulgar monta y sube el aviso ámbar → lo suelta"
+  },
+  {
+   "tipo": "texto",
+   "visual": "pinza",
+   "texto": "Pinza: manda el pulgar. Apriétalo contra los dedos.",
+   "claves": [
+    "Pinza:",
+    "pulgar."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "agujero",
+   "texto": "Agujero: mete los dedos que entren. Si solo cabe uno, no lo fuerces.",
+   "claves": [
+    "Agujero:",
+    "entren.",
+    "uno,",
+    "fuerces."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "roca",
+   "abre": [
+    "L2"
+   ],
+   "texto": "Ahora, sin colores. ¿Ves la presa del principio?",
+   "claves": [
+    "colores.",
+    "principio?"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "romo",
+   "cierra": [
+    "L1",
+    "L2"
+   ],
+   "cambio": "se escurre; abre la mano; baja la cadera y la barra ROCE sube",
+   "texto": "Ahí: el romo. No tiene borde. Abre la mano, apoya toda la palma… y mantén el peso bajo y cerca de la pared. Así te sujeta más el roce que la fuerza.",
+   "claves": [
+    "romo.",
+    "palma…",
+    "bajo",
+    "pared.",
+    "roce"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cierre",
+   "texto": "Mándaselo a ese que todo lo arregla apretando.",
+   "claves": [
+    "Mándaselo",
+    "apretando."
+   ]
+  }
+ ]
+}

@@ -14,6 +14,8 @@ fs.mkdirSync(path.join(raiz, "out"), { recursive: true });
 // Efectos de sonido al día (generados o propios) antes de renderizar
 spawnSync("node", [path.join(raiz, "tools/sonido.mjs"), id], { cwd: raiz, stdio: "inherit" });
 const extra = process.env.BROWSER_EXE ? ["--browser-executable", process.env.BROWSER_EXE] : [];
+const { gl } = JSON.parse(fs.readFileSync(path.join(carpetaVideo(id), "guion.json"), "utf8")); // vídeos con 3D (mano3d)
+if (gl) extra.push(`--gl=${gl}`, "--timeout=240000", "--concurrency=1"); // con más de una pestaña, WebGL saca fotogramas en mosaico (tools/partidos.py)
 const r = spawnSync("npx", ["remotion", "render", "src/index.ts", "Reel", `out/${id}.mp4`, `--props=${JSON.stringify({ id })}`, ...extra], { cwd: raiz, stdio: "inherit" });
 if (r.status === 0) {
   // volumen estándar de redes (-14 LUFS); el vídeo se copia sin recodificar

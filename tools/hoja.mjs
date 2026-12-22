@@ -14,6 +14,9 @@ fs.rmSync(salida, { recursive: true, force: true });
 fs.mkdirSync(salida, { recursive: true });
 const serveUrl = await bundle({ entryPoint: path.join(raiz, "src/index.ts"), publicDir: path.join(raiz, "public") });
 const browserExecutable = process.env.BROWSER_EXE || null;
+import { carpetaVideo } from "./rutas.mjs";
+const gl = JSON.parse(fs.readFileSync(path.join(carpetaVideo(id), "guion.json"), "utf8")).gl; // vídeos con 3D (mano3d): "swangle"
+const chromiumOptions = gl ? { gl } : {};
 const comp = await selectComposition({ serveUrl, id: "Reel", inputProps: { id }, browserExecutable });
 const fps = datos.fps;
 const extras = (process.env.MOMENTOS || "").split(",").filter(Boolean).map(Number);
@@ -25,7 +28,7 @@ const lista = process.env.SOLO ? extras : [...tiempos, ...extras]; // SOLO=1: so
 const archivos = [];
 for (const [i, t] of lista.entries()) {
   const f = path.join(salida, `escena-${String(i + 1).padStart(2, "0")}.png`);
-  await renderStill({ composition: comp, serveUrl, output: f, frame: Math.min(comp.durationInFrames - 1, Math.round(t * fps)), inputProps: { id }, browserExecutable });
+  await renderStill({ composition: comp, serveUrl, output: f, frame: Math.min(comp.durationInFrames - 1, Math.round(t * fps)), inputProps: { id }, browserExecutable, chromiumOptions, ...(gl ? { timeoutInMilliseconds: 240000 } : {}) });
   archivos.push(f);
 }
 // Hoja de contacto: miniaturas 270x480 en filas de 5

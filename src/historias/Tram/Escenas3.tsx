@@ -11,10 +11,11 @@ const VERDE = "#3FD07F";
 /** La bajan con la exprés a la cuerda del asegurador puesta: desliza hasta la última exprés de la pared, cuelga de ella y pisa el escalón; la última se queda. */
 export const PNunca: React.FC<P> = ({ d, pal }) => {
   const f = useCurrentFrame(), fN = pal("nunca:") ?? 20, fQ = pal("queda.") ?? Math.round(d * 0.7), fS = pal("suelo.") ?? Math.round(d * 0.9);
-  const baja = sv(tramo(f, fN, fQ - 6)), pisa = sv(tramo(f, fQ - 6, fQ + 10));
-  let e: Estado = { n: 1, s: 0.3 * (1 - baja) + 0.01, tram: true, manos: "colgado", cara: "normal", brillo: f < fN + 10 ? "cuerda" : undefined };
-  if (pisa > 0) { const { p } = sistema(e), suelo = { x: Math.max(p.x + 10, 1070), y: PIEDRA - 136 }; e = { ...e, libre: { x: p.x + (suelo.x - p.x) * pisa, y: p.y + (suelo.y - p.y) * pisa }, pose: pisa > 0.7 ? POSE.pie : POSE.colgado }; }
-  const { p } = sistema(e), c = { cx: p.x + 40, cy: p.y + 40 - 80 * pisa, z: 1.05 }, q = aPantalla(VIA.mos(0), c.cx, c.cy, c.z);
+  // baja con la exprés del arnés deslizando por la cuerda del asegurador hasta quedar pegada encima de la primera exprés; ahí pisa la roca sin desengancharse.
+  const baja = sv(tramo(f, fN, fQ - 4)), pisa = sv(tramo(f, fQ - 4, fQ + 12));
+  let e: Estado = { n: 1, s: 0.03 + 0.27 * (1 - baja), tram: true, manos: "colgado", cara: "normal", brillo: f < fN + 10 ? "cuerda" : undefined };
+  if (pisa > 0) { const { T } = sistema(e), { p } = sistema(e), suelo = { x: 1060, y: PIEDRA - 140 }; e = { ...e, pie: { x: p.x + (suelo.x - p.x) * pisa, y: p.y + (suelo.y - p.y) * pisa }, pose: pisa > 0.7 ? POSE.pie : POSE.colgado }; }
+  const { p } = sistema(e), c = { cx: p.x + 40, cy: p.y - 20, z: 1.15 }, q = aPantalla(VIA.mos(0), c.cx, c.cy, c.z);
   return (
     <AbsoluteFill>
       <Mundo e={e} {...c} />

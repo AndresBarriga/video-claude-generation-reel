@@ -68,7 +68,8 @@ export const PPlomo: React.FC<P> = ({ d, pal }) => {
     return (
       <AbsoluteFill>
         <Mundo e={{ n: 5, desde, oculto: true }} cx={760} cy={2060} z={0.8} extra={<><Soga pts={sube} /><Persona p={p} ang={POSE.agarreMira} aspecto={REPARTO.nueva} cara="esfuerzo" /></>} />
-        <Chip texto="Lo más fácil: que alguien suba de segundo" top={470} tam={42} k={tramo(f, 0, 8)} />
+        <Chip texto="Para limpiar un desplome," top={470} tam={42} k={tramo(f, 0, 8)} />
+        <Chip texto="lo más fácil: que alguien suba de segundo" top={545} tam={40} k={tramo(f, 2, 10)} />
       </AbsoluteFill>
     );
   }

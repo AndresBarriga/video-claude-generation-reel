@@ -26,6 +26,10 @@ const p = VIA.cadera(VIA.mos(1).y + 150);                    // cadera de quien 
 | `Montaje.tsx` | Gancho y cierre: `Pregunta` (rótulo desde el fotograma 0), `Partida` (así no / así, con `Sello`), `Lupa` (detalle ampliado), `Foco`, `Chip`, `Envio` («Mándaselo a…») |
 | `Efectos.tsx` | `Cota` (flecha de medida con «3 m»), `Polvo`, `Destello`, `Diente`, `Mordida`, `Medidor`, `Bocadillo` |
 
+## Manos en primer plano, en 3D (`src/piezas/mano3d`, E125)
+`<Mano3D tipo="romo" roca de="garra" a="agarra" t={k} cam={…} />`: mano articulada que apoya cada dedo en la presa (IK), con tinta y color plano. Tipos: cazo, regleta, pinza, agujero, mono, romo, pared; cada uno en roco o en roca. Estados en `estados.ts`. **Solo primeros planos de mano**: el cuerpo entero va con el kit, nunca los dos en un plano (Andrés, 22-dic).
+- `guion.json` necesita `"gl": "swangle"`. Renderizar con `--concurrency=1` (ya lo hace `npm run render`): con más pestañas salen fotogramas en mosaico; `python3 tools/partidos.py <mp4>` los detecta. Borrador rápido: `REMOTION_BORRADOR=1`.
+
 ## Reglas
 - **Geometría siempre desde `crearVia`**: nada de coordenadas sueltas de chapas o suelo en las escenas.
 - **Pose nueva que se vaya a repetir → a `POSE` en `rig.ts`** y a la página de poses de `src/historias/Catalogo`. Pieza nueva reutilizable → al kit + al catálogo + una línea en la tabla. Lo que solo sirve a un vídeo se queda en su plantilla.

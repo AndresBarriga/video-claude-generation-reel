@@ -10,13 +10,13 @@ export type { Pt };
 export const SUELO = 2650;
 /** Desplome que se curva hacia un techo: abajo ~25°, arriba casi horizontal. h = altura en px desde el suelo. */
 export const perfil = (y: number) => { const h = SUELO - y; return 1200 - 0.1 * h - 0.0007 * h * h + 9 * Math.sin(y / 83) + 5 * Math.sin(y / 29); };
-export const VIA: Via = crearVia({ perfil, suelo: SUELO, metros: [2.0, 3.6, 5.2, 6.8, 8.4] });
+export const VIA: Via = crearVia({ perfil, suelo: SUELO, metros: [2.7, 4.1, 5.5, 6.9, 8.4] });
 const yA = SUELO - 10 * 170;
 /** Reunión (por donde pasa la cuerda arriba). */
 export const ANCLA: Pt = { x: perfil(yA) - 6, y: yA + 20 };
 export const ASE_X = 900;
 /** Bloque de piedra al pie de la pared, bajo la primera chapa (donde se pisa al acabar de bajar). */
-export const PIEDRA = SUELO - 78;
+export const PIEDRA = SUELO - 240;
 
 export const cl01 = (v: number) => Math.max(0, Math.min(1, v));
 export const tramo = (f: number, a: number, b: number) => cl01((f - a) / Math.max(1, b - a));
@@ -84,7 +84,9 @@ export const Kalymnos: React.FC<{ cintas?: number }> = ({ cintas = 5 }) => {
       {VIA.chapas.flatMap((y, i) => [y + 70, y - 60].map((yy, k) => { const x = perfil(yy); return <g key={`p${i}${k}`}><ellipse cx={x - 8} cy={yy} rx={16} ry={10} fill="#8F8A84" stroke={PC.tinta} strokeWidth={4} /><ellipse cx={x - 11} cy={yy - 3} rx={9} ry={5} fill="#fff" opacity={0.65} /></g>; }))}
       <path d={`M-3000 ${SUELO} H3000 V7000 H-3000 Z`} fill="#8C7B67" />
       <path d={`M-3000 ${SUELO} H3000`} stroke="#5F5142" strokeWidth={10} />
-      <path d={`M1030 ${SUELO + 4} Q1040 ${SUELO - 70} 1100 ${PIEDRA} Q1170 ${PIEDRA - 6} 1230 ${SUELO - 40} L1240 ${SUELO + 4} Z`} fill="#A08C74" stroke={PC.tinta} strokeWidth={6} />
+      <path d={`M955 ${SUELO + 4} Q945 ${PIEDRA + 70} 1005 ${PIEDRA} Q1075 ${PIEDRA - 12} 1135 ${PIEDRA + 45} Q1195 ${PIEDRA + 140} 1235 ${SUELO + 4} Z`} fill="#A08C74" stroke={PC.tinta} strokeWidth={6} />
+      <path d={`M985 ${PIEDRA + 60} Q1040 ${PIEDRA + 40} 1090 ${PIEDRA + 75} M1000 ${PIEDRA + 150} Q1060 ${PIEDRA + 130} 1150 ${PIEDRA + 170}`} fill="none" stroke="rgba(40,30,20,.35)" strokeWidth={5} strokeLinecap="round" />
+      <path d={`M1015 ${PIEDRA + 8} Q1070 ${PIEDRA - 2} 1120 ${PIEDRA + 40}`} fill="none" stroke="rgba(255,255,255,.25)" strokeWidth={6} strokeLinecap="round" />
       {Array.from({ length: 14 }, (_, i) => <ellipse key={i} cx={-1200 + i * 150 + hs(i) * 60} cy={SUELO + 30 + hs(i + 1) * 60} rx={40 + hs(i + 2) * 50} ry={14 + hs(i + 3) * 12} fill={i % 3 ? "#A89782" : "#6F8A4E"} />)}
       {VIA.chapas.slice(0, cintas).map((y, i) => <g key={i}><circle cx={perfil(y) + 4} cy={y} r={11} fill="#B8C0C8" stroke={PC.tinta} strokeWidth={4} /></g>)}
     </g>
@@ -93,12 +95,34 @@ export const Kalymnos: React.FC<{ cintas?: number }> = ({ cintas = 5 }) => {
 
 /** Exprés entre dos puntos (a = cinta cosida o anillo, b = mosquetón de la cuerda). */
 export const CintaEntre: React.FC<{ a: Pt; b: Pt; color?: string; s?: number }> = ({ a, b, color = "#2F9E6A", s = 1 }) => {
-  const ang = (Math.atan2(b.y - a.y, b.x - a.x) * 180) / Math.PI - 90, L = Math.hypot(b.x - a.x, b.y - a.y);
+  const ang = (Math.atan2(b.y - a.y, b.x - a.x) * 180) / Math.PI - 90, L = Math.hypot(b.x - a.x, b.y - a.y), h = Math.max(18 * s, Math.min(40 * s, (L + 4 * s) / 2));
+  // mosquetón en D: lomo a la izquierda, gatillo a la derecha (hueco en el lado del gatillo)
+  const mosq = (cy: number, alto: number, flip: number, gatilloAlambre: boolean) => {
+    const w = 15 * s * (h / (40 * s)) ** 0.5 * (alto / 40), y0 = cy - h / 2, y1 = cy + h / 2;
+    const D = `M${-w * 0.7} ${y0 + 6 * s} Q${-w} ${cy} ${-w * 0.7} ${y1 - 6 * s} Q${-w * 0.2} ${y1 + 5 * s} ${w * 0.55} ${y1 - 3 * s} Q${w} ${cy} ${w * 0.55} ${y0 + 3 * s} Q${-w * 0.2} ${y0 - 5 * s} ${-w * 0.7} ${y0 + 6 * s} Z`;
+    return (
+      <g transform={`scale(1 ${flip})`}>
+        <path d={D} fill="none" stroke={PC.tinta} strokeWidth={9 * s} strokeLinejoin="round" />
+        <path d={D} fill="none" stroke="#D3DAE1" strokeWidth={4.5 * s} strokeLinejoin="round" />
+        <path d={`M${-w * 0.78} ${y0 + 9 * s} Q${-w * 1.02} ${cy} ${-w * 0.78} ${y1 - 9 * s}`} fill="none" stroke="#8C98A4" strokeWidth={2 * s} />
+        {/* gatillo */}
+        <path d={`M${w * 0.62} ${y0 + 6 * s} L${w * 0.82} ${y1 - 8 * s}`} stroke={PC.tinta} strokeWidth={gatilloAlambre ? 6 * s : 9 * s} strokeLinecap="round" />
+        <path d={`M${w * 0.62} ${y0 + 6 * s} L${w * 0.82} ${y1 - 8 * s}`} stroke={gatilloAlambre ? "#E9EEF2" : "#B8C2CC"} strokeWidth={gatilloAlambre ? 2.5 * s : 4.5 * s} strokeLinecap="round" />
+        <circle cx={w * 0.6} cy={y0 + 5 * s} r={2.6 * s} fill={PC.tinta} />
+      </g>
+    );
+  };
+  const mA = h / 2 - 7 * s, mB = L - h / 2 + 7 * s; // el de abajo pasa por el anillo del arnés (a en su fondo), la cuerda (b) apoya en el fondo del de arriba
+  const c0 = mA + h * 0.32, c1 = Math.max(c0 + 6 * s, mB - h * 0.32); // cinta cosida
   return (
     <g transform={`translate(${a.x} ${a.y}) rotate(${ang})`}>
-      <ellipse cx={0} cy={8 * s} rx={8 * s} ry={13 * s} fill="none" stroke={PC.tinta} strokeWidth={8 * s} /><ellipse cx={0} cy={8 * s} rx={8 * s} ry={13 * s} fill="none" stroke="#C9D1D8" strokeWidth={4 * s} />
-      <path d={`M0 ${18 * s} L0 ${L - 18 * s}`} stroke={PC.tinta} strokeWidth={15 * s} strokeLinecap="round" /><path d={`M0 ${18 * s} L0 ${L - 18 * s}`} stroke={color} strokeWidth={9 * s} strokeLinecap="round" />
-      <ellipse cx={0} cy={L - 6 * s} rx={9 * s} ry={14 * s} fill="none" stroke={PC.tinta} strokeWidth={8 * s} /><ellipse cx={0} cy={L - 6 * s} rx={9 * s} ry={14 * s} fill="none" stroke="#C9D1D8" strokeWidth={4 * s} />
+      {mosq(mA, 40, 1, false)}
+      <rect x={-8 * s} y={c0 - 4 * s} width={16 * s} height={c1 - c0 + 8 * s} rx={7 * s} fill={PC.tinta} />
+      <rect x={-5 * s} y={c0 - 1 * s} width={10 * s} height={c1 - c0 + 2 * s} rx={5 * s} fill={color} />
+      <rect x={-2 * s} y={c0 + 2 * s} width={3 * s} height={c1 - c0 - 4 * s} rx={1.5 * s} fill="rgba(255,255,255,.35)" />
+      {[0.32, 0.5, 0.68].map((t) => <path key={t} d={`M${-4 * s} ${c0 + (c1 - c0) * t} L${4 * s} ${c0 + (c1 - c0) * t}`} stroke="rgba(0,0,0,.45)" strokeWidth={1.6 * s} strokeDasharray={`${1.5 * s} ${1.2 * s}`} />)}
+      <rect x={-7 * s} y={c1 - 9 * s} width={14 * s} height={10 * s} rx={3 * s} fill="#1B2430" />
+      {mosq(mB, 44, 1, true)}
     </g>
   );
 };
