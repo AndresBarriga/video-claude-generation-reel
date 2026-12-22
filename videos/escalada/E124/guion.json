@@ -5,12 +5,12 @@
  "plantilla": "Circuito",
  "formato": "reto",
  "verificado": false,
- "molde_gancho": "fallo que sientes + medidor (antebrazos) → reto con cifras (ritmo de E108)",
- "motor_radar": "3 medidor fijo (barra ANTEBRAZOS + contadores con las cifras del circuito); 6 estudio hecho gráfico; 9 cierre que vuelve al F0",
+ "molde_gancho": "reto con cifras (gancho de E108 calcado; solo cambia el tema)",
+ "motor_radar": "3 medidor fijo (contadores con las cifras reales, montaje rápido como E108 s 6–11); 6 estudio hecho gráfico",
  "f0_prueba": true,
  "bucles": {
-  "L1": "¿Qué hago para no llegar reventado?",
-  "L2": "¿Se le pasa el pump al de la vía?",
+  "L1": "¿Cómo se hace cada uno?",
+  "L2": "¿Lo aguantaría yo?",
   "L3": "¿Por qué tanta regleta?"
  },
  "fuentes": [
@@ -22,11 +22,15 @@
  "escenas": [
   {
    "visual": "gancho",
-   "texto": "¿Llegas reventado a la mitad de la vía? Haz esto tres rondas.",
+   "texto": "Si aguantas seis colgadas de siete segundos, ocho dominadas, diez elevaciones de piernas, quince flexiones y tres minutos de travesía sin tocar el suelo… y lo repites tres rondas, estás entrenando como un escalador.",
    "claves": [
-    "reventado",
-    "mitad",
-    "tres"
+    "seis",
+    "ocho",
+    "diez",
+    "quince",
+    "tres",
+    "rondas,",
+    "escalador."
    ],
    "abre": [
     "L1",

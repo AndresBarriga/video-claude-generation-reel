@@ -82,6 +82,8 @@ Skip 32–38 % (E108: 39–44 %, con gancho neutro) · guardados ≥ 20/1K · se
 3. Conviene: F0 parecido al del talón y «PUMP» es jerga → primer plano en pared vertical con la altura visible, barra «ANTEBRAZOS».
 
 ## Decisiones de Andrés
+- 22-dic 10:00: «¿Y si usamos el mismo hook también?» → v2: gancho de E108 calcado («Si aguantas… y lo repites tres rondas, estás entrenando como un escalador»). Así solo cambia el tema y la prueba de seguidores queda limpia. F0: el escalador colgado de la regleta con el contador de la primera cifra en marcha (montaje rápido, como el F0 de E108). El de «¿llegas reventado…?» queda descartado como gancho.
+- 22-dic 10:00: pies apoyados como opción fácil, OK.
 - 21-dic: quiere vídeos «muy rápidos y dinámicos» con un circuito que la gente repita y guarde (gym, dominadas, colgarse de dedos, pesa en regleta, spray wall «5 min sin bajarte»…).
 - 21-dic: descartó «Le sumas kilos» («no lo veo tan útil») y el 4×4 («no me gusta tanto»).
 - 22-dic 07:39: «seguimos desviándonos de lo que queríamos: un ritmo como el primero que funcionó, haz 3×10 de esto, 6×2 de esto». Que la semana (E123) no sustituya a este.
