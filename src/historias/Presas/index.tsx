@@ -26,7 +26,7 @@ export const Presas: React.FC<{ datos: Datos }> = ({ datos }) => {
         return <Sequence key={i} from={ini} durationInFrames={d}><Comp e={e} d={d} pal={pal} /></Sequence>;
       })}
       <Grano />
-      <Subtitulos palabras={datos.palabras} acento="#fff" estilo="arriba" claves={datos.escenas.flatMap((e) => e.claves ?? [])} />
+      <Subtitulos palabras={datos.palabras.filter((p) => p.start < (datos.escenas[n - 1].inicio ?? 1e9) - 0.01)} acento="#fff" estilo="arriba" claves={datos.escenas.flatMap((e) => e.claves ?? [])} />
     </AbsoluteFill>
   );
 };
