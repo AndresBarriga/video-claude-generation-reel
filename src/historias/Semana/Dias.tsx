@@ -137,7 +137,7 @@ export const Dia3: React.FC<P> = ({ pal, d }) => {
         : <EnBloque p={2 + ((f * 0.11) % 5)} esf={0.3 + 0.7 * r} cara={ko ? "ko" : undefined} />}
       <Tira dias={SEM(5)} k={[99, 99, 99, 99, 99, f - 2]} />
       <Ficha dia="DÍA 3" t="AGUANTE" c="#E3A33B" k={f - 4} donde="EN BLOQUE · 4×4" />
-      <Pildora x={540} y={800} t="2–3 GRADOS POR DEBAJO DE TU LÍMITE" c="#C9D2DE" s={30} k={f - kE + 10} />
+      <Pildora x={540} y={800} t="2–3 GRADOS POR DEBAJO DE TU LÍMITE" c="#C9D2DE" s={30} k={f - (pal("grados") ?? kE - 10)} />
       {f >= kEl && <div style={{ position: "absolute", top: 1360, width: "100%", display: "flex", justifyContent: "center", gap: 16 }}>
         {COLS.map((c, i) => <div key={i} style={{ width: 120, height: 92, borderRadius: 16, background: i < bloque || !enRonda ? c : "#2A3342", border: "5px solid #141B26", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "Figtree", fontWeight: 900, fontSize: 46, color: "#141B26" }}>{i + 1}</div>)}
       </div>}
