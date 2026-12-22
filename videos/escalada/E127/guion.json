@@ -63,21 +63,23 @@
   },
   {
    "visual": "invertido",
-   "texto": "Otro giro. Canto abajo: palma hacia arriba, sube los pies y tira hacia arriba. Es un invertido.",
+   "texto": "Otro giro. Canto abajo: con los pies bajos, imposible. Súbelos. Cuanto más alta la cadera, mejor se hace. Palma arriba y tira hacia arriba. Es un invertido.",
    "claves": [
     "abajo:",
-    "palma",
-    "pies",
+    "Súbelos.",
+    "cadera,",
+    "mejor",
     "invertido."
    ],
    "tipo": "texto",
-   "cambio": "mano 3D → cuerpo"
+   "cambio": "pies bajos (no aguanta) → pies altos (la presa «se hace buena»)"
   },
   {
    "visual": "gaston",
-   "texto": "Y el que nadie quiere: el canto mira hacia tu cuerpo. Codo fuera y empuja, como si abrieras las puertas de un ascensor. Es un gastón.",
+   "texto": "Y el que nadie quiere. La mano es casi la del lateral, pero el canto mira hacia tu cuerpo. Ya no tiras: saca el codo y empuja, como si abrieras las puertas de un ascensor. Es un gastón.",
    "claves": [
     "nadie",
+    "lateral,",
     "cuerpo.",
     "empuja,",
     "ascensor.",

@@ -28,9 +28,9 @@ export const ESTADOS: Partial<Record<Tipo, Record<string, Estado>>> = {
   // la presa y la mano giran juntas con `giro` (0 arriba · −90 lateral · 180 invertido · 90 gastón). `brazo` también va en ese marco.
   canto: {
     agarra: { pos: [-0.1, -1.0, 1.2], rot: [-12, 0, 0], ap: { index: [-0.36, 0.14, 0.32], middle: [-0.1, 0.14, 0.3], ring: [0.16, 0.14, 0.3], pinky: [0.37, 0.14, 0.33], thumb: [-0.66, -0.35, 0.5] } },
-    lateral: { pos: [-0.1, -1.0, 1.2], rot: [-12, 0, 0], ap: { index: [-0.36, 0.14, 0.32], middle: [-0.1, 0.14, 0.3], ring: [0.16, 0.14, 0.3], pinky: [0.37, 0.14, 0.33], thumb: [-0.66, -0.35, 0.5] }, brazo: [0.62, -0.78, 0.2] },
+    lateral: { pos: [-0.1, -1.0, 1.2], rot: [-12, 0, 0], ap: { index: [-0.36, 0.14, 0.32], middle: [-0.1, 0.14, 0.3], ring: [0.16, 0.14, 0.3], pinky: [0.37, 0.14, 0.33], thumb: [-0.66, -0.35, 0.5] }, brazo: [0.8, -0.7, 0.2] },
     invertido: { pos: [0.0, 1.0, 1.54], rot: [-114, 0, 0], ap: { index: [-0.33, 0.2, 0.4], middle: [-0.09, 0.2, 0.38], ring: [0.15, 0.2, 0.38], pinky: [0.37, 0.2, 0.4] }, fijo: { thumb: [0, 0, 6, 8] }, brazo: [0.1, 1, 0.45] },
-    gaston: { pos: [-0.1, -1.0, 1.2], rot: [-12, 0, 0], ap: { index: [-0.36, 0.14, 0.32], middle: [-0.1, 0.14, 0.3], ring: [0.16, 0.14, 0.3], pinky: [0.37, 0.14, 0.33], thumb: [-0.66, -0.35, 0.5] }, brazo: [-0.4, -0.85, 0.4] },
+    gaston: { pos: [-0.1, -1.0, 1.2], rot: [-12, 0, 0], ap: { index: [-0.36, 0.14, 0.32], middle: [-0.1, 0.14, 0.3], ring: [0.16, 0.14, 0.3], pinky: [0.37, 0.14, 0.33], thumb: [-0.66, -0.35, 0.5] }, brazo: [0.42, -0.85, 0.45] },
     fuera: { pos: [-0.1, -1.6, 2.0], rot: [-4, 0, 0], fijo: suelta },
   },
   // con el ÍNDICE: con el corazón solo parece una peineta

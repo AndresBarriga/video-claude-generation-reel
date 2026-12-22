@@ -34,8 +34,8 @@ Quién, haciendo qué y qué se juega: una mano colgada de una presa buena mient
 | gancho | Esta presa es buenísima… hasta que alguien la gira. | el F0; «clic»; los dedos se escurren |
 | arriba | Canto arriba: te cuelgas y listo. | mano 3D → cuerpo de espaldas, flecha abajo |
 | lateral | Un giro. El canto mira hacia fuera, lejos de tu cuerpo: si tiras hacia abajo, se te va. Échate al otro lado, brazo estirado, y empuja con los pies. Es un lateral. | llave gira 90°; falla tirando abajo; cuerpo inclinado, flechas opuestas mano/pies |
-| invertido | Otro giro. Canto abajo: palma hacia arriba, sube los pies y tira hacia arriba. Es un invertido. | otros 90°; mano por debajo; pies suben |
-| gaston | Y el que nadie quiere: el canto mira hacia tu cuerpo. Codo fuera y empuja, como si abrieras las puertas de un ascensor. Es un gastón. | último giro; codo fuera; corte de medio segundo a puertas de ascensor |
+| invertido | Otro giro. Canto abajo: con los pies bajos, imposible. Súbelos. Cuanto más alta la cadera, mejor se hace. Palma arriba y tira hacia arriba. Es un invertido. | pies bajos: la mano se escurre; suben los pies y la cadera, y la presa «se hace buena» |
+| gaston | Y el que nadie quiere. La mano es casi la del lateral, pero el canto mira hacia tu cuerpo. Ya no tiras: saca el codo y empuja, como si abrieras las puertas de un ascensor. Es un gastón. | mano del lateral al lado un instante; codo fuera y alto; corte a puertas de ascensor |
 | regla | Misma presa, cuatro direcciones. Antes de tirar, busca el canto. | las cuatro en cuadrícula, canto iluminado |
 | cta | Mándaselo a quien tira de todo hacia abajo. | la llave la devuelve al canto arriba = F0 |
 
@@ -63,6 +63,8 @@ Skip 30–36 % · guardados 10–18/1K · envíos 10–18/1K · seguidores 3–5
 ## Decisiones de Andrés
 - 22-dic 13:31: gags de route setter estropeando presas buenas. 14:01: borrador de E126 «tan malo, no me gusta nada».
 - 22-dic 15:36: E125 con manos 3D «increíble»; pide el de dirección de presas. 15:47: «mira que funciona y lo tiras»; riesgo: qué presa concreta se dibuja.
+
+- 22-dic 15:56 (hoja v1): «los dibujos son medio cutres, más esfuerzo a todo» → cuerpos rehechos (músculo, sombra propia y en la pared, manos, pies de gato, roco con volúmenes): ESE es el mínimo. «El gastón y el side pull es casi lo mismo» → la voz lo dice: misma mano, cuerpo al otro lado; tirar contra empujar. «En el invertido hay que dar consejo: sube los pies para que se haga bueno» → en la voz (99Boulders: con el cuerpo por encima, se sujeta mejor).
 
 ## Contexto para quien produzca
 - Hoja aprobable: `manos/hoja.png` (Still `HojaGiro`). Posturas: `canto` en `estados.ts`; presa y mano giran juntas con `giro` (0 · −90 · 180 · 90). Orden de giros en pantalla: 0 → −90 → −180 → −270 → −360 (siempre el mismo sentido).
