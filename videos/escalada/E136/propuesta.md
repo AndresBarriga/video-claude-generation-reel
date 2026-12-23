@@ -1,6 +1,6 @@
 # E136 · La sexta chapa también es suelo
 
-**Estado: arranque A aprobado (23-dic). Muñecos rehechos y hoja con el arranque y el desarrollo. Falta la voz de Danny; sin animar.**
+**Estado: borrador completo con su voz (23-dic), 49,4 s, qa-final sin fallos. Falta el OK de Andrés (puerta 2), el agente `revisor` y la ficha.**
 OK de Andrés (puerta 1): 2026-12-23 17:07 («sí, vamos al 1»)
 
 ## Opinión
@@ -13,7 +13,7 @@ Riesgos: es la quinta vez que tocamos chapar o la cuerda floja, y betaclimblab s
 ## Mensaje
 Desde la sexta también puedes llegar al suelo, y lo único que sobra en esa caída es la cuerda floja de quien te asegura.
 
-## Arranques (la A está en `HojaSexta`; B y C, en el primer commit de la rama)
+## Arranques (hojas dibujadas: commits 3ca022c y c2d0207 de la rama)
 | | Forma | Claridad | Curiosidad | En juego | Verdad |
 |---|---|---|---|---|---|
 | **A · Del suelo ni te acuerdas** (recomendado) | `choque` | 5 | 4 | 5 | 5 |
@@ -75,6 +75,9 @@ Chapas con la separación máxima de la norma EN 12572-1: 3,1 · 4,1 · 5,2 · 6
 
 Por eso la voz dice «si le cuelga hasta el suelo» y el rótulo, «puedes llegar». Es un cálculo para dos personas de peso parecido y con el freno bloqueado. Con chapas más juntas (cada 1,1 m) sale casi igual.
 
+## Lo que es esquema en pantalla
+En el dato, la altura exacta de los ocho entre la 5.ª y la 7.ª es inventada (el informe solo da la franja); las tres de abajo van en la 1.ª, la 2.ª y la 4.ª, como dice el informe. La caída se ralentiza y se congela para explicarla.
+
 ## Fuentes
 - **DAV, KLEVER y VKAÖ, estadística de accidentes en rocódromos 2025** (alpenverein.de): 11 caídas al suelo de primero; 8 a la altura de la 5.ª–7.ª y 3 por debajo; 8 de las 11, al intentar chapar. Las 3 de abajo fueron todas chapando, así que de las 8 de arriba **solo 5** lo fueron (deducción nuestra). En 4 casos describe fallos de quien asegura: 1 distracción y 3 mal manejo del freno. **No dice** que la cuerda floja fuera la causa, ni metros, ni cuántas veces se chapa cada una. Solo entran casos con aviso a emergencias o lesión al menos moderada, y los rocódromos informan si quieren.
 - **Lacrux** junta los dos «8» (dice que las ocho de chapar fueron de la 5.ª a la 7.ª). El informe no cuadra con eso: no usarlo.
@@ -99,8 +102,10 @@ Skip 28–35 % · seguidores 4–8/1K. Por debajo de «La segunda chapa» (25,9 
 
 - 17:07: OK a la A. «Está bien, pero mejora un poco los muñecos y mira bien proporciones.» La B no le gustaba. Que haya un zoom a la comba en algún momento.
 
+- 17:20: pasa la voz de Danny (v4).
+
 ## Contexto para quien produzca
-- **Dibujo (`src/historias/Sexta/`):** `Muneco.tsx` (los de siempre, de perfil: algo más de 6 cabezas de alto, manga corta, músculo, arnés con perneras), `poses.ts` (escala, chapas y posturas; `faltan` dice si una mano o un pie no llega), `mundo.tsx` (sala, cuerda, `Escena` completa, `Vertigo` para el F0 y los tramos) y `Arranques.tsx` (hoja `HojaSexta`). 376 px = 1 m; él mide 1,78 y ella 1,65; exprés de 26 cm.
+- **Dibujo (`src/historias/Sexta/`):** `Muneco.tsx` (los de siempre, de perfil: algo más de 6 cabezas de alto, manga corta, músculo, arnés con perneras), `poses.ts` (escala, chapas y posturas; `faltan` dice si una mano o un pie no llega), `mundo.tsx` (sala, cuerda, `Escena` completa, `Vertigo` para el F0 y los tramos) `comun.tsx` (cámaras y rótulos) y las escenas: `Inicio`, `Suma` (con «quita una»), `Dato`, `Repite`, `Regla` (con el cierre). SVG: renderiza en 5 min. 376 px = 1 m; él mide 1,78 y ella 1,65; exprés de 26 cm.
 - Al final de la caída él va separado de la pared y ella pegada: así no se tapan ni parece que le cae encima.
 - La cuerda floja dibujada mide unos 2 m de más. Si se mueve a quien asegura, volver a medirla.
 - **Al tocar suelo, él llega frenado:** la cuerda ya está tirando. Nada de golpe brutal. Solo él llega; ella se queda de pie o sube un poco, con la mano derecha en la cuerda.
