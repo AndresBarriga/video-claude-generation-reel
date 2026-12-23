@@ -32,3 +32,7 @@
 | Middendorf, *Alpine Journal* 2022, p. 174 | Caer más de 3 m con las cuerdas de entonces era una apuesta | Año exacto |
 | UIAA, *Scales of Difficulty* (PDF) | Escala I–VI; VII en 1978, tarde; VI ≈ 5c/6a | Que el VI fuera el límite humano |
 | outdoor-magazin.com · kletterblock.de | VII en Sajonia ya en 1922 · Strubich, 1918 | — |
+| *bergundsteigen* 2/09 · manual de formación del DAV (2014) | La historia de asegurar empieza con el hombro y cuerda de cáñamo, atada a la barriga | Que en 1926 fuera lo único (también a la cintura) |
+| *Die Höhle* 24 (zobodat.at) | Recorrido: bajo una axila, por la espalda, sobre el hombro contrario y a la otra mano; solo si quien asegura está atado | Es un manual posterior |
+| montagna.tv · planetmountain.com · gognablog | Civetta 1925 (Solleder y Lettenbauer), primer sexto grado de los Alpes: 1.000–1.200 m, unas 15 h, unos 15 clavos, cuerda de 38 m | Otra web dice 12 clavos: usar «unos quince» |
+| Wikipedia, Sport climbing | La deportiva con seguros fijos nace a principios de los 80 en Francia | En Sajonia y Fontainebleau ya se escalaba por deporte |

@@ -6,20 +6,21 @@
  "verificado": false,
  "forma": "peligro",
  "pregunta": "¿Y si se cae?",
- "se_responde_s": 27,
+ "se_responde_s": 31,
  "envio": "al amigo que calienta en 6a y se queja",
  "f0_prueba": true,
  "fuentes": [
   "Alpines Museum (DAV, Múnich): suela de cáñamo trenzado, 1880–1930",
   "Lutz y Mair, Berg & Steigen 2/02: cuerda de cáñamo a la barriga hasta los años 30",
-  "Mitteilungen del Alpenverein 1920 y 1928, citadas por Middendorf (bigwallgear.com)",
-  "Middendorf, Alpine Journal 2022, p. 174",
-  "UIAA, The Scales of Difficulty in Climbing"
+  "bergundsteigen 2/09 y manual del DAV (2014): asegurar con el hombro",
+  "montagna.tv y planetmountain.com: Solleder-Lettenbauer, Civetta 1925, más de 1.000 m, unos 15 clavos",
+  "Middendorf, Alpine Journal 2022, p. 174: caer más de tres metros",
+  "UIAA, The Scales of Difficulty in Climbing: VI ≈ 5c/6a"
  ],
  "bucles": {
   "L1": "¿Y si se cae?",
-  "L2": "¿Subiría yo mi 6a con lo suyo?",
-  "L3": "¿Entonces eran peores que yo?"
+  "L2": "¿Qué ha cambiado?",
+  "L3": "¿Y yo?"
  },
  "escenas": [
   {
@@ -38,11 +39,29 @@
   },
   {
    "tipo": "texto",
-   "visual": "hoy",
-   "texto": "Pues aquí, tú, calientas. Hace cien años, era el tope de la escala.",
+   "visual": "hombro",
+   "texto": "Lo para su compañero. Con el hombro.",
    "claves": [
-    "tope",
+    "compañero.",
+    "hombro."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "hoy",
+   "texto": "Era lo más difícil de la escala. Hoy, con ese grado, tú calientas.",
+   "claves": [
+    "difícil",
     "calientas."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "pregunta",
+   "texto": "¿Qué ha cambiado? La roca, no.",
+   "claves": [
+    "cambiado?",
+    "no."
    ],
    "abre": [
     "L2"
@@ -50,47 +69,60 @@
   },
   {
    "tipo": "texto",
-   "visual": "reto",
-   "texto": "¿La subes con lo suyo?",
+   "visual": "pies",
+   "texto": "Suela de cáñamo. Goma.",
    "claves": [
-    "suyo?"
+    "cáñamo.",
+    "Goma."
    ]
   },
   {
    "tipo": "texto",
-   "visual": "suela",
-   "texto": "Fuera los pies de gato. Toma: suela de cáñamo, como unas alpargatas.",
+   "visual": "cintura",
+   "texto": "Un nudo en la barriga. Un arnés.",
    "claves": [
-    "cáñamo,",
-    "alpargatas."
+    "nudo",
+    "arnés."
    ]
   },
   {
    "tipo": "texto",
    "visual": "cuerda",
-   "texto": "Fuera el arnés y tu cuerda, que estira. Toma: cáñamo, atado a la barriga.",
+   "texto": "Una cuerda que casi no estira. Una que te frena suave.",
    "claves": [
     "estira.",
-    "barriga."
+    "suave."
    ]
   },
   {
    "tipo": "texto",
-   "visual": "clavos",
-   "texto": "Fuera las chapas. Tres o cuatro clavos, y los pones tú.",
+   "visual": "asegura",
+   "texto": "El hombro. Un aparato que ayuda a frenar.",
    "claves": [
-    "clavos,",
-    "tú."
+    "hombro.",
+    "aparato"
    ]
   },
   {
    "tipo": "texto",
-   "visual": "ensayo",
-   "texto": "¿Y si te caes? En mil novecientos veintiocho probaron un mosquetón. Ochenta kilos, un metro de caída… Se rompió.",
+   "visual": "pared",
+   "texto": "Y los seguros. La primera vía de sexto grado de los Alpes: más de mil metros… con unos quince clavos. Tú chapas casi los mismos en veinticinco.",
    "claves": [
-    "Ochenta",
-    "metro",
-    "rompió."
+    "seguros.",
+    "mil",
+    "quince",
+    "veinticinco."
+   ],
+   "cambio": "la pared no se acaba → 15 clavos que se encienden → tu vía a escala → la escuela",
+   "fuente": "Civetta, 1925"
+  },
+  {
+   "tipo": "texto",
+   "visual": "tres",
+   "texto": "Caerse tres metros ya era jugársela.",
+   "claves": [
+    "tres",
+    "jugársela."
    ],
    "cierra": [
     "L1"
@@ -98,8 +130,7 @@
    "abre": [
     "L3"
    ],
-   "cambio": "saco de 80 kg → cota de 1 m → rotura",
-   "fuente": "Mitteilungen des Alpenvereins, 1928"
+   "fuente": "Alpine Journal, 2022"
   },
   {
    "tipo": "texto",

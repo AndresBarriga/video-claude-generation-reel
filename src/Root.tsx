@@ -100,6 +100,7 @@ import { Still } from "remotion";
 import { HojaFriend } from "./historias/Friend/Arranques";
 import { HojaVertigo } from "./historias/Vertigo/Arranques";
 import { HojaCien } from "./historias/Cien/Arranques";
+import { CuadroV2, HojaContraste } from "./historias/Cien/Contraste";
 import { HojaRomo } from "./historias/Presas/HojaRomo";
 import { Croquis } from "./historias/Croquis";
 import { HojaAltos, HojaAltosElegido } from "./historias/Altos/Arranques";
@@ -116,6 +117,8 @@ export const Root: React.FC = () => (
   <Still id="PortadaVertigo" component={PortadaVertigo} width={1080} height={1920} />
   <Still id="HojaVertigo" component={HojaVertigo} width={1944} height={2300} />
   <Still id="HojaCien" component={HojaCien} width={1944} height={2300} />
+  <Still id="HojaContraste" component={HojaContraste} width={2328} height={2300} />
+  <Still id="CuadroCien" component={CuadroV2 as any} width={1080} height={1920} defaultProps={{ j: 1, i: 0 }} />
   <Still id="HojaRomo" component={HojaRomo} width={1612} height={1852} />
   <Still id="HojaAltos" component={HojaAltos} width={1944} height={2300} />
   <Still id="HojaAltosElegido" component={HojaAltosElegido} width={1944} height={764} />

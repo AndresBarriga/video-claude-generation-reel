@@ -1,6 +1,6 @@
 # E138 · Esto era un arnés (antes «Tu calentamiento era imposible»)
 
-**Estado: puerta 1, esperando a Andrés (elige arranque y da el OK). No hay escenas construidas, solo la hoja `arranques.jpg`.**
+**Estado: puerta 1. Arranque C elegido (23-dic 17:09); guion v2 y hoja `contraste.jpg` esperando el OK. No hay escenas construidas, solo hojas de dibujos.**
 
 ## Opinión: ¿se sostiene?
 **Sí, pero no como estaba escrita.** Tal cual acaba en lección de historia. Tres cosas de la idea no aguantan:
@@ -28,26 +28,36 @@ C cambia la forma reservada (`reto` → `peligro`): el reto entra en el s 9. El 
 **Sonido del F0 (C):** viento y cuerda que cruje al tensarse; el pie rasca en el s 1.
 **Los 4 fallos (C):** retraso, no (se ve en el F0) · confusión, no: «arnés» se entiende por la imagen y la flecha · irrelevancia, hasta el s 5, cuando sale «tú, aquí, calientas» · desinterés, no.
 
-## Guion (C, ~40 s). Del s 9 en adelante vale para los tres
+## Guion v2 (C, 41–45 s, 127 palabras)
+**Qué cambia respecto a la v1 y por qué**
+- **El contraste es el vídeo.** Fuera el «te quito cosas»: cada objeto se ve antes y ahora con el mismo encuadre, y una línea barre la pantalla y lo cambia. Seis pares: pies, cintura, cuerda, seguro, quien asegura, la vía (`contraste.jpg`).
+- **Entra quien asegura**, en el s 5, como respuesta a medias a «¿y si se cae?»: con la cuerda por la espalda y el hombro, sin aparato.
+- **Ya no es «la misma vía», es el mismo grado.** En 1926 no había deportiva: el sexto grado eran paredes alpinas, clavando desde abajo. La comparación pasa a ser su pared de más de mil metros contra tu vía de 25.
+- **Sale de la voz el ensayo de 1928** (cita de segunda mano). Lo sustituye algo mejor y con varias fuentes: unos quince clavos en más de mil metros.
+
 | s | Voz | Pantalla | Bucle |
 |---|---|---|---|
-| 0–2 | En 1926, esto era un arnés. | Él, grande, de espaldas, con el vacío al lado: un pie se le va y la cuerda de cáñamo le tira de la barriga; flecha | abre L1 |
-| 2–3,5 | Y esto, una chapa. | Un clavo en una grieta con un mosquetón de acero; la cuerda pasa por dentro; se mueve un poco | |
+| 0–2 | En 1926, esto era un arnés. | Él, grande, con el vacío al lado: un pie se le va y la cuerda le tira de la barriga; flecha | abre L1 |
+| 2–3,5 | Y esto, una chapa. | Clavo de hierro en la grieta, mosquetón de acero; se mueve un poco | |
 | 3,5–5 | ¿Y si se cae? | Los dos pies fuera, colgado de una mano. **Se corta ahí** | |
-| 5–9 | Pues aquí, tú, calientas. Hace cien años, era el tope de la escala. | Mismo sitio, mismas presas: barrido y aparece el de hoy, tan tranquilo | abre L2 |
-| 9–11 | ¿La subes con lo suyo? | Se le borra la sonrisa. A un lado, una marca fija: cuánto le falta hasta la reunión | |
-| 11–15 | Fuera los pies de gato. Toma: suela de cáñamo, como unas alpargatas. | Sube un paso y **resbala**. Primer plano del pie | |
-| 15–20 | Fuera el arnés y tu cuerda, que estira. Toma: cáñamo, atado a la barriga. | Sube otro, se cuelga a descansar y **se le clava**; cara | |
-| 20–24 | Fuera las chapas. Tres o cuatro clavos, y los pones tú. | **Se queda a medias**: una mano en la presa, la otra con el martillo | |
-| 24–31 | ¿Y si te caes? En 1928 probaron un mosquetón. Ochenta kilos, un metro de caída… Se rompió. | Segundo gancho. Saco de 80 kg, cota «1 m», silencio, ¡clac! Fuente en pantalla | cierra L1, abre L3 |
-| 31–35 | No eran peores que tú. Es que no podían caerse. | Los dos en la misma vía, mismo gesto | cierra L2 |
-| 35–37 | Tú, sí. | Con su arnés y su cuerda: se suelta, vuela, la cuerda estira, se ríe y vuelve a la pared | cierra L3 |
-| 37–40 | Mándaselo al que calienta en seis a… y se queja. | El de 1926 le mira desde la presa de al lado → F0 | |
+| 5–8 | Lo para su compañero. Con el hombro. | La cámara baja por la cuerda hasta la repisa: la cuerda le cruza la espalda y le pasa por el hombro. Traga saliva | |
+| 8–12 | Era lo más difícil de la escala. Hoy, con ese grado, tú calientas. | La línea barre: mismas presas, mismo gesto, el de hoy tan tranquilo | |
+| 12–14 | ¿Qué ha cambiado? La roca, no. | Se paran los dos; la línea se queda en medio | abre L2 |
+| 14–16,5 | Suela de cáñamo. Goma. | El pie: la de cáñamo resbala, la de goma se queda | |
+| 16,5–19 | Un nudo en la barriga. Un arnés. | La cintura: el nudo se clava; el arnés reparte | |
+| 19–22,5 | Una cuerda que casi no estira. Una que te frena suave. | Las dos cuerdas en corte; el mismo tirón: la vieja, seca; la nueva se alarga | |
+| 22,5–25 | El hombro. Un aparato que ayuda a frenar. | Quien asegura, antes y ahora; lupa sobre el aparato, mano de freno en la cuerda | |
+| 25–31 | Y los seguros. La primera vía de sexto grado de los Alpes: más de mil metros… con unos quince clavos. Tú chapas casi los mismos en veinticinco. | Segundo gancho. La cámara se aleja y no se acaba la pared; los clavos se encienden de uno en uno; abajo, tu vía a la misma escala, diminuta. Barrido a la escuela | |
+| 31–33,5 | Caerse tres metros ya era jugársela. | Vuelve el plano del s 3,5: se agarra. No se cae | cierra L1, abre L3 |
+| 33,5–37 | No eran peores que tú. Es que no podían caerse. | Los dos a cada lado de la línea, mismo gesto | cierra L2 |
+| 37–38,5 | Tú, sí. | Se suelta, vuela, la cuerda estira, su compañero lo frena y se ríen | cierra L3 |
+| 38,5–41,5 | Mándaselo al que calienta en seis a… y se queja. | El de 1926 mira al de hoy → F0 | |
 
-Nunca se ve al de hoy sin cuerda: se le **cambia** el material, no se le deja sin nada. En el pie: «No lo pruebes: ese material ya no se usa para escalar».
+Al de hoy nunca se le quita la cuerda ni se le pone el material antiguo. En el pie: «No lo pruebes: ese material ya no se usa para escalar», y que en Sajonia ya subían más difícil.
+**Riesgo:** los pares (s 14–25) son una lista, y las listas nos han hecho perder gente. Por eso van a ~2,5 s cada uno, con algo que pasa en cada uno, y el mejor se guarda para el final.
 
 ## Las 4 preguntas
-Qué frena el dedo: un hombre colgado con una cuerda atada a la barriga · segundo gancho: s 5 («tú, aquí, calientas») y s 24 (el ensayo de 1928) · qué retiene: «¿y si se cae?» no se contesta hasta el s ~27 · qué sabe ya: que antes iban peor; no cuánto.
+Qué frena el dedo: un hombre colgado con una cuerda atada a la barriga · segundo gancho: s 5 (lo para con el hombro) y s 25 (quince clavos en más de mil metros) · qué retiene: «¿y si se cae?» se contesta a medias en el s 5 y del todo en el s 31 · qué sabe ya: que antes iban peor; no cuánto.
 
 ## Prueba del fotograma 0 (C)
 Escalador de 1926, de espaldas, con el vacío al lado: un pie se le va y solo lleva una cuerda atada a la barriga; se juega caerse.
@@ -57,7 +67,7 @@ Escalador de 1926, de espaldas, con el vacío al lado: un pie se le va y solo ll
 Obligatorias, aplicadas: F0 con vacío, pie en el aire y «1926»; la cuerda entra por arriba y sale por abajo del mosquetón, y el clavo es plano. Conviene, aplicada: el de hoy sube mientras se le cambia el material, con marca de avance, y cada cambio acaba en algo que le pasa. La v2 no ha vuelto a pasar por él.
 
 ## Revisión sí/no
-Sin sonido: sí · algo en juego en el s 1: sí · pregunta abierta hasta donde se dice: sí · gancho cada 6–10 s: sí (3, 5, 9, 15, 24, 31) · un mensaje: sí · cumple lo que promete: sí · motivo para mandarlo: sí · seguridad: sí, siempre con cuerda y sin animar a probarlo · ¿se parece a los últimos?: algo a Villena (zapato) y al friend (clavo); escenario y personajes nuevos.
+Sin sonido: sí · algo en juego en el s 1: sí · pregunta abierta hasta donde se dice: sí · gancho cada 6–10 s: sí (3, 5, 8, 12, 25, 31, 37) · un mensaje: sí · cumple lo que promete: sí · motivo para mandarlo: sí · seguridad: sí, siempre con cuerda y sin animar a probarlo · ¿se parece a los últimos?: algo a Villena (zapato) y al friend (clavo); escenario y personajes nuevos.
 
 ## Fuentes
 | Qué se afirma | Fuente | Lo que NO dice |
@@ -66,22 +76,28 @@ Sin sonido: sí · algo en juego en el s 1: sí · pregunta abierta hasta donde 
 | Cuerda de cáñamo atada a la barriga hasta los años 30, sin arnés | Lutz y Mair, *Berg & Steigen* 2/02 | Dice «en general», no todos. Middendorf: muchos llevaban el nudo a la espalda, como en el dibujo |
 | 3–4 clavos, 2–3 mosquetones y un martillo | *Mitteilungen* del Alpenverein, 1920, citado por Middendorf (bigwallgear.com) | Es una recomendación de 1920, no un inventario de 1926 |
 | Caer más de 3 m con aquellas cuerdas era jugársela | Middendorf, *Alpine Journal* 2022, p. 174 | Sin año exacto (principios del s. XX) |
-| Un mosquetón se rompió con 80 kg y 1 m de caída | *Mitteilungen*, 1928, citado por Middendorf | No da modelo, ni autor, ni si otros aguantaron: decir «un mosquetón», nunca «los mosquetones» |
+| *(fuera de la voz)* Un mosquetón se rompió con 80 kg y 1 m de caída | *Mitteilungen*, 1928, citado por Middendorf | No da modelo, ni autor, ni si otros aguantaron: decir «un mosquetón», nunca «los mosquetones» |
 | El cáñamo estira poco | Middendorf, historia de la cuerda (cita a Donkin, *Alpine Journal* 1932) | — |
 | La escala acababa en VI; el VII, en 1978; VI ≈ 5c/6a | UIAA, *The Scales of Difficulty in Climbing* (PDF) | La equivalencia varía según la zona |
 | Primer VI: Civetta, 1925 · VII en Sajonia en 1918–1922 | alpenverein.de · outdoor-magazin.com y kletterblock.de | Van al pie, no a la voz |
 
-**Falta antes de la voz:** ver el original del ensayo de 1928 (de momento es cita de segunda mano). Si no aparece, la frase pasa a «Una caída de más de tres metros era jugársela», con el *Alpine Journal*.
+| Aseguraban con la cuerda por la espalda y el hombro, sin aparato | *bergundsteigen* 2/09 y manual de formación del DAV (2014) · recorrido de la cuerda: *Die Höhle* 24 (zobodat.at) | El recorrido sale de un manual posterior; no consta que en 1926 lo hicieran todos igual (también a la cintura) |
+| Primer sexto grado de los Alpes: Civetta, 1925, más de 1.000 m y unos 15 clavos | montagna.tv, gognablog, planetmountain (dejaron 15, llevarían unos 20) | Los metros van de 1.000 a 1.200 y los clavos de 12 a 20 según la fuente: decir «más de mil» y «unos quince» |
+| En 1926 no había escalada deportiva | Wikipedia (Sport climbing): nace a principios de los 80, en Francia · outdoor-magazin.com: en Sajonia ya se escalaba por deporte | Sí había escalada deportiva en el sentido de «por deporte» en Sajonia y Fontainebleau: no decir «nadie escalaba por deporte» |
+
+**Falta confirmar con Andrés:** «tú chapas casi los mismos en veinticinco metros» es experiencia, no fuente (en el dibujo, 11 chapas y la reunión).
 
 ## Predicción (7 días)
-Skip 30–38 % · seguidores 1–3/1K. Sería buen resultado por envíos, no por seguidores.
+Skip 28–36 % · seguidores 1–3/1K. Sería buen resultado por envíos, no por seguidores.
 
 ## Decisiones de Andrés
 - 23-dic 16:29: con dudas, «darle una vuelta». 23-dic 16:42: idea, desarrollo y envío de este chat; si acaba siendo lección de historia, no vale; sin fuente del equipo de los años veinte no se afirma; no animar a escalar sin equipo; la voz de Danny la pasa él; parar en la puerta 1.
-- Falta: elegir arranque, aceptar o no el cambio de hilo («¿y si se cae?») y dar el OK.
+- 23-dic 17:09: «Vamos a por el C», pero lo importante es enseñar bien el contraste antes/ahora y dibujar bien los materiales; merece la pena el asegurador («mira a ver»); que se considere qué tipo de escalada se hacía en 1926 → guion v2 y `contraste.jpg`.
+- Falta: el OK al guion v2.
 
 ## Contexto para quien produzca
+- Materiales, asegurador y paredes: `Materiales.tsx`, `Asegurar.tsx`, `Contraste.tsx` (hoja: `HojaContraste`).
 - Dibujo: `src/historias/Cien/` (`Cuerpo.tsx` = los dos escaladores, con cada pieza intercambiable; `Cabo.tsx` = cáñamo, bulín, clavo, exprés; `Muro.tsx` = pared y pie en primer plano). Hoja: `npx remotion still src/index.ts HojaCien out/cien.png --gl=swangle`.
-- Por pulir: calcar el bulín de una referencia real; a tamaño completo la roca saca líneas finas de relieve; asomar al compañero que asegura si se ve el suelo.
-- Evitar: tono de museo, fechas en voz (solo 1928), figuras pequeñas, enseñar la caída del de 1926.
+- Por pulir: repasar el bulín con una foto real; el pie de hoy es el mismo dibujo que el de Villena (cambiarle el color).
+- Evitar: tono de museo, fechas en voz (solo 1926), figuras pequeñas, enseñar la caída del de 1926.
 - La voz la pasa Andrés: no usar la API.

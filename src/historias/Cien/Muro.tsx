@@ -3,10 +3,10 @@ import React from "react";
 import { CAN, CANS, T } from "./Cabo";
 export type Cam = { x: number; y: number; z: number };
 const az = (i: number, k: number) => { const v = Math.sin(i * 12.99 + k * 78.2) * 43758.5; return v - Math.floor(v); };
-const Defs = () => (<defs>
+export const Defs = () => (<defs>
   <linearGradient id="ci-c" x2="0" y2="1"><stop stopColor="#4C9AD4" /><stop offset=".7" stopColor="#BFE1F0" /><stop offset="1" stopColor="#F4E6CC" /></linearGradient>
   <linearGradient id="ci-r" x2="1" y2=".25"><stop stopColor="#EFE4D2" /><stop offset=".45" stopColor="#DDD0BF" /><stop offset="1" stopColor="#BDB0A6" /></linearGradient>
-  <filter id="ci-tex" x="0" y="0" width="100%" height="100%"><feTurbulence type="turbulence" baseFrequency=".0021 .0034" numOctaves={3} seed={23} result="n" /><feDiffuseLighting in="n" surfaceScale={260} lightingColor="#fff" result="l"><feDistantLight azimuth={235} elevation={48} /></feDiffuseLighting><feComponentTransfer in="l" result="c"><feFuncR type="discrete" tableValues=".6 .6 .74 .88 1 1" /><feFuncG type="discrete" tableValues=".56 .56 .71 .86 1 1" /><feFuncB type="discrete" tableValues=".63 .63 .75 .87 1 1" /></feComponentTransfer></filter>
+  <filter id="ci-tex" x="0" y="0" width="100%" height="100%"><feTurbulence type="turbulence" baseFrequency=".0021 .0034" numOctaves={3} seed={23} result="n" /><feDiffuseLighting in="n" surfaceScale={260} lightingColor="#fff" result="l"><feDistantLight azimuth={235} elevation={48} /></feDiffuseLighting><feGaussianBlur in="l" stdDeviation="2.6" result="l" /><feComponentTransfer in="l" result="c"><feFuncR type="discrete" tableValues=".6 .6 .74 .88 1 1" /><feFuncG type="discrete" tableValues=".56 .56 .71 .86 1 1" /><feFuncB type="discrete" tableValues=".63 .63 .75 .87 1 1" /></feComponentTransfer></filter>
 </defs>);
 /** Torres de los Dolomitas y bosque, muy abajo. */
 export const Fondo: React.FC<{ d?: number }> = ({ d = 0 }) => (<g>

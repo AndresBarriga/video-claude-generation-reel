@@ -15,7 +15,7 @@ const Cara: React.FC<{ g: Gesto; viejo?: boolean }> = ({ g, viejo }) => (<g stro
   {viejo && <path d="M31 22 Q46 14 60 21 Q48 28 31 22 Z" fill="#6B4326" stroke="none" />}</g>);
 const B1 = 122, B2 = 116, P1 = 156, P2 = 150;
 /** `baja` = por dónde sigue la cuerda desde la cintura (puntos relativos a la cadera). `sudor` = gotas. */
-export const Cuerpo: React.FC<{ p: Postura; g?: Gesto; r?: Ropa; baja?: V[]; sudor?: boolean; w?: number; sombra?: boolean }> = ({ p, g = "normal", r = {}, baja, sudor, w = 20, sombra = true }) => {
+export const Cuerpo: React.FC<{ p: Postura; g?: Gesto; r?: Ropa; baja?: V[]; sudor?: boolean; w?: number; sombra?: boolean; /** se dibuja encima del torso y debajo de la cabeza */ espalda?: React.ReactNode; /** detrás del cuerpo */ detras?: React.ReactNode; sinCuerda?: boolean }> = ({ p, g = "normal", r = {}, baja, sudor, w = 20, sombra = true, espalda, detras, sinCuerda }) => {
   const v = r.viejo, C = v ? ANT : HOY, suela = r.suela ?? v, atado = r.atado ?? v;
   const a = (p.incl * Math.PI) / 180, R = (x: number, y: number): Pt => ({ x: x * Math.cos(a) - y * Math.sin(a), y: x * Math.sin(a) + y * Math.cos(a) });
   const mun = (m: Pt, d: number): Pt => ({ x: m.x - Math.cos((d * Math.PI) / 180) * 30, y: m.y - Math.sin((d * Math.PI) / 180) * 30 }), dD = p.dirD ?? -90, dI = p.dirI ?? -90, mD = mun(p.manoD, dD), mI = mun(p.manoI, dI);
@@ -26,16 +26,19 @@ export const Cuerpo: React.FC<{ p: Postura; g?: Gesto; r?: Ropa; baja?: V[]; sud
   const Pie = suela ? Alpargata : Gato, st = { "--e-piel": C.piel, "--e-pielS": C.pielS } as React.CSSProperties;
   const baj = baja ?? [[20, 420], [-10, 900], [10, 1500]] as V[];
   return (<g style={{ ...st, ...(sombra ? { filter: "drop-shadow(38px 46px 0 rgba(74,58,70,.45))" } : {}) }}>
-    {!atado && <Cabo w={w} moderna p={[[0, -20], ...baj]} />}
+    {detras}{!atado && !sinCuerda && <Cabo w={w} moderna p={[[0, -20], ...baj]} />}
     {pierna(cI, kI, tI)}{pierna(cD, kD, tD)}<Pie p={p.pieI} l={-1} ang={p.puntaI} /><Pie p={p.pieD} l={1} ang={p.puntaD} />
     {manga(hI, eI, mI)}{manga(hD, eD, mD)}
     <g transform={`rotate(${p.incl})`}>
       <rect x={-68} y={-206} width={136} height={v ? 232 : 216} rx={v ? 46 : 54} fill={C.top} /><path d="M28 -206 Q68 -200 68 -152 V-30 H36 Q48 -120 28 -206 Z" fill={C.topS} opacity={0.55} />
       <path d="M-34 -150 Q-14 -132 -22 -104 M34 -150 Q14 -132 22 -104" stroke={C.topS} strokeWidth={6} strokeLinecap="round" fill="none" opacity={0.7} />
       {v ? <><path d="M0 -196 V-66" stroke={C.topS} strokeWidth={5} opacity={0.7} /><path d="M-66 -6 Q0 20 66 -6 V14 Q66 30 40 34 H-40 Q-66 30 -66 14 Z" fill={C.topS} opacity={0.5} /><path d="M-30 -206 Q0 -186 30 -206 L34 -190 Q0 -168 -34 -190 Z" fill="#E8E0CC" /></> : <><rect x={-64} y={-54} width={128} height={98} rx={44} fill={C.pan} /><path d="M0 -10 V36" stroke={C.panS} strokeWidth={6} strokeLinecap="round" /></>}
-      {!atado && <g fill="none" strokeLinecap="round"><path d="M-64 -46 H64" stroke="#17202E" strokeWidth={27} /><path d="M-60 -46 H60" stroke="#37B5A6" strokeWidth={7} /><path d="M-46 -34 Q-42 8 -64 44 M46 -34 Q42 8 64 44" stroke="#17202E" strokeWidth={13} /><path d="M40 -34 v26 M54 -34 v22" stroke="#DDE3E9" strokeWidth={7} /></g>}
+      {!atado && <g fill="none" strokeLinecap="round" strokeLinejoin="round"><path d="M-46 -30 Q-44 6 -66 42 M46 -30 Q44 6 66 42" stroke="#17202E" strokeWidth={17} /><path d="M-46 -26 Q-44 6 -65 40 M46 -26 Q44 6 65 40" stroke="#37B5A6" strokeWidth={4} /><path d="M-30 -30 Q-26 4 -38 26 M30 -30 Q26 4 38 26" stroke="#17202E" strokeWidth={5} />
+        <path d="M-68 -52 Q-40 -66 0 -66 Q40 -66 68 -52 L66 -34 Q36 -26 0 -26 Q-36 -26 -66 -34 Z" fill="#17202E" /><path d="M-60 -50 Q0 -64 60 -50" stroke="#37B5A6" strokeWidth={4.5} /><path d="M-60 -37 Q0 -28 60 -37" stroke="#4A5872" strokeWidth={3} strokeDasharray="4 4" />
+        <path d="M22 -34 Q42 -4 62 -36 M-62 -36 Q-50 -10 -40 -34" stroke="#37B5A6" strokeWidth={5} />{[[34, -17], [48, -17]].map(([x, y]) => <g key={x} transform={`translate(${x} ${y})`}><rect x={-4.5} y={-3} width={9} height={16} rx={4.5} stroke="#DDE3E9" strokeWidth={4} /><rect x={-3.5} y={12} width={7} height={20} rx={2} fill="#2F7DE0" /><rect x={-4.5} y={31} width={9} height={16} rx={4.5} stroke="#DDE3E9" strokeWidth={4} /></g>)}</g>}
       {!v && <g transform="translate(-26 0)"><path d="M-20 -40 H20 L17 8 Q0 18 -17 8 Z" fill="#E8E3D6" /><path d="M7 -40 H20 L17 8 Q12 12 5 13 Z" fill="#B9B3A3" /><ellipse cy={-40} rx={20} ry={6} fill="#fff" /></g>}
       {atado && <g><path d="M-70 -62 Q0 -40 70 -62 M-68 -26 Q0 -2 68 -26" stroke={T} strokeWidth={5} opacity={0.35} fill="none" strokeLinecap="round" /><g transform="translate(0 -42)"><Bulin w={w} ancho={66} baja={baj.map(([x, y]) => { const q = Math.cos(-a), s = Math.sin(-a), Y = y + 42 * Math.cos(a), X = x - 42 * Math.sin(a); return [X * q - Y * s, X * s + Y * q] as V; })} /></g></g>}
+      {espalda}
     </g>
     <g transform={`translate(${cab.x} ${cab.y}) rotate(${p.incl * 0.5}) scale(${m} 1)`}>
       <circle r={66} fill={C.piel} /><path d="M20 63 A66 66 0 0 0 62 22 Q44 40 14 44 Z" fill={C.pielS} opacity={0.6} />

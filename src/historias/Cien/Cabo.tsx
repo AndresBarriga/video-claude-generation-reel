@@ -29,9 +29,9 @@ export const Bulin: React.FC<{ w: number; ancho: number; baja: V[] }> = ({ w, an
     <Cabo w={w} p={[[-24 * k, 74 * k], [-20 * k, 104 * k], [6 * k, 114 * k], [30 * k, 102 * k], [32 * k, 74 * k]]} />
     <Cabo w={w} p={[[4 * k, 40 * k], [4 * k, 90 * k], ...baja]} />
     <Cabo w={w} p={[[-44 * k, 22 * k], [-34 * k, -10 * k], [8 * k, -20 * k], [44 * k, -6 * k], [48 * k, 22 * k]]} />
-    <Cabo w={w} tapa="butt" p={[[-A, -8 * k], [-A * 0.6, 4 * k], [-46 * k, 0], [-25 * k, 34 * k], [-24 * k, 78 * k]]} />
+    <clipPath id="cintura"><rect x={-A - 3} y={-200} width={A * 2 + 6} height={400} /></clipPath><g clipPath="url(#cintura)"><Cabo w={w} p={[[-A - 26, -13 * k], [-A, -9 * k], [-A * 0.6, 3 * k], [-46 * k, 0], [-25 * k, 34 * k], [-24 * k, 78 * k]]} /></g>
     <Cabo w={w} p={[[32 * k, 78 * k], [28 * k, 30 * k], [22 * k, -14 * k], [30 * k, -56 * k]]} />
-    <Cabo w={w} tapa="butt" p={[[-46 * k, 14 * k], [-34 * k, 42 * k], [6 * k, 50 * k], [46 * k, 34 * k], [58 * k, 8 * k], [A * 0.7, 2 * k], [A, -8 * k]]} />
+    <g clipPath="url(#cintura)"><Cabo w={w} p={[[-46 * k, 14 * k], [-34 * k, 42 * k], [6 * k, 50 * k], [46 * k, 34 * k], [58 * k, 8 * k], [A * 0.72, 1 * k], [A, -9 * k], [A + 26, -13 * k]]} /></g>
   </g>);
 };
 const PERA = "M0 0 C-30 4 -40 60 -34 108 C-30 142 30 142 34 108 C40 60 30 4 0 0 Z", BARRA = "M-35 96 C-33 142 33 142 35 96";
@@ -42,7 +42,7 @@ export const Clavo: React.FC<{ s?: number; grieta?: boolean; frente?: boolean }>
   <g transform={`scale(${s})`} strokeLinejoin="round">{frente ? <g transform="translate(46 12)"><Pera frente /></g> : <>
     {grieta && <><path d="M-4 -190 L10 -120 L6 -50 L16 30 L4 120 L8 200 L-6 130 L-12 40 L-16 -40 L-10 -120 Z" fill="#33262B" /><path d="M12 -120 L9 -50 L19 30 L8 116" stroke="#FFF4DE" strokeWidth={5} fill="none" opacity={0.8} /></>}
     <path d="M10 -34 L44 -32 Q76 -26 76 6 Q76 40 44 42 L10 40 Z" fill="#8F98A2" stroke={T} strokeWidth={7} /><circle cx={46} cy={6} r={13} fill="#2A2E36" stroke={T} strokeWidth={5} />
-    <path d="M-34 -70 Q-16 -40 -20 0 Q-16 44 -32 74 L-10 66 V-62 Z" fill="#33262B" opacity={0.55} /><path d="M-11 -42 L-4 -50 L9 -46 L14 -40 L12 44 L2 50 L-10 45 Z" fill="#59616B" stroke={T} strokeWidth={6} /><path d="M-5 -40 L-4 38" stroke="#C4CBD2" strokeWidth={5} strokeLinecap="round" /><path d="M-12 -40 L-2 -36 L15 -40" stroke={T} strokeWidth={3} fill="none" />
+    <path d="M-11 -42 L-4 -50 L9 -46 L14 -40 L12 44 L2 50 L-10 45 Z" fill="#59616B" stroke={T} strokeWidth={6} /><path d="M-5 -40 L-4 38" stroke="#C4CBD2" strokeWidth={5} strokeLinecap="round" /><path d="M-12 -40 L-2 -36 L15 -40" stroke={T} strokeWidth={3} fill="none" />
     <path d="M-20 58 q-4 30 2 58 M14 60 q4 20 0 36" stroke="#9A5230" strokeWidth={7} opacity={0.55} fill="none" strokeLinecap="round" />
     <g transform="translate(46 12)"><Pera /></g><path d="M36 -31 Q74 -28 76 6 L60 6 Q58 -12 38 -12 Z" fill="#A9B1BA" stroke={T} strokeWidth={5} /></>}
   </g>);
