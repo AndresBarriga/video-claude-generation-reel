@@ -18,3 +18,5 @@ Fuentes: Ortovox Safety Academy (símbolos de croquis); Guías Cumbre, «Simbolo
 
 ## Medir (48 h y 7 días)
 Predicción: skip 32–42 % · seguidores 2–5/1K. Es una apuesta: no hay vídeos de croquis con datos.
+
+**OK de Andrés (puerta 3): 2026-12-23 15:15** («¿me valen los finales? Sí»). Listo para publicar.

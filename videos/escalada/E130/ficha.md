@@ -31,3 +31,5 @@ Renderizado por escenas en dos procesos y unido sin recodificar (~1 fotograma/s 
 
 ## Corrección (23-dic, 14:30)
 En el primer final, al apretar el gatillo las levas se veían MÁS anchas (la cola salía por el otro lado: 0,79 dm con media grieta de 0,56), justo lo contrario de «las cierra». Corregido en `escena3d.ts` (giro 1,3 → 1,15 y pieza más corta): ahora se estrechan un 25 %. **No publicar el primer final.** Rehecho entero (15:03) y pico de audio limitado aparte; `previews/E130.mp4` ya es la versión corregida.
+
+**OK de Andrés (puerta 3): 2026-12-23 15:15** («¿me valen los finales? Sí»). Listo para publicar.

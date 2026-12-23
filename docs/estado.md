@@ -34,8 +34,8 @@ Cada uno con una `forma` de gancho distinta a la del anterior (manual §3), apun
 
 ## Cola (en orden; almacén en `docs/ideas/`)
 - **Cuarenta y cinco grados (E135): final hecho el 23-dic, falta el OK de Andrés para publicar.** Recomendado separarlo del Talón (22-dic) y de Fermín parte dos: semana del 4 de enero.
-- **La culpa es de un árbol (E128, croquis): final hecho el 23-dic, falta el OK de Andrés para publicar.** **Ideas para otros chats: `docs/ideas/tanda-2026-12-23.md`** (ids E129–E133 ya reservados).
 - **El suelo se va (E134): listo para publicar** (OK del 23-dic). Misma forma (`choque`) que La culpa es de un árbol: no publicarlos seguidos.
+- **Reserva (23-dic):** Andrés pasa la semana que viene con su novia y el **7-ene sale a Tailandia, mínimo un mes, sin billete de vuelta**; quiere margen, no cubrirlo entero. **Finales con su OK, sin publicar:** La culpa es de un árbol (E128) y ¿Te colgarías de esto? (E130, friend; usar solo el final corregido de las 15:03). **Ideas para otros chats: `docs/ideas/tanda-2026-12-23.md`** (ids E129–E133 ya reservados).
 - **Publicados el 22-dic:** Circuito (E124, 15:13, https://www.instagram.com/reel/DhQPaOfjSbr/) y Talón en el desplome (E120, 20:35, https://www.instagram.com/reel/DhQ0VJ4Ctab/). Asociarlos en `ig-map.json` cuando la API los traiga.
 - **Tu semana de escalador (E123): no publicar todavía.** Terminado, pero con el arranque flojo (pantalla partida, figuras pequeñas, muchos rótulos). Hacer 3 arranques dibujados y que Andrés elija (23-dic); el resto del vídeo puede valer.
 - **Cinco presas (E125): final nuevo renderizado el 23-dic 08:49** (retoques visuales, misma voz y arranque; qa-final OK). Enviado a Andrés en el chat; falta su OK para publicar. Sustituye al final del 22-dic.
