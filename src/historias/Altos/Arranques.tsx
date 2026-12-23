@@ -66,10 +66,20 @@ const FILAS: { n: string; d: string; f: F[] }[] = [
     { t: ["ÉL NI", "SE ESTIRA"], col: AM, sub: "ni se estira.", z: [540, 960, 0.8], m: <><Largo x={L} q="el" g="alivio" /><Largo x={R} q="ella" cota /></> },
     { t: ["¿ES TU", "ALTURA?"], col: AM, sub: "¿De verdad es la altura?", z: [570, 880, 1.45], m: <Largo x={540} q="ella" llega={0.6} g="normal" cota /> }] },
 ];
-export const HojaAltos: React.FC = () => (
+/** Arranque elegido (Andrés, 23-dic 11:26): partir de lo que todos creen, «los altos lo tienen más fácil», y darle la vuelta. */
+const M1 = 300, M2 = 790;
+const ELEGIDO: { n: string; d: string; f: F[] }[] = [{ n: "Claro, eres alto", d: "Empieza por lo que todos creemos y le da la vuelta en el s 3", f: [
+  { t: ["CLARO,", "ERES ALTO"], col: AM, sub: "Claro, tú llegas", z: [580, 960, 1.0], m: <><Largo x={M1} q="el" g="alivio" /><Largo x={M2} q="ella" cota /></> },
+  { t: ["CLARO,", "ERES ALTO"], col: AM, sub: "porque eres alto.", z: [440, 800, 1.5], m: <><Largo x={M1} q="el" g="alivio" /><Largo x={M2} q="ella" cota /></> },
+  { t: ["UN PALMO"], col: RO, sub: "A ella le falta un palmo.", z: [M2 + 40, 790, 1.5], marc: [1, 0], m: <Largo x={M2} q="ella" cota /> },
+  { t: ["¿Y AHORA?"], col: AM, sub: "Vale. ¿Y este paso?", z: [560, 940, 1.02], marc: [1, 0], m: <><Alto x={M1 - 10} q="el" /><Alto x={M2} q="ella" g="normal" /></> },
+  { t: ["PIE", "ARRIBA"], col: AM, sub: "Hay que subir el pie. Mucho.", z: [600, 890, 1.25], marc: [1, 0], m: <Alto x={540} q="el" cae={0.35} g="miedo" /> }] }];
+const Hoja: React.FC<{ filas: typeof FILAS }> = ({ filas }) => (
   <AbsoluteFill style={{ background: T, fontFamily: fuenteTitulo }}>
-    {FILAS.map((r, j) => <React.Fragment key={j}>
+    {filas.map((r, j) => <React.Fragment key={j}>
       <div style={{ position: "absolute", left: 24, top: 18 + j * 760, color: "#fff", fontSize: 46, fontWeight: 800 }}>{r.n} <span style={{ color: AM, fontSize: 34 }}>· {r.d}</span></div>
       {r.f.map((f, i) => <div key={i} style={{ position: "absolute", left: 24 + i * 384, top: 86 + j * 760, width: 368, height: 654, overflow: "hidden", borderRadius: 14 }}><div style={{ transform: "scale(.3407)", transformOrigin: "0 0" }}><Cuadro f={f} /></div><div style={{ position: "absolute", left: 10, top: 10, background: T, color: "#fff", fontSize: 24, padding: "2px 12px", borderRadius: 10 }}>{[0, 1, 2, 3, 5][i]} s</div></div>)}
     </React.Fragment>)}
   </AbsoluteFill>);
+export const HojaAltos: React.FC = () => <Hoja filas={FILAS} />;
+export const HojaAltosElegido: React.FC = () => <Hoja filas={ELEGIDO} />;

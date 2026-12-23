@@ -95,7 +95,7 @@ const Video: React.FC<{ datos: Datos }> = ({ datos }) => {
 import type { Datos } from "./tipos";
 import { Still } from "remotion";
 import { HojaCroquis } from "./historias/Croquis/Arranques";
-import { HojaAltos } from "./historias/Altos/Arranques";
+import { HojaAltos, HojaAltosElegido } from "./historias/Altos/Arranques";
 import { HojaRosca } from "./historias/Rosca/Arranques";
 import { CarruselPierna } from "./carrusel/pierna";
 import { CalcoDebug } from "./carrusel/pierna/Debug";
@@ -106,6 +106,7 @@ export const Root: React.FC = () => (
   <>
   <Still id="HojaCroquis" component={HojaCroquis} width={1944} height={2300} />
   <Still id="HojaAltos" component={HojaAltos} width={1944} height={2300} />
+  <Still id="HojaAltosElegido" component={HojaAltosElegido} width={1944} height={764} />
   <Still id="HojaRosca" component={HojaRosca} width={1944} height={2300} />
   <Still id="HojaGiro" component={HojaGiro} width={2160} height={1606} />
       <Still id="GuiaDib" component={GuiaDib as any} width={1080} height={1300} defaultProps={{ id: "abierta" }} />
