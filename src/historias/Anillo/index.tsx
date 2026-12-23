@@ -26,7 +26,7 @@ export const Anillo: React.FC<{ datos: Datos }> = ({ datos }) => {
       })}
       <Grano />
       {/* gancho y cierre: el titular ya es la voz */}
-      <Subtitulos palabras={datos.palabras.filter((p, i) => i !== ac && i !== ac - 1 && p.start >= ini1 - 0.01 && p.start < iniN - 0.01)} acento="#fff" estilo="arriba" claves={datos.escenas.flatMap((e) => e.claves ?? [])} />
+      <Sequence durationInFrames={Math.max(1, Math.round(iniN * fps))}><Subtitulos palabras={datos.palabras.filter((p, i) => i !== ac && i !== ac - 1 && p.start >= ini1 - 0.01 && p.start < iniN - 0.01)} acento="#fff" estilo="arriba" claves={datos.escenas.flatMap((e) => e.claves ?? [])} /></Sequence>
     </AbsoluteFill>
   );
 };

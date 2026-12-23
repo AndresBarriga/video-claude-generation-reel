@@ -10,12 +10,12 @@ import { Bolsillo } from "./Bolsillo";
 const COLGADA = [0.08, -1, 0.2];
 /** 70 kg repartidos en cuatro dedos; se resalta solo el del anillo. */
 export const Diecisiete: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), w = (x: string, y: number) => pal(x) ?? y, ma = w("mano,", 40), de = w("dedo", 54), di = w("diecisiete.", 92), na = w("nada.", 140);
+  const f = useCurrentFrame(), w = (x: string, y: number) => pal(x) ?? y, ma = w("mano,", 40), co = w("colgado", 22), de = w("dedo", 54), di = w("diecisiete.", 92), na = w("nada.", 140);
   const cam = camL({ ...FRENTE, pos: [0.6, 1.4, 9.4], mira: [-0.15, -0.75, 0.9] }, { ...FRENTE, mira: [-0.2, -0.5, 0.9] }, sv(tr(f, de - 8, di))), bal = Math.sin(f / 8) * Math.exp(-f / 70), m = { de: "agarra", d: [0.025 * bal, -0.02 * Math.abs(bal), 0] }, col = [COLGADA[0] + 0.16 * bal, COLGADA[1], COLGADA[2]];
-  const sube = sv(tr(f, ma + 2, de + 6));
+  const sube = sv(tr(f, co + 8, de + 4));
   return <><Escena o={{ cam, mano: m, brazo: col, ...L0 }}>{() => { const o0 = proy([0.12 + 0.3 * bal, -2.2, 1.75], cam), o = { x: o0.x, y: Math.min(1370, o0.y) }; return <>
-    {f > ma - 6 && ["index", "middle", "ring", "pinky"].map((n, i) => { const q = proy(pDedo(m, n, 0, 0.35, 0.1), cam), an = n === "ring", x = L(o.x, q.x, sube), y = L(o.y, q.y, sube); return <g key={n} opacity={an ? 1 : 1 - 0.75 * tr(f, de + 6, de + 16)}><path d={`M${o.x} ${o.y} L${x} ${y}`} stroke={T} strokeWidth={an ? 25 : 19} strokeLinecap="round" /><path d={`M${o.x} ${o.y} L${x} ${y}`} stroke={an ? AMA : "#fff"} strokeWidth={an ? 14 : 9} strokeLinecap="round" /><circle cx={x} cy={y} r={an ? 19 : 13} fill={an ? AMA : "#fff"} stroke={T} strokeWidth={6} />{void i}</g>; })}
-    <Placa x={o.x} y={o.y + 20} t="70 kg" k={tr(f, ma - 8, ma + 1)} tam={70} />
+    {f > co + 4 && ["index", "middle", "ring", "pinky"].map((n, i) => { const q = proy(pDedo(m, n, 0, 0.35, 0.1), cam), an = n === "ring", x = L(o.x, q.x, sube), y = L(o.y, q.y, sube); return <g key={n} opacity={an ? 1 : 1 - 0.75 * tr(f, de + 6, de + 16)}><path d={`M${o.x} ${o.y} L${x} ${y}`} stroke={T} strokeWidth={an ? 25 : 19} strokeLinecap="round" /><path d={`M${o.x} ${o.y} L${x} ${y}`} stroke={an ? AMA : "#fff"} strokeWidth={an ? 14 : 9} strokeLinecap="round" /><circle cx={x} cy={y} r={an ? 19 : 13} fill={an ? AMA : "#fff"} stroke={T} strokeWidth={6} />{void i}</g>; })}
+    <Placa x={o.x} y={o.y + 20} t="70 kg" k={tr(f, co, co + 9)} tam={70} />
     {f > de && <Diana c={cam} m={m} k={tr(f, de, de + 9)} sube={0} r={0.24} />}
     <Escala v={L(50, 17, sv(tr(f, de, di + 6)))} marcas={[{ kg: 17, k: tr(f, di, di + 9), t: "≈ 17 kg" }]} />
     <Sello x={860} y={1180} k={tr(f, na - 2, na + 7)} ok />
@@ -58,8 +58,8 @@ export const Bueno: React.FC<P> = ({ pal, d }) => {
 };
 /** El que empieza: va a por la presa con el anillo puesto, el pie aún está bien… y vuelve el fotograma 0. */
 export const Cierre: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), ya = pal("aún") ?? 48, t = sv(tr(f, 4, 32)), u = tr(f, d - 13, d - 1) ** 1.4, mano = t < 1 ? { de: "llega", a: "agarra", t, d: [0, 0.18 * Math.sin(Math.PI * t), 0.25 * Math.sin(Math.PI * t)] } : "agarra", cam: Cam = { ...POV, pos: [POV.pos[0], POV.pos[1] + 0.12 * (1 - t), POV.pos[2] + 0.15 * (1 - t)] };
-  if (f >= ya - 2 && f < d - 20) { const k = tr(f, ya - 2, d - 20), c: Cam = { pos: [1.0, 3.0, 5.4 - 0.7 * sv(k)], mira: [-0.05, 0.12, 0.8], fov: 28 }, a = 0.5 - 0.5 * Math.cos(f / 5), m = { de: "agarra", a: "abre", t: 0.16 * a, d: [0, -0.02 * a, 0] }; return <><Escena o={{ cam: c, mano: m, brazo: [0.25, -1, 0.35], ...L0 }}>{() => <Diana c={c} m={m} k={tr(f, ya + 2, ya + 11)} sube={0} r={0.25} />}</Escena><Titular l={["Y AÚN ESCALA", "CON ANILLO"]} k={tr(f, ya - 2, ya + 4)} tam={112} /></>; }
+  const f = useCurrentFrame(), ya = pal("aún") ?? 48, em = (pal("acaba") ?? 36) + 2, t = sv(tr(f, 4, 32)), u = tr(f, d - 13, d - 1) ** 1.4, mano = t < 1 ? { de: "llega", a: "agarra", t, d: [0, 0.18 * Math.sin(Math.PI * t), 0.25 * Math.sin(Math.PI * t)] } : "agarra", cam: Cam = { ...POV, pos: [POV.pos[0], POV.pos[1] + 0.12 * (1 - t), POV.pos[2] + 0.15 * (1 - t)] };
+  if (f >= em && f < d - 20) { const k = tr(f, em, d - 20), c: Cam = { pos: [1.0, 3.0, 5.4 - 0.7 * sv(k)], mira: [-0.05, 0.12, 0.8], fov: 28 }, a = 0.5 - 0.5 * Math.cos(f / 5), m = { de: "agarra", a: "abre", t: 0.16 * a, d: [0, -0.02 * a, 0] }; return <><Escena o={{ cam: c, mano: m, brazo: [0.25, -1, 0.35], ...L0 }}>{() => <Diana c={c} m={m} k={tr(f, ya + 2, ya + 11)} sube={0} r={0.25} />}</Escena><Titular l={f < ya - 2 ? ["MÁNDASELO A QUIEN", "ACABA DE EMPEZAR"] : ["Y AÚN ESCALA", "CON ANILLO"]} k={f < ya - 2 ? 1 : tr(f, ya - 2, ya + 4)} tam={f < ya - 2 ? 96 : 112} /></>; }
   return <><Escena o={primera(u, mano, cam)}>{() => <Polvo c={cam} p={[-1.45, -5.7, 0.55]} k={0.12 * u} />}</Escena><Titular l={f < ya - 2 ? ["MÁNDASELO A QUIEN", "ACABA DE EMPEZAR"] : ["Y AÚN ESCALA", "CON ANILLO"]} k={f < ya - 2 ? tr(f, 0, 6) : tr(f, ya - 2, ya + 4)} tam={f < ya - 2 ? 96 : 112} /></>;
   void cl;
 };

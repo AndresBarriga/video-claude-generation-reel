@@ -1,6 +1,6 @@
 # E139 · El anillo (la mano se abre, el anillo no)
 
-**Estado: aprobada (arranque A, rocódromo). Borrador sin voz en marcha (puerta 2). El texto exacto está en `guion.json` y `texto-voz.txt`.** Hoja: `arranques.jpg`.
+**Estado: aprobada (arranque A, rocódromo). Borrador sin voz enseñado el 23-dic a las 18:00; falta el OK de Andrés (puerta 2) y la voz de Danny, que la pasa él. El texto exacto está en `guion.json` y `texto-voz.txt`.** Hoja: `arranques.jpg`.
 OK de Andrés (puerta 1): 2026-12-23 17:23 («Sí, hazlo»)
 
 ## Opinión
