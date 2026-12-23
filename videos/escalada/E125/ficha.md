@@ -26,3 +26,6 @@ Obligatorias, aplicadas: el pulgar no montaba de verdad sobre el índice (s 14,8
 
 ## Retoque del gancho y el envío (22-dic, tarde)
 Gancho: mano 3D fallando en el romo verde (`despega` → `escurre`), segundo plano a ras con la palma en el aire y el romo de roca de antes. Cierre: la mano bien puesta con la cámara del F0 (`CAM_LAZO`); envío grande arriba y sin subtítulos en esa escena (dirían lo mismo). Empalme en 107 y 1184: 1.304 fotogramas, 43,5 s, audio idéntico. Bucle SSIM 0,86 (la mano cambia a propósito).
+
+## Final 23-dic (retoques visuales)
+Escaladora con tinta, sombra y pies de gato; cámaras nuevas en regleta (pulgar) y pinza. 43,5 s · −14,6 LUFS · pico −1,3 dBTP · 0 fotogramas partidos · subtítulos con Whisper (desfase máx. 0,06 s). Arranque, guion y voz sin cambios.
