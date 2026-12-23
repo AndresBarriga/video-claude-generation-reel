@@ -68,12 +68,18 @@ const FILAS: { n: string; d: string; f: F[] }[] = [
 ];
 /** Arranque elegido (Andrés, 23-dic 11:26): partir de lo que todos creen, «los altos lo tienen más fácil», y darle la vuelta. */
 const M1 = 300, M2 = 790;
-const ELEGIDO: { n: string; d: string; f: F[] }[] = [{ n: "Claro, eres alto", d: "Empieza por lo que todos creemos y le da la vuelta en el s 3", f: [
-  { t: ["CLARO,", "ERES ALTO"], col: AM, sub: "Claro, tú llegas", z: [635, 800, 1.32], m: <><Largo x={M1 + 20} q="el" g="alivio" /><Largo x={M2 - 60} q="ella" cota /></> },
-  { t: ["CLARO,", "ERES ALTO"], col: AM, sub: "porque eres alto.", z: [580, 930, 1.05], m: <><Largo x={M1} q="el" g="alivio" /><Largo x={M2} q="ella" cota /></> },
-  { t: ["UN PALMO"], col: RO, sub: "A ella le falta un palmo.", z: [M2 + 40, 790, 1.5], marc: [1, 0], m: <Largo x={M2} q="ella" cota /> },
-  { t: ["¿Y AHORA?"], col: AM, sub: "Vale. ¿Y este paso?", z: [560, 940, 1.02], marc: [1, 0], m: <><Alto x={M1 - 10} q="el" cae={0.25} g="miedo" /><Alto x={M2} q="ella" g="alivio" /></> },
-  { t: ["PIE", "ARRIBA"], col: AM, sub: "Hay que subir el pie. Mucho.", z: [600, 890, 1.25], marc: [1, 0], m: <Alto x={540} q="el" cae={0.35} g="miedo" /> }] }];
+/** Gancho del s 0: ella estirada, a un palmo; él, de pie en la colchoneta y con la mano en el bolsillo, toca la presa. `el` 0 = fuera, 1 = tocando. */
+const Suelo: React.FC<{ el?: number; g?: Gesto }> = ({ el = 0, g = "esfuerzo" }) => (
+  <g><Presa x={560} y={878} c={NA[0]} s={NA[1]} aro /><Presa x={380} y={1080} c={AZ[0]} s={AZ[1]} /><Presa x={590} y={1606} c={RS[0]} s={RS[1]} pie /><Presa x={400} y={1606} c={RS[0]} s={RS[1]} pie />
+    <Quien q="ella" g={g} p={{ cadera: { x: 492, y: 1326 }, incl: 3, manoD: { x: 552, y: 972 }, manoI: { x: 380, y: 1068 }, pieD: { x: 586, y: 1590 }, pieI: { x: 404, y: 1590 }, codoD: 1, codoI: -1 }} />
+    {el > 0 && <Quien q="el" g="alivio" p={{ cadera: { x: 772, y: 1292 }, incl: -2, manoI: { x: 612, y: 872 + 260 * (1 - el) }, dirI: -104, manoD: { x: 838, y: 1300 }, dirD: 118, pieD: { x: 826, y: 1634 }, pieI: { x: 734, y: 1634 }, codoI: -1, codoD: 1, mira: -1 }} />}
+  </g>);
+const ELEGIDO: { n: string; d: string; f: F[] }[] = [{ n: "Claro, eres alto", d: "Él la toca desde el suelo. El giro llega en el s 2", f: [
+  { t: ["UN PALMO"], col: RO, sub: "Claro,", z: [545, 1010, 1.95], m: <Suelo /> },
+  { t: ["CLARO,", "ERES ALTO"], col: AM, sub: "eres alto.", z: [610, 1215, 1.12], m: <Suelo el={1} g="miedo" /> },
+  { t: ["¿Y ESTE", "PASO?"], col: AM, sub: "Vale. ¿Y este paso?", z: [560, 900, 1.02], m: <><Alto x={M1 - 10} q="el" /><Alto x={M2} q="ella" g="normal" /></> },
+  { t: ["PIE", "ARRIBA"], col: AM, sub: "Pie arriba.", z: [600, 890, 1.35], m: <Alto x={540} q="el" cae={0.4} g="miedo" /> },
+  { t: ["ELLA, A LA", "PRIMERA"], col: VE, sub: "Ella, a la primera.", z: [540, 830, 1.35], m: <Alto x={540} q="ella" t={1} g="alivio" /> }] }];
 const Hoja: React.FC<{ filas: typeof FILAS }> = ({ filas }) => (
   <AbsoluteFill style={{ background: T, fontFamily: fuenteTitulo }}>
     {filas.map((r, j) => <React.Fragment key={j}>

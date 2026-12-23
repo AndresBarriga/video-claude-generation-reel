@@ -7,7 +7,7 @@
  "verificado": true,
  "forma": "comparacion",
  "pregunta": "¿De verdad los altos lo tienen más fácil?",
- "se_responde_s": 17,
+ "se_responde_s": 13,
  "envio": "Ese amigo alto que llega a todo sin estirarse",
  "f0_prueba": true,
  "bucles": {
@@ -24,12 +24,11 @@
   {
    "visual": "gancho",
    "tipo": "gancho",
-   "texto": "Claro, tú llegas porque eres alto. A ella le falta un palmo. Vale. ¿Y este paso? Hay que subir el pie. Mucho.",
+   "texto": "Claro, eres alto. Vale. ¿Y este paso? Pie arriba.",
    "claves": [
     "alto.",
-    "palmo.",
     "paso?",
-    "Mucho."
+    "arriba."
    ],
    "abre": [
     "L1"
@@ -38,9 +37,9 @@
   {
    "visual": "empate",
    "tipo": "texto",
-   "texto": "Él se dobla entero, y se cae. Ella, a la primera. Uno a uno.",
+   "texto": "Él, al suelo. Ella, a la primera. Uno a uno.",
    "claves": [
-    "cae.",
+    "suelo.",
     "primera.",
     "Uno"
    ],

@@ -17,28 +17,28 @@ El palmo que te falta muchas veces no es altura: es la cadera lejos de la pared.
 | **B · Alto contra baja → «Claro, eres alto»** | `comparacion` | 5 | 4 | 4 | 5 |
 | C · Te falta un palmo | `reto` | 5 | 3 | 4 | 5 |
 
-- Pregunta del s 2: «¿de verdad los altos lo tienen más fácil?» · se responde en el s 17 · se lo manda a: el amigo alto que llega a todo.
-- F0 (cerca: dos manos y dos presas grandes): ella estirada a tope, a un palmo de la presa, y él al lado, agarrado sin esfuerzo; se juega el paso y el orgullo. La cámara entra desde el primer fotograma. Texto «CLARO, ERES ALTO». Sonido: roce de magnesio y dedos que no llegan.
-- El gancho se paga en el s 9 (empate) y en el s 17 (estudio).
-- Los 4 fallos: retraso no · confusión no · irrelevancia no · desinterés: los 2 primeros segundos confirman lo que ya se cree; por eso el cambio de paso entra en el s 3–4.
+- Pregunta del s 2: «¿de verdad los altos lo tienen más fácil?» · se responde en el s 13 · se lo manda a: el amigo alto que llega a todo.
+- F0: la mano de ella, muy cerca, a un palmo de la presa y temblando; se juega el paso y el orgullo. En el s 1 entra el brazo de él, de pie en la colchoneta, y la toca sin esfuerzo. Texto «UN PALMO» → «CLARO, ERES ALTO». Sonido: roce de dedos que no llegan y una palmada seca cuando él la toca.
+- El gancho se paga en el s 6 (empate) y en el s 13 (estudio).
+- Los 4 fallos: retraso no · confusión no · irrelevancia no · desinterés: la creencia dura 2 s y ya tiene un golpe propio (él la toca desde el suelo).
 
-## Guion (≈ 48 s)
+## Guion (≈ 47 s)
 | s | Voz | Pantalla |
 |---|---|---|
-| 0–6 gancho | Claro, tú llegas porque eres alto. A ella le falta un palmo. Vale. ¿Y este paso? Hay que subir el pie. Mucho. | Los dos en el mismo paso; palmo en primer plano, 1–0; paso nuevo; él resbala, corte |
-| 6–10 empate | Él se dobla entero, y se cae. Ella, a la primera. Uno a uno. | Él cae a la colchoneta; ella se pone de pie y coge la siguiente; 1–1 |
-| 10–20 estudio | Entonces, ¿quién lo tiene más fácil? Midieron a cuarenta y cuatro escaladores. Ser alto o tener los brazos largos casi no decía quién escalaba mejor. Lo que se entrena, sí. | 44 siluetas en fila por altura; se reordenan por nivel y las alturas quedan mezcladas. «Mermier, 2000 · 44 escaladores». Sin barras ni porcentajes |
-| 20–25 palmo | ¿Y el palmo que le falta a ella? También se entrena. Y no está en el brazo. | Vuelta al paso 1: ella estirada, cota roja |
-| 25–31 hueco | Mírala de perfil. Entre su cadera y la pared queda aire. Y ese aire es alcance que pierde. | La cámara la rodea hasta el perfil; el hueco entre cadera y pared en rojo |
-| 31–41 giro | Sube la mano derecha, así que: uno, gira el pie derecho y pisa con el borde del dedo pequeño. Dos, la cadera derecha, a la pared. Tres, ahora sí, estira ese brazo. | Tres planos cortos: pie, cadera, mano. El hueco y la cota se cierran a la vez |
-| 41–44 llega | Y llega. Mismo paso, misma altura. | La mano cierra en la presa |
-| 44–48 cierre | A veces sí es la altura. Pero prueba antes la cadera. Mándaselo a ese amigo que llega a todo. | Encuadre del F0: ahora los dos agarrados |
+| 0–4 gancho | Claro, eres alto. Vale. ¿Y este paso? Pie arriba. | Su mano a un palmo de la presa, muy cerca; entra el brazo de él, de pie en la colchoneta, y la toca; paso nuevo; él se dobla y el pie resbala |
+| 4–7 empate | Él, al suelo. Ella, a la primera. Uno a uno. | Él cae a la colchoneta; ella se pone de pie y coge la siguiente; 1–1 |
+| 7–17 estudio | Entonces, ¿quién lo tiene más fácil? Midieron a cuarenta y cuatro escaladores. Ser alto o tener los brazos largos casi no decía quién escalaba mejor. Lo que se entrena, sí. | 44 siluetas en fila por altura; se reordenan por nivel y las alturas quedan mezcladas. «Mermier, 2000 · 44 escaladores». Sin barras ni porcentajes |
+| 17–22 palmo | ¿Y el palmo que le falta a ella? También se entrena. Y no está en el brazo. | Vuelta al palmo del s 0: ella estirada, cota roja; él mira desde la colchoneta |
+| 22–28 hueco | Mírala de perfil. Entre su cadera y la pared queda aire. Y ese aire es alcance que pierde. | La cámara la rodea hasta el perfil; el hueco entre cadera y pared en rojo |
+| 28–40 giro | Sube la mano derecha, así que: uno, gira el pie derecho y pisa con el borde del dedo pequeño. Dos, la cadera derecha, a la pared. Tres, ahora sí, estira ese brazo. | Tres planos cortos: pie, cadera, mano. El hueco y la cota se cierran a la vez |
+| 40–42 llega | Y llega. Mismo paso, misma altura. | La mano cierra en la presa |
+| 42–47 cierre | A veces sí es la altura. Pero prueba antes la cadera. Mándaselo a ese amigo que llega a todo. | Encuadre del F0: ahora los dos agarrados |
 
 ## Igual y distinto que betaclimblab
-Igual: dos personas y un palmo, estudio de los 44, vista de lado, pie → cadera → mano, envío al amigo alto. Distinto: el alto falla (s 3–10), marcador, el estudio se ve con personas y no con barras, sin logo, cierre en el F0, palabras y dibujos nuestros. No copiar sus frases ni sus dibujos.
+Igual: dos personas y un palmo, estudio de los 44, vista de lado, pie → cadera → mano, envío al amigo alto. Distinto: el alto falla (s 2–7), marcador, el estudio se ve con personas y no con barras, sin logo, cierre en el F0, palabras y dibujos nuestros. No copiar sus frases ni sus dibujos.
 
 ## Las 4 preguntas
-Frena: el palmo que falta y la frase que todos han oído · segundo gancho: él se cae (s 6) y «no está en el brazo» (s 24) · retiene: el palmo no se cierra hasta el s 41 · ya sabe: cree que es altura; no sabe que la cadera le roba alcance.
+Frena: el palmo que falta y la frase que todos han oído · segundo gancho: él se cae (s 4) y «no está en el brazo» (s 21) · retiene: el palmo no se cierra hasta el s 40 · ya sabe: cree que es altura; no sabe que la cadera le roba alcance.
 
 ## Prueba del fotograma 0
 1. ¿Persona real con algo en juego?: sí (no llega; orgullo).
@@ -61,7 +61,7 @@ Un gesto, no una lista: sí (pie, cadera y mano son el mismo gesto) · respuesta
 3. F0 con el palmo diminuto y s 3 igual para los dos. **Aplicado** en el boceto.
 
 ## Predicción (7 días)
-Skip 33–43 % · seguidores 2–4/1K.
+Skip 30–40 % (con el gancho del suelo; antes 33–43 %) · seguidores 2–4/1K.
 
 ## Decisiones de Andrés
 - 23-dic 11:22: mirar el vídeo de betaclimblab y hacer algo parecido, con mejoras donde sea relevante.
@@ -69,9 +69,12 @@ Skip 33–43 % · seguidores 2–4/1K.
 - 11:27: no le importa que se parezca al otro.
 - 11:32: acercarse más al suyo, también en duración: «sabemos que el suyo ha funcionado y ahora podemos cagarla». Descartado el duelo de 35 s.
 
+- 11:35–11:36: pide mejorar el skip y da el visto bueno a las tres ideas: él toca la presa desde el suelo, primera frase más corta y el giro en el s 2.
+
 ## Contexto para quien produzca
 - Leer `radar/cuenta-betaclimblab/18115069730570194/` (hoja, voz y pie) y `docs/evidencia/betaclimblab.md`.
 - `src/historias/Altos/Arranques.tsx`: pared, presas, posturas (`Largo`, `Alto`) y tallas (1,90 y 1,58). `Giro/Espalda.tsx` admite otro personaje con variables `--e-*` y `corto`.
 - Falta: vista de lado de ella y postura girada. **Lado correcto:** mano derecha arriba → pie derecho pisa con el canto exterior y cadera derecha a la pared. Enseñar ese plano a Andrés antes de animar el resto.
-- En el s 3 tiene que verse ya que a él le cuesta y a ella no. Nada clave a la derecha.
+- `Suelo` (mismo archivo): el gancho de él de pie en la colchoneta.
+- En el s 2–3 tiene que verse ya que a él le cuesta y a ella no. Nada clave a la derecha.
 - Las alturas son de personajes inventados, no de un caso real.
