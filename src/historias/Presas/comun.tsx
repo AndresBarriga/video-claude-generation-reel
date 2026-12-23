@@ -21,7 +21,7 @@ export const CAM_LAZO: Cam = { pos: [1.4, 5.0, 9.6], mira: [-0.05, 0.62, 0.6] };
 /** El mismo romo desde el lado del pulgar, a ras: se ve la palma en el aire. */
 export const CAM_RAS: Cam = { pos: [-6.4, 1.9, 5.6], mira: [0.05, 0.05, 0.75] };
 /** Desde arriba, algo hacia el pulgar: se ven los cuatro dedos separados y el pulgar montando sobre el índice. */
-export const CAM_PULGAR: Cam = { pos: [-2.5, 6.9, 5.0], mira: [-0.05, 0.1, 0.4] };
+export const CAM_PULGAR: Cam = { pos: [-2.75, 7.15, 5.2], mira: [-0.3, 0.1, 0.4] };
 /** Punto del mundo 3D → pantalla, con la misma cámara que Mano3D. */
 export const proyecta3 = (p: number[], c: Cam) => {
   const r = (a: number[], b: number[]) => a.map((v, i) => v - b[i]), cr = (a: number[], b: number[]) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]], dot = (a: number[], b: number[]) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2], un = (a: number[]) => a.map((v) => v / Math.hypot(...a));
