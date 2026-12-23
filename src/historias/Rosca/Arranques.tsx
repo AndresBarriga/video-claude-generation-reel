@@ -42,11 +42,11 @@ const Medidor: React.FC<{ k: number }> = ({ k }) => <svg viewBox="0 0 1080 1920"
 const AM = "#FFC83D", RO = "#FF5A3C";
 const FILAS: { n: string; d: string; f: F[] }[] = [
   { n: "A · Nadie lo toca", d: "Lo has cerrado y la rosca gira sola. ¿Quién la mueve?", f: [
-    { t: ["LO HAS", "CERRADO"], sub: "Lo has cerrado.", d: G1({ tras: true, giro: 0.04 }, cerca) },
-    { t: ["MIRA", "LA ROSCA"], col: AM, sub: "Mira la rosca.", d: G1({ tras: true, giro: 0.3, corre: 0.4 }, { ...cerca, pos: [2.3, 1.0, 5.0] }) },
-    { t: ["¿SE ABRE", "SOLA?"], col: AM, sub: "Se está abriendo", d: <Rapel y={1900} cam={{ cx: 470, cy: 1890, z: 2.5 }} /> },
-    { t: ["¿SE ABRE", "SOLA?"], col: AM, sub: "y nadie la toca.", d: G1({ tras: true, giro: 0.72, corre: 0.8 }, { ...cerca, pos: [2.0, 0.9, 4.8] }) },
-    { t: ["¿QUIÉN", "LA GIRA?"], col: RO, sub: "¿Quién la está girando?", d: G1({ tras: true, giro: 1, corre: 1.3 }, lejos) }] },
+    { t: ["LO CERRASTE", "Y SE ABRE"], col: RO, sub: "Lo cerraste, y se abre.", d: G1({ tras: true, giro: 0.22 }, { pos: [2.4, 0.5, 8.2], mira: [0.4, 0.05, 0] }) },
+    { t: ["NADIE", "LO TOCA"], col: AM, sub: "Nadie lo toca.", d: G1({ tras: true, giro: 0.3, corre: 0.4 }, { ...cerca, pos: [2.3, 1.0, 5.0] }) },
+    { t: ["¿QUIÉN", "LO GIRA?"], col: AM, sub: "¿Quién lo gira?", d: <Rapel y={1900} cam={{ cx: 470, cy: 1890, z: 2.5 }} /> },
+    { t: ["¿QUIÉN", "LO GIRA?"], col: AM, sub: "¿Quién lo gira?", d: G1({ tras: true, giro: 0.72, corre: 0.8 }, { ...cerca, pos: [2.0, 0.9, 4.8] }) },
+    { t: ["CUELGAS", "DE ÉL"], col: RO, sub: "Y tú cuelgas de él.", d: G1({ tras: true, giro: 1, corre: 1.3 }, lejos) }] },
   { n: "B · ¿Llega abajo antes?", d: "La rosca se afloja y a ella le queda media pared", f: [
     { t: ["¿LLEGA", "ABAJO?"], sub: "Le queda media pared.", d: <><Rapel y={1500} cam={{ cx: 470, cy: 1560, z: 1.9 }} cara="normal" asp={REPARTO.ella} /><Medidor k={0.08} /></> },
     { t: ["Y SE ESTÁ", "ABRIENDO"], col: RO, sub: "Y esto", d: <>{G1({ tras: true, giro: 0.35 }, cerca)}<Medidor k={0.2} /></> },

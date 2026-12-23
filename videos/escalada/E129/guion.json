@@ -1,0 +1,29 @@
+{
+ "id": "E129",
+ "titulo": "Este mosquetón se abre solo",
+ "nicho": "escalada",
+ "plantilla": "Rosca",
+ "formato": "explicativo",
+ "gl": "swangle",
+ "verificado": true,
+ "forma": "misterio",
+ "pregunta": "Si nadie lo toca, ¿quién lo está abriendo?",
+ "se_responde_s": 14,
+ "envio": "Tu compañero que baja o asegura con nudo dinámico y no mira por dónde le sale la cuerda",
+ "f0_prueba": true,
+ "bucles": { "L1": "¿Quién lo gira?", "L2": "¿Llega a abrirse del todo?", "L3": "¿Cómo se evita?" },
+ "fuentes": [
+  "American Alpine Club, Rappel Failure: Munter Hitch Unscrewed a Locking Carabiner",
+  "The Mountaineers, Almost Toast: Munter Rappel Goes Bad",
+  "DAV Sicherheitsforschung, Karabiner mit Verschlusssicherung",
+  "Edelrid, Knowledge Base; Petzl, Carabiner locking systems; Mammut"
+ ],
+ "escenas": [
+  { "visual": "gancho", "tipo": "gancho", "texto": "Lo cerraste, y se abre. Nadie lo toca. ¿Quién lo gira?", "claves": ["cerraste,", "abre.", "Nadie", "gira?"], "abre": ["L1"] },
+  { "visual": "bajas", "tipo": "texto", "texto": "Y tú cuelgas de él. Mira: bajas, y se abre un poco más. Te paras, y se para.", "claves": ["cuelgas", "bajas,", "más.", "para."], "abre": ["L2"] },
+  { "visual": "culpable", "tipo": "texto", "texto": "Es tu propia cuerda. Con un nudo dinámico, si pasa por encima de la rosca, puede desenroscarla.", "claves": ["cuerda.", "dinámico,", "rosca,", "desenroscarla."], "cierra": ["L1"], "cambio": "la cuerda se enciende → la rosca gira a su paso" },
+  { "visual": "caida", "tipo": "texto", "texto": "Hasta que se abre… y la cuerda se sale. A un escalador le pasó en Colorado. Cayó veinticuatro metros. Está vivo porque no soltó la cuerda.", "claves": ["abre…", "sale.", "Colorado.", "veinticuatro", "vivo"], "cierra": ["L2"], "abre": ["L3"], "cambio": "se sale → caída con contador → frena con la cuerda en el brazo" },
+  { "visual": "otrolado", "tipo": "texto", "texto": "Mismo nudo, mismo mosquetón. La cuerda, por el lado contrario al cierre. Y como puede girarse, mejor uno automático.", "claves": ["Mismo", "contrario", "automático."], "cierra": ["L3"] },
+  { "visual": "cierre", "tipo": "cierre", "texto": "Mándaselo a quien baja con dinámico, y no mira por dónde le sale la cuerda.", "claves": ["Mándaselo", "cuerda."] }
+ ]
+}
