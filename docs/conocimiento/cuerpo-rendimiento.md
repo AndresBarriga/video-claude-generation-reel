@@ -26,3 +26,6 @@
 - Lattice: 6–12 meses de escalada constante antes de empezar con regleta fácil.
 - PMC12479556 (hombres, regleta de 22 mm): fuerza de dedos y grado de bloque r = 0,89; de vía r = 0,67. Asociación, no causa.
 - **Te falta un palmo: gira la cadera (E131, propuesta).** Regla: pivota el pie, pisa con el lado del meñique, pega a la pared la cadera del lado de la mano que sube y estira. Por qué: de frente la cadera queda lejos y resta alcance (Hörst; REI). La altura y la envergadura casi no explican el nivel (Mermier 2000, 44 escaladores, 0,3 %), pero en un paso concreto sí pueden contar. Ojo: que el pie alto le cueste menos al bajo es opinión de escaladores, sin estudio.
+
+## Tres gestos para el desplome (E135, 23-dic)
+- Cuanto más se inclina la pared, menos fuerza en los pies y más en las manos (Noé, Quaine y Martin 2001, a 10°). Gestos: brazos estirados entre movimientos (Gripped; Gresham en UKClimbing: sin hundirse en los hombros), cadera girada hacia la pared y pies que tiran como garras (Climber.co.uk). Se suman; ninguno es «de un ángulo». Las fuentes no dicen cuánto peso quitan: no dar porcentajes.

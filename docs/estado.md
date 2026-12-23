@@ -33,6 +33,7 @@ Siguientes: leer la vía · factor de caída · llegas al nudo y no tocas el sue
 Cada uno con una `forma` de gancho distinta a la del anterior (manual §3), apuntada en `molde_gancho` de `maestra.csv`.
 
 ## Cola (en orden; almacén en `docs/ideas/`)
+- **Cuarenta y cinco grados (E135): final hecho el 23-dic, falta el OK de Andrés para publicar.** Recomendado separarlo del Talón (22-dic) y de Fermín parte dos: semana del 4 de enero.
 - **La culpa es de un árbol (E128, croquis): final hecho el 23-dic, falta el OK de Andrés para publicar.** **Ideas para otros chats: `docs/ideas/tanda-2026-12-23.md`** (ids E129–E133 ya reservados).
 - **Publicados el 22-dic:** Circuito (E124, 15:13, https://www.instagram.com/reel/DhQPaOfjSbr/) y Talón en el desplome (E120, 20:35, https://www.instagram.com/reel/DhQ0VJ4Ctab/). Asociarlos en `ig-map.json` cuando la API los traiga.
 - **Tu semana de escalador (E123): no publicar todavía.** Terminado, pero con el arranque flojo (pantalla partida, figuras pequeñas, muchos rótulos). Hacer 3 arranques dibujados y que Andrés elija (23-dic); el resto del vídeo puede valer.

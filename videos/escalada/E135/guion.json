@@ -1,0 +1,30 @@
+{
+ "id": "E135",
+ "titulo": "Cuarenta y cinco grados (el tablero se inclina)",
+ "nicho": "escalada",
+ "forma": "fases",
+ "pregunta": "¿Hasta qué inclinación aguanta, y por qué se cae?",
+ "se_responde_s": 27,
+ "envio": "el amigo de roco que odia los desplomes",
+ "f0_prueba": true,
+ "fuentes": [
+  "Noé, Quaine y Martin (2001), Gait & Posture 13:86-94: en desplome baja la fuerza en los pies y sube en las manos.",
+  "Gripped, «10 Techniques for Climbing Overhangs»: brazos estirados entre movimientos en terreno desplomado.",
+  "Climber.co.uk, «Top 10 Technique Tips for Indoor Climbing»: girar la cadera hacia la pared, estirar los brazos y tirar con los pies como una garra."
+ ],
+ "plantilla": "Tablero",
+ "tipo_publicacion": "normal",
+ "verificado": true,
+ "replica": "@cruxcoachai reel Dg0YhjdPgQO: se copia el mecanismo del arranque (tablero que se inclina a golpes, número, barra y caída) por decisión de Andrés (23-dic)",
+ "bucles": { "L1": "¿Por qué se cae a 45°?", "L2": "¿Qué tres cosas cambia, y aguanta esta vez?" },
+ "escenas": [
+  { "tipo": "gancho", "visual": "abre", "texto": "Vertical. Quince. Treinta. ¡Cuarenta y cinco!", "abre": ["L1"], "pausa": 1.7 },
+  { "tipo": "texto", "visual": "porque", "texto": "Mismas presas. Mismo escalador. Pero cuanto más se inclina la pared, menos te sujetan los pies y más cuelgas de los brazos.", "claves": ["inclina", "pies", "brazos."], "cambio": "el tablero se inclina durante toda la frase" },
+  { "tipo": "texto", "visual": "otra", "texto": "Otra vez. Ahora, cambiando tres cosas.", "claves": ["tres"], "abre": ["L2"], "cierra": ["L1"] },
+  { "tipo": "texto", "visual": "brazos", "texto": "Quince: estira los brazos. Doblados, te cansas antes.", "claves": ["estira"] },
+  { "tipo": "texto", "visual": "cadera", "texto": "Treinta: gira la cadera hacia la pared. Acercas tu peso.", "claves": ["cadera"] },
+  { "tipo": "texto", "visual": "pies", "texto": "Cuarenta y cinco: tira con los pies, como si fueran garras. Las tres a la vez… y aguantas.", "claves": ["pies,", "garras.", "aguantas."], "cambio": "plano cerrado de los pies y vuelta al general", "pausa": 0.4 },
+  { "tipo": "texto", "visual": "lado", "texto": "Misma pared. Mismos brazos. Otra forma de colgarte.", "claves": ["Otra"], "cierra": ["L2"], "pausa": 1.0 },
+  { "tipo": "cierre", "visual": "cierre", "texto": "Mándaselo a quien odia los desplomes.", "claves": ["Mándaselo"], "pausa": 0.9 }
+ ]
+}
