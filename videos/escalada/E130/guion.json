@@ -1,0 +1,138 @@
+{
+ "id": "E130",
+ "titulo": "El friend: cuanto más tiras, más aprieta",
+ "nicho": "escalada",
+ "plantilla": "Friend",
+ "formato": "explicativo",
+ "gl": "swangle",
+ "verificado": true,
+ "forma": "decision",
+ "pregunta": "¿Me colgaría yo de eso?",
+ "se_responde_s": 10,
+ "envio": "tu compañero de cuerda, a ver si él se colgaría",
+ "f0_prueba": true,
+ "bucles": {
+  "L1": "¿Aguanta si me cuelgo?",
+  "L2": "¿Cómo puede apretar más cuanto más tiras?",
+  "L3": "¿Con cuánta fuerza empuja?",
+  "L4": "¿Y cómo se saca?",
+  "L5": "¿Aguanta siempre?"
+ },
+ "fuentes": [
+  "Black Diamond, instrucciones Camalot C3",
+  "Metolius, Cam Manual",
+  "Vaino Kodas, Engineering Principles of Camming Devices",
+  "Wild Country Friend (ángulo 13,75°)"
+ ],
+ "escenas": [
+  {
+   "visual": "gancho",
+   "tipo": "gancho",
+   "texto": "¿Te colgarías de esto? Sin clavo, sin tornillo: metido en una grieta, y ya está. ¿Sueltas las manos?",
+   "cambio": "ella duda → mano en la grieta → pieza sola → suelta una mano → plano general",
+   "abre": [
+    "L1"
+   ],
+   "claves": []
+  },
+  {
+   "visual": "logica",
+   "tipo": "texto",
+   "texto": "Lo normal es pensar que tu peso lo va a arrancar. Pues hace justo lo contrario: cuanto más tiras, más aprieta.",
+   "abre": [
+    "L2"
+   ],
+   "cierra": [
+    "L1"
+   ],
+   "claves": [
+    "arrancar.",
+    "tiras,",
+    "aprieta."
+   ],
+   "cambio": "se suelta y cuelga → fantasma que sale → aprieta"
+  },
+  {
+   "visual": "dentro",
+   "tipo": "texto",
+   "texto": "Mira las piezas rojas. Tu peso baja el eje… y al bajar, las hace girar. Y al girar, se abren.",
+   "cambio": "baja el eje → giran → se abren",
+   "claves": [
+    "rojas.",
+    "girar.",
+    "abren."
+   ]
+  },
+  {
+   "visual": "escalera",
+   "tipo": "texto",
+   "texto": "Como una escalera de tijera: te subes, y las patas se abren. Solo que aquí hay roca, y no pueden.",
+   "abre": [
+    "L3"
+   ],
+   "cierra": [
+    "L2"
+   ],
+   "claves": [
+    "tijera:",
+    "abren.",
+    "pueden."
+   ]
+  },
+  {
+   "visual": "cifra",
+   "tipo": "texto",
+   "texto": "Así que empujan. Si pesas ochenta kilos, unos ciento sesenta contra cada lado. El doble.",
+   "cambio": "medidor 20 → 40 → 80 kg",
+   "abre": [
+    "L4"
+   ],
+   "cierra": [
+    "L3"
+   ],
+   "claves": [
+    "empujan.",
+    "ochenta",
+    "sesenta",
+    "doble."
+   ]
+  },
+  {
+   "visual": "dedos",
+   "tipo": "texto",
+   "texto": "¿Y entonces, cómo lo sacas? Primero le quitas el peso. Y luego, con dos dedos: este gatillo las cierra, y sale.",
+   "abre": [
+    "L5"
+   ],
+   "cierra": [
+    "L4"
+   ],
+   "claves": [
+    "sacas?",
+    "peso.",
+    "dedos:",
+    "cierra,"
+   ],
+   "cambio": "se agarra (0 kg) → mano en el gatillo → sale"
+  },
+  {
+   "visual": "roca",
+   "tipo": "texto",
+   "texto": "Eso sí: aguanta lo que aguante la roca. Mojada o suelta, no te fíes.",
+   "cierra": [
+    "L5"
+   ],
+   "claves": [
+    "roca.",
+    "Mojada",
+    "suelta,"
+   ]
+  },
+  {
+   "visual": "cierre",
+   "tipo": "cierre",
+   "texto": "Se llama friend: amigo, en inglés. Mándaselo al tuyo, a ver si él se colgaría.",
+   "claves": []
+  }
+ ]
+}

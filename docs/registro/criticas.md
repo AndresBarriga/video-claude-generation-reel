@@ -92,3 +92,4 @@ _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ign
 | 2026-12-23 | E128 La culpa es de un árbol | propuesta v1 | 1.ª frase con grados: no escalador no sabe qué pasa | (oblig.) decir «vía equivocada» — aplicado en el s 2; la 1.ª frase la decide Andrés |
 | 2026-12-23 | E129 Este mosquetón se abre solo | propuesta v1 | F0: rosca cerrada sin nadie colgando a la vista | (oblig.) 1.ª frase con contradicción; «puede abrirla»; arreglo no infalible → aplicadas |
 | 2026-12-23 | E131 Claro, eres alto | propuesta v1 | F0 con figuras pequeñas y palmo diminuto | (oblig.) reescribir frases copiadas de betaclimblab: estudio, cadera, envío → aplicadas |
+| 23-dic | E130 El friend | propuesta v1 | friend diminuto y cinta tapada: no se ve que cuelga | (oblig.) F0 colgada de verdad; gatillo solo sin carga → aplicadas |
