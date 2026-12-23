@@ -69,10 +69,10 @@ const FILAS: { n: string; d: string; f: F[] }[] = [
 /** Arranque elegido (Andrés, 23-dic 11:26): partir de lo que todos creen, «los altos lo tienen más fácil», y darle la vuelta. */
 const M1 = 300, M2 = 790;
 const ELEGIDO: { n: string; d: string; f: F[] }[] = [{ n: "Claro, eres alto", d: "Empieza por lo que todos creemos y le da la vuelta en el s 3", f: [
-  { t: ["CLARO,", "ERES ALTO"], col: AM, sub: "Claro, tú llegas", z: [580, 960, 1.0], m: <><Largo x={M1} q="el" g="alivio" /><Largo x={M2} q="ella" cota /></> },
-  { t: ["CLARO,", "ERES ALTO"], col: AM, sub: "porque eres alto.", z: [440, 800, 1.5], m: <><Largo x={M1} q="el" g="alivio" /><Largo x={M2} q="ella" cota /></> },
+  { t: ["CLARO,", "ERES ALTO"], col: AM, sub: "Claro, tú llegas", z: [635, 800, 1.32], m: <><Largo x={M1 + 20} q="el" g="alivio" /><Largo x={M2 - 60} q="ella" cota /></> },
+  { t: ["CLARO,", "ERES ALTO"], col: AM, sub: "porque eres alto.", z: [580, 930, 1.05], m: <><Largo x={M1} q="el" g="alivio" /><Largo x={M2} q="ella" cota /></> },
   { t: ["UN PALMO"], col: RO, sub: "A ella le falta un palmo.", z: [M2 + 40, 790, 1.5], marc: [1, 0], m: <Largo x={M2} q="ella" cota /> },
-  { t: ["¿Y AHORA?"], col: AM, sub: "Vale. ¿Y este paso?", z: [560, 940, 1.02], marc: [1, 0], m: <><Alto x={M1 - 10} q="el" /><Alto x={M2} q="ella" g="normal" /></> },
+  { t: ["¿Y AHORA?"], col: AM, sub: "Vale. ¿Y este paso?", z: [560, 940, 1.02], marc: [1, 0], m: <><Alto x={M1 - 10} q="el" cae={0.25} g="miedo" /><Alto x={M2} q="ella" g="alivio" /></> },
   { t: ["PIE", "ARRIBA"], col: AM, sub: "Hay que subir el pie. Mucho.", z: [600, 890, 1.25], marc: [1, 0], m: <Alto x={540} q="el" cae={0.35} g="miedo" /> }] }];
 const Hoja: React.FC<{ filas: typeof FILAS }> = ({ filas }) => (
   <AbsoluteFill style={{ background: T, fontFamily: fuenteTitulo }}>

@@ -25,3 +25,4 @@
 - Repeticiones 7:3 (Lattice/Crimpd): series de 6 (7 s colgado, 3 s de descanso). Para resistencia, Lattice (vía Climbing.com) usa 30–45 % del máximo y 50–70 % para fuerza-resistencia: a peso corporal es mucho para muchos → regleta grande, en caliente y pies apoyados si cuesta.
 - Lattice: 6–12 meses de escalada constante antes de empezar con regleta fácil.
 - PMC12479556 (hombres, regleta de 22 mm): fuerza de dedos y grado de bloque r = 0,89; de vía r = 0,67. Asociación, no causa.
+- **Te falta un palmo: gira la cadera (E131, propuesta).** Regla: pivota el pie, pisa con el lado del meñique, pega a la pared la cadera del lado de la mano que sube y estira. Por qué: de frente la cadera queda lejos y resta alcance (Hörst; REI). La altura y la envergadura casi no explican el nivel (Mermier 2000, 44 escaladores, 0,3 %), pero en un paso concreto sí pueden contar. Ojo: que el pie alto le cueste menos al bajo es opinión de escaladores, sin estudio.
