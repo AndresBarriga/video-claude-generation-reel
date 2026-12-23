@@ -1,0 +1,558 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "volumen": 0.1,
+   "fin": {
+    "escena": "cierre",
+    "final": true
+   },
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.6
+   ]
+  },
+  {
+   "nombre": "viento",
+   "inicio": {
+    "escena": 0
+   },
+   "volumen": 0.14,
+   "fin": {
+    "escena": "cierre",
+    "final": true
+   },
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.6
+   ]
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "arnes"
+   },
+   "volumen": 0.8,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "crujido",
+   "inicio": {
+    "escena": "arnes",
+    "mas": 0.15
+   },
+   "volumen": 0.5,
+   "duracion": 2.2
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "arnes",
+    "mas": 1.65
+   },
+   "volumen": 0.6,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "arnes",
+    "palabra": "Y"
+   },
+   "volumen": 0.6
+  },
+  {
+   "nombre": "vibra",
+   "inicio": {
+    "escena": "arnes",
+    "palabra": "chapa."
+   },
+   "volumen": 0.35,
+   "duracion": 0.7
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "arnes",
+    "palabra": "si",
+    "mas": -0.1
+   },
+   "volumen": 0.8,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "caida",
+   "inicio": {
+    "escena": "arnes",
+    "palabra": "si"
+   },
+   "volumen": 0.45,
+   "duracion": 0.45
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "hombro"
+   },
+   "volumen": 0.6
+  },
+  {
+   "nombre": "crujido",
+   "inicio": {
+    "escena": "hombro",
+    "palabra": "compañero."
+   },
+   "volumen": 0.4,
+   "duracion": 0.9
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "hombro",
+    "palabra": "hombro."
+   },
+   "volumen": 0.55,
+   "duracion": 0.7
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "hoy"
+   },
+   "volumen": 0.4
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "hoy",
+    "palabra": "difícil"
+   },
+   "volumen": 0.4,
+   "duracion": 0.6
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "hoy",
+    "palabra": "Hoy,",
+    "mas": -0.1
+   },
+   "volumen": 0.65
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "hoy",
+    "palabra": "calientas."
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "pregunta"
+   },
+   "volumen": 0.35
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "pregunta",
+    "palabra": "no.",
+    "mas": 0.1
+   },
+   "duracion": 0.5
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "pregunta",
+    "palabra": "roca,"
+   },
+   "volumen": 0.45,
+   "duracion": 0.7
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "pies",
+    "palabra": "cáñamo."
+   },
+   "volumen": 0.85,
+   "duracion": 0.6
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "pies",
+    "palabra": "Goma.",
+    "mas": -0.13
+   },
+   "volumen": 0.55
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "pies",
+    "palabra": "Goma.",
+    "mas": 0.2
+   },
+   "volumen": 0.4,
+   "duracion": 0.4
+  },
+  {
+   "nombre": "crujido",
+   "inicio": {
+    "escena": "cintura",
+    "palabra": "barriga."
+   },
+   "volumen": 0.6,
+   "duracion": 0.8
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cintura",
+    "palabra": "arnés.",
+    "mas": -0.3
+   },
+   "volumen": 0.55
+  },
+  {
+   "nombre": "tintineo",
+   "inicio": {
+    "escena": "cintura",
+    "palabra": "arnés."
+   },
+   "volumen": 0.4,
+   "duracion": 0.6
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "cuerda",
+    "palabra": "estira."
+   },
+   "volumen": 0.6,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cuerda",
+    "palabra": "frena",
+    "mas": -0.6
+   },
+   "volumen": 0.45
+  },
+  {
+   "nombre": "crujido",
+   "inicio": {
+    "escena": "cuerda",
+    "palabra": "suave.",
+    "mas": -0.2
+   },
+   "volumen": 0.5,
+   "duracion": 0.9
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "asegura",
+    "palabra": "hombro."
+   },
+   "volumen": 0.5,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "asegura",
+    "palabra": "aparato",
+    "mas": -0.3
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "asegura",
+    "palabra": "aparato"
+   },
+   "volumen": 0.6
+  },
+  {
+   "nombre": "cable",
+   "inicio": {
+    "escena": "asegura",
+    "palabra": "frenar.",
+    "mas": -0.2
+   },
+   "volumen": 0.5,
+   "duracion": 0.7
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "pared"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "pared",
+    "palabra": "seguros.",
+    "mas": -0.15
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "pared",
+    "palabra": "grado"
+   },
+   "volumen": 0.7,
+   "duracion": 1
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "pared",
+    "palabra": "mil"
+   },
+   "volumen": 0.6,
+   "duracion": 1.1
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "pared",
+    "palabra": "quince",
+    "mas": -0.15
+   },
+   "volumen": 0.4
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "pared",
+    "palabra": "quince",
+    "mas": 0.020000000000000018
+   },
+   "volumen": 0.4
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "pared",
+    "palabra": "quince",
+    "mas": 0.19000000000000003
+   },
+   "volumen": 0.4
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "pared",
+    "palabra": "quince",
+    "mas": 0.36
+   },
+   "volumen": 0.4
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "pared",
+    "palabra": "quince",
+    "mas": 0.53
+   },
+   "volumen": 0.4
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "pared",
+    "palabra": "quince",
+    "mas": 0.7000000000000001
+   },
+   "volumen": 0.4
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "pared",
+    "palabra": "mismos"
+   },
+   "volumen": 0.55
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "pared",
+    "palabra": "veinticinco.",
+    "mas": -0.25
+   },
+   "volumen": 0.35
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "pared",
+    "palabra": "veinticinco.",
+    "mas": -0.12
+   },
+   "volumen": 0.35
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "pared",
+    "palabra": "veinticinco.",
+    "mas": 0.010000000000000009
+   },
+   "volumen": 0.35
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "pared",
+    "palabra": "veinticinco.",
+    "mas": 0.14
+   },
+   "volumen": 0.35
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "pared",
+    "palabra": "veinticinco.",
+    "mas": 0.27
+   },
+   "volumen": 0.35
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "tres"
+   },
+   "volumen": 0.5,
+   "duracion": 0.4
+  },
+  {
+   "nombre": "latido",
+   "inicio": {
+    "escena": "tres",
+    "palabra": "tres"
+   },
+   "volumen": 0.6,
+   "duracion": 1.7
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "tres",
+    "palabra": "jugársela.",
+    "mas": 0.15
+   },
+   "volumen": 0.45,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "giro"
+   },
+   "volumen": 0.4
+  },
+  {
+   "nombre": "vibra",
+   "inicio": {
+    "escena": "giro",
+    "palabra": "caerse."
+   },
+   "volumen": 0.35,
+   "duracion": 0.6
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "giro",
+    "palabra": "caerse.",
+    "mas": 0.45
+   },
+   "duracion": 0.45
+  },
+  {
+   "nombre": "caida",
+   "inicio": {
+    "escena": "vuelo",
+    "palabra": "sí.",
+    "mas": -0.1
+   },
+   "volumen": 0.7,
+   "duracion": 0.75
+  },
+  {
+   "nombre": "crujido",
+   "inicio": {
+    "escena": "vuelo",
+    "palabra": "sí.",
+    "mas": 0.55
+   },
+   "volumen": 0.75,
+   "duracion": 1.1
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "vuelo",
+    "palabra": "sí.",
+    "mas": 0.6
+   },
+   "volumen": 0.35,
+   "duracion": 0.6
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cierre"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "queja."
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "queja.",
+    "mas": 0.55
+   },
+   "volumen": 0.45
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "queja.",
+    "mas": 0.95
+   },
+   "volumen": 0.7,
+   "duracion": 0.4
+  }
+ ]
+}

@@ -153,7 +153,8 @@
    ],
    "cierra": [
     "L3"
-   ]
+   ],
+   "pausa": 1.7
   },
   {
    "tipo": "cierre",
@@ -164,5 +165,7 @@
     "queja."
    ]
   }
- ]
+ ],
+ "plantilla": "Cien",
+ "cola": 0.6
 }

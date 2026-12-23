@@ -1,6 +1,7 @@
 # E138 · Esto era un arnés (antes «Tu calentamiento era imposible»)
 
-**Estado: puerta 1. Arranque C elegido (23-dic 17:09); guion v2 y hoja `contraste.jpg` esperando el OK. No hay escenas construidas, solo hojas de dibujos.**
+**Estado: aprobada (arranque C, guion v2). Borrador sin voz renderizado el 23-dic 17:50 (46,8 s, 2 rondas), esperando el OK de la puerta 2.**
+OK de Andrés (puerta 1): 2026-12-23 17:21 («ok» al guion v2, para construir escenas y hacer el borrador sin voz)
 
 ## Opinión: ¿se sostiene?
 **Sí, pero no como estaba escrita.** Tal cual acaba en lección de historia. Tres cosas de la idea no aguantan:
@@ -93,11 +94,13 @@ Skip 28–36 % · seguidores 1–3/1K. Sería buen resultado por envíos, no por
 ## Decisiones de Andrés
 - 23-dic 16:29: con dudas, «darle una vuelta». 23-dic 16:42: idea, desarrollo y envío de este chat; si acaba siendo lección de historia, no vale; sin fuente del equipo de los años veinte no se afirma; no animar a escalar sin equipo; la voz de Danny la pasa él; parar en la puerta 1.
 - 23-dic 17:09: «Vamos a por el C», pero lo importante es enseñar bien el contraste antes/ahora y dibujar bien los materiales; merece la pena el asegurador («mira a ver»); que se considere qué tipo de escalada se hacía en 1926 → guion v2 y `contraste.jpg`.
-- Falta: el OK al guion v2.
+- 23-dic 17:21: «ok» al guion v2. No dijo nada en contra de «tú chapas casi los mismos en veinticinco»; se le vuelve a preguntar en el borrador.
 
 ## Contexto para quien produzca
 - Materiales, asegurador y paredes: `Materiales.tsx`, `Asegurar.tsx`, `Contraste.tsx` (hoja: `HojaContraste`).
 - Dibujo: `src/historias/Cien/` (`Cuerpo.tsx` = los dos escaladores, con cada pieza intercambiable; `Cabo.tsx` = cáñamo, bulín, clavo, exprés; `Muro.tsx` = pared y pie en primer plano). Hoja: `npx remotion still src/index.ts HojaCien out/cien.png --gl=swangle`.
+- **Escenas (borrador, 23-dic):** `index.tsx` (plantilla `Cien`), `Esc1.tsx` (gancho → pregunta), `Esc2.tsx` (pares), `Esc3.tsx` (pared → cierre), `comun.tsx` (`Barrido` = la línea, `Vivo` = cuerpo que se mueve con manos y pies fijos). La roca es una imagen fija (`public/piezas/cien-roca.jpg`, se rehace con `RocaCien`). Las escenas van ancladas a palabras: con la voz de Danny se recolocan solas.
+- Al pasar la voz: quitar `<break time="1.7s" />` si ElevenLabs lo recorta y comprobar que quedan ~1,7 s tras «Tú, sí» para el vuelo.
 - Por pulir: repasar el bulín con una foto real; el pie de hoy es el mismo dibujo que el de Villena (cambiarle el color).
 - Evitar: tono de museo, fechas en voz (solo 1926), figuras pequeñas, enseñar la caída del de 1926.
 - La voz la pasa Andrés: no usar la API.

@@ -1,13 +1,17 @@
 // E138 · pared de dolomía al sol (de frente y de lado) con torres al fondo. Mundo en px; `cam` = centro y zoom.
-import React from "react";
+import React, { useId } from "react";
+import { Img, staticFile } from "remotion";
 import { CAN, CANS, T } from "./Cabo";
 export type Cam = { x: number; y: number; z: number };
 const az = (i: number, k: number) => { const v = Math.sin(i * 12.99 + k * 78.2) * 43758.5; return v - Math.floor(v); };
 export const Defs = () => (<defs>
   <linearGradient id="ci-c" x2="0" y2="1"><stop stopColor="#4C9AD4" /><stop offset=".7" stopColor="#BFE1F0" /><stop offset="1" stopColor="#F4E6CC" /></linearGradient>
-  <linearGradient id="ci-r" x2="1" y2=".25"><stop stopColor="#EFE4D2" /><stop offset=".45" stopColor="#DDD0BF" /><stop offset="1" stopColor="#BDB0A6" /></linearGradient>
-  <filter id="ci-tex" x="0" y="0" width="100%" height="100%"><feTurbulence type="turbulence" baseFrequency=".0021 .0034" numOctaves={3} seed={23} result="n" /><feDiffuseLighting in="n" surfaceScale={260} lightingColor="#fff" result="l"><feDistantLight azimuth={235} elevation={48} /></feDiffuseLighting><feGaussianBlur in="l" stdDeviation="2.6" result="l" /><feComponentTransfer in="l" result="c"><feFuncR type="discrete" tableValues=".6 .6 .74 .88 1 1" /><feFuncG type="discrete" tableValues=".56 .56 .71 .86 1 1" /><feFuncB type="discrete" tableValues=".63 .63 .75 .87 1 1" /></feComponentTransfer></filter>
 </defs>);
+const ROCA = staticFile("piezas/cien-roca.jpg");
+/** La roca ya pintada (Textura.tsx): cubre x −1600…2100, y −1700…8300 (la mitad de abajo, en espejo). */
+export const Roca: React.FC = () => <><image href={ROCA} x={-1600} y={-1700} width={3700} height={5000} preserveAspectRatio="none" /><image href={ROCA} x={-1600} y={-1700} width={3700} height={5000} preserveAspectRatio="none" transform="translate(0 6598) scale(1 -1)" /><image href={ROCA} x={-1600} y={-1700} width={3700} height={5000} preserveAspectRatio="none" transform="translate(0 -3398) scale(1 -1)" /></>;
+/** Asegura que la imagen está cargada antes de fotografiar. */
+export const Precarga: React.FC = () => <Img src={ROCA} style={{ position: "absolute", width: 1, height: 1, opacity: 0 }} />;
 /** Torres de los Dolomitas y bosque, muy abajo. */
 export const Fondo: React.FC<{ d?: number }> = ({ d = 0 }) => (<g>
   <rect width={1080} height={1920} fill="url(#ci-c)" />
@@ -20,14 +24,13 @@ export const Fondo: React.FC<{ d?: number }> = ({ d = 0 }) => (<g>
 export const Canto: React.FC<{ x: number; y: number; a?: number; s?: number }> = ({ x, y, a = 60, s = 0 }) => (<g transform={`translate(${x} ${y}) rotate(${s})`} strokeLinejoin="round">
   <path d={`M${-a} 6 Q${-a * 0.5} 44 0 40 Q${a * 0.7} 40 ${a} 8 Z`} fill="#4B3B47" opacity={0.6} /><path d={`M${-a - 8} 2 Q${-a * 0.7} -13 ${-a * 0.1} -9 Q${a * 0.6} -13 ${a + 8} 0 Q${a * 0.7} 25 ${a * 0.1} 20 Q${-a * 0.6} 27 ${-a - 8} 2 Z`} fill="#FFF3DD" stroke="#6E5A5A" strokeWidth={5} /><path d={`M${-a * 0.7} 6 Q0 -2 ${a * 0.7} 5`} stroke="#fff" strokeWidth={5} opacity={0.75} fill="none" strokeLinecap="round" /></g>);
 /** Pared de frente. `borde` = x del canto de la pared (a la derecha se ve el vacío). */
-export const Muro: React.FC<{ cam: Cam; borde?: number; grieta?: number; cielo?: number; children?: React.ReactNode }> = ({ cam, borde = 2000, grieta, cielo = 0, children }) => {
-  const b = Array.from({ length: 34 }, (_, i) => [borde + (az(i, 3) - 0.5) * 80, -1700 + i * 150] as const), id = `ci-${Math.round(borde)}-${Math.round(cam.x + cam.y)}`;
+export const Muro: React.FC<{ cam: Cam; borde?: number; grieta?: number; cielo?: number; giro?: number; children?: React.ReactNode }> = ({ cam, borde = 2000, grieta, cielo = 0, giro = 0, children }) => {
+  const b = Array.from({ length: 56 }, (_, i) => [borde + (az(i, 3) - 0.5) * 80, -1700 + i * 150] as const), id = "ci" + useId().replace(/[^a-zA-Z0-9]/g, "");
   return (<svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}><Defs />{borde < 1900 && <Fondo d={cielo} />}
-    <g transform={`translate(540 960) scale(${cam.z}) translate(${-cam.x} ${-cam.y})`}>
-      <clipPath id={id}><path d={`M-1600 -1700 L${b.map((p) => p.join(" ")).join(" L")} L-1600 3300 Z`} /></clipPath>
-      <g clipPath={`url(#${id})`}><rect x={-1600} y={-1700} width={3700} height={5000} fill="url(#ci-r)" /><rect x={-1600} y={-1700} width={3700} height={5000} filter="url(#ci-tex)" style={{ mixBlendMode: "multiply" }} />
-        {Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${-1300 + i * 330} -1700 q${(az(i, 5) - 0.5) * 260} 900 ${(az(i, 6) - 0.5) * 120} 1800 t${(az(i, 7) - 0.5) * 160} 3200`} stroke={i % 2 ? "#5E6675" : "#D98A4A"} strokeWidth={60 + az(i, 8) * 90} opacity={i % 2 ? 0.1 : 0.2} fill="none" />)}
-        {grieta !== undefined && (() => { const g = Array.from({ length: 26 }, (_, i) => [grieta + (az(i, 9) - 0.5) * 34, -1700 + i * 200, 13 + az(i, 10) * 13]); return <g><path d={`M${g.map((q) => `${q[0] - q[2]} ${q[1]}`).join(" L")} L${[...g].reverse().map((q) => `${q[0] + q[2]} ${q[1]}`).join(" L")} Z`} fill="#33262B" /><path d={`M${g.map((q) => `${q[0] + q[2] + 5} ${q[1]}`).join(" L")}`} stroke="#F6E2C4" strokeWidth={9} fill="none" opacity={0.8} /></g>; })()}
+    <g transform={`translate(540 960) rotate(${giro}) scale(${cam.z}) translate(${-cam.x} ${-cam.y})`}>
+      <clipPath id={id}><path d={`M-1600 -6000 L${borde} -6000 L${b.map((p) => p.join(" ")).join(" L")} L-1600 8300 Z`} /></clipPath>
+      <g clipPath={`url(#${id})`}><Roca />
+        {grieta !== undefined && (() => { const g = Array.from({ length: 48 }, (_, i) => [grieta + (az(i, 9) - 0.5) * 34, -1700 + i * 200, 13 + az(i, 10) * 13]); return <g><path d={`M${g.map((q) => `${q[0] - q[2]} ${q[1]}`).join(" L")} L${[...g].reverse().map((q) => `${q[0] + q[2]} ${q[1]}`).join(" L")} Z`} fill="#33262B" /><path d={`M${g.map((q) => `${q[0] + q[2] + 5} ${q[1]}`).join(" L")}`} stroke="#F6E2C4" strokeWidth={9} fill="none" opacity={0.8} /></g>; })()}
         {borde < 1900 && <path d={`M${b.map((p) => `${p[0] - 46} ${p[1]}`).join(" L")} L${[...b].reverse().map((p) => p.join(" ")).join(" L")} Z`} fill="#5D3F48" opacity={0.45} />}</g>
       {children}
     </g></svg>);
@@ -46,8 +49,8 @@ export const PieGrande: React.FC<{ nuevo?: boolean; ang?: number; pan?: string }
   </g>);
 };
 /** Pared de lado (derecha) con un canto pequeño en (0, 0). */
-export const Lado: React.FC<{ children?: React.ReactNode; marcas?: number }> = ({ children, marcas = 0 }) => (<svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}><Defs /><Fondo d={330} />
-  <g transform="translate(790 1290)"><clipPath id="ci-lado"><path d="M90 -1400 L60 -900 L100 -600 L56 -300 L70 -60 L-66 -4 L-84 26 L-20 66 L40 92 L70 300 L30 640 L60 900 H500 V-1400 Z" /></clipPath>
-    <g clipPath="url(#ci-lado)"><rect x={-100} y={-1400} width={700} height={2400} fill="url(#ci-r)" /><rect x={-100} y={-1400} width={700} height={2400} filter="url(#ci-tex)" style={{ mixBlendMode: "multiply" }} /><path d="M-84 26 L-20 66 L40 92 L70 300 L160 300 L130 60 L20 30 Z" fill="#5D3F48" opacity={0.5} /></g>
+export const Lado: React.FC<{ children?: React.ReactNode; marcas?: number; z?: number }> = ({ children, marcas = 0, z = 1 }) => (<svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0 }}><Defs /><Fondo d={330} />
+  <g transform={`translate(${540 + 250 * z} ${1000 + 290 * z}) scale(${z})`}><clipPath id="ci-lado"><path d="M90 -1400 L60 -900 L100 -600 L56 -300 L70 -60 L-66 -4 L-84 26 L-20 66 L40 92 L70 300 L30 640 L60 900 H500 V-1400 Z" /></clipPath>
+    <g clipPath="url(#ci-lado)"><g transform="translate(300 0)"><Roca /></g><path d="M-84 26 L-20 66 L40 92 L70 300 L160 300 L130 60 L20 30 Z" fill="#5D3F48" opacity={0.5} /></g>
     <path d="M90 -1400 L60 -900 L100 -600 L56 -300 L70 -60 L-66 -4 L-84 26 L-20 66 L40 92 L70 300 L30 640 L60 900" stroke="#5A3D3A" strokeWidth={9} fill="none" strokeLinejoin="round" /><path d="M66 -58 L-64 -6 L-82 26 L-20 64 L38 90 Z" fill="#FFF3DD" opacity={0.92} /><path d="M66 -58 L-64 -6 L-82 26" stroke="#fff" strokeWidth={9} fill="none" strokeLinecap="round" /><path d="M66 -58 L-66 -4 L-84 26 L-20 66 L40 92" stroke="#5A3D3A" strokeWidth={9} fill="none" strokeLinejoin="round" />
     {children}{marcas > 0 && Array.from({ length: 14 }, (_, i) => <circle key={i} cx={-70 - az(i, 1) * 190} cy={40 + az(i, 2) * 330 * marcas} r={6 + az(i, 3) * 13} fill={i % 2 ? "#E7CBA6" : "#A98468"} stroke={T} strokeWidth={4} />)}</g></svg>);

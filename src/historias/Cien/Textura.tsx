@@ -1,0 +1,8 @@
+// E138 · genera UNA vez la textura de la roca (public/piezas/cien-roca.jpg). `npx remotion still src/index.ts RocaCien …`. En las escenas se usa la imagen.
+import React from "react";
+const az = (i: number, k: number) => { const v = Math.sin(i * 12.99 + k * 78.2) * 43758.5; return v - Math.floor(v); };
+export const RocaCien: React.FC = () => (<svg viewBox="-1600 -1700 3700 5000" width={2220} height={3000}><defs>
+  <linearGradient id="r" x2="1" y2=".25"><stop stopColor="#EFE4D2" /><stop offset=".45" stopColor="#DDD0BF" /><stop offset="1" stopColor="#BDB0A6" /></linearGradient>
+  <filter id="t" x="0" y="0" width="100%" height="100%"><feTurbulence type="turbulence" baseFrequency=".0021 .0034" numOctaves={3} seed={23} result="n" /><feDiffuseLighting in="n" surfaceScale={260} lightingColor="#fff" result="l"><feDistantLight azimuth={235} elevation={48} /></feDiffuseLighting><feGaussianBlur in="l" stdDeviation="2.6" result="l" /><feComponentTransfer in="l"><feFuncR type="discrete" tableValues=".6 .6 .74 .88 1 1" /><feFuncG type="discrete" tableValues=".56 .56 .71 .86 1 1" /><feFuncB type="discrete" tableValues=".63 .63 .75 .87 1 1" /></feComponentTransfer></filter></defs>
+  <rect x={-1600} y={-1700} width={3700} height={5000} fill="url(#r)" /><rect x={-1600} y={-1700} width={3700} height={5000} filter="url(#t)" style={{ mixBlendMode: "multiply" }} />
+  {Array.from({ length: 9 }, (_, i) => <path key={i} d={`M${-1300 + i * 330} -1700 q${(az(i, 5) - 0.5) * 260} 900 ${(az(i, 6) - 0.5) * 120} 1800 t${(az(i, 7) - 0.5) * 160} 3200`} stroke={i % 2 ? "#5E6675" : "#D98A4A"} strokeWidth={60 + az(i, 8) * 90} opacity={i % 2 ? 0.1 : 0.2} fill="none" />)}</svg>);
