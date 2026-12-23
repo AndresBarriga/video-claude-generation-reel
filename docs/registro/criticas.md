@@ -90,3 +90,4 @@ _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ign
 | 22-dic | E125 Cinco presas | propuesta v2 | F0 ambiguo: mano grande o escaladora entera con colchoneta | sin obligatorias; 2 convienen (segundo gancho, voz pulgar) → aplicadas |
 | 2026-12-22 | E127 La presa que gira | propuesta v1 | mano tapa tornillo: no se ve que gira | (oblig.) F0: tornillo y llave visibles junto a la mano — aplicado |
 | 2026-12-23 | E128 La culpa es de un árbol | propuesta v1 | 1.ª frase con grados: no escalador no sabe qué pasa | (oblig.) decir «vía equivocada» — aplicado en el s 2; la 1.ª frase la decide Andrés |
+| 23-dic | E130 El friend | propuesta v1 | friend diminuto y cinta tapada: no se ve que cuelga | (oblig.) F0 colgada de verdad; gatillo solo sin carga → aplicadas |

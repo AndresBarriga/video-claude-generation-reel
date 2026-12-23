@@ -1,0 +1,375 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "cierre",
+    "final": true
+   },
+   "volumen": 0.1,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.8
+   ]
+  },
+  {
+   "nombre": "viento",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "cierre",
+    "final": true
+   },
+   "volumen": 0.16,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.4
+   ]
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "clavo,",
+    "mas": -0.2
+   },
+   "volumen": 0.35
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "ya",
+    "mas": -0.1
+   },
+   "volumen": 0.7
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "Sueltas",
+    "mas": 0.2
+   },
+   "volumen": 0.3
+  },
+  {
+   "nombre": "crujido",
+   "inicio": {
+    "escena": "logica",
+    "mas": 0.45
+   },
+   "volumen": 0.9,
+   "duracion": 1.0,
+   "fundido": [
+    0.02,
+    0.3
+   ]
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "logica",
+    "mas": 0.48
+   },
+   "volumen": 0.35,
+   "duracion": 0.8
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "logica",
+    "palabra": "arrancar.",
+    "mas": -0.2
+   },
+   "volumen": 0.45
+  },
+  {
+   "nombre": "crujido",
+   "inicio": {
+    "escena": "logica",
+    "palabra": "tiras,",
+    "mas": 0
+   },
+   "volumen": 0.8,
+   "duracion": 0.7,
+   "fundido": [
+    0.02,
+    0.2
+   ]
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "logica",
+    "palabra": "aprieta.",
+    "mas": -0.35
+   },
+   "duracion": 0.3
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "logica",
+    "palabra": "aprieta.",
+    "mas": 0
+   },
+   "volumen": 0.6,
+   "duracion": 1.0,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "crujido",
+   "inicio": {
+    "escena": "dentro",
+    "palabra": "baja",
+    "mas": 0
+   },
+   "volumen": 0.6,
+   "duracion": 0.9,
+   "fundido": [
+    0.05,
+    0.2
+   ]
+  },
+  {
+   "nombre": "bisagra",
+   "inicio": {
+    "escena": "dentro",
+    "palabra": "girar.",
+    "mas": -0.3
+   },
+   "volumen": 0.35,
+   "duracion": 0.8,
+   "fundido": [
+    0.05,
+    0.2
+   ]
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "dentro",
+    "palabra": "abren.",
+    "mas": 0
+   },
+   "volumen": 0.4,
+   "duracion": 0.8
+  },
+  {
+   "nombre": "bisagra",
+   "inicio": {
+    "escena": "escalera",
+    "palabra": "patas",
+    "mas": 0.1
+   },
+   "volumen": 0.5,
+   "duracion": 0.8,
+   "fundido": [
+    0.03,
+    0.2
+   ]
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "escalera",
+    "palabra": "aquí",
+    "mas": 0.1
+   },
+   "volumen": 0.6,
+   "duracion": 1.0
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "escalera",
+    "palabra": "pueden.",
+    "mas": 0
+   },
+   "volumen": 0.35,
+   "duracion": 0.6
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "cifra",
+    "palabra": "empujan.",
+    "mas": 0
+   },
+   "volumen": 0.55,
+   "duracion": 1.0
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "cifra",
+    "palabra": "ochenta",
+    "mas": 0
+   },
+   "volumen": 0.4
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cifra",
+    "palabra": "ciento",
+    "mas": 0
+   },
+   "volumen": 0.35
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "cifra",
+    "palabra": "cada",
+    "mas": 0
+   },
+   "volumen": 0.4
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "cifra",
+    "palabra": "doble.",
+    "mas": 0
+   },
+   "volumen": 0.4,
+   "duracion": 0.8
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "dedos",
+    "palabra": "quitas",
+    "mas": 0
+   },
+   "volumen": 0.3
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "dedos",
+    "palabra": "cierra,",
+    "mas": 0
+   },
+   "volumen": 0.8
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "dedos",
+    "palabra": "sale.",
+    "mas": 0
+   },
+   "volumen": 0.55
+  },
+  {
+   "nombre": "crujido",
+   "inicio": {
+    "escena": "roca",
+    "palabra": "aguanta",
+    "mas": 0
+   },
+   "volumen": 0.4,
+   "duracion": 0.8,
+   "fundido": [
+    0.05,
+    0.2
+   ]
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "roca",
+    "palabra": "Mojada",
+    "mas": 0
+   },
+   "volumen": 0.7,
+   "duracion": 0.7
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "roca",
+    "palabra": "suelta,",
+    "mas": 0
+   },
+   "volumen": 0.9,
+   "duracion": 1.6
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "roca",
+    "palabra": "suelta,",
+    "mas": 0.3
+   },
+   "volumen": 0.4
+  },
+  {
+   "nombre": "crujido",
+   "inicio": {
+    "escena": "cierre"
+   },
+   "volumen": 0.35,
+   "duracion": 1.2,
+   "fundido": [
+    0.1,
+    0.3
+   ]
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "ver",
+    "mas": 0
+   },
+   "volumen": 0.3
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "escalera",
+    "palabra": "escalera",
+    "mas": 0.3
+   },
+   "volumen": 0.22
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "escalera",
+    "palabra": "tijera:",
+    "mas": 0.05
+   },
+   "volumen": 0.22
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "escalera",
+    "palabra": "tijera:",
+    "mas": 0.32
+   },
+   "volumen": 0.22
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "escalera",
+    "palabra": "subes,",
+    "mas": -0.05
+   },
+   "volumen": 0.22
+  }
+ ]
+}
