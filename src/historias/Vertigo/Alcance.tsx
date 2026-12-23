@@ -40,11 +40,12 @@ const Gemelas: React.FC<{ f: number; cree: number; menos: number; llega: number;
     <Panel f={f} y={YB} t={ELLA} m mano={m2}>{(c) => <><Marca c={c} y={YB + ALTO + .1} col="#5FD39A" dash o={baja * .75} fin={470} />{cae < .5 ? <Marca c={c} y={YB + marca + .1} col={AM} dash t={baja > .5 ? ["CREE", "MENOS"] : ["CREE"]} o={pop(f, cree)} fin={470} /> : <Marca c={c} y={YB + BAJO + .1} col={RO} t={["LLEGA", "MENOS"]} o={1} fin={470} />}</>}</Panel>
     <rect x={535} width={10} height={1920} fill={T} />{pie("ABAJO", 267, "#2F8F8B")}{pie("ARRIBA", 812, AM)}</Base>;
 };
+const FUENTE = "Rocódromo · Pijpers et al., 2006";
 export const Brazo: React.FC<P> = ({ en }) => {
   const f = useCurrentFrame(), a = en("En") - 1, b = en("Arriba", 2) - 2;
   if (f < a) return <NoLlega f={f} />;
-  if (f < b) return <MismasPresas f={f - a} a={en("mismas") - a} ab={en("abajo") - a - 2} ar={en("arriba") - a - 2} />;
-  return <AbsoluteFill><Gemelas f={f - b} cree={en("creía") - b - 2} menos={en("menos") - b} llega={en("llegaba", 2) - b} menos2={en("menos", 2) - b + 4} /><Ficha t="Pijpers et al., 2006" o={tr(f, b + 10, 10)} y={1512} /></AbsoluteFill>;
+  if (f < b) return <AbsoluteFill><MismasPresas f={f - a} a={en("mismas") - a} ab={en("abajo") - a - 2} ar={en("arriba") - a - 2} /><Ficha t={FUENTE} o={tr(f, a + 6, 8)} y={1540} izq={44} /></AbsoluteFill>;
+  return <AbsoluteFill><Gemelas f={f - b} cree={en("creía") - b - 2} menos={en("menos") - b} llega={en("llegaba", 2) - b} menos2={en("menos", 2) - b + 4} /><Ficha t={FUENTE} o={1} y={1512} /></AbsoluteFill>;
 };
 /* ---- el siguiente pie ---- */
 const H0 = 8, PI2: V = [-.62, -.42, -.24], PD2: V = [.33, -.2, -.24];
