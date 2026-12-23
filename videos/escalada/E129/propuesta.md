@@ -1,6 +1,6 @@
 # E129 · Este mosquetón se abre solo
 
-**Estado: propuesta. Arranque A elegido; falta el OK de Andrés al guion (puerta 1).**
+**Estado: APARCADA (23-dic, Andrés). No producir.** Es verdad pero raro: solo probado con nudo dinámico y rosca; la mayoría baja con aparato, y «se abre solo» sonaría exagerado.
 
 ## Opinión
 Buena: una cosa que parece cerrada y no lo está, una sola causa y se ve ocurrir. Riesgo: el nudo dinámico no lo usa todo el mundo; se resuelve enseñando el mecanismo antes de nombrarlo. «Solo» es lo que parece: la respuesta es que lo abre la cuerda.
@@ -60,6 +60,8 @@ Skip 33–43 % · seguidores 2–5/1K.
 - 23-dic 10:04: una sola causa que se vea ocurrir, sin lista de consejos; datos comprobados con el fabricante; tres arranques dibujados antes de escribir.
 - 23-dic 10:10: «El A, solo si está muy bien verificado». Se buscó más antes de escribir (abajo).
 - Descartados: B y C.
+- 23-dic 10:16: «no sé si esto es tan común»; no puede grabar la prueba del sentido de giro.
+- 23-dic 11:22: aparcada. También descartado «el mosquetón que gira y queda de lado»: E94 ya da ese dato («de través, setecientos») y acaba de salir. Se pasa a «Altos contra bajos» (E131).
 
 ## Contexto para quien produzca
 - Leer `docs/conocimiento/material.md` y `src/historias/Rosca/` (`pieza.ts`: mosquetón, rosca y cuerda en 3D con tinta; `giro` 0–1 = vueltas abiertas, `lado` 1 gatillo / −1 lomo).
