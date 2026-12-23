@@ -1,7 +1,7 @@
 # E141 · Esto te tiene que parar. Y gira. (te cuelgas de siete centímetros)
 
-**Estado: propuesta, pendiente de la puerta 1.** Arranque recomendado: **B, la chapa que gira**. Hoja: `arranques.jpg`.
-La línea de OK de la puerta 1 la pone Andrés; todavía no está.
+**Estado: en producción con el arranque B, la chapa que gira.** Hoja: `arranques.jpg`.
+OK de Andrés (puerta 1): 2026-12-23 17:21 (a la pregunta «¿me das el OK al B, con este texto y este cierre?» responde con la voz de Danny grabada con ese texto completo)
 
 ## Opinión
 Sí, pero no tal como estaba. La imagen de la roca transparente es buena; la idea original era floja por tres cosas:
@@ -95,6 +95,7 @@ Skip 30–38 % · seguidores 1–2,5 por 1.000 vistas. Más que los otros de mat
 ## Decisiones de Andrés
 - 23-dic 16:42: encargo. Pide opinión si es floja; confirmar cifras con fabricante o norma; no decir que todos miden 7 cm; no enseñar a colocar chapas; no repetir Kalymnos ni Mosquetón. La voz de Danny la pasa él. Nada de escenas hasta su OK.
 - 23-dic 17:06, viendo la primera hoja: «así de primeras me gusta más el B». No es el OK de la puerta 1. Vio una versión anterior, que abría con «La chapa gira». Después se rehízo con el crítico (abre muy cerca, «Esto te tiene que parar. Y gira») y el guion pasó a girar alrededor de él.
+- 23-dic 17:21: manda la voz de Danny con el texto del B entero, incluido el cierre nuevo («eso aguanta»). Se toma como OK de la puerta 1. Como ya hay voz, el borrador se le enseña con ella; la puerta 3 sigue siendo suya.
 
 ## Contexto para quien produzca
 - **Construido solo para la hoja:** `src/historias/Tornillo/` (`escena3d.ts`: roca, tornillo, chapa, cinta y mano en 3D a escala; `Escena.tsx`: la ventana de roca transparente; `comun.tsx`: mar de nubes, escaladora con arnés, rótulos; `Arranques.tsx`: la hoja). Hoja entera: `npx remotion still src/index.ts HojaTornillo out/tornillo.png --gl=swangle --timeout=500000`. Un fotograma: añadir `--props='{"solo":[1,0]}'` (fila, columna).
@@ -102,7 +103,8 @@ Skip 30–38 % · seguidores 1–2,5 por 1.000 vistas. Más que los otros de mat
 - **No es un arranque en rayos X** (prohibido): se ve roca de día y se abre un círculo.
 - **La chapa solo gira sin peso.** Nunca dibujarla girando con alguien colgado de ella; al soltarse la tuerca, tampoco hay nadie.
 - **Kalymnos ya dijo** que un seguro brillante puede estar roto por dentro. Aquí no se dice «si no tiene óxido, es bueno».
-- **Cierre:** la idea de Andrés era «a quien se cuelga sin mirar la chapa»; se cambió la frase porque el Mosquetón acaba en «a quien chapa sin mirar». La persona es la misma. Pendiente de que él lo confirme.
+- **Cierre:** la idea de Andrés era «a quien se cuelga sin mirar la chapa»; se cambió la frase porque el Mosquetón acaba en «a quien chapa sin mirar». La persona es la misma. Confirmado: grabó la voz así.
 - **Pie:** hay tornillos más largos y otros pegados con resina; en esos no hay tuerca: si se mueven, no te fíes. Avisar a quien equipa la zona.
 - **Cambio en código compartido:** `Tablero/Figura.tsx` tiene una opción nueva, `sinManoA`, apagada por defecto; no cambia «Cuarenta y cinco grados».
-- **Pulir al animar:** cara lateral de la roca (algo vacía en planos generales), nudo de encordamiento visible (`OchoReal`), grosor del arnés.
+- **Mecánica del tornillo (no tocar a ojo):** el cono es ancho en la punta y estrecho junto al cuello; al apretar, viene hacia la tuerca y abre la pieza. La primera versión lo tenía al revés y lo cazó el revisor. `flojo` 1 = sin apretar.
+- **Escenas:** `Gancho`, `Dentro` (dedo y abajo), `Caidas`, `Techo`, `Tuerca`, `Roca`, `Mirar`, `Cierre`. En `pal("…")` se coge la PRIMERA vez que suena la palabra en la escena.

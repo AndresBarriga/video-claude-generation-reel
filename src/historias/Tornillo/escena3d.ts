@@ -60,48 +60,57 @@ const roca = ({ zc, labio, cerca, dentro, atras = -3.6 }) => {
 const M = (geo, c, id) => { const m = new THREE.Mesh(geo, toon(c)); m.userData.id = id; return m; };
 const cil = (r1, r2, x0, x1, c, id, n = 28) => { const m = M(new THREE.CylinderGeometry(r1, r2, x1 - x0, n), c, id); m.rotation.z = Math.PI / 2; m.position.x = (x0 + x1) / 2; return m; }; // r1 en x0… (eje x)
 const AC = "#CBD3DC", AC2 = "#AEB9C6", AMA = "#FFC02E";
-/** Tornillo de expansión: varilla roscada, cuello, pieza que se abre (amarilla) y cono en la punta. `abre` 0–1. */
-export const tornillo = ({ abre = 1, saca = 0, tuerca = 0, sin = false, fuera = false } = {}) => {
-  const g = new THREE.Group(); g.add(cil(0.047, 0.047, -0.17, fuera ? 0 : 0.3, AC, 10)); for (let i = 0; i < (fuera ? 11 : 15); i++) { const t = M(new THREE.TorusGeometry(0.047, 0.0052, 8, 28), AC2, 10); t.rotation.y = Math.PI / 2; t.position.x = -0.163 + i * 0.0155; g.add(t); }
-  if (!fuera) { g.add(cil(0.05, 0.05, 0.12, 0.33, AC, 10), cil(0.038, 0.038, 0.33, 0.45, AC2, 10)); { const c = cil(0.05, 0.036, 0.445, 0.53, AC, 11); g.add(c); }
-  for (let i = 0; i < 3; i++) { const a = 0.05 + 0.012 * abre, pts = [[0.041, 0], [0.05, 0], [0.051 + 0.001 * abre, 0.05], [a, 0.105], [a - 0.012, 0.105], [0.04, 0.05], [0.041, 0]].map(([x, y]) => new THREE.Vector2(x, y)), m = M(new THREE.LatheGeometry(pts, 14, i * 2.094 + 0.12 + 0.5, 1.85), AMA, 12); m.rotation.z = -Math.PI / 2; m.position.x = 0.36; g.add(m); } }
-  if (!sin) { const n = M(new THREE.CylinderGeometry(0.098, 0.098, 0.08, 6), "#DDE3EA", 13); n.rotation.set(0.3, 0, Math.PI / 2); n.position.x = -0.088 - tuerca; g.add(n, cil(0.105, 0.105, -0.047 - tuerca * 0.8, -0.032 - tuerca * 0.8, AC2, 14)); }
-  g.position.x = -saca; return g;
+/** Tornillo de expansión: varilla roscada, cuello fino, pieza que se abre (amarilla) y cono ANCHO EN LA PUNTA (fondo del agujero): al apretar, el cono viene hacia la tuerca,
+ *  se mete en la pieza y la abre. `flojo` 1 = cono aún al fondo; `abre` 0–1 (exagerado para que se vea). */
+export const tornillo = ({ abre = 1, saca = 0, tuerca = 0, sin = false, fuera = false, flojo = 0, tg = 0, cae = null, oxt = 0 } = {}) => {
+  const G0 = new THREE.Group(), g = new THREE.Group(); g.position.x = 0.075 * flojo; G0.add(g); g.add(cil(0.047, 0.047, -0.17, fuera ? 0 : 0.3, AC, 10)); for (let i = 0; i < (fuera ? 11 : 15); i++) { const t = M(new THREE.TorusGeometry(0.047, 0.0052, 8, 28), AC2, 10); t.rotation.y = Math.PI / 2; t.position.x = -0.163 + i * 0.0155; g.add(t); }
+  if (!fuera) { g.add(cil(0.05, 0.05, 0.12, 0.33, AC, 10), cil(0.033, 0.033, 0.33, 0.43, AC2, 10), cil(0.033, 0.056, 0.42, 0.52, "#E6EBF0", 11), cil(0.056, 0.05, 0.52, 0.532, AC2, 11));
+  for (let i = 0; i < 3; i++) { const a = 0.05 + 0.022 * abre, pts = [[0.038, 0], [0.05, 0], [0.051 + 0.003 * abre, 0.05], [a, 0.115], [a - 0.012, 0.115], [0.038 + 0.003 * abre, 0.05], [0.038, 0]].map(([x, y]) => new THREE.Vector2(x, y)), m = M(new THREE.LatheGeometry(pts, 14, i * 2.094 + 0.12 + 0.5, 1.85), AMA, 12); m.rotation.z = -Math.PI / 2; m.position.x = 0.36; G0.add(m); } }
+  if (!sin) { const N = new THREE.Group(), n = M(new THREE.CylinderGeometry(0.098, 0.098, 0.08, 6), oxt ? "#A9673F" : "#DDE3EA", 13); n.rotation.set(0, 0, Math.PI / 2); const gi = new THREE.Group(); gi.add(n); gi.rotation.x = 0.3 + tg; const w = cil(0.105, 0.105, -0.0075, 0.0075, AC2, 14);
+    gi.position.x = -0.088 - tuerca; w.position.x += -0.04 - tuerca * 0.8; N.add(gi, w); if (cae) { N.position.set(cae[0], cae[1], 0); gi.rotation.z = cae[2]; w.rotation.z += cae[2] * 0.6; w.position.y -= Math.abs(cae[1]) * 0.12; } G0.add(N); }
+  G0.position.x = -saca; return G0;
 };
 /** Chapa genérica: placa contra la roca y oreja doblada a 90° con el ojo. `giro` en grados alrededor del tornillo. */
-const chapa = (giro = 0, hueco = 0) => {
+const chapa = (giro = 0, hueco = 0, cae = null, oxido = 0) => {
+  const col = (c) => (oxido ? "#" + new THREE.Color(c).lerp(new THREE.Color("#A8562B"), 0.8 * oxido).getHexString() : c);
   const g = new THREE.Group(), p = new THREE.Shape(); p.moveTo(-0.2, -0.16); p.lineTo(-0.2, 0.1); p.quadraticCurveTo(-0.2, 0.19, -0.1, 0.19); p.lineTo(0.08, 0.19); p.quadraticCurveTo(0.17, 0.19, 0.17, 0.1); p.lineTo(0.17, -0.12); p.quadraticCurveTo(0.17, -0.2, 0.08, -0.22); p.lineTo(-0.2, -0.3); const h = new THREE.Path(); h.absarc(0, 0, 0.056, 0, Math.PI * 2, false); p.holes.push(h);
-  const b = M(new THREE.ExtrudeGeometry(p, { depth: 0.026, bevelEnabled: true, bevelSize: 0.006, bevelThickness: 0.005, bevelSegments: 2 }), "#8FA0B4", 15); b.rotation.y = -Math.PI / 2; b.position.x = -0.004; g.add(b); // (z, y) → plano de la pared
+  const b = M(new THREE.ExtrudeGeometry(p, { depth: 0.026, bevelEnabled: true, bevelSize: 0.006, bevelThickness: 0.005, bevelSegments: 2 }), col("#8FA0B4"), 15); b.rotation.y = -Math.PI / 2; b.position.x = -0.004; g.add(b); // (z, y) → plano de la pared
   const o = new THREE.Shape(); o.moveTo(0, 0.1); o.quadraticCurveTo(-0.1, 0.1, -0.2, 0); o.quadraticCurveTo(-0.46, -0.1, -0.46, -0.3); o.quadraticCurveTo(-0.45, -0.5, -0.26, -0.5); o.quadraticCurveTo(-0.1, -0.5, 0, -0.32); o.closePath(); const e = new THREE.Path(); e.absellipse(-0.265, -0.29, 0.118, 0.132, 0, Math.PI * 2, false, 0); o.holes.push(e);
-  const q = M(new THREE.ExtrudeGeometry(o, { depth: 0.026, bevelEnabled: true, bevelSize: 0.008, bevelThickness: 0.006, bevelSegments: 2 }), "#A3B3C6", 16); q.position.z = -0.222; g.add(q);
-  g.rotation.x = giro * G; g.position.x = -hueco; return g;
+  const q = M(new THREE.ExtrudeGeometry(o, { depth: 0.026, bevelEnabled: true, bevelSize: 0.008, bevelThickness: 0.006, bevelSegments: 2 }), col("#A3B3C6"), 16); q.position.z = -0.222; g.add(q);
+  if (oxido) for (let i = 0; i < 120; i++) { const pl = i % 3 === 0, R = (0.008 + (i % 5) * 0.006) * oxido, tono = i % 4 === 0 ? "#D88A4A" : i % 2 ? "#7A3416" : "#95481F", u = (i * 0.6180339) % 1, v = (i * 0.7548777) % 1, m = M(new THREE.CircleGeometry(R, 9), tono, pl ? 15 : 16);
+    if (pl) { const z = -0.18 + u * 0.32, y = -0.17 + v * 0.33; if (Math.hypot(z, y) < 0.12) continue; m.rotation.y = -Math.PI / 2; m.position.set(-0.0405, y, z); } else { const x = -0.03 - u * 0.4, y = 0.05 - v * 0.52, e = Math.hypot((x + 0.265) / 0.135, (y + 0.29) / 0.15), fu = Math.hypot((x + 0.25) / 0.19, (y + 0.28) / 0.2); if (e < 1 || (fu > 1 && !(x > -0.24 && y < 0.03 && y > -0.36 + (x + 0.24) * 0.2))) continue; m.position.set(x, y, -0.1885); } g.add(m); }
+  g.rotation.x = giro * G; g.position.x = -hueco; if (cae) { g.position.x += cae[0]; g.position.y += cae[1]; g.rotation.z = cae[2]; } return g;
 };
 const OJO = [-0.265, -0.37, -0.21];
 const aro = (x, y, z, h, w, c, id) => { const P = [], n = 40; for (let i = 0; i < n; i++) { const a = (i / n) * Math.PI * 2, e = (v) => Math.sign(v) * Math.abs(v) ** 0.72; P.push(new THREE.Vector3(x, y + e(Math.cos(a)) * h / 2, z + e(Math.sin(a)) * w / 2)); } return M(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(P, true), 90, 0.052, 12, true), c, id); };
 /** Cinta exprés que cuelga del ojo de la chapa. `larga` = hasta el arnés. */
-const cinta = () => { const g = new THREE.Group(), [x, y, z] = OJO; g.add(aro(x, y - 0.49, z, 0.98, 0.56, "#E3E8EE", 20), aro(x, y - 2.33, z, 0.98, 0.56, "#E3E8EE", 23)); const c = M(new THREE.BoxGeometry(0.05, 1.02, 0.17), "#12A594", 21); c.position.set(x, y - 1.41, z); g.add(c); for (const d of [0.98, 1.84]) { const t = M(new THREE.BoxGeometry(0.08, 0.16, 0.2), "#0B7F72", 22); t.position.set(x, y - d, z); g.add(t); } return g; };
+const cinta = (pend = 0) => { const p = new THREE.Group(), g = new THREE.Group(), [x, y, z] = [0, 0, 0]; p.add(g); p.position.set(...OJO); p.rotation.z = pend * G; g.add(aro(x, y - 0.49, z, 0.98, 0.56, "#E3E8EE", 20), aro(x, y - 2.33, z, 0.98, 0.56, "#E3E8EE", 23)); const c = M(new THREE.BoxGeometry(0.05, 1.02, 0.17), "#12A594", 21); c.position.set(x, y - 1.41, z); g.add(c); for (const d of [0.98, 1.84]) { const t = M(new THREE.BoxGeometry(0.08, 0.16, 0.2), "#0B7F72", 22); t.position.set(x, y - d, z); g.add(t); } return p; };
 export const ENGANCHE = [OJO[0], OJO[1] - 2.7, OJO[2]];
+/** Fondo del mosquetón de abajo con la cinta girada `pend` grados. */
+export const engancheEn = (pend = 0) => [OJO[0] + 2.7 * Math.sin(pend * G), OJO[1] - 2.7 * Math.cos(pend * G), OJO[2]];
+/** Punto de la chapa (x, y, z locales) con giro `th`. */
+export const enChapa = (th, x = -0.27, y = -0.3, z = -0.21) => [x, y * Math.cos(th * G) - z * Math.sin(th * G), y * Math.sin(th * G) + z * Math.cos(th * G)];
 /* ---- la mano: índice estirado hacia +x, dorso a cámara, pulgar arriba ---- */
 const uña = (d) => d === "thumb" ? new THREE.Vector3(-0.55, -0.1, 0.8) : new THREE.Vector3(0, 0, 1);
 const poses = {};
 const ponMano = (g, { pos, rot, tipo }, piel, manga) => {
   const H4 = new THREE.Matrix4().compose(V(pos), new THREE.Quaternion().setFromEuler(new THREE.Euler(rot[0] * G, rot[1] * G, rot[2] * G, "ZYX")), new THREE.Vector3(1, 1, 1)), k = tipo;
-  if (!poses[k]) { const q = { index: [4, 5, 3, 0], middle: [74, 92, 50, 0], ring: [80, 94, 52, 0], pinky: [84, 92, 52, 2], thumb: [6, 10, 10, 14] }; if (tipo === "sujeta") q.thumb = [26, 34, 26, 34]; if (tipo === "empuja") q.thumb = [14, 26, 24, 30]; poses[k] = q; }
+  if (!poses[k]) { const q = { index: [4, 5, 3, 0], middle: [74, 92, 50, 0], ring: [80, 94, 52, 0], pinky: [84, 92, 52, 2], thumb: [6, 10, 10, 14] }; if (tipo === "sujeta") q.thumb = [26, 34, 26, 34]; if (tipo === "empuja") q.thumb = [14, 26, 24, 30]; if (tipo === "puno") { q.index = [78, 96, 52, 0]; q.thumb = [34, 44, 34, 44]; } poses[k] = q; }
   const q = poses[k], Mt = mano.fk(q); let m = mano.geo(Mt); m.applyMatrix4(H4); m = LoopSubdivision.modify(m, 1, { split: false, uvSmooth: false, preserveEdges: false, flatOnly: false }); m = mergeVertices(new THREE.BufferGeometry().setAttribute("position", m.attributes.position), 1e-4); m.computeVertexNormals(); g.add(M(m, piel, 30));
   const R3 = new THREE.Matrix4().extractRotation(H4), pts = [[0, 0, 0], [0, -0.8, 0.02], [0, -2.2, 0.0], [0, -4.8, -0.1]].map((p) => V(p).applyMatrix4(H4)), cu = new THREE.CatmullRomCurve3(pts), br = new THREE.TubeGeometry(cu, 40, 1, 28), P = br.attributes.position, N = 29, zz = new THREE.Vector3(0, 0, 1).applyMatrix4(R3);
   for (let i = 0; i <= 40; i++) { const c = cu.getPointAt(i / 40), t = i / 40, a = 0.31 + 0.16 * ss(0, 0.6, t), b = 0.22 + 0.17 * ss(0, 0.6, t); for (let j = 0; j < N; j++) { const n = i * N + j, d = new THREE.Vector3(P.getX(n), P.getY(n), P.getZ(n)).sub(c), dz = d.dot(zz); d.addScaledVector(zz, -dz).multiplyScalar(a).addScaledVector(zz, dz * b); P.setXYZ(n, c.x + d.x, c.y + d.y, c.z + d.z); } } br.computeVertexNormals(); g.add(M(br, piel, 30));
   g.add(M(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([0.24, 0.5, 0.75, 1].map((t) => cu.getPointAt(t))), 24, 0.5, 28), manga, 31));
   for (const f of ["index", "thumb"]) { const ch = mano.cadena(f), A = mano.hueso[ch[2]], B = mano.hueso[ch[3]], y = B.clone().sub(A).normalize(), n = uña(f); n.addScaledVector(y, -n.dot(y)).normalize(); const x = y.clone().cross(n), Rr = f === "thumb" ? 0.09 : 0.075, C = A.clone().lerp(B, f === "thumb" ? 0.8 : 0.72).addScaledVector(n, Rr * 0.72), e = M(new THREE.SphereGeometry(1, 16, 12), "#F6D3BA", 32); e.matrixAutoUpdate = false; e.matrix.copy(H4).multiply(Mt[ch[2]]).multiply(new THREE.Matrix4().makeBasis(x, y, n).setPosition(C)).multiply(new THREE.Matrix4().makeScale(Rr * 0.72, Rr * 0.95, Rr * 0.35)); g.add(e); }
 };
-const camara = (c) => { const k = new THREE.PerspectiveCamera(c.fov ?? 24, W / H, 0.2, 400); k.position.set(...c.pos); k.lookAt(...c.mira); k.updateMatrixWorld(); return k; };
+const camara = (c) => { const k = new THREE.PerspectiveCamera(c.fov ?? 24, W / H, 0.2, 400); k.position.set(...c.pos); if (c.roll) k.up.set(Math.sin(c.roll * G), Math.cos(c.roll * G), 0); k.lookAt(...c.mira); k.updateMatrixWorld(); return k; };
 /** Cámara por giro (°, desde el frente hacia el vacío), alto de lo que se ve (dm) y centro. */
-export const cam = (giro, alto, mira, pica = 6) => { const d = alto / 2 / Math.tan(12 * G), a = giro * G, p = pica * G; return { pos: [mira[0] - Math.sin(a) * Math.cos(p) * d, mira[1] + Math.sin(p) * d, mira[2] + Math.cos(a) * Math.cos(p) * d], mira }; };
+export const cam = (giro, alto, mira, pica = 6, roll = 0) => { const d = alto / 2 / Math.tan(12 * G), a = giro * G, p = pica * G; return { pos: [mira[0] - Math.sin(a) * Math.cos(p) * d, mira[1] + Math.sin(p) * d, mira[2] + Math.cos(a) * Math.cos(p) * d], mira, roll }; };
 export const proy = (p, c) => { const k = camara(c), v = V(p), d = v.clone().applyMatrix4(k.matrixWorldInverse).z, q = v.project(k); return { x: (q.x + 1) * 540, y: (1 - q.y) * 960, m: 960 / Math.tan(((c.fov ?? 24) / 2) * G) / -d }; };
 /** o: { cam, roca: null | { zc, labio, cerca, dentro }, tornillo, chapa: { giro, hueco }, cinta, mano } */
 export const dibuja = (o) => {
   const s = new THREE.Scene(), g = new THREE.Group(); if (o.roca) s.add(roca(o.roca)); s.add(g);
-  if (o.roca?.dentro) { const h = M(new THREE.PlaneGeometry(0.57, 0.128), "#5B4A36", 3); h.position.set(0.285, 0, 0.004); g.add(h); }
-  if (o.tornillo) { const t = tornillo(o.tornillo); if (o.tornillo.pos) { t.position.set(...o.tornillo.pos); t.rotation.set(...(o.tornillo.rot ?? [0, 0, 0]).map((v) => v * G)); } g.add(t); } if (o.chapa) g.add(chapa(o.chapa.giro, o.chapa.hueco)); if (o.cinta) g.add(cinta()); if (o.mano) ponMano(g, o.mano, o.mano.piel ?? "#C98F66", o.mano.manga ?? "#C8453B");
+  if (o.roca?.dentro) { const h = M(new THREE.PlaneGeometry(0.63, 0.128), "#5B4A36", 3); h.position.set(0.315, 0, 0.004); g.add(h); }
+  if (o.tornillo) { const t = tornillo(o.tornillo); if (o.tornillo.pos) { t.position.set(...o.tornillo.pos); t.rotation.set(...(o.tornillo.rot ?? [0, 0, 0]).map((v) => v * G)); } g.add(t); } if (o.chapa) g.add(chapa(o.chapa.giro, o.chapa.hueco, o.chapa.cae, o.chapa.oxido)); if (o.cinta) g.add(cinta(o.pend)); if (o.mueve) g.position.set(...o.mueve); if (o.mano) ponMano(g, o.mano, o.mano.piel ?? "#C98F66", o.mano.manga ?? "#C8453B");
   s.traverse((m) => { if (m.isMesh) m.castShadow = m.receiveShadow = true; });
   const cerca = o.roca ? o.roca.cerca : (o.escala ?? 1), e = cerca ? 3.4 : 13, K = cerca ? 1.4 : 4; s.add(new THREE.AmbientLight("#cfd8ff", 1.05)); const l = new THREE.DirectionalLight("#fff1dc", 2.4); l.position.set(-3.4 * K, 5.2 * K, 6.4 * K); l.castShadow = true; l.shadow.mapSize.set(2048, 2048); Object.assign(l.shadow.camera, { left: -e, right: e, top: e, bottom: -e, near: 0.5, far: 60 }); l.shadow.radius = 2; l.shadow.bias = -0.0006; l.shadow.normalBias = cerca ? 0.008 : 0.03; s.add(l);
   const C = camara(o.cam), dist = V(o.cam.pos).distanceTo(V(o.cam.mira)); r.setClearColor(0, 0); r.setRenderTarget(t1); r.clear(); r.render(s, C);

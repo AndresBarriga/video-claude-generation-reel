@@ -94,3 +94,4 @@ _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ign
 | 2026-12-23 | E131 Claro, eres alto | propuesta v1 | F0 con figuras pequeñas y palmo diminuto | (oblig.) reescribir frases copiadas de betaclimblab: estudio, cadera, envío → aplicadas |
 | 23-dic | E130 El friend | propuesta v1 | friend diminuto y cinta tapada: no se ve que cuelga | (oblig.) F0 colgada de verdad; gatillo solo sin carga → aplicadas |
 | 2026-12-23 | E141 La chapa que gira | propuesta v1 | chapa diminuta y dedo sin tocarla | (oblig.) F0 grande, 1.ª frase con riesgo; quitar seis personas → aplicadas |
+| 2026-12-23 | E141 La chapa que gira | vídeo terminado | sin fallos en el F0 | (oblig.) cono al revés, cuerda sin atar a la vista, tuerca que reaparece → aplicadas |
