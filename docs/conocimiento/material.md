@@ -20,3 +20,16 @@
 | The Mountaineers, «Almost Toast» | Rápel con dinámico y mano cambiada: se abrió. Lo repitieron y se abrió cerca de la mitad de las veces. Sin heridos | Si la rosca estaba cerrada al empezar; sentido de giro |
 | American Alpine Club, Ouray (Colorado) | Caída de 80 pies (~24 m); la frenó con la cuerda en el brazo; después reprodujo el fallo | Si comprobó la rosca; sentido de giro; nº de pruebas |
 | Climbing (el mismo accidentado) | Bastan unos 15–30 cm de cuerda sobre la rosca | Leído solo en el extracto del buscador: no usar en el vídeo |
+
+## Qué hay detrás de una chapa (E141, verificado 23-dic-2026)
+**Regla:** antes de colgarte, tres cosas: que la chapa no gire, que no haya óxido y que la roca no suene a hueco. Si dudas, sáltatela y avisa. **Por qué:** si gira, la tuerca puede estar floja; si se suelta, la chapa se va detrás.
+| Fuente | Dice | NO dice |
+|---|---|---|
+| Petzl, Coeur Bolt Stainless | 10 mm: 70 mm de largo total, 25 kN hacia abajo, 15 hacia fuera; 12 mm: 85 mm, 25 y 18 kN | Que todos sean así: los hay más largos y pegados con resina |
+| EN 959:2018 / UIAA 123 | ≥ 25 kN hacia abajo; hacia fuera ≥ 15 (UIAA 20); profundidad ≥ 5 diámetros | Lo que aguanta en tu roca (se mide en hormigón) |
+| Petzl, «Forces at work in a real fall» | Caída de 2 m, 80 kg: 2,5 kN en quien cae y 1,5 en quien asegura (≈ 4 en la chapa); la más dura probada, ≈ 6 | La cifra de la chapa (4, 5 y 6 kN) está leída en una web que cita a Petzl, no en la suya; coincide con sumar los dos ramales |
+| bolting.eu | «Media de 6,5 kN» por caída | **De dónde sale: no usar** |
+| DAV, estudio de 2020 (en Bolts 2025, DAV/UIAA) | 148 seguros, 11 zonas; 10 malos: 5 por la roca, 3 por la unión, 2 por el seguro | Que «lo que suele fallar es la roca»: son 10 casos, eran seguros dudosos y ninguno de los cinco de roca era de tuerca |
+| ASCA, «Nuts and Bolts» | En roca dura suele romper antes el acero; en blanda falla la roca | — |
+| Alpine Club of Canada, Fixed Gear | Chapa que gira = tornillo sin tensión; no es insegura por sí sola, pero la tuerca puede estar floja. Si se mueve el tornillo, no fiarse | Con qué frecuencia falla |
+| Black Diamond, «Bolts are always bomber, right?» | Un caso real: tuerca floja, la chapa salió volando en una caída | — |

@@ -1,0 +1,120 @@
+// @ts-nocheck
+// E141 · la roca, el tornillo de expansión y la chapa en 3D a escala real, con la tinta y el color plano de E130. Unidades: dm.
+// La pared mira a −x (el vacío, a la izquierda); el tornillo entra hacia +x en y = 0, z = 0; la cámara mira desde +z.
+// Medidas: M10 × 70 mm en total (Petzl Coeur Bolt 10, Fixe 10 × 70); dentro quedan ~5,3 cm (la norma pide ≥ 5 diámetros = 5 cm).
+import * as THREE from "three";
+import { LoopSubdivision } from "three-subdivide";
+import { mergeVertices } from "three/examples/jsm/utils/BufferGeometryUtils.js";
+import { Mano, apoya } from "../../piezas/mano3d/mano";
+import { fbm, noise } from "../../piezas/mano3d/sdf";
+const W = 1080, H = 1920, G = Math.PI / 180, V = (a) => new THREE.Vector3(...a);
+let r, t1, t2, grad, mano, listo; const cache = {};
+const toon = (c, o = {}) => new THREE.MeshToonMaterial({ color: c, gradientMap: grad, side: 2, ...o });
+export const prepara = async (url) => listo ??= (async () => {
+  const b = await (await fetch(url)).arrayBuffer();
+  r = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true, alpha: true, premultipliedAlpha: false }); r.setSize(W, H, false); r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFShadowMap; r.toneMapping = THREE.NoToneMapping;
+  grad = new THREE.DataTexture(new Uint8Array([84, 84, 84, 158, 208, 246, 255, 255]), 8, 1, THREE.RedFormat); grad.magFilter = grad.minFilter = THREE.LinearFilter; grad.needsUpdate = true;
+  t1 = new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType, samples: 4 }); t2 = new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType, depthTexture: new THREE.DepthTexture(W, H, THREE.FloatType) });
+  mano = new Mano(b);
+})();
+const ss = (a, b, t) => { t = Math.min(1, Math.max(0, (t - a) / (b - a))); return t * t * (3 - 2 * t); };
+/** Perfil de la pared (x, y): recta, o con el labio de un techo 25 cm por debajo del tornillo. */
+const perfil = (labio, paso) => {
+  const P = [], Y1 = 16; const Y0 = labio ? -2.2 : -60;
+  for (let y = Y1; y > Y0; y -= paso) P.push([0, y, -1, 0]);
+  if (labio) { for (let i = 0; i <= 8; i++) { const a = (i / 8) * Math.PI / 2; P.push([0.5 - 0.5 * Math.cos(a), -2.2 - 0.5 * Math.sin(a), -Math.cos(a), -Math.sin(a)]); } for (let x = 0.5 + paso; x < 16; x += paso) P.push([x, -2.7 - x * 0.05, 0, -1]); }
+  return P;
+};
+const relieve = (s, z, y, x, cerca) => { const q = 0.55, d = Math.hypot(y, z), k = ss(0.55, 1.5, d); const bl = Math.floor(noise(s * q + 3, z * q * 1.3 + 9, 2.5) * 5) / 5; return k * ((bl - 0.45) * 0.55 + (fbm(s * 0.9, z * 0.9, 5) - 0.5) * 0.5) + (fbm(s * 5, z * 5, 8) - 0.5) * (cerca ? 0.05 : 0.03) * ss(0.3, 0.7, d); };
+/** Lienzo de roca: manchas suaves abajo, grietas y estratos nítidos encima. `dentro` = corte limpio y claro. */
+const lienzo = (dentro, x0, y0, L, px) => {
+  const k = `t${dentro}${L}`; if (cache[k]) return cache[k];
+  const n = 420, c = document.createElement("canvas"); c.width = c.height = n; const g = c.getContext("2d"), im = g.createImageData(n, n), A = new THREE.Color(), B = new THREE.Color(dentro ? "#CDB896" : "#7F8DA0"), D = new THREE.Color(dentro ? "#F6EAD2" : "#B98E68"), base = dentro ? "#E7D6B8" : "#A9B4C2";
+  for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) { const x = x0 + (i / n) * L, y = y0 + L - (j / n) * L, f = fbm(x * 0.45 + 3, y * 0.6, 4), h = fbm(x * 0.35 + 30, y * 0.16, 7); A.set(base).lerp(B, 0.8 * ss(0.44, 0.56, f)).lerp(D, (dentro ? 0.6 : 0.62) * ss(0.52, 0.6, h)); const o = 4 * (j * n + i), s = A.clone().convertLinearToSRGB(); im.data[o] = s.r * 255; im.data[o + 1] = s.g * 255; im.data[o + 2] = s.b * 255; im.data[o + 3] = 255; }
+  g.putImageData(im, 0, 0);
+  const t = document.createElement("canvas"); t.width = t.height = px; const u = t.getContext("2d"); u.imageSmoothingQuality = "high"; u.drawImage(c, 0, 0, px, px); const q = px / L, X = (x) => (x - x0) * q, Y = (y) => (y0 + L - y) * q; u.lineCap = "round"; u.lineJoin = "round";
+  const linea = (pts, w, col) => { u.strokeStyle = col; u.lineWidth = w * q; u.beginPath(); pts.forEach(([x, y], i) => (i ? u.lineTo(X(x), Y(y)) : u.moveTo(X(x), Y(y)))); u.stroke(); };
+  if (dentro) { // estratos y granos
+    for (let i = 0; i < L * 1.1; i++) { const y = y0 + i * 0.93 + 0.3, pts = []; for (let x = x0; x <= x0 + L; x += 0.12) pts.push([x, y + (fbm(x * 0.7, i * 7.3, 2) - 0.5) * 0.7]); linea(pts, 0.022, "rgba(150,122,86,.55)"); }
+    for (let i = 0; i < L * L * 9; i++) { const x = x0 + ((i * 0.6180339) % 1) * L, y = y0 + ((i * 0.7548777) % 1) * L, a = 0.014 + (i % 5) * 0.008; u.fillStyle = i % 3 ? "rgba(255,250,236,.75)" : "rgba(140,112,78,.45)"; u.beginPath(); u.ellipse(X(x), Y(y), a * q, a * 0.7 * q, i, 0, 7); u.fill(); }
+  } else {
+    for (let i = 0; i < L * 1.5; i++) { let x = x0 + ((i * 0.618) % 1) * L, y = y0 + ((i * 0.7548) % 1) * L, a = -1.2 + (i % 4) * 0.35; const pts = [[x, y]]; for (let j = 0; j < 9; j++) { a += (noise(i * 3.1, j * 1.7, 2) - 0.5) * 0.7 + (-1.1 + (i % 4) * 0.3 - a) * 0.4; x += Math.cos(a) * 0.3; y += Math.sin(a) * 0.42; pts.push([x, y]); } linea(pts, 0.05, "rgba(58,70,92,.6)"); linea(pts.map(([x, y]) => [x + 0.045, y - 0.03]), 0.03, "rgba(226,234,244,.55)"); }
+    for (let i = 0; i < L * L * 1.6; i++) { const x = x0 + ((i * 0.6180339) % 1) * L, y = y0 + ((i * 0.7548777) % 1) * L; u.fillStyle = i % 2 ? "rgba(70,82,104,.35)" : "rgba(232,238,246,.45)"; u.beginPath(); u.ellipse(X(x), Y(y), (0.03 + (i % 4) * 0.02) * q, 0.025 * q, i, 0, 7); u.fill(); }
+  }
+  const T = new THREE.CanvasTexture(t); T.colorSpace = THREE.SRGBColorSpace; T.anisotropy = 8; T.wrapS = T.wrapT = THREE.MirroredRepeatWrapping; return cache[k] = T;
+};
+/** Bloque de roca. zc: dónde acaba por delante (0 = cortado por el centro del tornillo). */
+const roca = ({ zc, labio, cerca, dentro, atras = -3.6 }) => {
+  const k = `r${zc}${labio}${cerca}${atras}`; const g = new THREE.Group(), paso = cerca ? 0.055 : 0.16, x0 = cerca ? -1 : -2, L = cerca ? 7 : 20, y0 = cerca ? -3.5 : -10;
+  if (!cache[k]) {
+    const P = perfil(labio, paso).filter(([, y]) => !cerca || (y < 3.5 && y > -4)), nz = Math.ceil((zc - atras) / paso) + 1, pos = [], col = [], idx = [], borde = [], A = new THREE.Color(), B = new THREE.Color("#7F8DA0"), D = new THREE.Color("#B98E68");
+    P.forEach(([x, y, nx, ny], i) => { const s = i * paso; for (let j = 0; j < nz; j++) { const z = zc - (j / (nz - 1)) * (zc - atras), fin = ss(atras, atras + 0.9, z), d = relieve(s, z, y, x, cerca) - (1 - fin) * 0.5; const px = x + nx * d, py = y + ny * d; pos.push(px, py, z); if (!j) borde.push([px, py]);
+      A.set("#B4BECB").lerp(B, 0.75 * ss(0.42, 0.58, fbm(s * 0.5, z * 0.5, 9))).lerp(D, 0.62 * ss(0.5, 0.6, fbm(s * 0.2 + 20, z * 0.6, 4))); if (noise(s * 9, z * 9, 1) > 0.78) A.multiplyScalar(0.88); col.push(A.r, A.g, A.b); } });
+    for (let i = 0; i < P.length - 1; i++) for (let j = 0; j < nz - 1; j++) { const a = i * nz + j; idx.push(a, a + nz, a + 1, a + 1, a + nz, a + nz + 1); }
+    const f = new THREE.BufferGeometry(); f.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); f.setAttribute("color", new THREE.Float32BufferAttribute(col, 3)); f.setIndex(idx); f.computeVertexNormals();
+    const s = new THREE.Shape(); borde.forEach(([x, y], i) => (i ? s.lineTo(x, y) : s.moveTo(x, y))); const u = borde[borde.length - 1]; if (labio && !cerca) s.lineTo(17, u[1]); else s.lineTo(17, u[1]); s.lineTo(17, borde[0][1]);
+    const l = new THREE.ShapeGeometry(s), q = l.attributes.position, uv = l.attributes.uv; for (let i = 0; i < q.count; i++) { uv.setXY(i, (q.getX(i) - x0) / L, (q.getY(i) - y0) / L); q.setZ(i, zc); } cache[k] = [f, l];
+  }
+  const [f, l] = cache[k]; const mf = new THREE.Mesh(f, toon("#fff", { vertexColors: true })), ml = new THREE.Mesh(l, toon("#fff", { map: lienzo(dentro ? 1 : 0, x0, y0, L, cerca ? 2048 : 2600) })); mf.userData = { id: 1, fijo: 1 }; ml.userData = { id: dentro ? 2 : 1, fijo: 1 }; g.add(mf, ml); return g;
+};
+const M = (geo, c, id) => { const m = new THREE.Mesh(geo, toon(c)); m.userData.id = id; return m; };
+const cil = (r1, r2, x0, x1, c, id, n = 28) => { const m = M(new THREE.CylinderGeometry(r1, r2, x1 - x0, n), c, id); m.rotation.z = Math.PI / 2; m.position.x = (x0 + x1) / 2; return m; }; // r1 en x0… (eje x)
+const AC = "#CBD3DC", AC2 = "#AEB9C6", AMA = "#FFC02E";
+/** Tornillo de expansión: varilla roscada, cuello, pieza que se abre (amarilla) y cono en la punta. `abre` 0–1. */
+export const tornillo = ({ abre = 1, saca = 0, tuerca = 0, sin = false, fuera = false } = {}) => {
+  const g = new THREE.Group(); g.add(cil(0.047, 0.047, -0.17, fuera ? 0 : 0.3, AC, 10)); for (let i = 0; i < (fuera ? 11 : 15); i++) { const t = M(new THREE.TorusGeometry(0.047, 0.0052, 8, 28), AC2, 10); t.rotation.y = Math.PI / 2; t.position.x = -0.163 + i * 0.0155; g.add(t); }
+  if (!fuera) { g.add(cil(0.05, 0.05, 0.12, 0.33, AC, 10), cil(0.038, 0.038, 0.33, 0.45, AC2, 10)); { const c = cil(0.05, 0.036, 0.445, 0.53, AC, 11); g.add(c); }
+  for (let i = 0; i < 3; i++) { const a = 0.05 + 0.012 * abre, pts = [[0.041, 0], [0.05, 0], [0.051 + 0.001 * abre, 0.05], [a, 0.105], [a - 0.012, 0.105], [0.04, 0.05], [0.041, 0]].map(([x, y]) => new THREE.Vector2(x, y)), m = M(new THREE.LatheGeometry(pts, 14, i * 2.094 + 0.12 + 0.5, 1.85), AMA, 12); m.rotation.z = -Math.PI / 2; m.position.x = 0.36; g.add(m); } }
+  if (!sin) { const n = M(new THREE.CylinderGeometry(0.098, 0.098, 0.08, 6), "#DDE3EA", 13); n.rotation.set(0.3, 0, Math.PI / 2); n.position.x = -0.088 - tuerca; g.add(n, cil(0.105, 0.105, -0.047 - tuerca * 0.8, -0.032 - tuerca * 0.8, AC2, 14)); }
+  g.position.x = -saca; return g;
+};
+/** Chapa genérica: placa contra la roca y oreja doblada a 90° con el ojo. `giro` en grados alrededor del tornillo. */
+const chapa = (giro = 0, hueco = 0) => {
+  const g = new THREE.Group(), p = new THREE.Shape(); p.moveTo(-0.2, -0.16); p.lineTo(-0.2, 0.1); p.quadraticCurveTo(-0.2, 0.19, -0.1, 0.19); p.lineTo(0.08, 0.19); p.quadraticCurveTo(0.17, 0.19, 0.17, 0.1); p.lineTo(0.17, -0.12); p.quadraticCurveTo(0.17, -0.2, 0.08, -0.22); p.lineTo(-0.2, -0.3); const h = new THREE.Path(); h.absarc(0, 0, 0.056, 0, Math.PI * 2, false); p.holes.push(h);
+  const b = M(new THREE.ExtrudeGeometry(p, { depth: 0.026, bevelEnabled: true, bevelSize: 0.006, bevelThickness: 0.005, bevelSegments: 2 }), "#8FA0B4", 15); b.rotation.y = -Math.PI / 2; b.position.x = -0.004; g.add(b); // (z, y) → plano de la pared
+  const o = new THREE.Shape(); o.moveTo(0, 0.1); o.quadraticCurveTo(-0.1, 0.1, -0.2, 0); o.quadraticCurveTo(-0.46, -0.1, -0.46, -0.3); o.quadraticCurveTo(-0.45, -0.5, -0.26, -0.5); o.quadraticCurveTo(-0.1, -0.5, 0, -0.32); o.closePath(); const e = new THREE.Path(); e.absellipse(-0.265, -0.29, 0.118, 0.132, 0, Math.PI * 2, false, 0); o.holes.push(e);
+  const q = M(new THREE.ExtrudeGeometry(o, { depth: 0.026, bevelEnabled: true, bevelSize: 0.008, bevelThickness: 0.006, bevelSegments: 2 }), "#A3B3C6", 16); q.position.z = -0.222; g.add(q);
+  g.rotation.x = giro * G; g.position.x = -hueco; return g;
+};
+const OJO = [-0.265, -0.37, -0.21];
+const aro = (x, y, z, h, w, c, id) => { const P = [], n = 40; for (let i = 0; i < n; i++) { const a = (i / n) * Math.PI * 2, e = (v) => Math.sign(v) * Math.abs(v) ** 0.72; P.push(new THREE.Vector3(x, y + e(Math.cos(a)) * h / 2, z + e(Math.sin(a)) * w / 2)); } return M(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(P, true), 90, 0.052, 12, true), c, id); };
+/** Cinta exprés que cuelga del ojo de la chapa. `larga` = hasta el arnés. */
+const cinta = () => { const g = new THREE.Group(), [x, y, z] = OJO; g.add(aro(x, y - 0.49, z, 0.98, 0.56, "#E3E8EE", 20), aro(x, y - 2.33, z, 0.98, 0.56, "#E3E8EE", 23)); const c = M(new THREE.BoxGeometry(0.05, 1.02, 0.17), "#12A594", 21); c.position.set(x, y - 1.41, z); g.add(c); for (const d of [0.98, 1.84]) { const t = M(new THREE.BoxGeometry(0.08, 0.16, 0.2), "#0B7F72", 22); t.position.set(x, y - d, z); g.add(t); } return g; };
+export const ENGANCHE = [OJO[0], OJO[1] - 2.7, OJO[2]];
+/* ---- la mano: índice estirado hacia +x, dorso a cámara, pulgar arriba ---- */
+const uña = (d) => d === "thumb" ? new THREE.Vector3(-0.55, -0.1, 0.8) : new THREE.Vector3(0, 0, 1);
+const poses = {};
+const ponMano = (g, { pos, rot, tipo }, piel, manga) => {
+  const H4 = new THREE.Matrix4().compose(V(pos), new THREE.Quaternion().setFromEuler(new THREE.Euler(rot[0] * G, rot[1] * G, rot[2] * G, "ZYX")), new THREE.Vector3(1, 1, 1)), k = tipo;
+  if (!poses[k]) { const q = { index: [4, 5, 3, 0], middle: [74, 92, 50, 0], ring: [80, 94, 52, 0], pinky: [84, 92, 52, 2], thumb: [6, 10, 10, 14] }; if (tipo === "sujeta") q.thumb = [26, 34, 26, 34]; if (tipo === "empuja") q.thumb = [14, 26, 24, 30]; poses[k] = q; }
+  const q = poses[k], Mt = mano.fk(q); let m = mano.geo(Mt); m.applyMatrix4(H4); m = LoopSubdivision.modify(m, 1, { split: false, uvSmooth: false, preserveEdges: false, flatOnly: false }); m = mergeVertices(new THREE.BufferGeometry().setAttribute("position", m.attributes.position), 1e-4); m.computeVertexNormals(); g.add(M(m, piel, 30));
+  const R3 = new THREE.Matrix4().extractRotation(H4), pts = [[0, 0, 0], [0, -0.8, 0.02], [0, -2.2, 0.0], [0, -4.8, -0.1]].map((p) => V(p).applyMatrix4(H4)), cu = new THREE.CatmullRomCurve3(pts), br = new THREE.TubeGeometry(cu, 40, 1, 28), P = br.attributes.position, N = 29, zz = new THREE.Vector3(0, 0, 1).applyMatrix4(R3);
+  for (let i = 0; i <= 40; i++) { const c = cu.getPointAt(i / 40), t = i / 40, a = 0.31 + 0.16 * ss(0, 0.6, t), b = 0.22 + 0.17 * ss(0, 0.6, t); for (let j = 0; j < N; j++) { const n = i * N + j, d = new THREE.Vector3(P.getX(n), P.getY(n), P.getZ(n)).sub(c), dz = d.dot(zz); d.addScaledVector(zz, -dz).multiplyScalar(a).addScaledVector(zz, dz * b); P.setXYZ(n, c.x + d.x, c.y + d.y, c.z + d.z); } } br.computeVertexNormals(); g.add(M(br, piel, 30));
+  g.add(M(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([0.24, 0.5, 0.75, 1].map((t) => cu.getPointAt(t))), 24, 0.5, 28), manga, 31));
+  for (const f of ["index", "thumb"]) { const ch = mano.cadena(f), A = mano.hueso[ch[2]], B = mano.hueso[ch[3]], y = B.clone().sub(A).normalize(), n = uña(f); n.addScaledVector(y, -n.dot(y)).normalize(); const x = y.clone().cross(n), Rr = f === "thumb" ? 0.09 : 0.075, C = A.clone().lerp(B, f === "thumb" ? 0.8 : 0.72).addScaledVector(n, Rr * 0.72), e = M(new THREE.SphereGeometry(1, 16, 12), "#F6D3BA", 32); e.matrixAutoUpdate = false; e.matrix.copy(H4).multiply(Mt[ch[2]]).multiply(new THREE.Matrix4().makeBasis(x, y, n).setPosition(C)).multiply(new THREE.Matrix4().makeScale(Rr * 0.72, Rr * 0.95, Rr * 0.35)); g.add(e); }
+};
+const camara = (c) => { const k = new THREE.PerspectiveCamera(c.fov ?? 24, W / H, 0.2, 400); k.position.set(...c.pos); k.lookAt(...c.mira); k.updateMatrixWorld(); return k; };
+/** Cámara por giro (°, desde el frente hacia el vacío), alto de lo que se ve (dm) y centro. */
+export const cam = (giro, alto, mira, pica = 6) => { const d = alto / 2 / Math.tan(12 * G), a = giro * G, p = pica * G; return { pos: [mira[0] - Math.sin(a) * Math.cos(p) * d, mira[1] + Math.sin(p) * d, mira[2] + Math.cos(a) * Math.cos(p) * d], mira }; };
+export const proy = (p, c) => { const k = camara(c), v = V(p), d = v.clone().applyMatrix4(k.matrixWorldInverse).z, q = v.project(k); return { x: (q.x + 1) * 540, y: (1 - q.y) * 960, m: 960 / Math.tan(((c.fov ?? 24) / 2) * G) / -d }; };
+/** o: { cam, roca: null | { zc, labio, cerca, dentro }, tornillo, chapa: { giro, hueco }, cinta, mano } */
+export const dibuja = (o) => {
+  const s = new THREE.Scene(), g = new THREE.Group(); if (o.roca) s.add(roca(o.roca)); s.add(g);
+  if (o.roca?.dentro) { const h = M(new THREE.PlaneGeometry(0.57, 0.128), "#5B4A36", 3); h.position.set(0.285, 0, 0.004); g.add(h); }
+  if (o.tornillo) { const t = tornillo(o.tornillo); if (o.tornillo.pos) { t.position.set(...o.tornillo.pos); t.rotation.set(...(o.tornillo.rot ?? [0, 0, 0]).map((v) => v * G)); } g.add(t); } if (o.chapa) g.add(chapa(o.chapa.giro, o.chapa.hueco)); if (o.cinta) g.add(cinta()); if (o.mano) ponMano(g, o.mano, o.mano.piel ?? "#C98F66", o.mano.manga ?? "#C8453B");
+  s.traverse((m) => { if (m.isMesh) m.castShadow = m.receiveShadow = true; });
+  const cerca = o.roca ? o.roca.cerca : (o.escala ?? 1), e = cerca ? 3.4 : 13, K = cerca ? 1.4 : 4; s.add(new THREE.AmbientLight("#cfd8ff", 1.05)); const l = new THREE.DirectionalLight("#fff1dc", 2.4); l.position.set(-3.4 * K, 5.2 * K, 6.4 * K); l.castShadow = true; l.shadow.mapSize.set(2048, 2048); Object.assign(l.shadow.camera, { left: -e, right: e, top: e, bottom: -e, near: 0.5, far: 60 }); l.shadow.radius = 2; l.shadow.bias = -0.0006; l.shadow.normalBias = cerca ? 0.008 : 0.03; s.add(l);
+  const C = camara(o.cam), dist = V(o.cam.pos).distanceTo(V(o.cam.mira)); r.setClearColor(0, 0); r.setRenderTarget(t1); r.clear(); r.render(s, C);
+  const cm = []; s.traverse((m) => { if (!m.isMesh) return; const x = new THREE.ShaderMaterial({ side: 2, uniforms: { id: { value: m.userData.id || 2 } }, vertexShader: "varying vec3 n;void main(){n=normalize(normalMatrix*normal);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}", fragmentShader: "varying vec3 n;uniform float id;void main(){gl_FragColor=vec4(normalize(n),id);}" }); m.material.dispose(); m.material = x; cm.push(x); });
+  r.setRenderTarget(t2); r.clear(); r.render(s, C);
+  const zl = (dist * 0.012).toFixed(3), gr = cerca ? "3.2" : "2.2", qs = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({ uniforms: { a: { value: t1.texture }, b: { value: t2.texture }, d: { value: t2.depthTexture }, px: { value: new THREE.Vector2(1 / W, 1 / H) } }, vertexShader: "varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}",
+    fragmentShader: `varying vec2 u;uniform sampler2D a,b,d;uniform vec2 px;float Z(vec2 p){float z=texture2D(d,p).r*2.-1.;return 2.*.2*400./(400.2-z*399.8);}
+    void main(){vec4 c4=texture2D(a,u);vec3 c=c4.a>0.?c4.rgb/c4.a:c4.rgb;float e=0.,f=0.;vec4 n0=texture2D(b,u);float z0=Z(u);
+    for(int i=0;i<16;i++){float t=float(i)*.3927;vec2 o=vec2(cos(t),sin(t));vec4 n=texture2D(b,u+o*px*${gr});float z=Z(u+o*px*${gr});
+    if(abs(n.a-n0.a)>.5)e+=1.;if(abs(z-z0)>${zl})e+=.8;vec4 m=texture2D(b,u+o*px*1.8);if(n0.a>.5&&m.a>.5&&dot(m.xyz,n0.xyz)<.5)f+=.7;}
+    float k=clamp(smoothstep(1.5,5.,e)+.55*smoothstep(1.5,5.,f),0.,1.);c=mix(c,vec3(.006,.012,.03),k);gl_FragColor=vec4(c,max(c4.a,k*step(.5,max(n0.a,e))));
+    #include <colorspace_fragment>
+    }` })), s2 = new THREE.Scene(); s2.add(qs); r.setRenderTarget(null); r.setClearColor(0, 0); r.clear(); r.render(s2, new THREE.Camera());
+  g.traverse((m) => m.isMesh && m.geometry.dispose()); cm.forEach((x) => x.dispose()); qs.material.dispose(); qs.geometry.dispose(); l.shadow.map && l.shadow.map.dispose();
+  return r.domElement;
+};

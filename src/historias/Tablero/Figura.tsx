@@ -41,7 +41,7 @@ export const Gato: React.FC<{ p: V; dir: number; curva?: number; c: string; oscu
   </g>;
 };
 export type Pies = { A: number; B: number };
-export const Figura: React.FC<{ h: { x: number; y: number }; a: Angulos; asp: Aspecto; cara: Cara; g?: number; puntera?: Pies; curva?: number; manoA?: number; manoB?: number; piel: [string, string]; gatos: string; bolsa?: string; bal?: number; sudor?: number; giro?: number; o?: number }> = ({ h, a, asp, cara, g = 0, puntera, curva = 0, manoA = 0, manoB = 0, piel, gatos, bolsa, bal = 0, sudor = 0, giro = 0, o = 1 }) => {
+export const Figura: React.FC<{ h: { x: number; y: number }; a: Angulos; asp: Aspecto; cara: Cara; g?: number; puntera?: Pies; curva?: number; manoA?: number; manoB?: number; piel: [string, string]; gatos: string; bolsa?: string; bal?: number; sudor?: number; giro?: number; o?: number; /** no dibuja la mano de delante (la pone la escena, E141) */ sinManoA?: boolean }> = ({ h, a, asp, cara, g = 0, puntera, curva = 0, manoA = 0, manoB = 0, piel, gatos, bolsa, bal = 0, sudor = 0, giro = 0, o = 1, sinManoA }) => {
   const f = useCurrentFrame(), id = "f" + useId().replace(/[^a-zA-Z0-9]/g, ""), cara0 = asp.piel!, caraS = asp.pielSombra!;
   const cad: V = [0, 0], cu = ex(cad, 180 - a.torso, 104), ho = ex(cad, 180 - a.torso, 88), cb = ex(cu, 180 - a.torso, 32);
   const brazo = (b: [number, number]) => { const e = ex(ho, b[0], 52); return { e, m: ex(e, b[1], 50) }; }, A = brazo(a.brazoA), B = brazo(a.brazoB);
@@ -67,7 +67,7 @@ export const Figura: React.FC<{ h: { x: number; y: number }; a: Angulos; asp: As
     </g>
     <g><Miembro d={tramo(cad, pA.r, 20, 18, 14)} c={pan} p={cad} q={pA.r} w={18} /><Miembro d={tramo(pA.r, pA.p, 14.5, 14, 9.5, 0.3)} c={pan} p={pA.r} q={pA.p} w={14} />{pie(pA.p, a.piernaA[1], puntera?.A, false)}
       <path d={`M${pA.r[0] - 7} ${pA.r[1] + 3} q6 5 13 1`} stroke={panS} strokeWidth={2.6} opacity={0.4} fill="none" strokeLinecap="round" /></g>
-    <circle cx={ho[0]} cy={ho[1]} r={16} fill={piel[0]} />{br(A, piel[0])}<Mano p={A.m} ang={a.brazoA[1]} g={g} cierra={manoA} c={cara0} s={caraS} />
+    <circle cx={ho[0]} cy={ho[1]} r={16} fill={piel[0]} />{br(A, piel[0])}{!sinManoA && <Mano p={A.m} ang={a.brazoA[1]} g={g} cierra={manoA} c={cara0} s={caraS} />}
     <g transform={`translate(${cb[0]} ${cb[1]}) rotate(${a.torso * 0.6 + a.cabeza})`}>
       {asp.peinado === "coleta" && <Tocado a={{ ...asp }} capa="encima" />}
       <circle r={30} fill={cara0} /><path d="M-30 2 A30 30 0 0 0 14 26 Q-14 24 -20 -6 Q-22 -16 -18 -24 A30 30 0 0 0 -30 2 Z" fill={caraS} opacity={0.55} />

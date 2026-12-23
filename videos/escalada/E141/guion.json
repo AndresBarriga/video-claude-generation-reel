@@ -1,0 +1,114 @@
+{
+ "id": "E141",
+ "titulo": "Esto te tiene que parar. Y gira (te cuelgas de siete centímetros)",
+ "nicho": "escalada",
+ "plantilla": "Tornillo",
+ "formato": "explicativo",
+ "gl": "swangle",
+ "verificado": true,
+ "forma": "peligro",
+ "pregunta": "¿Se va a salir?",
+ "se_responde_s": 28,
+ "envio": "tu compañero de cuerda, el que se cuelga sin mirar la chapa",
+ "f0_prueba": true,
+ "bucles": {
+  "L1": "¿Se va a salir?",
+  "L2": "¿Cómo aguanta algo tan corto?",
+  "L3": "¿Y si tiras hacia fuera?",
+  "L4": "¿Qué miro antes de colgarme?"
+ },
+ "fuentes": [
+  "Petzl, Coeur Bolt Stainless",
+  "EN 959:2018 / UIAA 123",
+  "Petzl, Forces at work in a real fall",
+  "DAV/UIAA, Bolts 2025 (estudio de 2020)",
+  "Alpine Club of Canada, Fixed Gear",
+  "Black Diamond, Gear Myths"
+ ],
+ "escenas": [
+  {
+   "visual": "gancho",
+   "tipo": "gancho",
+   "texto": "Esto te tiene que parar. Y gira. ¿Se va a salir? Hay que mirar dentro.",
+   "abre": [
+    "L1"
+   ],
+   "cambio": "dedo que gira la chapa, muy cerca → plano general con la última chapa abajo → su cara y el giro → la roca se abre → el tornillo entero",
+   "claves": []
+  },
+  {
+   "visual": "dedo",
+   "tipo": "texto",
+   "texto": "Dentro hay un tornillo. Este mide como tu dedo.",
+   "abre": [
+    "L2"
+   ],
+   "claves": []
+  },
+  {
+   "visual": "caidas",
+   "tipo": "texto",
+   "texto": "Una caída normal son unos cuatrocientos kilos. La norma le pide aguantar unas seis de esas a la vez.",
+   "cambio": "pesas de 400 kg que se apilan de una en una hasta seis",
+   "claves": []
+  },
+  {
+   "visual": "abajo",
+   "tipo": "texto",
+   "texto": "¿Cómo? Tú tiras hacia abajo. Para salirse, tendría que ir hacia fuera.",
+   "abre": [
+    "L3"
+   ],
+   "cierra": [
+    "L2"
+   ],
+   "claves": []
+  },
+  {
+   "visual": "techo",
+   "tipo": "texto",
+   "texto": "¿Y en un techo? Al apretar la tuerca, este cono abre la pieza, y muerde la roca.",
+   "cierra": [
+    "L3"
+   ],
+   "cambio": "la pared se inclina hasta ser techo → flecha hacia fuera → el cono abre la pieza",
+   "claves": []
+  },
+  {
+   "visual": "tuerca",
+   "tipo": "texto",
+   "texto": "¿Y si gira? Suele ser la tuerca, floja. El tornillo sigue dentro, pero si ella se suelta, la chapa va detrás.",
+   "abre": [
+    "L4"
+   ],
+   "cierra": [
+    "L1"
+   ],
+   "cambio": "tuerca que baja por la rosca → hueco → la chapa se va",
+   "claves": []
+  },
+  {
+   "visual": "roca",
+   "tipo": "texto",
+   "texto": "Y falta la roca. Probaron seguros dudosos, y de los diez peores, la mitad falló por ella.",
+   "cambio": "diez seguros en fila → cinco se van con su trozo de roca",
+   "claves": []
+  },
+  {
+   "visual": "mirar",
+   "tipo": "texto",
+   "texto": "Así que mira tres cosas: que no gire, que no tenga óxido, que la roca no suene a hueco. ¿Dudas? No te cuelgues.",
+   "cierra": [
+    "L4"
+   ],
+   "cambio": "1 dedo en la chapa → 2 óxido → 3 nudillos en la roca",
+   "claves": []
+  },
+  {
+   "visual": "cierre",
+   "tipo": "cierre",
+   "texto": "Mándaselo a quien siempre dice: eso aguanta.",
+   "claves": []
+  }
+ ]
+}
