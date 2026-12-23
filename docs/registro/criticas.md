@@ -93,3 +93,4 @@ _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ign
 | 2026-12-23 | E129 Este mosquetón se abre solo | propuesta v1 | F0: rosca cerrada sin nadie colgando a la vista | (oblig.) 1.ª frase con contradicción; «puede abrirla»; arreglo no infalible → aplicadas |
 | 2026-12-23 | E131 Claro, eres alto | propuesta v1 | F0 con figuras pequeñas y palmo diminuto | (oblig.) reescribir frases copiadas de betaclimblab: estudio, cadera, envío → aplicadas |
 | 23-dic | E130 El friend | propuesta v1 | friend diminuto y cinta tapada: no se ve que cuelga | (oblig.) F0 colgada de verdad; gatillo solo sin carga → aplicadas |
+| 2026-12-23 | E136 La sexta chapa también es suelo | propuesta v1 | s 1 sin suelo a la vista, demasiada calma | (oblig.) sin «7 m» en el s 5; nada de cuerda floja hasta la 5.ª; «once caídas» y no «accidentes así»; la comba, con «si» → aplicadas |

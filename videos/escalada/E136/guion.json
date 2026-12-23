@@ -1,0 +1,33 @@
+{
+ "id": "E136",
+ "titulo": "La sexta chapa también es suelo",
+ "nicho": "escalada",
+ "plantilla": "Sexta",
+ "formato": "explicativo",
+ "verificado": true,
+ "forma": "choque",
+ "pregunta": "¿Hasta dónde caes si fallas chapando la sexta?",
+ "se_responde_s": 20,
+ "envio": "Quien te asegura",
+ "f0_prueba": true,
+ "bucles": {
+  "L1": "¿Hasta dónde caes?",
+  "L2": "¿Cuál de las tres causas quitas?"
+ },
+ "fuentes": [
+  "DAV, KLEVER y VKAÖ, Kletterhallen-Unfallstatistik 2025",
+  "EN 12572-1:2017, separación entre chapas (resumen de Pyramide)",
+  "Schad y otros, Experimental Analysis of the Mechanics of Sport Climbing Falls",
+  "DAV Panorama 5/2017, Bodennah sichern",
+  "DAV, Indoor-Klettern Basics (cuaderno del Kletterschein)"
+ ],
+ "escenas": [
+  { "visual": "gancho", "tipo": "gancho", "texto": "Sexta chapa. Del suelo ya ni te acuerdas. Y se te va un pie. ¿Hasta dónde caes?", "claves": ["Sexta", "suelo", "pie.", "caes?"], "abre": ["L1"] },
+  { "visual": "suma", "tipo": "texto", "texto": "Suma. Vas por encima de la quinta y has sacado cuerda para chapar: tres metros. Si a quien te asegura le cuelga cuerda floja hasta el suelo: dos más. Lo que estira y lo que sube quien asegura: otros dos. Siete. Y estás a siete.", "claves": ["tres", "floja", "dos", "estira", "Siete.", "siete."], "cierra": ["L1"], "cambio": "un tramo de color por causa, de los pies hacia abajo; con el tercero toca la colchoneta" },
+  { "visual": "quita", "tipo": "texto", "texto": "Ahora quita una. ¿Cuál?", "claves": ["quita", "¿Cuál?"], "abre": ["L2"] },
+  { "visual": "dato", "tipo": "texto", "texto": "En dos mil veinticinco, en rocódromos alemanes y austriacos, hubo once caídas al suelo de primero. Solo tres, por debajo de la quinta.", "claves": ["once", "tres", "quinta."], "cambio": "las once marcas entran una a una en la pared: tres abajo, ocho arriba" },
+  { "visual": "repite", "tipo": "texto", "texto": "Sin la cuerda de chapar, no llegas. Pero sin ella no chapas. Si nada estira, tampoco. Pero el golpe es más seco. Sin la cuerda floja, tampoco. Y esa sobra.", "claves": ["chapar,", "estira,", "seco.", "floja,", "sobra."], "cierra": ["L2"], "cambio": "la misma caída tres veces, cada una sin su tramo: a 3 m, a 2 m y a 2 m" },
+  { "visual": "regla", "tipo": "texto", "texto": "Si aseguras: hasta la quinta, nada de cuerda floja. Luego, como mucho, hasta el muslo. Le das para chapar y, en cuanto chapa, recoges.", "claves": ["quinta,", "muslo.", "recoges."], "cambio": "cuerda justa en las cinco primeras; del suelo al muslo en la sexta; da, clic, recoge" },
+  { "visual": "cierre", "tipo": "cierre", "texto": "Mándaselo a quien te asegura.", "claves": ["asegura."] }
+ ]
+}
