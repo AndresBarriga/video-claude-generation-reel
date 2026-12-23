@@ -101,6 +101,7 @@ No vio lesión explícita. No pudo abrir los estudios: las cifras las comprobé 
 - La voz de Danny la pasa él (no pedirla por API).
 - Se trabaja en `video/E139`; a `main`, no.
 - 23-dic 16:57: «termina» = acabar la propuesta. **No es el OK de la puerta 1.**
+- 23-dic 17:22: elige el arranque **A** («diría 1»). Duda con el sitio: primero roca, luego rocódromo «que son más novatos y hay más posibilidad que pase». Duda de fondo: «sigue siendo algo obvio, quién se deja un anillo». **Sigue sin ser el OK de la puerta 1.** (Que pase más en el rocódromo es impresión suya, sin datos: no decirlo en el vídeo.)
 
 ## Contexto para quien produzca
 - **Hecho solo para la hoja:** `src/historias/Anillo/` (`escena3d.ts` escena, `piezas3d.ts` alianza, pie de gato y apoyo, `poses.ts` manos, `Arranques.tsx` hoja). Ver: `npx remotion still src/index.ts HojaAnillo out/anillo.png --gl=swangle --timeout=400000`. Para buscar cámaras: `--props` con `{"prueba":[…]}`.
