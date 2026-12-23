@@ -29,3 +29,6 @@ Gancho: mano 3D fallando en el romo verde (`despega` → `escurre`), segundo pla
 
 ## Final 23-dic (retoques visuales)
 Escaladora con tinta, sombra y pies de gato; cámaras nuevas en regleta (pulgar) y pinza. 43,5 s · −14,6 LUFS · pico −1,3 dBTP · 0 fotogramas partidos · subtítulos con Whisper (desfase máx. 0,06 s). Arranque, guion y voz sin cambios.
+
+## Romo: ¿dedos juntos o abiertos? (23-dic, comprobado antes de publicar)
+Andrés pasa un reel de manuel_climb_ que da por mala la mano abierta y por buena la de dedos juntos. **No se cambia el vídeo:** Climbing («How to Climb Slopers», ya citada) dice que en un romo grande y redondo se abren los dedos todo lo posible, y juntos en los más planos. Movement Gyms prefiere juntos en casi todos. Es una elección según la presa, no un error. Sugerido para el pie: «prueba dedos juntos y abiertos: depende del romo».

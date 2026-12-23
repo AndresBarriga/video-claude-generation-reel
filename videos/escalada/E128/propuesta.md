@@ -1,6 +1,6 @@
 # E128 · La culpa es de un árbol (encuentra tu vía con el croquis)
 
-**Estado: aprobada. Toca el borrador sin voz.**
+**Estado: aprobada. Borrador sin voz enviado el 23-dic a las 11:05 (44 s); falta el OK de Andrés (puerta 2) antes de pedir la voz.**
 OK de Andrés (puerta 1): 2026-12-23 10:02 («ok... venga vale», al guion v2 sin grados)
 
 ## Opinión
@@ -65,6 +65,7 @@ Skip 32–42 % · seguidores 2–5/1K. (Fallamos 10 de 10 en skip, siempre por o
 - 10:01: más general: sin «6a»; una vía muy por encima de su nivel, y lo que le cuesta (no puede subir, deja material, se pelea con la vía, baja como puede). Mantener lo hablado de formato: una causa que se ve, sin lista.
 
 ## Contexto para quien produzca
-- Pared 3D en `src/historias/Croquis/` (`malla.ts`: forma, papel, roca y tinta; `Pared.tsx`: cámara y ola `o.r` en metros). Falta: segundo árbol a la derecha con la barriga, y quitar la barriga del primer tramo. Escaladora: `Giro/Espalda.tsx`.
-- Pulir: que el subtítulo no tape los grados; interrogantes tapados; manos tocando roca; cuerda.
-- Referencia del mecanismo (no copiar): montes.travel, 106K, 50× su mediana; el mapa se levanta en el s 3.
+- `src/historias/Croquis/`: `malla.ts` (pared 3D con dos sectores gemelos separados 14 m; barriga solo en el derecho; croquis dibujado en los dos), `actores.tsx` (personas, cuerda, chapas, árboles), `index.tsx` (una sola cámara con claves atadas a las palabras). Render completo ≈ 20 min.
+- El último fotograma repite la postura y la cámara del F0 (ciclo contado desde el final).
+- `public/datos/E128.json` lleva voz simulada: al llegar la real, `npm run voz` + `alinear-fw.py` y revisar la hoja.
+- Referencia del mecanismo (no copiar): montes.travel, 106K, 50× su mediana.
