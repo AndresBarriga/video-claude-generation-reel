@@ -6,11 +6,14 @@ import { Subtitulos } from "../../Subtitulos";
 import { Grano } from "../../piezas/Grano";
 import { Sonidos } from "../../Sonidos";
 import type { P } from "../../piezas/kit";
+import { PGancho, PEmpate } from "./Inicio";
+import { PEstudio } from "./Estudio";
+import { PPalmo, PCierre } from "./Final";
 import { PHueco, PGiro, PLlega } from "./Perfil";
-const ESCENAS: Record<string, React.FC<P>> = { hueco: PHueco, giro: PGiro, llega: PLlega };
+const ESCENAS: Record<string, React.FC<P>> = { gancho: PGancho, empate: PEmpate, estudio: PEstudio, palmo: PPalmo, hueco: PHueco, giro: PGiro, llega: PLlega, cierre: PCierre };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 export const Altos: React.FC<{ datos: Datos }> = ({ datos }) => {
-  const { fps, durationInFrames } = useVideoConfig(), n = datos.escenas.length;
+  const { fps, durationInFrames } = useVideoConfig(), n = datos.escenas.length, fin = datos.palabras.find((p) => norm(p.w) === "mandaselo")?.start ?? 1e9, ini1 = datos.escenas[1]?.inicio ?? 0;
   return (
     <AbsoluteFill style={{ background: "#C4D0DA" }}>
       {datos.voz && <Audio src={staticFile(datos.voz)} />}
@@ -22,7 +25,8 @@ export const Altos: React.FC<{ datos: Datos }> = ({ datos }) => {
         const Comp = ESCENAS[e.visual ?? ""]; return Comp ? <Sequence key={i} from={ini} durationInFrames={d}><Comp e={e} d={d} pal={pal} /></Sequence> : null;
       })}
       <Grano />
-      <Subtitulos palabras={datos.palabras} acento="#fff" estilo="arriba" claves={datos.escenas.flatMap((e) => e.claves ?? [])} />
+      {/* el gancho y el envío llevan su propio texto grande */}
+      <Subtitulos palabras={datos.palabras.filter((p) => p.start >= ini1 - 0.01 && p.start < fin - 0.01)} acento="#fff" estilo="arriba" claves={datos.escenas.flatMap((e) => e.claves ?? [])} />
     </AbsoluteFill>
   );
 };

@@ -1,6 +1,6 @@
 # E131 · Claro, eres alto (altos contra bajos)
 
-**Estado: aprobada. Toca el plano de perfil y el borrador.**
+**Estado: borrador completo con su voz (23-dic), 46,4 s, qa-final sin fallos. Falta el OK de Andrés (puerta 2), el agente `revisor` y la ficha.**
 OK de Andrés (puerta 1): 2026-12-23 11:38 («Ok, dame el texto que necesitamos»)
 
 ## Opinión
@@ -72,7 +72,12 @@ Skip 30–40 % (con el gancho del suelo; antes 33–43 %) · seguidores 2–4/1K
 
 - 11:35–11:36: pide mejorar el skip y da el visto bueno a las tres ideas: él toca la presa desde el suelo, primera frase más corta y el giro en el s 2.
 
+- 11:40: pasa la voz (Danny, v4). 11:55: «Ponle mucho más esfuerzo… que todo tenga sentido, no queden cosas flojas o sueltas, pelo en la cara, etc. Sí, sigue».
+
 ## Contexto para quien produzca
+- **Cómo está hecho:** `src/historias/Altos/`. `esqueleto.ts` (medidas fijas, articulaciones y cámara en 3D), `Cuerpo3.tsx` (dibuja los personajes de siempre desde cualquier ángulo), `Cabeza3.tsx` (el pelo nace detrás de la oreja), `Manos3.tsx`, `poses.ts` (presas y posturas), `Pared3.tsx` (pared que se rodea), y las escenas en `Inicio`, `Estudio`, `Final` y `Perfil`. Nada de WebGL: es SVG, renderiza en unos 4 min.
+- El palmo sale de la geometría (`alcance`): de frente le faltan unos 20 cm; girada llega. Solo se ayuda con un poco de hombro y de puntillas. Si se cambian medidas, volver a comprobarlo.
+- En el estudio, los 44 puntos son un ESQUEMA (lo pone en pantalla): el resumen no publica los datos de cada persona. «Lo que se entrena» es fuerza y aguante, no horas de entreno.
 - Leer `radar/cuenta-betaclimblab/18115069730570194/` (hoja, voz y pie) y `docs/evidencia/betaclimblab.md`.
 - `src/historias/Altos/Arranques.tsx`: pared, presas, posturas (`Largo`, `Alto`) y tallas (1,90 y 1,58). `Giro/Espalda.tsx` admite otro personaje con variables `--e-*` y `corto`.
 - Falta: vista de lado de ella y postura girada. **Lado correcto:** mano derecha arriba → pie derecho pisa con el canto exterior y cadera derecha a la pared. Enseñar ese plano a Andrés antes de animar el resto.

@@ -1,58 +1,45 @@
-// E131 · los mismos personajes (Giro/Espalda) con esqueleto en 3D: la cámara puede rodearlos y el cuerpo girar contra la pared.
+// E131 · los personajes de siempre (Giro/Espalda) con esqueleto en 3D: la cámara los rodea y el cuerpo gira contra la pared.
 // Mundo: x a lo largo de la pared, y hacia abajo, n hacia fuera de la pared. az 0 = de espaldas; 90 = de perfil (pared a la derecha).
 import React from "react";
 import { REPARTO } from "../../piezas/kit";
-import { A, Miembro, ManoG, Gato, L, PIERNA, BRAZO, type Gesto } from "../Giro/Espalda";
-export type V3 = { x: number; y: number; n: number };
-export type Pose = { cadera: V3; hombros: V3; giro: number; cabeza?: number; manoD: V3; manoI: V3; pieD: V3; pieI: V3; pieGD?: number; pieGI?: number; dirD?: number; dirI?: number; rodD?: V3; rodI?: V3; codoD?: V3; codoI?: V3; alza?: number; puntaD?: number };
-export const EL = { "--e-top": REPARTO.el.chaqueta, "--e-topS": REPARTO.el.chaquetaSombra, "--e-piel": REPARTO.el.piel, "--e-pielS": REPARTO.el.pielSombra, "--e-malla": "#4A3B34", "--e-mallaS": "#33271F", "--e-pelo": "#2A1D15", "--e-peloL": "#4B3527" } as React.CSSProperties;
-export const TALLA = { el: 1, ella: 0.83 };
-const R = Math.PI / 180, B1 = 122, B2 = 116, P1 = 156, P2 = 150, OJO = "#141B26";
-const v = (n: string, d: string) => `var(--e-${n}, ${d})`, PIEL = v("piel", A.piel!), PIELS = v("pielS", A.pielSombra!), TOP = v("top", A.chaqueta!), TOPS = v("topS", A.chaquetaSombra!), MALLA = v("malla", A.pantalon!), MALLAS = v("mallaS", "#1F2937"), PELO = v("pelo", A.pelo!), PELOL = v("peloL", "#5A3B28");
-const mas = (a: V3, b: V3, t = 1): V3 => ({ x: a.x + b.x * t, y: a.y + b.y * t, n: a.n + b.n * t }), res = (a: V3, b: V3) => mas(a, b, -1), dot = (a: V3, b: V3) => a.x * b.x + a.y * b.y + a.n * b.n, mod = (a: V3) => Math.hypot(a.x, a.y, a.n) || 1;
-/** Articulación en 3D: codo o rodilla hacia `polo`. Si no llega, el miembro queda recto y la punta donde alcance. */
-const ik3 = (a: V3, b: V3, l1: number, l2: number, polo: V3): { j: V3; b: V3 } => { const d0 = res(b, a), D = mod(d0), u = mas({ x: 0, y: 0, n: 0 }, d0, 1 / D), d = Math.min(l1 + l2 - 0.5, Math.max(Math.abs(l1 - l2) + 1, D)), k = (l1 * l1 - l2 * l2 + d * d) / (2 * d), h = Math.sqrt(Math.max(0, l1 * l1 - k * k)); let p = mas(polo, u, -dot(polo, u)); p = mas({ x: 0, y: 0, n: 0 }, p, 1 / mod(p)); return { j: mas(mas(a, u, k), p, h), b: mas(a, u, d) }; };
-export const mezcla = (a: Pose, b: Pose, t: number): Pose => { const o: any = {}; for (const k of new Set([...Object.keys(a), ...Object.keys(b)])) { const p = (a as any)[k], q = (b as any)[k]; o[k] = p === undefined ? q : q === undefined ? p : typeof p === "number" ? L(p, q, t) : { x: L(p.x, q.x, t), y: L(p.y, q.y, t), n: L(p.n, q.n, t) }; } return o; };
-/** Proyección de la cámara que rodea a `x0`. */
-export const camara = (az: number, x0: number) => { const c = Math.cos(az * R), s = Math.sin(az * R); return { x: (p: { x: number; n: number }) => x0 + (p.x - x0) * c - p.n * s, z: (p: { x: number; n: number }) => (p.x - x0) * s + p.n * c, c, s }; };
-const Cabeza: React.FC<{ phi: number; g: Gesto; corto?: boolean }> = ({ phi, g, corto }) => {
-  const s = Math.sin(phi * R), id = React.useId().replace(/:/g, ""), ojos = [25, -25].map((o) => phi + (s >= 0 ? o : -o)).filter((a) => Math.cos(a * R) < 0.45), d = s >= 0 ? 1 : -1, mx = 44 * Math.sin((phi + 8 * d) * R), cara = Math.abs(s) > 0.3 || Math.cos(phi * R) < 0;
-  const Mel = !corto && <g transform={`translate(${-s * 30} 0)`}><path d="M-46 -8 Q-60 74 -40 144 Q0 166 34 136 Q52 70 44 -8 Z" fill={PELO} /><path d="M-26 -10 Q-34 60 -24 124 M10 -10 Q14 60 6 130" stroke={PELOL} strokeWidth={6} strokeLinecap="round" fill="none" /></g>;
-  return (<g><defs><clipPath id={id}><circle r={66} /></clipPath></defs>
-    <circle r={66} fill={PELO} />
-    {cara && <g clipPath={`url(#${id})`}><ellipse cx={s * 46} cy={16} rx={Math.cos(phi * R) > 0.5 ? 34 : 50} ry={62} fill={PIEL} /><path d={`M${s * 10} 62 Q${s * 40} 44 ${s * 70} 20 V70 H${s * 10} Z`} fill={PIELS} opacity={0.6} /><path d={`M${-70} -70 H70 V-30 Q${s * 40} -46 ${s * 8} -22 L-70 -20 Z`} fill={PELO} /></g>}
-    {cara && <g strokeLinecap="round" fill="none" stroke={OJO}>{ojos.slice(0, 1).map((a, i) => { const x = 42 * Math.sin(a * R); return <g key={i} transform={`translate(${x} 0) scale(${d} 1)`}>{g === "alivio" ? <path d="M-8 4 q8 -9 16 0" strokeWidth={6} /> : <ellipse cy={2} rx={g === "miedo" ? 8 : 6.5} ry={g === "miedo" ? 11 : 8} fill={OJO} stroke="none" />}<path d={g === "esfuerzo" ? "M-12 -20 L11 -10" : g === "miedo" ? "M-11 -22 Q0 -32 11 -26" : "M-11 -20 Q0 -26 11 -20"} strokeWidth={7} /></g>; })}
-      <g transform={`translate(${mx} 0) scale(${d} 1)`}>{g === "esfuerzo" ? <path d="M-8 28 h13" stroke="#fff" strokeWidth={9} /> : <path d={g === "miedo" ? "M0 30 a5 6 0 1 0 .1 0" : "M-9 26 q8 8 16 2"} strokeWidth={5} />}</g></g>}
-    {Mel}
-  </g>);
-};
-export const Cuerpo3: React.FC<{ q: "el" | "ella"; p: Pose; g?: Gesto; az?: number; x0?: number; sombra?: boolean }> = ({ q, p, g = "normal", az = 0, x0 = 540, sombra = true }) => {
-  const k = TALLA[q], e = (a: V3): V3 => ({ x: a.x / k, y: a.y / k, n: a.n / k }), C = camara(az, x0 / k), P = (a: V3) => ({ x: C.x(a), y: a.y });
-  const H = e(p.cadera), S = e(p.hombros), D: V3 = { x: Math.cos(p.giro * R), y: 0, n: -Math.sin(p.giro * R) }, F: V3 = { x: -Math.sin(p.giro * R), y: 0, n: -Math.cos(p.giro * R) }, al = p.alza ?? 0;
-  const hD = mas(mas(S, D, 46), { x: 0, y: -al, n: 0 }), hI = mas(mas(S, D, -46), { x: 0, y: al * 0.4, n: 0 }), cD = mas(H, D, 24), cI = mas(H, D, -24);
-  const dD = p.dirD ?? -90, dI = p.dirI ?? -90, muneca = (m: V3, d: number): V3 => ({ x: m.x - Math.cos(d * R) * 30, y: m.y - Math.sin(d * R) * 30, n: m.n + 6 });
-  const fuera: V3 = { x: 0, y: 0.7, n: 1 }, aD = ik3(hD, muneca(e(p.manoD), dD), B1, B2, p.codoD ?? mas(fuera, D, 0.8)), aI = ik3(hI, muneca(e(p.manoI), dI), B1, B2, p.codoI ?? mas(fuera, D, -0.8));
-  const tob = (f: V3, a: number): V3 => ({ x: f.x + Math.sin(a * R) * 16, y: f.y - 44, n: f.n + Math.cos(a * R) * 16 }), gD = p.pieGD ?? 0, gI = p.pieGI ?? 0;
-  const lD = ik3(cD, tob(e(p.pieD), gD), P1, P2, p.rodD ?? mas(mas(F, D, 1.2), { x: 0, y: -0.3, n: 0 })), lI = ik3(cI, tob(e(p.pieI), gI), P1, P2, p.rodI ?? mas(mas(F, D, -1.2), { x: 0, y: -0.3, n: 0 }));
-  const zF = (d: V3) => C.z({ x: d.x + x0 / k, n: d.n }), xF = (d: V3) => C.x({ x: d.x + x0 / k, n: d.n }) - x0 / k, phi = Math.atan2(xF(F), -zF(F)) / R, phiC = phi + (p.cabeza ?? 0), cs = Math.cos(phi * R), sn = Math.sin(phi * R);
-  const h = P(H), s = P(S), incl = Math.atan2(s.x - h.x, h.y - s.y) / R, lar = Math.hypot(s.x - h.x, s.y - h.y) / 172, w = Math.hypot(cs, 0.66 * sn), cab = { x: s.x + Math.sin(incl * R) * 98 + sn * 10, y: s.y - Math.cos(incl * R) * 98 };
-  const pie = (f: V3, a: number, key: string, pt = 0) => { const dir = { x: -Math.sin(a * R), y: 0, n: -Math.cos(a * R) }, x = xF(dir), z = zF(dir), q2 = P(e(f)), lado = x === 0 ? 1 : Math.sign(x), an = Math.max(0.62, Math.abs(x)); void z; return <g key={key} transform={`translate(${q2.x + lado * 12 * (1 - an)} ${q2.y}) scale(${an} 1)`}><Gato p={{ x: 0, y: 0 }} l={lado as 1 | -1} ang={pt} /></g>; };
-  const zt = C.z(mas(H, S, 1)) / 2, item: [number, React.ReactNode][] = [
-    [Math.min(C.z(cI), C.z(lI.j)) - 1, <g key="pi">{pie(p.pieI, gI, "fi")}<Miembro a={P(cI)} j={P(lI.j)} b={P(lI.b)} q={PIERNA} c={MALLA} s={MALLAS} /></g>],
-    [Math.min(C.z(cD), C.z(lD.j)), <g key="pd">{pie(p.pieD, gD, "fd", p.puntaD)}<Miembro a={P(cD)} j={P(lD.j)} b={P(lD.b)} q={PIERNA} c={MALLA} s={MALLAS} /></g>],
-    [C.z(hI) + (az > 45 ? -30 : 0), <g key="bi"><Miembro a={P(hI)} j={P(aI.j)} b={P(aI.b)} q={BRAZO} c={TOP} s={TOPS} /></g>],
-    [C.z(hD) + (az > 45 ? 60 * Math.cos(p.giro * R) - 10 : 0), <g key="bd"><Miembro a={P(hD)} j={P(aD.j)} b={P(aD.b)} q={BRAZO} c={TOP} s={TOPS} /></g>],
-    [az > 45 ? 0 + zt * 0 + C.z(H) : 1e4, <g key="t"><g transform={`translate(${h.x} ${h.y}) rotate(${incl}) scale(${w} 1)`}>
-      <rect x={-66} y={-206 * lar} width={132} height={216 * lar} rx={54} fill={TOP} /><path d={`M28 ${-206 * lar} Q66 ${-200 * lar} 66 ${-152 * lar} V-40 H34 Q46 -120 28 ${-206 * lar} Z`} fill={TOPS} opacity={0.5} />
-      <path d="M-34 -150 Q-14 -132 -22 -104 M34 -150 Q14 -132 22 -104" stroke={TOPS} strokeWidth={6} strokeLinecap="round" fill="none" opacity={0.7 * Math.max(0, cs)} />
-      <rect x={-64} y={-54} width={128} height={98} rx={44} fill={MALLA} />{cs > 0.4 && <path d="M0 -10 V36" stroke={MALLAS} strokeWidth={6} strokeLinecap="round" />}<rect x={-66} y={-58} width={132} height={17} rx={8} fill="#F2C230" /></g>
-      <g transform={`translate(${h.x} ${h.y}) rotate(${incl}) translate(${-sn * 56} 0) scale(${0.62 + 0.38 * Math.abs(cs)} 1)`} opacity={cs < -0.3 ? 0 : 1}><path d="M-24 -46 H24 L20 6 Q0 16 -20 6 Z" fill="#E8E3D6" /><path d="M8 -46 H24 L20 6 Q14 10 6 11 Z" fill="#B9B3A3" /><ellipse cy={-46} rx={24} ry={7} fill="#fff" /></g></g>],
-    [az > 45 ? 1e4 : 1.1e4, <g key="c" transform={`translate(${cab.x} ${cab.y}) rotate(${incl * 0.5})`}><Cabeza phi={phiC} g={g} corto={q === "el"} /></g>],
+import { A, Miembro, Gato, PIERNA, BRAZO, type Gesto } from "../Giro/Espalda";
+import { L, R, O, mas, ik3, base, camara, TALLA, P1, P2, type V3, type Pose } from "./esqueleto";
+import { Cabeza3, MelenaAtras } from "./Cabeza3";
+import { ManoDorso, ManoLado } from "./Manos3";
+export const EL = { "--e-top": REPARTO.el.chaqueta, "--e-topS": REPARTO.el.chaquetaSombra, "--e-piel": REPARTO.el.piel, "--e-pielS": REPARTO.el.pielSombra, "--e-malla": "#4A3B34", "--e-mallaS": "#33271F", "--e-pelo": REPARTO.el.pelo, "--e-peloL": "#5A4232" } as React.CSSProperties;
+const v = (n: string, d: string) => `var(--e-${n}, ${d})`, PIEL = v("piel", A.piel!), PIELS = v("pielS", A.pielSombra!), TOP = v("top", A.chaqueta!), TOPS = v("topS", A.chaquetaSombra!), MALLA = v("malla", A.pantalon!), MALLAS = v("mallaS", "#1F2937");
+/** Pie de gato visto por el talón. */
+const Talon: React.FC = () => <g><path d="M-25 -50 Q-31 -20 -28 0 Q0 9 28 0 Q31 -20 25 -50 Z" fill="#D9472F" /><path d="M25 -50 Q31 -20 28 0 L8 5 Q16 -20 8 -50 Z" fill="#B23722" /><path d="M-29 -8 Q0 2 29 -8 L28 5 Q0 14 -28 5 Z" fill="#141B26" /><path d="M0 -50 V-6" stroke="#8F2A19" strokeWidth={4} /><rect x={-7} y={-56} width={14} height={18} rx={6} fill="#141B26" /></g>;
+export const Cuerpo3: React.FC<{ q: "el" | "ella"; p: Pose; g?: Gesto; az?: number; x0?: number; sombra?: boolean; cae?: number }> = ({ q, p, g = "normal", az = 0, x0 = 540, sombra = true, cae = 0 }) => {
+  const k = TALLA[q], C = camara(az, x0 / k), P = (a: V3) => ({ x: C.x(a), y: a.y }), { e, H, S, D, F, hD, hI, cD, cI, aD, aI } = base(p, k), lado = az > 45;
+  const xF = (d: V3) => d.x * C.c - d.n * C.s, zF = (d: V3) => d.x * C.s + d.n * C.c;
+  const gD = p.pieGD ?? -38, gI = p.pieGI ?? 38, tob = (f: V3, a: number, t: number): V3 => ({ x: f.x + Math.sin(a * R) * 16, y: f.y - 44 - t, n: f.n + Math.cos(a * R) * 16 });
+  const lD = ik3(cD, tob(e(p.pieD), gD, p.talonD ?? 0), P1, P2, p.rodD ?? mas(mas(F, D, 1.1), { x: 0, y: -0.2, n: 0 })), lI = ik3(cI, tob(e(p.pieI), gI, p.talonI ?? 0), P1, P2, p.rodI ?? mas(mas(F, D, -1.1), { x: 0, y: -0.2, n: 0 }));
+  const phi = Math.atan2(xF(F), -zF(F)) / R, cs = Math.cos(phi * R), sn = Math.sin(phi * R), mira = p.mira ?? 90, sm = Math.sin(mira * R);
+  const h = P(H), s = P(S), incl = Math.atan2(s.x - h.x, h.y - s.y) / R, lar = Math.hypot(s.x - h.x, s.y - h.y) / 172, w = Math.hypot(cs, 0.66 * sn);
+  const nod = p.nod ?? 0, cab = { x: s.x + Math.sin(incl * R) * 96 + sn * 24, y: s.y - Math.cos(incl * R) * 96 + Math.abs(sn) * 4 }, rc = incl * 0.35 - nod * sm;
+  // los pies: el zapato cuelga del tobillo, así nunca se despega de la pierna
+  const pie = (b: V3, a: number, t: number) => { const dir = { x: -Math.sin(a * R), y: 0, n: -Math.cos(a * R) }, x = xF(dir), z = zF(dir), ap = P(mas(b, { x: -Math.sin(a * R) * 16, y: 44 + t, n: -Math.cos(a * R) * 16 })), l = (x < 0 ? -1 : 1) as 1 | -1, an = Math.max(0.74, Math.abs(x)); if (Math.abs(x) < 0.4 && z < 0) return <g transform={`translate(${ap.x} ${ap.y - t * 0.5})`}><Talon /></g>; return <g transform={`translate(${ap.x} ${ap.y - t * 0.25}) scale(${an} 1) rotate(${l * t * 0.9})`}><Gato p={{ x: 0, y: 0 }} l={l} /></g>; };
+  const zm = (...a: V3[]) => a.reduce((t, b) => t + C.z(b), 0) / a.length, lejos = lado ? { filter: "brightness(.84)" } : undefined;
+  const mano = (b: V3, m: V3, d: number, ag: number, izq: boolean, codo: V3) => { const w0 = P(b), j = P(codo), an = L(Math.atan2(w0.x - j.x, j.y - w0.y) / R, d, Math.max(ag, p.fija ?? 0)), pn = { x: w0.x + Math.sin(an * R) * 30, y: w0.y - Math.cos(an * R) * 30 }; void m; return lado ? <ManoLado p={pn} ang={an} agarra={ag} pulgar={izq} /> : <ManoDorso p={pn} ang={an} agarra={ag} izq={izq} />; };
+  const espalda = mas(mas(H, F, -40), { x: 0, y: -26, n: 0 }), bolsa = P(espalda), zT = zm(H, S);
+  const item: [number, React.ReactNode][] = [
+    [zm(cI, lI.j, lI.b) - (lado ? 14 : 30), <g key="pi" style={lejos}>{pie(lI.b, gI, p.talonI ?? 0)}<Miembro a={P(cI)} j={P(lI.j)} b={P(lI.b)} q={PIERNA} c={MALLA} s={MALLAS} /></g>],
+    [zm(cD, lD.j, lD.b) - (lado ? -8 : 30), <g key="pd">{pie(lD.b, gD, p.talonD ?? 0)}<Miembro a={P(cD)} j={P(lD.j)} b={P(lD.b)} q={PIERNA} c={MALLA} s={MALLAS} /></g>],
+    [zm(hI, aI.j, aI.b) - (lado ? 20 : 10), <g key="bi" style={lejos}><Miembro a={P(hI)} j={P(aI.j)} b={P(aI.b)} q={BRAZO} c={TOP} s={TOPS} />{mano(aI.b, p.manoI, p.dirI ?? 0, p.agI ?? 1, true, aI.j)}</g>],
+    [zm(hD, aD.j, aD.b) + (lado ? 34 * Math.cos(p.giro * R) - 26 * Math.sin(p.giro * R) : -10), <g key="bd"><Miembro a={P(hD)} j={P(aD.j)} b={P(aD.b)} q={BRAZO} c={TOP} s={TOPS} />{mano(aD.b, p.manoD, p.dirD ?? 0, p.agD ?? 1, false, aD.j)}</g>],
+    [zT, <g key="t" transform={`translate(${h.x} ${h.y}) rotate(${incl}) scale(${w} 1)`}>
+      <rect x={-20 / w * 0.9} y={-226 * lar} width={36 / w} height={50} rx={14} fill={PIEL} /><rect x={-20 / w * 0.9} y={-214 * lar} width={36 / w} height={20} fill={PIELS} opacity={0.6} />
+      <path d={`M-66 -20 V${-160 * lar} Q-66 ${-206 * lar} -20 ${-208 * lar} H20 Q66 ${-206 * lar} 66 ${-160 * lar} V-20 Z`} fill={TOP} /><path d={`M30 ${-207 * lar} Q66 ${-202 * lar} 66 ${-160 * lar} V-40 H36 Q48 -120 30 ${-207 * lar} Z`} fill={TOPS} opacity={0.5} />
+      <path d={`M-22 ${-206 * lar} Q0 ${-194 * lar} 22 ${-206 * lar}`} stroke={TOPS} strokeWidth={7} strokeLinecap="round" fill="none" />
+      <path d="M-34 -146 Q-15 -130 -22 -104 M34 -146 Q15 -130 22 -104 M0 -120 V-74" stroke={TOPS} strokeWidth={5.5} strokeLinecap="round" fill="none" opacity={0.7 * Math.max(0, cs)} />
+      <path d="M-58 -66 q14 8 24 2 M58 -70 q-12 8 -22 4" stroke={TOPS} strokeWidth={5} strokeLinecap="round" fill="none" opacity={0.6} />
+      <rect x={-64} y={-54} width={128} height={98} rx={44} fill={MALLA} />{cs > 0.5 && <path d="M0 0 V38" stroke={MALLAS} strokeWidth={6} strokeLinecap="round" />}{cs > 0.5 && <path d="M-40 -14 q12 6 24 2 M40 -14 q-12 6 -24 2" stroke={MALLAS} strokeWidth={5} strokeLinecap="round" fill="none" />}
+      <rect x={-66} y={-58} width={132} height={16} rx={7} fill="#F2C230" /><rect x={-66} y={-48} width={132} height={6} rx={3} fill="#C99A16" opacity={0.7} /></g>],
+    [Math.max(C.z(espalda), zF(mas(O, F, -1)) > 0.1 ? zT + 60 : -1e3) + 24, <g key="b" transform={`translate(${bolsa.x} ${bolsa.y}) rotate(${incl * 0.6}) scale(${0.74 + 0.26 * Math.abs(cs)} 1)`}><path d="M-24 -18 H24 L20 34 Q0 44 -20 34 Z" fill="#E8E3D6" /><path d="M8 -18 H24 L20 34 Q14 38 6 39 Z" fill="#B9B3A3" /><path d="M-22 6 H22" stroke="#B4553C" strokeWidth={6} /><ellipse cy={-18} rx={24} ry={7} fill="#fff" /><ellipse cy={-18} rx={17} ry={4} fill="#D9DDE3" /></g>],
+    [zm(S) + (lado ? 4 : 400), <g key="c" transform={`translate(${cab.x} ${cab.y}) rotate(${rc})`}><Cabeza3 phi={mira} g={g} corto={q === "el"} cae={cae} /></g>],
+    [zT - 1, <g key="m" transform={`translate(${cab.x} ${cab.y}) rotate(${rc})`}><MelenaAtras phi={mira} corto={q === "el"} cae={cae} /></g>],
   ];
-  const mano = (b: V3, d: number, esp: boolean) => { const m = P(b); return <ManoG p={{ x: m.x + Math.cos(d * R) * 30, y: m.y + Math.sin(d * R) * 30 }} dir={d} esp={esp} />; };
-  if (az > 45) item.push([C.z(hI) - 40, <g key="mi">{mano(aI.b, dI, true)}</g>]);
   item.sort((a, b) => a[0] - b[0]);
-  return <g style={{ ...(q === "el" ? EL : {}), ...(sombra ? { filter: `drop-shadow(${40 * Math.max(0, C.c)}px 48px 0 rgba(70,74,98,${0.55 * Math.max(0, C.c)}))` } : {}) }} transform={`scale(${k})`}>{item.map((i) => i[1])}{az <= 45 && mano(aI.b, dI, true)}{mano(aD.b, dD, false)}</g>;
+  return <g style={{ ...(q === "el" ? EL : {}), ...(sombra && C.c > 0.05 ? { filter: `drop-shadow(${34 * C.c}px 40px 0 rgba(70,74,98,${0.42 * C.c}))` } : {}) }} transform={`scale(${k})`}>{item.map((i) => i[1])}</g>;
 };
-/** Hasta dónde llega la mano derecha de verdad (con la geometría, sin trampa). */
-export const alcance = (q: "el" | "ella", p: Pose): V3 => { const k = TALLA[q], D = { x: Math.cos(p.giro * R), y: 0, n: -Math.sin(p.giro * R) }, h = mas(mas({ x: p.hombros.x / k, y: p.hombros.y / k, n: p.hombros.n / k }, D, 46), { x: 0, y: -(p.alza ?? 0), n: 0 }), m = ik3(h, { x: p.manoD.x / k, y: p.manoD.y / k + 30, n: p.manoD.n / k + 6 }, B1, B2, { x: 0, y: 1, n: 1 }).b; return { x: m.x * k, y: (m.y - 30) * k, n: m.n * k }; };

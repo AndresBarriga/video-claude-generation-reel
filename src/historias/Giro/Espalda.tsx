@@ -27,7 +27,7 @@ export type Gesto = "normal" | "esfuerzo" | "miedo" | "alivio";
 /** Miembro plano del kit con un solo tono de sombra por el lado de abajo/derecha. */
 export const Miembro: React.FC<{ a: Pt; j: Pt; b: Pt; q: Q; c: string; s: string }> = ({ a, j, b, q, c, s }) => {
   const e = eje(a, j, b), lado = (i: number) => { const p = e[Math.max(0, i - 1)], n = e[Math.min(e.length - 1, i + 1)]; return -(n.y - p.y) * 0.55 + (n.x - p.x) * 0.83 > 0 ? 1 : -1; }, s1 = lado(7), s2 = lado(26), R1 = q[q.length - 1][1];
-  return (<g><circle cx={a.x} cy={a.y} r={q[0][1]} fill={c} /><path d={franja(e, q, -1, 1)} fill={c} /><circle cx={b.x} cy={b.y} r={R1} fill={c} /><path d={franja(e, q, 0.42 * s1, s1, 0, 0.5)} fill={s} opacity={0.55} /><path d={franja(e, q, 0.42 * s2, s2, 0.5, 1)} fill={s} opacity={0.55} /></g>);
+  return (<g><circle cx={a.x} cy={a.y} r={q[0][1]} fill={c} /><path d={`M${e.map((p) => `${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join(" L")}`} stroke={c} strokeWidth={R1 * 1.7} strokeLinejoin="round" fill="none" /><path d={franja(e, q, -1, 1)} fill={c} /><circle cx={b.x} cy={b.y} r={R1} fill={c} /><path d={franja(e, q, 0.42 * s1, s1, 0, 0.5)} fill={s} opacity={0.55} /><path d={franja(e, q, 0.42 * s2, s2, 0.5, 1)} fill={s} opacity={0.55} /></g>);
 };
 /** Mano del kit (redonda), con cuatro dedos sobre el canto y pulgar. `palma`: vista por la palma. */
 export const ManoG: React.FC<{ p: Pt; dir: number; esp?: boolean; palma?: boolean }> = ({ p, dir, esp, palma }) => (

@@ -1,0 +1,400 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "cierre",
+    "final": true
+   },
+   "volumen": 0.1,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.8
+   ]
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "gancho"
+   },
+   "volumen": 0.8,
+   "duracion": 0.6
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "eres"
+   },
+   "volumen": 0.45
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "alto."
+   },
+   "volumen": 0.5,
+   "duracion": 0.4
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "Vale."
+   },
+   "volumen": 0.6
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "arriba."
+   },
+   "volumen": 0.7,
+   "duracion": 0.8
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "empate",
+    "mas": 0.12
+   },
+   "volumen": 0.6
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "empate",
+    "palabra": "suelo."
+   },
+   "volumen": 0.95,
+   "duracion": 0.8
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "empate",
+    "palabra": "Ella,"
+   },
+   "volumen": 0.5,
+   "duracion": 0.4
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "empate",
+    "palabra": "primera."
+   },
+   "volumen": 0.4,
+   "duracion": 0.3
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "empate",
+    "palabra": "uno."
+   },
+   "volumen": 0.8
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "estudio"
+   },
+   "volumen": 0.45
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "estudio",
+    "palabra": "fácil?"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "estudio",
+    "palabra": "cuarenta"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "estudio",
+    "palabra": "cuatro"
+   },
+   "volumen": 0.6
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "estudio",
+    "palabra": "brazos"
+   },
+   "volumen": 0.5,
+   "duracion": 1.1
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "estudio",
+    "palabra": "entrena,",
+    "mas": -0.35
+   },
+   "volumen": 0.6
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "estudio",
+    "palabra": "sí."
+   },
+   "volumen": 0.8
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "palmo"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "palmo",
+    "palabra": "palmo"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "palmo",
+    "palabra": "entrena."
+   },
+   "volumen": 0.6
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "palmo",
+    "palabra": "brazo."
+   },
+   "volumen": 0.5,
+   "duracion": 0.4
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "hueco",
+    "mas": 0.1
+   },
+   "volumen": 0.75
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "hueco",
+    "palabra": "cadera"
+   },
+   "volumen": 0.5,
+   "duracion": 0.6
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "hueco",
+    "palabra": "alcance"
+   },
+   "volumen": 0.6
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "giro"
+   },
+   "volumen": 0.5,
+   "duracion": 0.4
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "giro",
+    "palabra": "mano"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "giro",
+    "palabra": "uno,"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "giro",
+    "palabra": "gira"
+   },
+   "volumen": 0.85,
+   "duracion": 1.0
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "giro",
+    "palabra": "borde"
+   },
+   "volumen": 0.6
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "giro",
+    "palabra": "Dos,"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "giro",
+    "palabra": "cadera"
+   },
+   "volumen": 0.6,
+   "duracion": 0.9
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "giro",
+    "palabra": "pared."
+   },
+   "volumen": 0.75,
+   "duracion": 0.5
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "giro",
+    "palabra": "sí,",
+    "mas": 0.2
+   },
+   "duracion": 0.25
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "giro",
+    "palabra": "estira"
+   },
+   "volumen": 0.7,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "llega"
+   },
+   "volumen": 0.7,
+   "duracion": 0.4
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "llega",
+    "palabra": "Mismo",
+    "mas": -0.25
+   },
+   "volumen": 0.6
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "llega",
+    "palabra": "misma"
+   },
+   "volumen": 0.6
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cierre"
+   },
+   "volumen": 0.4
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "es"
+   },
+   "volumen": 0.45,
+   "duracion": 0.3
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "Pero"
+   },
+   "volumen": 0.45
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "la",
+    "mas": 1.2
+   },
+   "volumen": 0.6,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "cadera.",
+    "mas": 0.2
+   },
+   "volumen": 0.5,
+   "duracion": 0.3
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "amigo"
+   },
+   "volumen": 0.6
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "llega",
+    "mas": 0.1
+   },
+   "volumen": 0.9
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "llega",
+    "mas": 0.24
+   },
+   "volumen": 0.7
+  }
+ ]
+}

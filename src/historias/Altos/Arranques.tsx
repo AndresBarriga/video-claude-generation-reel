@@ -14,14 +14,14 @@ const Quien: React.FC<{ q: "el" | "ella"; p: Postura; g?: Gesto }> = ({ q, p, g 
 const Largo: React.FC<{ x: number; q: "el" | "ella"; llega?: number; g?: Gesto; cota?: boolean }> = ({ x, q, llega = 1, g = "esfuerzo", cota }) => {
   const el = q === "el", m = el ? { x: x + 62, y: 700 - 104 * llega } : { x: x + 62, y: 760 - 64 * llega };
   const p: Postura = { cadera: { x: x - 6, y: el ? 1052 - 40 * llega : 1072 - 20 * llega }, incl: el ? 2 : 3, manoD: m, manoI: { x: x - 118, y: 800 }, pieD: { x: x + 92, y: 1330 }, pieI: { x: x - 96, y: 1330 }, codoD: 1, codoI: -1 };
-  return <g><Presa x={x - 118} y={812} c={AZ[0]} s={AZ[1]} /><Presa x={x + 62} y={602} c={NA[0]} s={NA[1]} aro /><Presa x={x + 96} y={1346} c={RS[0]} s={RS[1]} pie /><Presa x={x - 100} y={1346} c={RS[0]} s={RS[1]} pie /><Quien q={q} p={p} g={g} />
+  return <g><Presa x={x - 118} y={812} c={AZ[0]} s={AZ[1]} /><Presa x={x + 62} y={602} c={NA[0]} s={NA[1]} aro={1} /><Presa x={x + 96} y={1346} c={RS[0]} s={RS[1]} pie /><Presa x={x - 100} y={1346} c={RS[0]} s={RS[1]} pie /><Quien q={q} p={p} g={g} />
     {cota && <g stroke={RO} strokeWidth={11} strokeLinecap="round"><path d={`M${x + 186} 596 V${m.y - 26} M${x + 162} 596 h48 M${x + 162} ${m.y - 26} h48`} /></g>}</g>;
 };
 /** Pie alto: colgados de la misma presa, el pie va a la amarilla. t 0 = lo intenta, 1 = se pone de pie. */
 const Alto: React.FC<{ x: number; q: "el" | "ella"; t?: number; cae?: number; g?: Gesto }> = ({ x, q, t = 0, cae = 0, g = "esfuerzo" }) => {
   const el = q === "el", cad = el ? { x: x - 34 - 30 * cae, y: 1048 + 22 * cae } : { x: x - 14 - 26 * t, y: 966 - 66 * t };
   const p: Postura = { cadera: cad, incl: el ? -7 - 6 * cae : 2, manoD: { x: x + 38 + 24 * t, y: 624 }, manoI: t ? { x: x - 104, y: 506 } : { x: x - 38, y: 624 }, pieD: { x: x + 138 + 62 * cae, y: 974 + 74 * cae }, puntaD: 30 * cae, pieI: el ? { x: x - 108 - 20 * cae, y: 1352 } : { x: x - 88, y: 1208 - 60 * t }, puntaI: 24, codoD: 1, codoI: -1 };
-  return <g><Presa x={x} y={636} c={AZ[0]} s={AZ[1]} w={1.25} />{t > 0 && <Presa x={x - 104} y={516} c={AZ[0]} s={AZ[1]} />}<Presa x={x + 142} y={992} c={NA[0]} s={NA[1]} aro pie /><Quien q={q} p={p} g={g} />{cae > 0 && <path d={`M${x + 226} 962 l34 -20 M${x + 236} 1000 h40 M${x + 222} 1034 l30 22`} stroke={RO} strokeWidth={11} strokeLinecap="round" />}</g>;
+  return <g><Presa x={x} y={636} c={AZ[0]} s={AZ[1]} w={1.25} />{t > 0 && <Presa x={x - 104} y={516} c={AZ[0]} s={AZ[1]} />}<Presa x={x + 142} y={992} c={NA[0]} s={NA[1]} aro={1} pie /><Quien q={q} p={p} g={g} />{cae > 0 && <path d={`M${x + 226} 962 l34 -20 M${x + 236} 1000 h40 M${x + 222} 1034 l30 22`} stroke={RO} strokeWidth={11} strokeLinecap="round" />}</g>;
 };
 type F = { t: string[]; col?: string; sub: string; z: [number, number, number]; m: React.ReactNode; marc?: [number, number]; h?: boolean };
 const Marcador: React.FC<{ v: [number, number] }> = ({ v }) => <div style={{ position: "absolute", top: 520, width: 1080, display: "flex", justifyContent: "center", gap: 26, fontFamily: fuenteTitulo, fontWeight: 800, fontSize: 66, color: "#fff" }}>{(["1,90", "1,58"] as const).map((n, i) => <span key={n} style={{ background: i ? "#94762A" : "#2A5A60", border: "6px solid #fff", borderRadius: 20, padding: "2px 28px" }}>{n} <b style={{ color: AM }}>{v[i]}</b></span>)}</div>;
@@ -57,7 +57,7 @@ const FILAS: { n: string; d: string; f: F[] }[] = [
 const M1 = 300, M2 = 790;
 /** Gancho del s 0: ella estirada, a un palmo; él, de pie en la colchoneta y con la mano en el bolsillo, toca la presa. `el` 0 = fuera, 1 = tocando. */
 const Suelo: React.FC<{ el?: number; g?: Gesto }> = ({ el = 0, g = "esfuerzo" }) => (
-  <g><Presa x={560} y={878} c={NA[0]} s={NA[1]} aro /><Presa x={380} y={1080} c={AZ[0]} s={AZ[1]} /><Presa x={590} y={1606} c={RS[0]} s={RS[1]} pie /><Presa x={400} y={1606} c={RS[0]} s={RS[1]} pie />
+  <g><Presa x={560} y={878} c={NA[0]} s={NA[1]} aro={1} /><Presa x={380} y={1080} c={AZ[0]} s={AZ[1]} /><Presa x={590} y={1606} c={RS[0]} s={RS[1]} pie /><Presa x={400} y={1606} c={RS[0]} s={RS[1]} pie />
     <Quien q="ella" g={g} p={{ cadera: { x: 492, y: 1326 }, incl: 3, manoD: { x: 552, y: 972 }, manoI: { x: 380, y: 1068 }, pieD: { x: 586, y: 1590 }, pieI: { x: 404, y: 1590 }, codoD: 1, codoI: -1 }} />
     {el > 0 && <Quien q="el" g="alivio" p={{ cadera: { x: 772, y: 1292 }, incl: -2, manoI: { x: 612, y: 872 + 260 * (1 - el) }, dirI: -104, manoD: { x: 838, y: 1300 }, dirD: 118, pieD: { x: 826, y: 1634 }, pieI: { x: 734, y: 1634 }, codoI: -1, codoD: 1, mira: -1 }} />}
   </g>);
