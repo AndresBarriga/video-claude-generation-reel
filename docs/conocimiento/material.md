@@ -6,3 +6,16 @@
 - **Afiliación natural:** cuerda, casco, cintas, palo para chapar, pies de gato, mosquetones. Marcas: etiquetar solo si salen en el vídeo.
 - **Resistencia del mosquetón según cómo cuelga:** eje mayor cerrado 20 kN · eje menor y gatillo abierto 7 kN (EN 12275) · por la nariz <2 kN (Black Diamond). Son mínimos de rotura, no cargas de trabajo; al caer la fuerza es varias veces tu peso. Vídeo: E94. Ver chapar.md.
 - **Cuerda por dentro:** la funda tapa el alma. Revisión táctil de toda la cuerda: zona blanda, plana, dura o hinchada → retirar; una cuerda sana se dobla en U, si se pellizca en punta hay daño en el alma; alma a la vista → retirar (Petzl, Outside/Climbing, REI). **Arnés:** mirar el anillo y los puntos de encordamiento, donde roza; deshilachado = cambiarlo ya (Todd Skinner, Leaning Tower 2006: anillo gastado ~20 %, el nuevo estaba pedido; AAC 2007, NPS). Vídeo: E116.
+
+## La cuerda abre la rosca (E129, verificado 23-dic-2026)
+**Regla:** con nudo dinámico, la cuerda de freno sale por el lomo, lejos de la rosca. **Por qué:** si corre por encima, la desenrosca, empuja el gatillo y se sale. Mejor aún, cierre automático de tres movimientos.
+| Fuente | Dice | NO dice |
+|---|---|---|
+| Petzl, «Carabiner locking systems» | El roce y la vibración pueden desbloquear un cierre de rosca | No habla del nudo dinámico en concreto |
+| Edelrid, Knowledge Base | Con dinámico, la cuerda puede pasar sobre el gatillo y abrirlo; freno por el lado del lomo | Cuánta cuerda hace falta |
+| Mammut, guía de mosquetones | El roce con cuerda o roca puede abrir la rosca; con dinámico, mejor automático | — |
+| DAV Sicherheitsforschung, «Karabiner mit Verschlusssicherung» | La rosca tiende a abrirse si la cuerda corre por encima o hay muchos cambios de carga | Datos del ensayo |
+| bergundsteigen 2/06 (Semmel, DAV) | Aun con el cierre al lado contrario hubo accidentes: el mosquetón gira o la cuerda se riza. Remedio: Safelock | — |
+| The Mountaineers, «Almost Toast» | Rápel con dinámico y mano cambiada: se abrió. Lo repitieron y se abrió cerca de la mitad de las veces. Sin heridos | Si la rosca estaba cerrada al empezar; sentido de giro |
+| American Alpine Club, Ouray (Colorado) | Caída de 80 pies (~24 m); la frenó con la cuerda en el brazo; después reprodujo el fallo | Si comprobó la rosca; sentido de giro; nº de pruebas |
+| Climbing (el mismo accidentado) | Bastan unos 15–30 cm de cuerda sobre la rosca | Leído solo en el extracto del buscador: no usar en el vídeo |

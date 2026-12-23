@@ -1,0 +1,127 @@
+{
+ "id": "E131",
+ "titulo": "Claro, eres alto",
+ "nicho": "escalada",
+ "plantilla": "Altos",
+ "formato": "explicativo",
+ "verificado": true,
+ "forma": "comparacion",
+ "pregunta": "¿De verdad los altos lo tienen más fácil?",
+ "se_responde_s": 13,
+ "envio": "Ese amigo alto que llega a todo sin estirarse",
+ "f0_prueba": true,
+ "bucles": {
+  "L1": "¿Quién gana el paso del pie alto?",
+  "L2": "¿Quién lo tiene más fácil?",
+  "L3": "¿Dónde está el palmo que falta?"
+ },
+ "fuentes": [
+  "Mermier y otros, 2000, British Journal of Sports Medicine 34:359-365",
+  "Eric Hörst, Fundamentals of Technique (Nicros)",
+  "REI, Climbing Techniques and Moves"
+ ],
+ "escenas": [
+  {
+   "visual": "gancho",
+   "tipo": "gancho",
+   "texto": "Claro, eres alto. Vale. ¿Y este paso? Pie arriba.",
+   "claves": [
+    "alto.",
+    "paso?",
+    "arriba."
+   ],
+   "abre": [
+    "L1"
+   ]
+  },
+  {
+   "visual": "empate",
+   "tipo": "texto",
+   "texto": "Él, al suelo. Ella, a la primera. Uno a uno.",
+   "claves": [
+    "suelo.",
+    "primera.",
+    "Uno"
+   ],
+   "abre": [
+    "L2"
+   ],
+   "cierra": [
+    "L1"
+   ]
+  },
+  {
+   "visual": "estudio",
+   "tipo": "texto",
+   "texto": "Entonces, ¿quién lo tiene más fácil? Midieron a cuarenta y cuatro escaladores. Ser alto o tener los brazos largos casi no decía quién escalaba mejor. Lo que se entrena, sí.",
+   "claves": [
+    "fácil?",
+    "cuarenta",
+    "casi",
+    "sí."
+   ],
+   "cierra": [
+    "L2"
+   ],
+   "cambio": "los 44 se ordenan por altura → se ordenan por nivel y las alturas quedan mezcladas"
+  },
+  {
+   "visual": "palmo",
+   "tipo": "texto",
+   "texto": "¿Y el palmo que le falta a ella? También se entrena. Y no está en el brazo.",
+   "claves": [
+    "palmo",
+    "entrena.",
+    "brazo."
+   ],
+   "abre": [
+    "L3"
+   ]
+  },
+  {
+   "visual": "hueco",
+   "tipo": "texto",
+   "texto": "Mírala de perfil. Entre su cadera y la pared queda aire. Y ese aire es alcance que pierde.",
+   "claves": [
+    "perfil.",
+    "aire.",
+    "alcance"
+   ]
+  },
+  {
+   "visual": "giro",
+   "tipo": "texto",
+   "texto": "Sube la mano derecha, así que: uno, gira el pie derecho y pisa con el borde del dedo pequeño. Dos, la cadera derecha, a la pared. Tres, ahora sí, estira ese brazo.",
+   "claves": [
+    "derecha,",
+    "pie",
+    "pequeño.",
+    "cadera",
+    "brazo."
+   ],
+   "cambio": "pie → cadera → mano; la cota del palmo se va cerrando"
+  },
+  {
+   "visual": "llega",
+   "tipo": "texto",
+   "texto": "Y llega. Mismo paso, misma altura.",
+   "claves": [
+    "llega.",
+    "misma"
+   ],
+   "cierra": [
+    "L3"
+   ]
+  },
+  {
+   "visual": "cierre",
+   "tipo": "cierre",
+   "texto": "A veces sí es la altura. Pero prueba antes la cadera. Mándaselo a ese amigo que llega a todo.",
+   "claves": [
+    "altura.",
+    "cadera.",
+    "todo."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+// E131 · cámara, títulos, cotas y marcador.
+import React from "react";
+import { fuenteTexto, fuenteTitulo } from "../../tema";
+import { TALLA, type Pose, alcance } from "./esqueleto";
+import { HOLD } from "./poses";
+export const RO = "#FF4D3D", VE = "#35C97A", AM = "#FFC83D", T = "#141B26";
+export const cl = (x: number) => Math.max(0, Math.min(1, x));
+export const tr = (f: number, a: number, b: number) => cl((f - a) / Math.max(1, b - a));
+export const sv = (x: number) => { const t = cl(x); return t * t * (3 - 2 * t); };
+/** Entra rápido y se pasa un pelín. */
+export const pop = (f: number, a: number, n = 9) => { const t = tr(f, a, a + n); return t <= 0 ? 0 : 1 + 2.2 * (t - 1) ** 3 + 1.2 * (t - 1) ** 2; };
+export const mix = (a: number, b: number, t: number) => a + (b - a) * t;
+export const Cam3: React.FC<{ x: number; y: number; z: number; r?: number; children: React.ReactNode }> = ({ x, y, z, r = 0, children }) => <svg viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0, width: 1080, height: 1920 }}><g transform={`translate(540 1010) scale(${z}) rotate(${r}) translate(${-x} ${-y})`}>{children}</g></svg>;
+/** Título grande del gancho: líneas que entran con golpe. */
+export const Titulo: React.FC<{ l: { t: string; k: number; c?: string }[]; y?: number; tam?: number }> = ({ l, y = 262, tam = 118 }) => <div style={{ position: "absolute", top: y, width: 1080, textAlign: "center", fontFamily: fuenteTitulo, fontWeight: 800, fontSize: tam, lineHeight: 1.03, WebkitTextStroke: `22px ${T}`, paintOrder: "stroke fill" }}>{l.map((x, i) => <div key={i} style={{ color: x.c ?? "#fff", opacity: cl(x.k * 3), transform: `scale(${0.7 + 0.3 * x.k})` }}>{x.t}</div>)}</div>;
+/** Etiqueta con fondo. */
+export const Pill: React.FC<{ t: string; x: number; y: number; k?: number; c?: string; f?: string; tam?: number; r?: number }> = ({ t, x, y, k = 1, c = "#fff", f = "rgba(20,27,38,.92)", tam = 54, r = 0 }) => k <= 0 ? null : <div style={{ position: "absolute", left: x - 540, top: y, width: 1080, display: "flex", justifyContent: "center", opacity: cl(k * 3), transform: `scale(${0.75 + 0.25 * k}) rotate(${r}deg)` }}><span style={{ fontFamily: fuenteTitulo, fontWeight: 800, fontSize: tam, lineHeight: 1.12, color: c, background: f, borderRadius: 20, padding: "8px 28px 10px", whiteSpace: "nowrap", border: `5px solid ${T}` }}>{t}</span></div>;
+export const Fuente: React.FC<{ t: string; k: number; y?: number }> = ({ t, k, y = 1500 }) => <div style={{ position: "absolute", top: y, width: 1080, textAlign: "center", opacity: k }}><span style={{ fontFamily: fuenteTexto, fontWeight: 700, fontSize: 36, color: "#fff", background: "rgba(20,27,38,.8)", borderRadius: 12, padding: "6px 20px" }}>{t}</span></div>;
+/** Cota con topes, en coordenadas de la pared. */
+export const Cota: React.FC<{ a: [number, number]; b: [number, number]; c?: string; k?: number; w?: number; t?: number }> = ({ a, b, c = RO, k = 1, w = 10, t = 22 }) => { const G = Math.hypot(b[0] - a[0], b[1] - a[1]); if (k <= 0 || G < 7) return null; const ux = (b[0] - a[0]) / G, uy = (b[1] - a[1]) / G, e = [a[0] + ux * G * k, a[1] + uy * G * k], d = `M${a[0]} ${a[1]} L${e[0]} ${e[1]} M${a[0] - uy * t} ${a[1] + ux * t} L${a[0] + uy * t} ${a[1] - ux * t} M${e[0] - uy * t} ${e[1] + ux * t} L${e[0] + uy * t} ${e[1] - ux * t}`; return <g strokeLinecap="round" fill="none"><path d={d} stroke={T} strokeWidth={w + 9} /><path d={d} stroke={c} strokeWidth={w} /></g>; };
+export const LABIO = HOLD.y - 12;
+/** Punta de los dedos de la mano derecha (con la mano estirada). */
+export const puntas = (q: "el" | "ella", p: Pose) => { const a = alcance(q, p); return { x: a.x, y: a.y - (24 + 30 * (1 - (p.agD ?? 1))) * TALLA[q], n: a.n }; };
+export const Marcador: React.FC<{ v: [number, number]; k?: number; salto?: number; y?: number }> = ({ v, k = 1, salto = 0, y = 500 }) => <div style={{ position: "absolute", top: y, width: 1080, display: "flex", justifyContent: "center", gap: 24, opacity: cl(k * 3), transform: `scale(${0.7 + 0.3 * k})`, fontFamily: fuenteTitulo, fontWeight: 800 }}>{(["1,90", "1,58"] as const).map((n, i) => <span key={n} style={{ display: "flex", alignItems: "center", gap: 18, background: i ? "#8A6C22" : "#285860", border: `6px solid #fff`, borderRadius: 22, padding: "2px 10px 2px 24px", fontSize: 58, color: "#fff" }}>{n}<b style={{ display: "inline-block", minWidth: 66, textAlign: "center", background: T, color: AM, borderRadius: 14, fontSize: 64, transform: `scale(${i === 1 ? 1 + 0.55 * salto : 1})` }}>{v[i]}</b></span>)}</div>;
+/** Rayitas de golpe. */
+export const Golpe: React.FC<{ x: number; y: number; g: number; c?: string; r?: number; a?: number[] }> = ({ x, y, g, c = "#fff", r = 90, a = [200, 232, 270, 308, 340] }) => g <= 0 || g > 12 ? null : <g stroke={c} strokeWidth={11} strokeLinecap="round" opacity={1 - (g / 12) ** 2}>{a.map((d) => { const u = Math.cos(d / 57.3), w = Math.sin(d / 57.3), q = r + g * 6; return <path key={d} d={`M${x + u * q} ${y + w * q} l${u * (44 - g * 2.4)} ${w * (44 - g * 2.4)}`} />; })}</g>;
+/** Nubecilla de magnesio o de polvo. */
+export const Polvo: React.FC<{ x: number; y: number; g: number; s?: number; n?: number; c?: string; piso?: boolean }> = ({ x, y, g, s = 1, n = 9, c = "#fff", piso }) => g <= 0 || g > 20 ? null : <g fill={c} opacity={0.85 * (1 - g / 20)}>{Array.from({ length: n }, (_, i) => { const a = piso ? Math.PI + (Math.PI * (i + 0.5)) / n : (i / n) * 6.283, d = (18 + g * (7 + (i * 37) % 5)) * s; return <circle key={i} cx={x + Math.cos(a) * d * (piso ? 1.7 : 1)} cy={y + Math.sin(a) * d * (piso ? 0.55 : 0.8)} r={(9 + ((i * 13) % 9)) * s * (1 - g / 34)} />; })}</g>;
