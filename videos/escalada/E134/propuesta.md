@@ -1,6 +1,6 @@
 # E134 · El suelo se va (desde arriba, la altura crece)
 
-**Estado: aprobada (arranque A, guion v3). Esperando el audio de Andrés. Agente `critico`: sin pasar.**
+**Estado: aprobada (arranque A, guion v3). Vídeo final hecho el 23-dic; falta el OK para publicar. Agente `critico`: sin pasar; `revisor`: aplicado.**
 OK de Andrés (puerta 1): 2026-12-23 11:41 («ok, dame el texto, te mando y haces ya todo»)
 
 ## Opinión

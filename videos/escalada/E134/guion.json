@@ -1,0 +1,128 @@
+{
+ "id": "E134",
+ "titulo": "El suelo se va (desde arriba, la altura crece)",
+ "nicho": "escalada",
+ "plantilla": "Vertigo",
+ "formato": "divulgativo",
+ "verificado": true,
+ "forma": "choque",
+ "pregunta": "¿Cómo que el suelo se va?",
+ "se_responde_s": 8,
+ "envio": "a quien se queda bloqueado arriba",
+ "f0_prueba": true,
+ "fuentes": [
+  "Stefanucci y Proffitt 2009, J Exp Psychol HPP 35(2):424-438: balcón de 8 m, 12,57 m desde arriba (+60 %), 24 personas.",
+  "Pijpers et al. 2006, Ecological Psychology 18(3):131-161: misma travesía baja y alta; con ansiedad baja el alcance máximo percibido y el real."
+ ],
+ "bucles": {
+  "L1": "¿Cuánto engaña la altura y por qué?",
+  "L2": "¿Con qué más te engaña?",
+  "L3": "¿Y qué hago cuando me pasa?"
+ },
+ "cola": 0.6,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "gancho",
+   "texto": "Miras abajo… y el suelo se va.",
+   "claves": [
+    "va."
+   ],
+   "abre": [
+    "L1"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "suma",
+   "texto": "Tu cabeza le suma un sesenta por ciento.",
+   "claves": [
+    "sesenta",
+    "ciento."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "balcon",
+   "texto": "Asomaron a gente a un balcón de ocho metros. Les parecieron doce y medio.",
+   "claves": [
+    "ocho",
+    "metros.",
+    "doce",
+    "medio."
+   ],
+   "cambio": "el balcón se estira de 8 a 12,5",
+   "fuente": "Stefanucci y Proffitt, 2009"
+  },
+  {
+   "tipo": "texto",
+   "visual": "arriba",
+   "texto": "Por eso, arriba, todo parece más alto.",
+   "claves": [
+    "alto."
+   ],
+   "abre": [
+    "L2"
+   ],
+   "cierra": [
+    "L1"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "brazo",
+   "texto": "Y no solo te engaña con el suelo. En un rocódromo pusieron las mismas presas abajo y arriba. Arriba, con miedo, la gente creía que llegaba menos lejos. Y llegaba menos lejos de verdad.",
+   "claves": [
+    "mismas",
+    "miedo,",
+    "menos",
+    "verdad."
+   ],
+   "cambio": "mano que no llega → la misma travesía abajo y arriba → la marca del alcance baja → y la mano también",
+   "fuente": "Pijpers et al., 2006"
+  },
+  {
+   "tipo": "texto",
+   "visual": "pared",
+   "texto": "Pero la pared no ha crecido.",
+   "claves": [
+    "crecido."
+   ],
+   "cierra": [
+    "L2"
+   ],
+   "abre": [
+    "L3"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "pie",
+   "texto": "Mira tu siguiente pie. No el suelo.",
+   "claves": [
+    "pie.",
+    "suelo."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "sigue",
+   "texto": "Un pie. Luego el otro. Y sigues.",
+   "claves": [
+    "sigues."
+   ],
+   "cierra": [
+    "L3"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cierre",
+   "texto": "Mándaselo a quien se queda bloqueado arriba.",
+   "claves": [
+    "Mándaselo",
+    "bloqueado"
+   ]
+  }
+ ]
+}

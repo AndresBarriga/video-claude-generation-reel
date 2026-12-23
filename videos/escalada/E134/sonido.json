@@ -1,0 +1,280 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "cierre",
+    "final": true
+   },
+   "volumen": 0.1,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.6
+   ]
+  },
+  {
+   "nombre": "viento",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "cierre",
+    "final": true
+   },
+   "volumen": 0.09,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.6
+   ]
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "gancho"
+   },
+   "volumen": 0.7,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "caida",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "el"
+   },
+   "volumen": 0.8,
+   "duracion": 1.6
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "suma",
+    "palabra": "un",
+    "mas": -0.1
+   },
+   "duracion": 0.22
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "suma",
+    "palabra": "sesenta"
+   },
+   "volumen": 0.8,
+   "duracion": 1.2,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "balcon"
+   },
+   "volumen": 0.6
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "balcon",
+    "palabra": "ocho"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "cable",
+   "inicio": {
+    "escena": "balcon",
+    "palabra": "parecieron"
+   },
+   "volumen": 0.6,
+   "duracion": 1.1
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "arriba"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "latido",
+   "inicio": {
+    "escena": "arriba",
+    "palabra": "arriba,"
+   },
+   "volumen": 0.7,
+   "duracion": 1.9
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "brazo",
+    "palabra": "no"
+   },
+   "volumen": 0.6,
+   "duracion": 0.6
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "brazo",
+    "palabra": "mismas"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "brazo",
+    "palabra": "abajo"
+   },
+   "volumen": 0.45
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "brazo",
+    "palabra": "arriba."
+   },
+   "volumen": 0.45
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "brazo",
+    "palabra": "arriba.",
+    "mas": 0.5
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "latido",
+   "inicio": {
+    "escena": "brazo",
+    "palabra": "miedo,"
+   },
+   "volumen": 0.6,
+   "duracion": 3.8
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "brazo",
+    "palabra": "menos",
+    "mas": -0.1
+   },
+   "volumen": 0.55
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "brazo",
+    "palabra": "lejos.",
+    "mas": 1.45
+   },
+   "volumen": 0.6,
+   "duracion": 1
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "pared"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "pared",
+    "palabra": "no"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "pie",
+    "palabra": "siguiente"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "pie",
+    "palabra": "pie."
+   },
+   "volumen": 0.6
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "pie",
+    "palabra": "suelo."
+   },
+   "volumen": 0.5,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "sigue",
+    "palabra": "pie."
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "sigue",
+    "palabra": "Luego"
+   },
+   "volumen": 0.5,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "sigue",
+    "palabra": "otro."
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "sigue",
+    "palabra": "sigues."
+   },
+   "volumen": 0.5,
+   "duracion": 0.6
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cierre"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "cierre",
+    "mas": 0.2
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "bloqueado"
+   },
+   "volumen": 0.6
+  }
+ ]
+}
