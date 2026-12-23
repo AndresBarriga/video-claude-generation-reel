@@ -33,6 +33,7 @@ Siguientes: leer la vía · factor de caída · llegas al nudo y no tocas el sue
 Cada uno con una `forma` de gancho distinta a la del anterior (manual §3), apuntada en `molde_gancho` de `maestra.csv`.
 
 ## Cola (en orden; almacén en `docs/ideas/`)
+- **La culpa es de un árbol (E128, croquis): aprobado el 23-dic, en borrador** (chat del 23-dic). **Ideas para otros chats: `docs/ideas/tanda-2026-12-23.md`** (ids E129–E133 ya reservados).
 - **Publicados el 22-dic:** Circuito (E124, 15:13, https://www.instagram.com/reel/DhQPaOfjSbr/) y Talón en el desplome (E120, 20:35, https://www.instagram.com/reel/DhQ0VJ4Ctab/). Asociarlos en `ig-map.json` cuando la API los traiga.
 - **Tu semana de escalador (E123): no publicar todavía.** Terminado, pero con el arranque flojo (pantalla partida, figuras pequeñas, muchos rótulos). Hacer 3 arranques dibujados y que Andrés elija (23-dic); el resto del vídeo puede valer.
 - **Cinco presas (E125): final nuevo renderizado el 23-dic 08:49** (retoques visuales, misma voz y arranque; qa-final OK). Enviado a Andrés en el chat; falta su OK para publicar. Sustituye al final del 22-dic.

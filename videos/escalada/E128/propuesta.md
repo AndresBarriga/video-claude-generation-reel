@@ -1,6 +1,7 @@
 # E128 · La culpa es de un árbol (encuentra tu vía con el croquis)
 
-**Estado: puerta 1 abierta. Arranque A elegido (09:57), guion v2 sin grados (10:01); falta el OK de Andrés.**
+**Estado: aprobada. Toca el borrador sin voz.**
+OK de Andrés (puerta 1): 2026-12-23 10:02 («ok... venga vale», al guion v2 sin grados)
 
 ## Opinión
 Buena: le ha pasado a casi todo el que escala en roca y nadie lo cuenta. Riesgo: no hay ningún vídeo de croquis con datos; es una apuesta. Lo que la salva es que sea un juego (qué falta en esta pared), no una clase de símbolos.
