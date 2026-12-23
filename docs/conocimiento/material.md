@@ -20,3 +20,15 @@
 | The Mountaineers, «Almost Toast» | Rápel con dinámico y mano cambiada: se abrió. Lo repitieron y se abrió cerca de la mitad de las veces. Sin heridos | Si la rosca estaba cerrada al empezar; sentido de giro |
 | American Alpine Club, Ouray (Colorado) | Caída de 80 pies (~24 m); la frenó con la cuerda en el brazo; después reprodujo el fallo | Si comprobó la rosca; sentido de giro; nº de pruebas |
 | Climbing (el mismo accidentado) | Bastan unos 15–30 cm de cuerda sobre la rosca | Leído solo en el extracto del buscador: no usar en el vídeo |
+
+## Con qué escalaban hace cien años (E138, investigado 23-dic-2026)
+**Resumen:** suela de cáñamo trenzado o fieltro, cuerda de cáñamo atada a la barriga, 3–4 clavos, 2–3 mosquetones de acero y martillo. No «iban sin nada». Lo que cambia no es la vía, es poder caerse.
+| Fuente | Dice | NO dice |
+|---|---|---|
+| Alpines Museum del DAV (Múnich), ficha de pieza de 1910–1920 | Suelas de cáñamo de Manila trenzado, de los años 1880 a los 1930; serraje o lona | Cuánto agarraban |
+| Lutz y Mair, *Berg & Steigen* 2/02 | Hasta los años 30, cuerda de cáñamo a la barriga, casi todos igual | — |
+| *Mitteilungen* 1920 (vía Middendorf, bigwallgear.com) | Llevar 3–4 clavos, 2–3 mosquetones, martillo y anillos de cuerda | Que todos lo hicieran |
+| *Mitteilungen* 1928 (vía Middendorf) | Un mosquetón se rompió con 80 kg y 1 m de caída | Modelo, autor, si otros aguantaron. Falta ver el original |
+| Middendorf, *Alpine Journal* 2022, p. 174 | Caer más de 3 m con las cuerdas de entonces era una apuesta | Año exacto |
+| UIAA, *Scales of Difficulty* (PDF) | Escala I–VI; VII en 1978, tarde; VI ≈ 5c/6a | Que el VI fuera el límite humano |
+| outdoor-magazin.com · kletterblock.de | VII en Sajonia ya en 1922 · Strubich, 1918 | — |

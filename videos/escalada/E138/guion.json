@@ -1,0 +1,137 @@
+{
+ "id": "E138",
+ "titulo": "Esto era un arnés (tu calentamiento, hace cien años)",
+ "nicho": "escalada",
+ "formato": "exploratorio",
+ "verificado": false,
+ "forma": "peligro",
+ "pregunta": "¿Y si se cae?",
+ "se_responde_s": 27,
+ "envio": "al amigo que calienta en 6a y se queja",
+ "f0_prueba": true,
+ "fuentes": [
+  "Alpines Museum (DAV, Múnich): suela de cáñamo trenzado, 1880–1930",
+  "Lutz y Mair, Berg & Steigen 2/02: cuerda de cáñamo a la barriga hasta los años 30",
+  "Mitteilungen del Alpenverein 1920 y 1928, citadas por Middendorf (bigwallgear.com)",
+  "Middendorf, Alpine Journal 2022, p. 174",
+  "UIAA, The Scales of Difficulty in Climbing"
+ ],
+ "bucles": {
+  "L1": "¿Y si se cae?",
+  "L2": "¿Subiría yo mi 6a con lo suyo?",
+  "L3": "¿Entonces eran peores que yo?"
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "arnes",
+   "texto": "En mil novecientos veintiséis, esto era un arnés. Y esto, una chapa. ¿Y si se cae?",
+   "claves": [
+    "arnés.",
+    "chapa.",
+    "cae?"
+   ],
+   "abre": [
+    "L1"
+   ],
+   "cambio": "cuerda a la barriga y pie en el aire → clavo → colgado de una mano"
+  },
+  {
+   "tipo": "texto",
+   "visual": "hoy",
+   "texto": "Pues aquí, tú, calientas. Hace cien años, era el tope de la escala.",
+   "claves": [
+    "tope",
+    "calientas."
+   ],
+   "abre": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "reto",
+   "texto": "¿La subes con lo suyo?",
+   "claves": [
+    "suyo?"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "suela",
+   "texto": "Fuera los pies de gato. Toma: suela de cáñamo, como unas alpargatas.",
+   "claves": [
+    "cáñamo,",
+    "alpargatas."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "cuerda",
+   "texto": "Fuera el arnés y tu cuerda, que estira. Toma: cáñamo, atado a la barriga.",
+   "claves": [
+    "estira.",
+    "barriga."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "clavos",
+   "texto": "Fuera las chapas. Tres o cuatro clavos, y los pones tú.",
+   "claves": [
+    "clavos,",
+    "tú."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "ensayo",
+   "texto": "¿Y si te caes? En mil novecientos veintiocho probaron un mosquetón. Ochenta kilos, un metro de caída… Se rompió.",
+   "claves": [
+    "Ochenta",
+    "metro",
+    "rompió."
+   ],
+   "cierra": [
+    "L1"
+   ],
+   "abre": [
+    "L3"
+   ],
+   "cambio": "saco de 80 kg → cota de 1 m → rotura",
+   "fuente": "Mitteilungen des Alpenvereins, 1928"
+  },
+  {
+   "tipo": "texto",
+   "visual": "giro",
+   "texto": "No eran peores que tú. Es que no podían caerse.",
+   "claves": [
+    "peores",
+    "caerse."
+   ],
+   "cierra": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "vuelo",
+   "texto": "Tú, sí.",
+   "claves": [
+    "sí."
+   ],
+   "cierra": [
+    "L3"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cierre",
+   "texto": "Mándaselo al que calienta en seis a… y se queja.",
+   "claves": [
+    "Mándaselo",
+    "queja."
+   ]
+  }
+ ]
+}
