@@ -35,7 +35,7 @@ Cada uno con una `forma` de gancho distinta a la del anterior (manual §3), apun
 ## Cola (en orden; almacén en `docs/ideas/`)
 - **Publicados el 22-dic:** Circuito (E124, 15:13, https://www.instagram.com/reel/DhQPaOfjSbr/) y Talón en el desplome (E120, 20:35, https://www.instagram.com/reel/DhQ0VJ4Ctab/). Asociarlos en `ig-map.json` cuando la API los traiga.
 - **Tu semana de escalador (E123): no publicar todavía.** Terminado, pero con el arranque flojo (pantalla partida, figuras pequeñas, muchos rótulos). Hacer 3 arranques dibujados y que Andrés elija (23-dic); el resto del vídeo puede valer.
-- **Cinco presas (E125): retoques visuales en marcha** (Andrés, 23-dic 08:02). No publicar el final del 22-dic sin preguntarle. Código subido; falta la voz de Danny (no está en el repo) para renderizar el final. Arranque, guion y tiempos no cambian.
+- **Cinco presas (E125): retoques visuales en marcha** (Andrés, 23-dic 08:02). No publicar el final del 22-dic sin preguntarle. Código subido; voz de Danny ya en `videos/escalada/E125/voz.mp3` (126/126 palabras); renderizando el final. Arranque, guion y tiempos no cambian.
 0. **PRODUCIR PRONTO — «Misma mochila. Mismo peso.»** (Andrés lo confirma el 21-dic; @reinodecumbres sacó 69K con «no es la mochila… es cómo la armaste», 5,4×) (E105, cuerpo/divulgativo, primera prueba del formato): guion v2 aprobado por Andrés 12-dic → `videos/escalada/E105/propuesta.md`. Falta escenario nuevo, escenas y render.
 1. ~~Comba en las primeras chapas~~ (aparcado: chapaje ya salió 4 veces; solo por otra puerta)
 2. Mito: más dominadas / una a un brazo
