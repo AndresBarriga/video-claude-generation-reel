@@ -1,0 +1,84 @@
+{
+ "id": "E139",
+ "titulo": "El anillo (la mano se abre, el anillo no)",
+ "nicho": "escalada",
+ "plantilla": "Anillo",
+ "formato": "divulgativo",
+ "gl": "swangle",
+ "verificado": true,
+ "forma": "peligro",
+ "pregunta": "¿Se le va el dedo?",
+ "se_responde_s": 9,
+ "envio": "a quien se acaba de casar o escala con anillos",
+ "f0_prueba": true,
+ "fuentes": [
+  "Kupfer et al. 1999, J Hand Surg Am 24(6):1249-1253: 44 dedos de cadáver, anillo de metal; amputación con 154 N de media (de 36 a 346 N); la fuerza máxima coincide con la rotura de la piel.",
+  "Jewett et al. 2021, J Hand Surg Am 46(11):1030.e1-1030.e5: silicona 53 N de media (99,9 N con el puño cerrado) y se rompe siempre el anillo; metal 495 N.",
+  "DAV, folleto Boulderschein y reglas de rocódromo: sin anillos, pueden engancharse en una presa."
+ ],
+ "bucles": {
+  "L1": "¿Cuánto aguanta ese dedo?",
+  "L2": "¿Por qué tan poco, si de ese dedo te cuelgas?",
+  "L3": "¿Y si no me lo quiero quitar?"
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "gancho",
+   "texto": "Resbalas con el anillo puesto. La mano se te abre. El anillo… no.",
+   "cambio": "primera persona: mano y pie → el pie se escapa → la mano se abre → el anillo topa con el reborde de la presa",
+   "abre": ["L1"],
+   "claves": ["anillo", "abre.", "no."]
+  },
+  {
+   "tipo": "texto",
+   "visual": "medidor",
+   "texto": "¿Cuánto aguanta tu dedo?",
+   "claves": ["dedo?"]
+  },
+  {
+   "tipo": "texto",
+   "visual": "laboratorio",
+   "texto": "En un laboratorio, de media, dieciséis kilos. En otro, cincuenta. Tú pesas más.",
+   "abre": ["L2"],
+   "cierra": ["L1"],
+   "claves": ["dieciséis", "cincuenta.", "más."],
+   "cambio": "la aguja para en 16 → salta a 50 → tu peso, encima de las dos"
+  },
+  {
+   "tipo": "texto",
+   "visual": "diecisiete",
+   "texto": "Y eso que, colgado de una mano, ese dedo ya carga unos diecisiete.",
+   "claves": ["dedo", "diecisiete."]
+  },
+  {
+   "tipo": "texto",
+   "visual": "piel",
+   "texto": "Pero ahí tiran los tendones. El anillo tira de la piel. Y cuando la piel cede, se acabó.",
+   "cambio": "camino de la fuerza por el tendón → el anillo se ladea y tira de la piel → corte a negro",
+   "cierra": ["L2"],
+   "claves": ["tendones.", "piel.", "acabó."]
+  },
+  {
+   "tipo": "texto",
+   "visual": "fuera",
+   "abre": ["L3"],
+   "texto": "Así que, antes de escalar, fuera. ¿No quieres quitártelo? Silicona: se rompía, de media, con entre cinco y diez kilos.",
+   "cambio": "anillo al bolsillo con cremallera → el de silicona salta y la mano sale entera",
+   "claves": ["fuera.", "Silicona:", "diez"]
+  },
+  {
+   "tipo": "texto",
+   "visual": "bueno",
+   "texto": "El anillo bueno es el que se rompe.",
+   "cierra": ["L3"],
+   "claves": ["bueno", "rompe."]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "envio",
+   "texto": "Mándaselo a quien se acaba de casar.",
+   "claves": ["casar."]
+  }
+ ]
+}
