@@ -27,7 +27,7 @@
   { "visual": "quita", "tipo": "texto", "texto": "Ahora quita una. ¿Cuál?", "claves": ["quita", "¿Cuál?"], "abre": ["L2"] },
   { "visual": "dato", "tipo": "texto", "texto": "En dos mil veinticinco, en rocódromos alemanes y austriacos, hubo once caídas al suelo de primero. Solo tres, por debajo de la quinta.", "claves": ["once", "tres", "quinta."], "cambio": "las once marcas entran una a una en la pared: tres abajo, ocho arriba" },
   { "visual": "repite", "tipo": "texto", "texto": "Sin la cuerda de chapar, no llegas. Pero sin ella no chapas. Si nada estira, tampoco. Pero el golpe es más seco. Sin la cuerda floja, tampoco. Y esa sobra.", "claves": ["chapar,", "estira,", "seco.", "floja,", "sobra."], "cierra": ["L2"], "cambio": "la misma caída tres veces, cada una sin su tramo: a 3 m, a 2 m y a 2 m" },
-  { "visual": "regla", "tipo": "texto", "texto": "Si aseguras: hasta la quinta, nada de cuerda floja. Luego, como mucho, hasta el muslo. Le das para chapar y, en cuanto chapa, recoges.", "claves": ["quinta,", "muslo.", "recoges."], "cambio": "cuerda justa en las cinco primeras; del suelo al muslo en la sexta; da, clic, recoge" },
+  { "visual": "regla", "tipo": "texto", "texto": "Si aseguras: hasta la quinta, nada de cuerda floja. Luego, que no te baje del arnés. Le das para chapar y, en cuanto chapa, recoges.", "claves": ["quinta,", "arnés.", "recoges."], "cambio": "cuerda justa en las cinco primeras; del suelo al arnés en la sexta; da, clic, recoge" },
   { "visual": "cierre", "tipo": "cierre", "texto": "Mándaselo a quien te asegura.", "claves": ["asegura."] }
  ]
 }

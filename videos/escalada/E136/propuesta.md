@@ -1,6 +1,7 @@
 # E136 · La sexta chapa también es suelo
 
-**Estado: propuesta (23-dic). Falta que Andrés elija arranque y dé el OK (puerta 1). No hay escenas construidas.**
+**Estado: arranque A aprobado (23-dic). Muñecos rehechos y hoja con el arranque y el desarrollo. Falta la voz de Danny; sin animar.**
+OK de Andrés (puerta 1): 2026-12-23 17:07 («sí, vamos al 1»)
 
 ## Opinión
 Buena, con una condición: hay que decir que hacen falta unos dos metros de cuerda floja. Con la cuerda bien llevada, desde la sexta te quedas a 1–2 m del suelo. La suma «cuerda que saca + un poco de comba + lo que estira» no llega sola.
@@ -12,7 +13,7 @@ Riesgos: es la quinta vez que tocamos chapar o la cuerda floja, y betaclimblab s
 ## Mensaje
 Desde la sexta también puedes llegar al suelo, y lo único que sobra en esa caída es la cuerda floja de quien te asegura.
 
-## Arranques (`HojaSexta`)
+## Arranques (la A está en `HojaSexta`; B y C, en el primer commit de la rama)
 | | Forma | Claridad | Curiosidad | En juego | Verdad |
 |---|---|---|---|---|---|
 | **A · Del suelo ni te acuerdas** (recomendado) | `choque` | 5 | 4 | 5 | 5 |
@@ -35,11 +36,11 @@ Desde la sexta también puedes llegar al suelo, y lo único que sobra en esa ca�
 | s | Voz | Pantalla |
 |---|---|---|
 | 0–5 gancho | Sexta chapa. Del suelo ya ni te acuerdas. Y se te va un pie. ¿Hasta dónde caes? | F0; más cerca, tan tranquilo, sin perder el suelo de vista; el pie resbala y la mano no llega; pasa la quinta y se congela en el aire |
-| 5–20 suma | Suma. Vas por encima de la quinta y has sacado cuerda para chapar: tres metros. Si a quien te asegura le cuelga cuerda floja hasta el suelo: dos más. Lo que estira y lo que sube quien asegura: otros dos. Siete. Y estás a siete. | Cada causa es un tramo de color que cae de los pies hacia abajo. Con el tercero, él toca la colchoneta: llega frenado, no estrellado. Rótulo «PUEDES LLEGAR». Ella, de pie |
+| 5–20 suma | Suma. Vas por encima de la quinta y has sacado cuerda para chapar: tres metros. Si a quien te asegura le cuelga cuerda floja hasta el suelo: dos más. Lo que estira y lo que sube quien asegura: otros dos. Siete. Y estás a siete. | Cada causa es un tramo de color que cae de los pies hacia abajo. En «dos más», **zoom a la cuerda floja**: baja 1 m y sube 1 m. Con el tercero, él toca la colchoneta: llega frenado, no estrellado. Rótulo «PUEDES LLEGAR». Ella, de pie |
 | 20–22 quita | Ahora quita una. ¿Cuál? | Rebobina hasta la sexta; los tres tramos, en fila |
 | 22–30 dato | En dos mil veinticinco, en rocódromos alemanes y austriacos, hubo once caídas al suelo de primero. Solo tres, por debajo de la quinta. | Pared con once marcas: tres abajo, ocho de la quinta a la séptima. «DAV · KLEVER · VKAÖ, 2025 · 11 casos: no dice qué chapa es peor» |
 | 30–40 repite | Sin la cuerda de chapar, no llegas. Pero sin ella no chapas. Si nada estira, tampoco. Pero el golpe es más seco. Sin la cuerda floja, tampoco. Y esa sobra. | La misma caída tres veces, cada una sin su tramo: se queda a 3 m, a 2 m y a 2 m |
-| 40–48 regla | Si aseguras: hasta la quinta, nada de cuerda floja. Luego, como mucho, hasta el muslo. Le das para chapar y, en cuanto chapa, recoges. | Ella: cuerda justa en las cinco primeras; en la sexta sube del suelo al muslo; da, clic, recoge. Mano derecha siempre en la cuerda |
+| 40–48 regla | Si aseguras: hasta la quinta, nada de cuerda floja. Luego, que no te baje del arnés. Le das para chapar y, en cuanto chapa, recoges. | Ella: cuerda justa en las cinco primeras; en la sexta sube del suelo al arnés; da, clic, recoge. Mano derecha siempre en la cuerda |
 | 48–50 cierre | Mándaselo a quien te asegura. | F0: él chapa la sexta |
 
 ## Las 4 preguntas
@@ -61,7 +62,7 @@ Chapas con la separación máxima de la norma EN 12572-1: 3,1 · 4,1 · 5,2 · 6
 | Qué suma | Cálculo | En el vídeo |
 |---|---|---|
 | Cuerda sacada para chapar | 0,35 m por encima de la quinta + 2,45 m de cuerda = 2,8 m | 3 m |
-| Cuerda floja que toca el suelo | freno a 1 m: baja uno y sube otro = 2 m | 2 m |
+| Cuerda floja que toca el suelo | freno a 1 m: baja uno y sube otro = 2 m (2,1 medidos en el dibujo) | 2 m |
 | Lo que estira la cuerda y sube quien asegura | 1,4–1,7 m en nuestro modelo; hasta 2,6 m según las pruebas de Schad | 2 m |
 | **Total** | **6,5–7,4 m** | **7 m** |
 
@@ -79,11 +80,11 @@ Por eso la voz dice «si le cuelga hasta el suelo» y el rótulo, «puedes llega
 - **Lacrux** junta los dos «8» (dice que las ocho de chapar fueron de la 5.ª a la 7.ª). El informe no cuadra con eso: no usarlo.
 - **EN 12572-1:2017**, separación máxima entre chapas, vista en el resumen de Pyramide y en iTeh; la norma completa es de pago.
 - **Schad y otros (Universidad de Alabama)**, caídas reales con GriGri: caída total de unas 1,8 veces la nominal, quien asegura sube cerca de 1 m y la cuerda estira un 10 %. Con solo 0,5 m de cuerda floja ya ven riesgo de suelo en una tercera chapa a 6,7 m.
-- **DAV, «Bodennah sichern» (Panorama 5/2017)**: en rocódromo la zona de suelo llega a la sexta, quizá a la séptima. **DAV, cuaderno del Kletterschein**: sin cuerda floja al menos hasta la quinta; después, 20–50 cm. De ahí la regla: nada hasta la quinta y, luego, como mucho hasta el muslo (25 cm bajo el freno son 50 cm de cuerda).
+- **DAV, «Bodennah sichern» (Panorama 5/2017)**: en rocódromo la zona de suelo llega a la sexta, quizá a la séptima. **DAV, cuaderno del Kletterschein**: sin cuerda floja al menos hasta la quinta; después, 20–50 cm. De ahí la regla: nada hasta la quinta y, luego, que no baje del arnés. Medido en el dibujo: con la cuerda a la altura del freno sobra medio metro; a la del muslo, cerca de uno (cada 10 cm que baja son 20 de cuerda).
 
 ## Crítico (23-dic, 7/10)
 1. Obligatorio: el s 5 decía «7 metros» y se adelantaba a la respuesta. **Aplicado:** ahora empieza la suma.
-2. Obligatorio: la regla del muslo no vale en las cinco primeras. **Aplicado.**
+2. Obligatorio: la regla no vale en las cinco primeras. **Aplicado.** Después se corrigió «muslo» por «arnés»: el muslo ya es cerca de 1 m de más.
 3. Obligatorio: «once accidentes así» decía más que el informe. **Aplicado:** «once caídas al suelo de primero».
 4. Obligatorio: la cuerda floja va con «si», porque no siempre está. **Aplicado.**
 5. Conviene: decir a qué altura estás, nombrar bien los tres metros y no perder el suelo en el s 1. **Aplicado.**
@@ -96,8 +97,11 @@ Skip 28–35 % · seguidores 4–8/1K. Por debajo de «La segunda chapa» (25,9 
 - No decir que la sexta es más peligrosa que la segunda: son 11 casos. Calcular las distancias antes de dibujar. No repetir «La segunda chapa» ni «Dónde te pones al asegurar».
 - Se lo manda: a quien te asegura. La voz de Danny la pasa él. Nada de escenas hasta su OK. Rama `video/E136`; a main, no.
 
+- 17:07: OK a la A. «Está bien, pero mejora un poco los muñecos y mira bien proporciones.» La B no le gustaba. Que haya un zoom a la comba en algún momento.
+
 ## Contexto para quien produzca
-- **Dibujo:** `src/historias/Sexta/Arranques.tsx`. Sala de perfil a escala (376 px = 1 m) con las chapas en su altura real, posturas `chapa`, `falla`, `aire` y `ase`, y `Vertigo` (F0 en perspectiva). Los personajes son los de «Claro, eres alto» (`src/historias/Altos`), en SVG.
+- **Dibujo (`src/historias/Sexta/`):** `Muneco.tsx` (los de siempre, de perfil: algo más de 6 cabezas de alto, manga corta, músculo, arnés con perneras), `poses.ts` (escala, chapas y posturas; `faltan` dice si una mano o un pie no llega), `mundo.tsx` (sala, cuerda, `Escena` completa, `Vertigo` para el F0 y los tramos) y `Arranques.tsx` (hoja `HojaSexta`). 376 px = 1 m; él mide 1,78 y ella 1,65; exprés de 26 cm.
+- Al final de la caída él va separado de la pared y ella pegada: así no se tapan ni parece que le cae encima.
 - La cuerda floja dibujada mide unos 2 m de más. Si se mueve a quien asegura, volver a medirla.
 - **Al tocar suelo, él llega frenado:** la cuerda ya está tirando. Nada de golpe brutal. Solo él llega; ella se queda de pie o sube un poco, con la mano derecha en la cuerda.
 - La caída se ve entera y a la altura real. Cuerda siempre al arnés, mosquetón con el morro hacia abajo, cuerda plegada en el suelo.
