@@ -36,6 +36,13 @@ Original visto entero (0–21 s; de 21 a 32 es su anuncio, fuera). Mismo orden, 
 
 Quitado respecto a la v1: comparación desde el suelo y «imaginarte cayendo» (al pie, si acaso).
 
+### Ampliación propuesta (v3, ~33 s; sin OK): entre el s 12,5 y «la pared no ha crecido»
+> Y no solo engaña con el suelo. En un rocódromo pusieron las mismas presas abajo y arriba. Arriba, con miedo, la gente creía que llegaba menos lejos. Y llegaba menos lejos de verdad.
+
+Pantalla: gemelas, misma travesía abajo y arriba; la marca del alcance baja en la de arriba. Cierre del consejo: «Mira tu siguiente pie. No el suelo.»
+Fuente: Pijpers et al. 2006, Ecological Psychology 18(3):131–161 (doi 10.1207/s15326969eco1803_1): la ansiedad redujo el alcance máximo percibido y el real; usaron más presas. No decir «sí que llegas»: el alcance real también bajó. No consta aquí cuántos cm (solo leído el resumen).
+Reserva: a 1,60 m solo +14 %; a 10 m, 17,60 (+74 %) (Stefanucci 1B y 1C). Imaginarse cayendo (Clerkin 2009).
+
 ## Las 4 preguntas
 Frena: el suelo cayéndose bajo ella · segundo gancho: s 2, el 60 %, y s 7, el balcón que se estira · retiene: un cambio de plano cada ~2 s · ya saben: que arriba da miedo; no saben que ven más metros.
 
@@ -54,6 +61,7 @@ Skip 30–38 % · seguidores 2–4/1K.
 ## Decisiones de Andrés
 - 23-dic: pasa el reel y pregunta si se puede copiar a nuestro estilo. Sin OK todavía.
 - 23-dic 11:37: prefiere el arranque A, pero «intentaría copiar lo mismo exactamente que el otro vídeo» → guion v2 con su esqueleto. Falta el OK a la v2.
+- 23-dic 11:39: «tenemos que hacerlo más largo» y pide algo más que aportar → ampliación v3.
 
 ## Contexto para quien produzca
 - `src/historias/Vertigo/mundo.tsx`: mundo proyectado de verdad (cambiar `H` estira la pared; tres cámaras: `arr`, `lat`, `pov`). Hoja: `npx remotion still src/index.ts HojaVertigo out/vertigo.png`.
