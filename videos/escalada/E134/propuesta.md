@@ -1,6 +1,7 @@
 # E134 · El suelo se va (desde arriba, la altura crece)
 
-**Estado: propuesta. Falta que Andrés elija arranque y dé el OK (puerta 1). Agente `critico`: sin pasar.**
+**Estado: aprobada (arranque A, guion v3). Esperando el audio de Andrés. Agente `critico`: sin pasar.**
+OK de Andrés (puerta 1): 2026-12-23 11:41 («ok, dame el texto, te mando y haces ya todo»)
 
 ## Opinión
 Sí. Reel de origen: @cruxcoachai, 17-dic, https://www.instagram.com/reel/DhEKcyWPQAi/ · el 23-dic: 40,5K vistas con 1.492 seguidores (~8× la mediana de sus 16 últimos, ~5,3K), 1.163 me gusta, 493 envíos (~12/1K). Engancha a quien no escala y se manda a alguien concreto.
@@ -36,7 +37,7 @@ Original visto entero (0–21 s; de 21 a 32 es su anuncio, fuera). Mismo orden, 
 
 Quitado respecto a la v1: comparación desde el suelo y «imaginarte cayendo» (al pie, si acaso).
 
-### Ampliación propuesta (v3, ~33 s; sin OK): entre el s 12,5 y «la pared no ha crecido»
+### Ampliación propuesta (v3, ~35 s; aprobada): entre el s 12,5 y «la pared no ha crecido»
 > Y no solo engaña con el suelo. En un rocódromo pusieron las mismas presas abajo y arriba. Arriba, con miedo, la gente creía que llegaba menos lejos. Y llegaba menos lejos de verdad.
 
 Pantalla: gemelas, misma travesía abajo y arriba; la marca del alcance baja en la de arriba. Cierre del consejo: «Mira tu siguiente pie. No el suelo.»
@@ -62,6 +63,7 @@ Skip 30–38 % · seguidores 2–4/1K.
 - 23-dic: pasa el reel y pregunta si se puede copiar a nuestro estilo. Sin OK todavía.
 - 23-dic 11:37: prefiere el arranque A, pero «intentaría copiar lo mismo exactamente que el otro vídeo» → guion v2 con su esqueleto. Falta el OK a la v2.
 - 23-dic 11:39: «tenemos que hacerlo más largo» y pide algo más que aportar → ampliación v3.
+- 23-dic 11:41: OK a la v3. El audio lo manda él esta vez (no API) y pide hacerlo todo seguido, sin parar en el borrador sin voz. Texto: `texto-voz.txt`.
 
 ## Contexto para quien produzca
 - `src/historias/Vertigo/mundo.tsx`: mundo proyectado de verdad (cambiar `H` estira la pared; tres cámaras: `arr`, `lat`, `pov`). Hoja: `npx remotion still src/index.ts HojaVertigo out/vertigo.png`.
