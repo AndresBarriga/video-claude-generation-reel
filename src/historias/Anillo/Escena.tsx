@@ -3,7 +3,8 @@ import React, { useLayoutEffect, useRef, useState } from "react";
 import { continueRender, delayRender, staticFile } from "remotion";
 import { dibuja, prepara } from "./escena3d";
 export type Cam = { pos: number[]; mira: number[]; fov?: number; arriba?: number[] };
-export type O = { cam: Cam; mano?: string; anillo?: boolean | { sube?: number; ladea?: number; col?: string }; brazo?: number[]; pie?: { p: number[]; rx?: number; ry?: number; rz?: number; pierna?: number[][] }; apoyo?: number[]; apoyoCol?: string; sueltos?: { p: number[]; rot?: number[]; col?: string; arco?: number[] }[]; clavos?: number[][]; sinCanto?: boolean; luz?: number[]; area?: number };
+export type M = string | { de: string; a?: string; t?: number; d?: number[] };
+export type O = { cam: Cam; mano?: M; anillo?: boolean | { sube?: number; ladea?: number; col?: string; piel?: number }; rx?: { k?: number; tendon?: number }; lab?: { p: number[]; baja?: number; discos?: { r: number; h: number; c: string; x?: number; dy?: number }[] }; brazo?: number[]; pie?: { p: number[]; rx?: number; ry?: number; rz?: number; pierna?: number[][] }; apoyo?: number[]; apoyoCol?: string; sueltos?: { p: number[]; rot?: number[]; col?: string; arco?: number[] }[]; clavos?: number[][]; sinCanto?: boolean; limpio?: boolean; luz?: number[]; area?: number };
 export const Escena: React.FC<{ o: O; children?: () => React.ReactNode; filtro?: string }> = ({ o, children, filtro }) => {
   const ref = useRef<HTMLCanvasElement>(null), [listo, setListo] = useState(false), [h] = useState(() => delayRender("anillo", { timeoutInMilliseconds: 300000 }));
   useLayoutEffect(() => {

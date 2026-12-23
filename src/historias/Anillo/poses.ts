@@ -12,4 +12,8 @@ export const MANOS: Record<string, PoseMano> = {
   llega: { pos: [-0.35, -1.75, 2.3], rot: [-10, 8, 4], fijo: { index: [10, 22, 12, -7], middle: [8, 20, 12, -2], ring: [8, 22, 12, 4], pinky: [10, 26, 14, 11], thumb: [-6, 8, 8, 10] } },
   // el anillo se ha roto: la mano sale entera
   libre: { pos: [0.02, -1.45, 2.0], rot: [-16, -6, 8], fijo: { index: [4, 22, 12, -7], middle: [2, 18, 12, -2], ring: [4, 20, 12, 4], pinky: [4, 24, 14, 11], thumb: [-12, 8, 6, 10] } },
+  // colgando hacia abajo, como en el ensayo de 1999: el brazo viene de arriba y se tira del anillo hacia la punta
+  abajo: { ancla: [0, 0, 1.4], sube: 0.03, rot: [4, 0, 180], fijo: { index: [14, 30, 18, -8], middle: [10, 22, 14, -4], ring: [2, 6, 4, 0], pinky: [14, 34, 18, 12], thumb: [4, 8, 10, 12] }, brazo: [0.04, 1, 0.06] },
+  // «llega» con los dedos bien separados: comprobar que está entera
+  abierta: { pos: [-0.35, -1.72, 2.32], rot: [-8, 8, 2], fijo: { index: [-2, 12, 8, -13], middle: [-2, 10, 8, -4], ring: [-2, 12, 8, 7], pinky: [-2, 14, 10, 17], thumb: [-14, 8, 6, 8] } },
 };

@@ -25,7 +25,7 @@ const Cartel: React.FC = () => <g transform="translate(540 1010) rotate(-2)"><re
   <text y={300} textAnchor="middle" fontFamily={fuenteTitulo} fontWeight={800} fontSize={86} fill={T}>SIN ANILLOS</text></g>;
 const Cuadro: React.FC<{ f: F }> = ({ f }) => { const c = f.o.cam; return (
   <div style={{ position: "relative", width: 1080, height: 1920, overflow: "hidden", background: T }}>
-    <Escena o={f.o}>{() => { const a = f.foco ? aro(c, f.o.mano!, 0.05) : null; return <>
+    <Escena o={f.o}>{() => { const a = f.foco ? aro(c, f.o.mano as string, 0.05) : null; return <>
       {a && <><defs><mask id={`m${f.t[0].length}`}><rect width={1080} height={1920} fill="#fff" /><circle cx={a.x} cy={a.y} r={a.r * 1.05} fill="#000" /></mask></defs><rect width={1080} height={1920} fill="#0A1018" opacity={0.74} mask={`url(#m${f.t[0].length})`} /><Diana x={a.x} y={a.y} r={a.r * 1.05} /></>}{f.extra?.(c)}</>; }}</Escena>
     <div style={{ position: "absolute", top: 215, width: 1080, textAlign: "center", fontFamily: fuenteTitulo, fontWeight: 800, fontSize: 116, lineHeight: 1, color: "#fff", WebkitTextStroke: `22px ${T}`, paintOrder: "stroke fill" }}>{f.t.map((x, i) => <div key={i} style={{ color: i === f.t.length - 1 ? f.col ?? AMA : "#fff" }}>{x}</div>)}</div>
     <div style={{ position: "absolute", top: 236 + f.t.length * 116, width: 1080, textAlign: "center" }}><span style={{ fontFamily: fuenteTexto, fontWeight: 700, fontSize: 58, color: "#fff", background: "rgba(20,27,38,.88)", borderRadius: 18, padding: "10px 30px" }}>{f.sub}</span></div>

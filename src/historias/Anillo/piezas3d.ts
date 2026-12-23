@@ -52,3 +52,13 @@ export const texPared = (base) => {
   for (let i = 0; i < 6; i++) for (let j = 0; j < 6; j++) { const a = (i * 2.03 + (j & 1 ? 1.4 : 0.4)) * u, b = (j * 2.03 + 1) * u; x.fillStyle = "rgba(255,255,255,.16)"; x.beginPath(); x.arc(a + 2, b + 3, 0.085 * u, 0, 7); x.fill(); x.fillStyle = "#12262B"; x.beginPath(); x.arc(a, b, 0.075 * u, 0, 7); x.fill(); }
   x.strokeStyle = "rgba(8,24,30,.75)"; x.lineWidth = 7; x.strokeRect(0, 0, 1536, 1536); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 8; return t;
 };
+/** Pared del laboratorio: clara, con rejilla de medida. */
+export const texRejilla = () => { const c = document.createElement("canvas"); c.width = c.height = 1024; const x = c.getContext("2d"); x.fillStyle = "#DCE5E4"; x.fillRect(0, 0, 1024, 1024); for (let i = 0; i <= 24; i++) { const q = (i / 24) * 1024; x.strokeStyle = i % 6 ? "rgba(60,100,110,.13)" : "rgba(60,100,110,.34)"; x.lineWidth = i % 6 ? 2 : 4; x.beginPath(); x.moveTo(q, 0); x.lineTo(q, 1024); x.moveTo(0, q); x.lineTo(1024, q); x.stroke(); } const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(8, 8); t.anisotropy = 8; return t; };
+/** Banco del ensayo: el anillo se carga hacia la punta con dos cables, un gancho y un poste con discos. lab: { p: centro del anillo, baja, discos: [{ r, h, c, x }] } (x: desplazamiento lateral al entrar). */
+export const banco = (mas, toon, { p: [X, Y, Z], baja = 0, discos = [] }) => {
+  const tubo = (pts, r, c) => mas(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map(V)), 40, r, 12), toon(c)), 12), y1 = Y - 1.12 - baja;
+  for (const d of [-1, 1]) tubo([[X, Y - 0.03, Z + d * 0.125], [X, Y - 0.45, Z + d * 0.19], [X, y1 + 0.14, Z + d * 0.1], [X, y1, Z]], 0.02, "#5D6B78");
+  const an = mas(new THREE.Mesh(new THREE.TorusGeometry(0.13, 0.034, 12, 36), toon("#C9D2DB")), 15, [X, y1 - 0.11, Z]); an.rotation.y = 0.5; const pie = y1 - 1.5;
+  const po = mas(new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 1.28, 18), toon("#AEB6C0")), 16, [X, y1 - 0.86, Z]); po.userData.id = 16; mas(new THREE.Mesh(new THREE.CylinderGeometry(0.3, 0.33, 0.1, 40), toon("#7F8A97")), 17, [X, pie, Z]);
+  let y = pie + 0.05; discos.forEach(({ r, h, c, x = 0, dy = 0 }, i) => { const g = new THREE.Group(); void g; mas(new THREE.Mesh(new THREE.LatheGeometry([[0.06, 0], [r * 0.94, 0], [r, h * 0.14], [r, h * 0.86], [r * 0.94, h], [r * 0.5, h], [r * 0.46, h * 0.86], [0.2, h * 0.86], [0.18, h * 1.04], [0.06, h * 1.04]].map(([a, b]) => new THREE.Vector2(a, b)), 64), toon(c)), 18 + i, [X + x, y + dy, Z]); y += h + 0.012; });
+};

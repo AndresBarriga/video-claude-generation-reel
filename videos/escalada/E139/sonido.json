@@ -1,0 +1,391 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "volumen": 0.1,
+   "fundido": [
+    0.05,
+    0.6
+   ],
+   "fin": {
+    "escena": "cierre",
+    "final": true
+   },
+   "bucle": true
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "gancho"
+   },
+   "volumen": 0.75,
+   "duracion": 1.0,
+   "fundido": [
+    0.01,
+    0.2
+   ]
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "el"
+   },
+   "volumen": 0.45
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "abre.",
+    "mas": -0.1
+   },
+   "volumen": 0.5,
+   "duracion": 0.7,
+   "fundido": [
+    0.03,
+    0.2
+   ]
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "no.",
+    "mas": -0.3
+   },
+   "duracion": 0.27
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "no.",
+    "mas": -0.03
+   },
+   "volumen": 0.75,
+   "duracion": 1.0,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "no.",
+    "mas": -0.03
+   },
+   "volumen": 0.9,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "latido",
+   "inicio": {
+    "escena": "medidor"
+   },
+   "volumen": 0.55,
+   "duracion": 1.65,
+   "fundido": [
+    0.05,
+    0.15
+   ]
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "laboratorio",
+    "palabra": "dieciséis",
+    "mas": -0.25
+   },
+   "volumen": 0.35,
+   "duracion": 0.6
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "laboratorio",
+    "palabra": "dieciséis",
+    "mas": 0.07
+   },
+   "volumen": 0.55,
+   "duracion": 0.9
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "laboratorio",
+    "palabra": "otro,",
+    "mas": -0.05
+   },
+   "volumen": 0.35
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "laboratorio",
+    "palabra": "cincuenta.",
+    "mas": -0.33
+   },
+   "volumen": 0.4,
+   "duracion": 0.6
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "laboratorio",
+    "palabra": "cincuenta.",
+    "mas": 0.07
+   },
+   "volumen": 0.75,
+   "duracion": 1.0
+  },
+  {
+   "nombre": "crujido",
+   "inicio": {
+    "escena": "laboratorio",
+    "palabra": "cincuenta.",
+    "mas": 0.1
+   },
+   "volumen": 0.5,
+   "duracion": 0.8,
+   "fundido": [
+    0.03,
+    0.2
+   ]
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "laboratorio",
+    "palabra": "Tú"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "crujido",
+   "inicio": {
+    "escena": "diecisiete"
+   },
+   "volumen": 0.35,
+   "duracion": 1.2,
+   "fundido": [
+    0.1,
+    0.3
+   ]
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "diecisiete",
+    "palabra": "mano,",
+    "mas": 0.05
+   },
+   "volumen": 0.35
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "diecisiete",
+    "palabra": "dedo"
+   },
+   "volumen": 0.35
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "diecisiete",
+    "palabra": "diecisiete."
+   },
+   "volumen": 0.35,
+   "duracion": 0.7
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "diecisiete",
+    "palabra": "nada."
+   },
+   "volumen": 0.35
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "piel"
+   },
+   "volumen": 0.35
+  },
+  {
+   "nombre": "crujido",
+   "inicio": {
+    "escena": "piel",
+    "palabra": "tendones.",
+    "mas": -0.6
+   },
+   "volumen": 0.5,
+   "duracion": 1.0,
+   "fundido": [
+    0.05,
+    0.2
+   ]
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "piel",
+    "palabra": "El",
+    "mas": -0.05
+   },
+   "volumen": 0.5,
+   "duracion": 0.8
+  },
+  {
+   "nombre": "crujido",
+   "inicio": {
+    "escena": "piel",
+    "palabra": "piel.",
+    "mas": -0.4
+   },
+   "volumen": 0.7,
+   "duracion": 1.6,
+   "fundido": [
+    0.05,
+    0.1
+   ]
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "piel",
+    "palabra": "cede,",
+    "mas": 0.12
+   },
+   "duracion": 0.28
+  },
+  {
+   "nombre": "chasquido",
+   "inicio": {
+    "escena": "piel",
+    "palabra": "acabó.",
+    "mas": -0.22
+   },
+   "volumen": 0.6,
+   "duracion": 0.9,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "fuera",
+    "palabra": "fuera",
+    "mas": 0.15
+   },
+   "volumen": 0.6
+  },
+  {
+   "nombre": "cremallera",
+   "inicio": {
+    "escena": "fuera",
+    "palabra": "fuera",
+    "mas": 0.25
+   },
+   "volumen": 0.7,
+   "duracion": 0.75,
+   "fundido": [
+    0.02,
+    0.05
+   ]
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "silicona",
+    "palabra": "Silicona:"
+   },
+   "volumen": 0.35
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "silicona",
+    "palabra": "se"
+   },
+   "volumen": 0.4,
+   "duracion": 0.6
+  },
+  {
+   "nombre": "chasquido",
+   "inicio": {
+    "escena": "silicona",
+    "palabra": "rompía,"
+   },
+   "volumen": 0.55,
+   "duracion": 0.7
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "silicona",
+    "palabra": "de"
+   },
+   "volumen": 0.3
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "silicona",
+    "palabra": "diez"
+   },
+   "volumen": 0.35
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "bueno",
+    "palabra": "bueno"
+   },
+   "volumen": 0.3
+  },
+  {
+   "nombre": "chasquido",
+   "inicio": {
+    "escena": "bueno",
+    "palabra": "rompe.",
+    "mas": -0.15
+   },
+   "volumen": 0.35,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cierre"
+   },
+   "volumen": 0.35
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "aún"
+   },
+   "volumen": 0.3
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "cierre",
+    "final": true,
+    "mas": -0.35
+   },
+   "volumen": 0.6,
+   "duracion": 0.5,
+   "fundido": [
+    0.03,
+    0.1
+   ]
+  }
+ ]
+}
