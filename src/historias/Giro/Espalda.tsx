@@ -4,7 +4,7 @@ import React from "react";
 import { REPARTO } from "../../piezas/kit";
 export type Pt = { x: number; y: number };
 /** manoD/I = punto de agarre; dirD/I = hacia dónde apuntan los dedos (grados, 0 = derecha, −90 = arriba). codoDP = codo a mano (escorzos). */
-export type Postura = { cadera: Pt; incl: number; manoD: Pt; manoI: Pt; pieD: Pt; pieI: Pt; dirD?: number; dirI?: number; palmaD?: boolean; codoD?: 1 | -1; codoI?: 1 | -1; codoDP?: Pt; rodD?: 1 | -1; rodI?: 1 | -1; mira?: number; puntaD?: number; puntaI?: number };
+export type Postura = { cadera: Pt; incl: number; manoD: Pt; manoI: Pt; pieD: Pt; pieI: Pt; dirD?: number; dirI?: number; palmaD?: boolean; codoD?: 1 | -1; codoI?: 1 | -1; codoDP?: Pt; codoIP?: Pt; rodD?: 1 | -1; rodI?: 1 | -1; mira?: number; puntaD?: number; puntaI?: number };
 // Otro personaje: variables CSS --e-top, --e-piel… en un <g style>, y `corto` para quitar la melena.
 // Colores de la escaladora de siempre (REPARTO.ella); el resto, un tono de sombra.
 export const A = REPARTO.ella, v = (n: string, d: string) => `var(--e-${n}, ${d})`, PIEL = v("piel", A.piel!), PIELS = v("pielS", A.pielSombra!), TOP = v("top", A.chaqueta!), TOPS = v("topS", A.chaquetaSombra!), MALLA = v("malla", A.pantalon!), MALLAS = v("mallaS", "#1F2937"), PELO = v("pelo", A.pelo!), PELOL = v("peloL", "#5A3B28"), GATO = "#D9472F", OJO = "#141B26";
@@ -50,7 +50,7 @@ export const Espalda: React.FC<{ p: Postura; gesto?: Gesto; sombra?: boolean; co
   const g = (p.incl * Math.PI) / 180, R = (x: number, y: number): Pt => ({ x: p.cadera.x + x * Math.cos(g) - y * Math.sin(g), y: p.cadera.y + x * Math.sin(g) + y * Math.cos(g) });
   const mun = (m: Pt, d: number): Pt => ({ x: m.x - Math.cos((d * Math.PI) / 180) * 30, y: m.y - Math.sin((d * Math.PI) / 180) * 30 }), dD = p.dirD ?? -90, dI = p.dirI ?? -90, mD = mun(p.manoD, dD), mI = mun(p.manoI, dI);
   const hD = R(46, -172), hI = R(-46, -172), cD = R(24, 0), cI = R(-24, 0), tD = { x: p.pieD.x - 16, y: p.pieD.y - 44 }, tI = { x: p.pieI.x + 16, y: p.pieI.y - 44 };
-  const eD = p.codoDP ?? ik(hD, mD, B1, B2, p.codoD ?? 1), eI = ik(hI, mI, B1, B2, p.codoI ?? -1), kD = ik(cD, tD, P1, P2, p.rodD ?? -1), kI = ik(cI, tI, P1, P2, p.rodI ?? 1);
+  const eD = p.codoDP ?? ik(hD, mD, B1, B2, p.codoD ?? 1), eI = p.codoIP ?? ik(hI, mI, B1, B2, p.codoI ?? -1), kD = ik(cD, tD, P1, P2, p.rodD ?? -1), kI = ik(cI, tI, P1, P2, p.rodI ?? 1);
   const cab = R(0, -270), m = (p.mira ?? 1) >= 0 ? 1 : -1;
   return (
     <g style={sombra ? { filter: "drop-shadow(40px 48px 0 rgba(70,74,98,.55))" } : undefined}>

@@ -13,7 +13,7 @@ export const CAM_GIRO: Cam = { pos: [1.2, 2.6, 11], mira: [0, -0.35, 0.5] };
 /** Presa de frente en pequeño: un solo canto (claro) y tres lados en rampa. */
 export const PresaChica: React.FC<{ x: number; y: number; giro: number }> = ({ x, y, giro }) => <g style={{ filter: "drop-shadow(16px 20px 0 rgba(70,74,98,.8))" }}><g transform={`translate(${x} ${y}) rotate(${-giro}) scale(1.12)`}><path d="M-66 -16 H66 Q74 -16 71 -4 L46 46 Q42 54 32 54 H-32 Q-42 54 -46 46 L-71 -4 Q-74 -16 -66 -16 Z" fill="#F0642F" stroke="#141B26" strokeWidth={6} strokeLinejoin="round" /><path d="M-68 -12 H68 L64 4 H-64 Z" fill="#FFC48A" /><path d="M-30 -10 Q-10 -16 8 -8 Q24 -12 32 -6 L28 0 H-26 Z" fill="#F7F4EC" opacity={0.85} /><path d="M20 8 H60 L42 46 H8 Z" fill="#B23F14" opacity={0.5} /><circle cx={36} cy={22} r={10} fill="#AEB6C0" stroke="#141B26" strokeWidth={5} /></g></g>;
 /** Presas del roco: relleno, sombra propia, brillo, tornillo y magnesio. */
-const PresaR: React.FC<{ x: number; y: number; c: string; s?: number; r?: number }> = ({ x, y, c, s = 1, r = 0 }) => <g style={{ filter: "drop-shadow(12px 15px 0 rgba(70,74,98,.75))" }}><g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`}><path d="M-50 4 Q-54 -20 -24 -22 Q20 -28 46 -14 Q58 2 42 20 Q8 32 -30 26 Q-48 20 -50 4 Z" fill={c} stroke="#141B26" strokeWidth={6} /><path d="M10 -20 Q50 -14 44 14 Q20 28 -14 26 Q22 12 10 -20 Z" fill="#000" opacity={0.25} /><path d="M-36 -8 Q-20 -18 2 -16" stroke="#fff" strokeWidth={6} strokeLinecap="round" fill="none" opacity={0.6} /><circle cx={2} cy={6} r={7} fill="#141B26" /></g></g>;
+export const PresaR: React.FC<{ x: number; y: number; c: string; s?: number; r?: number }> = ({ x, y, c, s = 1, r = 0 }) => <g style={{ filter: "drop-shadow(12px 15px 0 rgba(70,74,98,.75))" }}><g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`}><path d="M-50 4 Q-54 -20 -24 -22 Q20 -28 46 -14 Q58 2 42 20 Q8 32 -30 26 Q-48 20 -50 4 Z" fill={c} stroke="#141B26" strokeWidth={6} /><path d="M10 -20 Q50 -14 44 14 Q20 28 -14 26 Q22 12 10 -20 Z" fill="#000" opacity={0.25} /><path d="M-36 -8 Q-20 -18 2 -16" stroke="#fff" strokeWidth={6} strokeLinecap="round" fill="none" opacity={0.6} /><circle cx={2} cy={6} r={7} fill="#141B26" /></g></g>;
 /** Muro del rocódromo visto de frente: paneles, tuercas, dos volúmenes con caras y vías de otros colores. */
 const Muro: React.FC = () => <g>
   <rect x={0} y={200} width={1080} height={1300} fill="#D8D2C4" />
@@ -24,7 +24,7 @@ const Muro: React.FC = () => <g>
   {([[120, 330, "#7A55D6", 0.8, 20], [560, 360, "#3FA76A", 0.75, -12], [830, 620, "#3FA76A", 0.9, 30], [840, 980, "#7A55D6", 0.7, -20], [110, 1290, "#3FA76A", 0.85, 10], [300, 1430, "#7A55D6", 0.7, 0]] as const).map(([x, y, c, s, r], i) => <PresaR key={i} x={x} y={y} c={c} s={s} r={r} />)}
   <rect x={0} y={200} width={1080} height={1300} fill="url(#luz)" />
 </g>;
-const Flecha: React.FC<{ x: number; y: number; ang: number; c: string }> = ({ x, y, ang, c }) => <path transform={`translate(${x} ${y}) rotate(${ang})`} d="M0 -13 H92 V-38 L146 0 L92 38 V13 H0 Z" fill={c} stroke="#141B26" strokeWidth={7} strokeLinejoin="round" />;
+export const FlechaR: React.FC<{ x: number; y: number; ang: number; c: string }> = ({ x, y, ang, c }) => <path transform={`translate(${x} ${y}) rotate(${ang})`} d="M0 -13 H92 V-38 L146 0 L92 38 V13 H0 Z" fill={c} stroke="#141B26" strokeWidth={7} strokeLinejoin="round" />;
 const AZ = "#2F7DE0";
 const OTRAS: Record<string, [number, number][]> = { agarra: [[385, 806], [632, 1404], [382, 1384]], lateral: [[142, 912], [570, 1170], [492, 1290]], invertido: [[350, 378], [610, 1030], [216, 1040]], gaston: [[225, 911], [570, 1340], [176, 1220]] };
 /** Mano (amarilla) y pies o cuerpo (verde): [x, y, ángulo]. */
@@ -44,8 +44,8 @@ export const Hoja: React.FC = () => (
           <Muro />{OTRAS[g.e].map(([x, y], k) => <PresaR key={k} x={x} y={y} c={AZ} />)}
           <PresaChica x={540} y={700} giro={g.giro} />
           <Espalda p={POSTURAS[g.e]} gesto={g.e === "agarra" ? "alivio" : g.e === "invertido" ? "normal" : "esfuerzo"} />
-          <Flecha x={FUERZAS[g.e].mano[0]} y={FUERZAS[g.e].mano[1]} ang={FUERZAS[g.e].mano[2]} c="#FFC83D" />
-          {g.e !== "agarra" && <Flecha x={FUERZAS[g.e].op[0]} y={FUERZAS[g.e].op[1]} ang={FUERZAS[g.e].op[2]} c="#3FD07F" />}
+          <FlechaR x={FUERZAS[g.e].mano[0]} y={FUERZAS[g.e].mano[1]} ang={FUERZAS[g.e].mano[2]} c="#FFC83D" />
+          {g.e !== "agarra" && <FlechaR x={FUERZAS[g.e].op[0]} y={FUERZAS[g.e].op[1]} ang={FUERZAS[g.e].op[2]} c="#3FD07F" />}
         </svg>
       </React.Fragment>
     ))}

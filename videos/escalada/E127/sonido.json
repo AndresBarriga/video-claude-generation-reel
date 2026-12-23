@@ -1,0 +1,370 @@
+{
+ "bajoVoz": 0.4,
+ "efectos": [
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "cta",
+    "final": true
+   },
+   "volumen": 0.1,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.8
+   ]
+  },
+  {
+   "nombre": "viento",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "cta",
+    "final": true
+   },
+   "volumen": 0.05,
+   "bucle": true,
+   "fundido": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "gancho",
+    "mas": 0.55
+   },
+   "volumen": 0.8
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "hasta"
+   },
+   "volumen": 0.4
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "gira."
+   },
+   "volumen": 1
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "gira.",
+    "mas": 0.08
+   },
+   "volumen": 0.8,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "arriba"
+   },
+   "volumen": 0.45
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "arriba",
+    "palabra": "cuelgas"
+   },
+   "volumen": 0.35,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "lateral",
+    "mas": 0.12
+   },
+   "volumen": 0.95
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "lateral",
+    "mas": 0.34
+   },
+   "volumen": 0.95
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "invertido",
+    "mas": 0.12
+   },
+   "volumen": 0.95
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "invertido",
+    "mas": 0.34
+   },
+   "volumen": 0.95
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "gaston",
+    "mas": 0.28
+   },
+   "volumen": 0.95
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "gaston",
+    "mas": 0.72
+   },
+   "volumen": 0.95
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "lateral",
+    "palabra": "canto"
+   },
+   "volumen": 0.4
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "lateral",
+    "palabra": "abajo,"
+   },
+   "volumen": 0.9,
+   "duracion": 0.9
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "lateral",
+    "palabra": "va.",
+    "mas": 0.05
+   },
+   "volumen": 0.35
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "lateral",
+    "palabra": "Échate"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "lateral",
+    "palabra": "empuja"
+   },
+   "volumen": 0.5,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "lateral",
+    "palabra": "lateral."
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "invertido",
+    "palabra": "bajos,"
+   },
+   "volumen": 0.6,
+   "duracion": 0.7
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "invertido",
+    "palabra": "imposible."
+   },
+   "volumen": 0.35
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "invertido",
+    "palabra": "Súbelos."
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "invertido",
+    "palabra": "cadera,",
+    "mas": -0.2
+   },
+   "volumen": 0.4
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "invertido",
+    "palabra": "Palma"
+   },
+   "volumen": 0.6,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "invertido",
+    "palabra": "invertido."
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "gaston",
+    "palabra": "mano"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "gaston",
+    "palabra": "pero"
+   },
+   "volumen": 0.4
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "gaston",
+    "palabra": "saca"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "gaston",
+    "palabra": "empuja,"
+   },
+   "volumen": 0.3
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "gaston",
+    "palabra": "abrieras"
+   },
+   "volumen": 0.8,
+   "duracion": 1
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "gaston",
+    "palabra": "abrieras",
+    "mas": 0.7
+   },
+   "volumen": 0.45
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "gaston",
+    "palabra": "gastón."
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "regla",
+    "mas": 0
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "regla",
+    "mas": 0.17
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "regla",
+    "mas": 0.33
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "regla",
+    "mas": 0.5
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "regla",
+    "palabra": "busca"
+   },
+   "volumen": 0.55
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "cta",
+    "mas": 0.25
+   },
+   "volumen": 0.95
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "cta",
+    "mas": 0.45
+   },
+   "volumen": 0.55,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cta",
+    "palabra": "abajo.",
+    "mas": -0.35
+   },
+   "volumen": 0.4
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "gira.",
+    "mas": -0.2
+   },
+   "duracion": 0.18
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # E127 · La presa que gira (route setter + dirección de tracción)
 
-**Estado: aprobada. En borrador.**
+**Estado: final hecho el 23-dic, falta el OK de Andrés para publicar.**
 OK de Andrés (puerta 1): 2026-12-22 16:58 («Sí, te doy el ok», con la hoja v3 y el guion de 47 s).
 Con Andrés: «el vídeo de la presa que gira». Sustituye al route setter (E126, descartado el 22-dic) y a «La presa no siempre tira hacia donde crees».
 
@@ -68,6 +68,8 @@ Skip 30–36 % · guardados 10–18/1K · envíos 10–18/1K · seguidores 3–5
 - 22-dic 15:56 (hoja v1): «los dibujos son medio cutres, más esfuerzo a todo» → cuerpos rehechos (músculo, sombra propia y en la pared, manos, pies de gato, roco con volúmenes): ESE es el mínimo. «El gastón y el side pull es casi lo mismo» → la voz lo dice: misma mano, cuerpo al otro lado; tirar contra empujar. «En el invertido hay que dar consejo: sube los pies para que se haga bueno» → en la voz (99Boulders: con el cuerpo por encima, se sujeta mejor).
 
 - 22-dic 16:54: «cuando no hay 3D, puedes usar los personajes de siempre, aunque salgan algo mejorados» → `Espalda.tsx` es la escaladora del kit (REPARTO.ella) vista de espaldas; el cuerpo realista de la v2 se quitó.
+
+- 23-dic 16:43: «termínala tú». 16:59: pasa la voz de Danny; se pasa del borrador al final sin parada.
 
 ## Contexto para quien produzca
 - Hoja aprobable: `manos/hoja.png` (Still `HojaGiro`). Posturas: `canto` en `estados.ts`; presa y mano giran juntas con `giro` (0 · −90 · 180 · 90). Orden de giros en pantalla: 0 → −90 → −180 → −270 → −360 (siempre el mismo sentido).
