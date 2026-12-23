@@ -9,7 +9,7 @@ Guárdalo para tu próxima sesión:
 · Regleta (crimp): yemas y pies. El pulgar encima ayuda, pero carga más los dedos: úsalo cuando haga falta.
 · Pinza (pinch): aprieta el pulgar contra los dedos.
 · Agujero (pocket): los dedos que entren. Un monodedo no se fuerza.
-· Romo (sloper): mano abierta, toda la palma, peso bajo y cerca de la pared.
+· Romo (sloper): mano abierta, toda la palma, peso bajo y cerca de la pared. Prueba con los dedos juntos y abiertos: depende del romo.
 Fuentes: UKClimbing, «Handholds and Grip Technique» 1 y 2; REI, «How to Use Rock Climbing Holds»; Climbing, «How to Climb Slopers»; Gripped, «Protect Your Lumbricals While Pulling Pockets».
 Mándaselo a ese que todo lo arregla apretando 👇
 #escalada #boulder #tecnicadeescalada #rocodromo #ultimopegue

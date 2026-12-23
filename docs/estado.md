@@ -33,6 +33,7 @@ Siguientes: leer la vía · factor de caída · llegas al nudo y no tocas el sue
 Cada uno con una `forma` de gancho distinta a la del anterior (manual §3), apuntada en `molde_gancho` de `maestra.csv`.
 
 ## Cola (en orden; almacén en `docs/ideas/`)
+- **Calendario (23-dic 16:30, propuesto; Andrés lo programa con Meta):** mié 23 Cinco presas · jue 24 libre · vie 25 (20:00) El suelo se va · dom 27 ¿Te colgarías de esto? · mar 29 Claro, eres alto · 31 y 1 libres · sáb 2-ene La culpa es de un árbol · lun 4-ene Cuarenta y cinco grados. Fuera: mochila (Andrés, 23-dic).
 - **Cuarenta y cinco grados (E135): final hecho el 23-dic, falta el OK de Andrés para publicar.** Recomendado separarlo del Talón (22-dic) y de Fermín parte dos: semana del 4 de enero.
 - **El suelo se va (E134): listo para publicar** (OK del 23-dic). Misma forma (`choque`) que La culpa es de un árbol: no publicarlos seguidos.
 - **Reserva (23-dic):** Andrés pasa la semana que viene con su novia y el **7-ene sale a Tailandia, mínimo un mes, sin billete de vuelta**; quiere margen, no cubrirlo entero. **Finales con su OK, sin publicar:** La culpa es de un árbol (E128) y ¿Te colgarías de esto? (E130, friend; usar solo el final corregido de las 15:03). **Ideas para otros chats: `docs/ideas/tanda-2026-12-23.md`** (ids E129–E133 ya reservados).
