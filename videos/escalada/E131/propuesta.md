@@ -1,6 +1,7 @@
 # E131 · Claro, eres alto (altos contra bajos)
 
-**Estado: propuesta. Arranque visto por Andrés; falta su OK al guion (puerta 1).**
+**Estado: aprobada. Toca el plano de perfil y el borrador.**
+OK de Andrés (puerta 1): 2026-12-23 11:38 («Ok, dame el texto que necesitamos»)
 
 ## Opinión
 Buena: lo hemos dicho todos y hay un reel muy parecido que funcionó (betaclimblab, 113K, 2,6× su mediana). Riesgo: es un solo vídeo, en el mes en que a esa cuenta le iba mejor; parecerse no garantiza nada. Nos acercamos a su estructura y duración y añadimos una cosa: el alto también falla.
