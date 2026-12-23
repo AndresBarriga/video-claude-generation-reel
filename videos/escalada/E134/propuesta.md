@@ -5,8 +5,8 @@
 ## Opinión
 Sí. Reel de origen: @cruxcoachai, 17-dic, https://www.instagram.com/reel/DhEKcyWPQAi/ · el 23-dic: 40,5K vistas con 1.492 seguidores (~8× la mediana de sus 16 últimos, ~5,3K), 1.163 me gusta, 493 envíos (~12/1K). Engancha a quien no escala y se manda a alguien concreto.
 Riesgos: el miedo ya salió varias veces (E47, E72, E118); aquí entra por una ilusión, no por un consejo. Alcance probable, conversión dudosa. Un solo acierto, no un patrón.
-Se copia: el dato, la vista desde arriba con el suelo alejándose y el envío. No se copia: su muñeco blanco, la colchoneta, el balcón plano a plano, el anuncio de app (12 de sus 32 s) ni sus frases.
-Nuestro: cuerda y aseguradora que encoge, comparación desde el suelo y el segundo gancho (imaginarte cayendo).
+Se copia: el dato, la vista desde arriba con el suelo alejándose y el envío. También su orden, ritmo y tipo de planos (v2). No se copia: su muñeco blanco, sus dibujos, la colchoneta, el anuncio de app (12 de sus 32 s) ni sus frases.
+Nuestro: cuerda, aseguradora que encoge, personajes, escenario y texto.
 
 ## Mensaje
 Te bloqueas arriba porque ves más altura de la que hay. No es que seas flojo. Te llevas: mirar el siguiente pie, no el suelo.
@@ -18,21 +18,26 @@ Te bloqueas arriba porque ves más altura de la que hay. No es que seas flojo. T
 | B · La vía que crece | comparación | ¿cuánto mide de verdad? | la frase más clara, pero F0 tranquilo con figuras pequeñas (prohibido del manual) |
 | C · Di un número | reto | ¿lo acertaría yo? | participa; sin cara y tarda en haber algo en juego |
 
-A: se responde en el s 11 · envío: a quien se bloquea arriba. Ojo: E128 también es `choque`; no publicarlos seguidos.
+A: el 60 % sale en el s 3, como en el original (se salta a sabiendas la regla de no responder antes del 8); el 12,5 en el s 8 · envío: a quien se bloquea arriba. Ojo: E128 también es `choque`; no publicarlos seguidos.
 
-## Guion (A, ~32 s)
-| s | Voz | Pantalla |
-|---|---|---|
-| 0–5 | Miras abajo y el suelo se va. Pero la pared no ha crecido: mide ocho metros. | Desde arriba; la aseguradora encoge → corte lateral con la cota «8 m» |
-| 5–11 | Subieron a gente a un balcón de esa altura. ¿Cuánto les pareció que había? | El balcón sale de la propia pared; se asoman; la cota tiembla |
-| 11–13 | Doce metros y medio. | El balcón se estira de golpe; 8 → 12,5 |
-| 13–18 | A los que miraban desde el suelo, menos de diez. | Misma pared, cámara abajo; 9,7 |
-| 18–24 | Y hay algo que la estira todavía más: imaginarte cayendo. Sobre todo si ya te dan miedo las alturas. | Silueta roja cayendo en su cabeza; el suelo se hunde otra vez |
-| 24–29 | Así que no busques el suelo. Busca tu siguiente pie. | Diana en la presa del pie; pisa y el suelo vuelve a su sitio |
-| 29–32 | Mándaselo a quien se queda bloqueado arriba. | Encuadre del F0 |
+## Guion v2 (A, ~21 s): mismo esqueleto que el original
+Original visto entero (0–21 s; de 21 a 32 es su anuncio, fuera). Mismo orden, ritmo y tipo de plano; texto, personajes, escenario y dibujo nuestros.
+| s | Qué hace el original | Voz nuestra | Pantalla nuestra |
+|---|---|---|---|
+| 0–2 | desde arriba, el suelo encoge | Miras abajo… y el suelo se va. | A: ella asustada; la aseguradora encoge. Sin título fijo: el texto entra con la voz |
+| 2–4 | suelta el 60 % | Tu cabeza le suma un sesenta por ciento. | El suelo se hunde del todo; «+60 %» |
+| 4–7 | estudio: balcón y ficha con la cifra | Asomaron a gente a un balcón de ocho metros. | Mismo rocódromo: balcón junto a la vía; cota «8 m» y la fuente |
+| 7–10 | el edificio se estira, cifra en rojo | Les parecieron doce y medio. | El balcón se estira; la cota sube a 12,5 |
+| 10–12,5 | escaladora de lado y primer plano con miedo | Por eso, arriba, todo parece más alto. | Lateral → cara de miedo, manos agarrotadas |
+| 12,5–14 | pared vista desde abajo | Pero la pared no ha crecido. | Quien asegura, con la mano de freno en la cuerda, mira arriba; cota «8 m» |
+| 14–16,5 | ojos: presa sí, suelo no | Mira tu siguiente pie. No el suelo. | Ojos que cambian de sitio; diana en la presa |
+| 16,5–19 | destrepa hasta el suelo | Un pie. Luego el otro. Y sigues. | CAMBIO: con cuerda no se destrepa; pisa la diana y sube |
+| 19–21 | envío: bloqueado arriba, amigo abajo | Mándaselo a quien se queda bloqueado arriba. | Ella arriba, quien asegura abajo → F0 |
+
+Quitado respecto a la v1: comparación desde el suelo y «imaginarte cayendo» (al pie, si acaso).
 
 ## Las 4 preguntas
-Frena: el suelo cayéndose bajo ella · segundo gancho: s 18, imaginarte cayendo · retiene: cuánto crece y qué lo empeora · ya saben: que arriba da miedo; no saben que ven más metros.
+Frena: el suelo cayéndose bajo ella · segundo gancho: s 2, el 60 %, y s 7, el balcón que se estira · retiene: un cambio de plano cada ~2 s · ya saben: que arriba da miedo; no saben que ven más metros.
 
 ## Prueba del fotograma 0
 Escaladora colgada de una presa, asustada, mirando el vacío; se juega caerse.
@@ -48,6 +53,7 @@ Skip 30–38 % · seguidores 2–4/1K.
 
 ## Decisiones de Andrés
 - 23-dic: pasa el reel y pregunta si se puede copiar a nuestro estilo. Sin OK todavía.
+- 23-dic 11:37: prefiere el arranque A, pero «intentaría copiar lo mismo exactamente que el otro vídeo» → guion v2 con su esqueleto. Falta el OK a la v2.
 
 ## Contexto para quien produzca
 - `src/historias/Vertigo/mundo.tsx`: mundo proyectado de verdad (cambiar `H` estira la pared; tres cámaras: `arr`, `lat`, `pov`). Hoja: `npx remotion still src/index.ts HojaVertigo out/vertigo.png`.
