@@ -3,6 +3,7 @@
 **Estado: OK de puerta 1 (abajo). En borrador sin voz.**
 
 ## Decisiones de Andrés (léelas antes de tocar nada)
+- 23-dic 08:02 · **Sí a los retoques visuales:** escaladora con tinta y sombra, pies de gato y sin arnés (excepción solo en este vídeo a «personajes sin contorno»), y cámaras nuevas en regleta (pulgar) y pinza. El arranque sigue igual.
 - 23-dic 00:21 · **Se publica tal cual, sin cambiar el arranque.** Se valoró «La misma mano: aquí te sujeta… aquí te tira» y se descartó: el actual se entiende sin sonido y no hay datos de que el otro sea mejor.
 - 22-dic 08:28 · Manda como idea un carrusel de @climbpals.app («5 climbing holds and how to use them»). Quiere «un vídeo muy dinámico, uno detrás de otro y enganchando a la gente».
 - 22-dic 08:28 · Duda: «no sé si molaría también poner ejemplos de estos mismos en roca». Resuelto a las 08:40.
