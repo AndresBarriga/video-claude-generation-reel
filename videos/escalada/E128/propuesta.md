@@ -5,10 +5,10 @@
 ## Mensaje
 (Nuevo, 23-dic) Estás a pie de pared con el croquis y no sabes cuál es tu vía. Se encuentra por referencias: el árbol, la barriga, contar vías. El papel se levanta y encaja con la pared.
 
-## Arranques dibujados (Still `HojaCroquis`)
-- **A · La sonrisa** (`choque`): «¿Ves esta sonrisa en el croquis? Es donde te vas a caer.» Recomendado.
-- **B · Las dos equis** (`cuenta-atras`): «¿Qué hay entre estas dos equis? Nada. Cinco metros sin chapa.»
-- **C · Las tres marcas** (`reto`): «¿En cuál te caes?»
+## Arranques dibujados (Still `HojaCroquis`, 23-dic, segunda vuelta)
+- **A · Te has metido en la que no es** (`choque`): «¿Esto es un 6a? No. Te has metido en la de al lado. Y el croquis te lo decía.» Recomendado.
+- **B · Encuentra tu 6a** (`reto`): «En el croquis está clarísimo. Pero en la pared no hay líneas. ¿Cuál es la tuya?»
+- **C · La sonrisa** (`misterio`): «¿Qué es esta sonrisa del croquis? Una barriga en la roca. Y justo debajo, tu vía.»
 
 ## Símbolos comprobados (23-dic)
 | Marca | Significa | Ortovox | Guías Cumbre |

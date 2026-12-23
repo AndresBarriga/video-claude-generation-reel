@@ -7,16 +7,18 @@ const hs = (x, y) => { const s = Math.sin(x * 127.1 + y * 311.7) * 43758.5453; r
 const ns = (x, y) => { const i = Math.floor(x), j = Math.floor(y), f = x - i, g = y - j, u = f * f * (3 - 2 * f), v = g * g * (3 - 2 * g); return (hs(i, j) * (1 - u) + hs(i + 1, j) * u) * (1 - v) + (hs(i, j + 1) * (1 - u) + hs(i + 1, j + 1) * u) * v; };
 export const fbm = (x, y) => ns(x, y) * .5 + ns(x * 2.1 + 7, y * 2.1) * .27 + ns(x * 4.3, y * 4.3 + 3) * .15 + ns(x * 8.7, y * 8.7) * .08;
 /** Desplomes [centro x, y del punto bajo, medio ancho, vuelo, curvatura]. El primero es «la sonrisa». */
-export const TECHOS = [[.5, 10.7, 2.55, 2.7, .24], [-7.4, 15.4, 2.3, 1.5, .2], [8.3, 6.4, 2.2, 1.3, .2]];
+export const TECHOS = [[1.8, 9.6, 1.9, 2.1, .3]];
 export const cima = (x) => 23.4 + 1.6 * Math.sin(x * .33 + 1) + 1.5 * (ns(x * .8, 2) - .5) + .6 * (ns(x * 2.3, 5) - .5);
 /** Trazado de la vía. */
-export const via = (y) => -.9 + 1.3 * ss(0, 6, y) + .35 * Math.sin(y * .55) - .3 * ss(13, 21, y);
-export const CHAPAS = [2.6, 4.9, 7.1, 9.6, 12.9, 17.9], REUNION = 21.2;
+export const VIAS = [{ x: -8.6, g: "5c" }, { x: -1.7, g: "7a" }, { x: 1.7, g: "6a" }, { x: 4.6, g: "6b" }];
+export const ARBOL = -4.3, MIA = 2;
+export const via = (i, y) => VIAS[i].x + .32 * Math.sin(y * .5 + i * 1.7) - .32 * Math.sin(i * 1.7);
+export const CHAPAS = [2.6, 4.9, 7.2, 9.5, 12.6, 15.4, 18.2], REUNION = 20.6;
 export const alto = (x, y) => {
   if (y < 0) return .5 - y * 2.6 + .3 * fbm(x, y);
   const c = cima(x); if (y > c) return -.6;
   let z = 1.5 * (fbm(x * .16 + 3, y * .1) - .3) + .9 * Math.abs(ns(x * .5, y * .13 + 9) - .5) * 2 + .5 * ss(.25, .75, ns(x * .35 + 4, y * .5 + 1)) + .32 * (ns(x * 1.1, y * .8) - .5) + .07 * (ns(x * 3.4, y * 1.6) - .5);
-  for (const [cx, cy, w, a, q] of TECHOS) { const u = (x - cx) / w; if (Math.abs(u) >= 1.12) continue; const s = y - (cy + q * (x - cx) ** 2), A = a * Math.sqrt(Math.max(0, 1 - (u / 1.12) ** 2)); z += A * ss(-.05, .3, s) * (1 - ss(.9, 5.2, s)) - .35 * A / 2.7 * ss(-2, 0, s) * (1 - ss(0, .2, s)); }
+  for (const [cx, cy, w, a, q] of TECHOS) { const u = (x - cx) / w; if (Math.abs(u) >= 1.12) continue; const s = y - (cy + q * (x - cx) ** 2), A = a * Math.sqrt(Math.max(0, 1 - (u / 1.12) ** 2)); z += A * ss(-.9, 1.1, s) * (1 - ss(1.1, 5.4, s)); }
   return z * ss(0, .8, c - y + .3) + .4 * (1 - ss(0, 1.2, y));
 };
 let R, tex, geo, W = 1080, H = 1920;
@@ -55,16 +57,16 @@ const tinta = (soloVia) => {
   const p = 110, w = (X1 - X0) * p, h = (Y1 - Y0) * p, c = lienzo(w, h), g = c.getContext("2d"); g.scale(p, p); g.translate(-X0, Y1); g.scale(1, -1); g.lineCap = g.lineJoin = "round";
   const li = (f, a, b, n = 160) => { g.beginPath(); for (let i = 0; i <= n; i++) { const [x, y] = f(a + (b - a) * i / n); i ? g.lineTo(x, y) : g.moveTo(x, y); } g.stroke(); };
   const te = (t, x, y, s, col, al = "left", f = 800) => { g.save(); g.translate(x, y); g.scale(1, -1); g.fillStyle = col; g.font = `${f} ${s}px "Bricolage Grotesque"`; g.textAlign = al; g.fillText(t, 0, 0); g.restore(); };
-  if (soloVia) { g.strokeStyle = RO; g.lineWidth = .15; g.setLineDash([.55, .34]); li((y) => [via(y), y], .3, REUNION - .5); return c; }
+  if (soloVia) return c;
   g.strokeStyle = TI; g.lineWidth = .13; li((x) => [x, cima(x)], X0, X1, 300); li((x) => [x, .12 * Math.sin(x * 2)], X0, X1, 200);
   g.lineWidth = .045; for (let i = 0; i < 60; i++) { const x = X0 + i * .45; li((t) => [x + t * .3, -.15 - t * .45], 0, 1, 2); }
   g.globalAlpha = .5; g.lineWidth = .06; for (const x of [-10.6, -4.2, 5.4, 10.4]) li((y) => [x + .5 * Math.sin(y * .5 + x) + .2 * Math.sin(y * 1.7), y], 1.2, 20.5); g.globalAlpha = 1;
   TECHOS.forEach(([cx, cy, W0, , q], n) => { const W1 = W0 * (n ? .8 : .86); g.lineWidth = n ? .1 : .2; const f = (x) => cy + q * (x - cx) ** 2; li((x) => [x, f(x)], cx - W1, cx + W1); g.lineWidth = n ? .08 : .15; const N = n ? 6 : 8; for (let i = 1; i < N; i++) { const x = cx - W1 + 2 * W1 * i / N; g.beginPath(); g.moveTo(x, f(x)); g.lineTo(x, f(x) + (n ? .6 : .95)); g.stroke(); } });
-  g.strokeStyle = "#8D8A86"; g.lineWidth = .08; g.setLineDash([.4, .3]); li((y) => [-7.6 + .4 * Math.sin(y * .4), y], .3, 19); li((y) => [8 + .5 * Math.sin(y * .35), y], .3, 20); g.setLineDash([]);
-  te("6a", -7.7, -1.5, 1, "#8D8A86", "center"); te("7a", 8.1, -1.5, 1, "#8D8A86", "center");
-  g.strokeStyle = TI; g.lineWidth = .17; for (const y of CHAPAS) { const x = via(y), r = .27; g.beginPath(); g.moveTo(x - r, y - r); g.lineTo(x + r, y + r); g.moveTo(x - r, y + r); g.lineTo(x + r, y - r); g.stroke(); }
-  g.lineWidth = .17; g.beginPath(); g.arc(via(REUNION), REUNION, .45, 0, 7); g.stroke();
-  te("6c", via(0) - .1, -1.75, 1.5, RO, "center"); te("25 m", via(REUNION) + .9, REUNION - .35, .95, TI);
+  VIAS.forEach((v, n) => { const mia = n === MIA, col = mia ? RO : TI; g.strokeStyle = col; g.lineWidth = mia ? .17 : .1; g.setLineDash([.5, .34]); li((y) => [via(n, y), y], .3, REUNION - .5); g.setLineDash([]);
+    g.strokeStyle = TI; g.lineWidth = .13; for (const y of CHAPAS) { const x = via(n, y), r = .22; g.beginPath(); g.moveTo(x - r, y - r); g.lineTo(x + r, y + r); g.moveTo(x - r, y + r); g.lineTo(x + r, y - r); g.stroke(); }
+    g.beginPath(); g.arc(via(n, REUNION), REUNION, .4, 0, 7); g.stroke(); te(v.g, v.x, -1.9, mia ? 1.75 : 1.4, col, "center"); });
+  g.strokeStyle = TI; g.lineWidth = .15; g.fillStyle = "#F6ECD6"; const A = ARBOL; g.beginPath(); g.moveTo(A - .3, 0); g.lineTo(A - .22, 2.6); g.moveTo(A + .3, 0); g.lineTo(A + .22, 2.6); g.stroke();
+  g.beginPath(); for (let i = 0; i <= 90; i++) { const t = i / 90 * Math.PI * 2, R = 1.55 + .2 * Math.abs(Math.sin(t * 4)); const x = A + R * Math.cos(t), y = 4.1 + R * 1.15 * Math.sin(t); i ? g.lineTo(x, y) : g.moveTo(x, y); } g.closePath(); g.fill(); g.stroke();
   return c;
 };
 let lista;
