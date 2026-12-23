@@ -1,6 +1,10 @@
 # E137 · Los últimos cinco metros
 
-**Estado: propuesta v1. Falta que Andrés elija arranque y dé el OK de la puerta 1.** Hoja: `arranques.png`. Sustituye a la propuesta de E76 (no producida).
+**Estado: arranque A aprobado; borrador sin voz enseñado el 23-dic; falta el OK de Andrés (puerta 2) y la voz de Danny.** Hoja: `arranques.png`.
+
+OK de Andrés (puerta 1): 2026-12-23 (arranque A)
+
+ Sustituye a la propuesta de E76 (no producida).
 
 ## Opinión
 Sí. Es de la familia que convierte (seguridad con el compañero), el dato sorprende y tiene un destinatario claro. **Riesgo:** lo más parecido que tenemos, «Se acaba la cuerda», paró el dedo (skip 26 %) pero dio 1,5 seguidores por 1.000 vistas; y explicar maniobras convierte poco (T3). Por eso va una sola causa, sin pasos.
@@ -66,11 +70,12 @@ Sin sonido: sí · algo en juego en el s 1: sí · pregunta abierta hasta el s 2
 | En 2023, casi siempre por bajar demasiado rápido: palanca a fondo o morro arriba | DAV/KLEVER 2023 | |
 | 5 m en caída libre = 1,0 s | Cálculo propio | Con el roce de la cuerda, algo más |
 
+- https://www.bfu.ch/media/g5zn2vrs/bergsporttechnik.pdf (nudo HMS: cabos paralelos al bajar para que no se rice la cuerda; una mano rodea siempre la cuerda de freno)
 - https://www.alpenverein.de/files/kletterhallen-unfallstatistik-2025_dav_klever_vkao.pdf · https://www.alpenverein.de/files/kh-unfallstatistik_2023.pdf · https://www.petzl.com/US/en/Sport/Lowering · https://static.mammut.com/file/User_Manual_HI-MAM-019-7_Smart_PRINT.pdf · https://www.alpenverein.de/files/Halbautomaten-Test-DAV-Panorama-5-2015_26229.pdf
 
 ## Crítico (23-dic)
 1. Obligatorio: F0 tranquilo, pequeño y con «CASI ABAJO», que no amenaza. **Aplicado:** ella más grande, «CINCO METROS», la cifra a su altura y la cuerda ya corriendo. No aplicado: la mano de freno en primer término; sale en el s 1, para no tener dos sujetos.
-2. Obligatorio: «aprieta abajo y suelta arriba» no vale para el nudo HMS, que frena más con el cabo hacia arriba (lo dice el crítico, sin fuente todavía). **Aplicado:** «la que frena», sin abajo ni arriba; el gesto solo se dibuja con el tubo.
+2. Obligatorio: «aprieta abajo y suelta arriba» no vale para el nudo HMS, que frena más con el cabo hacia arriba (la fuente encontrada después, «Bergsporttechnik» del Club Alpino Suizo y J+S, solo dice: cabos paralelos al bajar, para que la cuerda no se rice; lo de «frena más» sigue sin fuente y no va en la voz). **Aplicado:** «la que frena», sin abajo ni arriba; el gesto solo se dibuja con el tubo.
 3. Obligatorio: «así» y «no le da tiempo» decían más que las fuentes. **Aplicado.**
 Comprobó en las fuentes las cifras del informe, Petzl y Mammut.
 
@@ -79,13 +84,15 @@ Skip 26–34 % · seguidores 1,5–4 por 1.000 vistas.
 
 ## Decisiones de Andrés
 - 23-dic 16:42: forma `cuenta-atras`; una sola causa que se ve ocurrir, sin lista de consejos; no culpar al GriGri; no enseñar la caída hecha al principio; no repetir E85 ni E101; el envío es a quien te baja. La voz de Danny la pasa él. Sin escenas hasta su OK.
+- 23-dic 17:10: **OK al arranque A.** «Ten cuidado con que los aparatos de belay, manos y todo eso estén BIEN hechos y se entiendan muy bien, es lo más importante; tenemos dibujos del GriGri en el repo».
 - 23-dic 17:00: se sube con bundle (su GitHub no está conectado).
 
 ## Contexto para quien produzca
-- **Solo para la hoja:** `src/historias/Bajar/` (`aparato3d.ts`: tubo asistido, mosquetón, cuerda y dos manos en 3D; `sala.tsx`: rocódromo de madera, con las figuras de `Vertigo/mundo.tsx`). Se ve con `npx remotion still src/index.ts HojaBajar out/bajar.png --gl=swangle --timeout=400000`.
-- `morro` 0 = bloqueado, 1 = abierto · `freno` 0 = floja, 1 = cerrada · `fase` mueve la cuerda.
-- El aparato es genérico: sin marca ni forma copiada. Los otros dos (palanca y HMS) hay que dibujarlos con su manual delante.
-- **HMS:** buscar fuente de la posición de la mano antes de dibujarlo; si no hay, que salga solo el nudo.
-- **El fallo** se dibuja con el morro por encima de la horizontal (`morro` 1,4).
-- **Evitar:** señalar un aparato; enseñar el golpe; decir que «se relajó» como causa; que las dos manos salgan de la cuerda en el gesto bueno.
-- **Pulir:** arnés y cuerpo de quien asegura detrás de las manos; cuerda entre los dedos flojos; la muñeca.
+- **Código:** `src/historias/Bajar/`. `motor3d.ts` (tinta, cuerda, mano y foco amarillo) · `aparato3d.ts` (los tres aparatos con su cuerda) · `sala.tsx` (rocódromo y cordadas) · `Escenas1.tsx` y `Escenas2.tsx`. `Arranques.tsx` es solo la hoja de la puerta 1 (su aparato ya no se ve como en `arranques.png`: se rehízo después).
+- **De dónde sale cada dibujo** (vistos, no solo leídos, el 23-dic):
+  - *Tubo asistido:* manual del Smart 2.0, figuras 2 y 6. La cuerda entra por arriba, da la vuelta al mosquetón y la de freno **sale por encima del morro y cuelga por delante**; el pulgar empuja en la muesca de debajo y los otros cuatro dedos rodean la cuerda; la otra mano, más abajo. En la hoja de la puerta 1 estaba mal (salía por el centro).
+  - *GriGri:* lámina de Petzl «Lowering» y el dibujo del repo (`Freno/grigri.ts`: placas plateadas, palanca negra). La izquierda tira de la palanca hacia quien asegura; la derecha, en la cuerda de freno, que sube por delante y entra por arriba.
+  - *Nudo (HMS):* al bajar, los dos cabos lo más paralelos posible y la mano de freno lejos del mosquetón (Club Alpino Suizo y Jugend+Sport, «Bergsporttechnik»). Por eso la mano está arriba.
+- `morro` 0 = bloqueado · 1 = horizontal (bajar normal) · 2 = abierto de más · `freno` 0 = floja, 1 = cerrada · `foco` enciende una mano.
+- El tubo es genérico: sin marca ni forma copiada. **Evitar:** señalar un aparato; enseñar el golpe; decir que «se relajó»; una mano fuera de la cuerda en el gesto bueno.
+- **Sonido:** `sonido/` lleva la música de siempre y tres efectos propios (`zumbido` = cuerda que corre, `rebobina`, `tictac`).

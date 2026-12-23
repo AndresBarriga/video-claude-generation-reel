@@ -7,9 +7,14 @@ const T = "#141B26", AM = "#FFC83D";
 export const LILA: Traje = { top: "#8E7CC3", topS: "#6A5A9A", malla: "#2E3440", mallaS: "#1D222C", pelo: "#201713", peloL: "#4B3A30", piel: "#E3B48E", pielS: "#C08F69", arnes: "#C2338A" };
 export const VERDE: Traje = { top: "#3F7F86", topS: "#2A5A60", malla: "#4A4038", mallaS: "#332B25", pelo: "#3B2A20", peloL: "#5E4636", piel: "#C99068", pielS: "#A46F4C", arnes: "#C2338A", corto: true };
 export const ROJA: Traje = { ...LILA, top: "#D9644A", topS: "#A5452F", pelo: "#7A3B1E", peloL: "#A05A34" };
-const SENTADA: Contactos = { mD: [.07, .5, -.27], mI: [-.36, .02, .02], pD: [.2, -.12, -.58], pI: [-.19, -.3, -.58], cara: [.75, .05, .35], codoD: [.8, -.8, .2], codoI: [-.6, -.3, .8], rodD: [.5, .8, .1], rodI: [-.5, .8, .1] };
-const SUSTO: Contactos = { mD: [.42, .72, -.12], mI: [-.46, .7, .05], pD: [.26, -.55, -.3], pI: [-.24, -.7, -.1], cara: [.7, -.25, .5], codoD: [.9, -.3, .3], codoI: [-.9, -.3, .3], rodD: [.6, .5, -.4], rodI: [-.6, .5, -.4] };
-export type Baja = { x: number; h: number; cae?: number; t?: Traje; g?: Gesto; cara?: V };
+export const SENTADA: Contactos = { mD: [.07, .5, -.27], mI: [-.36, .02, .02], pD: [.2, -.12, -.58], pI: [-.19, -.3, -.58], cara: [.75, .05, .35], codoD: [.8, -.8, .2], codoI: [-.6, -.3, .8], rodD: [.5, .8, .1], rodI: [-.5, .8, .1] };
+export const SUSTO: Contactos = { mD: [.42, .72, -.12], mI: [-.46, .7, .05], pD: [.26, -.55, -.3], pI: [-.24, -.7, -.1], cara: [.7, -.25, .5], codoD: [.9, -.3, .3], codoI: [-.9, -.3, .3], rodD: [.6, .5, -.4], rodI: [-.6, .5, -.4] };
+/** De pie en la colchoneta (cadera a 0,93 m). */
+export const PIE: Contactos = { mD: [.08, .34, -.3], mI: [-.28, .0, .06], pD: [.13, -.87, .02], pI: [-.13, -.87, -.02], cara: [.75, .1, .4], codoD: [.9, -.5, .2], codoI: [-.9, -.3, .4], rodD: [.3, 0, -1], rodI: [-.3, 0, -1] };
+const lv = (a: V, b: V, t: number): V => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
+export const mezC = (a: Contactos, b: Contactos, t: number): Contactos => Object.fromEntries(Object.keys(a).map((k) => [k, lv((a as any)[k], (b as any)[k], Math.max(0, Math.min(1, t)))])) as any;
+/** h = altura de la cadera · cae 0–1 (susto y cuerda suelta) · floja 0–1: cuerda sin tensión (ya en el suelo). */
+export type Baja = { x: number; h: number; cae?: number; floja?: number; t?: Traje; g?: Gesto; cara?: V; pose?: Contactos; z?: number; poseA?: Partial<typeof ASEGURA>; ga?: Gesto; xa?: number };
 const W = 2.7, ALTO = 11;
 const Pared: React.FC<{ c: ReturnType<typeof camara> }> = ({ c }) => <g>
   <path d={c.poli([[-40, 0, -9], [40, 0, -9], [40, 30, -9], [-40, 30, -9]])} fill="#3C4A63" />{[-24, -17, -10, 6, 13, 20].map((x) => <path key={x} d={c.poli([[x, 4, -8.9], [x + 4.6, 4, -8.9], [x + 4.6, 13, -8.9], [x, 13, -8.9]])} fill="#F6C98B" opacity={.85} />)}
@@ -22,14 +27,23 @@ const Pared: React.FC<{ c: ReturnType<typeof camara> }> = ({ c }) => <g>
 </g>;
 /** Regla de metros en la pared: los bloques por encima de los pies se apagan. */
 const Regla: React.FC<{ c: ReturnType<typeof camara>; x: number; m: number }> = ({ c, x, m }) => <g strokeLinejoin="round">{[0, 1, 2, 3, 4].map((i) => { const lleno = Math.max(0, Math.min(1, m - i)); return <g key={i}><path d={c.poli([[x - .13, i, .02], [x + .13, i, .02], [x + .13, i + 1, .02], [x - .13, i + 1, .02]])} fill={T} stroke={T} strokeWidth={9} />{lleno > .02 && <path d={c.poli([[x - .13, i + .03, .03], [x + .13, i + .03, .03], [x + .13, i + lleno - .03, .03], [x - .13, i + lleno - .03, .03]])} fill={i % 2 ? "#fff" : AM} />}</g>; })}</g>;
-export const Sala: React.FC<{ cam: Cam; q: Baja[]; regla?: number; metros?: number; aseg?: boolean; carasAseg?: Gesto[]; children?: React.ReactNode }> = ({ cam, q, regla = -1.02, metros, aseg = true, carasAseg = [], children }) => {
+/** La reunión de arriba: dos chapas y la anilla por la que pasa la cuerda. */
+export const Reunion: React.FC<{ c: ReturnType<typeof camara>; x: number }> = ({ c, x }) => { if (!c.delante([x, ALTO - .3, .05])) return null; const a: V[] = [[x - .14, ALTO - .28, .04], [x + .22, ALTO - .28, .04]], m: V = [x + .06, ALTO - .56, .3], q = c.p(m); return <g>{a.map((v, i) => <g key={i}><Cap c={c} a={[v[0], v[1] + .05, .03]} b={[v[0], v[1] - .05, .03]} ra={.055} rb={.055} col="#E3E8EE" som="#8793A2" /><Cap c={c} a={v} b={m} ra={.02} rb={.02} col="#A9B4C2" som="#77839A" /><circle cx={c.p(v).x} cy={c.p(v).y} r={.02 * c.p(v).k} fill={T} /></g>)}<ellipse cx={q.x} cy={q.y} rx={.075 * q.k} ry={.095 * q.k} fill="none" stroke="#DDE3EA" strokeWidth={Math.max(3, .034 * q.k)} /></g>; };
+const linea = (c: ReturnType<typeof camara>, v: V[]) => ([["#B8460E", .034], ["#FF6A1F", .022]] as [string, number][]).map(([col, w]) => v.slice(1).map((b, j) => { if (!c.delante(b) || !c.delante(v[j])) return null; const A = c.p(v[j]), B = c.p(b); return <path key={col + j} d={`M${A.x} ${A.y} L${B.x} ${B.y}`} stroke={col} strokeWidth={Math.max(col === "#FF6A1F" ? 2.4 : 4, (w * (A.k + B.k)) / 2)} strokeLinecap="round" />; }));
+/** Una cordada: quien baja, la cuerda por la reunión y quien asegura (siempre con la mano de freno en el cabo). */
+export const Cordada: React.FC<{ c: ReturnType<typeof camara>; b: Baja; aseg?: boolean; f?: number }> = ({ c, b, aseg = true, f = 0 }) => {
+  const k = b.cae ?? 0, fl = b.floja ?? 0, z = b.z ?? .68 + .12 * k, o: V = [b.x, b.h, z], ax = b.xa ?? b.x + .5, ap: V = [ax + .02, .95, 1.3], n: V = [b.x, b.h + .05, z - .16], arr: V = [b.x + .02, ALTO - .6, .35];
+  const pts: V[] = Array.from({ length: 25 }, (_, j) => { const t = j / 24, s = Math.sin(t * Math.PI * 5 + f * .5) * .16 * k * (1 - t) + Math.sin(t * Math.PI) * .22 * fl; return [n[0] + (arr[0] - n[0]) * t + s, n[1] + (arr[1] - n[1]) * t, n[2] + (arr[2] - n[2]) * t]; });
+  const baj: V[] = Array.from({ length: 17 }, (_, j) => { const t = j / 16; return [arr[0] + .12 + (ap[0] - arr[0] - .12) * t + Math.sin(t * 9 - f * .8) * .05 * k, arr[1] + (ap[1] - arr[1]) * t, arr[2] - .2 + (ap[2] - arr[2] + .2) * t * t]; });
+  const base = b.pose ?? mezC(SENTADA, SUSTO, k), pa = { ...ASEGURA, cara: [-.25, .75, -.55] as V, ...b.poseA };
+  return <g>{linea(c, baj)}{linea(c, pts)}{aseg && <><SombraSuelo c={c} x={ax} z={1.5} /><Figura c={c} o={[ax, .92, 1.5]} p={pa} t={VERDE} g={b.ga ?? "normal"} /><CaboFreno c={c} ap={ap} mano={[ax + pa.mD[0] + .02, .92 + pa.mD[1] - .14, 1.5 + pa.mD[2] - .02]} x={ax} z={1.5} /></>}<Figura c={c} o={o} p={posar({ ...base, cara: b.cara ?? base.cara })} t={b.t ?? LILA} g={b.g} pared /></g>;
+};
+export type K = ReturnType<typeof camara>;
+export const Sala: React.FC<{ cam: Cam; q: Baja[]; regla?: number; metros?: number; aseg?: boolean; carasAseg?: Gesto[]; f?: number; children?: React.ReactNode | ((c: K) => React.ReactNode) }> = ({ cam, q, regla = -1.02, metros, aseg = true, carasAseg = [], f = 0, children }) => {
   const c = camara(cam);
   return <svg viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}><defs><filter id="vt-b"><feGaussianBlur stdDeviation="9" /></filter><radialGradient id="bj-v" cx=".5" cy=".5" r=".8"><stop offset=".6" stopColor="#0A0F18" stopOpacity="0" /><stop offset="1" stopColor="#0A0F18" stopOpacity=".45" /></radialGradient></defs>
-    <Pared c={c} />{metros !== undefined && <Regla c={c} x={regla} m={metros} />}
-    {q.map((b, i) => { const k = b.cae ?? 0, z = .68 + .12 * k, o: V = [b.x, b.h, z], ax = b.x + .5, ap: V = [ax + .02, .95, 1.3], n: V = [b.x, b.h + .05, z - .16], arr: V = [b.x + .02, ALTO - .6, .35], pts: V[] = Array.from({ length: 25 }, (_, j) => { const t = j / 24, s = Math.sin(t * Math.PI * 5) * .16 * k * (1 - t); return [n[0] + (arr[0] - n[0]) * t + s, n[1] + (arr[1] - n[1]) * t, n[2] + (arr[2] - n[2]) * t] as V; }), baj: V[] = Array.from({ length: 13 }, (_, j) => { const t = j / 12; return [arr[0] + .12 + (ap[0] - arr[0] - .12) * t + Math.sin(t * 9) * .05 * k, arr[1] + (ap[1] - arr[1]) * t, arr[2] - .2 + (ap[2] - arr[2] + .2) * t * t] as V; });
-      const cu = (v: V[]) => [["#B8460E", .034], ["#FF6A1F", .022]].map(([col, w]) => v.slice(1).map((b2, j) => { if (!c.delante(b2) || !c.delante(v[j])) return null; const A = c.p(v[j]), B = c.p(b2); return <path key={`${col}${j}`} d={`M${A.x} ${A.y} L${B.x} ${B.y}`} stroke={col as string} strokeWidth={Math.max(2.4, (w as number) * (A.k + B.k) / 2)} strokeLinecap="round" />; }));
-      const base = k > .5 ? SUSTO : SENTADA, P = posar({ ...base, cara: b.cara ?? base.cara });
-      return <g key={i}>{cu(baj)}{cu(pts)}{aseg && <><SombraSuelo c={c} x={ax} z={1.5} /><Figura c={c} o={[ax, .92, 1.5]} p={{ ...ASEGURA, cara: [-.25, .75, -.55] }} t={VERDE} g={carasAseg[i] ?? "normal"} /><CaboFreno c={c} ap={ap} mano={[ax + .16, .78, 1.28]} x={ax} z={1.5} /></>}<Figura c={c} o={o} p={P} t={b.t ?? LILA} g={b.g} pared /></g>; })}
-    <rect width={1080} height={1920} fill="url(#bj-v)" />{children}</svg>;
+    <Pared c={c} />{metros !== undefined && <Regla c={c} x={regla} m={metros} />}{q.map((b, i) => <Reunion key={i} c={c} x={b.x} />)}
+    {q.map((b, i) => <Cordada key={i} c={c} b={{ ...b, ga: b.ga ?? carasAseg[i] }} aseg={aseg} f={f} />)}
+    <rect width={1080} height={1920} fill="url(#bj-v)" />{typeof children === "function" ? children(c) : children}</svg>;
 };
-export { Cap };
+export { Cap, camara, Figura, posar, linea };

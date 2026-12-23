@@ -134,3 +134,4 @@ Registro acumulativo. **Léelo antes de escribir un guion o enseñar un vídeo.*
 - 2026-12-22 · Fuera de los primeros planos 3D de mano, siempre los personajes de la cuenta (kit: planos, sin contorno), con mejoras discretas (dedos, pies de gato, sombra, gesto). No inventar otro estilo de cuerpo. De espaldas: `src/historias/Giro/Espalda.tsx`.
 - 2026-12-23 · (Cuarenta y cinco grados, E135 v1) «Mete alguna mejora si ves, esfuérzate más en el vídeo, calidad en sí»: la v1 correcta pero plana no basta; volumen, inercia y actuación del personaje desde la primera entrega.
 - 2026-12-23 · (El suelo se va): cada estudio que se cita lleva su fuente en pantalla desde que se nombra, no solo al final del tramo.
+- 2026-12-23 · E137 (bajar): aparatos, manos y cuerda «BIEN hechos y que se entiendan muy bien, es lo más importante». Mirar la lámina del fabricante, no solo el texto: en la hoja de la puerta 1 la cuerda de freno del tubo salía por el centro y no por encima del morro.

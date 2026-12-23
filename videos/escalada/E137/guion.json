@@ -32,7 +32,8 @@
    "abre": [
     "L1"
    ],
-   "cambio": "ella tranquila → manos → la cuerda corre → susto → plano general"
+   "cambio": "ella tranquila → manos → la cuerda corre → susto → plano general",
+   "claves": []
   },
   {
    "visual": "manos",
@@ -41,7 +42,11 @@
    "abre": [
     "L2"
    ],
-   "cambio": "mano 1 → mano 2"
+   "cambio": "mano 1 → mano 2",
+   "claves": [
+    "abre",
+    "frena."
+   ]
   },
   {
    "visual": "fallo",
@@ -49,6 +54,10 @@
    "texto": "Ha abierto de más. Y la de abajo iba floja, solo acompañando.",
    "cierra": [
     "L2"
+   ],
+   "claves": [
+    "más.",
+    "floja,"
    ]
   },
   {
@@ -60,6 +69,9 @@
    ],
    "cierra": [
     "L1"
+   ],
+   "claves": [
+    "segundo."
    ]
   },
   {
@@ -72,13 +84,24 @@
    "abre": [
     "L4"
    ],
-   "cambio": "12 cuerdas → 11 a 5 m → 3 aparatos"
+   "cambio": "12 cuerdas → 11 a 5 m → 3 aparatos",
+   "claves": [
+    "aparato.",
+    "doce",
+    "Once,",
+    "tres"
+   ]
   },
   {
    "visual": "bien",
    "tipo": "texto",
    "texto": "En los tres manda la misma mano: la que frena. Siempre cerrada, dejando pasar la cuerda poco a poco. Así, si algo falla, ya está frenando.",
-   "cambio": "mano cerrada → la cuerda pasa → tirón → la para"
+   "cambio": "mano cerrada → la cuerda pasa → tirón → la para",
+   "claves": [
+    "frena.",
+    "cerrada,",
+    "frenando."
+   ]
   },
   {
    "visual": "otravez",
@@ -86,12 +109,16 @@
    "texto": "Otra vez. Cinco. Tres. Uno. Y pisas el suelo andando.",
    "cierra": [
     "L4"
+   ],
+   "claves": [
+    "andando."
    ]
   },
   {
    "visual": "cierre",
    "tipo": "cierre",
-   "texto": "La vía no se acaba arriba. Se acaba cuando pisas. Mándaselo a quien te baja."
+   "texto": "La vía no se acaba arriba. Se acaba cuando pisas. Mándaselo a quien te baja.",
+   "claves": []
   }
  ]
 }
