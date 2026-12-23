@@ -1,0 +1,97 @@
+{
+ "id": "E137",
+ "titulo": "Los últimos cinco metros",
+ "nicho": "escalada",
+ "plantilla": "Bajar",
+ "formato": "explicativo",
+ "gl": "swangle",
+ "verificado": true,
+ "forma": "cuenta-atras",
+ "pregunta": "¿Le da tiempo a parar la cuerda antes de que llegue al suelo?",
+ "se_responde_s": 21,
+ "envio": "quien te baja siempre: tu compañero de cuerda",
+ "f0_prueba": true,
+ "bucles": {
+  "L1": "¿Le da tiempo a parar la cuerda?",
+  "L2": "¿Qué está haciendo mal con las manos?",
+  "L3": "¿Es culpa del aparato?",
+  "L4": "¿Cómo se baja bien?"
+ },
+ "fuentes": [
+  "DAV/KLEVER/VKAÖ, Kletterhallen-Unfallstatistik 2025",
+  "Petzl, Lowering",
+  "Mammut, manual Smart 2.0",
+  "DAV Panorama 5/2015 (halbautomaten)",
+  "Cálculo propio: caída libre de 5 m = 1,0 s"
+ ],
+ "escenas": [
+  {
+   "visual": "gancho",
+   "tipo": "gancho",
+   "texto": "Cinco metros. Casi estás abajo… y la cuerda se escapa. ¿Le da tiempo a pararla?",
+   "abre": [
+    "L1"
+   ],
+   "cambio": "ella tranquila → manos → la cuerda corre → susto → plano general"
+  },
+  {
+   "visual": "manos",
+   "tipo": "texto",
+   "texto": "Mira sus dos manos. La de arriba abre el aparato. La de abajo frena.",
+   "abre": [
+    "L2"
+   ],
+   "cambio": "mano 1 → mano 2"
+  },
+  {
+   "visual": "fallo",
+   "tipo": "texto",
+   "texto": "Ha abierto de más. Y la de abajo iba floja, solo acompañando.",
+   "cierra": [
+    "L2"
+   ]
+  },
+  {
+   "visual": "segundo",
+   "tipo": "texto",
+   "texto": "¿Le da tiempo? Cinco metros de caída son un segundo. Casi nada.",
+   "abre": [
+    "L3"
+   ],
+   "cierra": [
+    "L1"
+   ]
+  },
+  {
+   "visual": "dato",
+   "tipo": "texto",
+   "texto": "Y no es cosa de un aparato. En 2025, en rocódromos de Alemania y Austria, a doce personas se les fue la cuerda sin control mientras las bajaban. Once, a unos cinco metros de media. Con tres tipos de aparato.",
+   "cierra": [
+    "L3"
+   ],
+   "abre": [
+    "L4"
+   ],
+   "cambio": "12 cuerdas → 11 a 5 m → 3 aparatos"
+  },
+  {
+   "visual": "bien",
+   "tipo": "texto",
+   "texto": "En los tres manda la misma mano: la que frena. Siempre cerrada, dejando pasar la cuerda poco a poco. Así, si algo falla, ya está frenando.",
+   "cambio": "mano cerrada → la cuerda pasa → tirón → la para"
+  },
+  {
+   "visual": "otravez",
+   "tipo": "texto",
+   "texto": "Otra vez. Cinco. Tres. Uno. Y pisas el suelo andando.",
+   "cierra": [
+    "L4"
+   ]
+  },
+  {
+   "visual": "cierre",
+   "tipo": "cierre",
+   "texto": "La vía no se acaba arriba. Se acaba cuando pisas. Mándaselo a quien te baja."
+  }
+ ]
+}
