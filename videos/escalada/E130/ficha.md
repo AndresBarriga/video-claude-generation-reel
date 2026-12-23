@@ -28,3 +28,6 @@ Aplicadas: pico de audio (estaba en −0,2) · s 19: flotaba al subir a la escal
 
 ## Técnica
 Renderizado por escenas en dos procesos y unido sin recodificar (~1 fotograma/s por proceso); el sonido, aparte con `soloAudio` en los datos.
+
+## Corrección (23-dic, 14:30)
+En el primer final, al apretar el gatillo las levas se veían MÁS anchas (la cola salía por el otro lado: 0,79 dm con media grieta de 0,56), justo lo contrario de «las cierra». Corregido en `escena3d.ts` (giro 1,3 → 1,15 y pieza más corta): ahora se estrechan un 25 %. **No publicar el primer final**; `previews/E130.mp4` es de esa versión. Rehecho entero.

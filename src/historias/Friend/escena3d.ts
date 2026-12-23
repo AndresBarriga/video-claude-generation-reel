@@ -47,18 +47,18 @@ const roca = (lejos) => {
 /** Una leva mirando a la derecha, girada `rho` (rad): más rho = más abierta. Contacto en el ángulo −α desde el eje. */
 const leva = (rho) => {
   const s = new THREE.Shape(), pt = (f) => { const q = R0 * Math.exp(TA * f), a = -(f - rho); return [q * Math.cos(a), q * Math.sin(a)]; }; // a: ángulo en pantalla (y arriba)
-  const f0 = -0.75, f1 = 1.9; let first = true;
+  const f0 = -0.75, f1 = 1.5; let first = true;
   for (let i = 0; i <= 60; i++) { const f = f0 + (i / 60) * (f1 - f0), [x, y] = pt(f + 0 * rho); first ? s.moveTo(x, y) : s.lineTo(x, y); first = false; }
   const u = (a, q) => [q * Math.cos(a + rho), q * Math.sin(a + rho)];
-  s.quadraticCurveTo(...u(-2.06, 0.86), ...u(-2.16, 0.64)); s.quadraticCurveTo(...u(-2.34, 0.36), ...u(-2.5, 0.2)); s.absarc(0, 0, 0.2, -2.5 + rho, 1.9 + rho, true); s.quadraticCurveTo(...u(1.25, 0.42), ...pt(f0));
+  s.quadraticCurveTo(...u(-1.66, 0.76), ...u(-1.76, 0.57)); s.quadraticCurveTo(...u(-2.0, 0.34), ...u(-2.3, 0.2)); s.absarc(0, 0, 0.2, -2.3 + rho, 1.9 + rho, true); s.quadraticCurveTo(...u(1.25, 0.42), ...pt(f0));
   for (const [a, q, z] of [[-0.2, 0.33, 0.085], [-0.86, 0.39, 0.1]]) { const h = new THREE.Path(), c = u(a, q); h.absarc(c[0], c[1], z, 0, Math.PI * 2, false); s.holes.push(h); }
   return s;
 };
 const tubo = (pts, q, c, n = 40) => new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map(V)), n, q, 14), toon(c));
 export const TALLO = (t) => [0, EJE[1] - t * 2.45, EJE[2] + t * 0.95]; // t 0 = eje, 1 = lazo del final
-/** Friend: `cierra` 0 = levas apoyadas, 1 = recogidas por el gatillo. `baja`: cuánto ha bajado el eje (dm). */
+/** Friend: `cierra` 0 = levas apoyadas, 1 = recogidas por el gatillo (un 25 % más estrechas; con más giro o más cola sobresalen por el otro lado y parece que se abren). `baja`: cuánto ha bajado el eje (dm). */
 const friend = (cierra, cinta, mosq, cuerda, abre = 0, baja = 0) => {
-  const g = new THREE.Group(), ro = PSI0 - cierra * 1.3 + abre * 0.85, met = "#C9D2DB";
+  const g = new THREE.Group(), ro = PSI0 - cierra * 1.15 + abre * 0.85, met = "#C9D2DB";
   [[-0.27, 1, "#D8432B"], [-0.1, -1, "#D8432B"], [0.1, -1, "#D8432B"], [0.27, 1, "#D8432B"]].forEach(([z, d, c]) => {
     const e = new THREE.ExtrudeGeometry(leva(ro), { depth: 0.1, bevelEnabled: true, bevelSize: 0.012, bevelThickness: 0.012, bevelSegments: 2, curveSegments: 24 }), m = new THREE.Mesh(e, toon(c)); m.scale.x = d; m.position.z = z - 0.05; g.add(m); });
   const eje = new THREE.Mesh(new THREE.CylinderGeometry(0.075, 0.075, 0.78, 20), toon(met)); eje.rotation.x = Math.PI / 2; g.add(eje);
