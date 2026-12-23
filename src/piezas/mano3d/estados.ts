@@ -41,6 +41,10 @@ export const ESTADOS: Partial<Record<Tipo, Record<string, Estado>>> = {
   },
   romo: {
     agarra: { pos: [-0.05, -0.28, 1.54], rot: [-54, 0, 8], ap: { index: [-0.5, 0.36, 0.2, 0, 0, "pega"], middle: [-0.1, 0.38, 0.15, 0, 0, "pega"], ring: [0.3, 0.36, 0.15, 0, 0, "pega"], pinky: [0.68, 0.25, 0.25, 0, 0, "pega"], thumb: [-0.95, -0.1, 0.6] } },
+    // como «agarra», con los dedos juntos y el pulgar pegado al índice (Andrés, 23-dic)
+    juntos: { pos: [-0.02, -0.28, 1.54], rot: [-54, 0, 4], ap: { index: [-0.21, 0.4, 0.15, 0, 0, "pega"], middle: [-0.05, 0.44, 0.12, 0, 0, "pega"], ring: [0.1, 0.41, 0.13, 0, 0, "pega"], pinky: [0.23, 0.32, 0.18, 0, 0, "pega"], thumb: [-0.46, 0.04, 0.5] } },
+    // lo mismo para el romo de roca (más ancho: el anular se metía debajo del corazón)
+    juntosRoca: { pos: [-0.02, -0.28, 1.54], rot: [-54, 0, 4], ap: { index: [-0.24, 0.4, 0.15, 0, 0, "pega"], middle: [-0.08, 0.44, 0.12, 0, 0, "pega"], ring: [0.2, 0.41, 0.13, 0, 0, "pega"], pinky: [0.32, 0.32, 0.18, 0, 0, "pega"], thumb: [-0.46, 0.04, 0.5] } },
     garra: { pos: [-0.05, -0.36, 1.44], rot: [-40, 0, 0], ap: { index: [-0.42, 0.35, 0.35], middle: [-0.06, 0.42, 0.3], ring: [0.27, 0.38, 0.3], pinky: [0.56, 0.28, 0.4], thumb: [-0.85, -0.05, 0.75] } },
     // solo aguantan las yemas: dedos tensos y palma en el aire
     despega: { pos: [0.02, -0.42, 1.9], rot: [-24, 0, 0], ap: { index: [-0.42, 0.2, 0.6, 0, 62], middle: [-0.06, 0.28, 0.55, 0, 66], ring: [0.27, 0.22, 0.56, 0, 62], pinky: [0.54, 0.08, 0.6, 0, 50] }, fijo: { thumb: [-14, 6, 6, 10] } },

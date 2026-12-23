@@ -3,3 +3,4 @@
 - **Primeros días en roca / zona nueva:** empieza 2 o 3 escalones por debajo; lee la vía desde abajo (el magnesio marca las presas); repite vías. Mismo vídeo (E77).
 - **Segunda chapa, palo, cuerda que llega, nudo en el extremo, back-clip:** ver `chapar.md` y `reuniones-descenso.md`.
 - Pendiente (hueco): cómo elegir sector/vía, material mínimo con enlaces de afiliación (cuerda, casco, cintas, palo), etiqueta en la escuela, qué hacer si no hay reunión de anillas.
+- **Encontrar tu vía con el croquis.** Regla: que te cuadren el punto de referencia (árbol) y la forma de la roca (la barriga/desplome); luego cuenta vías y chapas. Símbolos que coinciden en Ortovox y Guías Cumbre: × chapa, círculo reunión, media luna con dientes desplome. Un punto no es una chapa. Cada guía tiene su leyenda. Vídeo: La culpa es de un árbol (E128).

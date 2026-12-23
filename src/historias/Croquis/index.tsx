@@ -41,16 +41,16 @@ const Mundo: React.FC<{ datos: Datos }> = ({ datos }) => {
   const p = { ini: ini("pared"), roca: w("pared", "roca"), chapas: w("pared", "chapas"), desde: w("pared", "Desde"), una: w("pared", "una"), dos: w("pared", "dos"), arriba: w("pared", "arriba") };
   const j = { ini: ini("juego"), pared: w("juego", "pared"), lo: w("juego", "Lo") };
   const s = { ini: ini("pista"), asi: w("pista", "Así"), des: w("pista", "desplome"), una: w("pista", "una"), roca: w("pista", "roca") };
-  const r = { ini: ini("giro"), barriga: w("giro", "barriga"), alli: w("giro", "allí"), al: w("giro", "Al") };
+  const r = { ini: ini("giro"), barriga: w("giro", "barriga"), equi: w("giro", "equivocó"), arbol: w("giro", "árbol"), bueno: w("giro", "bueno"), otro: w("giro", "otro") };
   const a = { ini: ini("pago"), arbol: w("pago", "Árbol"), barriga: w("pago", "barriga"), seg: w("pago", "segunda"), esa: w("pago", "Esa") };
   const z = { ini: ini("cierre"), arbol: w("cierre", "árbol"), roca: w("cierre", "roca"), man: w("cierre", "Mándaselo"), es: w("cierre", "es") };
 
   const cam = camara(f, [
     { f: 0, c: CERCA }, { f: g.bajar - 4, c: { pos: [-6.3, 3.6, 31], mira: [-6.6, 4.9, .5] }, d: 26 }, { f: g.mat - 8, c: { pos: [-5, 5, 15], mira: [-5.8, 7, .5] }, d: 24 }, { f: g.todo + 4, c: { pos: [-10, 2.4, 20], mira: [-10.9, 3.9, .8] }, d: 26 },
     { f: q.ini + 6, c: { pos: [-7.6, 6, 38.5], mira: [-7.6, 6, 0] }, d: 34 }, { f: p.roca - 12, c: { pos: [-6, 3.7, 37], mira: [-7.5, 5.9, .5] }, d: 50 }, { f: p.arriba - 8, c: { pos: [-4.8, 3.2, 21], mira: [-5.9, 4.3, .5] }, d: 34 },
-    { f: s.ini, c: { pos: [8.3, 9.4, 15], mira: [8.3, 9.4, 0] }, d: 0 }, { f: s.una - 8, c: { pos: [12, 5.6, 18.5], mira: [8.3, 9.2, .9] }, d: 40 },
-    { f: r.ini, c: { pos: [X1 + 2.2, 6, 16.5], mira: [X1 + .1, 9, .5] }, d: 0 }, { f: r.alli - 12, c: { pos: [9.8, 5.6, 21], mira: [8, 8.9, .8] }, d: 20 }, { f: r.al + 4, c: { pos: [7.2, 4, 39], mira: [6.15, 6.4, .5] }, d: 28 },
-    { f: a.esa, c: { pos: [7.4, 4.3, 35], mira: [6.5, 6.7, .5] }, d: 40 }, { f: z.man - 10, c: CERCA, d: 34 },
+    { f: s.ini, c: { pos: [6.3, 9.4, 15], mira: [6.3, 9.4, 0] }, d: 0 }, { f: s.una - 8, c: { pos: [10, 5.6, 18.5], mira: [6.3, 9.2, .9] }, d: 40 },
+    { f: r.ini, c: { pos: [X1 + 2.2, 6, 16.5], mira: [X1 + .1, 9, .5] }, d: 0 }, { f: r.equi - 6, c: { pos: [-2.2, 6.4, 77], mira: [-2.5, 6.9, .5] }, d: 26 }, { f: a.ini - 8, c: { pos: [5.2, 4, 39], mira: [4.15, 6.4, .5] }, d: 26 },
+    { f: a.esa, c: { pos: [5.4, 4.3, 35], mira: [4.5, 6.7, .5] }, d: 40 }, { f: z.man - 10, c: CERCA, d: 34 },
   ]);
   const base = { x: -7.6, y: 0 }, tr = { x: ARBOL, y: 2 };
   const o: Ola = f < q.ini + 2 ? { ...tr, r: 90 } : f < p.roca - 10 ? { ...tr, r: 26 * (1 - sube(f, q.ini + 2, 34)) } : f < s.ini ? { ...base, r: 32 * sube(f, p.roca - 10, 46) } : f < r.ini ? { x: BARRIGA[0], y: 10.2, r: 34 * Math.pow(cl((f - s.una + 4) / 62), 1.6) } : { ...tr, r: 90 };
@@ -81,8 +81,8 @@ const Mundo: React.FC<{ datos: Datos }> = ({ datos }) => {
       <svg viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
         <Plaquetas c={c} luz={luz} pop={pop} />
         {f >= a.ini - 2 && f < z.man + 16 && <><path d={viaDib(4, sube(f, a.seg, 24))} fill="none" stroke={T} strokeWidth={24} strokeLinecap="round" /><path d={viaDib(4, sube(f, a.seg, 24))} fill="none" stroke={VERDE} strokeWidth={13} strokeLinecap="round" /></>}
-        <Arbol n={0} c={c} mueve={vaiven} halo={f > g.arbol - 4 && f < q.ini + 10 ? sube(f, g.arbol - 4) : f >= p.desde && f < j.ini ? sube(f, p.desde) * (1 - sube(f, p.arriba, 10)) : 0} />
-        <Arbol n={1} c={c} mueve={vaiven} halo={f >= r.al && f < a.ini ? sube(f, r.al + 6) : f >= a.ini && f < z.man ? 1 : 0} />
+        <Arbol n={0} c={c} mueve={vaiven} halo={f > g.arbol - 4 && f < q.ini + 10 ? sube(f, g.arbol - 4) : f >= p.desde && f < j.ini ? sube(f, p.desde) * (1 - sube(f, p.arriba, 10)) : f >= r.arbol && f < a.ini + 20 ? sube(f, r.arbol) : 0} tono={f >= r.ini ? ROJO : AMBAR} />
+        <Arbol n={1} c={c} mueve={vaiven} halo={f >= r.bueno && f < a.ini ? sube(f, r.bueno) : f >= a.ini && f < z.man ? 1 : 0} tono={VERDE} />
         {pega && <><El v={1} c={c} op={op1} /><Cuerda v={1} n={3} y={Y1} dy={dy} c={c} op={op1} marca={f >= g.mat - 2 && f < g.todo + 14 ? (f - g.mat + 2) / 30 : 0} /><Ella v={1} y={Y1} c={c} p={atascada(busca, resbala)} g={resbala > .35 ? "miedo" : "esfuerzo"} agarres op={op1} /></>}
         {escala && (f < p.arriba - 2 ? <Ella v={1} y={0} c={c} p={DE_PIE} g="alivio" suelo op={op2} /> : <><El v={1} c={c} op={sube(f, p.arriba - 2, 6)} /><Cuerda v={1} n={h > 2.35 ? 1 : 0} y={h} c={c} /><Ella v={1} y={h} c={c} p={subiendo(h)} g="alivio" /></>)}
         {f >= a.esa - 4 && f < z.man + 14 && <g opacity={sube(f, a.esa - 4, 8)}><El v={4} c={c} /><Cuerda v={4} n={h2 > 4.5 ? 2 : h2 > 2.35 ? 1 : 0} y={h2} c={c} /><Ella v={4} y={h2} c={c} p={subiendo(h2)} g="alivio" /></g>}
@@ -92,9 +92,10 @@ const Mundo: React.FC<{ datos: Datos }> = ({ datos }) => {
         {f >= p.una - 4 && f < j.ini && [0, 1].map((v) => <Ficha key={v} x={pie(v).x} y={pie(v, 3.6).y} t={String(v + 1)} c={v ? AMBAR : "#fff"} k={sube(f, v ? p.dos - 3 : p.una - 3, 7) * (1 - sube(f, p.arriba - 4, 8))} />)}
         {f >= s.des - 2 && f < r.ini && <Ficha x={en(BARRIGA[0], 9.2, .6).x} y={1330} t="DESPLOME" c="#fff" k={sube(f, s.des) * (1 - sube(f, s.una - 6, 8))} tam={92} />}
         {f >= s.una + 14 && f < r.ini && <path d={sonrisa(c, 0, .5)} stroke={AMBAR} strokeWidth={20} fill="none" strokeLinecap="round" opacity={sube(f, s.una + 14, 14)} />}
-        {f >= r.ini && f < r.alli + 14 && <g opacity={sube(f, r.ini + 2) * (1 - sube(f, r.alli - 4, 10))}><path d={sonrisa(c, -D)} stroke={T} strokeWidth={30} fill="none" strokeLinecap="round" /><path d={sonrisa(c, -D)} stroke="#fff" strokeWidth={14} fill="none" strokeLinecap="round" strokeDasharray="30 26" /></g>}
-        {f >= r.ini && f < r.alli + 10 && <Visto x={en(BARRIGA[0] - D, 10.25).x} y={en(BARRIGA[0] - D, 10.25).y} k={sube(f, r.barriga - 2) * (1 - sube(f, r.alli - 4, 8))} mal />}
-        {f >= r.alli && f < z.man + 14 && <path d={sonrisa(c, 0)} stroke={f >= a.barriga && f < z.man ? VERDE : AMBAR} strokeWidth={cam.pos[2] > 28 ? 12 : 20} fill="none" strokeLinecap="round" opacity={sube(f, r.alli + 14)} />}
+        {f >= r.ini && f < r.equi + 8 && <g opacity={sube(f, r.ini + 2) * (1 - sube(f, r.equi - 6, 9))}><path d={sonrisa(c, -D)} stroke={T} strokeWidth={30} fill="none" strokeLinecap="round" /><path d={sonrisa(c, -D)} stroke="#fff" strokeWidth={14} fill="none" strokeLinecap="round" strokeDasharray="30 26" /></g>}
+        {f >= r.ini && f < r.equi + 8 && <Visto x={en(BARRIGA[0] - D, 10.25).x} y={en(BARRIGA[0] - D, 10.25).y} k={sube(f, r.barriga - 2) * (1 - sube(f, r.equi - 6, 8))} mal />}
+        {f >= r.bueno && f < z.man + 14 && <path d={sonrisa(c, 0)} stroke={f >= a.barriga && f < z.man ? VERDE : AMBAR} strokeWidth={cam.pos[2] > 55 ? 9 : 12} fill="none" strokeLinecap="round" opacity={sube(f, r.bueno)} />}
+        {f >= r.arbol - 2 && f < a.ini + 12 && <g opacity={1 - sube(f, a.ini - 8, 9)}><Visto x={arb(0).x} y={arb(0).y} k={1.15 * sube(f, r.arbol, 7)} mal /><Ficha x={Math.max(205, arb(0).x)} y={en(ARBOL, 0).y + 90} t="ESTE NO" c={ROJO} k={sube(f, r.arbol + 3, 7)} tam={62} /><Visto x={arb(1).x} y={arb(1).y} k={1.15 * sube(f, r.bueno, 7)} /><Ficha x={arb(1).x} y={en(ARBOL + D, 0).y + 90} t="ESTE SÍ" c={VERDE} k={sube(f, r.bueno + 3, 7)} tam={62} /></g>}
         {f >= a.ini && f < z.man + 12 && <g opacity={1 - sube(f, z.man - 8, 10)}><Visto x={arb(1).x} y={arb(1).y} k={sube(f, a.arbol - 1, 7) * late(z.arbol)} /><Visto x={en(BARRIGA[0], 10.5).x} y={en(BARRIGA[0], 10.5).y} k={sube(f, a.barriga - 1, 7) * late(z.roca)} /><Ficha x={pie(3).x} y={pie(3, 3.4).y} t="1" c="#fff" k={sube(f, a.seg - 12, 6) * (1 - sube(f, a.esa - 6, 7))} /><Ficha x={pie(4).x} y={pie(4, 3.4).y} t="2" c={VERDE} k={sube(f, a.seg - 2, 6) * (1 - sube(f, a.esa - 6, 7))} /></g>}
       </svg>
       <Titulo t={["VÍA", "EQUIVOCADA"]} y={1290} k={1 - sube(f, g.bajar - 6, 8)} col={ROJO} tam={126} />

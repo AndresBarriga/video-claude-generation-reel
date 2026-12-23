@@ -110,3 +110,6 @@ v1 (22-dic): escaladora alta sin cuerda → bloque bajo con colchoneta (obligato
 v2 (22-dic): sin obligatorias · segundo gancho y frase del pulgar mejor dichos, encuadre del F0 aclarado (aplicado).
 
 OK de Andrés (puerta 1): 2026-12-22 10:07 (v2.1 y hoja de manos: «Lo demás muy bien. En romo peso bajo sí. ¿Hacemos esto?»)
+
+## Romo con los dedos juntos (23-dic, Andrés 11:14–11:15)
+«¿No crees que, ya que lo hacemos, decimos que hay que coger el sloper con los dedos juntos?» → OK a juntar los dedos **en el dibujo, sin tocar la voz**, viendo antes una imagen fija. Posturas nuevas `juntos` (roco) y `juntosRoca` en `mano3d/estados.ts`; hoja `HojaRomo`. Falta el OK de Andrés a la imagen. Si lo da: cambiar `a="agarra"` solo en el romo y el cierre, y rehacer solo esos tramos (no el vídeo entero). No decirlo como regla: Climbing pide dedos abiertos en romos grandes y redondos; Movement Gyms, juntos en casi todos.

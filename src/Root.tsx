@@ -95,6 +95,7 @@ const Video: React.FC<{ datos: Datos }> = ({ datos }) => {
 import type { Datos } from "./tipos";
 import { Still } from "remotion";
 import { HojaVertigo } from "./historias/Vertigo/Arranques";
+import { HojaRomo } from "./historias/Presas/HojaRomo";
 import { Croquis } from "./historias/Croquis";
 import { CarruselPierna } from "./carrusel/pierna";
 import { CalcoDebug } from "./carrusel/pierna/Debug";
@@ -104,6 +105,7 @@ const vacio: Datos = { id: "_ejemplo", titulo: "", nicho: "otro", fps: 30, durac
 export const Root: React.FC = () => (
   <>
   <Still id="HojaVertigo" component={HojaVertigo} width={1944} height={2300} />
+  <Still id="HojaRomo" component={HojaRomo} width={1612} height={1852} />
   <Still id="HojaGiro" component={HojaGiro} width={2160} height={1606} />
       <Still id="GuiaDib" component={GuiaDib as any} width={1080} height={1300} defaultProps={{ id: "abierta" }} />
   <Still id="CalcoDebug" component={CalcoDebug as any} width={739} height={1600} defaultProps={{ k: 1, mal: true }} />

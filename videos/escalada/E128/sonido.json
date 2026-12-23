@@ -254,7 +254,7 @@
    "nombre": "zas",
    "inicio": {
     "escena": "giro",
-    "palabra": "allí."
+    "palabra": "equivocó"
    },
    "volumen": 0.7
   },
@@ -262,7 +262,7 @@
    "nombre": "zas",
    "inicio": {
     "escena": "giro",
-    "palabra": "otro"
+    "palabra": "bueno"
    },
    "volumen": 0.5
   },

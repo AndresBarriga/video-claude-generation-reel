@@ -22,7 +22,7 @@ Llegas a la pared con el croquis y te metes en una vía que no es. El croquis no
 | 11–17 pared | Pero en la roca no hay líneas, solo filas de chapas. Desde el árbol: una, dos. Y para arriba. | El papel se levanta, las líneas desaparecen; las filas de chapas se iluminan al contarlas |
 | 17–21 juego | Este dibujo tiene algo que la pared no tiene. ¿Lo ves? | Croquis arriba, pared abajo; barra de 3 s |
 | 21–26 pista | Esta sonrisa. Así se dibuja un desplome: una barriga en la roca. | La sonrisa se hincha y se vuelve barriga |
-| 26–30 giro | Y aquí no hay barriga. Está allí. Al lado de otro árbol. | La cámara viaja a la derecha: segundo árbol y barriga |
+| 26–30 giro | Y aquí no hay barriga. Se equivocó de árbol. El bueno era ese otro. | Plano con los dos árboles (verde ✗, almendro en flor ✓) |
 | 30–34 pago | Árbol, barriga, la segunda. Esa sí era la suya. | Se encienden una a una; el croquis encaja encima |
 | 34–38 cierre | No te fíes solo del árbol: que te cuadre también la roca. Mándaselo a quien siempre dice: es esta, seguro. | Vuelve a ella atascada = F0 |
 
@@ -63,9 +63,12 @@ Skip 32–42 % · seguidores 2–5/1K. (Fallamos 10 de 10 en skip, siempre por o
 - 09:57: «El primer arranque me parece bastante bueno. Si somos capaces de hacer bien este vídeo, está guay.»
 
 - 10:01: más general: sin «6a»; una vía muy por encima de su nivel, y lo que le cuesta (no puede subir, deja material, se pelea con la vía, baja como puede). Mantener lo hablado de formato: una causa que se ve, sin lista.
+- 11:14: del borrador, «está bien en general», pero parece que al final sube por la misma segunda vía que se había dicho que no era: el giro de los dos árboles no se entendía. 11:15: OK a árboles distintos, plano con los dos a la vez y decirlo en la voz.
+
+- 11:39: manda la voz («¿te paso ya texto y tiras entero?») → final hecho a las 12:06. Falta su OK (puerta 3).
 
 ## Contexto para quien produzca
-- `src/historias/Croquis/`: `malla.ts` (pared 3D con dos sectores gemelos separados 14 m; barriga solo en el derecho; croquis dibujado en los dos), `actores.tsx` (personas, cuerda, chapas, árboles), `index.tsx` (una sola cámara con claves atadas a las palabras). Render completo ≈ 20 min.
+- `src/historias/Croquis/`: `malla.ts` (pared 3D con dos sectores gemelos separados 12 m; el árbol equivocado es verde y el bueno un almendro en flor; barriga solo en el derecho; croquis dibujado en los dos), `actores.tsx` (personas, cuerda, chapas, árboles), `index.tsx` (una sola cámara con claves atadas a las palabras). Render completo ≈ 20 min.
 - El último fotograma repite la postura y la cámara del F0 (ciclo contado desde el final).
 - `public/datos/E128.json` lleva voz simulada: al llegar la real, `npm run voz` + `alinear-fw.py` y revisar la hoja.
 - Referencia del mecanismo (no copiar): montes.travel, 106K, 50× su mediana.

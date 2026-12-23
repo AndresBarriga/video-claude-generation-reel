@@ -2,7 +2,7 @@
 // Croquis que se levanta: una malla con la forma de la pared; la ola `o` (centro y radio) dice qué trozo es ya roca (0 = papel). Unidades: metros.
 // Dos sectores gemelos separados D metros: en el de la izquierda (el equivocado) no hay barriga; en el de la derecha, sí. El croquis está dibujado en los dos.
 import * as THREE from "three";
-export const X0 = -17, X1 = 17, Y0 = -7, Y1 = 25, D = 14;
+export const X0 = -17, X1 = 17, Y0 = -10, Y1 = 32, D = 12;
 export const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), ss = (a, b, x) => { const t = cl((x - a) / (b - a)); return t * t * (3 - 2 * t); };
 const hs = (x, y) => { const s = Math.sin(x * 127.1 + y * 311.7) * 43758.5453; return s - Math.floor(s); };
 const ns = (x, y) => { const i = Math.floor(x), j = Math.floor(y), f = x - i, g = y - j, u = f * f * (3 - 2 * f), v = g * g * (3 - 2 * g); return (hs(i, j) * (1 - u) + hs(i + 1, j) * u) * (1 - v) + (hs(i, j + 1) * (1 - u) + hs(i + 1, j + 1) * u) * v; };
@@ -50,7 +50,7 @@ const tinta = () => {
   const li = (f, a, b, n = 160) => { g.beginPath(); for (let i = 0; i <= n; i++) { const [x, y] = f(a + (b - a) * i / n); i ? g.lineTo(x, y) : g.moveTo(x, y); } g.stroke(); };
   const te = (t, x, y, s, col, rot = 0) => { g.save(); g.translate(x, y); g.scale(1, -1); g.rotate(rot); g.fillStyle = col; g.font = `800 ${s}px "Bricolage Grotesque"`; g.textAlign = "center"; g.fillText(t, 0, 0); g.restore(); };
   for (const dx of [0, D]) {
-    g.save(); g.translate(dx, 0); const a = -14.6, b = -1; g.strokeStyle = TI;
+    g.save(); g.translate(dx, 0); const a = dx ? -13.6 : -14.6, b = dx ? -1 : -1.75; g.strokeStyle = TI;
     g.lineWidth = .11; li((x) => [x, 18 + .8 * Math.sin(x * .7) + .25 * Math.sin(x * 2.3)], a, b, 200); li((x) => [x, .12 * Math.sin(x * 2)], a, b, 200);
     g.lineWidth = .045; for (let i = 0; i < 30; i++) { const x = a + i * .45; li((t) => [x + t * .3, -.15 - t * .45], 0, 1, 2); }
     g.globalAlpha = .35; g.lineWidth = .05; for (const x of [-10.3, -7.5, -4.2]) li((y) => [x + .3 * Math.sin(y * .5 + x) + .12 * Math.sin(y * 1.7), y], 1.6, 14.5); g.globalAlpha = 1;
@@ -75,7 +75,7 @@ void main(){vec4 a=texture2D(ro,u),b=texture2D(rb,u);
  vec3 c=mix(mix(P[n],P[m],t),mix(G[n],G[m],t),.82*esc(.5,a.b));
  c*=mix(.5,1.,esc(.075,a.a));
  vec3 v=l>.5?V[2]:l>.27?V[1]:V[0];v*=.94+.12*esc(.5,b.a);c=mix(v,c,esc(.5,b.g));
- float y=u.y*32.-7.;vec3 s=mix(vec3(.69,.85,.92),vec3(.42,.67,.85),clamp((y-17.)/8.,0.,1.));s=mix(s,vec3(.98,.965,.93),esc(.56,b.b));c=mix(s,c,esc(.5,b.r));
+ float y=u.y*42.-10.;vec3 s=mix(vec3(.69,.85,.92),vec3(.42,.67,.85),clamp((y-17.)/8.,0.,1.));s=mix(s,vec3(.98,.965,.93),esc(.56,b.b));c=mix(s,c,esc(.5,b.r));
  float borde=smoothstep(.10,.45,k);vec3 o=mix(texture2D(pa,u).rgb,c,borde);vec4 h=texture2D(ti,u);o=mix(o,h.rgb/max(h.a,.001),h.a*(1.-smoothstep(.3,.75,k)));
  o*=1.-.3*smoothstep(.01,.08,k)*(1.-smoothstep(.08,.2,k));gl_FragColor=vec4(o,1.);}`;
 let lista, mat; export const prepara = () => (lista ??= monta());
@@ -84,7 +84,7 @@ const monta = async () => {
   R = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); R.setSize(W, H, false);
   const T = (c) => { const t = new THREE.CanvasTexture(c); t.anisotropy = 8; t.minFilter = THREE.LinearMipmapLinearFilter; return t; }, [A, B] = roca();
   mat = new THREE.ShaderMaterial({ uniforms: { pa: { value: T(papel()) }, ro: { value: A }, rb: { value: B }, ti: { value: T(tinta()) }, f: { value: new THREE.Vector3() } }, vertexShader: VS, fragmentShader: FS });
-  const nx = 400, ny = 420, P = [], U = [], I = []; for (let j = 0; j <= ny; j++) for (let i = 0; i <= nx; i++) { const x = X0 + (X1 - X0) * i / nx, y = Y0 + (Y1 - Y0) * j / ny; P.push(x, y, alto(x, y)); U.push(i / nx, j / ny); }
+  const nx = 400, ny = 540, P = [], U = [], I = []; for (let j = 0; j <= ny; j++) for (let i = 0; i <= nx; i++) { const x = X0 + (X1 - X0) * i / nx, y = Y0 + (Y1 - Y0) * j / ny; P.push(x, y, alto(x, y)); U.push(i / nx, j / ny); }
   for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) { const a = j * (nx + 1) + i, b = a + 1, c = a + nx + 1, d = c + 1; I.push(a, b, d, a, d, c); }
   geo = new THREE.BufferGeometry(); geo.setAttribute("position", new THREE.BufferAttribute(new Float32Array(P), 3)); geo.setAttribute("uv", new THREE.BufferAttribute(new Float32Array(U), 2)); geo.setIndex(I);
 };

@@ -18,14 +18,14 @@
   "Petzl, Access Book n.º 5 (los maillones sirven para abandonar una vía)."
  ],
  "bucles": { "L1": "¿Qué tiene que ver un árbol con esto?", "L2": "¿Qué tiene el dibujo que no tenga la pared?" },
- "cola": 0.6,
+ "cola": 0.3,
  "escenas": [
   { "tipo": "gancho", "visual": "gancho", "abre": ["L1"], "texto": "No puede subir. Y para bajar, le toca dejar material en la pared. Todo por culpa de un árbol.", "claves": ["material", "árbol."], "cambio": "cerca → plano general → la cinta que se queda → el árbol" },
   { "tipo": "texto", "visual": "croquis", "texto": "Buscaba una vía fácil. En el croquis estaba clarísimo: un árbol, y la segunda a su derecha.", "claves": ["clarísimo:", "segunda"], "cambio": "la pared se vuelve papel → árbol → una, dos" },
   { "tipo": "texto", "visual": "pared", "texto": "Pero en la roca no hay líneas, solo filas de chapas. Desde el árbol: una, dos. Y para arriba.", "claves": ["líneas,", "chapas.", "dos."], "cambio": "el papel se levanta → chapas → cuenta → sube" },
   { "tipo": "texto", "visual": "juego", "abre": ["L2"], "texto": "Este dibujo tiene algo que la pared no tiene. ¿Lo ves?", "claves": ["dibujo", "pared"], "pausa": 2.4, "cambio": "croquis y pared lado a lado → cuenta atrás" },
   { "tipo": "texto", "visual": "pista", "cierra": ["L2"], "texto": "Esta sonrisa. Así se dibuja un desplome: una barriga en la roca.", "claves": ["sonrisa.", "desplome:", "barriga"] },
-  { "tipo": "texto", "visual": "giro", "texto": "Y aquí no hay barriga. Está allí. Al lado de otro árbol.", "claves": ["allí.", "otro"] },
+  { "tipo": "texto", "visual": "giro", "texto": "Y aquí no hay barriga. Se equivocó de árbol. El bueno era ese otro.", "claves": ["equivocó", "bueno"], "cambio": "sin barriga → los dos árboles a la vez, ✗ y ✓" },
   { "tipo": "texto", "visual": "pago", "cierra": ["L1"], "texto": "Árbol, barriga, la segunda. Esa sí era la suya.", "claves": ["Árbol,", "barriga,", "segunda."] },
   { "tipo": "cierre", "visual": "cierre", "texto": "No te fíes solo del árbol: que te cuadre también la roca. Mándaselo a quien siempre dice: es esta, seguro.", "claves": ["roca.", "Mándaselo"], "cambio": "los dos árboles a la vez → vuelve a ella" }
  ]
