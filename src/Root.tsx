@@ -121,7 +121,7 @@ export const Root: React.FC = () => (
   <Still id="HojaAltosElegido" component={HojaAltosElegido} width={1944} height={764} />
   <Still id="HojaRosca" component={HojaRosca} width={1944} height={2300} />
   <Still id="PanicPlano" component={HojaPanic} width={1080} height={1920} defaultProps={{ solo: 0 }} />
-  <Still id="HojaPanic" component={HojaPanic} width={1944} height={2300} defaultProps={{}} />
+  <Still id="HojaPanic" component={HojaPanic} width={2584} height={2274} defaultProps={{}} />
   <Still id="EtiquetaPlano" component={HojaEtiqueta} width={1080} height={1920} defaultProps={{ solo: 0 }} />
   <Still id="HojaEtiqueta" component={HojaEtiqueta} width={1944} height={2300} defaultProps={{}} />
   <Still id="HojaFriend" component={HojaFriend} width={1944} height={2300} />

@@ -95,3 +95,4 @@ _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ign
 | 23-dic | E130 El friend | propuesta v1 | friend diminuto y cinta tapada: no se ve que cuelga | (oblig.) F0 colgada de verdad; gatillo solo sin carga → aplicadas |
 | 2026-12-23 | E140 ¿Siete caídas y a la basura? | propuesta v1 | F0 de C: de espaldas, quieta, tres etiquetas que leer | (oblig.) F0 de frente y en acción; que las caídas normales no parezcan gratis → aplicadas; prefiere A |
 | 2026-12-24 | E140 ¿Esto es trampa? | propuesta v1 | en el s 0 apenas se veía el vacío; «clac» en el s 5 | (oblig.) «un paso más, si lo ves seguro», no «sube»; orden 1-2-3 al cambiar la cinta → aplicadas |
+| 2026-12-24 | E140 ¿Esto es trampa? | propuesta v2 (2D) | la altura del F0 apenas se nota | (oblig.) decir y enseñar «pasas la cuerda» tras enganchar la larga → aplicada |

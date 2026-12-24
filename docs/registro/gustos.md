@@ -136,3 +136,4 @@ Registro acumulativo. **Léelo antes de escribir un guion o enseñar un vídeo.*
 - 2026-12-23 · (El suelo se va): cada estudio que se cita lleva su fuente en pantalla desde que se nombra, no solo al final del tramo.
 - 2026-12-23 · (¿Siete caídas?, E140) «Sigue nuestro estilo visual; mete 3D, sí, pero el vídeo tiene que tener que ver con los otros»: personajes de la cuenta y color plano; el 3D, para la cámara y la profundidad.
 - 2026-12-24 · (E140) Descarta «¿Siete caídas?» y su vuelta de la cuerda que se corta con un canto: «no es un tema tan común, ¿no?». Prefiere algo que le pase a todo el mundo: no llegar a la chapa.
+- 2026-12-24 · (¿Esto es trampa?, E140) «El 3D mola, pero los personajes salen muy mal, caras fatal»: personajes siempre en 2D mejorado; del 3D solo aporta el plano desde arriba. El material que protagoniza el vídeo, dibujado mirando el real y entendible sin explicación.

@@ -10,7 +10,9 @@
 - **Mosquetón enganchado por la nariz en la chapa.** Regla: después de chapar, mira arriba un segundo: la punta sin tocar la chapa, el gatillo cerrado y sin apoyar en la roca; en techos y repisas, alarga la cinta (cinta larga o alpina, sin goma). Por qué: bien puesto ~20 kN (≈2.000 kg); de través o con el gatillo abierto ~7 kN; por la nariz <2 kN (<10 %), y una caída pequeña o un bote de prueba ya llegan (Black Diamond QC Lab; Petzl: gatillo abierto ≈30 %, STRING solo en el de la cuerda y nunca en cinta alargada). Pasa al chapar con prisa o cuando la cuerda tira de lado y gira la cinta. Vídeo: El mosquetón que se parte (E94). Guía: checklist roca.
 
 ## No llegas a la chapa: cinta larga y rígida («panic») (E140, verificado 24-dic-2026)
-**Regla:** si hay una presa buena un paso más arriba y lo ves seguro, da ese paso y chapa a la cintura; si no, la cinta larga vale; en cuanto llegues, pon una normal, pasa la cuerda y solo entonces quita la larga.
+**Cuándo se saca (Andrés, 24-dic):** no por dos centímetros, sino cuando estás en una presa buena y lo que hay hasta la chapa es difícil (la vía «se hace bola») o no llegas bien. Chapas desde la buena y entras en lo difícil con la chapa puesta.
+**Regla:** si hay otra buena un paso más arriba y lo ves seguro, sube y chapa a la cintura; si no, la cinta larga vale; cuando estés cómodo, pon una normal, pasa la cuerda y solo entonces quita la larga.
+**Cómo va:** la punta es un gancho con el gatillo recogido hacia dentro; se engancha en la chapa, se tira hacia abajo y el gatillo salta y cierra (foto y ficha de tienda, vertical-addiction.com).
 | Fuente | Dice | NO dice |
 |---|---|---|
 | Guías AMGA (Funderburke y Delap), American Alpine Club, «Know the Ropes: Protection», apartado «Clip Quickdraws Correctly» (americanalpineclub.org/publications/accidents/know-the-ropes-protection/) | Chapar por encima de la cabeza pide más cuerda y alarga la caída si fallas; un paso más suele dar mejor presa. Para chapas lejanas, cinta con algo rígido, como apaño; una normal en cuanto se tenga mejor postura | No liga expresamente la cinta rígida con que se abra en la chapa |
