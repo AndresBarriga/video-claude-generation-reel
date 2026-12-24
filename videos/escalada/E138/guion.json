@@ -1,0 +1,171 @@
+{
+ "id": "E138",
+ "titulo": "Esto era un arnés (tu calentamiento, hace cien años)",
+ "nicho": "escalada",
+ "formato": "exploratorio",
+ "verificado": true,
+ "forma": "peligro",
+ "pregunta": "¿Y si se cae?",
+ "se_responde_s": 31,
+ "envio": "al amigo que calienta en 6a y se queja",
+ "f0_prueba": true,
+ "fuentes": [
+  "Alpines Museum (DAV, Múnich): suela de cáñamo trenzado, 1880–1930",
+  "Lutz y Mair, Berg & Steigen 2/02: cuerda de cáñamo a la barriga hasta los años 30",
+  "bergundsteigen 2/09 y manual del DAV (2014): asegurar con el hombro",
+  "montagna.tv y planetmountain.com: Solleder-Lettenbauer, Civetta 1925, más de 1.000 m, unos 15 clavos",
+  "Middendorf, Alpine Journal 2022, p. 174: caer más de tres metros",
+  "UIAA, The Scales of Difficulty in Climbing: VI ≈ 5c/6a"
+ ],
+ "bucles": {
+  "L1": "¿Y si se cae?",
+  "L2": "¿Qué ha cambiado?",
+  "L3": "¿Y yo?"
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "arnes",
+   "texto": "En mil novecientos veintiséis, esto era un arnés. Y esto, una chapa. ¿Y si se cae?",
+   "claves": [
+    "arnés.",
+    "chapa.",
+    "cae?"
+   ],
+   "abre": [
+    "L1"
+   ],
+   "cambio": "cuerda a la barriga y pie en el aire → clavo → colgado de una mano"
+  },
+  {
+   "tipo": "texto",
+   "visual": "hombro",
+   "texto": "Lo para su compañero. Con el hombro.",
+   "claves": [
+    "compañero.",
+    "hombro."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "hoy",
+   "texto": "Era lo más difícil de la escala. Hoy, con ese grado, tú calientas.",
+   "claves": [
+    "difícil",
+    "calientas."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "pregunta",
+   "texto": "¿Qué ha cambiado? La roca, no.",
+   "claves": [
+    "cambiado?",
+    "no."
+   ],
+   "abre": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "pies",
+   "texto": "Suela de cáñamo. Goma.",
+   "claves": [
+    "cáñamo.",
+    "Goma."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "cintura",
+   "texto": "Un nudo en la barriga. Un arnés.",
+   "claves": [
+    "nudo",
+    "arnés."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "cuerda",
+   "texto": "Una cuerda que casi no estira. Una que te frena suave.",
+   "claves": [
+    "estira.",
+    "suave."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "asegura",
+   "texto": "El hombro. Un aparato que ayuda a frenar.",
+   "claves": [
+    "hombro.",
+    "aparato"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "pared",
+   "texto": "Y los seguros. La primera vía de sexto grado de los Alpes: más de mil metros… con unos quince clavos. Tú chapas casi los mismos en veinticinco.",
+   "claves": [
+    "seguros.",
+    "mil",
+    "quince",
+    "veinticinco."
+   ],
+   "cambio": "la pared no se acaba → 15 clavos que se encienden → tu vía a escala → la escuela",
+   "fuente": "Civetta, 1925"
+  },
+  {
+   "tipo": "texto",
+   "visual": "tres",
+   "texto": "Caerse tres metros ya era jugársela.",
+   "claves": [
+    "tres",
+    "jugársela."
+   ],
+   "cierra": [
+    "L1"
+   ],
+   "abre": [
+    "L3"
+   ],
+   "fuente": "Alpine Journal, 2022"
+  },
+  {
+   "tipo": "texto",
+   "visual": "giro",
+   "texto": "No eran peores que tú. Es que no podían caerse.",
+   "claves": [
+    "peores",
+    "caerse."
+   ],
+   "cierra": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "vuelo",
+   "texto": "Tú, sí.",
+   "claves": [
+    "sí."
+   ],
+   "cierra": [
+    "L3"
+   ],
+   "pausa": 1.7
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cierre",
+   "texto": "Mándaselo al que calienta en seis a… y se queja.",
+   "claves": [
+    "Mándaselo",
+    "queja."
+   ]
+  }
+ ],
+ "plantilla": "Cien",
+ "cola": 0.6
+}

@@ -26,3 +26,18 @@
 - **Cómo se engancha:** el anillo sobresale por la palma y queda detrás del labio del cazo; si la mano se abre, topa por dentro (como en una valla o un aro de baloncesto). Deducción propia más relatos de foro sin verificar (UKClimbing 609504, Mountain Project 118634700).
 - **Cifras, siempre con su rango:** amputación en dedos de cadáver, 154 N de media, de 36 a 346 (Kupfer 1999, *J Hand Surg Am* 24:1249); metal, 495 N de media en otro montaje (Jewett 2021, *J Hand Surg Am* 46:1030.e1); silicona, 53 N, y 99,9 con el puño cerrado: se rompe el anillo.
 - **Ojo:** no hay casos publicados (buscado el 23-dic) de dedo perdido por un anillo enganchado en una presa; solo sustos en foros. Es una lesión rara. No decir «pasa mucho» ni «bastan 16 kilos» a secas.
+## Con qué escalaban hace cien años (E138, investigado 23-dic-2026)
+**Resumen:** suela de cáñamo trenzado o fieltro, cuerda de cáñamo atada a la barriga, 3–4 clavos, 2–3 mosquetones de acero y martillo. No «iban sin nada». Lo que cambia no es la vía, es poder caerse.
+| Fuente | Dice | NO dice |
+|---|---|---|
+| Alpines Museum del DAV (Múnich), ficha de pieza de 1910–1920 | Suelas de cáñamo de Manila trenzado, de los años 1880 a los 1930; serraje o lona | Cuánto agarraban |
+| Lutz y Mair, *Berg & Steigen* 2/02 | Hasta los años 30, cuerda de cáñamo a la barriga, casi todos igual | — |
+| *Mitteilungen* 1920 (vía Middendorf, bigwallgear.com) | Llevar 3–4 clavos, 2–3 mosquetones, martillo y anillos de cuerda | Que todos lo hicieran |
+| *Mitteilungen* 1928 (vía Middendorf) | Un mosquetón se rompió con 80 kg y 1 m de caída | Modelo, autor, si otros aguantaron. Falta ver el original |
+| Middendorf, *Alpine Journal* 2022, p. 174 | Caer más de 3 m con las cuerdas de entonces era una apuesta | Año exacto |
+| UIAA, *Scales of Difficulty* (PDF) | Escala I–VI; VII en 1978, tarde; VI ≈ 5c/6a | Que el VI fuera el límite humano |
+| outdoor-magazin.com · kletterblock.de | VII en Sajonia ya en 1922 · Strubich, 1918 | — |
+| *bergundsteigen* 2/09 · manual de formación del DAV (2014) | La historia de asegurar empieza con el hombro y cuerda de cáñamo, atada a la barriga | Que en 1926 fuera lo único (también a la cintura) |
+| *Die Höhle* 24 (zobodat.at) | Recorrido: bajo una axila, por la espalda, sobre el hombro contrario y a la otra mano; solo si quien asegura está atado | Es un manual posterior |
+| montagna.tv · planetmountain.com · gognablog | Civetta 1925 (Solleder y Lettenbauer), primer sexto grado de los Alpes: 1.000–1.200 m, unas 15 h, unos 15 clavos, cuerda de 38 m | Otra web dice 12 clavos: usar «unos quince» |
+| Wikipedia, Sport climbing | La deportiva con seguros fijos nace a principios de los 80 en Francia | En Sajonia y Fontainebleau ya se escalaba por deporte |
