@@ -149,3 +149,11 @@ Andrés: la v4 no es lo que quería; el mensaje es **entrenar según la semana**
 En vías: rótulo y pie. **forma:** `choque` · **pregunta:** «¿cómo que repito el lunes?» y luego «¿qué toca cada día?» · **se_responde_s:** 9 → 35 · **segundo gancho:** s 6 · **envio:** el que siempre hace los mismos bloques.
 **Aperturas por dibujar:** A la de arriba · B `misterio` «—¿Qué toca hoy? —Escalar.» lunes, miércoles y viernes · C `reto` «¿Qué hiciste el miércoles?» y se queda en blanco.
 **Predicción:** skip 27–34 %, confianza baja.
+
+### Arranques dibujados (24-dic) — Andrés dio OK a dibujarlos (09:32); falta que elija. No es OK de la puerta 1.
+Hoja: `npx remotion still src/index.ts HojaSemana out/repetir-el-lunes-arranques.png` (`src/historias/Semana/Arranques.tsx`).
+- **A `choque`** «Pagas cincuenta euros al mes por repetir el lunes.»
+- **B `misterio`** «—¿Qué toca hoy? —Pues… escalar.» F0 corregido: colgada y resbalando, no de pie.
+- **C `cuenta-atras`** «Ciento cincuenta días de rocódromo este año. Y todos, el mismo.» (3 días × 50 semanas; cambia por la C anterior, «¿Qué hiciste el miércoles?», pregunta-examen, T7).
+**Prueba del F0:** 1 sí (escaladora grande a punto de fallar) · 2 sí (número en A y C; B, no) · 3 sí en A y C, flojo en B · 4 sí, la pantalla partida criticada ya no está.
+**Recomendación de Claude:** C, rematada con la idea de A: «Ciento cincuenta días de rocódromo este año. Todos, lunes.» → tira L-X-V. Riesgo: tres caídas parecidas en 3 s (caidas.md, «misma imagen»); lo compensan ropa, encuadre y contador.
