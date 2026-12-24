@@ -40,7 +40,7 @@ Se arreglan sus tres notas: (1) gancho con su propia pregunta y el cuerpo entero
 
 | s | Voz (104 palabras, ~36 s) | Pantalla | Técnica |
 |---|---|---|---|
-| 0–5 | Se te engancha el anillo al caer. ¿Te quedas colgado… o pierdes el dedo? | Desde arriba: el dedo encajado en la muesca, el anillo topando, los otros dedos sueltos, su cara y el vacío → de lado, el tirón, pies en el aire, su amiga debajo → el enganche en corte: el dedo pasa el reborde, el anillo no → de frente, colgado, mirándose el dedo → la mano entera ante la cara | 2D |
+| 0–5 | Se te engancha el anillo al caer. ¿Te quedas colgado… o pierdes el dedo? | Pegado a la pared, por encima de un cazo normal: la mano ya se ha abierto y solo queda dentro el anular, medio doblado, con la alianza trabada detrás del labio; su cara y el vacío → de perfil, el tirón, descolgado de la pared y con los pies al aire, su amiga debajo → el mismo cazo en corte: el anillo, por debajo del borde, topa con la cara interior → de frente, colgado, mirándose el dedo → la mano entera ante la cara | 2D |
 | 5–12 | En un laboratorio, con dieciséis kilos de media se perdió el dedo. En otro, cedió con cincuenta. Tú pesas más. | Ensayo con discos; la escala marca 16, 50 y «TÚ». Fuente desde que se nombra cada estudio (de 4 a 35 kg · ~50 kg hasta romperse la piel o salirse el anillo) | 2D |
 | 12–18 | Así que colgado no te quedas: o se sale el anillo, o se rompe la piel, o pierdes el dedo. | Cae a la colchoneta; tres iconos, uno por palabra: anillo que se va, tirita, dedo vendado. Sin sangre | 2D |
 | 18–23 | Y eso que, colgado de una mano, ese dedo ya carga unos diecisiete. | Cuerpo entero colgado de una mano en un techo, por debajo; 70 kg ÷ 4 dedos | 2D |
@@ -61,7 +61,7 @@ Se arreglan sus tres notas: (1) gancho con su propia pregunta y el cuerpo entero
 4. **Qué sabe ya la gente:** que «no se escala con anillos». No sabe qué pasa ni por qué.
 
 ## Prueba del fotograma 0 (v3)
-F0: visto desde arriba, un novato cuelga del anillo, enganchado en el reborde de una presa, con los pies en el aire.
+F0: visto desde encima del cazo, la mano de un novato se ha soltado y cuelga solo del anular, con la alianza trabada detrás del labio de la presa y los pies en el aire.
 1. ¿Persona u objeto real con algo en juego? **Sí.**
 2. ¿Primera frase ≤ 5 palabras clave, con algo en juego? **Sí** (engancha, anillo, caer).
 3. ¿Un desconocido sabe en el s 1 qué se juega? **Sí:** título, cara y anillo topando en la presa. El anillo es pequeño a tamaño de móvil; el plano del s 2 lo aclara.
@@ -84,6 +84,11 @@ Sin sonido: sí · algo en juego en el s 1: sí · siempre una pregunta abierta:
 
 - https://www.semanticscholar.org/paper/Ring-avulsion-injuries:-a-biomechanical-study.-Kupfer-Eaton/48b4222a79ab7e2b5316feb77e748cbe31ba9aab · rango, en el extracto de https://www.researchgate.net/publication/12716263_Ring_avulsion_injuries_A_biomechanical_study
 - https://pubmed.ncbi.nlm.nih.gov/34001410/ · https://www.alpenverein.de/files/3610003_dav_boulderschein_brosch_148x210_online.pdf · https://pmc.ncbi.nlm.nih.gov/articles/PMC5755869
+
+### Cómo se engancha de verdad (24-dic)
+- El anillo sobresale por la palma. Con la mano en un cazo queda **detrás del labio**, por debajo del borde; al soltarse la mano, el dedo tira hacia fuera y el anillo topa por dentro. Con el dedo recto saldría solo: por eso se dibuja medio doblado. Es el mismo gesto de la valla, el canto de una mesa o el aro de baloncesto (memic.com). El dibujo es deducción nuestra a partir de eso, no la reconstrucción de un caso.
+- En presas: un instructor de primeros auxilios lo describe así, «al resbalar, el anillo se engancha en una parte que sobresale de la presa», y otro usuario se quedó con la mano atascada en una presa de rocódromo por la alianza (foro de UKClimbing, tema 609504; leído solo en el extracto del buscador; de oídas y sin verificar). En roca, en un saliente al soltar la mano para el siguiente movimiento (Mountain Project, tema 118634700).
+- **Nada de presas inventadas** (Andrés, 24-dic): ni muescas ni pinzas. Cazo con labio, hueco, tornillo y magnesio.
 
 ### Casos en escaladores (buscado el 23-dic)
 **Ninguno documentado** de dedo perdido por un anillo enganchado en una presa. En Mountain Project alguien lo buscó unas tres horas y tampoco lo encontró. Lo que hay:
@@ -110,11 +115,18 @@ No vio lesión explícita. No pudo abrir los estudios: las cifras las comprobé 
 3. Conviene: que «colgado no te quedas» se vea como deducción. **Aplicado:** «Tú pesas más. Así que colgado no te quedas…».
 No vio lesión explícita. A vigilar: que la base del anular no parezca estirada.
 
+**Segunda pasada (24-dic, F0 con cazo real):** la presa ya es creíble; el enganche, no.
+1. Obligatorio: el dedo pasaba recto por encima, sin entrar en el cazo. **Aplicado:** anular medio doblado dentro del hueco, el labio delante del anillo, los otros cuatro dedos sueltos, pulgar más corto y cámara más alta.
+2. Obligatorio: en el corte, el anillo quedaba sobre la cresta. **Aplicado:** por debajo del borde, contra la cara interior; la flecha tira hacia fuera y abajo.
+3. Conviene: el 1 s repetía el 3 s y no parecía una caída. **Aplicado:** de perfil, descolgado y con los pies al aire.
+Descartado: meter más las dos últimas falanges. Desde arriba el dedo parecía cortado dentro del anillo.
+
 ## Decisiones de Andrés
 - 23-dic 16:29: idea OK, falta la puerta 1.
 - 23-dic 16:42 (encargo): arranque con la mano con alianza en un canto y el pie que resbala; forma `peligro`; cortar antes de la lesión; vídeo corto; explicar por qué basta tan poco frente a lo que cuelga de un dedo al escalar y qué hacer con el anillo. Sin sangre ni dedo arrancado. Decir en la predicción que no hay pruebas de que funcione en escalada. Conseguir el estudio y buscar casos sin inventar ninguno. No repetir «Cuando caes, tu mano» (E60). Envío: a quien se acaba de casar o escala con anillos. Solo la puerta 1, con los 3 arranques dibujados; no construir hasta su OK.
 - 24-dic 09:03 (sobre el borrador): «está chulo, aunque no sé si engancha lo suficiente al principio y hay muchos planos parecidos. ¿Cuál es la consecuencia del anillo? ¿Te quedas enganchado o qué?». **No es el OK de la puerta 2.** Recuento: unos 27 de los 37 s son la misma mano sobre la misma presa morada, y el vídeo nunca dice que puedes perder el dedo. El texto va a cambiar: no generar aún la voz.
 - 24-dic 09:06: «Ok sí» a dibujar el gancho nuevo y el texto antes de rehacer; «igual tampoco 3D en todo si no aporta. 2D mejorado va bien».
+- 24-dic 09:25: el F0 «debería ser mejor, ahora se ve una presa falsa»; ¿cómo se engancha de verdad un anillo? «Seguro que no es un cazo con una extensión rara en forma de pinza». **Tampoco es el OK.** Rehecho con un cazo real.
 - La voz de Danny la pasa él (no pedirla por API).
 - Se trabaja en `video/E139`; a `main`, no.
 - 23-dic 16:57: «termina» = acabar la propuesta. **No es el OK de la puerta 1.**
@@ -131,7 +143,7 @@ No vio lesión explícita. A vigilar: que la base del anular no parezca estirada
 - La silicona en gris claro, el metal en oro: que se distingan sin leer.
 - En «laboratorio», mano entera y anillo cargado hacia la punta, como en el estudio; nada de aspecto de cadáver.
 - **Construido (23-dic):** `Escenas1.tsx` (gancho, medidor, laboratorio), `Escenas2.tsx` (el resto), `Bolsillo.tsx` (2D), `comun.tsx`. Todo va anclado a palabras: con la voz real se recoloca solo.
-- **2D (24-dic):** `mundo2d.tsx` = rocódromo, novato y amiga proyectados con la cámara de Vertigo (`Roco`, `Canto`, `Cuerpo`, `ManoP` con dedos, uñas y alianza); `Hoja2.tsx` = los planos del gancho; `Perfil.tsx` = el enganche en corte (`tira` 0–1). Los planos 3D que queden (rayos X) llevan `tinta: 0.28` para casar con el 2D sin contorno.
+- **2D (24-dic):** `mundo2d.tsx` = rocódromo, novato y amiga proyectados con la cámara de Vertigo (`Roco`, `Canto`, `Cuerpo`, `ManoP` con dedos, uñas y alianza); `Hoja2.tsx` = los planos del gancho; `cazo.tsx` = el cazo (sección `SECCION` extruida, tonos planos), la mano abierta que cuelga del anular (`ManoEnganchada`) y las presas del fondo (`Domo`); `Perfil.tsx` = la misma sección y la misma mano en corte (`tira` 0–1). Probar cámaras: `F0Anillo` con `--props='{"que":"canto|lado|perfil|frente","cams":[{…}]}'`. Los planos 3D que queden (rayos X) llevan `tinta: 0.28` para casar con el 2D sin contorno.
 - **La piel se cuenta con arrugas, nunca con un resalte claro** (parecía hueso al aire). **Nunca la mano en puño vista por detrás** (parecen dedos cortados).
 - **Render:** ~1,3 s por fotograma. Por tramos en dos procesos y unir sin recodificar; la pista, aparte, con `soloAudio` en los datos.
 - Ideal antes de producir: leer el texto completo de Jewett 2021 (por qué su cifra triplica la de 1999).

@@ -1,6 +1,7 @@
 // E139 · rocódromo y novato en 2D proyectado (cámara de Vertigo/mundo.tsx: x derecha, y arriba, z hacia fuera; metros). Colores a juego con la mano 3D.
 import React from "react";
 import { random } from "remotion";
+import { Domo } from "./cazo";
 import { camara, Cap, norm, posar, sub, sum, type Contactos, type V } from "../Vertigo/mundo";
 export { camara, posar, sum, type V } from "../Vertigo/mundo";
 export type K = ReturnType<typeof camara>;
@@ -40,7 +41,7 @@ export const Roco: React.FC<{ c: K; ojo: V; sala?: boolean; sin?: number[] }> = 
     {Array.from({ length: 17 * 21 }, (_, i) => { const v: V = [-1.8 + (i % 17) * 0.225, 0.5 + Math.floor(i / 17) * 0.2, 0.004]; if (!c.delante(v)) return null; const p = c.p(v); return p.k * 0.009 < 0.9 || p.x < -20 || p.x > 1100 || p.y < -20 || p.y > 1940 ? null : <circle key={i} cx={p.x} cy={p.y} r={p.k * 0.009} fill="#0F2B31" />; })}
     {ojo[1] > A && <path d={c.poli([[-W, A, 0], [W, A, 0], [W, A, -1.6], [-W, A, -1.6]])} fill="#5FA7AB" />}
     <Volumen c={c} b={[[-1.75, 1.45, 0], [-0.75, 1.25, 0], [-1.0, 2.35, 0]]} u={[-1.15, 1.7, 0.3]} /><Volumen c={c} b={[[0.75, 2.5, 0], [1.8, 2.35, 0], [1.6, 3.4, 0], [0.95, 3.3, 0]]} u={[1.3, 2.9, 0.26]} />
-    {RE.filter((r) => !sin.includes(r[3])).map(([x, y, r, s, col]) => <Bulto key={s} c={c} x={x} y={y} r={r} s={s} col={col} />)}
+    {RE.filter((r) => !sin.includes(r[3])).map(([x, y, r, s, col]) => <Domo key={s} c={c} x={x} y={y} r={r} s={s} col={col} />)}
   </g>;
 };
 const Bola: React.FC<{ c: K; v: V; r: number; f: string; o?: number }> = ({ c, v, r, f, o = 1 }) => { const p = c.p(v); return <circle cx={p.x} cy={p.y} r={r * p.k} fill={f} opacity={o} />; };
@@ -66,13 +67,13 @@ export const ManoP: React.FC<{ c: K; m: V; h: Mano; t: Traje; esc: number }> = (
 };
 export type Gesto = "miedo" | "duda" | "alivio" | "normal";
 /** Personaje de la cuenta (plano, sin contorno) con más detalle. `o` = cadera. manoD/manoI = manos orientadas en el mundo. giro = grados del cuerpo sobre su eje vertical. */
-export const Cuerpo: React.FC<{ c: K; o: V; k: Contactos; t: Traje; g?: Gesto; mD: Mano; mI: Mano; ojos?: [number, number]; esc?: number; giro?: number; incl?: number; sudor?: number; sinMano?: boolean }> = ({ c, o, k, t, g = "miedo", mD, mI, ojos = [0, 0], esc = 1, giro = 0, incl = 0, sudor = 0, sinMano }) => {
+export const Cuerpo: React.FC<{ c: K; o: V; k: Contactos; t: Traje; g?: Gesto; mD: Mano; mI: Mano; ojos?: [number, number]; esc?: number; giro?: number; incl?: number; sudor?: number; sinMano?: boolean | "I" }> = ({ c, o, k, t, g = "miedo", mD, mI, ojos = [0, 0], esc = 1, giro = 0, incl = 0, sudor = 0, sinMano }) => {
   const p = posar(k), rot = (v: V): V => ro(ro(v, [0, 1, 0], giro), [0, 0, 1], incl), a = (v: V): V => sum(o, rot(v), esc), R = (r: number) => r * esc, nz = rot([0, 0, 1]), frente = c.hacia(nz) < 0 !== (p.cara[2] < 0 && false);
   const cab = a(p.cab), cd = norm(rot(p.cara)), H = c.p(cab), r = R(0.15) * H.k, l = norm(cruz([0, 1, 0.01], cd)), up = norm(cruz(cd, l)), ce = (x: number, y: number, z = 0.142) => c.p(sum(sum(sum(cab, cd, R(z)), l, R(x)), up, R(y))), vis = -c.hacia(cd);
   const pierna = (s: "D" | "I") => { const q = s === "D" ? 1 : -1, ca: V = [0.09 * q, 0, 0], rr = p[`r${s}`], pi = p[`p${s}`], d = norm(sub(pi, rr)), pu: V = sum(sum(pi, d, 0.05), [0.04 * q, -0.02, 0.13]), ta = sum(pi, d, 0.03); return <g key={"p" + s}><Cap c={c} a={a(ca)} b={a(rr)} ra={R(0.1)} rb={R(0.077)} col={t.malla} som={t.mallaS} /><Cap c={c} a={a(sum(pi, d, -0.03))} b={a(sum(pi, d, 0.02))} ra={R(0.043)} rb={R(0.04)} col={t.piel} som={t.pielS} /><Cap c={c} a={a(rr)} b={a(sum(pi, d, -0.05))} ra={R(0.076)} rb={R(0.056)} col={t.malla} som={t.mallaS} />
     <Cap c={c} a={a(sum(ta, d, 0.026))} b={a(sum(pu, d, 0.022))} ra={R(0.054)} rb={R(0.043)} col="#23262E" /><Cap c={c} a={a(ta)} b={a(pu)} ra={R(0.054)} rb={R(0.042)} col={t.gato} som={t.gatoS} />{[0.35, 0.62].map((z) => { const m = sum(ta, sub(pu, ta), z); return <Cap key={z} c={c} a={a(sum(m, [-0.03, 0.035, 0]))} b={a(sum(m, [0.03, 0.035, 0]))} ra={R(0.011)} rb={R(0.011)} col="#F4F1EA" />; })}</g>; };
   const brazo = (s: "D" | "I") => { const h = p[`h${s}`], e = p[`e${s}`], m = p[`m${s}`], v = sub(m, e), pu = sum(e, v, 0.34), man = s === "D" ? mD : mI; return <g key={"b" + s}><Cap c={c} a={a(sum(e, v, 0.25))} b={a(sum(e, v, 0.55))} ra={R(0.05)} rb={R(0.047)} col={t.piel} som={t.pielS} /><Cap c={c} a={a(sum(e, v, 0.55))} b={a(m)} ra={R(0.047)} rb={R(0.033)} col={t.piel} som={t.pielS} />
-    <Cap c={c} a={a(h)} b={a(e)} ra={R(0.075)} rb={R(0.06)} col={t.top} som={t.topS} /><Cap c={c} a={a(e)} b={a(pu)} ra={R(0.06)} rb={R(0.058)} col={t.top} som={t.topS} /><Cap c={c} a={a(sum(pu, v, -0.03))} b={a(sum(pu, v, 0.03))} ra={R(0.062)} rb={R(0.062)} col={t.topS} />{!(sinMano && s === "D") && <ManoP c={c} m={a(m)} h={man} t={t} esc={esc} />}</g>; };
+    <Cap c={c} a={a(h)} b={a(e)} ra={R(0.075)} rb={R(0.06)} col={t.top} som={t.topS} /><Cap c={c} a={a(e)} b={a(pu)} ra={R(0.06)} rb={R(0.058)} col={t.top} som={t.topS} /><Cap c={c} a={a(sum(pu, v, -0.03))} b={a(sum(pu, v, 0.03))} ra={R(0.062)} rb={R(0.062)} col={t.topS} />{!(s === (sinMano === "I" ? "I" : sinMano ? "D" : "")) && <ManoP c={c} m={a(m)} h={man} t={t} esc={esc} />}</g>; };
   const zf = c.hacia(nz) < 0 ? 0.075 : -0.075, po = (q: [number, number][], z: number) => `M${q.map(([x, y]) => c.p(a([x, y, z]))).map((w) => `${w.x} ${w.y}`).join(" L")} Z`, kt = c.p(a([0, 0.25, 0])).k;
   const tronco = <g key="t" strokeLinejoin="round"><Cap c={c} a={a([-0.09, -0.02, 0])} b={a([0.09, -0.02, 0])} ra={R(0.118)} rb={R(0.118)} col={t.malla} /><Cap c={c} a={a([-0.02, -0.09, zf * 0.9])} b={a([-0.01, -0.16, zf * 0.7])} ra={R(0.008)} rb={R(0.008)} col={t.mallaS} /><path d={po([[-0.2, 0.49], [0.2, 0.49], [0.15, 0.2], [0.15, 0.0], [-0.15, 0.0], [-0.15, 0.2]], 0.01)} fill={t.top} stroke={t.top} strokeWidth={R(0.1) * kt} />
     <path d={po([[-0.19, 0.36], [0.19, 0.36], [0.172, 0.27], [-0.172, 0.27]], zf * 0.5)} fill={t.banda} stroke={t.banda} strokeWidth={R(0.045) * kt} /><path d={po([[0.1, 0.5], [0.2, 0.47], [0.155, 0.2], [0.15, 0.0], [0.08, 0.0], [0.1, 0.22]], zf * 0.5)} fill={T} opacity={0.12} />
