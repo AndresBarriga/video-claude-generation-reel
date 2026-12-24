@@ -1,6 +1,6 @@
 # E142 · Te faltan dos minutos (regleta, campus y plafón: una regla)
 
-OK de Andrés (puerta 1): pendiente (24-dic 09:30: OK al arranque de tres frases, al guion y a rehacer la propuesta; falta su OK a construir)
+OK de Andrés (puerta 1): 2026-12-24 (09:35, «Dale» a subir la propuesta y montar el borrador sin voz)
 
 ## Opinión
 El contenido de la referencia vale; su estructura no. Es un anuncio (desde el s 41 vende su test) y va flojo: 6.367 vistas y 126 me gusta con 53,7K seguidores (leído el 24-dic, dos días después de publicarse). Lo mejor está en el s 13 y pasa desapercibido: descansar 3 minutos no es opcional. Esa es nuestra idea; los tres ejercicios la demuestran.
