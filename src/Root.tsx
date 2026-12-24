@@ -100,6 +100,7 @@ import { Still } from "remotion";
 import { HojaFriend } from "./historias/Friend/Arranques";
 import { HojaVertigo } from "./historias/Vertigo/Arranques";
 import { Cien } from "./historias/Cien";
+import { PiezaCien } from "./historias/Cien/Piezas3D";
 import { RocaCien } from "./historias/Cien/Textura";
 import { HojaCien } from "./historias/Cien/Arranques";
 import { CuadroV2, HojaContraste } from "./historias/Cien/Contraste";
@@ -118,6 +119,7 @@ export const Root: React.FC = () => (
   <>
   <Still id="PortadaVertigo" component={PortadaVertigo} width={1080} height={1920} />
   <Still id="HojaVertigo" component={HojaVertigo} width={1944} height={2300} />
+  <Still id="PiezaCien" component={PiezaCien as any} width={1500} height={3400} defaultProps={{ pieza: "clavo", pase: "color" }} />
   <Still id="RocaCien" component={RocaCien} width={2220} height={3000} />
   <Still id="HojaCien" component={HojaCien} width={1944} height={2300} />
   <Still id="HojaContraste" component={HojaContraste} width={2328} height={2300} />

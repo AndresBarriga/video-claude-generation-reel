@@ -1,5 +1,6 @@
 // E138 · cuerda torcida de cáñamo, bulín, clavo con mosquetón de acero y cinta exprés. Solo para la hoja de arranques (puerta 1).
-import React from "react";
+import React, { useId } from "react";
+import { staticFile } from "remotion";
 export const T = "#141B26", NAR = "#FF6A1F", CAN = "#D9B679", CANS = "#8C6A38";
 export type V = [number, number];
 /** Curva suave (Catmull-Rom) muestreada por unos puntos. */
@@ -34,20 +35,11 @@ export const Bulin: React.FC<{ w: number; ancho: number; baja: V[] }> = ({ w, an
     <g clipPath="url(#cintura)"><Cabo w={w} p={[[-46 * k, 14 * k], [-34 * k, 42 * k], [6 * k, 50 * k], [46 * k, 34 * k], [58 * k, 8 * k], [A * 0.72, 1 * k], [A, -9 * k], [A + 26, -13 * k]]} /></g>
   </g>);
 };
-const PERA = "M0 0 C-30 4 -40 60 -34 108 C-30 142 30 142 34 108 C40 60 30 4 0 0 Z", BARRA = "M-35 96 C-33 142 33 142 35 96";
-/** Mosquetón de acero en pera. `frente` = solo la barra de abajo, para que la cuerda pase por dentro. */
-export const Pera: React.FC<{ frente?: boolean }> = ({ frente }) => { const d = frente ? BARRA : PERA; return <g fill="none"><path d={d} stroke={T} strokeWidth={24} /><path d={d} stroke="#9AA3AD" strokeWidth={13} />{!frente && <><path d="M-31 44 L-34 100" stroke="#DDE3E9" strokeWidth={6} strokeLinecap="round" /><path d="M29 38 h9 M31 98 h9" stroke={T} strokeWidth={5} /></>}</g>; };
-/** Clavo de hierro metido a martillo en la grieta: solo asoman la cabeza y el ojo. Origen = la grieta. */
-export const Clavo: React.FC<{ s?: number; grieta?: boolean; frente?: boolean }> = ({ s = 1, grieta, frente }) => (
-  <g transform={`scale(${s})`} strokeLinejoin="round">{frente ? <g transform="translate(46 12)"><Pera frente /></g> : <>
-    {grieta && <><path d="M-4 -190 L10 -120 L6 -50 L16 30 L4 120 L8 200 L-6 130 L-12 40 L-16 -40 L-10 -120 Z" fill="#33262B" /><path d="M12 -120 L9 -50 L19 30 L8 116" stroke="#FFF4DE" strokeWidth={5} fill="none" opacity={0.8} /></>}
-    <path d="M10 -34 L44 -32 Q76 -26 76 6 Q76 40 44 42 L10 40 Z" fill="#8F98A2" stroke={T} strokeWidth={7} /><circle cx={46} cy={6} r={13} fill="#2A2E36" stroke={T} strokeWidth={5} />
-    <path d="M-11 -42 L-4 -50 L9 -46 L14 -40 L12 44 L2 50 L-10 45 Z" fill="#59616B" stroke={T} strokeWidth={6} /><path d="M-5 -40 L-4 38" stroke="#C4CBD2" strokeWidth={5} strokeLinecap="round" /><path d="M-12 -40 L-2 -36 L15 -40" stroke={T} strokeWidth={3} fill="none" />
-    <path d="M-20 58 q-4 30 2 58 M14 60 q4 20 0 36" stroke="#9A5230" strokeWidth={7} opacity={0.55} fill="none" strokeLinecap="round" />
-    <g transform="translate(46 12)"><Pera /></g><path d="M36 -31 Q74 -28 76 6 L60 6 Q58 -12 38 -12 Z" fill="#A9B1BA" stroke={T} strokeWidth={5} /></>}
-  </g>);
-/** Chapa y cinta exprés de hoy. */
-export const Expres: React.FC<{ s?: number; frente?: boolean }> = ({ s = 1, frente }) => frente ? <g transform={`scale(${s})`} fill="none"><path d="M-18 150 V160 Q-18 178 0 178 Q18 178 18 160 V150" stroke={T} strokeWidth={19} /><path d="M-18 150 V160 Q-18 178 0 178 Q18 178 18 160 V150" stroke="#DDE3E9" strokeWidth={9} /></g> : (
-  <g transform={`scale(${s})`} strokeLinejoin="round"><path d="M-24 -30 H24 V6 Q24 34 0 34 Q-24 34 -24 6 Z" fill="#C4CBD2" stroke={T} strokeWidth={7} /><circle cy={-12} r={10} fill="#7E8791" stroke={T} strokeWidth={5} />
-    <rect x={-17} y={16} width={34} height={54} rx={17} fill="none" stroke={T} strokeWidth={19} /><rect x={-17} y={16} width={34} height={54} rx={17} fill="none" stroke="#DDE3E9" strokeWidth={9} />
-    <rect x={-13} y={62} width={26} height={62} rx={7} fill="#2F7DE0" stroke={T} strokeWidth={6} /><rect x={-18} y={116} width={36} height={62} rx={18} fill="none" stroke={T} strokeWidth={19} /><rect x={-18} y={116} width={36} height={62} rx={18} fill="none" stroke="#DDE3E9" strokeWidth={9} /></g>);
+/** Seguros ya pintados (Piezas3D.tsx). El origen es la boca de la grieta / el tornillo; 100 px de la imagen = 1 cm.
+ *  `frente` repite solo la barra de abajo del mosquetón, para que la cuerda pase por dentro. */
+export const Pieza: React.FC<{ n: "clavo" | "chapa"; s: number; frente?: boolean }> = ({ n, s, frente }) => { const id = "pz" + useId().replace(/[^a-zA-Z0-9]/g, ""), im = <image href={staticFile(`piezas/cien-${n}.png`)} x={-750} y={-600} width={1500} height={3400} />; return <g transform={`scale(${s})`}>{frente ? <><clipPath id={id}>{n === "clavo" ? <path d="M20 960 H420 V1190 H60 Z" /> : <path d="M130 2440 H440 V2760 H130 Z" />}</clipPath><g clipPath={`url(#${id})`}>{im}</g></> : im}</g>; };
+const GRIETA = <><path d="M-4 -190 L10 -120 L6 -50 L16 30 L4 120 L8 200 L-6 130 L-12 40 L-16 -40 L-10 -120 Z" fill="#33262B" /><path d="M12 -120 L9 -50 L19 30 L8 116" stroke="#FFF4DE" strokeWidth={5} fill="none" opacity={0.8} /></>;
+/** Clavo pequeño, para los planos de cuerpo entero. */
+export const Clavo: React.FC<{ s?: number; grieta?: boolean; frente?: boolean }> = ({ s = 1, grieta, frente }) => <g transform={`scale(${s})`}>{grieta && GRIETA}<Pieza n="clavo" s={0.19} frente={frente} /></g>;
+/** Chapa y cinta exprés de hoy, pequeñas. */
+export const Expres: React.FC<{ s?: number; frente?: boolean }> = ({ s = 1, frente }) => <g transform={`scale(${s}) translate(-46 0)`}><Pieza n="chapa" s={0.088} frente={frente} /></g>;

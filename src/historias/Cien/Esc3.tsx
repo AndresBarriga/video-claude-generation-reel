@@ -3,18 +3,18 @@ import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { P as POSE, Presas, suelta } from "./Arranques";
 import { Cota, Escuela, ParedAlpina, Suelo } from "./Asegurar";
-import { Cabo, T, type V } from "./Cabo";
-import { DefsMat, SeguroAhora, SeguroAntes } from "./Materiales";
+import { Cabo, Expres, T, type V } from "./Cabo";
+import { ChapaG, ClavoG } from "./Seguros";
 import { Muro, type Cam } from "./Muro";
 import { F0, paso, PresasMas, Resbala, VACIO } from "./Esc1";
 import { Barrido, camL, cl, Ficha, Grava, L, mez, muelle, pop, Seguro, tr, Vivo, type P } from "./comun";
 export const Pared: React.FC<P> = ({ en, d }) => {
   const f = useCurrentFrame(), a = en("La") - 2, m = en("más") - 2, q = en("unos") - 4, t = en("Tú") - 2, v = en("veinticinco.") - 12;
-  if (f < a) { const cam: Cam = { x: 0, y: 0, z: 1.04 + 0.08 * tr(f, 0, a) }; return <Barrido k={tr(f, Math.round(a * 0.42), 10)} antes={<Muro cam={cam} grieta={-10}><DefsMat /><g transform="translate(-10 -190) scale(1.32)"><SeguroAntes /><Cabo w={40} p={[[390, -1000], [330, -420], [250, 0], [176, 210], [150, 330], [120, 560], [150, 900], [110, 1300]] as V[]} /><SeguroAntes frente /></g></Muro>} ahora={<Muro cam={cam}><DefsMat /><g transform="translate(0 -290) scale(1.02)"><SeguroAhora /><Cabo w={48} moderna p={[[420, -1000], [350, -100], [220, 420], [70, 610], [10, 700], [-30, 900], [10, 1300], [-30, 1700]] as V[]} /><SeguroAhora frente /></g></Muro>} />; }
+  if (f < a) { const cam: Cam = { x: 0, y: 0, z: 1.04 + 0.08 * tr(f, 0, a) }; return <Barrido k={tr(f, Math.round(a * 0.42), 10)} antes={<Muro cam={cam} grieta={-190}><ClavoG /></Muro>} ahora={<Muro cam={cam}><ChapaG /></Muro>} />; }
   const s = Math.max(t + 18, v), corte = m - 10;
   if (f < corte) { const u = tr(f, a, corte - a), w = paso(f, 46, 1); return <Muro cam={camL({ x: 60, y: -60, z: 1.25 }, { x: 60, y: 700, z: 0.3 }, u ** 1.5)}><PresasMas /><Seguro viejo><Vivo p={w.p} dx={w.dx} dy={w.dy} g="esfuerzo" r={{ viejo: true }} baja={[...suelta.slice(0, 3), [-40, 3200]] as V[]} sudor /></Seguro></Muro>; }
   const z = L(3.1, 1, 1 - (1 - tr(f, corte, 26)) ** 1.4), n = 15 * cl((f - q) / Math.max(20, en("clavos.") + 6 - q)), mia = pop(f, t + 3), zz = tr(f, s - 8, 14);
-  return <AbsoluteFill><Barrido k={tr(f, s, 12)} antes={<ParedAlpina z={z * (1 + zz)} cx={L(L(600, 540, (3.1 - z) / 2.1), 800, zz)} cy={L(L(1200, 960, (3.1 - z) / 2.1), 1330, zz)} cota={tr(f, m + 6, 24)} n={n} mia={mia} />} ahora={<Escuela z={1.05 - 0.05 * tr(f, s, 40)} n={11 * cl((f - s - 6) / 22)} cota={tr(f, s + 6, 18)} />} /><Ficha t="Civetta (Dolomitas), 1925" o={tr(f, corte + 16, 8) * (1 - tr(f, s - 4, 6))} y={1560} /></AbsoluteFill>;
+  return <AbsoluteFill><Barrido k={tr(f, s, 12)} antes={<ParedAlpina z={z * (1 + zz)} cx={L(L(600, 540, (3.1 - z) / 2.1), 400, zz)} cy={L(L(1200, 960, (3.1 - z) / 2.1), 1405, zz)} cota={tr(f, m + 6, 24)} n={n} mia={mia} />} ahora={<Escuela z={1.05 - 0.05 * tr(f, s, 40)} n={11 * cl((f - s - 6) / 22)} cota={tr(f, s + 6, 18)} />} /><Ficha t="Civetta (Dolomitas), 1925" o={tr(f, corte + 16, 8) * (1 - tr(f, s - 4, 6))} y={1560} /></AbsoluteFill>;
 };
 /** Sigue colgado de una mano: tres metros de caída bajo los pies… y se vuelve a agarrar. */
 export const Tres: React.FC<P> = ({ en, d }) => {
@@ -28,18 +28,23 @@ export const Giro: React.FC<P> = ({ en, d }) => {
     <g transform="translate(265 0) scale(1.18)"><PresasMas /><Seguro viejo gira={4 * Math.sin(f / 2.4) * g * Math.exp(-(f - c) / 20)}><Vivo p={{ ...r, mira: f > c ? -1 : 1 }} dx={w.dx} dy={w.dy + 4 * g} g={f > c ? "miedo" : "normal"} r={{ viejo: true }} baja={suelta} sudor={f > c} /></Seguro><Grava x={-79} y={600} u={f - c - 2} /></g>
     <path d="M0 -1400 V1600" stroke={T} strokeWidth={16} /><path d="M0 -1400 V1600" stroke="#fff" strokeWidth={9} /></Muro>;
 };
-/** «Tú, sí.» Se suelta, cae con física de verdad (394 px = 1 m), la cuerda se alarga y le frena; su compañero sube un poco. */
+/** «Tú, sí.» Se suelta y cae de verdad (394 px = 1 m) con la cámara quieta: la cuerda hace comba, se tensa a su largo exacto, estira y rebota.
+ *  Después se abre el plano: su compañera sube un palmo y él cuelga tranquilo por debajo de la cinta. */
 export const Vuelo: React.FC<P> = ({ en, d }) => {
-  const f = useCurrentFrame(), a = Math.max(8, en("Tú,") + 5), CY = 250, YS = 2330, u = Math.max(0, f - a), libre = 1.95 * u * u, tensa = 2 * CY + 60, ft = Math.sqrt(tensa / 1.95), x = u <= ft ? 0 : Math.sin(((u - ft) / 13) * Math.PI) * Math.exp(-(u - ft) / 13), y = u <= ft ? libre : tensa + 150 * (1 - Math.exp(-(u - ft) / 7)) + 135 * x, fr = tr(u, ft, 6), XS = -330, lado = 20 + 62 * tr(u, 0, ft) * Math.cos(u / 17) * Math.exp(-u / 60);
-  const suel = tr(u, 0, 7), rie = tr(u, ft + 9, 10), aire = { ...POSE.sube, incl: -12, manoD: { x: 214, y: -250 }, dirD: -35, manoI: { x: -226, y: -240 }, dirI: -145, pieD: { x: 150, y: 232 }, pieI: { x: -128, y: 262 }, puntaD: 26, puntaI: 26, mira: 1 }, sent = { ...aire, incl: 14, manoD: { x: 188, y: -372 }, dirD: -78, manoI: { x: -196, y: -70 }, dirI: 140, pieD: { x: 176, y: 160 }, pieI: { x: -40, y: 250 }, puntaD: 30, puntaI: 30 };
-  const p = mez(mez(POSE.sube, aire, suel), sent, rie), mx = -30, my = CY + 90, alza = 74 * fr * (0.75 + 0.25 * Math.cos(u / 9)), cam = camL({ x: 20, y: -10, z: 1.28 }, { x: -130, y: 1330, z: 0.7 }, tr(f, a + 2, 26)), rs = rie * 7 * Math.abs(Math.sin(f / 3.1)), q: V = [lado, y - 24];
-  const arr: V[] = y < my - 40 ? [q, [q[0] - 46, (q[1] + my) / 2 + 20], [mx, my]] : [q, [L(q[0], mx, 0.5), (q[1] + my) / 2], [mx, my]];
+  const f = useCurrentFrame(), a = Math.max(6, en("Tú,") + 4), mx = 30, my = 430, XS = -480, YS = 2250, u = Math.max(0, f - a), LARGO = my + 24 + 30, tensa = my + 24 + LARGO, ft = Math.sqrt(tensa / 1.95), t = Math.max(0, u - ft);
+  const y = u <= ft ? 1.95 * u * u : tensa + 150 * (1 - Math.exp(-t / 6)) + 215 * Math.sin((t * Math.PI) / 12) * Math.exp(-t / 11), fr = tr(u, ft, 5), lado = mx * tr(u, 0, ft) + 20 * Math.sin(u / 9) * Math.exp(-u / 34), rie = tr(u, ft + 7, 10), rs = rie * 6 * Math.abs(Math.sin(f / 3.1));
+  const aire: typeof POSE.sube = { ...POSE.sube, incl: -14, manoD: { x: 176, y: -372 }, dirD: -62, manoI: { x: -204, y: -346 }, dirI: -122, pieD: { x: 158, y: 196 }, pieI: { x: -136, y: 236 }, puntaD: 30, puntaI: 30, mira: 1 }, bal = Math.sin(u / 6) * rie;
+  const colg: typeof POSE.sube = { ...aire, incl: 9, manoI: { x: mx - lado + 2, y: -392 }, dirI: -88, codoI: -1, manoD: { x: 168 + 10 * bal, y: 6 }, dirD: 82, codoD: -1, pieD: { x: 108 + 12 * bal, y: 258 }, pieI: { x: -52 + 12 * bal, y: 284 }, puntaD: 34, puntaI: 34 };
+  const p = mez(mez(POSE.sube, aire, tr(u, 0, 6)), colg, rie), q: V = [lado, y - 24 - rs], dist = Math.hypot(q[0] - mx, q[1] - my), sl = Math.max(0, LARGO - dist), s = sl / LARGO, b = Math.max(q[1], my) + 0.42 * sl, c = (q[0] + mx) / 2;
+  const arr: V[] = sl < 40 ? [q, [mx, my]] : [q, [q[0] + 90 * s, (q[1] + b) / 2], [c, b], [mx - 90 * s, (my + b) / 2], [mx, my]];
+  const alza = 118 * fr * (0.82 + 0.18 * Math.cos(t / 6) * Math.exp(-t / 16)), B: V = [XS - 132, YS - 330 - alza], cu: V[] = [0, 0.25, 0.5, 0.75, 0.93].map((k) => [L(mx, B[0], k) + 110 * (1 - fr) * Math.sin(Math.PI * k) - XS, L(my, B[1], k) - YS]);
+  const cam = camL({ x: -40, y: 400, z: 0.7 }, { x: -205, y: 1405, z: 0.62 }, tr(f, a + ft + 5, 22));
   return <Muro cam={cam}><Presas /><g transform={`translate(${mx} ${my - 116})`}><Seg /></g>
-    <Cabo w={20} moderna p={[[mx, my], [L(mx - 40, L(mx, XS - 132, 420 / (YS - 330 - my)), fr), my + 420], [L(mx, XS - 132, 0.55), L(my, YS, 0.55)], [XS - 102, YS - 440], [XS - 132, YS - 330 - alza]]} /><Cabo w={20} moderna p={arr} /><g transform={`translate(${mx} ${my - 116})`}><Seg frente /></g>
-    <g transform={`translate(${XS} ${YS})`}><Suelo sube={[[-130, -380 - alza]]} alza={alza} frena={fr} g={rie > 0.5 ? "alivio" : fr > 0 ? "esfuerzo" : "normal"} /></g>
-    <g transform={`translate(${lado} ${y - rs})`}><Vivo p={u > 0 ? { ...p, pieD: { x: p.pieD.x + 16 * Math.sin(u / 7) * rie, y: p.pieD.y }, pieI: { x: p.pieI.x + 16 * Math.sin(u / 7 + 1) * rie, y: p.pieI.y } } : POSE.sube} g={u === 0 ? "normal" : rie > 0.4 ? "alivio" : "miedo"} baja={[[0, -20], [0, -22]] as V[]} /></g></Muro>;
+    <g transform={`translate(${XS} ${YS})`}><Suelo sube={cu} alza={alza} frena={fr} g={rie > 0.5 ? "alivio" : fr > 0 ? "esfuerzo" : "normal"} /></g>
+    <Cabo w={20} moderna p={arr} /><g transform={`translate(${mx} ${my - 116})`}><Seg frente /></g>
+    <g transform={`translate(${lado} ${y - rs})`}><Vivo p={u > 0 ? p : POSE.sube} g={u === 0 ? "normal" : rie > 0.4 ? "alivio" : "miedo"} baja={[[0, -20], [0, -22]] as V[]} /></g></Muro>;
 };
-const Seg: React.FC<{ frente?: boolean }> = ({ frente }) => <g transform="scale(.24) translate(-10 -240)"><DefsMat /><SeguroAhora frente={frente} /></g>;
+const Seg: React.FC<{ frente?: boolean }> = ({ frente }) => <g transform="translate(0 -42)"><Expres s={0.72} frente={frente} /></g>;
 /** El de hoy, quejándose en su 6a; el de 1926 le mira… y se le va el pie: fotograma 0. */
 export const Cierre: React.FC<P> = ({ en, d }) => {
   const f = useCurrentFrame(), n = d - 1, m = en("Mándaselo") + 4, q = en("queja.") - 3, v = tr(f, Math.max(q + 10, n - 26), 18), c1: Cam = { x: -480, y: -150, z: 1.4 }, cam = camL(camL(c1, { x: -300, y: -140, z: 1.2 }, tr(f, q - 10, 18)), F0, v), w = paso(f + 20, 60, 0.7), res = Math.max(0, f - (n - 7)), ne = 5 * Math.sin(f * 1.1) * tr(f, q, 4), av = pop(f, m) * (1 - tr(f, en("calienta") - 6, 7)), bo = pop(f, q) * (1 - cl(v * 4));

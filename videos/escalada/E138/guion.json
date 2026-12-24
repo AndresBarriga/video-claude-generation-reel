@@ -3,7 +3,7 @@
  "titulo": "Esto era un arnés (tu calentamiento, hace cien años)",
  "nicho": "escalada",
  "formato": "exploratorio",
- "verificado": false,
+ "verificado": true,
  "forma": "peligro",
  "pregunta": "¿Y si se cae?",
  "se_responde_s": 31,

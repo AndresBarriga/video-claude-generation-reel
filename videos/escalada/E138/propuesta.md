@@ -1,6 +1,7 @@
 # E138 · Esto era un arnés (antes «Tu calentamiento era imposible»)
 
 **Estado: aprobada (arranque C, guion v2). Borrador sin voz renderizado el 23-dic 17:50 (46,8 s, 2 rondas), esperando el OK de la puerta 2.**
+**24-dic: Andrés pasa la voz de Danny (09:01) con el texto tal cual → final en producción (puerta 3).**
 OK de Andrés (puerta 1): 2026-12-23 17:21 («ok» al guion v2, para construir escenas y hacer el borrador sin voz)
 
 ## Opinión: ¿se sostiene?
@@ -95,12 +96,15 @@ Skip 28–36 % · seguidores 1–3/1K. Sería buen resultado por envíos, no por
 - 23-dic 16:29: con dudas, «darle una vuelta». 23-dic 16:42: idea, desarrollo y envío de este chat; si acaba siendo lección de historia, no vale; sin fuente del equipo de los años veinte no se afirma; no animar a escalar sin equipo; la voz de Danny la pasa él; parar en la puerta 1.
 - 23-dic 17:09: «Vamos a por el C», pero lo importante es enseñar bien el contraste antes/ahora y dibujar bien los materiales; merece la pena el asegurador («mira a ver»); que se considere qué tipo de escalada se hacía en 1926 → guion v2 y `contraste.jpg`.
 - 23-dic 17:21: «ok» al guion v2. No dijo nada en contra de «tú chapas casi los mismos en veinticinco»; se le vuelve a preguntar en el borrador.
+- 24-dic 9:00: pregunta «¿me explicas lo del hombro?» y «la chapa en sí tiene que estar un poco mejor hecha». → Si él no lo entendió, el plano no se entendía: ahora la cámara llega más cerca y una flecha recorre la cuerda (mano, axila, espalda, hombro, otra mano). Clavo de 1926 y chapa de hoy modelados en 3D (`Piezas3D.tsx` + `tools/piezas-cien.py`).
+- 24-dic 9:01: pasa la voz de Danny (47 s; 43 s tras apretar pausas). Texto sin cambios, así que «tú chapas casi los mismos en veinticinco» se queda.
+- 24-dic, revisor del vídeo (antes de la puerta 3): (1) la caída de hoy no se leía, la cámara bajaba con él y la cuerda le paraba casi un metro antes de tiempo → cámara quieta, cuerda con su largo real, comba, frenazo y rebote; (2) la mano de freno de 1926 caía sobre la cuerda de su propio clavo → clavo más abajo, un solo trazo de cuerda; (3) «tu vía: 25 m» fuera de la zona de botones.
 
 ## Contexto para quien produzca
 - Materiales, asegurador y paredes: `Materiales.tsx`, `Asegurar.tsx`, `Contraste.tsx` (hoja: `HojaContraste`).
 - Dibujo: `src/historias/Cien/` (`Cuerpo.tsx` = los dos escaladores, con cada pieza intercambiable; `Cabo.tsx` = cáñamo, bulín, clavo, exprés; `Muro.tsx` = pared y pie en primer plano). Hoja: `npx remotion still src/index.ts HojaCien out/cien.png --gl=swangle`.
 - **Escenas (borrador, 23-dic):** `index.tsx` (plantilla `Cien`), `Esc1.tsx` (gancho → pregunta), `Esc2.tsx` (pares), `Esc3.tsx` (pared → cierre), `comun.tsx` (`Barrido` = la línea, `Vivo` = cuerpo que se mueve con manos y pies fijos). La roca es una imagen fija (`public/piezas/cien-roca.jpg`, se rehace con `RocaCien`). Las escenas van ancladas a palabras: con la voz de Danny se recolocan solas.
 - Al pasar la voz: quitar `<break time="1.7s" />` si ElevenLabs lo recorta y comprobar que quedan ~1,7 s tras «Tú, sí» para el vuelo.
-- Por pulir: repasar el bulín con una foto real; el pie de hoy es el mismo dibujo que el de Villena (cambiarle el color).
+- Clavo, chapa y mosquetones: imágenes ya entintadas en `public/piezas/cien-clavo.png` y `cien-chapa.png` (componente `Pieza`, en `Cabo.tsx`; origen = grieta o tornillo, 100 px = 1 cm). Reutilizables en otros vídeos.
 - Evitar: tono de museo, fechas en voz (solo 1926), figuras pequeñas, enseñar la caída del de 1926.
 - La voz la pasa Andrés: no usar la API.

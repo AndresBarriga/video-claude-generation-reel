@@ -6,7 +6,7 @@ import type { Postura } from "../Giro/Espalda";
 import { P as POSE, Presas, suelta } from "./Arranques";
 import { Hombro } from "./Asegurar";
 import { Cabo, T, type V } from "./Cabo";
-import { DefsMat, SeguroAntes } from "./Materiales";
+import { ClavoG } from "./Seguros";
 import { Canto, Muro, type Cam } from "./Muro";
 import { Aro, Barrido, camL, cl, Flecha, Grava, L, mez, muelle, pop, Seguro, Titular, tr, Vivo, type P } from "./comun";
 export const F0: Cam = { x: 70, y: -150, z: 1.75 }, VACIO = { borde: 232, cielo: 260 };
@@ -20,17 +20,17 @@ export const Arnes: React.FC<P> = ({ en, d }) => {
   const f = useCurrentFrame(), a = en("Y", 1) - 2, b = en("Y", 2) - 2, c = Math.max(34, en("esto", 1) - 3);
   // plano general con el vacío → corte al nudo en cuanto se nombra (nunca más de ~2 s la misma imagen)
   if (f < a) { const cerca = f >= c, cam = cerca ? camL({ x: 4, y: 0, z: 3.1 }, { x: 4, y: 10, z: 3.6 }, tr(f, c, a - c)) : camL(F0, { x: 40, y: -116, z: 1.98 }, tr(f, 4, c)); return <><Muro cam={cam} {...VACIO}><Presas /><Resbala u={f} />{cerca ? <Flecha x={-76} y={-32} k={0.6 * pop(f, c + 1)} f={f} /> : <Flecha x={-84} y={-34} f={f} />}</Muro><Titular l={["EN 1926, ESTO", "ERA UN ARNÉS"]} /></>; }
-  if (f < b) { const u = f - a, g = 2.6 * Math.sin(u / 2.6) * Math.exp(-u / 26) + 1.2 * Math.sin(u / 4), z = 1.02 + 0.1 * tr(u, 0, b - a); return <><Muro cam={{ x: 0, y: 0, z }} grieta={-10}><DefsMat /><g transform={`translate(-10 -190) scale(1.32) rotate(${g} 0 0)`}><SeguroAntes /><Cabo w={40} p={[[390, -1000], [330 - g * 5, -420], [250 - g * 4, 0], [176, 210], [150, 330], [120 + g * 4, 560], [150 + g * 6, 900], [110, 1300]] as V[]} /><SeguroAntes frente /></g><Grava x={-20} y={40} u={u - 2} s={1.6} /><Grava x={-20} y={40} u={u - 22} s={1.6} n={7} /></Muro><Titular l={["Y ESTO,", "UNA CHAPA"]} k={pop(u, 0, 7)} /></>; }
+  if (f < b) { const u = f - a, g = 2.6 * Math.sin(u / 2.6) * Math.exp(-u / 26) + 1.2 * Math.sin(u / 4), z = 1.02 + 0.1 * tr(u, 0, b - a); return <><Muro cam={{ x: 0, y: 0, z }} grieta={-190}><ClavoG g={g} /><Grava x={-190} y={-170} u={u - 2} s={1.6} /><Grava x={-190} y={-170} u={u - 22} s={1.6} n={7} /></Muro><Titular l={["Y ESTO,", "UNA CHAPA"]} k={pop(u, 0, 7)} /></>; }
   const u = f - b, t = tr(u, 0, 9), w = Math.sin(u / 6.5) * Math.exp(-u / 60), base = mez(POSE.resbala, POSE.unaMano, t), p: Postura = { ...base, incl: base.incl + 7 * w * t, manoI: { x: base.manoI.x + 26 * w * t, y: base.manoI.y - 34 * w * t }, pieD: { x: base.pieD.x + 40 * w * t, y: base.pieD.y }, pieI: { x: base.pieI.x + 40 * w * t, y: base.pieI.y } };
   const cam = camL({ x: 60, y: -40, z: 1.4 }, { x: 70, y: 60, z: 1.16 }, tr(u, 0, d - b));
   return <><Muro cam={cam} borde={262} cielo={340} giro={-3 * tr(u, 0, d - b)}><Presas /><Seguro viejo gira={3 * w}><Vivo p={p} dx={10 * w * t} dy={26 * t + 1.6 * Math.sin(u * 1.8)} g="miedo" r={{ viejo: true }} baja={suelta} sudor /></Seguro><Grava x={-150} y={-296} u={u - 1} /><Grava x={-104} y={350} u={u - 4} /></Muro><Titular l={["¿Y SI", "SE CAE?"]} k={pop(u, 0, 7)} /></>;
 };
 const YB = 2700;
 export const HombroE: React.FC<P> = ({ en, d }) => {
-  const f = useCurrentFrame(), v = tr(f, 0, 27), h = en("hombro.") - 3, c0: Cam = { x: 70, y: 60, z: 1.16 }, c1: Cam = { x: 10, y: YB - 40, z: 1.5 }, m = tr(f, 27, d), cam = { ...camL(c0, c1, v), z: L(1.16, 1.5, v) * (1 + 0.12 * m) };
+  const f = useCurrentFrame(), v = tr(f, 0, 22), h = en("hombro.") - 1, c0: Cam = { x: 70, y: 60, z: 1.16 }, c1: Cam = { x: 38, y: YB - 84, z: 1.72 }, m = tr(f, 22, d), cam = { ...camL(c0, c1, v), z: L(1.16, 1.72, v) * (1 + 0.08 * m) };
   const ti = f < h ? 0 : Math.min(1, pop(f, h, 8)) - 0.35 * tr(f, h + 14, 14), traga = Math.sin(f / 7) * 0.12;
-  return <Muro cam={cam} borde={L(262, 640, v)} cielo={340 - 500 * v} giro={-3 * (1 - v)}><Presas /><Seguro viejo><Vivo p={POSE.unaMano} dx={0} dy={26} g="miedo" r={{ viejo: true }} baja={[[26, 190], [-60, 470], [-34, 760], [-90, 1300], [-168, 1900], [-184, YB - 380]] as V[]} sudor /></Seguro>
-    <g transform={`translate(0 ${YB})`}><Hombro sube={[[-184, -400]]} tiron={ti + traga * (1 - ti)} g={f > h ? "esfuerzo" : "normal"} />{f > h - 2 && <Flecha x={84} y={-262} a={135} k={pop(f, h - 2)} f={f} />}</g></Muro>;
+  return <Muro cam={cam} borde={L(262, 640, v)} cielo={340 - 500 * v} giro={-3 * (1 - v)}><Presas /><Seguro viejo><Vivo p={POSE.unaMano} dx={0} dy={26} g="miedo" r={{ viejo: true }} baja={[[26, 190], [-60, 470], [-34, 760], [-66, 1080], [-99, 1420]] as V[]} sudor /></Seguro>
+    <g transform={`translate(0 ${YB})`}><Hombro sube={[[-95, -1320], [-130, -965], [-176, -500]]} tiron={ti + traga * (1 - ti)} g={f > h ? "esfuerzo" : "normal"} guia={tr(f, 19, h + 4 - 19)} /></g></Muro>;
 };
 /* ---- la escala de dificultad ---- */
 const Grada: React.FC<{ f: number; tope: number; hoy: number; baja: number }> = ({ f, tope, hoy, baja }) => {
