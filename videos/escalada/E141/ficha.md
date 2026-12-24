@@ -31,5 +31,8 @@ Predicción: skip 30–38 % · seguidores 1–2,5/1K. No publicarlo a menos de t
 ## Revisor (23-dic)
 Aplicadas las cuatro: el cono estaba dibujado al revés (ahora es ancho en la punta, entra en la pieza y la abre, en todos los cortes) · la cuerda sale del arnés con su nudo y pasa por delante de las piernas · la tuerca ya no reaparece en «y falta la roca» · los apoyos de los pies son resaltes de roca. Además: el dedo va pegado al canto de la chapa y vuelve a tocarla en el cierre.
 
+## Revisor (24-dic)
+Pasado tras los cambios de Andrés. Aplicados los tres obligatorios: la tuerca y la arandela tienen agujero (antes parecía que se partía la cabeza del tornillo) · los seis ya no se quedan flotando, caen sin parar hasta el tirón · las grietas no pisan ninguna chapa. Y tres opcionales: el «400 kg» sale en el tirón, el rótulo de la norma no salta de sitio y los diez seguros ya están puestos al abrir el plano.
+
 ## Técnica
 Render por escenas en dos procesos y unido sin recodificar (~0,7 fotogramas/s por proceso); el sonido, aparte con `soloAudio` en los datos. Efectos propios en `sonido/` (chapa que tabletea, piedra, golpe grave, trinquete, nudillos en roca maciza y hueca) y música propia sintetizada.

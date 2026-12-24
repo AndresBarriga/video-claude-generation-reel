@@ -98,7 +98,7 @@
    "cierra": [
     "L1"
    ],
-   "cambio": "tuerca que baja por la rosca → hueco → la chapa se va",
+   "cambio": "tuerca que baja por la rosca → el tornillo sigue dentro → de cerca, la tuerca cae y la chapa detrás → ella la ve caer",
    "claves": [
     "tuerca,",
     "floja.",
@@ -110,7 +110,7 @@
    "visual": "roca",
    "tipo": "texto",
    "texto": "Y falta la roca. Probaron seguros dudosos, y de los diez peores, la mitad falló por ella.",
-   "cambio": "diez seguros en fila → cinco se van con su trozo de roca",
+   "cambio": "uno de cerca del que tiran → los diez en la pared → cinco se van con su trozo de roca",
    "claves": [
     "roca.",
     "mitad"

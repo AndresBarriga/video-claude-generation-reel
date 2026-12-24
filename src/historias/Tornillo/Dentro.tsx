@@ -6,6 +6,7 @@ import { Flecha, sv, tr } from "../Friend/comun";
 import { cam, proy } from "./escena3d";
 import { AMA, Cota, mezclaCam, ROJO, T, Toma, vaiven } from "./comun";
 import { Escena } from "./Escena";
+import { Carga } from "./Caidas";
 const CORTE = { cerca: true, dentro: true, zc: 0 };
 export const Dedo: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), w = (x: string, y: number) => pal(x) ?? y, to = w("tornillo.", 19), es = w("Este", 40), de = w("dedo.", 68), en = sv(tr(f, es - 6, es + 12));
@@ -22,6 +23,7 @@ export const Abajo: React.FC<P> = ({ pal, d }) => {
   return <><Toma o={{ cam: c, roca: CORTE, tornillo: {}, chapa: { giro: 0 }, cinta: true, pend: 14 * tira }} d={-20}>
     {[0, 1, 2].map((i) => { const k = sv(tr(f, ab + 2 + i * 3, ab + 10 + i * 3)) * (1 - tr(f, sa - 10, sa - 4)), x = b.x + ((b2.x - b.x) * i) / 2; return k > 0 && <path key={i} d={`M${x} ${b.y + 165} V${b.y + 40} M${x - 34} ${b.y + 74} L${x} ${b.y + 36} L${x + 34} ${b.y + 74}`} stroke="#2FA66A" strokeWidth={24} strokeLinecap="round" strokeLinejoin="round" fill="none" opacity={k} />; })}
     <Flecha x={e.x + 120} y={e.y - 230} a={90} largo={430} k={sv(tr(f, ti - 2, ti + 10)) * (1 - tr(f, sa - 10, sa - 3))} />
+    {f < ti - 1 && <g opacity={1 - tr(f, ti - 7, ti - 1)}><Carga n={2400} k={1} /></g>}
   </Toma>
     {op > 0 && <AbsoluteFill style={{ opacity: op, filter: "sepia(1) saturate(7) hue-rotate(-38deg)" }}><Escena o={{ cam: c, roca: null, tornillo: {}, chapa: { giro: 0 }, mueve: [-0.82 * g, 0, 0.02] }} /></AbsoluteFill>}
     <svg viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}><Flecha x={n.x + 60} y={n.y - 190} a={180} largo={330} k={sv(tr(f, sa + 14, fu)) * (1 - vuelve)} c={ROJO} /></svg></>;
