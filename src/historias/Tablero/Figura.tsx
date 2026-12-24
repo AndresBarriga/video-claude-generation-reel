@@ -41,7 +41,7 @@ export const Gato: React.FC<{ p: V; dir: number; curva?: number; c: string; oscu
   </g>;
 };
 export type Pies = { A: number; B: number };
-export const Figura: React.FC<{ h: { x: number; y: number }; a: Angulos; asp: Aspecto; cara: Cara; g?: number; puntera?: Pies; curva?: number; manoA?: number; manoB?: number; piel: [string, string]; gatos: string; bolsa?: string; bal?: number; sudor?: number; giro?: number; o?: number; /** no dibuja la mano de delante (la pone la escena, E141) */ sinManoA?: boolean }> = ({ h, a, asp, cara, g = 0, puntera, curva = 0, manoA = 0, manoB = 0, piel, gatos, bolsa, bal = 0, sudor = 0, giro = 0, o = 1, sinManoA }) => {
+export const Figura: React.FC<{ h: { x: number; y: number }; a: Angulos; asp: Aspecto; cara: Cara; g?: number; puntera?: Pies; curva?: number; manoA?: number; manoB?: number; piel: [string, string]; gatos: string; bolsa?: string; bal?: number; sudor?: number; giro?: number; o?: number; /** arnés de este color (E137) */ arnes?: string; /** melena: grados que se levanta (inercia) */ pelo?: number; /** desfase del parpadeo (fotogramas) */ fase?: number; /** no dibuja la mano de delante (la pone la escena, E141) */ sinManoA?: boolean }> = ({ h, a, asp, cara, g = 0, puntera, curva = 0, manoA = 0, manoB = 0, piel, gatos, bolsa, bal = 0, sudor = 0, giro = 0, o = 1, arnes, pelo = 0, fase = 0, sinManoA }) => {
   const f = useCurrentFrame(), id = "f" + useId().replace(/[^a-zA-Z0-9]/g, ""), cara0 = asp.piel!, caraS = asp.pielSombra!;
   const cad: V = [0, 0], cu = ex(cad, 180 - a.torso, 104), ho = ex(cad, 180 - a.torso, 88), cb = ex(cu, 180 - a.torso, 32);
   const brazo = (b: [number, number]) => { const e = ex(ho, b[0], 52); return { e, m: ex(e, b[1], 50) }; }, A = brazo(a.brazoA), B = brazo(a.brazoB);
@@ -49,7 +49,7 @@ export const Figura: React.FC<{ h: { x: number; y: number }; a: Angulos; asp: As
   // al girar la cadera, la rodilla de atrás cae y se acorta (rota en profundidad)
   const rB: V = giro > 0 ? mezcla(pB.r, [mezcla(cad, pB.p, 0.52)[0] - 8, mezcla(cad, pB.p, 0.52)[1] + 20], giro) : pB.r;
   const pie = (p: V, ang: number, dir: number | undefined, osc: boolean) => <Gato p={p} dir={dir ?? ang + 90} curva={curva} c={gatos} oscuro={osc} />;
-  const pan = asp.pantalon!, panS = "#0B1030", parpadea = cara === "normal" && f % 74 < 4;
+  const pan = asp.pantalon!, panS = "#0B1030", parpadea = cara === "normal" && (f + fase) % 74 < 4;
   const br = (k: { e: V; m: V }, c: string) => <><Miembro d={tramo(ho, k.e, 14, 14, 10, 0.45)} c={c} p={ho} q={k.e} w={13} /><Miembro d={tramo(k.e, k.m, 10.5, 12.5, 7, 0.32)} c={c} p={k.e} q={k.m} w={11} /></>;
   return <g opacity={o} transform={`translate(${h.x} ${h.y})`}>
     <g><Miembro d={tramo(cad, rB, 18, 17, 13)} c={pan} p={cad} q={rB} w={17} /><Miembro d={tramo(rB, pB.p, 13.5, 13, 9, 0.3)} c={pan} p={rB} q={pB.p} w={13} />
@@ -63,12 +63,16 @@ export const Figura: React.FC<{ h: { x: number; y: number }; a: Angulos; asp: As
       <clipPath id={id}><path d="M-20 -104 Q0 -112 19 -103 Q27 -90 25 -66 Q21 -40 23 -10 Q22 12 0 13 Q-22 13 -23 -8 Q-19 -40 -26 -66 Q-29 -92 -20 -104 Z" /></clipPath>
       <g clipPath={`url(#${id})`}><rect x={-40} y={-120} width={80} height={140} fill={asp.chaqueta} />
         <path d="M-40 -120 H-9 Q-19 -70 -10 20 H-40 Z" fill={asp.chaquetaSombra} opacity={0.62} /><path d="M-4 -82 Q8 -72 21 -80 M-9 -44 Q4 -36 20 -46 M-8 -36 Q3 -30 15 -34" stroke={asp.chaquetaSombra} strokeWidth={3.2} fill="none" strokeLinecap="round" opacity={0.85} />
-        <rect x={-40} y={-24} width={80} height={50} fill={pan} /><rect x={-40} y={-26} width={80} height={7} fill={T} opacity={0.55} /><path d="M-40 -24 H-9 V30 H-40 Z" fill={panS} opacity={0.22} /></g>
+        <rect x={-40} y={-24} width={80} height={50} fill={pan} /><rect x={-40} y={-26} width={80} height={7} fill={T} opacity={0.55} /><path d="M-40 -24 H-9 V30 H-40 Z" fill={panS} opacity={0.22} />
+        {arnes && <><rect x={-40} y={-35} width={80} height={13} fill={arnes} /><rect x={-40} y={-26} width={80} height={4} fill="#0B1030" opacity={0.25} /><path d="M-40 -35 H-10 V-22 H-40 Z" fill="#0B1030" opacity={0.2} /></>}</g>
+      {arnes && <path d="M21 -30 Q31 -20 20 -4" stroke={arnes} strokeWidth={6} fill="none" strokeLinecap="round" />}
     </g>
     <g><Miembro d={tramo(cad, pA.r, 20, 18, 14)} c={pan} p={cad} q={pA.r} w={18} /><Miembro d={tramo(pA.r, pA.p, 14.5, 14, 9.5, 0.3)} c={pan} p={pA.r} q={pA.p} w={14} />{pie(pA.p, a.piernaA[1], puntera?.A, false)}
+      {arnes && (() => { const q = mezcla(cad, pA.r, 0.42), n = -a.piernaA[0]; return <g transform={`translate(${q[0]} ${q[1]}) rotate(${n})`}><rect x={-19} y={-5} width={38} height={10} rx={4} fill={arnes} /><rect x={-19} y={1} width={38} height={4} rx={2} fill="#0B1030" opacity={0.25} /></g>; })()}
       <path d={`M${pA.r[0] - 7} ${pA.r[1] + 3} q6 5 13 1`} stroke={panS} strokeWidth={2.6} opacity={0.4} fill="none" strokeLinecap="round" /></g>
     <circle cx={ho[0]} cy={ho[1]} r={16} fill={piel[0]} />{br(A, piel[0])}{!sinManoA && <Mano p={A.m} ang={a.brazoA[1]} g={g} cierra={manoA} c={cara0} s={caraS} />}
     <g transform={`translate(${cb[0]} ${cb[1]}) rotate(${a.torso * 0.6 + a.cabeza})`}>
+      {asp.peinado === "melena" && <g transform={`rotate(${pelo} -14 -10)`}><path d="M-22 -20 Q-46 14 -38 66 Q-34 86 -20 90 Q-8 84 2 60 Q8 30 6 0 Z" fill={asp.pelo} /><path d="M-30 6 Q-34 44 -26 76 M-16 14 Q-18 48 -14 74" stroke="#fff" strokeWidth={3} opacity={0.13} fill="none" strokeLinecap="round" /></g>}
       {asp.peinado === "coleta" && <Tocado a={{ ...asp }} capa="encima" />}
       <circle r={30} fill={cara0} /><path d="M-30 2 A30 30 0 0 0 14 26 Q-14 24 -20 -6 Q-22 -16 -18 -24 A30 30 0 0 0 -30 2 Z" fill={caraS} opacity={0.55} />
       <Tocado a={asp} capa="debajo" />

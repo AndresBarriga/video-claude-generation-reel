@@ -1,0 +1,67 @@
+// E137 · el rocódromo visto de lado, en 2D: nave con luz de mañana, pared de madera con volúmenes, colchoneta, regla de metros. Y la pared de frente de los doce.
+import React from "react";
+import { AbsoluteFill, random, useCurrentFrame } from "remotion";
+import { fuenteTitulo } from "../../tema";
+import { Escalador } from "../../piezas/Escalador";
+import { M, PM, TOPE, XW, type Pt } from "./gente";
+export type C2 = { x: number; y: number; z: number };
+export const mezC2 = (a: C2, b: C2, t: number): C2 => ({ x: a.x + (b.x - a.x) * t, y: a.y + (b.y - a.y) * t, z: a.z * Math.pow(b.z / a.z, t) });
+/** Punto del mundo → pantalla. */
+export const a2 = (c: C2, p: Pt): Pt => ({ x: 540 + (p.x - c.x) * c.z, y: 960 + (p.y - c.y) * c.z });
+const PRE = ["#F2C230", "#E2533F", "#2FA7A0", "#4F7FD0", "#E76F9A", "#8BC34A"];
+const Presa: React.FC<{ y: number; c: string; r: number }> = ({ y, c, r }) => <g transform={`translate(${XW} ${y})`}><path d={`M2 ${-r} C${-r * .8} ${-r * 1.1} ${-r * 1.5} ${-r * .7} ${-r * 1.45} ${-r * .15} C${-r * 1.3} ${r * .6} ${-r * .5} ${r} 2 ${r} Z`} fill={c} /><path d={`M2 ${r} C${-r * .5} ${r} ${-r * 1.3} ${r * .6} ${-r * 1.45} ${-r * .15} C${-r * .9} ${r * .35} ${-r * .4} ${r * .45} 2 ${r * .4} Z`} fill="#10131F" opacity={.28} /><path d={`M-3 ${-r * .75} Q${-r * .8} ${-r * .9} ${-r * 1.1} ${-r * .45}`} stroke="#fff" strokeWidth={3.6} strokeLinecap="round" fill="none" opacity={.7} /></g>;
+const Volumen: React.FC<{ y: number; c: string; s: string; h: number; d: number }> = ({ y, c, s, h, d }) => <g><path d={`M${XW} ${y - h} L${XW - d} ${y - h * .1} L${XW} ${y + h * .8} Z`} fill={c} /><path d={`M${XW} ${y + h * .8} L${XW - d} ${y - h * .1} L${XW} ${y + h * .12} Z`} fill={s} /><path d={`M${XW - 4} ${y - h * .9} L${XW - d + 4} ${y - h * .12}`} stroke="#fff" strokeWidth={4} opacity={.35} strokeLinecap="round" /></g>;
+const PF = 62; // ancho de la cara de la pared que se ve en escorzo
+const Fondo: React.FC<{ px: number; py: number; cerca?: number }> = ({ px, py, cerca = 0 }) => {
+  const f = useCurrentFrame();
+  const gente = (x: number, y: number, e: number, c: string, pose: Record<string, unknown>, m = 1) => <g transform={`translate(${x} ${y}) scale(${e * m} ${e})`} opacity={.8}><Escalador x={0} y={0} quien="simon" angulos={pose} aspecto={{ chaqueta: c, chaquetaSombra: "#5A7480", pantalon: "#48606B", casco: null, arnes: false, pelo: "#3A4E58", piel: "#A9A79C", pielSombra: "#8F8E85", manos: "piel" }} /></g>;
+  return <g transform={`translate(${px + 430} ${py})`}><rect x={-2600} y={-4200} width={6000} height={5200} fill="url(#r2-nave)" />
+    {/* ventanales con la mañana */}
+    {[0, 1, 2].map((j) => [0, 1, 2, 3, 4, 5].map((i) => { const x = -940 + i * 300, y = -2850 + j * 900; return <g key={i + "_" + j}><rect x={x} y={y} width={266} height={660} rx={8} fill="url(#r2-cielo)" /><path d={`M${x} ${y + 500} q66 -90 140 -30 t126 -50 V${y + 660} H${x} Z`} fill="#86AE9F" opacity={.6} /><path d={`M${x + 133} ${y} v660 M${x} ${y + 330} h266`} stroke="#50676F" strokeWidth={9} /></g>; }))}
+    {/* otra pared al fondo, con gente */}
+    <path d="M-1700 0 L-1660 -1600 L240 -1500 L300 0 Z" fill="#87A0A8" /><path d="M240 -1500 L300 0 L470 0 L420 -1465 Z" fill="#6D8790" /><path d="M-560 0 L-520 -1540 M-220 0 L-190 -1524 M60 0 L70 -1508 M-1690 -545 L280 -500 M-1680 -1070 L262 -1010 M-900 0 L-860 -1560 M-1240 0 L-1200 -1575" stroke="#758F98" strokeWidth={5} />
+    <path d="M-330 -760 L-170 -1010 L-20 -740 Z" fill="#7B77B5" opacity={.85} /><path d="M-700 -360 L-590 -560 L-470 -340 Z" fill="#C27F68" opacity={.85} /><path d="M20 -330 L130 -520 L230 -310 Z" fill="#5FAB97" opacity={.85} />
+    {Array.from({ length: 60 }, (_, i) => <ellipse key={i} cx={-850 + random(`bx${i}`) * 1080} cy={-1450 + random(`by${i}`) * 1400} rx={11 + random(`br${i}`) * 9} ry={8 + random(`bs${i}`) * 5} fill={PRE[i % 6]} opacity={.72} />)}
+    <path d="M-120 -1520 L-128 -860" stroke="#C99872" strokeWidth={4} opacity={.8} />{gente(-140, -800 + 14 * Math.sin(f / 40), .62, "#9A86B0", { torso: 10, cabeza: -20, brazoA: [150 + 8 * Math.sin(f / 22), 170], brazoB: [128, 160], piernaA: [58, 8], piernaB: [24, -10] })}<g opacity={1 - cerca}>{gente(130, -82, .6, "#B08A78", { torso: -4, cabeza: -26, brazoA: [48, 92], brazoB: [60, 110 + 6 * Math.sin(f / 14)] }, -1)}{gente(-360, -82, .6, "#7FA08F", { torso: 0, cabeza: -18 + 5 * Math.sin(f / 30), brazoA: [14, 8], brazoB: [-10, 0] })}</g>
+    {/* focos y rayos de sol */}
+    {[-520, 60, 640].map((x) => <g key={x}><path d={`M${x} -4200 V-1980`} stroke="#33464F" strokeWidth={8} /><path d={`M${x - 62} -1930 L${x - 28} -1986 H${x + 28} L${x + 62} -1930 Z`} fill="#33464F" /><ellipse cx={x} cy={-1928} rx={60} ry={11} fill="#FFF1C4" /></g>)}
+    {[0, 1, 2].map((i) => <path key={i} d={`M${-1100 + i * 480} -2800 L${100 + i * 480} 60 H${440 + i * 480} L${-830 + i * 480} -2800 Z`} fill="#FFF3CF" opacity={.085} />)}
+    <rect x={-2600} y={-4200} width={6000} height={4300} fill="#2C414B" opacity={.2} />
+    {Array.from({ length: 34 }, (_, i) => <circle key={i} cx={((i * 197 + f * (.3 + (i % 5) * .08)) % 1700) - 900} cy={-((i * 131 + f * (.4 + (i % 4) * .12)) % 1900)} r={2 + (i % 3)} fill="#FFF6DA" opacity={.3 + .16 * Math.sin(f / 14 + i)} />)}</g>;
+};
+/** Regla de metros pegada a la pared: se vacía conforme baja. */
+export const Regla: React.FC<{ m: number; x?: number; h?: number }> = ({ m, x = XW + 30, h = 5 }) => <g><rect x={x - 5} y={M(h) - 5} width={38} height={h * PM + 10} rx={6} fill="#141B26" />{Array.from({ length: h }, (_, i) => { const l = Math.max(0, Math.min(1, m - i)); return l > 0 && <rect key={i} x={x} y={M(i + l)} width={28} height={l * PM - (l > .05 ? 3 : 0)} fill={i % 2 ? "#F6F3EA" : "#FFC83D"} />; })}</g>;
+export const Lado: React.FC<{ c: C2; sh?: number; m?: number; children?: React.ReactNode; encima?: React.ReactNode; vin?: number }> = ({ c, sh = 0, m, children, encima, vin = .5 }) => <AbsoluteFill><svg width={1080} height={1920} viewBox="0 0 1080 1920">
+  <defs><linearGradient id="r2-nave" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#4E656F" /><stop offset="1" stopColor="#6E8992" /></linearGradient><linearGradient id="r2-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#8EC3D6" /><stop offset="1" stopColor="#FCE7B8" /></linearGradient>
+    <linearGradient id="r2-cara" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#B98348" /><stop offset="1" stopColor="#E3B273" /></linearGradient><linearGradient id="r2-canto" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#F0CB92" /><stop offset=".12" stopColor="#D9A766" /><stop offset="1" stopColor="#9A6A38" /></linearGradient><linearGradient id="r2-colch" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#2F8F84" /><stop offset="1" stopColor="#15453F" /></linearGradient></defs>
+  <g transform={`translate(${540 + Math.sin(sh * 7.3) * Math.min(14, sh)} ${960 + Math.cos(sh * 9.1) * Math.min(12, sh)}) scale(${c.z}) translate(${-c.x} ${-c.y})`}>
+    <Fondo px={(c.x - 400) * .4} py={(c.y + 700) * .3} cerca={Math.max(0, Math.min(1, (c.z - 1.49) / .1))} />
+    {/* pared de lado: la cara en escorzo (con presas y tuercas) y el canto de contrachapado */}
+    <path d={`M${XW} ${TOPE - 60} L${XW - PF} ${TOPE - 40} L${XW - PF} -6 L${XW} 0 Z`} fill="url(#r2-cara)" opacity={.001} />
+    <rect x={XW} y={TOPE - 60} width={900} height={-TOPE + 70} fill="url(#r2-canto)" />
+    {Array.from({ length: 10 }, (_, i) => <path key={i} d={`M${XW} ${M(i + 1)} h900`} stroke="#7C5328" strokeWidth={5} opacity={.55} />)}{[230, 470, 710].map((x) => <path key={x} d={`M${XW + x} ${TOPE - 60} V0`} stroke="#7C5328" strokeWidth={5} opacity={.45} />)}
+    {Array.from({ length: 80 }, (_, i) => <circle key={i} cx={XW + 100 + (i % 6) * 118 + (Math.floor(i / 6) % 2) * 50} cy={-70 - Math.floor(i / 6) * 128} r={4} fill="#6B4520" opacity={.55} />)}
+    {Array.from({ length: 26 }, (_, i) => <path key={i} d={`M${XW + 14 + random(`vx${i}`) * 500} ${-random(`vy${i}`) * 1700} h${60 + random(`vw${i}`) * 140}`} stroke="#8A5E30" strokeWidth={3} opacity={.35} strokeLinecap="round" />)}
+    {[[330, -520, "#7B5BB5", "#503A7C"], [560, -1130, "#2FA7A0", "#1F736E"], [300, -1500, "#D9573F", "#9A3826"]].map(([x, y, a, b], i) => <g key={i} transform={`translate(${XW + +x} ${y})`}><path d="M-90 70 L0 -90 L100 60 Z" fill={a as string} /><path d="M0 -90 L100 60 L10 20 Z" fill={b as string} /></g>)}
+    {Array.from({ length: 40 }, (_, i) => { const x = XW + 110 + random(`hx${i}`) * 560, y = -80 - random(`hy${i}`) * 1640; return <g key={i} transform={`translate(${x} ${y}) rotate(${random(`ha${i}`) * 180})`}><ellipse rx={20 + random(`hr${i}`) * 12} ry={14} fill={PRE[(i * 5) % 6]} /><ellipse cx={-5} cy={-4} rx={10} ry={5} fill="#fff" opacity={.3} /><circle r={3} fill="#10131F" opacity={.5} /></g>; })}
+    <path d={`M${XW} ${TOPE - 60} V0`} stroke="#5E3F1E" strokeWidth={5} /><path d={`M${XW + 5} ${TOPE - 60} V0`} stroke="#FFE2B0" strokeWidth={5} opacity={.6} />
+    <Volumen y={M(3.05)} c="#7B5BB5" s="#503A7C" h={70} d={50} /><Volumen y={M(6.9)} c="#2FA7A0" s="#1F736E" h={80} d={56} />
+    {[.7, 1.25, 1.8, 2.35, 3.95, 4.4, 5.05, 5.6, 6.1, 7.9, 8.4, 9.0, 9.5].map((y, i) => <Presa key={y} y={M(y)} c={PRE[(i * 5 + 1) % 6]} r={13 + (i % 3) * 3} />)}
+    {/* reunión */}
+    <g><path d={`M${XW} ${TOPE + 10} h-46 M${XW} ${TOPE + 40} h-46`} stroke="#C9D2DB" strokeWidth={9} strokeLinecap="round" /><path d={`M${XW - 46} ${TOPE + 10} L${XW - 60} ${TOPE + 74} L${XW - 46} ${TOPE + 40}`} stroke="#8F9BA8" strokeWidth={7} fill="none" strokeLinejoin="round" /><circle cx={XW - 60} cy={TOPE + 84} r={14} fill="none" stroke="#E3E8EE" strokeWidth={7} /></g>
+    {m !== undefined && <Regla m={m} />}
+    {/* colchoneta */}
+    <rect x={-2600} y={0} width={6000} height={900} fill="url(#r2-colch)" /><path d="M-2600 3 H3400" stroke="#7CD6C9" strokeWidth={8} /><path d="M-2600 54 H3400" stroke="#F2C230" strokeWidth={8} opacity={.5} />{[-1000, -500, 0, 500, 1000].map((x) => <path key={x} d={`M${x} 8 l-60 800`} stroke="#0F3833" strokeWidth={5} opacity={.6} />)}
+    {children}
+  </g>{encima}</svg><AbsoluteFill style={{ background: `radial-gradient(ellipse 78% 64% at 50% 47%, rgba(10,16,22,0) 55%, rgba(10,16,22,${vin}) 100%)` }} /></AbsoluteFill>;
+/** Por dónde pasa la cuerda arriba. */
+export const ANILLA: Pt = { x: XW - 60, y: TOPE + 96 };
+/** Pared de frente, para los doce (escala: `k` px = 1 m; suelo en `y0`). */
+export const Frente: React.FC<{ k: number; y0: number; z?: number; children?: React.ReactNode }> = ({ k, y0, z = 1, children }) => <AbsoluteFill><svg width={1080} height={1920} viewBox="0 0 1080 1920"><defs><linearGradient id="r2-fr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#EBC38A" /><stop offset="1" stopColor="#C99456" /></linearGradient><linearGradient id="r2-colf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#2F8F84" /><stop offset="1" stopColor="#15453F" /></linearGradient></defs><rect width={1080} height={1920} fill="#33444E" />
+  <g transform={`translate(540 960) scale(${z}) translate(-540 -960)`}><rect x={52} y={y0 - 10.7 * k} width={976} height={10.7 * k} fill="url(#r2-fr)" />{Array.from({ length: 11 }, (_, i) => <path key={i} d={`M52 ${y0 - i * k} H1028`} stroke="#8A5E30" strokeWidth={3} opacity={.4} />)}{[296, 540, 784].map((x) => <path key={x} d={`M${x} ${y0 - 10.7 * k} V${y0}`} stroke="#8A5E30" strokeWidth={3} opacity={.4} />)}
+    {Array.from({ length: 90 }, (_, i) => <circle key={i} cx={90 + (i % 9) * 112} cy={y0 - 60 - Math.floor(i / 9) * k * 1.04} r={3} fill="#6B4520" opacity={.5} />)}
+    {[[170, 2.1, "#7B5BB5", "#503A7C", 1], [880, 1.7, "#2FA7A0", "#1F736E", 1.1], [560, 6.1, "#D9573F", "#9A3826", .9], [250, 8.2, "#2FA7A0", "#1F736E", .8], [900, 7.6, "#7B5BB5", "#503A7C", 1]].map(([x, y, a, b, e], i) => <g key={i} transform={`translate(${x} ${y0 - +y * k}) scale(${e})`}><path d="M-80 66 L0 -80 L90 56 Z" fill={a as string} /><path d="M0 -80 L90 56 L8 18 Z" fill={b as string} /><path d="M-72 60 L0 -72" stroke="#fff" strokeWidth={4} opacity={.25} /></g>)}
+    {Array.from({ length: 56 }, (_, i) => { const x = 90 + random(`fx${i}`) * 900, y = y0 - 40 - random(`fy${i}`) * 10 * k; return <g key={i} transform={`translate(${x} ${y}) rotate(${random(`fa${i}`) * 180})`}><ellipse cx={4} cy={7} rx={17} ry={11} fill="#5E3F1E" opacity={.35} /><ellipse rx={13 + random(`fr${i}`) * 8} ry={10} fill={PRE[(i * 5) % 6]} /><ellipse cx={-3} cy={-3} rx={6} ry={3.4} fill="#fff" opacity={.35} /></g>; })}
+    <rect x={40} y={y0 - 10.75 * k} width={1000} height={16} fill="#24323A" /><rect x={-200} y={y0} width={1480} height={700} fill="url(#r2-colf)" /><path d={`M-200 ${y0 + 3} H1280`} stroke="#7CD6C9" strokeWidth={7} />{children}</g></svg><AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 66% at 50% 47%, rgba(10,16,22,0) 58%, rgba(10,16,22,.5) 100%)" }} /></AbsoluteFill>;
+/** Metros que quedan, en placa. */
+export const Num: React.FC<{ x: number; y: number; t: string; k?: number; col?: string; ink?: string; tam?: number }> = ({ x, y, t, k = 1, col = "#FFC83D", ink = "#141B26", tam = 84 }) => k <= .02 ? null : <g transform={`translate(${x} ${y}) scale(${.6 + .4 * k})`} opacity={Math.min(1, k * 2)}><rect x={-(t.length * tam * .3 + 28)} y={-tam * .7} width={t.length * tam * .6 + 56} height={tam * 1.4} rx={26} fill={col} stroke="#141B26" strokeWidth={11} /><text y={tam * .36} textAnchor="middle" fontFamily={fuenteTitulo} fontWeight={800} fontSize={tam} fill={ink}>{t}</text></g>;

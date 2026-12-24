@@ -15,9 +15,13 @@ datos = os.path.join(raiz, "public", "datos", f"{vid}.json")
 d = json.load(open(datos))
 P = d["palabras"]
 
+# Whisper escribe las cifras en dígitos («5, 3, 1»); el guion, en letra.
+CIFRAS = dict(zip(map(str, range(1, 16)), "uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince".split()))
+
 def norm(w):
     w = unicodedata.normalize("NFD", w.lower())
-    return re.sub(r"[^a-zñ0-9]", "", "".join(c for c in w if unicodedata.category(c) != "Mn"))
+    w = re.sub(r"[^a-zñ0-9]", "", "".join(c for c in w if unicodedata.category(c) != "Mn"))
+    return CIFRAS.get(w, w)
 
 from faster_whisper import WhisperModel
 modelo = WhisperModel(os.environ.get("WHISPER_CT2", "/tmp/wmodel"), device="cpu", compute_type="int8")
