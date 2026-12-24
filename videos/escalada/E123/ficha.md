@@ -1,5 +1,5 @@
 # E123 · Empezó después que tú — final 24-dic
-43,6 s · voz de Danny (audio de Andrés) · plantilla `Adelanta` · −14,7 LUFS · pico −1,2 dBTP · Whisper 128/135 palabras. Sustituye a «Tu semana de escalador» (nunca publicada). A Andrés le gusta (24-dic 10:21); falta su OK para publicar.
+43,6 s · voz de Danny (audio de Andrés) · plantilla `Adelanta` · −14,7 LUFS · pico −1,2 dBTP · Whisper 128/135 palabras. Sustituye a «Tu semana de escalador» (nunca publicada). OK de Andrés (puerta 3): 2026-12-24 10:36. Publicar el sáb 2-ene; falta el enlace.
 
 ## Pie
 Empezó después que tú, vais los mismos días y ya te ha adelantado. ¿Qué hace ella? 🧗‍♀️
