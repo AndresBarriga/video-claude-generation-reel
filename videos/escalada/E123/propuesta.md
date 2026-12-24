@@ -86,3 +86,25 @@ Visual: día 2 = cambio fuerte de luz (sala oscura, tablero con cuadrícula y pr
 Texto voz v2:
 > Los dos van tres días al roco. Uno va con los colegas y se mete en lo primero que ve. El otro lleva un plan. Guárdatelo: vale para bloque y para vías. Día uno, movimiento: diez a catorce bloques que te salgan a la primera o a la segunda. En vías, muchos metros fáciles. Día dos, límite. Tablero tipo Moonboard: se encienden las presas y vas a muerte. Cinco bloques, tres intentos, dos minutos entre intento e intento. En vías, dos o tres cerca de tu máximo, con diez minutos entre una y otra. Día tres, aguante: cuatro por cuatro. En la cuarta ronda ya no sabes ni cómo te llamas. En vías, dobles: la misma vía dos veces seguidas. Y entre medias, descanso. Sí, el sofá también cuenta. ¿Llevas menos de un año escalando? Quédate con el día uno. Mándaselo al que lleva tres años haciendo los mismos bloques.
 OK de Andrés (puerta 1) v2: 2026-12-22 07:46 («Ok»; Moonboard en la voz, «o tus bloques más duros» solo en pantalla). Petición al producir: cuidado con animaciones, respeta formatos, que se entienda, esfuerzo en el escalador y de forma natural.
+
+## v3 (24-dic) — propuesta, SIN OK de Andrés. No producir.
+Petición (24-dic 09:17): rehacer el vídeo de la semana para que transmita el mensaje del reel de @alex_pastor01 (https://www.instagram.com/reel/DhD0VYiBXzh/) sin desviarse mucho de lo nuestro.
+**Referencia vista** (132 s, a cámara; 174 me gusta, 1 comentario, 7 envíos el 24-dic): no falta tiempo, falta dirección. Tres pasos: objetivo por sesión · atacar lo que te limita · medir. No es viral: se coge el mensaje, no el formato. No usar su caso del alumno (7b → octavos en 2 meses).
+**Mensaje v3:** no te faltan horas; cada día tiene que arreglar una razón por la que te caes. (Medir: fuera, sería un segundo mensaje.)
+**Se conserva:** los tres días, cifras, bloque + vías, descanso, aviso de menos de un año y cierre, con su voz. **Fuera:** arranque de pantalla partida y «ya no sabes ni cómo te llamas».
+
+| s (aprox.) | Voz | Se ve |
+|---|---|---|
+| 0–3 | NUEVA «Tres años. El mismo bloque.» | F0: escalador grande cayendo del mismo paso en ROCA (en el roco cambian los bloques); cae en verano, otoño e invierno en cortes seguidos |
+| 3–9 | NUEVA «No te faltan horas. Te falta saber por qué te caes. Y suele ser por una de estas tres.» | Tres caídas: pie mal puesto, paso que no sale, manos que se abren. Quedan como tres casillas |
+| 9–19 | NUEVA «¿No sabes cómo colocarte?» + día uno | Casilla 1 → día 1 |
+| 19–34 | NUEVA «¿No te sale ni el paso suelto?» + día dos | Casilla 2 → día 2 |
+| 34–51 | NUEVA «¿Llegas arriba y se te abren las manos?» + día tres | Casilla 3 → día 3 |
+| 51–57 | Descanso + aviso de menos de un año | como ahora |
+| 57–62 | NUEVA «El día que más te cuesta es el que te toca.» + «Mándaselo al que lleva tres años haciendo los mismos bloques.» | Vuelve al bloque del F0 y pasa el paso |
+
+**Gancho, 3 formas (por dibujar):** A `choque` «Tres años. El mismo bloque.» (recomendada) · B `decision` «¿Por qué te caes?», tres caídas a la vez · C `reto` «¿Hoy qué entrenas?» y se queda en blanco en la puerta del roco.
+pregunta: «¿y por qué no mejora?» · se_responde_s: 9 (después tira «¿cuál es la mía?» hasta el 57) · envio: el amigo que lleva años en el mismo grado.
+**Fuentes nuevas:** 27crags, Tom Randall (Lattice), tres factores limitantes frecuentes; Lattice, «Training tips: working weaknesses». El emparejamiento caída → día es síntesis nuestra: decir «suele», no «siempre».
+**Riesgos:** ~62 s; tema cercano a «6b en el roco» (E77); el tramo del día 3 es el más largo.
+**Predicción:** skip 28–35 % · guardados altos.
