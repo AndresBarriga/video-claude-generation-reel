@@ -1,6 +1,6 @@
 # E139 · El anillo (la mano se abre, el anillo no)
 
-**Estado: puertas 1 y 2 aprobadas (borrador, 24-dic 10:23, con un cambio: sin silicona). Falta la voz de Danny, que manda él en mp3, y el OK del final (puerta 3).** Hoja vigente: `arranque-v2.jpg` (la primera, `arranques.jpg`).
+**Estado: puertas 1 y 2 aprobadas (borrador, 24-dic 10:23, con un cambio: sin silicona). Voz de Danny recibida el 24-dic 10:28; final de 29 s montado y revisado. Falta el OK del final (puerta 3).** Hoja vigente: `arranque-v2.jpg` (la primera, `arranques.jpg`).
 OK de Andrés (puerta 1): 2026-12-23 17:23 («Sí, hazlo»)
 
 ## Opinión
@@ -128,6 +128,7 @@ Descartado: meter más las dos últimas falanges. Desde arriba el dedo parecía 
 - 24-dic 09:25: el F0 «debería ser mejor, ahora se ve una presa falsa»; ¿cómo se engancha de verdad un anillo? «Seguro que no es un cazo con una extensión rara en forma de pinza». **Tampoco es el OK.** Rehecho con un cazo real.
 - 24-dic 09:45: **«Ok»** al arranque con el cazo real y al texto → rehacer el vídeo entero, sin voz. «Intenta no abusar del 3D, por favor, que se pierde un poco la identidad» → **cero 3D**, también en los rayos X; el cazo y las presas, en tonos planos, sin degradados.
 - 24-dic 10:23, sobre el borrador en 2D: **«Medio flojo, pero ok. Dame la voz y te mando mp3»** → OK de la puerta 2. «Recomendar un anillo de silicona no tiene sentido; para mí sería siempre: escala sin anillo» → fuera la silicona; el texto queda en 95 palabras.
+- 24-dic 10:28: manda el mp3 de Danny. En el final, tras el revisor, el gancho pasa de cinco planos a cuatro (fuera el de frente del s 3).
 - La voz de Danny la pasa él (no pedirla por API).
 - Se trabaja en `video/E139`; a `main`, no.
 - 23-dic 16:57: «termina» = acabar la propuesta. **No es el OK de la puerta 1.**

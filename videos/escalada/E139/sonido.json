@@ -49,16 +49,17 @@
    "nombre": "zas",
    "inicio": {
     "escena": "gancho",
-    "palabra": "el",
+    "palabra": "anillo",
     "mas": -0.07
    },
-   "volumen": 0.5
+   "volumen": 0.35
   },
   {
    "nombre": "viento",
    "inicio": {
     "escena": "gancho",
-    "palabra": "el"
+    "palabra": "quedas",
+    "mas": -0.12
    },
    "volumen": 0.35,
    "duracion": 0.9,
@@ -71,26 +72,27 @@
    "nombre": "golpe",
    "inicio": {
     "escena": "gancho",
-    "palabra": "caer.",
-    "mas": -0.1
+    "palabra": "anillo",
+    "mas": 0.05
    },
-   "volumen": 0.55,
+   "volumen": 0.4,
    "duracion": 0.7
   },
   {
    "nombre": "clic",
    "inicio": {
     "escena": "gancho",
-    "palabra": "caer.",
-    "mas": -0.08
+    "palabra": "anillo",
+    "mas": 0.05
    },
-   "volumen": 0.8
+   "volumen": 0.5
   },
   {
    "nombre": "crujido",
    "inicio": {
     "escena": "gancho",
-    "palabra": "caer."
+    "palabra": "al",
+    "mas": 0
    },
    "volumen": 0.4,
    "duracion": 0.5,

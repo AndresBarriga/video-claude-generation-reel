@@ -23,5 +23,6 @@
 
 ## Anillos y escalada (E139, propuesta, 23-dic)
 - **Regla:** siempre sin anillo. No recomendar los de silicona (Andrés, 24-dic). **Por qué:** al agarrar, la carga va por tendones y hueso; un anillo enganchado tira de la piel, y ahí está el pico de fuerza (Kupfer 1999). El Club Alpino Alemán pide quitárselos en el rocódromo.
+- **Cómo se engancha:** el anillo sobresale por la palma y queda detrás del labio del cazo; si la mano se abre, topa por dentro (como en una valla o un aro de baloncesto). Deducción propia más relatos de foro sin verificar (UKClimbing 609504, Mountain Project 118634700).
 - **Cifras, siempre con su rango:** amputación en dedos de cadáver, 154 N de media, de 36 a 346 (Kupfer 1999, *J Hand Surg Am* 24:1249); metal, 495 N de media en otro montaje (Jewett 2021, *J Hand Surg Am* 46:1030.e1); silicona, 53 N, y 99,9 con el puño cerrado: se rompe el anillo.
 - **Ojo:** no hay casos publicados (buscado el 23-dic) de dedo perdido por un anillo enganchado en una presa; solo sustos en foros. Es una lesión rara. No decir «pasa mucho» ni «bastan 16 kilos» a secas.
