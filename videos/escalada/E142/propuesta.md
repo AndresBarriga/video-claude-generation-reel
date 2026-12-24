@@ -60,6 +60,7 @@ Skip 32–37 % (Test del canto 35,7; Físico 38,6) · 100–200 seguidores a 7 d
 - 24-dic 09:23 · El parecido con el Test del canto no importa: lo planea para dentro de 2–3 semanas. Pide tres frases enlazadas que se van resolviendo.
 - 24-dic 09:35 · «Dale» a subir la propuesta y montar el borrador sin voz.
 - 24-dic 09:30 · «Las pegas no son pegas. Está bien, dale» (molde «no es X» y que no siempre falte descanso).
+- 24-dic 09:47 · Borrador: «no está mal», «me gustan mucho las ilustraciones», pero le ve menos gancho y no es lo que quería al principio, que era «haz esta rutina». Propone dejarlo como dos vídeos separados; este, como está casi producido, le da casi igual. Falta su OK explícito a la voz.
 
 ## Contexto para quien produzca
 - Estilo: personajes del kit, 2D con volumen (luz, sombra, madera). Nada de cuerpos en 3D.
