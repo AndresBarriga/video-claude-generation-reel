@@ -34,7 +34,7 @@ export const Caidas: React.FC<P> = ({ pal, d }) => {
     const c = mezclaCam(mezclaCam(mezclaCam(cam(17, 29, [-2.6, 8.2, 0]), cam(17, 26, [-2.3 + sh, -4.4 + sh, 0]), sv(tr(u, SUELTA + 1, 2))), cam(15, 16.6, [-2.35, -3.0, 0]), z), cam(13, 12.6, [-2.1, -1.75, 0]), z2), x = SUB.x - 0.45 * sv(tr(u, SUELTA, SUELTA + 7)) + 0.7 * sv(tr(u, -7, 1)) + 0.75 * pen, e = proy(engancheEn(3.5 * pen * k), c);
     const a0 = mix(mix(POSES.sube, CAE, sv(tr(u, SUELTA - 2, SUELTA + 5))), CUELGA, k), libre = { ...a0, torso: a0.torso - 4 * pen, brazoA: [a0.brazoA[0] + 6 * pt, a0.brazoA[1] + 14 * pt], brazoB: [a0.brazoB[0] - 9 * pt, a0.brazoB[1] - 14 * pt], piernaA: [a0.piernaA[0] + 10 * pt, a0.piernaA[1] + 14 * pt], piernaB: [a0.piernaB[0] - 12 * pt, a0.piernaB[1] - 16 * pt] } as any, tb = pared ? 0.1 * Math.sin(f * 1.9) * va : 0;
     const P1: [number, number] = [-0.95 - 0.5 * va, Y0 - 2 - 1.5 * va], P2: [number, number] = [-0.9, Y0 - 4.3], pose: Pose = pared ? { a: POSES.sube, A: [-0.2, Y0 + 9.2 + tb], B: [-0.15, Y0 + 5.7], altaA: true, altaB: true, pA: P1, pB: P2 } : { a: libre, cierraA: 0, cierraB: 0 }, pie = proy([-0.6, Y0 - 2.5, 0], c);
-    return <Toma o={{ cam: c, roca: { labio: true }, tornillo: {}, chapa: { giro: 0 }, cinta: true, pend: 3.5 * pen * k }} v={u > 9 ? ventana(c, 0.92 * sv(tr(u, 9, 19)), 0.28) : undefined} d={-60 - 6 * Math.max(0, Math.min(g, 34))}>
+    return <Toma o={{ cam: c, roca: { labio: "desplome" }, tornillo: {}, chapa: { giro: 0 }, cinta: true, pend: 3.5 * pen * k }} v={u > 9 ? ventana(c, 0.92 * sv(tr(u, 9, 19)), 0.28) : undefined} d={-60 - 6 * Math.max(0, Math.min(g, 34))}>
       <Trazo d={`M${e.x} ${e.y} C${e.x - 14} ${e.y + 300} ${e.x - 90} ${e.y + 700} ${e.x - 70} 2000`} w={e.m * 0.115} c={NAR} />
       {[[-0.95, Y0 - 2], P2].map((q, i) => { const w1 = proy([q[0] + 0.72, q[1] - 0.6, 0], c); return <Repisa key={i} x={w1.x} y={w1.y} k={w1.m * 0.62} />; })}
       <Lara cam={c} x={x} y={y + tb * 0.4} pose={pose} delante={u < 0} cara="miedo" mira={pared && va < 0.2 ? [-0.2, 16] : [-0.2, -1]} cuerda={(q, m) => ten > 0.1 ? `M${e.x} ${e.y} L${q.x} ${q.y}` : `M${e.x} ${e.y} C${e.x - m * 0.4} ${e.y + m * 3.4} ${q.x + m * 0.6} ${q.y + m * 2.6} ${q.x} ${q.y}`} />
@@ -48,7 +48,7 @@ export const Caidas: React.FC<P> = ({ pal, d }) => {
     // los seis entran por arriba de uno en uno, cayendo sin parar y cada vez más deprisa, y tiran a la vez
     const u = f - ti, golpe = u >= 0 ? Math.exp(-u / 4) : 0, sh = golpe * 0.5 * Math.sin(u * 2.7), c = cam(12, 53 - 3 * sv(tr(f, ti, ti + 6)), [0.2 + sh, -9.4 + sh * 0.7, 0]), e = proy(ENGANCHE, c), M = e.m;
     const cuenta = u < 0 ? 0 : Math.round((2400 * sv(tr(f, ti - 1, ti + 4))) / 100) * 100;
-    return <Toma o={{ cam: c, roca: { labio: true }, tornillo: {}, chapa: { giro: 0 }, cinta: true }} d={-150 - 1.2 * (f - n) - (u > -5 ? 9 * Math.min(5, u + 5) : 0)}>
+    return <Toma o={{ cam: c, roca: { labio: "cueva" }, tornillo: {}, chapa: { giro: 0 }, cinta: true }} d={-150 - 1.2 * (f - n) - (u > -5 ? 9 * Math.min(5, u + 5) : 0)}>
       {u >= -2 && SEIS.map((s, i) => <path key={i} d={`M${e.x} ${e.y} L${e.x + (i - 2.5) * 9} 2000`} stroke={s.col} strokeWidth={6} />)}
       {SEIS.map((s, i) => {
         const t = Math.max(0, -u), p = u >= 0 ? 1.7 * Math.sin(Math.min(1, u / 4) * Math.PI / 2) - 0.12 * Math.max(0, u - 4) : 0, k = sv(tr(f, ti - 4, ti + 3));

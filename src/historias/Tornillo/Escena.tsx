@@ -3,7 +3,7 @@ import React, { useLayoutEffect, useRef, useState } from "react";
 import { continueRender, delayRender, staticFile } from "remotion";
 import { dibuja, prepara } from "./escena3d";
 export type Cam = { pos: number[]; mira: number[]; fov?: number; roll?: number };
-export type O = { cam: Cam; roca?: { zc?: number; labio?: boolean; cerca?: boolean; dentro?: boolean; atras?: number; /** puntos [y, z] donde la pared es lisa */ pts?: number[][]; /** 0–1: roca más oscura, para que destaque el metal */ tono?: number } | null; prueba?: any[]; tornillo?: any; chapa?: any; cinta?: boolean; /** giro de la cinta en grados (0 = hacia −y) */ pend?: number; mueve?: number[]; escala?: number; mano?: any };
+export type O = { cam: Cam; roca?: { zc?: number; labio?: boolean | "desplome" | "cueva"; cerca?: boolean; dentro?: boolean; atras?: number; /** puntos [y, z] donde la pared es lisa */ pts?: number[][]; /** 0–1: roca más oscura, para que destaque el metal */ tono?: number } | null; prueba?: any[]; tornillo?: any; chapa?: any; cinta?: boolean; /** giro de la cinta en grados (0 = hacia −y) */ pend?: number; mueve?: number[]; escala?: number; mano?: any };
 export type Ventana = { x: number; y: number; r: number; fantasma?: number; borde?: number };
 const cont = (c: CanvasRenderingContext2D, v: Ventana) => { c.beginPath(); for (let i = 0; i <= 90; i++) { const a = (i / 90) * Math.PI * 2, r = v.r * (1 + 0.045 * Math.sin(a * 3 + 1) + 0.035 * Math.sin(a * 7 + 2) + 0.02 * Math.sin(a * 13)); c[i ? "lineTo" : "moveTo"](v.x + Math.cos(a) * r, v.y + Math.sin(a) * r); } c.closePath(); };
 export const Escena: React.FC<{ o: O; ventana?: Ventana }> = ({ o, ventana: v }) => {

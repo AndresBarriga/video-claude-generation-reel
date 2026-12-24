@@ -19,11 +19,15 @@ export const prepara = async (url) => listo ??= (async () => {
 })();
 const mz = (a, b, t) => "#" + new THREE.Color(a).lerp(new THREE.Color(b), t).getHexString();
 const ss = (a, b, t) => { t = Math.min(1, Math.max(0, (t - a) / (b - a))); return t * t * (3 - 2 * t); };
-/** Perfil de la pared (x, y): recta, o con el labio de un techo 25 cm por debajo del tornillo. */
+/** Perfil de la pared (x, y): recta; `labio` = un techo 25 cm por debajo del tornillo; «desplome» = la pared sigue hacia abajo y se mete hacia dentro
+ *  (quien cae queda en el aire, pero la roca nunca acaba); «cueva» = techo grande que al fondo vuelve a ser pared hasta abajo. */
 const perfil = (labio, paso) => {
-  const P = [], Y1 = labio ? 34 : 16; const Y0 = labio ? -2.2 : -60;
+  const P = [], Y1 = labio ? 34 : 16; const Y0 = labio === true || labio === "cueva" ? -2.2 : labio ? -1.4 : -60;
   for (let y = Y1; y > Y0; y -= paso) P.push([0, y, -1, 0]);
-  if (labio) { for (let i = 0; i <= 8; i++) { const a = (i / 8) * Math.PI / 2; P.push([0.5 - 0.5 * Math.cos(a), -2.2 - 0.5 * Math.sin(a), -Math.cos(a), -Math.sin(a)]); } for (let x = 0.5 + paso; x < 16; x += paso) P.push([x, -2.7 - x * 0.05, 0, -1]); }
+  if (labio === "desplome") for (let y = Y0; y > -46; y -= paso) { const d = Y0 - y, x = 3.4 * (1 - Math.exp(-d / 6.5)) * ss(0, 2.2, d), m = Math.min(0.75, (3.4 / 6.5) * Math.exp(-d / 6.5) * ss(0, 2.2, d)), n = Math.hypot(1, m); P.push([x, y, -1 / n, -m / n]); }
+  else if (labio) { for (let i = 0; i <= 8; i++) { const a = (i / 8) * Math.PI / 2; P.push([0.5 - 0.5 * Math.cos(a), -2.2 - 0.5 * Math.sin(a), -Math.cos(a), -Math.sin(a)]); }
+    if (labio !== "cueva") for (let x = 0.5 + paso; x < 16; x += paso) P.push([x, -2.7 - x * 0.05, 0, -1]);
+    else { const xc = 8.2, R = 3.6, yb = (x) => -2.7 - (x - 0.5) * 0.16; for (let x = 0.5 + paso; x < xc; x += paso) P.push([x, yb(x), -0.16, -0.987]); const n = Math.round((R * Math.PI / 2) / paso); for (let i = 0; i <= n; i++) { const a = (i / n) * Math.PI / 2; P.push([xc + R * Math.sin(a), yb(xc) - R * (1 - Math.cos(a)), -Math.sin(a), -Math.cos(a)]); } for (let y = yb(xc) - R - paso; y > -46; y -= paso) P.push([xc + R, y, -1, 0]); } }
   return P;
 };
 const relieve = (s, z, y, x, cerca, pts) => { const q = 0.55, d = pts ? Math.min(...pts.map(([a, b]) => Math.hypot(y - a, z - b))) : Math.hypot(y, z), k = pts ? 0.8 * ss(0.32, 0.95, d) : ss(0.55, 1.5, d); const bl = Math.floor(noise(s * q + 3, z * q * 1.3 + 9, 2.5) * 5) / 5; return k * ((bl - 0.45) * 0.55 + (fbm(s * 0.9, z * 0.9, 5) - 0.5) * 0.5) + (fbm(s * 5, z * 5, 8) - 0.5) * (cerca ? 0.05 : 0.03) * ss(0.3, 0.7, d); };
@@ -131,7 +135,7 @@ export const dibuja = (o) => {
   if (o.roca?.dentro) { const h = M(new THREE.PlaneGeometry(0.63, 0.128), "#5B4A36", 3); h.position.set(0.315, 0, 0.004); g.add(h); }
   if (o.tornillo) { const t = tornillo(o.tornillo); if (o.tornillo.pos) { t.position.set(...o.tornillo.pos); t.rotation.set(...(o.tornillo.rot ?? [0, 0, 0]).map((v) => v * G)); } g.add(t); } if (o.chapa) g.add(chapa(o.chapa.giro, o.chapa.hueco, o.chapa.cae, o.chapa.oxido, o.chapa.claro)); if (o.prueba) o.prueba.forEach((q, i) => g.add(seguro(q, i))); if (o.cinta) g.add(cinta(o.pend)); if (o.mueve) g.position.set(...o.mueve); if (o.mano) ponMano(g, o.mano, o.mano.piel ?? "#C98F66", o.mano.manga ?? "#C8453B");
   s.traverse((m) => { if (m.isMesh) m.castShadow = m.receiveShadow = true; });
-  const cerca = o.roca ? o.roca.cerca : (o.escala ?? 1), e = o.prueba ? 4.6 : cerca ? 3.4 : 13, K = cerca ? 1.4 : 4; s.add(new THREE.AmbientLight("#cfd8ff", 1.05)); const l = new THREE.DirectionalLight("#fff1dc", 2.4); l.position.set(-3.4 * K, 5.2 * K, 6.4 * K); l.castShadow = true; l.shadow.mapSize.set(2048, 2048); Object.assign(l.shadow.camera, { left: -e, right: e, top: e, bottom: -e, near: 0.5, far: 60 }); l.shadow.radius = 2; l.shadow.bias = -0.0006; l.shadow.normalBias = cerca ? 0.008 : 0.03; s.add(l);
+  const cerca = o.roca ? o.roca.cerca : (o.escala ?? 1), alta = typeof o.roca?.labio === "string" /* la pared baja mucho: la sombra tiene que llegar */, e = o.prueba ? 4.6 : cerca ? 3.4 : alta ? 28 : 13, K = cerca ? 1.4 : 4; s.add(new THREE.AmbientLight("#cfd8ff", 1.05)); const l = new THREE.DirectionalLight("#fff1dc", 2.4); l.position.set(-3.4 * K, 5.2 * K, 6.4 * K); l.castShadow = true; l.shadow.mapSize.set(alta ? 4096 : 2048, alta ? 4096 : 2048); Object.assign(l.shadow.camera, { left: -e, right: e, top: e, bottom: -e, near: alta ? -30 : 0.5, far: alta ? 90 : 60 }); l.shadow.radius = 2; l.shadow.bias = -0.0006; l.shadow.normalBias = cerca ? 0.008 : 0.03; s.add(l);
   const C = camara(o.cam), dist = V(o.cam.pos).distanceTo(V(o.cam.mira)); r.setClearColor(0, 0); r.setRenderTarget(t1); r.clear(); r.render(s, C);
   const cm = []; s.traverse((m) => { if (!m.isMesh) return; const x = new THREE.ShaderMaterial({ side: 2, uniforms: { id: { value: m.userData.id || 2 } }, vertexShader: "varying vec3 n;void main(){n=normalize(normalMatrix*normal);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}", fragmentShader: "varying vec3 n;uniform float id;void main(){gl_FragColor=vec4(normalize(n),id);}" }); m.material.dispose(); m.material = x; cm.push(x); });
   r.setRenderTarget(t2); r.clear(); r.render(s, C);
