@@ -1,0 +1,41 @@
+// E140 · tres escenas de la hoja: las tres cuerdas a pie de vía, el armario y la cuerda en tensión de cerca.
+import React from "react";
+import { fuenteTexto } from "../../tema";
+import { formaMosq } from "../../piezas/kit/Cuerda";
+import { Cap, ELLA, posar, type Cam, type V } from "../Vertigo/mundo";
+import { AM, Cartel, Gente, type K, Madeja, NAR, NARS, Soga3, T } from "./piezas";
+const DAT: { n: string; tam: number; pie: string; ano?: string }[] = [{ n: "MUCHAS", tam: 80, pie: "CAÍDAS" }, { n: "1", tam: 300, pie: "CAÍDA" }, { n: "0", tam: 300, pie: "CAÍDAS", ano: "2014" }];
+/** Tres cabos con su etiqueta; detrás, ella de frente y de espaldas a la pared. Va a por la nueva (`mira`: se queda con la duda). */
+export const TresCuerdas: React.FC<{ c: K; cam: Cam; mira?: boolean }> = ({ c, cam, mira }) => {
+  const X = [-0.47, 0, 0.47], Z = 1.23, P: V = [-0.04, 1.0, 0.93], AG: V = [0.462, 1.95, Z], h = (x: number, y: number, z: number): V => [P[0] + x, P[1] + y, P[2] + z];
+  const soga = (i: number) => <Soga3 key={i} c={c} r={0.019} pts={Array.from({ length: 24 }, (_, j) => { const t = j / 23, b = (mira ? -0.02 : i === 2 ? 0 : 0.02) * (3 - i); return [X[i] + b * t * t + Math.sin(t * 5 + i) * 0.008, 4.6 - t * (i === 2 && !mira ? 2.8 : 2.32), Z] as V; })} />;
+  const figura = <g><ellipse cx={c.p(h(0.1, 0.2, -0.6)).x} cy={c.p(h(0, 0.15, -0.6)).y} rx={170} ry={360} fill="#0A0F18" opacity={0.28} filter="url(#et-b)" />
+    <Cap c={c} a={h(0, 0.76, -0.07)} b={h(-0.1, 0.34, -0.08)} ra={0.15} rb={0.075} col={ELLA.pelo} som={T} /><Cap c={c} a={h(0, 0.76, -0.07)} b={h(0.12, 0.38, -0.08)} ra={0.15} rb={0.07} col={ELLA.pelo} />
+    <Gente cam={cam} o={P} g={mira ? "miedo" : "normal"} ojos={mira ? [0, -0.06] : [0.05, -0.08]} p={posar(mira ? { mD: [0.32, 0.5, 0.36], mI: [-0.32, 0.5, 0.36], pD: [0.17, -0.88, 0], pI: [-0.17, -0.88, 0], cara: [-0.1, 0.2, 0.97], codoD: [0.8, -0.8, 0.1], codoI: [-0.8, -0.8, 0.1], rodD: [0.2, 0, -1], rodI: [-0.2, 0, -1] } : { mD: [AG[0] - P[0], AG[1] - P[1], AG[2] - P[2]], mI: [-0.27, 0.05, 0.1], pD: [0.17, -0.88, 0], pI: [-0.17, -0.88, 0], cara: [0.34, 0.3, 0.89], codoD: [0.8, -0.7, 0.1], codoI: [-0.9, -0.1, -0.2], rodD: [0.2, 0, -1], rodI: [-0.2, 0, -1] })} />
+    {[-1, 1].map((s) => <Cap key={s} c={c} a={h(0.04 * s, -0.13, 0.13)} b={h(0.17 * s, -0.17, 0.08)} ra={0.03} rb={0.03} col={ELLA.arnes} som="#1D6F69" />)}<Cap c={c} a={h(0, 0.06, 0.17)} b={h(0, -0.09, 0.17)} ra={0.026} rb={0.026} col={T} /><Cap c={c} a={h(0, 0.05, 0.18)} b={h(0, -0.08, 0.18)} ra={0.017} rb={0.017} col="#E8E3D6" /></g>;
+  const q = c.p(AG);
+  return <g>{figura}{[0, 1, 2].map(soga)}
+    {!mira && <g transform={`translate(${q.x} ${q.y})`}><rect x={-46} y={-34} width={74} height={70} rx={28} fill="#D9A57C" />{[-24, -7, 10, 26].map((y) => <path key={y} d={`M-24 ${y} H34`} stroke="#D9A57C" strokeWidth={18} strokeLinecap="round" />)}{[-15.5, 1.5, 18].map((y) => <path key={y} d={`M0 ${y} H36`} stroke="#B6835C" strokeWidth={4} strokeLinecap="round" />)}</g>}
+    {X.map((x, i) => { const z = c.p([x, 2.83, Z]); return <Cartel key={i} x={z.x + (i - 1) * 4} y={z.y} s={0.7} rot={[-4, 2, 5][i] * (mira ? -0.6 : 1)} cab={`CUERDA ${i + 1}`} {...DAT[i]} />; })}
+  </g>;
+};
+const caja = (x: number, y: number, w: number, h: number, a: string, b: string, t?: string) => <g><rect x={x} y={y} width={w} height={h} rx={10} fill={a} stroke={T} strokeWidth={11} /><path d={`M${x + w * 0.72} ${y + 8} h${w * 0.28 - 8} v${h - 16} h${-w * 0.28 + 8} Z`} fill={b} opacity={0.7} /><path d={`M${x + w * 0.4} ${y + 6} v${h * 0.3} h${w * 0.18} v${-h * 0.3}`} fill="#E9DCC0" stroke={T} strokeWidth={6} />{t && <text x={x + w * 0.36} y={y + h * 0.76} textAnchor="middle" fontFamily={fuenteTexto} fontWeight={700} fontSize={46} fill={T} opacity={0.75}>{t}</text>}</g>;
+/** La cuerda sin estrenar, en el armario de los trastos. La telaraña y el año son la pista. */
+export const Armario: React.FC = () => (
+  <g><defs><linearGradient id="et-ar" x2="0" y2="1"><stop stopColor="#6C5A7C" /><stop offset="1" stopColor="#3C3350" /></linearGradient><radialGradient id="et-lu" cx=".5" cy=".5" r=".6"><stop stopColor="#FFE2B0" stopOpacity=".55" /><stop offset="1" stopColor="#FFE2B0" stopOpacity="0" /></radialGradient></defs>
+    <rect width={1080} height={1920} fill="url(#et-ar)" />{[120, 330, 540, 750, 960].map((x) => <path key={x} d={`M${x} 0 V1920`} stroke="#2B2440" strokeWidth={7} opacity={0.45} />)}<ellipse cx={540} cy={1020} rx={620} ry={620} fill="url(#et-lu)" />
+    {[640, 1420].map((y) => <g key={y}><rect y={y + 40} width={1080} height={60} fill="#1D1730" opacity={0.5} /><rect y={y} width={1080} height={44} fill="#C49A6C" stroke={T} strokeWidth={10} /><rect y={y + 24} width={1080} height={16} fill="#8E6A46" /></g>)}
+    {caja(40, 420, 300, 215, "#C9A36F", "#9A7748")}{caja(760, 470, 280, 165, "#8FA9C4", "#64809E")}
+    <g transform="translate(560 640)"><path d="M-130 -8 Q-140 -160 0 -168 Q140 -160 130 -8 Z" fill="#E2B33A" stroke={T} strokeWidth={12} /><path d="M50 -158 Q132 -140 122 -14 H66 Q84 -90 50 -158 Z" fill="#A97F1F" opacity={0.7} />{[-62, -20, 24].map((x) => <path key={x} d={`M${x} -138 q8 26 4 52`} stroke={T} strokeWidth={9} strokeLinecap="round" opacity={0.6} />)}<path d="M-142 -8 H142" stroke={T} strokeWidth={20} strokeLinecap="round" /></g>
+    {caja(30, 1170, 230, 245, "#C9A36F", "#9A7748")}{caja(120, 1640, 380, 300, "#8FA9C4", "#64809E")}{caja(600, 1580, 330, 360, "#C9A36F", "#9A7748")}
+    <ellipse cx={560} cy={1418} rx={250} ry={22} fill="#1D1730" opacity={0.55} /><Madeja x={540} y={930} l={450} ab={150} w={30} n={8} />
+    <Cartel x={770} y={960} s={0.86} rot={8} n="0" pie="CAÍDAS" cab="CUERDA 3" ano="2014" hilo={{ x: 590, y: 1000 }} />
+    <g stroke="#EFE9F6" strokeWidth={4.5} fill="none" opacity={0.75} strokeLinecap="round">{[8, 30, 54, 78].map((a) => <path key={a} d={`M0 740 L${Math.cos((a * Math.PI) / 180) * 330} ${740 + Math.sin((a * Math.PI) / 180) * 330}`} />)}{[90, 165, 240, 310].map((r) => <path key={r} d={[8, 30, 54, 78].map((a, i) => { const x = Math.cos((a * Math.PI) / 180) * r, y = 740 + Math.sin((a * Math.PI) / 180) * r, m = ((a - 12) * Math.PI) / 180; return i ? `Q${Math.cos(m) * r * 0.86} ${740 + Math.sin(m) * r * 0.86} ${x} ${y}` : `M${x} ${y}`; }).join(" ")} />)}</g></g>);
+/** La octava caída, de cerca: la cuerda corre por el mosquetón y se tensa. No se rompe: se congela justo antes de saberlo. */
+export const Tension: React.FC = () => {
+  const atras = "M372 1980 C410 1740 462 1480 494 1290 Q504 1222 538 1214", del = "M538 1214 Q586 1220 602 1290 C640 1500 706 1760 742 1980", tr = (d: string) => <g fill="none" strokeLinecap="round"><path d={d} stroke={T} strokeWidth={104} /><path d={d} stroke={NARS} strokeWidth={82} /><path d={d} stroke={NAR} strokeWidth={62} /><path d={d} stroke="#B8460E" strokeWidth={62} strokeDasharray="7 40" opacity={0.75} /><path d={d} stroke="#FFC29A" strokeWidth={11} strokeDasharray="30 34" transform="translate(-14 0)" /></g>;
+  return <g><g transform="translate(548 610)"><path d="M-84 -60 H84 V70 Q84 110 44 110 H-44 Q-84 110 -84 70 Z" fill="#0A0F18" opacity={0.35} transform="translate(24 28)" /><path d="M-84 -60 H84 V70 Q84 110 44 110 H-44 Q-84 110 -84 70 Z" fill="#C6CFD9" stroke={T} strokeWidth={14} /><circle cy={-10} r={34} fill="#8793A2" stroke={T} strokeWidth={11} /><path d="M-17 -10 L-8 -26 H8 L17 -10 L8 6 H-8 Z" fill="#5B6470" /></g>
+    <g transform="translate(548 722) scale(.95)">{formaMosq(0, "der")}</g><path d="M546 800 L542 930" stroke={T} strokeWidth={104} strokeLinecap="round" /><path d="M546 800 L542 930" stroke="#3D7FD0" strokeWidth={80} strokeLinecap="round" />{[-1, 1].map((s) => <path key={s} d={`M${546 + s * 26} 800 L${542 + s * 26} 930`} stroke="#fff" strokeWidth={5} strokeDasharray="13 11" opacity={0.7} />)}
+    {tr(atras)}<g transform="translate(540 1078) scale(1.95)">{formaMosq(0, "izq")}</g><path d="M546 800 L542 902" stroke={T} strokeWidth={104} strokeLinecap="round" /><path d="M546 800 L542 902" stroke="#3D7FD0" strokeWidth={80} strokeLinecap="round" />{tr(del)}
+    <g stroke={AM} strokeWidth={17} strokeLinecap="round">{[[236, 1170, 318, 1204], [214, 1310, 306, 1306], [848, 1170, 766, 1204], [870, 1310, 778, 1306]].map((q, i) => <path key={i} d={`M${q[0]} ${q[1]} L${q[2]} ${q[3]}`} />)}</g></g>;
+};

@@ -8,10 +8,11 @@ const norm = (w: string) => w.toLowerCase().normalize("NFD").replace(/[\u0300-\u
 
 /** Formato fijo (19-nov, docs/evidencia/formato.md): arriba, 2–5 palabras que aparecen al decirse; lo dicho en gris,
  *  la palabra que suena en blanco; las palabras CLAVE (lista `claves`) en un recuadro con tiradores. */
-const Arriba: React.FC<{ palabras: Palabra[]; claves: string[]; t: number }> = ({ palabras, claves, t }) => {
+const Arriba: React.FC<{ palabras: Palabra[]; claves: string[]; t: number; maxLetras?: number }> = ({ palabras, claves, t, maxLetras = Infinity }) => {
   const grupos: Palabra[][] = [];
   let actual: Palabra[] = [];
   for (const p of palabras) {
+    if (actual.length && [...actual, p].map((x) => x.w).join(" ").length > maxLetras) { grupos.push(actual); actual = []; }
     actual.push(p);
     if (actual.length >= 5 || /[.!?¿¡:,]$/.test(p.w)) { grupos.push(actual); actual = []; }
   }
@@ -36,11 +37,11 @@ const Arriba: React.FC<{ palabras: Palabra[]; claves: string[]; t: number }> = (
   );
 };
 
-export const Subtitulos: React.FC<{ palabras: Palabra[]; acento: string; estilo?: "caja" | "contorno" | "arriba"; claves?: string[] }> = ({ palabras, acento, estilo = "caja", claves = [] }) => {
+export const Subtitulos: React.FC<{ palabras: Palabra[]; acento: string; estilo?: "caja" | "contorno" | "arriba"; claves?: string[]; /** corta el grupo antes de pasar de estas letras (evita una palabra suelta en la 2.ª línea) */ maxLetras?: number }> = ({ palabras, acento, estilo = "caja", claves = [], maxLetras }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
-  if (estilo === "arriba") return <Arriba palabras={palabras} claves={claves} t={t} />;
+  if (estilo === "arriba") return <Arriba palabras={palabras} claves={claves} t={t} maxLetras={maxLetras} />;
 
   // Agrupar en bloques de hasta 4 palabras (o corta en signos de puntuación)
   const grupos: Palabra[][] = [];
