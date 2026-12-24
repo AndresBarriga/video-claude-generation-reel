@@ -96,3 +96,6 @@ _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ign
 | 2026-12-23 | E140 ¿Siete caídas y a la basura? | propuesta v1 | F0 de C: de espaldas, quieta, tres etiquetas que leer | (oblig.) F0 de frente y en acción; que las caídas normales no parezcan gratis → aplicadas; prefiere A |
 | 2026-12-24 | E140 ¿Esto es trampa? | propuesta v1 | en el s 0 apenas se veía el vacío; «clac» en el s 5 | (oblig.) «un paso más, si lo ves seguro», no «sube»; orden 1-2-3 al cambiar la cinta → aplicadas |
 | 2026-12-24 | E140 ¿Esto es trampa? | propuesta v2 (2D) | la altura del F0 apenas se nota | (oblig.) decir y enseñar «pasas la cuerda» tras enganchar la larga → aplicada |
+| 2026-12-24 | E142 Te faltan dos minutos | propuesta | F0: la mano que suelta compite con la fila 1–5 | Campus: menores de 18; regleta: sin soltarse, calentar, dolor |
+| 2026-12-24 | E143 Cinco, cuatro, tres | propuesta | F0 se lee como lista; el reto llega tarde | (oblig.) colgadas: margen, agarre sin arqueo completo, parar si duele → aplicadas |
+| 24-dic | E123 Tu semana (v7, arranque B) | propuesta v7 | F0 solo ella escalando; la comparación no se ve | (oblig.) F0 los dos grandes, rótulo entero, «adelantado» → aplicadas |
