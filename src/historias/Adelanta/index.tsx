@@ -25,6 +25,8 @@ export const Adelanta: React.FC<{ datos: Datos }> = ({ datos }) => {
       })}
       <Grano />
       {/* el gancho y el envío llevan su propio texto grande */}
+      {/* sombra suave detrás de los subtítulos: en las paredes claras no se leían */}
+      <Sequence from={Math.round(ini1 * fps)} durationInFrames={Math.max(1, Math.round((fin - ini1) * fps))}><AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(20,27,38,.5) 0%, rgba(20,27,38,.62) 15%, rgba(20,27,38,.5) 20%, rgba(20,27,38,0) 29%)" }} /></Sequence>
       <Subtitulos palabras={datos.palabras.filter((p) => p.start >= ini1 - 0.01 && p.start < fin - 0.01)} acento="#fff" estilo="arriba" claves={datos.escenas.flatMap((e) => e.claves ?? [])} />
     </AbsoluteFill>
   );
