@@ -20,7 +20,7 @@ export const prepara = async (url) => listo ??= (async () => {
 const ss = (a, b, t) => { t = Math.min(1, Math.max(0, (t - a) / (b - a))); return t * t * (3 - 2 * t); };
 /** Perfil de la pared (x, y): recta, o con el labio de un techo 25 cm por debajo del tornillo. */
 const perfil = (labio, paso) => {
-  const P = [], Y1 = 16; const Y0 = labio ? -2.2 : -60;
+  const P = [], Y1 = labio ? 34 : 16; const Y0 = labio ? -2.2 : -60;
   for (let y = Y1; y > Y0; y -= paso) P.push([0, y, -1, 0]);
   if (labio) { for (let i = 0; i <= 8; i++) { const a = (i / 8) * Math.PI / 2; P.push([0.5 - 0.5 * Math.cos(a), -2.2 - 0.5 * Math.sin(a), -Math.cos(a), -Math.sin(a)]); } for (let x = 0.5 + paso; x < 16; x += paso) P.push([x, -2.7 - x * 0.05, 0, -1]); }
   return P;

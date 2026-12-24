@@ -20,7 +20,7 @@ Mándaselo a quien siempre dice «eso aguanta» 👇
 
 ## Límites de las cifras
 - 400 kg: unos 4 kN en la chapa en una caída de 2 m con 80 kg (Petzl; la cifra se leyó citada por otra web y cuadra con sumar los dos ramales). Una caída dura llega a unos 6.
-- «Unas seis a la vez»: 25 kN / 4 kN = 6,25. En pantalla, seis pesas de 400 (2.400 kg).
+- «Unas seis a la vez»: 25 kN / 4 kN = 6,25. En pantalla, seis personas que caen y tiran a la vez (2.400 kg, solo en el instante del tirón; colgadas quietas pesarían unos 480).
 - 25 kN es hacia abajo; hacia fuera la norma pide 15. No se dice en el vídeo.
 - DAV 2020: 148 seguros elegidos por dudosos. De los diez peores, cinco por la roca, tres se salieron, dos se partieron. Así están dibujados.
 - El cono y la pieza se abren exagerados para que se vea.
@@ -32,4 +32,4 @@ Predicción: skip 30–38 % · seguidores 1–2,5/1K. No publicarlo a menos de t
 Aplicadas las cuatro: el cono estaba dibujado al revés (ahora es ancho en la punta, entra en la pieza y la abre, en todos los cortes) · la cuerda sale del arnés con su nudo y pasa por delante de las piernas · la tuerca ya no reaparece en «y falta la roca» · los apoyos de los pies son resaltes de roca. Además: el dedo va pegado al canto de la chapa y vuelve a tocarla en el cierre.
 
 ## Técnica
-Render por escenas en dos procesos y unido sin recodificar (~0,7 fotogramas/s por proceso); el sonido, aparte con `soloAudio` en los datos. Efectos propios en `sonido/` (chapa que tabletea, piedra, pesa, trinquete, nudillos en roca maciza y hueca) y música propia sintetizada.
+Render por escenas en dos procesos y unido sin recodificar (~0,7 fotogramas/s por proceso); el sonido, aparte con `soloAudio` en los datos. Efectos propios en `sonido/` (chapa que tabletea, piedra, golpe grave, trinquete, nudillos en roca maciza y hueca) y música propia sintetizada.

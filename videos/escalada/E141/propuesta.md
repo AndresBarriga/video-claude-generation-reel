@@ -39,7 +39,7 @@ Una chapa que gira te está diciendo que la tuerca se ha aflojado. Dentro hay un
 |---|---|---|---|
 | 0–5 gancho | Esto te tiene que parar. Y gira. ¿Se va a salir? Hay que mirar dentro. | Muy cerca: el dedo empuja la chapa y gira, con el vacío al lado → plano general: la última chapa, por debajo de los pies → su cara de susto y otro giro → la roca se abre en un círculo → el tornillo entero | abre 1 |
 | 5–9 dedo | Dentro hay un tornillo. Este mide como tu dedo. | El dedo se pone al lado, a la misma escala; cota de 7 cm | abre 2 |
-| 9–16 caídas | Una caída normal son unos cuatrocientos kilos. La norma le pide aguantar unas seis de esas a la vez. | Ella cae y la cinta se tensa: aparece una pesa de 400 kg colgando de la chapa. Se apilan otras cinco, de una en una, hasta 2.400. Nada de seis personas | tira de 2 |
+| 9–16 caídas | Una caída normal son unos cuatrocientos kilos. La norma le pide aguantar unas seis de esas a la vez. | Ella cae y la cuerda la para: 400 kg en la chapa. Entran otras cinco, de una en una, y **caen y tiran las seis a la vez**: 2.400 kg solo en el tirón. Corte al tornillo por dentro, que ni se mueve (cambiado el 24-dic a petición de Andrés; antes eran pesas apiladas) | tira de 2 |
 | 16–20 abajo | ¿Cómo? Tú tiras hacia abajo. Para salirse, tendría que ir hacia fuera. | Flecha gorda hacia abajo: el tornillo ni se mueve, apoyado en la roca. Un tornillo fantasma sale hacia fuera y se borra | cierra 2, abre 3 |
 | 20–26 techo | ¿Y en un techo? Al apretar la tuerca, este cono abre la pieza, y muerde la roca. | La pared se inclina hasta ser techo y ella tira hacia fuera; muy cerca, el cono entra, la pieza amarilla se abre y salta polvo | cierra 3 |
 | 26–34 tuerca | ¿Y si gira? Suele ser la tuerca, floja. El tornillo sigue dentro, pero si ella se suelta, la chapa va detrás. | Vuelve la chapa del principio: la tuerca baja por la rosca, se ve el hueco, cae, y la chapa se va detrás. Sin nadie colgado | cierra 1, abre 4 |
@@ -51,7 +51,7 @@ Una chapa que gira te está diciendo que la tuerca se ha aflojado. Dentro hay un
 
 ## Las 4 preguntas
 1. **Qué frena el dedo:** una chapa que gira bajo el dedo, con el vacío debajo.
-2. **Segundo gancho:** s 9, seis pesas de 400 kilos colgando de algo que mide como tu dedo; y s 20, el techo.
+2. **Segundo gancho:** s 9, seis personas que caen a la vez sobre algo que mide como tu dedo; y s 20, el techo.
 3. **Qué retiene hasta el final:** si se va a salir (s 28) y qué mirar (s 40).
 4. **Qué sabe ya la gente:** que una chapa que gira da mala espina. No sabe qué hay dentro.
 
@@ -85,7 +85,7 @@ Sin sonido: sí · algo en juego en el s 1: sí · pregunta abierta hasta el s 2
 
 ## Crítico (23-dic)
 1. Obligatorio: en el F0 la chapa era diminuta, el dedo no la tocaba y «chapa» es jerga; la última chapa quedaba donde tapa Instagram. **Aplicado:** abre muy cerca, dice «esto», y el plano general se ha subido.
-2. Obligatorio: seis personas colgando no pesan 2.500 kg. **Aplicado:** pesas de 400 kg.
+2. Obligatorio: seis personas colgando no pesan 2.500 kg. **Aplicado:** pesas de 400 kg. **24-dic:** las pesas no gustaron a Andrés; vuelven las personas, pero cayendo: la cifra sale solo en el tirón, no con ellas colgadas quietas.
 3. Conviene: los 148 seguros del DAV eran dudosos, no al azar. **Aplicado** en voz y pantalla.
 También recomendó cambiar el cierre, casi igual al del Mosquetón. **Aplicado:** «a quien siempre dice: eso aguanta».
 
