@@ -29,3 +29,8 @@
 
 ## Tres gestos para el desplome (E135, 23-dic)
 - Cuanto más se inclina la pared, menos fuerza en los pies y más en las manos (Noé, Quaine y Martin 2001, a 10°). Gestos: brazos estirados entre movimientos (Gripped; Gresham en UKClimbing: sin hundirse en los hombros), cadera girada hacia la pared y pies que tiran como garras (Climber.co.uk). Se suman; ninguno es «de un ángulo». Las fuentes no dicen cuánto peso quitan: no dar porcentajes.
+
+## Fuerza: poco, a tope y descansando (E142, propuesta, 24-dic)
+- Colgadas: 3–5 series de 10 s con 3 min (López-Rivera, vía Lattice). Descanso de 3 min frente a 1 min: más fuerza en 21 hombres de gimnasio, 8 semanas (Schoenfeld 2016); no es un estudio de escalada.
+- Campus: 5 semanas mejoraron el bloque en 16 hombres de 7a+ o más (Stien 2021): no dice nada de niveles más bajos. UIAA: solo veteranos.
+- Plafón: 3–5 movimientos al máximo, minutos entre intentos (Hörst); parar antes de que baje la calidad (Lattice).

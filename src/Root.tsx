@@ -103,6 +103,7 @@ import { HojaRomo } from "./historias/Presas/HojaRomo";
 import { Croquis } from "./historias/Croquis";
 import { HojaAltos, HojaAltosElegido } from "./historias/Altos/Arranques";
 import { HojaRosca } from "./historias/Rosca/Arranques";
+import { HojaCincuenta } from "./historias/Cincuenta/Arranques";
 import { Vertigo } from "./historias/Vertigo";
 import { PortadaVertigo } from "./historias/Vertigo/Portada";
 import { CarruselPierna } from "./carrusel/pierna";
@@ -119,6 +120,7 @@ export const Root: React.FC = () => (
   <Still id="HojaAltosElegido" component={HojaAltosElegido} width={1944} height={764} />
   <Still id="HojaRosca" component={HojaRosca} width={1944} height={2300} />
   <Still id="HojaFriend" component={HojaFriend} width={1944} height={2300} />
+  <Still id="HojaCincuenta" component={HojaCincuenta} width={1944} height={2300} />
   <Still id="HojaGiro" component={HojaGiro} width={2160} height={1606} />
       <Still id="GuiaDib" component={GuiaDib as any} width={1080} height={1300} defaultProps={{ id: "abierta" }} />
   <Still id="CalcoDebug" component={CalcoDebug as any} width={739} height={1600} defaultProps={{ k: 1, mal: true }} />
