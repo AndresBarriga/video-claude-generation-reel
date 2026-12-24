@@ -1,0 +1,22 @@
+// E139 · hoja del gancho aprobado (24-dic): 0, 1, 2, 3 y 5 s, más el texto. Todo en 2D.
+import React from "react";
+import { AbsoluteFill } from "remotion";
+import { fuenteTexto, fuenteTitulo } from "../../tema";
+import { Perfil } from "./Perfil";
+import { T } from "./mundo2d";
+import { type Cam, DeCerca, DeFrente, DeLado, DesdeElCanto, Lienzo } from "./planos";
+const Tit: React.FC<{ t: string[]; col?: string; sub: string; tam?: number }> = ({ t, col = "#FFC83D", sub, tam = 116 }) => <><div style={{ position: "absolute", top: 205, width: 1080, textAlign: "center", fontFamily: fuenteTitulo, fontWeight: 800, fontSize: tam, lineHeight: 1, WebkitTextStroke: `24px ${T}`, paintOrder: "stroke fill" }}>{t.map((x, i) => <div key={i} style={{ color: i === t.length - 1 ? col : "#fff" }}>{x}</div>)}</div><div style={{ position: "absolute", top: 1770, width: 1080, textAlign: "center" }}><span style={{ fontFamily: fuenteTexto, fontWeight: 700, fontSize: 52, color: "#fff", background: "rgba(20,27,38,.88)", borderRadius: 18, padding: "10px 30px" }}>{sub}</span></div></>;
+const CUADROS: { s: string; e: React.ReactNode }[] = [
+  { s: "0 s", e: <><DesdeElCanto /><Tit t={["SE TE ENGANCHA", "EL ANILLO"]} sub="Se te engancha" /></> },
+  { s: "1 s", e: <><DeLado /><Tit t={["SE TE ENGANCHA", "EL ANILLO"]} sub="el anillo" /></> },
+  { s: "2 s", e: <><Lienzo><Perfil tira={0.6} espejo /></Lienzo><Tit t={["SE TE ENGANCHA", "EL ANILLO"]} sub="al caer." /></> },
+  { s: "3 s", e: <><DeFrente /><Tit t={["¿TE QUEDAS", "COLGADO…"]} sub="¿Te quedas colgado…" /></> },
+  { s: "5 s", e: <><DeCerca /><Tit t={["…O PIERDES", "EL DEDO?"]} col="#FF5A4F" sub="…o pierdes el dedo?" /></> },
+];
+const TEXTO: [string, string][] = [["0–5", "Se te engancha el anillo al caer. ¿Te quedas colgado… o pierdes el dedo?"], ["5–12", "En un laboratorio, con dieciséis kilos de media se perdió el dedo. En otro, cedió con cincuenta. Tú pesas más."], ["12–18", "Así que colgado no te quedas: o se sale el anillo, o se rompe la piel, o pierdes el dedo."], ["18–23", "Y eso que, colgado de una mano, ese dedo ya carga unos diecisiete."], ["23–27", "Pero ahí tiran los tendones. El anillo solo tira de la piel."], ["27–29", "Fuera antes de escalar."], ["29–32", "O de silicona: el anillo bueno es el que se rompe."], ["32–36", "Mándaselo a quien acaba de empezar y aún lleva anillo."]];
+export const HojaAnillo2: React.FC = () => <AbsoluteFill style={{ background: "#0E1420" }}>{CUADROS.map(({ s, e }, i) => <div key={i} style={{ position: "absolute", left: 20 + (i % 3) * 640, top: 20 + Math.floor(i / 3) * 1122, width: 620, height: 1102, overflow: "hidden", borderRadius: 22 }}><div style={{ transform: "scale(.5741)", transformOrigin: "0 0", width: 1080, height: 1920, position: "relative" }}>{e}</div><div style={{ position: "absolute", left: 16, top: 16, background: T, color: "#fff", fontFamily: fuenteTitulo, fontWeight: 800, fontSize: 38, padding: "4px 18px", borderRadius: 14 }}>{s}</div></div>)}
+  <div style={{ position: "absolute", left: 1300, top: 1142, width: 620, height: 1102, background: "#18202E", borderRadius: 22, padding: "34px 32px", boxSizing: "border-box", color: "#fff", fontFamily: fuenteTexto }}><div style={{ fontFamily: fuenteTitulo, fontWeight: 800, fontSize: 44, color: "#FFC83D", marginBottom: 20 }}>El texto entero (~36 s)</div>{TEXTO.map(([t, x], i) => <div key={i} style={{ display: "flex", gap: 18, marginBottom: 19 }}><div style={{ width: 86, flex: "none", fontWeight: 700, fontSize: 25, color: "#8FA3BD", paddingTop: 4 }}>{t}</div><div style={{ fontSize: 30.5, lineHeight: 1.25, fontWeight: i === 0 || i === 2 ? 700 : 500, color: i === 0 || i === 2 ? "#FFE3A0" : "#fff" }}>{x}</div></div>)}</div>
+</AbsoluteFill>;
+
+/** Banco de pruebas: --props='{"que":"canto|lado|perfil|frente|cerca","cams":[{…}]}' */
+export const F0Anillo: React.FC<{ que?: string; cams?: Partial<Cam>[] }> = ({ que = "canto", cams = [{}] }) => { const n = cams.length, f = Math.ceil(Math.sqrt(n)), k = 1 / f; return <AbsoluteFill>{cams.map((cam, i) => <div key={i} style={{ position: "absolute", left: (i % f) * 1080 * k, top: Math.floor(i / f) * 1920 * k, width: 1080, height: 1920, transform: `scale(${k})`, transformOrigin: "0 0", overflow: "hidden" }}>{que === "lado" ? <DeLado cam={cam} /> : que === "frente" ? <DeFrente cam={cam} /> : que === "cerca" ? <DeCerca cam={cam} /> : que === "perfil" ? <Lienzo><Perfil tira={0.6} espejo /></Lienzo> : <DesdeElCanto cam={cam} />}</div>)}</AbsoluteFill>; };
