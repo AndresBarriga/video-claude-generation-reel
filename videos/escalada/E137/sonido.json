@@ -541,6 +541,69 @@
     "mas": -0.1
    },
    "volumen": 0.28
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "plus",
+    "palabra": "GriGri",
+    "mas": -0.3
+   },
+   "volumen": 0.3
+  },
+  {
+   "nombre": "bisagra",
+   "inicio": {
+    "escena": "plus",
+    "palabra": "tiras"
+   },
+   "volumen": 0.55,
+   "duracion": 0.7,
+   "fundido": [
+    0.03,
+    0.2
+   ]
+  },
+  {
+   "nombre": "zumbido",
+   "inicio": {
+    "escena": "plus",
+    "palabra": "de",
+    "mas": 0.1
+   },
+   "volumen": 0.55,
+   "duracion": 0.75,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.03
+   ]
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "plus",
+    "palabra": "bloquea.",
+    "mas": -0.05
+   },
+   "volumen": 0.65,
+   "duracion": 0.8
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "plus",
+    "palabra": "bloquea."
+   },
+   "volumen": 0.6
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "bien",
+    "palabra": "Pero"
+   },
+   "volumen": 0.25
   }
  ]
 }

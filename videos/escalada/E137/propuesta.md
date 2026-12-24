@@ -1,6 +1,6 @@
 # E137 · Los últimos cinco metros
 
-**Estado: arranque A aprobado; segundo borrador sin voz (24-dic); falta el OK de Andrés (puerta 2) y la voz de Danny.** Hoja: `arranques.png`.
+**Estado: arranque A aprobado; tercer borrador sin voz (24-dic); falta el OK de Andrés (puerta 2) y la voz de Danny.** Hoja: `arranques.png`.
 
 OK de Andrés (puerta 1): 2026-12-23 (arranque A)
 
@@ -31,7 +31,7 @@ Una mano abre el aparato; la otra frena. La que frena va cerrada en la cuerda ha
 - **Sonido (A):** murmullo de rocódromo y roce suave de la cuerda desde el fotograma 0; en «se escapa», el roce se vuelve zumbido que sube; corte a silencio antes del suelo.
 - **Los 4 fallos (A):** retraso: no, «cinco metros» y se ve el suelo · confusión: no hay jerga · irrelevancia: no, pasa en cada vía · desinterés: no, el peligro está donde nadie mira.
 
-## Guion (≈ 50 s)
+## Guion (≈ 54 s)
 | s | Voz | Pantalla | Bucle |
 |---|---|---|---|
 | 0–6 gancho | Cinco metros. Casi estás abajo… y la cuerda se escapa. ¿Le da tiempo a pararla? | Ella grande, sentada en el arnés, tranquila, con el suelo y quien la baja debajo; la cuerda ya corre → las manos → la cuerda corre → su cara → plano general. Regla de metros 5 → 3 | abre 1 |
@@ -39,9 +39,10 @@ Una mano abre el aparato; la otra frena. La que frena va cerrada en la cuerda ha
 | 12–18 fallo | Ha abierto de más. Y la de abajo iba floja, solo acompañando. | A cámara lenta: el morro pasa de la horizontal (lo normal para bajar) y la cuerda se desliza entre dedos abiertos | cierra 2 |
 | 18–24 segundo | ¿Le da tiempo? Cinco metros de caída son un segundo. Casi nada. | La regla se vacía en tiempo real, un segundo exacto. Corte a negro antes del suelo; solo el sonido | cierra 1, abre 3 |
 | 24–35 dato | Y no es cosa de un aparato. En 2025, en rocódromos de Alemania y Austria, a doce personas se les fue la cuerda sin control mientras las bajaban. Once, a unos cinco metros de media. Con tres tipos de aparato. | Sobre la misma pared: doce cuerdas; once marcas a la altura de los cinco metros; los tres aparatos dibujados. Fuente en pantalla desde «2025» | cierra 3, abre 4 |
-| 35–44 bien | En los tres manda la misma mano: la que frena. Siempre cerrada, dejando pasar la cuerda poco a poco. Así, si algo falla, ya está frenando. | Mismo primer plano, ahora con la mano cerrada: la cuerda pasa despacio; un tirón; la mano ya está ahí y se para. El gesto, solo con el tubo | |
-| 44–48 otra vez | Otra vez. Cinco. Tres. Uno. Y pisas el suelo andando. | Mismo plano del principio, bien hecho. La regla se vacía despacio y ella pisa | cierra 4 |
-| 48–52 cierre | La vía no se acaba arriba. Se acaba cuando pisas. Mándaselo a quien te baja. | Choque de puños abajo; al fondo, otra empieza a bajar y se queda en cinco metros (fotograma 0) | |
+| 32–35 plus | ¿Y el GriGri Plus? Si tiras de más, se bloquea. | GriGri+ en primer plano: la palanca llega a tope, salta el aviso y la cuerda se para («SE BLOQUEA») | |
+| 36–45 bien | Pero en todos manda la misma mano: la que frena. Siempre cerrada, dejando pasar la cuerda poco a poco. Así, si algo falla, ya está frenando. | Mismo primer plano, ahora con la mano cerrada: la cuerda pasa despacio; un tirón; la mano ya está ahí y se para. El gesto, solo con el tubo | |
+| 45–48 otra vez | Otra vez. Cinco. Tres. Uno. Y pisas el suelo andando. | Mismo plano del principio, bien hecho. La regla se vacía despacio y ella pisa | cierra 4 |
+| 48–54 cierre | La vía no se acaba arriba. Se acaba cuando pisas. Mándaselo a quien te baja. | Choque de puños abajo; al fondo, otra empieza a bajar y se queda en cinco metros (fotograma 0) | |
 
 ## Las 4 preguntas
 1. **Qué frena el dedo:** una persona tranquila que de golpe cae, con el suelo a la vista y los metros bajando.
@@ -68,10 +69,11 @@ Sin sonido: sí · algo en juego en el s 1: sí · pregunta abierta hasta el s 2
 | Tubo asistido: el pulgar levanta el morro hasta la horizontal, frena menos y pide más atención; las dos manos en la cuerda, sin soltarla | Mammut, manual del Smart 2.0 | No describe qué pasa al soltar el morro |
 | Al perder el control con GriGri, el reflejo es tirar de la palanca | DAV Panorama 5/2015 | Vale para la palanca, no probado para los tubos: no va en la voz |
 | En 2023, casi siempre por bajar demasiado rápido: palanca a fondo o morro arriba | DAV/KLEVER 2023 | |
+| GriGri+: si tiras demasiado de la palanca, se bloquea y para el descenso | Petzl, «Triggering the anti-panic handle» | **No es infalible:** se anula llevando la palanca hasta el final y con poco peso puede no notarse; la mano de freno, siempre en la cuerda. Por eso no se dice «no podría pasar» |
 | 5 m en caída libre = 1,0 s | Cálculo propio | Con el roce de la cuerda, algo más |
 
 - https://www.bfu.ch/media/g5zn2vrs/bergsporttechnik.pdf (nudo HMS: cabos paralelos al bajar para que no se rice la cuerda; una mano rodea siempre la cuerda de freno)
-- https://www.alpenverein.de/files/kletterhallen-unfallstatistik-2025_dav_klever_vkao.pdf · https://www.alpenverein.de/files/kh-unfallstatistik_2023.pdf · https://www.petzl.com/US/en/Sport/Lowering · https://static.mammut.com/file/User_Manual_HI-MAM-019-7_Smart_PRINT.pdf · https://www.alpenverein.de/files/Halbautomaten-Test-DAV-Panorama-5-2015_26229.pdf
+- https://www.alpenverein.de/files/kletterhallen-unfallstatistik-2025_dav_klever_vkao.pdf · https://www.alpenverein.de/files/kh-unfallstatistik_2023.pdf · https://www.petzl.com/US/en/Sport/Lowering · https://www.petzl.com/BE/en/Sport/Triggering-the-anti-panic-handle · https://static.mammut.com/file/User_Manual_HI-MAM-019-7_Smart_PRINT.pdf · https://www.alpenverein.de/files/Halbautomaten-Test-DAV-Panorama-5-2015_26229.pdf
 
 ## Crítico (23-dic)
 1. Obligatorio: F0 tranquilo, pequeño y con «CASI ABAJO», que no amenaza. **Aplicado:** ella más grande, «CINCO METROS», la cifra a su altura y la cuerda ya corriendo. No aplicado: la mano de freno en primer término; sale en el s 1, para no tener dos sujetos.
@@ -83,6 +85,7 @@ Comprobó en las fuentes las cifras del informe, Petzl y Mammut.
 Skip 26–34 % · seguidores 1,5–4 por 1.000 vistas.
 
 ## Decisiones de Andrés
+- 24-dic 10:03 (2.º borrador): «las caras salen mal, hay demasiado 3D, no me gusta»; reconoce el GriGri; que se diga lo del **GriGri+** (se bloquea) y «cúrratelo un poco más». Hecho en el 3.º: 3D solo en los primeros planos de manos; todo lo demás en 2D con los personajes de la cuenta; escena nueva `plus`. De su frase «con el GriGri+ eso no podría pasar» se dice solo la parte que firma Petzl.
 - 24-dic 09:04: **sigue el tubo** («se entendía mejor») y **nota en pantalla** con el reparto: tubo 9 de 12, GriGri o Neox 2, nudo 1, con «el informe no dice cuánto se usa cada aparato» debajo. El plano de los doce cayendo se queda («está chulo»). Las manos del GriGri, rehechas («son horribles, ponle más esfuerzo»).
 - 24-dic 08:57: el borrador «está bien»; duda si hace falta 3D en todo. Mezcla acordada: primeros planos en 3D solo cuando la mano hace algo; el resto, el rocódromo.
 - 23-dic 16:42: forma `cuenta-atras`; una sola causa que se ve ocurrir, sin lista de consejos; no culpar al GriGri; no enseñar la caída hecha al principio; no repetir E85 ni E101; el envío es a quien te baja. La voz de Danny la pasa él. Sin escenas hasta su OK.
@@ -90,7 +93,7 @@ Skip 26–34 % · seguidores 1,5–4 por 1.000 vistas.
 - 23-dic 17:00: se sube con bundle (su GitHub no está conectado).
 
 ## Contexto para quien produzca
-- **Código:** `src/historias/Bajar/`. `motor3d.ts` (tinta, cuerda, mano y foco amarillo) · `aparato3d.ts` (los tres aparatos con su cuerda) · `sala.tsx` (rocódromo y cordadas) · `Escenas1.tsx` y `Escenas2.tsx`. `Arranques.tsx` es solo la hoja de la puerta 1 (su aparato ya no se ve como en `arranques.png`: se rehízo después).
+- **Código:** `src/historias/Bajar/`. `motor3d.ts` (tinta, cuerda, mano y foco amarillo) · `aparato3d.ts` (los tres aparatos con su cuerda) · `gente.tsx` (los personajes de la cuenta: ella baja, él asegura, los doce; `Figura` de E135) · `roco2d.tsx` (rocódromo de lado con cámara, pared de frente, regla de metros) · `Escenas1.tsx` y `Escenas2.tsx`. `sala.tsx` y `Arranques.tsx` son solo la hoja de la puerta 1 (su aparato ya no se ve como en `arranques.png`: se rehízo después).
 - **De dónde sale cada dibujo** (vistos, no solo leídos, el 23-dic):
   - *Tubo asistido:* manual del Smart 2.0, figuras 2 y 6. La cuerda entra por arriba, da la vuelta al mosquetón y la de freno **sale por encima del morro y cuelga por delante**; el pulgar empuja en la muesca de debajo y los otros cuatro dedos rodean la cuerda; la otra mano, más abajo. En la hoja de la puerta 1 estaba mal (salía por el centro).
   - *GriGri:* lámina de Petzl «Lowering» y el dibujo del repo (`Freno/grigri.ts`: placas plateadas, palanca negra). La izquierda tira de la palanca hacia quien asegura; la derecha, en la cuerda de freno, que sube por delante y entra por arriba.

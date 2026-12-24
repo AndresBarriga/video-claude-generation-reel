@@ -20,8 +20,9 @@ export const toon = (c, o = {}) => new THREE.MeshToonMaterial({ color: c, gradie
 export const malla = (geo, c, id) => { const m = new THREE.Mesh(geo, toon(c)); m.userData.id = id; return m; };
 export const RC = 0.062; // radio de la cuerda (algo más gruesa que una de 9,8 mm, para que se lea en el móvil)
 /** Cuerda trenzada; `pts` va del escalador al suelo y `fase` (dm) la hace correr hacia el escalador. */
+export const fino = { k: 1 }; // detalle de la cuerda: baja en los planos lejanos
 export const cuerda = (pts, fase = 0) => {
-  const c = new THREE.CatmullRomCurve3(pts.map(V), false, "centripetal"), l = c.getLength(), n = Math.min(1700, Math.round(l * 70)), g = new THREE.TubeGeometry(c, n, RC, 36), u = g.attributes.uv, C = [], a = new THREE.Color("#FF6A1F"), b = new THREE.Color("#B8400C"), k = new THREE.Color("#22304A"), mod = (x) => ((x % 1) + 1) % 1;
+  const c = new THREE.CatmullRomCurve3(pts.map(V), false, "centripetal"), l = c.getLength(), n = Math.min(1700, Math.round(l * 70 * fino.k)), g = new THREE.TubeGeometry(c, n, RC, fino.k < 1 ? 18 : 36), u = g.attributes.uv, C = [], a = new THREE.Color("#FF6A1F"), b = new THREE.Color("#B8400C"), k = new THREE.Color("#22304A"), mod = (x) => ((x % 1) + 1) % 1;
   for (let i = 0; i < u.count; i++) { const s = u.getX(i) * l + fase, t = u.getY(i), q = mod(s * 3.2 + t) < 0.2 ? k : mod(s * 3.2 - t) < 0.2 ? b : a; C.push(q.r, q.g, q.b); }
   g.setAttribute("color", new THREE.BufferAttribute(new Float32Array(C), 3)); const m = new THREE.Mesh(g, toon("#fff", { vertexColors: true })); m.userData.id = ID.cuerda; return m;
 };

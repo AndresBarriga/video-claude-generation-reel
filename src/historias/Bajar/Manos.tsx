@@ -4,7 +4,7 @@ import { continueRender, delayRender, staticFile } from "remotion";
 import { dibuja, prepara } from "./aparato3d";
 export type Cam = { pos: number[]; mira: number[]; fov?: number };
 /** morro 0 bloquea · 1 horizontal · 2 abierto de más | freno 0 floja – 1 cerrada | fase: dm de cuerda que han pasado | foco: lo demás se apaga. */
-export type O = { cam: Cam; tipo?: "tubo" | "grigri" | "hms"; morro?: number; palanca?: number; freno?: number; fase?: number; guia?: boolean; yF?: number; foco?: "guia" | "freno" | "aparato"; fk?: number };
+export type O = { cam: Cam; tipo?: "tubo" | "grigri" | "hms"; morro?: number; palanca?: number; /** GriGri+ */ plus?: boolean; freno?: number; fase?: number; guia?: boolean; yF?: number; foco?: "guia" | "freno" | "aparato"; fk?: number };
 export const Manos: React.FC<{ o: O; style?: React.CSSProperties }> = ({ o, style }) => {
   const ref = useRef<HTMLCanvasElement>(null), [listo, setListo] = useState(false), [h] = useState(() => delayRender("manos", { timeoutInMilliseconds: 200000 }));
   useLayoutEffect(() => {

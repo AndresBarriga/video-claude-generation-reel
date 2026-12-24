@@ -1,17 +1,22 @@
 // E137 · escenas 1–4: el gancho, las dos manos, el fallo y el segundo.
 import React from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
-import { alta, AM, Capa, CM, cam3, cl, Crono, Flecha, gen, L, Metros, pasa, Placa, Rayas, Rebobina, RO, sv, T, Titular, tr, VE, type P } from "./comun";
+import { AM, Capa, CM, cam3, cl, Crono, Flecha, L, pasa, Placa, Rayas, Rebobina, RO, sv, T, Titular, tr, VE, type P } from "./comun";
 import { Fondo, Manos } from "./Manos";
-import { Sala } from "./sala";
+import { BAJA, Asegura, Bajando, CAE, M, Persona, XW } from "./gente";
+import { a2, ANILLA, Lado, mezC2, Num, Regla, type C2 } from "./roco2d";
 import { proy } from "./motor3d";
+/** Dónde cuelga ella a `h` metros (cadera) y las cámaras de lado. */
+export const HX = XW - 137, AX = 330, pos = (h: number) => ({ x: HX, y: M(h) }), LEJOS: C2 = { x: 482, y: -728, z: 1.27 };
+/** Ella cayendo, con dos estelas que dicen que va deprisa. */
+export const Cayendo: React.FC<{ h: number; f: number; v?: number }> = ({ h, f, v = 1 }) => <>{[2, 1].map((i) => <g key={i} opacity={.13 * v * (3 - i)}><Persona h={{ x: HX - 14, y: M(h) - 34 * i * v }} a={CAE(f * .55 - i)} cara="miedo" pelo={105} /></g>)}<Bajando h={{ x: HX - 14, y: M(h) }} a={CAE(f * .55)} cara="miedo" pelo={100 + 14 * Math.sin(f * .8)} arriba={ANILLA} f={f} onda={16} /></>;
 export const Gancho: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fA = (pal("Casi") ?? 33) + 2, fC = pal("cuerda") ?? 80, fE = (pal("escapa") ?? 98) + 3, fL = pal("Le") ?? 117;
-  if (f < fA) { const h = 5.3 - .16 * (f / 30); return <><Sala cam={alta(h + .02, -.35 * (f / fA))} q={[{ x: 0, h }]} metros={h - .3} f={f} /><Capa><Rayas f={f} k={.9} x={735} y0={430} y1={760} an={46} /><Placa x={200} y={1010} t="5 m" /></Capa><Titular l={["CINCO", "METROS"]} k={1} /></>; }
+  const f = useCurrentFrame(), fA = (pal("Casi") ?? 33) + 2, fC = pal("cuerda") ?? 80, fE = (pal("escapa") ?? 98) + 3, fL = pal("Le") ?? 117, R = (c: C2, p: { x: number; y: number }) => a2(c, p);
+  if (f < fA) { const h = 5.3 - .3 * (f / 30), c = mezC2(LEJOS, { x: 500, y: -716, z: 1.36 }, sv(f / fA)), q = R(c, { x: 90, y: M(h - .3) }); return <><Lado c={c} encima={<><Rayas f={f} k={.85} x={R(c, { x: AX + 180, y: 0 }).x} y0={R(c, { x: 0, y: -420 }).y - 260} y1={R(c, { x: 0, y: -200 }).y} an={34} /><Num x={Math.max(150, q.x)} y={q.y} t="5 m" /></>}><Regla m={h - .3} x={150} /><Asegura x={AX} arriba={ANILLA} f={f} corre={.35} /><Bajando h={pos(h)} a={BAJA(f * .32)} arriba={ANILLA} pies="pared" pelo={4 * Math.sin(f * .2)} manoA={1} /></Lado><Titular l={["CINCO", "METROS"]} k={1} /></>; }
   if (f < fE) { const k = tr(f, fC - 2, fC + 6), m = L(.95, 2, sv(k)), fr = L(1, .28, sv(tr(f, fC, fC + 7))), c = cam3(CM, { pos: [4.4, 1.2, 10.9], mira: [.58, -.3, 0] }, sv(tr(f, fC - 3, fC + 8))), g = f - fA, p = proy([1.15, -1.5, 0], c); return <><Fondo x={-g * .5} s={1 + .05 * k} /><Manos o={{ cam: c, morro: m, freno: fr, fase: pasa(g, [[0, 1.6], [fC - fA - 2, 1.6], [fC - fA + 6, 26]]) }} /><Capa><Rayas f={f} k={k} x={p.x} y0={500} y1={1750} /></Capa><Titular l={f < fC - 3 ? ["CASI", "ABAJO"] : ["LA CUERDA", "SE ESCAPA"]} col={f < fC - 3 ? AM : RO} k={f < fC - 3 ? tr(f, fA, fA + 6) : tr(f, fC - 3, fC + 4)} /></>; }
-  if (f < fL) { const t = (f - fE) / 30, h = 4.98 - 1.5 * t - 2.6 * t * t; return <><Sala cam={alta(h + .1 * t, .1)} q={[{ x: 0, h, cae: cl(t * 5), g: "miedo" }]} metros={h - .3} f={f} /><Capa><Rayas f={f} k={1} x={560} y0={450} y1={1500} an={330} /><Placa x={200} y={1010} t={`${Math.round(h - .3)} m`} col={RO} tinta="#fff" /></Capa><Titular l={["LA CUERDA", "SE ESCAPA"]} col={RO} /></>; }
-  const t = (f - fL) / (d - fL), h = L(4.25, 3.0, t * (.5 + .5 * t)), sh = (1 - t) * 5;
-  return <AbsoluteFill style={{ transform: `translate(${Math.sin(f * 2.1) * sh}px, ${Math.cos(f * 2.7) * sh}px)` }}><Sala cam={gen(3.5, .05 + .06 * t)} q={[{ x: 0, h, cae: 1, g: "miedo", ga: "miedo" }]} metros={h - .3} f={f}>{(c) => <Metros c={c} m={h - .3} />}</Sala><Titular l={["¿LE DA", "TIEMPO?"]} k={tr(f, fL, fL + 6)} /></AbsoluteFill>;
+  if (f < fL) { const t = (f - fE) / 30, h = 4.98 - 1.5 * t - 2.6 * t * t; return <><Lado c={{ x: HX - 30, y: M(h + .12 - .2 * t) - 60, z: 2.35 + .25 * t }} sh={7} encima={<><Rayas f={f} k={1} x={470} y0={450} y1={1750} an={330} /><Num x={215} y={1330} t={`${Math.round(h - .3)} m`} col={RO} ink="#fff" /></>}><Cayendo h={h} f={f} v={1.2} /></Lado><Titular l={["LA CUERDA", "SE ESCAPA"]} col={RO} /></>; }
+  const t = (f - fL) / (d - fL), h = L(4.25, 3.0, t * (.5 + .5 * t)), c = mezC2(LEJOS, { x: 455, y: -560, z: 1.34 }, t), q = R(c, { x: 90, y: M(h - .3) });
+  return <><Lado c={c} sh={(1 - t) * 9} encima={<Num x={Math.max(150, q.x)} y={q.y} t={`${Math.round(h - .3)} m`} col={RO} ink="#fff" />}><Regla m={h - .3} x={150} /><Asegura x={AX} arriba={ANILLA} f={f} corre={1} cara="miedo" mira={1.05} /><Cayendo h={h} f={f} v={.8} /></Lado><Titular l={["¿LE DA", "TIEMPO?"]} k={tr(f, fL, fL + 6)} /></>;
 };
 /** «Mira sus dos manos»: rebobina, y cada mano se enciende cuando se nombra. */
 export const DosManos: React.FC<P> = ({ pal }) => {
@@ -33,6 +38,6 @@ export const Fallo: React.FC<P> = ({ d, pal }) => {
 export const Segundo: React.FC<P> = ({ pal }) => {
   const f = useCurrentFrame(), fM = pal("Cinco") ?? 30, fK = pal("caída") ?? 63, f0 = (pal("segundo") ?? 88) - 18, t = Math.max(0, (f - f0) / 30);
   if (t >= .98) { const g = f - f0 - 29; return <AbsoluteFill style={{ background: "#1B2740" }}><Capa><Crono x={540} y={960} r={L(240, 300, sv(g / 10))} s={1} /><Placa x={540} y={1420} t="1 SEGUNDO" col={RO} tinta="#fff" k={cl(.4 + g / 8)} tam={104} /></Capa></AbsoluteFill>; }
-  const h = 5.3 - 4.905 * t * t, late = t > 0 ? 0 : Math.sin(f * .9) * .01;
-  return <><Sala cam={gen(L(3.6, 2.9, sv(t)), .06 + .05 * tr(f, 0, f0) + .1 * t)} q={[{ x: 0, h: h + late, cae: 1, g: "miedo", ga: "miedo" }]} metros={h - .3} f={t > 0 ? f : f * .25}>{(c) => { const a = c.p([-.56, 4.95, .3]), b = c.p([-.56, .05, .3]), k = sv(tr(f, fM, fK + 4)); return <>{t === 0 && k > 0 && <Flecha x={a.x + 8} y={a.y + 30} a={90} largo={b.y - a.y - 30} k={k} c={RO} w={44} />}<Metros c={c} m={h - .3} /></>; }}</Sala><Capa><Rayas f={f} k={cl(t * 5)} x={600} y0={500} y1={1500} an={190} /><Crono x={800} y={760} r={128} s={t} k={tr(f, 4, 14)} /></Capa></>;
+  const h = 5.3 - 4.49 * t * t, k = sv(tr(f, fM, fK + 4)), c = mezC2({ x: 430, y: -590, z: 1.12 }, { x: 440, y: -540, z: 1.24 }, cl(.6 * f / f0 + .4 * t)), q = a2(c, { x: 90, y: M(h - .3) }), a = a2(c, { x: 480, y: M(5) }), b = a2(c, { x: 480, y: M(.08) });
+  return <Lado c={c} sh={t > 0 ? 5 : 0} encima={<>{t === 0 && k > 0 && <Flecha x={a.x} y={a.y} a={90} largo={b.y - a.y} k={k} c={RO} w={46} />}<Rayas f={f} k={cl(t * 5)} x={a2(c, { x: HX, y: 0 }).x} y0={500} y1={1600} an={150} /><Num x={Math.max(150, q.x)} y={q.y} t={`${Math.max(0, Math.round(h - .3))} m`} col={t > 0 ? RO : AM} ink={t > 0 ? "#fff" : T} /><Crono x={425} y={565} r={112} s={t} k={tr(f, 4, 14)} /></>}><Regla m={h - .3} x={150} /><Asegura x={AX} arriba={ANILLA} f={t > 0 ? f : f * .3} corre={t > 0 ? 1 : .3} cara="miedo" /><Cayendo h={h} f={t > 0 ? f : f * .22} v={t > 0 ? 1.3 * t + .3 : 0} /></Lado>;
 };

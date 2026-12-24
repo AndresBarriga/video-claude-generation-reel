@@ -22,7 +22,8 @@
   "Petzl, Lowering",
   "Mammut, manual Smart 2.0",
   "DAV Panorama 5/2015 (halbautomaten)",
-  "Cálculo propio: caída libre de 5 m = 1,0 s"
+  "Cálculo propio: caída libre de 5 m = 1,0 s",
+  "Petzl, Triggering the anti-panic handle (GriGri+)"
  ],
  "escenas": [
   {
@@ -93,9 +94,19 @@
    ]
   },
   {
+   "visual": "plus",
+   "tipo": "texto",
+   "texto": "¿Y el GriGri Plus? Si tiras de más, se bloquea.",
+   "cambio": "palanca a tope → salta el seguro → se para",
+   "claves": [
+    "Plus?",
+    "bloquea."
+   ]
+  },
+  {
    "visual": "bien",
    "tipo": "texto",
-   "texto": "En los tres manda la misma mano: la que frena. Siempre cerrada, dejando pasar la cuerda poco a poco. Así, si algo falla, ya está frenando.",
+   "texto": "Pero en todos manda la misma mano: la que frena. Siempre cerrada, dejando pasar la cuerda poco a poco. Así, si algo falla, ya está frenando.",
    "cambio": "mano cerrada → la cuerda pasa → tirón → la para",
    "claves": [
     "frena.",

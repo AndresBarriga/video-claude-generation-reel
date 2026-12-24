@@ -2,7 +2,7 @@
 // E137 · los tres aparatos con el recorrido REAL de la cuerda (láminas de Petzl «Lowering» y manual Mammut Smart 2.0, fig. 2 y 6).
 // La cuerda del escalador entra por arriba, da la vuelta al mosquetón y la de freno sale por encima del morro y cuelga por delante.
 import * as THREE from "three";
-import { agarre, cuerda, G, ID, L, malla, MANGA, mezQ, pinta, placa, ponMano, puno, tubo, V } from "./motor3d";
+import { agarre, cuerda, fino, G, ID, L, malla, MANGA, mezQ, pinta, placa, ponMano, puno, tubo, V } from "./motor3d";
 export { ID, prepara, proy } from "./motor3d";
 const AC = "#D3DAE2", ACS = "#8C99A8", NE = "#2F3646", U = [0.4, 0.917]; // U: dirección de la cuerda hacia el escalador
 const gira = (a, [x, y, z = 0]) => [x * Math.cos(a) - y * Math.sin(a), x * Math.sin(a) + y * Math.cos(a), z];
@@ -59,7 +59,7 @@ const escenaGrigri = (g, o) => {
   for (const [x, y, q, col] of [[PIV[0], PIV[1], 0.1, "#E3E8EE"], [0.74, 0.42, 0.04, ACS], [0.36, -0.22, 0.04, ACS]]) { const t = malla(new THREE.CylinderGeometry(q, q, 0.5, 28), col, ID.aparato); t.rotation.x = Math.PI / 2; t.position.set(x, y, 0); d.add(t); }
   // grabados: la mano, en el lado de la cuerda de freno
   const gr = (pts) => d.add(placa(pts, 0.225, 0.012, "#5A6778", ID.aparato + 2, [], 0.004));
-  gr([[0.44, 0.06], [0.58, 0.06], [0.6, 0.14], [0.6, 0.2], [0.43, 0.2], [0.42, 0.12]]); for (let i = 0; i < 4; i++) gr([[0.432 + i * 0.044, 0.2], [0.464 + i * 0.044, 0.2], [0.464 + i * 0.044, 0.29], [0.448 + i * 0.044, 0.305], [0.432 + i * 0.044, 0.29]]);
+  if (o.plus) { gr([[0.42, 0.16], [0.42, 0.2], [0.66, 0.2], [0.66, 0.16]].map(([x, y]) => [x, y])); gr([[0.52, 0.06], [0.52, 0.3], [0.56, 0.3], [0.56, 0.06]]); } else { gr([[0.44, 0.06], [0.58, 0.06], [0.6, 0.14], [0.6, 0.2], [0.43, 0.2], [0.42, 0.12]]); for (let i = 0; i < 4; i++) gr([[0.432 + i * 0.044, 0.2], [0.464 + i * 0.044, 0.2], [0.464 + i * 0.044, 0.29], [0.448 + i * 0.044, 0.305], [0.432 + i * 0.044, 0.29]]); }
   // palanca negra, detrás de la placa de delante: sale del eje y se curva un poco
   const pal = new THREE.Group(), pt = [h(0, 0), h(0.35, 0.03), h(0.7, 0.03), h(1.05, 0.0), h(1.36, -0.06)], cu = new THREE.CatmullRomCurve3(pt.map(([x, y]) => new THREE.Vector3(x, y, 0))), ge = new THREE.TubeGeometry(cu, 60, 0.115, 24); pal.add(malla(ge, NE, ID.aparato + 1)); const fi = malla(new THREE.SphereGeometry(0.115, 24, 18), NE, ID.aparato + 1); fi.position.set(...pt[4], 0); pal.add(fi); pal.scale.z = 0.85; pal.position.z = -0.02; d.add(pal);
   d.rotation.z = gi; g.add(d); const E = R(0.28, 0.58), X = 1.16, yF = o.yF ?? -1.35, k = o.freno ?? 1;
@@ -77,4 +77,4 @@ const escenaHms = (g, o) => {
   if (o.freno !== undefined) freno(g, m, k, m[1], [-2.6, m[1] - 1.9, 2.1]);
 };
 const TIPOS = { tubo: escenaTubo, grigri: escenaGrigri, hms: escenaHms };
-export const dibuja = (o) => { const g = new THREE.Group(); if (o.arnes !== false) arnes(g, o.giroMosq); TIPOS[o.tipo ?? "tubo"](g, o); return pinta(g, o.cam, o.foco && { de: o.foco === "guia" ? [6, 8] : o.foco === "freno" ? [2, 4] : [20, 22], k: o.fk ?? 1 }); };
+export const dibuja = (o) => { fino.k = o.cam.pos[2] > 20 ? .45 : 1; const g = new THREE.Group(); if (o.arnes !== false) arnes(g, o.giroMosq); TIPOS[o.tipo ?? "tubo"](g, o); return pinta(g, o.cam, o.foco && { de: o.foco === "guia" ? [6, 8] : o.foco === "freno" ? [2, 4] : [20, 22], k: o.fk ?? 1 }); };
