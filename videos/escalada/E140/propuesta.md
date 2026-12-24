@@ -1,6 +1,6 @@
 # E140 · ¿Esto es trampa?
 
-**Estado: puerta 1 con OK. Arranque C y dibujos aprobados. Texto rehecho por su nota sobre la «trampa»; falta que lo lea. Aún no hay escenas.**
+**Estado: borrador completo con voz (24-dic). Puerta 1 con OK; falta que Andrés vea el vídeo.**
 OK de Andrés. No hay escenas construidas, solo la hoja `arranques.jpg`.**
 OK de Andrés (puerta 1): 24-dic-2026, 10:39 («Bien si»), con cambio en cómo se trata la «trampa»
 Sustituye a «¿Siete caídas y a la basura?», aparcada el 24-dic (`docs/ideas/aparcadas/siete-caidas.md`).
@@ -40,7 +40,7 @@ Voz (0–7 s): «No llegas a la chapa. Aquí estás bien, pero lo de arriba se h
 | 0–8 | No llegas a la chapa. Aquí estás bien, pero lo de arriba se hace bola. ¿Te metes sin chapar… o sacas esto? ¿Es trampa? | Los planos 0–7 de la hoja. En el s 7 uno le grita «¡trampa!» desde abajo y ella sigue tarareando | abre ¿qué haría yo? y ¿es trampa? |
 | 8–14 | Es una cinta larga y rígida. La punta va abierta: la enganchas, tiras… y se cierra sola. | De cerca y despacio: el gancho entra, la mano tira, el gatillo pasa de rojo a verde; «clic» | |
 | 14–18 | Pero no siempre hace falta. Depende de lo que tengas encima. | La cámara sube por la pared y se para justo antes de enseñar qué hay | abre ¿cuándo sí y cuándo no? |
-| 18–26 | ¿Hay otra buena un paso más arriba, y lo ves seguro? Sube y chapa a la cintura: menos cuerda fuera y, si fallas, menos caída. | Dos versiones de ella a la vez: la que se estira saca mucha cuerda (se ve crecer el bucle); la que sube, casi nada | |
+| 18–26 | ¿Hay otra buena un paso más arriba, y lo ves seguro? Sube y chapa a la cintura: menos cuerda fuera. | Dos versiones de ella a la vez: la que se estira saca mucha cuerda (se ve crecer el bucle); la que sube, casi nada | |
 | 26–34 | ¿Lo bueno se acaba aquí? Pues desde aquí: enganchas, pasas la cuerda y te metes en la bola con la chapa puesta. | Engancha desde la buena, **se ve la cuerda entrar en el mosquetón de abajo** y solo entonces avanza | cierra ¿qué haría yo? y ¿cuándo? |
 | 34–43 | Luego no la dejes ahí: tan rígida, puede quedar mal apoyada. En cuanto vuelvas a estar bien, pon una normal, pasa la cuerda y, solo entonces, quita la larga. | Se tuerce en la chapa. Luego 1 · 2 · 3: la cuerda está siempre dentro de al menos una cinta | |
 | 43–49 | ¿Y es trampa? Si no estás encadenando, ¿trampa de qué? Quieres pasar ese paso… y pasarlo bien. | Rótulo «encadenar = subir sin caerte». El que gritaba, atascado en la misma chapa: «¿me la dejas?» | cierra ¿es trampa? |
@@ -90,14 +90,15 @@ Skip 26–33 % · seguidores 3–5 por 1.000 · comentarios por encima de lo nor
 - 24-dic 09:28: le parece bien «¿Esto es trampa?» como tema y pide la propuesta. **No es el OK de la puerta 1.**
 - 24-dic 10:05: la panic no se saca por dos centímetros, sino cuando la vía se hace bola o no llegas bien y estás en una buena. El C es el que más se acerca. La cinta, mucho mejor dibujada: no se entendía. Los personajes en 3D, feos («caras fatal»): 2D mejorado. Del 3D solo aporta el plano desde arriba.
 - 24-dic 10:29: no le vale la 2.ª versión: se iba de los personajes originales («son menos realistas, más simples y graciosos»). El plano desde arriba en 3D de antes estaba mejor; el resto, 2D mejorado con los muñecos originales.
+- 24-dic 10:43: manda la voz de Danny (vale como sí al texto). Se le quita «y, si fallas, menos caída»: contradecía «La segunda chapa» (caes lo mismo, pero acabas más abajo; Will Gadd). La guía del AAC dice «más corta», pero es comparando desde el mismo sitio.
 - 24-dic 10:39: OK al arranque y a los dibujos («Bien si») y pide el texto. «No quiero que lo de trampa quede mal»: quien la usa no está en su pegue de encadenar, quiere pasarlo bien o pasar un paso difícil. **Fuera** el tramo de las cintas ya puestas y el cierre «solo si luego dices que no la usaste».
 - 23-dic: no subir nada de momento. Seguir nuestro estilo; 3D sí, pero que el vídeo tenga que ver con los otros. La voz de Danny la pasa él.
 
 ## Contexto para quien produzca
 - **Estilo:** muñeco del kit (`Escalador` + `REPARTO`) sin cambiarle cabeza ni manos; la gracia sale del gesto, la pose y el bocadillo. 3D solo en dos planos: desde la chapa (cuerpo 3D con la cabeza del muñeco) y en primera persona mirando abajo.
-- **Solo para la hoja:** `src/historias/Panic/`: `cinta.tsx` (cinta larga con el gatillo abierto o cerrado, normal, chapa, mano), `muneco.tsx` (la cabeza del kit suelta, gesto de gritar, bocadillo), `pov.tsx` (los dos planos 3D), `perfil.tsx` (pared de lado y ella con manos y pies en puntos fijos; la cuerda pasa entre las piernas), `planos.tsx`. Hoja: `npx remotion still src/index.ts HojaPanic out/e140.jpg --timeout=300000`. Un plano: `PanicPlano` con `{"solo": 0–7}`.
+- **Solo para la hoja:** `src/historias/Panic/`: `cinta.tsx` (cinta larga con el gatillo abierto o cerrado, normal, chapa, mano), `muneco.tsx` (la cabeza del kit suelta, gesto de gritar, bocadillo), `pov.tsx` (los dos planos 3D), `perfil.tsx` (pared de lado y ella con manos y pies en puntos fijos; la cuerda pasa entre las piernas), `planos.tsx`. Vídeo: `index.tsx`, `comun.tsx` (poses y cámara), `Arranque`, `Clic`, `Cuando`, `Final`; fondos 3D ya pintados en `public/fotos/panic-*.jpg`. Hoja: `npx remotion still src/index.ts HojaPanic out/e140.jpg --timeout=300000`. Un plano: `PanicPlano` con `{"solo": 0–7}`.
 - El fondo de roca pintado tarda ~1 s por fotograma: con cámara en movimiento, pintarlo una vez y mover la imagen.
 - Sin marca ni nombre comercial en voz ni en pantalla; en el pie se puede decir «cinta panic», que es como se busca.
 - Vocabulario: «chapa» y «cinta» se aclaran con la imagen la primera vez.
 - Quien asegura, siempre con la mano en la cuerda de freno. La cuerda pasa primero por la cinta larga y luego por la normal; nunca queda fuera de las dos.
-- Falta: que lea el texto, escenas, sonido, voz (la de Danny la pasa él).
+- Falta: su OK al vídeo y publicarlo. Un fallo del visor: el render tarda ~25 s en arrancar, usar `--timeout=240000`.

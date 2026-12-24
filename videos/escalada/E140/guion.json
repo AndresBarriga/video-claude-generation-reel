@@ -92,11 +92,11 @@
   {
    "tipo": "texto",
    "visual": "sube",
-   "texto": "¿Hay otra buena un paso más arriba, y lo ves seguro? Sube y chapa a la cintura: menos cuerda fuera y, si fallas, menos caída.",
+   "texto": "¿Hay otra buena un paso más arriba, y lo ves seguro? Sube y chapa a la cintura: menos cuerda fuera.",
    "claves": [
     "seguro?",
     "cintura:",
-    "menos"
+    "fuera."
    ],
    "cambio": "dos versiones de ella a la vez: la que se estira saca mucha cuerda; la que sube, casi nada"
   },
