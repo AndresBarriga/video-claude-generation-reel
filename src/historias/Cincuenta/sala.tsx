@@ -10,11 +10,13 @@ export const CANTO = 560, SUELO = 1640;
 export const ELLA: Aspecto = { ...REPARTO.ella, chaqueta: "#E9B23C", chaquetaSombra: "#B98420", pantalon: "#2E5E63", casco: null, arnes: false, manos: "piel" };
 export const EL: Aspecto = { ...REPARTO.el, chaqueta: "#D8543F", chaquetaSombra: "#A53A2A", pantalon: "#39424F", casco: null, arnes: false, manos: "piel", pelo: "#2A1D15", gorro: undefined, barba: undefined, peinado: "corto" };
 const css = (a: Aspecto, malla: string) => ({ "--e-top": a.chaqueta, "--e-topS": a.chaquetaSombra, "--e-malla": a.pantalon, "--e-mallaS": malla, "--e-piel": a.piel, "--e-pielS": a.pielSombra, "--e-pelo": a.pelo } as React.CSSProperties);
+/** Degradado de la madera (tabla y cajón). */
+export const Madera: React.FC = () => <linearGradient id="ci-mad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#EDBE7E" /><stop offset="1" stopColor="#B97F43" /></linearGradient>;
 export const Fondo: React.FC = () => <g>
   <defs>
     <linearGradient id="ci-pared" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#24465A" /><stop offset="1" stopColor="#17303F" /></linearGradient>
     <radialGradient id="ci-foco"><stop offset="0" stopColor="#FFE3A8" stopOpacity={0.55} /><stop offset="1" stopColor="#FFE3A8" stopOpacity={0} /></radialGradient>
-    <linearGradient id="ci-mad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#EDBE7E" /><stop offset="1" stopColor="#B97F43" /></linearGradient>
+    <Madera />
     <linearGradient id="ci-col" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#D4603E" /><stop offset="1" stopColor="#8E3520" /></linearGradient>
   </defs>
   <rect x={-1600} y={-1200} width={4400} height={2900} fill="url(#ci-pared)" />
@@ -30,6 +32,8 @@ export const Tabla: React.FC<{ x: number; w?: number }> = ({ x, w = 430 }) => <g
   <rect x={-w / 2 + 34} y={-44} width={w - 68} height={44} rx={8} fill="#5A3618" /><rect x={-w / 2 + 34} y={-4} width={w - 68} height={18} rx={7} fill="#F6CF94" />
   {[-1, 1].map((l) => <circle key={l} cx={l * (w / 2 - 28)} cy={44} r={9} fill="#6E4520" />)}
 </g>;
+/** Viste a la figura de espaldas con los colores de él o de ella. */
+export const Tono: React.FC<{ q: "el" | "ella"; children: React.ReactNode }> = ({ q, children }) => <g style={css(q === "el" ? EL : ELLA, q === "el" ? "#262D37" : "#1E4347")}>{children}</g>;
 /** Colgado de la tabla, de espaldas. resb 0–1 = las manos se van y un brazo se suelta. arde = antebrazos al rojo. */
 export const Cuelga: React.FC<{ x: number; q?: "el" | "ella"; g?: Gesto; resb?: number; arde?: number; bal?: number }> = ({ x, q = "ella", g = "esfuerzo", resb = 0, arde = 0, bal = 0 }) => {
   const a = q === "el" ? EL : ELLA, hy = CANTO + 6, c = { x: x + bal, y: hy + 424 + 22 * resb };

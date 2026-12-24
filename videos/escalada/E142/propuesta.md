@@ -58,6 +58,7 @@ Skip 32–37 % (Test del canto 35,7; Físico 38,6) · 100–200 seguidores a 7 d
 - 24-dic 09:13 · Quiere un vídeo que sea «como la copia» de https://www.instagram.com/reel/DhTawUBBxQM/ (@alex_pastor01) por lo que propone entrenar. Prioridad: bajar el skip. Mirar nuestros vídeos de entrenamiento. Cree que aquí el 3D no pinta mucho.
 
 - 24-dic 09:23 · El parecido con el Test del canto no importa: lo planea para dentro de 2–3 semanas. Pide tres frases enlazadas que se van resolviendo.
+- 24-dic 09:35 · «Dale» a subir la propuesta y montar el borrador sin voz.
 - 24-dic 09:30 · «Las pegas no son pegas. Está bien, dale» (molde «no es X» y que no siempre falte descanso).
 
 ## Contexto para quien produzca
@@ -67,3 +68,4 @@ Skip 32–37 % (Test del canto 35,7; Físico 38,6) · 100–200 seguidores a 7 d
 - «Plafón» puede no entenderse en Latinoamérica: rótulo «PLAFÓN / SPRAY WALL».
 - Pie: si no aguantas ni la primera, el problema no es el descanso: canto más grande.
 - La referencia se leyó por fotogramas y subtítulos, sin audio.
+- **Borrador sin voz (24-dic):** 37,5 s con tiempos simulados, plantilla `src/historias/Cincuenta`. Ficha de regleta en el cierre (ahí da tiempo a leerla), no en el s 8. Pendiente: OK de Andrés al borrador y al texto antes de pedir la voz de Danny; `maestra.csv`, ficha y pie, con el final.

@@ -1,0 +1,32 @@
+{
+ "id": "E142",
+ "titulo": "Te faltan dos minutos (regleta, campus y plafón: una regla)",
+ "nicho": "escalada",
+ "forma": "choque",
+ "pregunta": "¿Dos minutos de qué?",
+ "se_responde_s": 8,
+ "envio": "el amigo que no suelta la regleta ni para beber",
+ "f0_prueba": true,
+ "fuentes": [
+  "Schoenfeld et al. (2016), J Strength Cond Res 30(7):1805-12: 21 hombres entrenados, 8 semanas; 3 min de descanso dio más fuerza que 1 min (gimnasio, no escalada). pubmed 26605807",
+  "López-Rivera, resumido por Lattice: 3–5 series de 10 s con 3 min. latticetraining.com/blog/research-discussion-eva-lopez-rivera-finger-strength",
+  "BMC, Campus boards: guidance on use. thebmc.co.uk/en/campus-boards-guidance-on-use · UIAA MedCom, Sport climbing",
+  "Hörst, Limit bouldering: 3–5 movimientos al máximo, minutos entre intentos. trainingforclimbing.com"
+ ],
+ "plantilla": "Cincuenta",
+ "tipo_publicacion": "normal",
+ "verificado": true,
+ "bucles": { "L1": "¿Por qué se le abren los dedos?", "L2": "¿Dos minutos de qué?", "L3": "¿Qué pista hay en el campus?", "L4": "¿Qué hago si me quedo corto?" },
+ "escenas": [
+  { "tipo": "gancho", "visual": "quinta", "texto": "Quinta colgada: se te abren los dedos.", "abre": ["L1"] },
+  { "tipo": "texto", "visual": "primera", "texto": "Y la primera, perfecta." },
+  { "tipo": "texto", "visual": "nofuerza", "texto": "No te falta fuerza." },
+  { "tipo": "texto", "visual": "faltan", "texto": "Te faltan dos minutos.", "abre": ["L2"], "cierra": ["L1"], "pausa": 0.3 },
+  { "tipo": "texto", "visual": "descanso", "texto": "De descanso. Paras uno y necesitas tres.", "claves": ["descanso.", "tres."], "cierra": ["L2"], "pausa": 0.5 },
+  { "tipo": "texto", "visual": "estudio", "texto": "En el gimnasio, descansar tres minutos en vez de uno dio más fuerza. Pero en el campus la pista es otra.", "claves": ["fuerza.", "campus"], "abre": ["L3"], "cambio": "las dos barras y, en «campus», la cámara se va al panel" },
+  { "tipo": "texto", "visual": "campus", "texto": "Mira la velocidad. ¿Subes más lento? Para. Y sin pies, solo adultos con experiencia.", "claves": ["velocidad.", "adultos"], "cierra": ["L3"], "cambio": "segundo intento lento y corte a «sin pies»" },
+  { "tipo": "texto", "visual": "plafon", "texto": "Y en el plafón, en la distancia: si antes llegabas y ahora te quedas corto...", "claves": ["distancia:", "corto..."], "abre": ["L4"], "cambio": "segundo intento, a un palmo" },
+  { "tipo": "texto", "visual": "regla", "texto": "Si te sale peor que antes, descansa más. ¿Sigue igual? A casa.", "claves": ["descansa", "casa."], "cierra": ["L4"], "cambio": "reloj, intento corto y mochila" },
+  { "tipo": "cierre", "visual": "cierre", "texto": "Mándaselo al que no suelta la regleta ni para beber.", "claves": ["Mándaselo"], "pausa": 2.2 }
+ ]
+}
