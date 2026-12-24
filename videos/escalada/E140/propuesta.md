@@ -1,6 +1,6 @@
 # E140 · ¿Esto es trampa?
 
-**Estado: propuesta (puerta 1), 2.ª versión, con el arranque C rehecho en 2D. Falta que Andrés valide situación, cinta y estilo y dé el OK. No hay escenas construidas, solo la hoja `arranques.jpg`.**
+**Estado: propuesta (puerta 1), 3.ª versión del arranque C: muñecos originales de la cuenta en 2D y 3D solo en los dos planos que miran al vacío. Falta el OK de Andrés. No hay escenas construidas, solo la hoja `arranques.jpg`.**
 OK de Andrés (puerta 1): pendiente
 Sustituye a «¿Siete caídas y a la basura?», aparcada el 24-dic (`docs/ideas/aparcadas/siete-caidas.md`).
 
@@ -25,7 +25,7 @@ Voz (0–7 s): «No llegas a la chapa. Aquí estás bien, pero lo de arriba se h
 | ¿Es trampa? | s 7 | s 43 |
 
 - **Notas:** claridad 5 · curiosidad 4 · en juego 5 · verdad 5.
-- **Por qué funciona:** el problema se ve desde arriba en el fotograma 0 (cara, hueco y vacío); el contraste verde/rojo (aquí bien, arriba bola) se entiende sin sonido.
+- **Por qué funciona:** el problema se ve desde arriba en el fotograma 0 (cara, hueco y vacío); en el s 3, en primera persona, se ve lo lejos que queda la última chapa; el contraste verde/rojo (aquí bien, arriba bola) se entiende sin sonido.
 - **En contra:** misma forma que «¿Te colgarías de esto?» (27-dic): no publicarlos seguidos. «Se hace bola» es jerga; la zona roja y «presas malas» la aclaran.
 - **Envío:** al que protesta cada vez que otro saca una.
 - **Sonido:** viento y respiración desde el fotograma 0; roce del pie en el s 3; silencio; un solo «clic» en el s 8.
@@ -34,7 +34,7 @@ Voz (0–7 s): «No llegas a la chapa. Aquí estás bien, pero lo de arriba se h
 ## Guion (≈ 50 s)
 | s | Voz | Pantalla | Bucle |
 |---|---|---|---|
-| 0–7 | No llegas a la chapa. Aquí estás bien, pero lo de arriba se hace bola. ¿Te metes sin chapar… o sacas esto? ¿Es trampa? | Los planos 0–7 de la hoja. En el s 7 el gancho está abierto y a punto de entrar: no se la ve aún con la cinta puesta | abre 1: ¿qué haría yo? · abre 2: ¿es trampa? |
+| 0–7 | No llegas a la chapa. Aquí estás bien, pero lo de arriba se hace bola. ¿Te metes sin chapar… o sacas esto? ¿Es trampa? | Los planos 0–7 de la hoja. En el s 7 alguien le grita «¡trampa!» desde abajo y ella, pillada, con la cinta en la mano y sin poner | abre 1: ¿qué haría yo? · abre 2: ¿es trampa? |
 | 7–14 | Es una cinta larga y rígida. La punta va abierta: la enganchas en la chapa, tiras… y se cierra sola. | De cerca y despacio: el gancho entra, la mano tira y el gatillo pasa de rojo (abierto) a verde (cerrado); «clic» en el s 8. Al lado, un segundo, la versión casera: una cinta normal con un palito pegado | |
 | 14–21 | Muchos te dirán que sí. Pero encadenar con las cintas ya puestas también ayuda, y ahí casi nadie protesta. | El que grita «¡trampa!» desde el suelo; corte: él, en su vía, con todas las cintas colgadas esperándole | giro |
 | 21–29 | Lo que importa es cuándo la sacas. ¿Hay otra buena un paso más arriba, y lo ves seguro? Sube y chapa a la cintura: sacas menos cuerda. | Dos versiones de ella a la vez: la que se estira saca mucha cuerda (se ve crecer el bucle); la que sube, casi nada | medio cierra 1 |
@@ -46,7 +46,7 @@ Voz (0–7 s): «No llegas a la chapa. Aquí estás bien, pero lo de arriba se h
 1. **Frena el dedo:** la cara mirando a la chapa, el hueco y el vacío, todo desde arriba. 2. **Segundo gancho:** s 14, el que protesta lleva las cintas puestas. 3. **Retiene hasta el final:** ¿es trampa o no? 4. **Ya saben:** que existe y que hay gente que la critica; no cuándo usarla ni que hay que cambiarla.
 
 ## Prueba del fotograma 0
-Vista desde la chapa: ella agarrada a una presa grande, la cinta normal en la otra mano y un hueco claro hasta la chapa; debajo, el vacío y, muy pequeño, quien la asegura.
+Vista en 3D desde la chapa: ella estirada, con cara de susto, la cinta normal en la mano y un hueco claro hasta la chapa; debajo, la pared y el bosque.
 1. ¿Persona con algo en juego? **Sí.** 2. ¿1.ª frase ≤ 5 palabras clave, con número o algo en juego? **Sí** («no llegas», «chapa»). 3. ¿Un desconocido sabe en el s 1 qué se juega? **Sí**, no llega y hay vacío. 4. ¿F0 ya criticado y sin cambiar? **No**: se ha rehecho.
 
 ## Revisión sí/no
@@ -74,9 +74,9 @@ El F0 de aquella versión pasaba la prueba. Comprobó en la fuente las guías AM
 
 ## Crítico de la 2.ª versión (24-dic)
 1. **Obligatorio (seguridad):** no se decía ni se veía que hay que pasar la cuerda por la cinta larga; engancharla no protege. **Aplicado** en voz (s 29) e imagen (s 32).
-2. **Conviene:** el s 7 ya enseñaba la solución y el «clic» se había adelantado. **Aplicado:** gancho abierto en el s 7, «clic» en el s 8, ella con la cinta puesta desde el s 29.
-3. **Gancho, punto débil:** no se notaba la altura. **Aplicado:** pie de vía muy pequeño abajo. Falta ver en movimiento si basta.
-Dibujo, corregido: nudo de ocho, perneras, manos con dedos, gatillo rojo o verde, gancho por dentro del agujero.
+2. **Conviene:** el s 7 ya enseñaba la solución y el «clic» se había adelantado. **Aplicado:** en el s 7 la cinta aún no está puesta, «clic» en el s 8, ella con la cinta puesta desde el s 29.
+3. **Gancho, punto débil:** no se notaba la altura. **Aplicado en la 3.ª versión:** vuelve el plano 3D desde arriba y se añade otro en primera persona en el s 3.
+Dibujo, corregido: nudo de ocho, gatillo rojo o verde, gancho por dentro del agujero.
 
 ## Predicción (7 días)
 Skip 26–33 % · seguidores 3–5 por 1.000 · comentarios por encima de lo normal (debate).
@@ -85,11 +85,12 @@ Skip 26–33 % · seguidores 3–5 por 1.000 · comentarios por encima de lo nor
 - 24-dic: «¿Siete caídas?» no le convence («no sé si este es tan bueno»); la vuelta del roce con la cornisa tampoco («no es un tema tan común»). Propone la cinta panic.
 - 24-dic 09:28: le parece bien «¿Esto es trampa?» como tema y pide la propuesta. **No es el OK de la puerta 1.**
 - 24-dic 10:05: la panic no se saca por dos centímetros, sino cuando la vía se hace bola o no llegas bien y estás en una buena. El C es el que más se acerca. La cinta, mucho mejor dibujada: no se entendía. Los personajes en 3D, feos («caras fatal»): 2D mejorado. Del 3D solo aporta el plano desde arriba.
+- 24-dic 10:29: no le vale la 2.ª versión: se iba de los personajes originales («son menos realistas, más simples y graciosos»). El plano desde arriba en 3D de antes estaba mejor; el resto, 2D mejorado con los muñecos originales.
 - 23-dic: no subir nada de momento. Seguir nuestro estilo; 3D sí, pero que el vídeo tenga que ver con los otros. La voz de Danny la pasa él.
 
 ## Contexto para quien produzca
-- **Estilo:** 2D del kit con mejoras. 3D solo en el fondo del plano desde arriba, nunca en los personajes.
-- **Solo para la hoja:** `src/historias/Panic/`: `cinta.tsx` (cinta larga con el gatillo abierto o cerrado, normal, chapa, mano), `ella.tsx` (cabeza nueva para el muñeco del kit y plano desde arriba), `perfil.tsx` (pared de lado y ella con manos y pies en puntos fijos; la cuerda pasa entre las piernas), `planos.tsx`. Hoja: `npx remotion still src/index.ts HojaPanic out/e140.jpg --timeout=300000`. Un plano: `PanicPlano` con `{"solo": 0–7}`.
+- **Estilo:** muñeco del kit (`Escalador` + `REPARTO`) sin cambiarle cabeza ni manos; la gracia sale del gesto, la pose y el bocadillo. 3D solo en dos planos: desde la chapa (cuerpo 3D con la cabeza del muñeco) y en primera persona mirando abajo.
+- **Solo para la hoja:** `src/historias/Panic/`: `cinta.tsx` (cinta larga con el gatillo abierto o cerrado, normal, chapa, mano), `muneco.tsx` (la cabeza del kit suelta, gesto de gritar, bocadillo), `pov.tsx` (los dos planos 3D), `perfil.tsx` (pared de lado y ella con manos y pies en puntos fijos; la cuerda pasa entre las piernas), `planos.tsx`. Hoja: `npx remotion still src/index.ts HojaPanic out/e140.jpg --timeout=300000`. Un plano: `PanicPlano` con `{"solo": 0–7}`.
 - El fondo de roca pintado tarda ~1 s por fotograma: con cámara en movimiento, pintarlo una vez y mover la imagen.
 - Sin marca ni nombre comercial en voz ni en pantalla; en el pie se puede decir «cinta panic», que es como se busca.
 - Vocabulario: «chapa» y «cinta» se aclaran con la imagen la primera vez.

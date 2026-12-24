@@ -40,8 +40,7 @@ const lee = (t: Float32Array, x: number, y: number) => {
   const a = (((x / TAM) % 1) + 1) % 1 * N, b = (((y / TAM) % 1) + 1) % 1 * N, i = Math.floor(a), j = Math.floor(b), u = a - i, v = b - j, i1 = (i + 1) % N, j1 = (j + 1) % N;
   return (t[(j % N) * N + (i % N)] * (1 - u) + t[(j % N) * N + i1] * u) * (1 - v) + (t[j1 * N + (i % N)] * (1 - u) + t[j1 * N + i1] * u) * v;
 };
-export type Sitio = { /** x donde acaba la pared (arista); fuera se ve el valle. */ arista?: number; /** "bosque" = copas muy abajo · "suelo" = pie de vía */ abajo?: "bosque" | "suelo"; /** y del suelo o de las copas */ base?: number; /** caliza cálida, como la roca plana de la cuenta (por defecto, azulada) */ calida?: boolean; /** desenfoque del fondo en primeros planos */ lejos?: boolean };
-const CALIDOS: RGB[] = ["#8A7358", "#B59C78", "#D3BF9A", "#E3D3B2", "#EFE4CB"].map(hex);
+export type Sitio = { /** x donde acaba la pared (arista); fuera se ve el valle. */ arista?: number; /** "bosque" = copas muy abajo · "suelo" = pie de vía */ abajo?: "bosque" | "suelo"; /** y del suelo o de las copas */ base?: number; /** desenfoque del fondo en primeros planos */ lejos?: boolean };
 const LUZ = nor([-0.55, 0.62, 0.56]);
 /** Pinta el paisaje. `paso` 2 = media resolución. */
 export const pinta = (c: Cam, s: Sitio = {}, paso = 1): HTMLCanvasElement => {
@@ -62,7 +61,7 @@ export const pinta = (c: Cam, s: Sitio = {}, paso = 1): HTMLCanvasElement => {
         let l = n[0] * LUZ[0] + n[1] * LUZ[1] + n[2] * LUZ[2], so = 0; // sombra arrojada
         for (let k = 1; k < 9; k++) { const q = k * 0.055; if (lee(T, x + LUZ[0] * q, y + LUZ[1] * q) > z + LUZ[2] * q + 0.012) { so = 1; break; } }
         l = Math.max(0, l) * (so ? 0.38 : 1); const q = l * 5.1, i = Math.min(3, Math.floor(q)), v = ss(0.42, 0.58, q - i), m = lee(man, x, y);
-        const TT = s.calida ? CALIDOS : TONOS; col = mez(TT[i], TT[i + 1], v); col = mez(col, OCRE, 0.5 * ss(0.5, 0.56, m)); col = mez(col, HUMO, (s.calida ? 0.1 : 0.22) * ss(0.42, 0.38, m));
+        col = mez(TONOS[i], TONOS[i + 1], v); col = mez(col, OCRE, 0.5 * ss(0.5, 0.56, m)); col = mez(col, HUMO, 0.22 * ss(0.42, 0.38, m));
         const nb = ss(9, 60, t) * 0.6; if (nb) col = mez(col, [196, 205, 222], nb); if (!bosque) col = mez(col, HUMO, 0.5 * ss(0.5, 0, y - base));
       }
     }
