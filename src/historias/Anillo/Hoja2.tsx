@@ -22,7 +22,7 @@ export const DeLado: React.FC<{ cam?: Partial<Cam> }> = ({ cam }) => {
 /** 3 s · de frente: colgado, se mira el dedo y no lo ve claro. */
 export const DeFrente: React.FC<{ cam?: Partial<Cam> }> = ({ cam }) => {
   const C: Cam = { pos: [0.42, 4.35, 2.2], mira: [0.17, 3.17, 0.33], f: 1800, ...cam }, c = camara(C), s = 1.75, p: V = [0.02, 3.62, -PARED * s], m = muneca(p, s, 0.4), hip: V = [0.2, 2.4, 0.5], k = { mD: [0.42, 0.42, 0.26] as V, mI: sum(m, hip, -1), pD: [0.12, -0.84, 0.05] as V, pI: [-0.12, -0.84, 0.05] as V, cara: [-0.32, 0.42, 0.85] as V, codoD: [0.7, -0.9, 0.1] as V, codoI: [-0.4, 0, 0.5] as V };
-  return <Lienzo><Roco c={c} ojo={C.pos} /><SombraPared c={c} o={hip} k={k} /><Cazo c={c} p={p} s={s} />
+  return <Lienzo><Roco c={c} ojo={C.pos} sin={[4, 8, 9, 10, 11]} /><SombraPared c={c} o={hip} k={k} /><Cazo c={c} p={p} s={s} />
     <Cuerpo c={c} o={hip} k={k} t={NOVATO} g="duda" ojos={[-0.7, 0.9]} sinMano="I" mD={{ u: [0.85, 0.42, 0.3], s: [0, 0.35, -0.9], dob: [4, 4, 6, 10, 10], abre: 16, k: 1.4, iz: true }} mI={{ u: [0, 1, 0], s: [-1, 0, 0] }} /><ManoEnganchada c={c} p={p} s={s} t={NOVATO} tira={0.4} codo={sum(hip, posar(k).eI)} labio={<Cazo c={c} p={p} s={s} capa="labio" />} /></Lienzo>;
 };
 /** 5 s · la mano, entera, delante de la cara. */
