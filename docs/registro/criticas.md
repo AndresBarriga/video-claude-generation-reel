@@ -93,6 +93,9 @@ _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ign
 | 2026-12-23 | E129 Este mosquetón se abre solo | propuesta v1 | F0: rosca cerrada sin nadie colgando a la vista | (oblig.) 1.ª frase con contradicción; «puede abrirla»; arreglo no infalible → aplicadas |
 | 2026-12-23 | E131 Claro, eres alto | propuesta v1 | F0 con figuras pequeñas y palmo diminuto | (oblig.) reescribir frases copiadas de betaclimblab: estudio, cadera, envío → aplicadas |
 | 23-dic | E130 El friend | propuesta v1 | friend diminuto y cinta tapada: no se ve que cuelga | (oblig.) F0 colgada de verdad; gatillo solo sin carga → aplicadas |
+| 2026-12-24 | E142 Te faltan dos minutos | propuesta | F0: la mano que suelta compite con la fila 1–5 | Campus: menores de 18; regleta: sin soltarse, calentar, dolor |
+| 2026-12-24 | E143 Cinco, cuatro, tres | propuesta | F0 se lee como lista; el reto llega tarde | (oblig.) colgadas: margen, agarre sin arqueo completo, parar si duele → aplicadas |
+| 24-dic | E123 Tu semana (v7, arranque B) | propuesta v7 | F0 solo ella escalando; la comparación no se ve | (oblig.) F0 los dos grandes, rótulo entero, «adelantado» → aplicadas |
 | 23-dic | E139 El anillo | propuesta v1 | el enganche no se ve, solo lo cuenta el texto; pie ilegible | (oblig.) enganche visible con muesca; 16 y 50 kg; «unos diecisiete» → aplicadas |
 | 24-dic | E139 El anillo | propuesta v3 | enganche y caída no se ven; anillo diminuto | (oblig.) F0: anillo topando en el reborde, pies fuera → aplicada; plano de perfil en corte |
 | 24-dic | E139 El anillo | F0 con cazo real | el dedo pasa por encima del cazo; no se ve por qué se engancha | (oblig.) dedo dentro del hueco y anillo tras el labio; 1 s de perfil → aplicadas |

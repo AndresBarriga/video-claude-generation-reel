@@ -1,0 +1,137 @@
+{
+ "id": "E123",
+ "titulo": "Tu semana de escalador (cada día, un trabajo)",
+ "nicho": "escalada",
+ "molde_gancho": "gemelos (mismos tres días, solo uno mejora) + medidor fijo",
+ "motor_radar": "2 gemelos + 3 medidor fijo",
+ "f0_prueba": true,
+ "plantilla": "Semana",
+ "tipo_publicacion": "normal",
+ "verificado": true,
+ "fuentes": [
+  "Eterna Climb, «Rutina de entrenamiento de escalada» (3 días: movimiento, límite, 4x4; vías: metros fáciles, 2–3 vías cerca del máximo con 10–15 min, dobles; principiantes: límite y 4x4 tras 6–12 meses).",
+  "Lattice / UKClimbing (Tom Randall): con 3 días, vías ≥2 sesiones de resistencia, bloque ≥1.",
+  "James Lucas, «Moonboard Your Way to Max Power»: bloque al límite en Moonboard."
+ ],
+ "bucles": {
+  "L1": "¿Qué hace distinto el que mejora?",
+  "L2": "¿Qué toca cada día?"
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "abre": [
+    "L1"
+   ],
+   "visual": "abre",
+   "texto": "Los dos van tres días al roco. Uno va con los colegas y se mete en lo primero que ve.",
+   "claves": [
+    "roco.",
+    "colegas",
+    "primero"
+   ]
+  },
+  {
+   "tipo": "gancho",
+   "abre": [
+    "L1"
+   ],
+   "visual": "diferencia",
+   "texto": "El otro lleva un plan. Guárdatelo: vale para bloque y para vías.",
+   "claves": [
+    "plan.",
+    "Guárdatelo:",
+    "bloque",
+    "vías."
+   ]
+  },
+  {
+   "tipo": "gancho",
+   "abre": [
+    "L1"
+   ],
+   "visual": "dia1",
+   "texto": "Día uno, movimiento: diez a catorce bloques que te salgan a la primera o a la segunda. En vías, muchos metros fáciles.",
+   "claves": [
+    "uno,",
+    "movimiento:",
+    "catorce",
+    "primera",
+    "metros"
+   ]
+  },
+  {
+   "tipo": "gancho",
+   "abre": [
+    "L1"
+   ],
+   "visual": "dia2",
+   "texto": "Día dos, límite. Tablero tipo Moonboard: se encienden las presas y vas a muerte. Cinco bloques, tres intentos, dos minutos entre intento e intento. En vías, dos o tres cerca de tu máximo, con diez minutos entre una y otra.",
+   "claves": [
+    "dos,",
+    "límite.",
+    "Moonboard:",
+    "muerte.",
+    "Cinco",
+    "minutos",
+    "máximo,",
+    "diez"
+   ]
+  },
+  {
+   "tipo": "gancho",
+   "abre": [
+    "L1"
+   ],
+   "visual": "dia3",
+   "texto": "Día tres, aguante: cuatro por cuatro. Eliges cuatro bloques, dos o tres grados por debajo de tu límite, y los encadenas uno detrás de otro, casi sin descanso. Eso es una ronda. Descansas tres minutos y repites hasta hacer cuatro. En la cuarta ya no sabes ni cómo te llamas. En vías, dobles: la misma vía dos veces seguidas.",
+   "claves": [
+    "tres,",
+    "aguante:",
+    "cuatro",
+    "encadenas",
+    "ronda.",
+    "minutos",
+    "llamas.",
+    "dobles:",
+    "seguidas."
+   ]
+  },
+  {
+   "tipo": "gancho",
+   "abre": [
+    "L1"
+   ],
+   "visual": "descanso",
+   "texto": "Y entre medias, descanso. Sí, el sofá también cuenta.",
+   "claves": [
+    "descanso.",
+    "sofá"
+   ]
+  },
+  {
+   "tipo": "gancho",
+   "abre": [
+    "L1"
+   ],
+   "visual": "aviso",
+   "texto": "¿Llevas menos de un año escalando? Quédate con el día uno.",
+   "claves": [
+    "año",
+    "uno."
+   ]
+  },
+  {
+   "tipo": "gancho",
+   "abre": [
+    "L1"
+   ],
+   "visual": "cierre",
+   "texto": "Mándaselo al que lleva tres años haciendo los mismos bloques.",
+   "claves": [
+    "Mándaselo",
+    "bloques."
+   ]
+  }
+ ]
+}

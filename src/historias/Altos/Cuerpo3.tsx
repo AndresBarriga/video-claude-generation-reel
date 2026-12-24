@@ -10,7 +10,7 @@ export const EL = { "--e-top": REPARTO.el.chaqueta, "--e-topS": REPARTO.el.chaqu
 const v = (n: string, d: string) => `var(--e-${n}, ${d})`, PIEL = v("piel", A.piel!), PIELS = v("pielS", A.pielSombra!), TOP = v("top", A.chaqueta!), TOPS = v("topS", A.chaquetaSombra!), MALLA = v("malla", A.pantalon!), MALLAS = v("mallaS", "#1F2937");
 /** Pie de gato visto por el talón. */
 const Talon: React.FC = () => <g><path d="M-25 -50 Q-31 -20 -28 0 Q0 9 28 0 Q31 -20 25 -50 Z" fill="#D9472F" /><path d="M25 -50 Q31 -20 28 0 L8 5 Q16 -20 8 -50 Z" fill="#B23722" /><path d="M-29 -8 Q0 2 29 -8 L28 5 Q0 14 -28 5 Z" fill="#141B26" /><path d="M0 -50 V-6" stroke="#8F2A19" strokeWidth={4} /><rect x={-7} y={-56} width={14} height={18} rx={6} fill="#141B26" /></g>;
-export const Cuerpo3: React.FC<{ q: "el" | "ella"; p: Pose; g?: Gesto; az?: number; x0?: number; sombra?: boolean; cae?: number }> = ({ q, p, g = "normal", az = 0, x0 = 540, sombra = true, cae = 0 }) => {
+export const Cuerpo3: React.FC<{ q: "el" | "ella"; p: Pose; g?: Gesto; az?: number; x0?: number; sombra?: boolean; cae?: number; ropa?: string[] }> = ({ q, p, g = "normal", az = 0, x0 = 540, sombra = true, cae = 0, ropa }) => {
   const k = TALLA[q], C = camara(az, x0 / k), P = (a: V3) => ({ x: C.x(a), y: a.y }), { e, H, S, D, F, hD, hI, cD, cI, aD, aI } = base(p, k), lado = az > 45;
   const xF = (d: V3) => d.x * C.c - d.n * C.s, zF = (d: V3) => d.x * C.s + d.n * C.c;
   const gD = p.pieGD ?? -38, gI = p.pieGI ?? 38, tob = (f: V3, a: number, t: number): V3 => ({ x: f.x + Math.sin(a * R) * 16, y: f.y - 44 - t, n: f.n + Math.cos(a * R) * 16 });
@@ -41,5 +41,5 @@ export const Cuerpo3: React.FC<{ q: "el" | "ella"; p: Pose; g?: Gesto; az?: numb
     [zT - 1, <g key="m" transform={`translate(${cab.x} ${cab.y}) rotate(${rc})`}><MelenaAtras phi={mira} corto={q === "el"} cae={cae} /></g>],
   ];
   item.sort((a, b) => a[0] - b[0]);
-  return <g style={{ ...(q === "el" ? EL : {}), ...(sombra && C.c > 0.05 ? { filter: `drop-shadow(${34 * C.c}px 40px 0 rgba(70,74,98,${0.42 * C.c}))` } : {}) }} transform={`scale(${k})`}>{item.map((i) => i[1])}</g>;
+  return <g style={{ ...(q === "el" ? EL : {}), ...(ropa ? { "--e-top": ropa[0], "--e-topS": ropa[1] } : {}), ...(sombra && C.c > 0.05 ? { filter: `drop-shadow(${34 * C.c}px 40px 0 rgba(70,74,98,${0.42 * C.c}))` } : {}) }} transform={`scale(${k})`}>{item.map((i) => i[1])}</g>;
 };
