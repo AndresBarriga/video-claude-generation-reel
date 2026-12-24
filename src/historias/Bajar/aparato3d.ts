@@ -33,7 +33,7 @@ export const tuboAsistido = (g, m) => {
 };
 /** La mano que frena, en la cuerda. k 1 = puño cerrado · 0 = floja. */
 const CERRADA = () => ({ ...agarre(0.066, 0.66, -0.285, false, [8, 1, -7, -15]), thumb: [-31, -73, -10, -25] }); // el pulgar queda por dentro, tapado por el puño
-const freno = (g, c, k, yF, codo) => { const y = L(0.8, 0.66, k), z = L(-0.32, -0.285, k); return empuna(g, { c, R: 0.066, y, z, q: mezQ(puno(0), CERRADA(), k), abre: 0.1 * (1 - k), codo: codo ?? [-2.5, yF - 1.3, 1.9] }); };
+const freno = (g, c, k, yF, codo) => { const y = L(0.8, 0.66, k), z = L(-0.32, -0.285, k); return empuna(g, { c, R: 0.066, y, z, q: mezQ(puno(0, [30, 20, 8, 6]), CERRADA(), k), abre: 0.1 * (1 - k), codo: codo ?? [-2.5, yF - 1.3, 1.9] }); };
 /** Dónde queda el puño de la mano guía: la cuerda cuelga justo delante de la punta del morro. */
 const colgada = (a) => { const p = gira(a, [1.16, 0.4]); return p[0] + 0.24; };
 export type _ = 0;

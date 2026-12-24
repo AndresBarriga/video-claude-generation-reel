@@ -35,7 +35,7 @@ export const Lado: React.FC<{ c: C2; sh?: number; m?: number; children?: React.R
   <defs><linearGradient id="r2-nave" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#4E656F" /><stop offset="1" stopColor="#6E8992" /></linearGradient><linearGradient id="r2-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#8EC3D6" /><stop offset="1" stopColor="#FCE7B8" /></linearGradient>
     <linearGradient id="r2-cara" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#B98348" /><stop offset="1" stopColor="#E3B273" /></linearGradient><linearGradient id="r2-canto" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#F0CB92" /><stop offset=".12" stopColor="#D9A766" /><stop offset="1" stopColor="#9A6A38" /></linearGradient><linearGradient id="r2-colch" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#2F8F84" /><stop offset="1" stopColor="#15453F" /></linearGradient></defs>
   <g transform={`translate(${540 + Math.sin(sh * 7.3) * Math.min(14, sh)} ${960 + Math.cos(sh * 9.1) * Math.min(12, sh)}) scale(${c.z}) translate(${-c.x} ${-c.y})`}>
-    <Fondo px={(c.x - 400) * .4} py={(c.y + 700) * .3} cerca={Math.max(0, Math.min(1, (c.z - 1.62) / .12))} />
+    <Fondo px={(c.x - 400) * .4} py={(c.y + 700) * .3} cerca={Math.max(0, Math.min(1, (c.z - 1.49) / .1))} />
     {/* pared de lado: la cara en escorzo (con presas y tuercas) y el canto de contrachapado */}
     <path d={`M${XW} ${TOPE - 60} L${XW - PF} ${TOPE - 40} L${XW - PF} -6 L${XW} 0 Z`} fill="url(#r2-cara)" opacity={.001} />
     <rect x={XW} y={TOPE - 60} width={900} height={-TOPE + 70} fill="url(#r2-canto)" />

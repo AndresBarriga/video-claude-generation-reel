@@ -24,7 +24,7 @@ export const DosManos: React.FC<P> = ({ pal }) => {
   const c = cam3({ pos: [5, 1, 14.5], mira: [.1, -.75, 0] }, CM, sv(tr(f, 6, 30))), m = L(0, 1, sv(tr(f, fO, fO + 14))) - .85 * sv(tr(f, fF - 2, fF + 8)), y = -2.3 + .28 * sv(tr(f, fO, fO + 14)) - .3 * sv(tr(f, fF - 3, fF + 6));
   const uno = tr(f, fA - 5, fA + 4) * (1 - tr(f, fB - 9, fB - 4)), dos = tr(f, fB - 4, fB + 5), pu = proy([1.75, .15, 0], c);
   return <><Fondo x={-f * .35} apaga={.38 * Math.max(uno, dos)} /><Manos o={{ cam: c, morro: m, freno: 1, yF: y, fase: f < 14 ? 6 - pasa(f, [[0, 14], [13, 0]]) : 6 + pasa(f, [[0, 0], [fO, 0], [fO + 12, 3.2], [fF - 4, 3.2], [fF + 5, 0]]), foco: dos > 0 ? "freno" : "guia", fk: dos > 0 ? dos : uno }} />
-    <Capa>{f < fB - 6 && <><Flecha x={pu.x} y={pu.y + 40} a={-90} largo={190} k={sv(tr(f, fO, fO + 9))} /><Placa x={pu.x - 20} y={pu.y - 260} t="ABRE" k={tr(f, fO, fO + 8)} /></>}{f > fF - 3 && <><Flecha x={730} y={1440} a={90} largo={180} k={sv(tr(f, fF - 2, fF + 7))} c={VE} /><Placa x={480} y={1540} t="FRENA" col={VE} tinta="#fff" k={tr(f, fF, fF + 8)} /></>}</Capa><Rebobina f={f} /></>;
+    <Capa>{f < fB - 6 && <><Flecha x={pu.x} y={pu.y + 80} a={-90} largo={180} k={sv(tr(f, fO, fO + 9))} /><Placa x={pu.x - 20} y={pu.y - 205} t="ABRE" k={tr(f, fO, fO + 8)} /></>}{f > fF - 3 && <><Flecha x={730} y={1440} a={90} largo={180} k={sv(tr(f, fF - 2, fF + 7))} c={VE} /><Placa x={480} y={1540} t="FRENA" col={VE} tinta="#fff" k={tr(f, fF, fF + 8)} /></>}</Capa><Rebobina f={f} /></>;
 };
 /** «Ha abierto de más. Y la de abajo iba floja»: la causa, a cámara lenta. */
 export const Fallo: React.FC<P> = ({ d, pal }) => {
@@ -32,7 +32,7 @@ export const Fallo: React.FC<P> = ({ d, pal }) => {
   const c = cam3(cam3(CM, { pos: [4.2, 1.1, 10.6], mira: [.66, -.4, 0] }, sv(tr(f, 0, 24))), { pos: [3.7, -1.3, 6.3], mira: [.86, -2.0, 0] }, sv(tr(f, fB - 6, fB + 14)) * (1 + .05 * tr(f, fB + 14, d)));
   const k = sv(tr(f, fO, fM + 2)), m = L(1, 2, k), fr = L(1, .22, sv(tr(f, fB, fF + 4))), dos = tr(f, fB - 4, fB + 5);
   return <><Fondo x={-f * .3} y={-160 * sv(tr(f, fB - 6, fB + 14))} s={1 + .3 * sv(tr(f, fB - 6, fB + 14))} apaga={.38 * dos} /><Manos o={{ cam: c, morro: m, freno: fr, fase: pasa(f, [[0, 1.6], [fO, 1.6], [fM, 5], [fF, 11]]), foco: "freno", fk: dos }} />
-    <Capa>{f < fB - 2 && <><Flecha x={proy([1.75, -.2, 0], c).x} y={proy([1.75, -.2, 0], c).y} a={-90} largo={300} k={k} c={RO} /></>}{[[400, 600], [1330, 1900]].map(([y0, y1]) => <Rayas key={y0} f={f} k={tr(f, fB, fF)} x={proy([1.1, y0 < 900 ? -1.1 : -2.9, 0], c).x} y0={y0} y1={y1} an={80} />)}{f > fF - 4 && <Placa x={420} y={1500} t="FLOJA" col={RO} tinta="#fff" k={tr(f, fF - 2, fF + 6)} />}</Capa></>;
+    <Capa>{f < fB - 2 && <><Flecha x={proy([1.75, -.2, 0], c).x} y={proy([1.75, -.2, 0], c).y} a={-90} largo={300} k={k} c={RO} /></>}{[[400, 600], [1330, 1900]].map(([y0, y1]) => <Rayas key={y0} f={f} k={tr(f, fB, fF)} x={proy([1.1, y0 < 900 ? -1.1 : -2.9, 0], c).x} y0={y0} y1={y1} an={118} />)}{f > fF - 4 && <Placa x={380} y={1500} t="FLOJA" col={RO} tinta="#fff" k={tr(f, fF - 2, fF + 6)} />}</Capa></>;
 };
 /** «Cinco metros de caída son un segundo»: caída libre real (5 m en 30 fotogramas) y corte justo antes del suelo. */
 export const Segundo: React.FC<P> = ({ pal }) => {

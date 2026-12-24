@@ -1,6 +1,6 @@
 # E137 · Los últimos cinco metros
 
-**Estado: arranque A aprobado; tercer borrador sin voz (24-dic); falta el OK de Andrés (puerta 2) y la voz de Danny.** Hoja: `arranques.png`.
+**Estado: arranque A aprobado; tercer borrador (24-dic), ya montado con la voz de Danny que mandó Andrés; falta su OK (puerta 2).** Hoja: `arranques.png`.
 
 OK de Andrés (puerta 1): 2026-12-23 (arranque A)
 
@@ -31,7 +31,7 @@ Una mano abre el aparato; la otra frena. La que frena va cerrada en la cuerda ha
 - **Sonido (A):** murmullo de rocódromo y roce suave de la cuerda desde el fotograma 0; en «se escapa», el roce se vuelve zumbido que sube; corte a silencio antes del suelo.
 - **Los 4 fallos (A):** retraso: no, «cinco metros» y se ve el suelo · confusión: no hay jerga · irrelevancia: no, pasa en cada vía · desinterés: no, el peligro está donde nadie mira.
 
-## Guion (≈ 54 s)
+## Guion (50 s con la voz de Danny; los segundos de la tabla son los del borrador simulado)
 | s | Voz | Pantalla | Bucle |
 |---|---|---|---|
 | 0–6 gancho | Cinco metros. Casi estás abajo… y la cuerda se escapa. ¿Le da tiempo a pararla? | Ella grande, sentada en el arnés, tranquila, con el suelo y quien la baja debajo; la cuerda ya corre → las manos → la cuerda corre → su cara → plano general. Regla de metros 5 → 3 | abre 1 |
@@ -85,6 +85,7 @@ Comprobó en las fuentes las cifras del informe, Petzl y Mammut.
 Skip 26–34 % · seguidores 1,5–4 por 1.000 vistas.
 
 ## Decisiones de Andrés
+- 24-dic 10:54: manda la voz de Danny (`voz-danny.mp3`, texto tal cual) mientras se terminaba el tercer borrador. No es un OK del borrador: se le enseña con la voz puesta y se espera.
 - 24-dic 10:03 (2.º borrador): «las caras salen mal, hay demasiado 3D, no me gusta»; reconoce el GriGri; que se diga lo del **GriGri+** (se bloquea) y «cúrratelo un poco más». Hecho en el 3.º: 3D solo en los primeros planos de manos; todo lo demás en 2D con los personajes de la cuenta; escena nueva `plus`. De su frase «con el GriGri+ eso no podría pasar» se dice solo la parte que firma Petzl.
 - 24-dic 09:04: **sigue el tubo** («se entendía mejor») y **nota en pantalla** con el reparto: tubo 9 de 12, GriGri o Neox 2, nudo 1, con «el informe no dice cuánto se usa cada aparato» debajo. El plano de los doce cayendo se queda («está chulo»). Las manos del GriGri, rehechas («son horribles, ponle más esfuerzo»).
 - 24-dic 08:57: el borrador «está bien»; duda si hace falta 3D en todo. Mezcla acordada: primeros planos en 3D solo cuando la mano hace algo; el resto, el rocódromo.
