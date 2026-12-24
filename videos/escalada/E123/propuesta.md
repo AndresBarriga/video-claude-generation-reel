@@ -209,3 +209,5 @@ Hoja: `HojaSemanaElegida`.
 | 27 | Reabre | Y falta el peor: el viernes. | VIERNES sigue tapado; él prueba el paso y se cae |
 
 La semana de ella se destapa día a día: la pregunta no se cierra del todo hasta el s 36. La pregunta va en el s 5 y no abre el vídeo (T7: las preguntas-examen de apertura, skip 38–41 %).
+
+OK de Andrés (puerta 1) v7.1: 2026-12-24 10:01 («Sí. Y me dices texto y te lo doy ya»). Voz de Danny enviada por él a las 10:03: el borrador va ya con voz.

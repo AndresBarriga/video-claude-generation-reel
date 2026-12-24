@@ -8,21 +8,21 @@ import { Cuerpo3 } from "../Altos/Cuerpo3";
 import { cayendo, cuelga, dePie, pieAlto, sentado } from "../Altos/poses";
 import type { Pose } from "../Altos/esqueleto";
 const T = "#141B26", AM = "#FFC83D", RO = "#FF5A3C", VE = "#4CC38A";
-const n3 = (x: number, y: number, n: number) => ({ x, y, n });
+export const n3 = (x: number, y: number, n: number) => ({ x, y, n });
 /** Camisetas de él: mismo personaje de siempre (gorro teja, barba), otro día. */
-const ROPA = [["#3F7F86", "#2A5A60"], ["#D9705C", "#A84C3C"], ["#7E6BB8", "#5B4B8E"], ["#5E8F56", "#42693C"]];
-const X = 540, SO = "drop-shadow(14px 20px 0 rgba(8,12,22,.34))";
+export const ROPA = [["#3F7F86", "#2A5A60"], ["#D9705C", "#A84C3C"], ["#7E6BB8", "#5B4B8E"], ["#5E8F56", "#42693C"]];
+export const X = 540, SO = "drop-shadow(14px 20px 0 rgba(8,12,22,.34))";
 // ——— Gestos de él (1,90). Sin cara de susto: esfuerzo, normal o risa.
-const estirado: Pose = { ...cuelga(X, "el"), cadera: n3(X + 8, 1000, 130), hombros: n3(X + 24, 832, 112), nod: 14, manoD: n3(X + 104, 578, 92), agD: 0, manoI: n3(X - 36, 641, 82), codoD: n3(1, 0.3, 0.5) };
-const pie = pieAlto(X, "el"), vuela = (y: number): Pose => ({ ...cayendo(X + 40, y), nod: 4 });
+export const estirado: Pose = { ...cuelga(X, "el"), cadera: n3(X + 8, 1000, 130), hombros: n3(X + 24, 832, 112), nod: 14, manoD: n3(X + 104, 578, 92), agD: 0, manoI: n3(X - 36, 641, 82), codoD: n3(1, 0.3, 0.5) };
+export const pie = pieAlto(X, "el"), vuela = (y: number): Pose => ({ ...cayendo(X + 40, y), nod: 4 });
 /** Zonas del roco: cambia la pared, los volúmenes y el color del bloque. */
-const ZONA = [
+export const ZONA = [
   { p: ["#4A678F", "#2D4164", "#22334F"], v: ["#D9AE78", "#C3945D", "#A97C4A"], b: AZ },
   { p: ["#E3D3B8", "#C6B08C", "#A8916C"], v: ["#4F7C84", "#3E656C", "#2D4C52"], b: RS },
   { p: ["#8FB3A6", "#658C80", "#4E7167"], v: ["#F0E3CB", "#D8C7A6", "#B6A27F"], b: NA },
   { p: ["#C9D3DE", "#A3B2C2", "#8697A9"], v: ["#E08A5B", "#C26F42", "#96522E"], b: VD },
 ];
-const Pared: React.FC<{ z?: number }> = ({ z = 0 }) => { const c = ZONA[z], id = `se-p${z}`; return <g>
+export const Pared: React.FC<{ z?: number }> = ({ z = 0 }) => { const c = ZONA[z], id = `se-p${z}`; return <g>
   <defs><linearGradient id={id} x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor={c.p[0]} /><stop offset="1" stopColor={c.p[1]} /></linearGradient><radialGradient id="se-l"><stop offset="0" stopColor="#fff" stopOpacity=".34" /><stop offset="1" stopColor="#fff" stopOpacity="0" /></radialGradient></defs>
   <rect x={-1600} y={-1200} width={4400} height={2900} fill={`url(#${id})`} /><ellipse cx={560} cy={640} rx={820} ry={900} fill="url(#se-l)" />
   {[-1240, -620, 0, 900, 1520].map((x) => <path key={x} d={`M${x} -1200 V1640`} stroke={c.p[2]} strokeWidth={7} />)}{[-520, 220, 1120].map((y) => <path key={y} d={`M-1600 ${y} H2800`} stroke={c.p[2]} strokeWidth={7} />)}
@@ -30,15 +30,15 @@ const Pared: React.FC<{ z?: number }> = ({ z = 0 }) => { const c = ZONA[z], id =
   <g style={{ filter: SO }} transform={["", "translate(1080 60) scale(-1 1)", "translate(-90 -190)", "translate(1180 -120) scale(-1 1)"][z]}><path d="M-20 1080 L250 860 L-240 700 Z" fill={c.v[0]} /><path d="M-20 1080 L250 860 L30 880 Z" fill={c.v[2]} /><path d="M-240 700 L30 880 L-20 1080 Z" fill={c.v[1]} /><path d="M900 940 L1270 1120 L1160 720 Z" fill={c.v[0]} /><path d="M900 940 L1270 1120 L1120 930 Z" fill={c.v[2]} /></g>
   {([[200, 440], [150, 1310], [930, 520], [960, 1290], [330, 130], [880, 90]] as const).map(([x, y], i) => { const k = ZONA[(z + 1 + (i % 3)) % 4].b; return <g key={i} opacity={0.7}><Presa x={x} y={y} c={k[0]} s={k[1]} o={k[2]} w={0.75} pie={i % 2 === 1} /></g>; })}
 </g>; };
-type Tipo = "estira" | "pie" | "vuela" | "ella";
+export type Tipo = "estira" | "pie" | "vuela" | "ella";
 /** Las presas de cada bloque, del color de su zona. */
-const Bloque: React.FC<{ t: Tipo; z: number; aro?: number }> = ({ t, z, aro = 0 }) => { const c = ZONA[z].b, q = { c: c[0], s: c[1], o: c[2] }; return <g><Magnesio x={X} y={636} /><Presa x={X} y={636} {...q} w={1.12} />{t === "estira" || t === "vuela" ? <Presa x={X + 130} y={446} {...q} aro={aro} /> : <Presa x={X - 96} y={452} {...q} w={0.9} />}{t !== "estira" && <Presa x={X + 178} y={1000} {...q} pie w={1.1} />}<Presa x={X - 66} y={1296} {...q} pie /><Presa x={X + 66} y={1296} {...q} pie /></g>; };
-const El: React.FC<{ t: Exclude<Tipo, "ella">; g?: Gesto; r?: number; y?: number; sombra?: boolean }> = ({ t, g = "esfuerzo", r = 0, y = 1130, sombra }) => <Cuerpo3 q="el" p={t === "estira" ? estirado : t === "pie" ? pie : vuela(y)} g={g} ropa={ROPA[r]} sombra={sombra} />;
-const Ella: React.FC<{ g?: Gesto; mira?: number }> = ({ g = "alivio", mira }) => <Cuerpo3 q="ella" p={{ ...dePie(X), ...(mira ? { mira, nod: 0 } : {}) }} g={g} />;
+export const Bloque: React.FC<{ t: Tipo; z: number; aro?: number }> = ({ t, z, aro = 0 }) => { const c = ZONA[z].b, q = { c: c[0], s: c[1], o: c[2] }; return <g><Magnesio x={X} y={636} /><Presa x={X} y={636} {...q} w={1.12} />{t === "estira" || t === "vuela" ? <Presa x={X + 130} y={446} {...q} aro={aro} /> : <Presa x={X - 96} y={452} {...q} w={0.9} />}{t !== "estira" && <Presa x={X + 178} y={1000} {...q} pie w={1.1} />}<Presa x={X - 66} y={1296} {...q} pie /><Presa x={X + 66} y={1296} {...q} pie /></g>; };
+export const El: React.FC<{ t: Exclude<Tipo, "ella">; g?: Gesto; r?: number; y?: number; sombra?: boolean }> = ({ t, g = "esfuerzo", r = 0, y = 1130, sombra }) => <Cuerpo3 q="el" p={t === "estira" ? estirado : t === "pie" ? pie : vuela(y)} g={g} ropa={ROPA[r]} sombra={sombra} />;
+export const Ella: React.FC<{ g?: Gesto; mira?: number }> = ({ g = "alivio", mira }) => <Cuerpo3 q="ella" p={{ ...dePie(X), ...(mira ? { mira, nod: 0 } : {}) }} g={g} />;
 /** Una escena entera; `esp` la refleja para que no parezca el mismo bloque. */
-const Esc: React.FC<{ z: number; esp?: boolean; children: React.ReactNode }> = ({ z, esp, children }) => <g transform={esp ? "translate(1080 0) scale(-1 1)" : undefined}><Pared z={z} /><Suelo />{children}</g>;
-const Suelo: React.FC = () => <g><rect x={-1600} y={1640} width={4400} height={1100} fill="#8E3B37" /><rect x={-1600} y={1640} width={4400} height={34} fill="#C25A52" /><path d="M-1600 1700 H2800" stroke="#6C2A28" strokeWidth={5} strokeDasharray="26 14" />{[-300, 500, 1300].map((x) => <path key={x} d={`M${x} 1644 V2700`} stroke="#6C2A28" strokeWidth={7} />)}</g>;
-const Estela: React.FC<{ y: number }> = ({ y }) => <g stroke="#fff" strokeWidth={10} strokeLinecap="round" opacity={0.6}>{[-190, -90, 70, 180].map((d, i) => <path key={d} d={`M${X + d} ${y - 400 - i * 24} v-${130 + 30 * (i % 2)}`} />)}</g>;
+export const Esc: React.FC<{ z: number; esp?: boolean; children: React.ReactNode }> = ({ z, esp, children }) => <g transform={esp ? "translate(1080 0) scale(-1 1)" : undefined}><Pared z={z} /><Suelo />{children}</g>;
+export const Suelo: React.FC = () => <g><rect x={-1600} y={1640} width={4400} height={1100} fill="#8E3B37" /><rect x={-1600} y={1640} width={4400} height={34} fill="#C25A52" /><path d="M-1600 1700 H2800" stroke="#6C2A28" strokeWidth={5} strokeDasharray="26 14" />{[-300, 500, 1300].map((x) => <path key={x} d={`M${x} 1644 V2700`} stroke="#6C2A28" strokeWidth={7} />)}</g>;
+export const Estela: React.FC<{ y: number }> = ({ y }) => <g stroke="#fff" strokeWidth={10} strokeLinecap="round" opacity={0.6}>{[-190, -90, 70, 180].map((d, i) => <path key={d} d={`M${X + d} ${y - 400 - i * 24} v-${130 + 30 * (i % 2)}`} />)}</g>;
 type Dia = { d: string; t?: string; r?: number };
 /** L · X · V: el único medidor. Se llena de lunes. */
 const Tira: React.FC<{ v: Dia[]; y?: number }> = ({ v, y = 1390 }) => <div style={{ position: "absolute", top: y, left: 60, width: 960, display: "flex", gap: 20 }}>{v.map((x, i) => <div key={i} style={{ flex: 1, height: 210, borderRadius: 26, overflow: "hidden", border: `7px solid ${T}`, background: x.t ? "#fff" : "rgba(255,255,255,.28)", textAlign: "center", fontFamily: fuenteTitulo, fontWeight: 800 }}><div style={{ background: x.t ? ROPA[x.r ?? 0][0] : "#5B6B83", color: "#fff", fontSize: 40, lineHeight: "62px", height: 62 }}>{x.d}</div><div style={{ fontSize: (x.t ?? "").length > 6 ? 50 : 76, lineHeight: (x.t ?? "").length > 6 ? "56px" : "134px", paddingTop: (x.t ?? "").length > 6 ? 11 : 0, color: T }}>{x.t ?? ""}</div></div>)}</div>;
@@ -55,7 +55,7 @@ export const Cuadro: React.FC<{ f: F }> = ({ f }) => <div style={{ position: "re
 /** El año entero: bloques distintos, mismo grado. */
 const Ano: React.FC = () => <g>{Array.from({ length: 15 }, (_, i) => { const w = 360, h = 384, x = (i % 3) * w, y = Math.floor(i / 3) * h, t = (["estira", "pie", "vuela"] as const)[(i * 2 + Math.floor(i / 3)) % 3], z = (i * 3 + Math.floor(i / 3)) % 4; return <svg key={i} x={x} y={y} width={w} height={h} viewBox={`0 0 ${w} ${h}`}><g transform={`translate(${w / 2} ${h / 2}) scale(.42) translate(-560 -900)`}><Esc z={z} esp={i % 2 === 1}><Bloque t={t} z={z} /><El t={t} y={1060} g={t === "vuela" ? "alivio" : "esfuerzo"} r={(i * 3 + 1) % 4} sombra={false} /></Esc></g><rect width={w} height={h} fill="none" stroke={T} strokeWidth={10} /></svg>; })}</g>;
 const LS = (n: number): Dia[] => ["LUN", "MIÉ", "VIE"].map((d, i) => ({ d, t: i < n ? "LO QUE SALGA" : undefined, r: i }));
-const Sentado: React.FC<{ x: number; g?: Gesto; r?: number; nod?: number; mira?: number }> = ({ x, g = "normal", r = 0, nod = 20, mira = 82 }) => <Cuerpo3 q="el" p={{ ...sentado(x), nod, mira }} g={g} ropa={ROPA[r]} />;
+export const Sentado: React.FC<{ x: number; g?: Gesto; r?: number; nod?: number; mira?: number }> = ({ x, g = "normal", r = 0, nod = 20, mira = 82 }) => <Cuerpo3 q="el" p={{ ...sentado(x), nod, mira }} g={g} ropa={ROPA[r]} />;
 export const FILAS: { n: string; d: string; f: F[] }[] = [
   { n: "A · 150 días, el mismo grado", d: "choque · «¿cómo que el mismo?»", f: [
     { t: ["DÍA 1"], col: AM, tam: 200, sub: "Ciento cincuenta días de roco.", z: [610, 640, 1.75, -3], grado: "#fff", m: <Esc z={0}><Bloque t="estira" z={0} aro={1} /><El t="estira" /></Esc> },
