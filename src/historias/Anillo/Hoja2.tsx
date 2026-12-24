@@ -1,37 +1,10 @@
-// E139 · hoja del gancho nuevo (24-dic): 0, 1, 2, 3 y 5 s. 2D trabajado; 3D solo en el enganche de cerca.
+// E139 · hoja del gancho aprobado (24-dic): 0, 1, 2, 3 y 5 s, más el texto. Todo en 2D.
 import React from "react";
 import { AbsoluteFill } from "remotion";
 import { fuenteTexto, fuenteTitulo } from "../../tema";
 import { Perfil } from "./Perfil";
-import { Cazo, ManoEnganchada, muneca, PARED } from "./cazo";
-import { AMIGA, camara, CO, Cuerpo, NOVATO, posar, Roco, SombraPared, sum, T, type V } from "./mundo2d";
-type Cam = Parameters<typeof camara>[0];
-export const Lienzo: React.FC<{ children: React.ReactNode; fondo?: string }> = ({ children, fondo = CO.lado }) => <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ position: "absolute", inset: 0, background: fondo }}>{children}</svg>;
-/** 0 s · pegado a la pared, por encima del cazo: el anular sigue dentro, la alianza trabada detrás del labio y todo lo demás en el aire. */
-export const DesdeElCanto: React.FC<{ cam?: Partial<Cam>; tira?: number; solo?: boolean; marca?: boolean }> = ({ cam, tira = 0.6, solo, marca = true }) => {
-  const C: Cam = { pos: [0.36, 4.3, 0.44], mira: [-0.035, 3.34, 0.255], f: 1330, ...cam }, c = camara(C), s = 2, p: V = [0, 3.62, -PARED * s], m = muneca(p, s, tira), hip: V = [-0.17, 2.36, 0.45], k = { mD: sum(m, hip, -1), mI: [-0.52, 0.72, 0.28] as V, pD: [0.36, -0.68, 0.32] as V, pI: [-0.26, -0.78, 0.1] as V, cara: [0.4, 0.86, 0.1] as V, rodD: [0.3, 0.2, 1] as V, rodI: [-0.5, 0.1, 0.8] as V };
-  return <Lienzo><Roco c={c} ojo={C.pos} /><SombraPared c={c} o={hip} k={k} />{!solo && <Cuerpo c={c} o={hip} k={k} t={NOVATO} g="miedo" sudor={3} ojos={[0.4, 0.8]} sinMano mD={{ u: [0, 1, 0], s: [-1, 0, 0] }} mI={{ u: [-0.55, 0.75, 0.35], s: [0.7, 0.6, 0], abre: 15, k: 1.4, iz: true }} />}<Cazo c={c} p={p} s={s} /><ManoEnganchada c={c} p={p} s={s} t={NOVATO} tira={tira} codo={sum(hip, posar(k).eD)} labio={<Cazo c={c} p={p} s={s} capa="labio" />} />{marca && (() => { const q = c.p(sum(p, [-0.006, 0.01, -0.013], s)); return <Rayas x={q.x} y={q.y} a={[-168, -130, -92]} r0={62} r1={118} />; })()}</Lienzo>;
-};
-/** 1 s · de perfil: el tirón. Se descuelga de la pared, pies al aire, y su amiga lo ve desde la colchoneta. */
-export const DeLado: React.FC<{ cam?: Partial<Cam> }> = ({ cam }) => {
-  const C: Cam = { pos: [4.1, 1.7, 2.15], mira: [0, 2.28, 0.78], f: 1950, ...cam }, c = camara(C), s = 1.75, p: V = [0, 3.5, -PARED * s], m = muneca(p, s, 0.9), hip: V = [-0.12, 2.42, 0.72], k = { mD: sum(m, hip, -1), mI: [-0.34, 0.86, 0.42] as V, pD: [0.2, -0.5, 0.62] as V, pI: [-0.1, -0.78, 0.36] as V, cara: [0.86, 0.42, 0.02] as V, rodD: [0.3, 0.5, 1] as V, rodI: [-0.2, 0.3, 1] as V };
-  return <Lienzo fondo="#EFE0C8"><Roco c={c} ojo={C.pos} sala sin={[4, 5, 8, 10]} /><SombraPared c={c} o={hip} k={k} dx={-0.2} dy={-0.5} /><Cazo c={c} p={p} s={s} tiza={0} />
-    <Cuerpo c={c} o={[-0.55, 1.22, 1.8]} giro={140} k={{ mD: [0.2, 0.74, 0.08], mI: [-0.2, 0.74, 0.08], pD: [0.14, -0.84, 0], pI: [-0.14, -0.84, 0], cara: [0.45, 0.55, 0.7], codoD: [1, -0.1, 0.2], codoI: [-1, -0.1, 0.2] }} t={AMIGA} g="miedo" ojos={[0, 1]} mD={{ u: [-0.5, 0.6, 0], s: [0, 0, 1] }} mI={{ u: [0.5, 0.6, 0], s: [0, 0, 1], iz: true }} />
-    <Cuerpo c={c} o={hip} k={k} t={NOVATO} g="miedo" sudor={2} ojos={[0.5, 0.8]} sinMano mD={{ u: [0, 1, 0], s: [-1, 0, 0] }} mI={{ u: [-0.3, 0.8, 0.4], s: [0.3, 0.2, -0.9], abre: 13, iz: true }} /><ManoEnganchada c={c} p={p} s={s} t={NOVATO} tira={0.9} codo={sum(hip, posar(k).eD)} labio={<Cazo c={c} p={p} s={s} tiza={0} capa="labio" />} /></Lienzo>;
-};
-/** 3 s · de frente: colgado, se mira el dedo y no lo ve claro. */
-export const DeFrente: React.FC<{ cam?: Partial<Cam> }> = ({ cam }) => {
-  const C: Cam = { pos: [0.42, 4.35, 2.2], mira: [0.17, 3.17, 0.33], f: 1800, ...cam }, c = camara(C), s = 1.75, p: V = [0.02, 3.62, -PARED * s], m = muneca(p, s, 0.4), hip: V = [0.2, 2.4, 0.5], k = { mD: [0.42, 0.42, 0.26] as V, mI: sum(m, hip, -1), pD: [0.12, -0.84, 0.05] as V, pI: [-0.12, -0.84, 0.05] as V, cara: [-0.32, 0.42, 0.85] as V, codoD: [0.7, -0.9, 0.1] as V, codoI: [-0.4, 0, 0.5] as V };
-  return <Lienzo><Roco c={c} ojo={C.pos} sin={[4, 8, 9, 10, 11]} /><SombraPared c={c} o={hip} k={k} /><Cazo c={c} p={p} s={s} />
-    <Cuerpo c={c} o={hip} k={k} t={NOVATO} g="duda" ojos={[-0.7, 0.9]} sinMano="I" mD={{ u: [0.85, 0.42, 0.3], s: [0, 0.35, -0.9], dob: [4, 4, 6, 10, 10], abre: 16, k: 1.4, iz: true }} mI={{ u: [0, 1, 0], s: [-1, 0, 0] }} /><ManoEnganchada c={c} p={p} s={s} t={NOVATO} tira={0.4} codo={sum(hip, posar(k).eI)} labio={<Cazo c={c} p={p} s={s} capa="labio" />} /></Lienzo>;
-};
-/** 5 s · la mano, entera, delante de la cara. */
-export const DeCerca: React.FC<{ cam?: Partial<Cam>; children?: React.ReactNode }> = ({ cam, children }) => {
-  const C: Cam = { pos: [0.02, 1.98, 3.45], mira: [0.02, 1.9, 1.6], f: 2350, ...cam }, c = camara(C), hip: V = [0.1, 1.2, 1.6], k = { mD: [0.36, -0.1, 0.1] as V, mI: [-0.17, 0.5, 0.56] as V, pD: [0.12, -0.84, 0.05] as V, pI: [-0.12, -0.84, 0.05] as V, cara: [-0.12, -0.06, 1] as V, codoI: [-0.8, -0.8, 0] as V };
-  return <Lienzo><Roco c={c} ojo={C.pos} /><rect width={1080} height={1920} fill="#0A1018" opacity={0.42} />
-    <Cuerpo c={c} o={hip} k={k} t={NOVATO} g="miedo" sudor={3} ojos={[-0.6, -0.4]} mD={{ u: [0.2, -1, 0], s: [0, 0, 1], iz: true }} mI={{ u: [-0.03, 1, 0.05], s: [-1, 0, 0], dob: [3, 2, 3, 5, 6], abre: 10, k: 1.6, anillo: true }} />{children}</Lienzo>;
-};
-const Rayas: React.FC<{ x: number; y: number; a: number[]; r0?: number; r1?: number }> = ({ x, y, a, r0 = 120, r1 = 190 }) => <g strokeLinecap="round">{[[T, 30], ["#FFC83D", 15]].map(([c, w]) => a.map((g, i) => { const q = (g * Math.PI) / 180; return <path key={`${c}${i}`} d={`M${x + Math.cos(q) * r0} ${y + Math.sin(q) * r0} L${x + Math.cos(q) * r1} ${y + Math.sin(q) * r1}`} stroke={c as string} strokeWidth={w as number} />; }))}</g>;
+import { T } from "./mundo2d";
+import { type Cam, DeCerca, DeFrente, DeLado, DesdeElCanto, Lienzo } from "./planos";
 const Tit: React.FC<{ t: string[]; col?: string; sub: string; tam?: number }> = ({ t, col = "#FFC83D", sub, tam = 116 }) => <><div style={{ position: "absolute", top: 205, width: 1080, textAlign: "center", fontFamily: fuenteTitulo, fontWeight: 800, fontSize: tam, lineHeight: 1, WebkitTextStroke: `24px ${T}`, paintOrder: "stroke fill" }}>{t.map((x, i) => <div key={i} style={{ color: i === t.length - 1 ? col : "#fff" }}>{x}</div>)}</div><div style={{ position: "absolute", top: 1770, width: 1080, textAlign: "center" }}><span style={{ fontFamily: fuenteTexto, fontWeight: 700, fontSize: 52, color: "#fff", background: "rgba(20,27,38,.88)", borderRadius: 18, padding: "10px 30px" }}>{sub}</span></div></>;
 const CUADROS: { s: string; e: React.ReactNode }[] = [
   { s: "0 s", e: <><DesdeElCanto /><Tit t={["SE TE ENGANCHA", "EL ANILLO"]} sub="Se te engancha" /></> },

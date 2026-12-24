@@ -1,0 +1,23 @@
+// E139 «El anillo» · respuesta: no te quedas colgado
+import React from "react";
+import { useCurrentFrame } from "remotion";
+import type { P } from "../../piezas/kit";
+import { fuenteTitulo } from "../../tema";
+import { AMA, cl, L, Mueve, Placa, rebote, ROJO, sac, Sello, sv, T, tr } from "./piezas";
+import { camara, ManoP, NOVATO, type V } from "./mundo2d";
+import { DeLado, Lienzo } from "./planos";
+const cIco = camara({ pos: [0, 0, 3], mira: [0, 0, 0], f: 3000 });
+/** Una ficha por consecuencia. Sin sangre y con los cinco dedos: el tercero va vendado. */
+const Ficha: React.FC<{ y: number; k: number; col: string; l: string[]; n: number; f: number }> = ({ y, k, col, l, n, f }) => { if (k <= 0) return null; const e = rebote(k), m: V = [(254 - 540) / 1000, (960 - (y + 150)) / 1000, 0], vuela = n === 0 ? sv((f - 4) / 15) : 0, ax = 274, ay = y + 8, H = 178; return <g transform={`translate(${(1 - e) * 900} 0)`}><rect x={82} y={y - H} width={916} height={H * 2} rx={46} fill={T} />
+  <clipPath id={`fi${n}`}><path d={`M128 ${y - H} H442 V${y + H} H128 Q82 ${y + H} 82 ${y + H - 46} V${y - H + 46} Q82 ${y - H} 128 ${y - H} Z`} /></clipPath><g clipPath={`url(#fi${n})`}><rect x={82} y={y - H} width={360} height={H * 2} fill={col} /><circle cx={254} cy={y + 20} r={150} fill="#fff" opacity={0.22} />
+    <path d={`M218 ${y + 140} L206 ${y + 260} H306 L292 ${y + 140} Z`} fill={NOVATO.piel} /><ManoP c={cIco} m={m} h={{ u: [0, 1, 0], s: [-1, 0, 0], dob: [3, 2, 3, 5, 6], abre: 10, k: 1.3, anillo: false }} t={NOVATO} esc={1.26} />
+    {n === 0 && <><g transform={`translate(${ax + 62 * vuela} ${ay - 150 * vuela}) rotate(${26 * vuela})`}><ellipse rx={29} ry={12} fill="none" stroke="#6E4300" strokeWidth={18} /><ellipse rx={29} ry={12} fill="none" stroke="#FFC23A" strokeWidth={11} /></g>{vuela > 0.3 && [[-4, 0], [30, -6], [62, 8]].map(([q, h], i) => <path key={i} d={`M${ax + 26 + q * 0.6} ${ay - 62 + h * 2} l${10} ${-34 * vuela}`} stroke={T} strokeWidth={8} strokeLinecap="round" />)}</>}
+    {n === 1 && <g transform={`translate(${ax + 1} ${ay - 8}) rotate(6) scale(${rebote(tr(f, 5, 13))})`}><rect x={-50} y={-20} width={100} height={40} rx={20} fill="#FFF3DF" stroke={T} strokeWidth={6} /><rect x={-19} y={-20} width={38} height={40} fill="#EBC89C" />{[-8, 8].map((a) => [-8, 8].map((b) => <circle key={`${a}${b}`} cx={a} cy={b} r={2.8} fill="#A97844" />))}{[-37, 37].map((a) => <circle key={a} cx={a} cy={0} r={2.8} fill="#A97844" />)}</g>}
+    {n === 2 && <g opacity={cl(tr(f, 2, 8) * 2)}><g transform={`translate(${ax + 4} ${ay - 36}) rotate(5)`}><rect x={-31} y={-84} width={62} height={152} rx={31} fill="#FBF8F1" stroke={T} strokeWidth={6} />{[-50, -22, 6, 34].map((q) => <path key={q} d={`M-28 ${q + 9} L28 ${q - 9}`} stroke="#CFC7B5" strokeWidth={6} />)}</g><path d={`M196 ${y + 82} Q250 ${y + 56} 312 ${y + 70} L308 ${y + 116} Q250 ${y + 102} 200 ${y + 126} Z`} fill="#FBF8F1" stroke={T} strokeWidth={6} strokeLinejoin="round" /><path d={`M204 ${y + 104} Q250 ${y + 80} 308 ${y + 93}`} stroke="#CFC7B5" strokeWidth={6} fill="none" /></g>}</g>
+  {l.map((x, i) => <text key={i} x={488} y={y + i * 88 - 16} fontFamily={fuenteTitulo} fontWeight={800} fontSize={78} fill={i === l.length - 1 ? col : "#fff"}>{x}</text>)}</g>; };
+export const Respuesta: React.FC<P> = ({ pal }) => {
+  const f = useCurrentFrame(), w = (x: string, y: number) => pal(x) ?? y, co = w("colgado", 16), no = w("no", 32), s1 = w("sale", 70), s2 = w("rompe", 112), s3 = w("pierdes", 146), corte = s1 - 3, cae = f < 6 ? 0 : tr(f, 6, 26) ** 1.6;
+  if (f < corte) { const q = f < 26 ? cae : 1 + tr(f, 26, 52), by = f < 26 ? 0 : 0; return <><Mueve y={sac(f, 26, 18) + by}><DeLado cae={q} salto={0.05 * Math.abs(Math.sin(f / 4)) * (1 - cae)} cam={{ pos: [4.1, L(1.7, 1.35, sv(cae)), 2.15], mira: [0, L(2.28, 1.4, sv(cae)), L(0.78, 1.2, sv(cae))], f: L(1950, 2050, sv(cae)) }} /></Mueve><svg viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}><Placa x={540} y={560} t="COLGADO" w={660} k={tr(f, co, co + 8)} tam={108} /><Sello x={850} y={634} k={tr(f, no - 1, no + 8)} ok={false} r={82} /></svg></>; }
+  return <Lienzo fondo="#1D5A62"><rect width={1080} height={1920} fill="#1D5A62" />{Array.from({ length: 11 }, (_, i) => <path key={i} d={`M${-400 + i * 190 + (f % 38) * 5} 1920 L${200 + i * 190 + (f % 38) * 5} 0`} stroke="#226670" strokeWidth={64} />)}
+    <Ficha n={0} f={f - s1} y={626} k={tr(f, s1 - 5, s1 + 5)} col={AMA} l={["SE SALE", "EL ANILLO"]} /><Ficha n={1} f={f - s2} y={1002} k={tr(f, s2 - 3, s2 + 6)} col="#F59A4C" l={["SE ROMPE", "LA PIEL"]} /><Ficha n={2} f={f - s3} y={1378} k={tr(f, s3 - 3, s3 + 6)} col={ROJO} l={["PIERDES", "EL DEDO"]} /></Lienzo>;
+};

@@ -1,7 +1,7 @@
 // E139 · el anillo, a un bolsillo con cremallera: cae, y la cremallera se cierra.
 import React from "react";
 import { AbsoluteFill } from "remotion";
-import { AMA, L, rebote, sv, T, tr } from "./comun";
+import { AMA, L, rebote, sv, T, tr } from "../Friend/comun";
 const Aro: React.FC<{ x: number; y: number; r: number; g: number }> = ({ x, y, r, g }) => <g transform={`translate(${x} ${y}) rotate(${g})`}>
   <ellipse rx={92} ry={r} fill="none" stroke={T} strokeWidth={56} /><ellipse rx={92} ry={r} fill="none" stroke="#C98A12" strokeWidth={38} /><ellipse rx={92} ry={r} cy={-7} fill="none" stroke="#FFC23A" strokeWidth={26} /><path d={`M-80 ${-r * 0.55} Q-50 ${-r * 1.05} 0 ${-r - 9}`} stroke="#FFF1C4" strokeWidth={9} fill="none" strokeLinecap="round" /></g>;
 export const Bolsillo: React.FC<{ f: number; d: number; cae: number }> = ({ f, d, cae }) => {

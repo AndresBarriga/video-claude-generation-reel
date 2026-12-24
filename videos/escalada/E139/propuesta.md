@@ -1,6 +1,6 @@
 # E139 · El anillo (la mano se abre, el anillo no)
 
-**Estado: puerta 1 aprobada (23-dic); borrador visto y devuelto (24-dic). Vigente: la v3 de abajo, pendiente de OK.** Hoja vigente: `arranque-v2.jpg` (la primera, `arranques.jpg`).
+**Estado: puerta 1 aprobada (23-dic; arranque y texto v3, 24-dic 09:45). Borrador sin voz v2, todo en 2D, enseñado el 24-dic: falta su OK (puerta 2).** Hoja vigente: `arranque-v2.jpg` (la primera, `arranques.jpg`).
 OK de Andrés (puerta 1): 2026-12-23 17:23 («Sí, hazlo»)
 
 ## Opinión
@@ -34,20 +34,20 @@ Tu dedo aguanta tu peso por los tendones; por la piel, no. El anillo tira de la 
 - **Los 4 fallos (A):** retraso: no, «anillo» es la 4.ª palabra · confusión: no, sin jerga · irrelevancia: riesgo medio, quien no lleva anillo · desinterés: medio, el consejo suena; la cifra y el porqué, no.
 
 ## v3 (24-dic): gancho nuevo, consecuencia dicha y planos distintos
-**Hoja: `arranque-v2.jpg`. Pendiente del OK de Andrés antes de rehacer el vídeo.** El borrador del 23-dic queda descartado.
+**Hoja: `arranque-v2.jpg`. OK de Andrés al arranque y al texto: 24-dic 09:45.** El borrador del 23-dic queda descartado.
 
-Se arreglan sus tres notas: (1) gancho con su propia pregunta y el cuerpo entero en juego; (2) se dice qué pasa: no te quedas colgado; (3) ningún plano se repite, y el 3D solo donde aporta.
+Se arreglan sus tres notas: (1) gancho con su propia pregunta y el cuerpo entero en juego; (2) se dice qué pasa: no te quedas colgado; (3) ningún plano se repite, y sin 3D.
 
 | s | Voz (104 palabras, ~36 s) | Pantalla | Técnica |
 |---|---|---|---|
 | 0–5 | Se te engancha el anillo al caer. ¿Te quedas colgado… o pierdes el dedo? | Pegado a la pared, por encima de un cazo normal: la mano ya se ha abierto y solo queda dentro el anular, medio doblado, con la alianza trabada detrás del labio; su cara y el vacío → de perfil, el tirón, descolgado de la pared y con los pies al aire, su amiga debajo → el mismo cazo en corte: el anillo, por debajo del borde, topa con la cara interior → de frente, colgado, mirándose el dedo → la mano entera ante la cara | 2D |
-| 5–12 | En un laboratorio, con dieciséis kilos de media se perdió el dedo. En otro, cedió con cincuenta. Tú pesas más. | Ensayo con discos; la escala marca 16, 50 y «TÚ». Fuente desde que se nombra cada estudio (de 4 a 35 kg · ~50 kg hasta romperse la piel o salirse el anillo) | 2D |
-| 12–18 | Así que colgado no te quedas: o se sale el anillo, o se rompe la piel, o pierdes el dedo. | Cae a la colchoneta; tres iconos, uno por palabra: anillo que se va, tirita, dedo vendado. Sin sangre | 2D |
-| 18–23 | Y eso que, colgado de una mano, ese dedo ya carga unos diecisiete. | Cuerpo entero colgado de una mano en un techo, por debajo; 70 kg ÷ 4 dedos | 2D |
-| 23–27 | Pero ahí tiran los tendones. El anillo solo tira de la piel. | Rayos X con el tendón encendido → el dedo, de perfil, con el anillo arrugando la piel | 3D → 2D |
+| 5–12 | En un laboratorio, con dieciséis kilos de media se perdió el dedo. En otro, cedió con cincuenta. Tú pesas más. | Ensayo con una mano de maniquí y discos; al decir «Tú», el que cuelga es él; la escala marca 16, 50 y «TÚ». Fuente desde que se nombra cada estudio (de 4 a 35 kg · ~50 kg hasta romperse la piel o salirse el anillo) | 2D |
+| 12–18 | Así que colgado no te quedas: o se sale el anillo, o se rompe la piel, o pierdes el dedo. | Cae a la colchoneta, «COLGADO» con una equis; tres fichas, una por palabra: anillo que se va, tirita, dedo vendado. Sin sangre | 2D |
+| 18–23 | Y eso que, colgado de una mano, ese dedo ya carga unos diecisiete. | De espaldas, colgado de una mano en la tabla de dedos → la mano desde arriba; 70 kg ÷ 4 dedos | 2D |
+| 23–27 | Pero ahí tiran los tendones. El anillo solo tira de la piel. | Rayos X dibujados, con el tendón encendido → el dedo en corte: el anillo quieto y la piel arrugándose | 2D |
 | 27–29 | Fuera antes de escalar. | La alianza, a la mochila; se cierra la cremallera | 2D (hecho) |
-| 29–32 | O de silicona: el anillo bueno es el que se rompe. | El anillo se parte en el aire, cae de pie y enseña los cinco dedos | 2D |
-| 32–36 | Mándaselo a quien acaba de empezar y aún lleva anillo. | A pie de pared, la amiga le señala el anillo; él lo mira y lo esconde → fotograma 0 | 2D |
+| 29–32 | O de silicona: el anillo bueno es el que se rompe. | Cambia la alianza por una de silicona → el mismo enganche: se estira, se parte y la mano sale entera | 2D |
+| 32–36 | Mándaselo a quien acaba de empezar y aún lleva anillo. | A pie de pared, la amiga le señala el anillo; él lo mira → vuelve a agarrar el cazo → fotograma 0 | 2D |
 
 - **Primera frase:** «Se te engancha el anillo», no «Te caes»: los arranques de caída están muy vistos (Andrés, 11-dic) y «Se te va el pie» es de E60.
 - **«Colgado no te quedas» es deducción**, no un dato: tu peso supera la fuerza de los dos ensayos. No hay casos publicados en escaladores.
@@ -127,6 +127,7 @@ Descartado: meter más las dos últimas falanges. Desde arriba el dedo parecía 
 - 24-dic 09:03 (sobre el borrador): «está chulo, aunque no sé si engancha lo suficiente al principio y hay muchos planos parecidos. ¿Cuál es la consecuencia del anillo? ¿Te quedas enganchado o qué?». **No es el OK de la puerta 2.** Recuento: unos 27 de los 37 s son la misma mano sobre la misma presa morada, y el vídeo nunca dice que puedes perder el dedo. El texto va a cambiar: no generar aún la voz.
 - 24-dic 09:06: «Ok sí» a dibujar el gancho nuevo y el texto antes de rehacer; «igual tampoco 3D en todo si no aporta. 2D mejorado va bien».
 - 24-dic 09:25: el F0 «debería ser mejor, ahora se ve una presa falsa»; ¿cómo se engancha de verdad un anillo? «Seguro que no es un cazo con una extensión rara en forma de pinza». **Tampoco es el OK.** Rehecho con un cazo real.
+- 24-dic 09:45: **«Ok»** al arranque con el cazo real y al texto → rehacer el vídeo entero, sin voz. «Intenta no abusar del 3D, por favor, que se pierde un poco la identidad» → **cero 3D**, también en los rayos X; el cazo y las presas, en tonos planos, sin degradados.
 - La voz de Danny la pasa él (no pedirla por API).
 - Se trabaja en `video/E139`; a `main`, no.
 - 23-dic 16:57: «termina» = acabar la propuesta. **No es el OK de la puerta 1.**
@@ -134,16 +135,16 @@ Descartado: meter más las dos últimas falanges. Desde arriba el dedo parecía 
 - 23-dic 17:23: «no, digamos de hacerlo» → preguntado porque podía ser «dejemos»; elige **«Sí, hazlo»: OK de la puerta 1**, en rocódromo, con el arranque A y los dos cambios propuestos: (1) el envío es a quien acaba de empezar y aún escala con anillo; (2) «quítatelo» dura dos segundos: el peso va al porqué y al anillo que se rompe, porque el consejo solo le parece obvio.
 
 ## Contexto para quien produzca
-- **Hecho solo para la hoja:** `src/historias/Anillo/` (`escena3d.ts` escena, `piezas3d.ts` alianza, pie de gato y apoyo, `poses.ts` manos, `Arranques.tsx` hoja). Ver: `npx remotion still src/index.ts HojaAnillo out/anillo.png --gl=swangle --timeout=400000`. Para buscar cámaras: `--props` con `{"prueba":[…]}`.
-- **Primera persona a propósito:** permite ver mano y pie a la vez sin juntar la mano 3D con un personaje del kit (prohibido, 22-dic).
-- **Es la mano derecha** (en gran parte de España la alianza va ahí; en buena parte de Latinoamérica, en la izquierda). No decir «derecha» ni «izquierda».
-- **Los cinco dedos siempre a la vista.** En dos pruebas, el meñique hundido en la presa parecía amputado.
+- **Todo en 2D (Andrés, 24-dic): sin 3D, «que se pierde la identidad».** Tonos planos, sin degradados ni facetas en presas y manos. La versión en 3D del 23-dic se borró (está en el historial de la rama).
+- **Archivos** (`src/historias/Anillo/`): `mundo2d.tsx` = rocódromo, novato, amiga y manos proyectados con la cámara de Vertigo; `cazo.tsx` = el cazo por bandas, las presas del fondo y la mano (`cuelga` del anular, `agarra` el cazo o `"canto"` sobre una regleta); `planos.tsx` = los planos del gancho, animables; `Perfil.tsx` = el enganche en corte, también con silicona; una escena por archivo (`Gancho.tsx`, `Laboratorio.tsx`…) con `piezas.tsx` en común; `Bolsillo.tsx` = la mochila; `Hoja2.tsx` = la hoja del arranque.
+- **Todo va anclado a palabras:** con la voz real se recoloca solo. Ojo con «te», «el» y «o», que se repiten: `pal()` da la primera.
+- **Probar planos:** `npx remotion still src/index.ts F0Anillo out/x.jpg --props='{"que":"canto|lado|perfil|frente|cerca","cams":[{…}]}'`.
+- **Sin presas inventadas.** El anillo se traba detrás del labio, con el dedo medio doblado dentro.
+- **Nunca:** sangre, piel rota, dedo sin mano, anillo solo en la presa justo después del tirón. «Pierdes el dedo» es una mano con los cinco dedos y uno vendado.
+- **Nunca la mano en puño vista por detrás** ni los dedos tapados por un canto a su altura: parecen cortados. En «diecisiete» la cámara sube para que se vean las yemas.
+- **La piel se cuenta con ondas suaves**, sin rayitas (parecían puntos de sutura) ni resaltes claros (parecían hueso).
 - **Las marcas de golpe, en amarillo:** en rojo parecen sangre.
-- **Nunca:** sangre, piel rota, dedo sin mano, anillo solo en la presa justo después del tirón (se lee como dedo arrancado).
-- La silicona en gris claro, el metal en oro: que se distingan sin leer.
-- En «laboratorio», mano entera y anillo cargado hacia la punta, como en el estudio; nada de aspecto de cadáver.
-- **Construido (23-dic):** `Escenas1.tsx` (gancho, medidor, laboratorio), `Escenas2.tsx` (el resto), `Bolsillo.tsx` (2D), `comun.tsx`. Todo va anclado a palabras: con la voz real se recoloca solo.
-- **2D (24-dic):** `mundo2d.tsx` = rocódromo, novato y amiga proyectados con la cámara de Vertigo (`Roco`, `Canto`, `Cuerpo`, `ManoP` con dedos, uñas y alianza); `Hoja2.tsx` = los planos del gancho; `cazo.tsx` = el cazo (sección `SECCION` extruida, tonos planos), la mano abierta que cuelga del anular (`ManoEnganchada`) y las presas del fondo (`Domo`); `Perfil.tsx` = la misma sección y la misma mano en corte (`tira` 0–1). Probar cámaras: `F0Anillo` con `--props='{"que":"canto|lado|perfil|frente","cams":[{…}]}'`. Los planos 3D que queden (rayos X) llevan `tinta: 0.28` para casar con el 2D sin contorno.
-- **La piel se cuenta con arrugas, nunca con un resalte claro** (parecía hueso al aire). **Nunca la mano en puño vista por detrás** (parecen dedos cortados).
-- **Render:** ~1,3 s por fotograma. Por tramos en dos procesos y unir sin recodificar; la pista, aparte, con `soloAudio` en los datos.
-- Ideal antes de producir: leer el texto completo de Jewett 2021 (por qué su cifra triplica la de 1999).
+- La mano de laboratorio es de maniquí gris: nada de aspecto de cadáver.
+- No decir «derecha» ni «izquierda»: la alianza va en una u otra según el país.
+- **Render:** ~0,5 s por fotograma, de una vez (`--concurrency=2`).
+- Ideal antes del final: leer el texto completo de Jewett 2021 (por qué su cifra triplica la de 1999).

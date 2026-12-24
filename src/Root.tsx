@@ -99,7 +99,6 @@ import type { Datos } from "./tipos";
 import { Still } from "remotion";
 import { HojaFriend } from "./historias/Friend/Arranques";
 import { Anillo } from "./historias/Anillo";
-import { HojaAnillo } from "./historias/Anillo/Arranques";
 import { F0Anillo, HojaAnillo2 } from "./historias/Anillo/Hoja2";
 import { HojaVertigo } from "./historias/Vertigo/Arranques";
 import { HojaRomo } from "./historias/Presas/HojaRomo";
@@ -118,7 +117,6 @@ export const Root: React.FC = () => (
   <Still id="PortadaVertigo" component={PortadaVertigo} width={1080} height={1920} />
   <Still id="F0Anillo" component={F0Anillo} width={1080} height={1920} defaultProps={{}} />
       <Still id="HojaAnillo2" component={HojaAnillo2} width={1940} height={2264} />
-  <Still id="HojaAnillo" component={HojaAnillo as any} width={1944} height={2300} />
   <Still id="HojaVertigo" component={HojaVertigo} width={1944} height={2300} />
   <Still id="HojaRomo" component={HojaRomo} width={1612} height={1852} />
   <Still id="HojaAltos" component={HojaAltos} width={1944} height={2300} />
