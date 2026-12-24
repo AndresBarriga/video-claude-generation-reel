@@ -65,3 +65,10 @@ Lectura: solo betaclimblab y curiouslyshort tienen números claramente buenos; l
 - **@climbr_app · «Your fingers aren't weak. Your tendons are new.»** (20-nov; 728 likes, 133 envíos = 0,18). App de @climb_at_life. Reatribución → tabla nueva, seis semanas, «atascado» → caso Dave MacLeod (ya escalaba 8b+ antes de la tabla; sin verificar) → analogía de aprender guitarra en 3 partes con contador 01/03 (cuerdas, acordes, metrónomo) → línea de años. Una analogía sostiene todo el arreglo.
 - **Lectura:** dos cuentas con el mismo tema (el músculo va más rápido que el dedo), que ya teníamos («Tus músculos ya pueden. Tus dedos todavía no»). El del talón es el que más se envía y el talón ya tenía el sí de Andrés (17-dic).
 
+
+## Takka (takkaclimbing.com, app italiana) · 24-dic, enlace de Andrés
+- **Qué es:** plan de entrenamiento 5a–8a. Embudo: enlace en la bio de Instagram → test «¿Cuál es tu punto débil?» (7 preguntas, ~3 min, sin cuenta ni email) → prueba de 14 días sin tarjeta → 14,90 €/mes, 119 €/año o 39 € por 8 semanas.
+- **Tracción que declara:** 74 personas, 574 sesiones. Sin autor identificado; «120 estudios» sin listar.
+- **Diferencia con nuestro test de chapaje:** el suyo dice algo sobre ti (diagnóstico); el nuestro examina si sabes. Hipótesis, sin datos de conversión de ninguno de los dos comparables.
+- **Aprovechable:** la pregunta «¿qué te frena?» como reel (encaja con «Llevas 2 años en 6b», en cola). La app no: Andrés descartó la capa de entrenamientos (19-dic).
+- **Sin ver:** el perfil @scuola.di.arrampicata (pide login); añadido al radar.
