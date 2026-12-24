@@ -43,9 +43,30 @@ const FILAS: { n: string; d: string; f: F[] }[] = [
     { t: ["EN TODA", "LA SESIÓN"], col: AM, sub: "En toda la sesión.", z: [600, 1240, 1.15], m: <><Fondo /><EnCajon x={440} f={5} q="ella" cara="alivio" /></> },
     { t: ["PORQUE HAY", "MÁS"], col: VE, sub: "Porque no van solas.", z: [540, 1040, 0.95], fila: 2, m: Cuelga }] },
 ];
-export const HojaRutina: React.FC = () => <AbsoluteFill style={{ background: T, fontFamily: fuenteTitulo }}>
-  {FILAS.map((r, j) => <React.Fragment key={j}>
+/** v2 (24-dic): el problema antes que la rutina. Modelo propio: «Catorce dominadas… y al suelo» (skip 30 %). */
+const Cae = <><Muro /><Lance q="ella" t={1} falta={120} cae={150} g="miedo" /></>, Corto = <><Muro /><Lance q="ella" t={1} falta={104} g="miedo" /></>;
+const SESION: F = { t: ["CINCO,", "CUATRO, TRES"], col: VE, sub: "Cinco, cuatro, tres.", z: [540, 1040, 0.95], fila: 3, m: Cuelga };
+const FILAS2: typeof FILAS = [
+  { n: "A · Veinte dominadas… y ni un bloque", d: "Contradicción en 6 palabras; la rutina es la respuesta", f: [
+    { t: ["VEINTE", "DOMINADAS"], col: AM, sub: "Veinte dominadas…", z: [620, 830, 1.4], n: "20", m: Tira },
+    { t: ["Y NI", "UN BLOQUE"], col: RO, sub: "y ni un bloque.", z: [600, 830, 1.3], n: "0", nc: RO, m: Cae },
+    { t: ["ENTRENAS", "AGUANTE"], col: AM, sub: "Entrenas aguante,", z: [620, 830, 1.4], n: "20", m: <><Fondo /><Barra /><Dominada t={0.1} /></> },
+    { t: ["NO FUERZA"], col: RO, sub: "no fuerza.", z: [600, 790, 1.55], m: Corto }, SESION] },
+  { n: "B · Deja de hacerlas", d: "Prohíbe justo lo que hace todo el mundo", f: [
+    { t: ["¿TE SALEN", "VEINTE?"], col: AM, sub: "Si te salen veinte dominadas,", z: [620, 830, 1.4], n: "20", m: Tira },
+    { t: ["¿TE SALEN", "VEINTE?"], col: AM, sub: "Si te salen veinte dominadas,", z: [540, 700, 1.9], m: <><Fondo /><Barra /><Dominada t={0.9} /></> },
+    { t: ["DEJA DE", "HACERLAS"], col: RO, sub: "deja de hacerlas.", z: [620, 830, 1.4], n: "✕", nc: RO, m: <><Fondo /><Barra /><Dominada t={0.1} g="miedo" /></> },
+    { t: ["HAZ DOCE"], col: VE, sub: "Haz doce.", z: [620, 830, 1.4], n: "12", nc: VE, m: Tira }, SESION] },
+  { n: "C · Cuarenta intentos, el mismo bloque", d: "Lo ha vivido todo el mundo; menos sorpresa", f: [
+    { t: ["INTENTO", "CUARENTA"], col: RO, sub: "Cuarenta intentos.", z: [600, 830, 1.3], n: "40", nc: RO, m: Corto },
+    { t: ["EL MISMO", "BLOQUE"], col: RO, sub: "El mismo bloque.", z: [600, 830, 1.3], n: "40", nc: RO, m: Cae },
+    { t: ["¿MÁS", "INTENTOS?"], col: AM, sub: "¿Más intentos?", z: [610, 1290, 1.4], m: <><Fondo /><EnCajon x={440} f={5} q="ella" cara="dolor" cansa={1} /></> },
+    { t: ["MÁS FUERZA"], col: VE, sub: "Más fuerza.", z: [620, 830, 1.4], m: Tira }, SESION] }];
+const Hoja: React.FC<{ filas: typeof FILAS }> = ({ filas }) => <AbsoluteFill style={{ background: T, fontFamily: fuenteTitulo }}>
+  {filas.map((r, j) => <React.Fragment key={j}>
     <div style={{ position: "absolute", left: 24, top: 18 + j * 760, color: "#fff", fontSize: 46, fontWeight: 800 }}>{r.n} <span style={{ color: AM, fontSize: 34 }}>· {r.d}</span></div>
     {r.f.map((f, i) => <div key={i} style={{ position: "absolute", left: 24 + i * 384, top: 86 + j * 760, width: 368, height: 654, overflow: "hidden", borderRadius: 14 }}><div style={{ transform: "scale(.3407)", transformOrigin: "0 0" }}><Cuadro f={f} /></div><div style={{ position: "absolute", left: 10, top: 10, background: T, color: "#fff", fontSize: 24, padding: "2px 12px", borderRadius: 10 }}>{[0, 1, 2, 3, 5][i]} s</div></div>)}
   </React.Fragment>)}
 </AbsoluteFill>;
+export const HojaRutina: React.FC = () => <Hoja filas={FILAS} />;
+export const HojaRutina2: React.FC = () => <Hoja filas={FILAS2} />;

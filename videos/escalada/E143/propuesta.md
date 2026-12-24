@@ -18,6 +18,21 @@ Una sesión de fuerza que cabe en una hora (más calentar). La prueba de que est
 | B · Una hora en el roco | cuenta-atras | ¿En qué la gasto? | s 5 (pronto) | al que va sin plan | 5 / 3 / 4 / 4 |
 | C · Doce dominadas | choque | ¿Solo doce? | s 14 | al que hace cien | 4 / 5 / 3 / 5 |
 
+## Arranques v2 (24-dic 10:28, hoja `arranques-v2.png`; sustituyen a los tres de arriba)
+Andrés pide mejor enganche: los vídeos parecidos se guardan y envían mucho, pero fallan en skip. Lectura de nuestros datos (última medición de cada reel):
+- Muy guardados: Físico 40/1K y skip 38,6 · Test del canto 21/1K y 35,7 · El codo 15,5/1K y 41,8 · Fermín parte dos 11,8/1K y 39,7. Abren con una lista, una instrucción o un dolor explicado.
+- También muy guardados, con menos skip: Tres errores al chapar 15,3/1K y 29,3 · El desplome 12,4/1K y 30,3 · No eres débil, aprietas demasiado 14,9/1K y 33,6. Abren con una contradicción de una frase.
+- Mismo tema: «Catorce dominadas… y al suelo», skip 30,0 (guarda 4,4/1K, envía 10,8/1K).
+- Fuera: @levitationtraining, 154K (24,3× su media), con la idea «20 dominadas seguidas y sigues cayéndote».
+Ninguno de los nuestros con > 12 guardados/1K baja de 29 % de skip: objetivo realista, 29–33. Son pocos vídeos y cambia el tema: hipótesis, no regla.
+| | forma | pregunta | clar. / curios. / juego / verdad |
+|---|---|---|---|
+| **A · Veinte dominadas… y ni un bloque** (recomendado) | choque | ¿Cómo que ni uno? | 5 / 5 / 4 / 4 |
+| B · Si te salen veinte, deja de hacerlas | choque | ¿Por qué? | 5 / 4 / 3 / 4 |
+| C · Cuarenta intentos, el mismo bloque | choque | ¿Qué me falta? | 5 / 3 / 4 / 5 |
+Voz de A: «Veinte dominadas… y ni un bloque. Entrenas más aguante que fuerza. La fuerza son tres números: cinco, cuatro, tres.» Sigue el guion de abajo desde las colgadas.
+Base de «más aguante que fuerza»: la revisión de Saeterbakken 2024 (PMC10798940) clasifica > 15 repeticiones como sesgo de resistencia y 1–5 RM como fuerza máxima.
+
 ## Guion (~35 s, arranque A)
 | s | Voz | Se ve |
 |---|---|---|
@@ -52,11 +67,12 @@ Reto antes del s 5 y tensión desde el F0 · margen, agarre y dolor en las colga
 - La combinación 5-4-3 es nuestra: no decir que esté demostrada.
 
 ## Predicción
-Skip 33–38 % · guardados ≥ 25/1K · 120–250 seguidores a 7 días.
+Skip 29–34 % con el arranque A v2 (33–38 % con el anterior) · guardados ≥ 25/1K · 120–250 seguidores a 7 días.
 
 ## Decisiones de Andrés
 - 24-dic 09:47 · Quería un vídeo de «haz esta rutina»; se separa de «Te faltan dos minutos».
 - 24-dic 10:14 · OK a preparar esta propuesta. La voz la genera él.
+- 24-dic 10:28 · Pide mejor enganche, mirando los vídeos parecidos que fueron muy bien de guardados y envíos pero flojos de skip.
 
 ## Contexto para quien produzca
 - Reutilizar `src/historias/Cincuenta` (sala, Colgado, Lance, EnCajon) y la barra de `src/historias/Rutina/Arranques.tsx`. Las ilustraciones de E142 le gustan mucho.
