@@ -157,3 +157,21 @@ Hoja: `npx remotion still src/index.ts HojaSemana out/repetir-el-lunes-arranques
 - **C `cuenta-atras`** «Ciento cincuenta días de rocódromo este año. Y todos, el mismo.» (3 días × 50 semanas; cambia por la C anterior, «¿Qué hiciste el miércoles?», pregunta-examen, T7).
 **Prueba del F0:** 1 sí (escaladora grande a punto de fallar) · 2 sí (número en A y C; B, no) · 3 sí en A y C, flojo en B · 4 sí, la pantalla partida criticada ya no está.
 **Recomendación de Claude:** C, rematada con la idea de A: «Ciento cincuenta días de rocódromo este año. Todos, lunes.» → tira L-X-V. Riesgo: tres caídas parecidas en 3 s (caidas.md, «misma imagen»); lo compensan ropa, encuadre y contador.
+
+## v6 (24-dic, 09:41) — arranque nuevo. SIN OK de Andrés a la puerta 1.
+Andrés: los bloques cambian; hay que enseñar **al que escala por divertirse y no mejora**; personajes de siempre, sin ojos de rana. Fuera «mismo paso» y «repetir el lunes».
+Hoja rehecha (`HojaSemana`): bloques, paredes y camisetas distintas; lo único fijo es el grado.
+- **A `choque`** «Ciento cincuenta días de roco. Bloques nuevos, risas, un año genial. Y sigues en el mismo grado.» Medidores: día sube, grado quieto.
+- **B `comparacion`** «Tu amiga empezó después que tú. Y ya te ha pasado. Mismo roco, mismos días.»
+- **C `misterio`** «—¿Qué toca hoy? —Lo que salga. El lunes, ese. El miércoles, ese otro. ¿Y por qué no mejoro?»
+**Recomendación:** A de arranque y B de segundo gancho.
+
+| s (aprox.) | Voz |
+|---|---|
+| 0–6 | Ciento cincuenta días de roco. Bloques nuevos, risas, un año genial. Y sigues en el mismo grado. |
+| 6–10 | Tu amiga va los mismos días. Y ya te ha pasado. |
+| 10–12 | Tú vas a lo que salga. Ella, cada día a una cosa. |
+| 12–47 | Lunes, miércoles, viernes, descanso, aviso (como v5) |
+| cierre | Escalar por divertirte está genial. Pero si quieres subir de grado, guárdate esta semana. + envío |
+
+pregunta: «¿cómo que el mismo grado?» → «¿qué hace ella?» · se_responde_s: 12 · envio: el que siempre va a lo que salga.
