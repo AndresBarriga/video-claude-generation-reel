@@ -198,3 +198,14 @@ Fuentes: las de v2 (Eterna Climb; Lattice/UKC). **Producción:** los días hay q
 **Pie:** «Si te duelen los dedos, ese día no.»
 **Crítico (24-dic):** F0 solo con ella → los dos (obligatorio, aplicado) · la lista de 25 s pierde la comparación → cortes a él (aplicado) · calentar y 4 min entre bloques (aplicado) · «pasado» → «adelantado» (aplicado).
 Hoja: `HojaSemanaElegida`.
+
+### v7.1 (24-dic, 09:49) — gancho en 3 frases, cada una con su función (petición de Andrés). Sustituye a los s 0–11 y a la entrada del viernes. Falta OK.
+| s | Función | Voz | Se ve |
+|---|---|---|---|
+| 0–3 | Abre (pica) | Tu amiga empezó después que tú y ya te ha adelantado. | Los dos en el F0; ella coge la última presa |
+| 3–5 | Contradicción | Y vais los mismos días. | Dos semanas iguales, L-X-V |
+| 5–7 | Pregunta abierta | ¿Qué hace ella que tú no? | Él la mira; la semana de ella, tapada |
+| 7–11 | Primera pista | Tú te subes a lo que salga. Ella ya sabe a qué va. | Él cae riéndose; se destapa el LUNES |
+| 27 | Reabre | Y falta el peor: el viernes. | VIERNES sigue tapado; él prueba el paso y se cae |
+
+La semana de ella se destapa día a día: la pregunta no se cierra del todo hasta el s 36. La pregunta va en el s 5 y no abre el vídeo (T7: las preguntas-examen de apertura, skip 38–41 %).
