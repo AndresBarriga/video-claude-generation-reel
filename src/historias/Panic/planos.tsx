@@ -1,0 +1,55 @@
+// E140 «¿Esto es trampa?» · los 15 planos de la hoja (0, 1, 2, 3 y 5 s de cada arranque).
+import React from "react";
+import { ASEGURA, Cap, ELLA, MisPies, sub, sum, norm, type Cam, type V } from "../Vertigo/mundo";
+import { chapa, curva, Expres3, Gente, type K, mosDe, RO, Soga3, sube } from "../Etiqueta/piezas";
+import type { Sitio } from "../Etiqueta/roca";
+import type { F } from "../Etiqueta/planos";
+import { agujero, alcanza, AMA, AMIGA, AMIGO, Cinta, DEPIE, Globo, GRITON, Placa, Protesta, Puno, Tiembla } from "./piezas";
+const ALTO: Sitio = { arista: 1.75, abajo: "bosque", base: -14 }, PIE: Sitio = { arista: 3.2, abajo: "suelo", base: 0 }, NUDO: V = [0, 0.03, -0.13], Y = 21;
+const CH = chapa(0.4, Y + 1.33), OJO = agujero(CH);
+/** Lo ya chapado: la última queda muy por debajo de los pies. */
+const abajo = (y: number) => [0, 1, 2, 3].map((i) => chapa(0.1 + (i % 2 ? -0.14 : 0.1), y - i * 1.8));
+const Abajo: React.FC<{ c: K; y: number; o: V; seno?: V }> = ({ c, y, o, seno }) => { const v = abajo(y), m = v.map((p) => mosDe(p)), n = sum(o, NUDO); return <g><Soga3 c={c} pts={[...m, [m[3][0], m[3][1] - 8, 0.5] as V]} />{v.map((p, i) => <Expres3 key={i} c={c} v={p} />)}<Soga3 c={c} pts={curva(m[0], n, seno ?? [m[0][0] + 0.16, (m[0][1] + n[1]) / 2, n[2] + 0.02])} /></g>; };
+const ESTIRA = { mD: [0.3, 1], mI: [-0.26, 0.6], pD: [0.16, -0.84], pI: [-0.36, -0.66], cara: [0.35, 0.62, -0.1] as V };
+/** Ella llevando la cinta a la chapa. `corta`: no llega por poco. `larga`: llega con el brazo doblado. */
+const Ella: React.FC<{ c: K; cam: Cam; modo: "corta" | "larga" | "lista"; cara?: V; g?: "miedo" | "normal"; y?: number; ojos?: [number, number]; tiembla?: boolean; casi?: boolean }> = ({ c, cam, modo, cara, g = "miedo", y = Y, ojos, tiembla, casi }) => {
+  const obj: V = modo === "corta" ? sum(OJO, [-0.03, -0.262, 0.07]) : modo === "larga" ? sum(OJO, casi ? [0.04, -0.41, 0.17] : [0.02, -0.37, 0.14]) : [0.78, y + 0.66, 0.66], s = alcanza(0.1, y, { ...ESTIRA, cara: cara ?? ESTIRA.cara }, obj, modo === "corta" ? {} : { codoD: [0.9, -0.6, 0.5] });
+  const cha = modo === "larga" && !casi, d: V = modo === "lista" ? norm([0.12, 1, 0.1]) : norm(sub(OJO, s.m)), h = cha ? sum(OJO, [0, 0.022, 0]) : sum(s.m, d, modo === "corta" ? 0.21 : 0.42);
+  return <g><Gente cam={cam} o={s.o} p={s.p} g={g} pared ojos={ojos} />{tiembla && <Tiembla c={c} v={sum(s.o, s.p.rD)} />}<Cinta c={c} m={s.m} h={h} larga={modo !== "corta"} chapada={cha} />{cha && <Placa c={c} v={CH} />}<Puno c={c} m={s.m} d={d} /></g>;
+};
+const Clac: React.FC<{ c: K; v: V; s?: number }> = ({ c, v, s = 1 }) => { const q = c.p(v); return <g stroke={AMA} strokeWidth={15 * s} strokeLinecap="round">{[-160, -125, -90, -55, -20, 160, 20].map((a) => { const x = Math.cos((a * Math.PI) / 180), y = Math.sin((a * Math.PI) / 180), r = q.k * 0.095; return <path key={a} d={`M${q.x + x * r} ${q.y + y * r} L${q.x + x * r * 1.55} ${q.y + y * r * 1.55}`} />; })}</g>; };
+/** Piedrecitas que se van del pie: la caída, avisada. */
+const Chinas: React.FC<{ c: K; v: V }> = ({ c, v }) => <g>{[[0, 0, 1], [0.05, -0.12, 0.7], [-0.04, -0.2, 0.85], [0.07, -0.31, 0.6], [-0.01, -0.42, 0.75]].map(([x, y, r], i) => { const q = c.p(sum(v, [x, y, 0.05 * (i % 2)])), u = q.k * 0.03 * r; return <g key={i}><path d={`M${q.x} ${q.y - u * 1.6} v${-u * 4}`} stroke="#fff" strokeWidth={u * 0.45} strokeLinecap="round" opacity={0.75} /><path d={`M${q.x - u} ${q.y} L${q.x - u * 0.3} ${q.y - u} L${q.x + u} ${q.y - u * 0.5} L${q.x + u * 0.8} ${q.y + u * 0.7} L${q.x - u * 0.4} ${q.y + u} Z`} fill="#A9B1C4" stroke="#141B26" strokeWidth={u * 0.35} strokeLinejoin="round" /></g>; })}</g>;
+const CERCA: Cam = { pos: [0.86, Y + 1.86, 0.96], mira: [0.2, Y + 0.86, 0.3], f: 1000 };
+const A: F[] = [
+  { cam: CERCA, sitio: ALTO, t: ["LE FALTAN", "DOS DEDOS"], sub: "Le faltan dos dedos", m: (c, cam) => <><Abajo c={c} y={Y - 1.5} o={[0.1, Y, 0.3]} /><Placa c={c} v={CH} /><Ella c={c} cam={cam} modo="corta" cara={[0.62, 0.62, 0.35]} /></> },
+  { cam: { pos: [3.1, Y + 0.1, 3.3], mira: [0.12, Y + 0.3, 0.2], f: 1500 }, sitio: ALTO, t: ["LE FALTAN", "DOS DEDOS"], sub: "para llegar.", m: (c, cam) => <><Placa c={c} v={CH} /><Abajo c={c} y={Y - 1.5} o={[0.1, Y, 0.3]} /><Ella c={c} cam={cam} modo="corta" tiembla cara={[0.6, 0.6, 0.3]} /></> },
+  { cam: { pos: [1.25, Y - 0.05, 1.35], mira: [0.2, Y - 0.72, 0.2], f: 1560 }, sitio: ALTO, t: ["SI SE SUELTA,", "VUELA"], col: RO, sub: "Si se suelta ahora, vuela.", m: (c, cam) => <><Abajo c={c} y={Y - 1.5} o={[0.1, Y, 0.3]} /><Placa c={c} v={CH} /><Ella c={c} cam={cam} modo="corta" tiembla cara={[0.42, 0.66, 0.5]} /><Chinas c={c} v={[0.47, Y - 0.98, 0.34]} /></> },
+  { cam: { pos: [1.7, Y + 0.95, 2.0], mira: [0.38, Y + 0.78, 0.45], f: 1500 }, sitio: ALTO, t: ["Y ENTONCES", "SACA ESTO"], sub: "Y entonces saca esto.", m: (c, cam) => <><Abajo c={c} y={Y - 1.5} o={[0.1, Y, 0.3]} /><Ella c={c} cam={cam} modo="lista" g="normal" cara={[0.75, 0.12, 0.55]} /></> },
+  { cam: { pos: [1.5, Y + 0.95, 1.75], mira: [0.26, Y + 0.98, 0.3], f: 1420 }, sitio: ALTO, t: ["¿ES", "TRAMPA?"], col: RO, tam: 128, sub: "¿Es trampa?", m: (c, cam) => <><Abajo c={c} y={Y - 1.5} o={[0.1, Y, 0.3]} /><Placa c={c} v={CH} /><Ella c={c} cam={cam} modo="larga" casi g="normal" cara={[0.75, 0.1, 0.6]} /></> },
+];
+/** Vía baja para verla desde el suelo. */
+const YB = 3.25, SEG: V = [1.22, 0.88, 1.3];
+const Enlapared: React.FC<{ c: K; cam: Cam; cara?: V; g?: "miedo" | "normal" }> = ({ c, cam, cara = [0.3, -0.5, 0.7], g = "normal" }) => { const v = chapa(0.42, YB + 1.33), oj = agujero(v), s = alcanza(0.1, YB, { ...ESTIRA, cara }, sum(oj, [0.02, -0.37, 0.14]), { codoD: [0.9, -0.6, 0.5] }), d = norm(sub(oj, s.m)), cs = [chapa(0.2, YB - 1.5), chapa(0.02, YB - 2.9)], m = cs.map((p) => mosDe(p)); return <g><Soga3 c={c} pts={[...m, sum(SEG, [0, 0.06, -0.17])]} /><Gente cam={cam} o={SEG} p={ASEGURA} t={AMIGA} fondo={0} /><Soga3 c={c} pts={[sum(SEG, [0, 0.05, -0.17]), sum(SEG, ASEGURA.mD), ...curva(sum(SEG, ASEGURA.mD), [1.5, 0.03, 1.45], [1.45, 0.3, 1.4], 8)]} />{cs.map((p, i) => <Expres3 key={i} c={c} v={p} />)}<Soga3 c={c} pts={curva(m[0], sum(s.o, NUDO), [0.36, YB - 0.9, s.o[2]])} /><Gente cam={cam} o={s.o} p={s.p} g={g} pared /><Cinta c={c} m={s.m} h={sum(oj, [0, 0.022, 0])} larga chapada /><Placa c={c} v={v} /><Puno c={c} m={s.m} d={d} /></g>; };
+const B: F[] = [
+  { cam: { pos: [0.8, 1.45, 4.9], mira: [0.42, 2.72, 0], f: 1290 }, sitio: PIE, t: ["«¡ESO ES", "TRAMPA!»"], col: RO, sub: "«¡Eso es trampa!»", m: (c, cam) => <><Enlapared c={c} cam={cam} /><Protesta cam={cam} o={[0.18, 0.86, 2.7]} t={GRITON} p={DEPIE({ mI: [-0.02, 1.02, -0.16], codoI: [-0.9, 0.2, -0.2], mD: [0.27, 0.05, 0.1], cara: [0.1, 0.05, 0.98] })} /></> },
+  { cam: { pos: [1.5, YB - 1.5, 3.1], mira: [0.16, YB + 0.5, 0.3], f: 1500 }, sitio: PIE, t: ["¿TRAMPA?", "¿EL QUÉ?"], sub: "Se lo gritan", m: (c, cam) => <Enlapared c={c} cam={cam} cara={[0.42, -0.6, 0.68]} g="miedo" /> },
+  { cam: { pos: [0.95, YB + 1.2, 1.15], mira: [0.33, YB + 1.12, 0.12], f: 1300 }, sitio: PIE, t: ["POR SACAR", "ESTO"], sub: "por sacar una cinta larga.", m: (c, cam) => <><Enlapared c={c} cam={cam} cara={[0.5, 0.3, 0.6]} /><Clac c={c} v={chapa(0.42, YB + 1.33)} /></> },
+  { cam: { pos: [0, 1.5, 4.75], mira: [0, 1.52, 0], f: 1950 }, sitio: PIE, t: ["Y TODOS", "DE ACUERDO"], sub: "Y todos de acuerdo.", m: (c, cam) => <><Protesta cam={cam} o={[-0.62, 0.86, 1.5]} t={AMIGO} p={DEPIE({ mD: [-0.1, 0.24, 0.24], mI: [0.1, 0.2, 0.26], codoD: [0.9, -0.5, 0.1], codoI: [-0.9, -0.5, 0.1], cara: [0.2, 0.05, 0.98] })} /><Protesta cam={cam} o={[0.64, 0.82, 1.5]} t={AMIGA} p={DEPIE({ mD: [-0.1, 0.24, 0.24], mI: [0.1, 0.2, 0.26], codoD: [0.9, -0.5, 0.1], codoI: [-0.9, -0.5, 0.1], cara: [-0.2, 0.05, 0.98] })} /><Protesta cam={cam} o={[0, 0.88, 1.85]} t={GRITON} p={DEPIE()} /><Globo x={262} y={650} t="¡TRAMPA!" s={0.6} rot={-6} cola={[60, 170]} /><Globo x={812} y={665} t="¡TRAMPA!" s={0.6} rot={6} cola={[-40, 170]} /></> },
+  { cam: { pos: [2.6, Y - 0.3, 3.4], mira: [0.25, Y + 0.72, 0.2], f: 1500 }, sitio: ALTO, t: ["¿Y ESTO", "NO?"], sub: "Él va con las cintas ya puestas.", m: (c, cam) => { const s = sube(0.1, Y - 0.1, { mD: [0.32, 0.82], mI: [-0.28, 0.6], pD: [0.3, -0.66], pI: [-0.26, -0.76], cara: [0.7, 0.1, 0.65] }), puestas = [0, 1, 2].map((i) => chapa(0.74 + (i % 2) * 0.1, Y + 0.42 + i * 0.72)); return <>{puestas.map((v, i) => <g key={i}><Expres3 c={c} v={v} col="#D9527E" /><Clac c={c} v={v} s={0.6} /></g>)}<Abajo c={c} y={Y - 1.3} o={s.o} /><Gente cam={cam} o={s.o} p={s.p} t={GRITON} pared /></>; } },
+];
+/** En primera persona: el antebrazo entra por abajo. */
+const MiBrazo: React.FC<{ c: K; larga?: boolean }> = ({ c, larga }) => { const m: V = larga ? sum(OJO, [0.03, -0.36, 0.16]) : sum(OJO, [-0.02, -0.325, 0.09]), e: V = larga ? [0.52, Y + 0.45, 0.5] : [0.42, Y + 0.48, 0.42], d = norm(sub(OJO, m)), mu = sum(m, norm(sub(e, m)), 0.07); return <g><Cap c={c} a={mu} b={e} ra={0.036} rb={0.052} col={ELLA.piel} som={ELLA.pielS} /><Cap c={c} a={sum(mu, sub(e, mu), 0.38)} b={e} ra={0.05} rb={0.062} col={ELLA.top} som={ELLA.topS} /><Cinta c={c} m={m} h={larga ? sum(OJO, [0, 0.022, 0]) : sum(m, d, 0.21)} larga={larga} chapada={larga} />{larga && <Placa c={c} v={CH} />}<Puno c={c} m={m} d={d} /></g>; };
+const MIRO: Cam = { pos: [0.16, Y + 0.84, 0.66], mira: [0.39, Y + 1.18, 0], f: 1080 };
+const C: F[] = [
+  { cam: MIRO, sitio: ALTO, t: ["NO", "LLEGAS"], col: RO, tam: 128, sub: "No llegas a la chapa.", m: (c) => <><Placa c={c} v={CH} /><MiBrazo c={c} /></> },
+  { cam: { pos: [0.1, Y + 0.75, 0.62], mira: [0.12, Y - 2.2, 0.42], f: 900, up: [0, 0.25, -1] }, sitio: ALTO, t: ["LA ÚLTIMA,", "AHÍ ABAJO"], sub: "La última está ahí abajo.", m: (c) => <><Abajo c={c} y={Y - 1.9} o={[0.1, Y + 0.28, 1.2]} seno={[0.14, Y - 0.7, 0.72]} /><MisPies c={c} ojo={[0.1, Y + 0.75, 0.62]} pies={[[-0.14, Y - 0.8, 0.22], [0.3, Y - 0.74, 0.22]]} /></> },
+  { cam: { pos: [3.1, Y + 0.1, 3.3], mira: [0.12, Y + 0.3, 0.2], f: 1500 }, sitio: ALTO, t: ["1 · TE", "ESTIRAS"], sub: "¿Te estiras?", m: (c, cam) => <><Placa c={c} v={CH} /><Abajo c={c} y={Y - 1.5} o={[0.1, Y, 0.3]} /><Ella c={c} cam={cam} modo="corta" tiembla cara={[0.6, 0.6, 0.3]} /></> },
+  { cam: { pos: [1.7, Y + 3.4, 2.6], mira: [0.2, Y + 0.85, 0.3], f: 1150 }, sitio: ALTO, t: ["2 · SUBES", "SIN CHAPAR"], sub: "¿Subes sin chapar?", m: (c, cam) => { const s = sube(0.02, Y + 1.2, { mD: [0.34, 0.84], mI: [-0.32, 0.62], pD: [0.2, -0.76], pI: [-0.3, -0.64], cara: [0.66, -0.3, 0.7] }); return <><Placa c={c} v={CH} /><Abajo c={c} y={Y - 1.5} o={s.o} /><Gente cam={cam} o={s.o} p={s.p} g="miedo" pared /></>; } },
+  { cam: MIRO, sitio: ALTO, t: ["3 · O", "SACAS ESTO"], sub: "¿O sacas esto?", m: (c) => <><MiBrazo c={c} larga /><Clac c={c} v={CH} /></> },
+];
+export const FILAS: { n: string; d: string; f: F[] }[] = [
+  { n: "A · Le faltan dos dedos", d: "peligro · «¿se cae? ¿y eso vale?»", f: A },
+  { n: "B · «¡Eso es trampa!»", d: "choque · «¿qué ha hecho?»", f: B },
+  { n: "C · No llegas", d: "decisión · «¿qué haría yo?»", f: C },
+];

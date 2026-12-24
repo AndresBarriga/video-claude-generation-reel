@@ -1,96 +1,87 @@
-# E140 · ¿Siete caídas y a la basura?
+# E140 · ¿Esto es trampa?
 
 **Estado: propuesta (puerta 1). Falta que Andrés elija arranque y dé el OK. No hay escenas construidas, solo la hoja `arranques.jpg`.**
 OK de Andrés (puerta 1): pendiente
+Sustituye a «¿Siete caídas y a la basura?», aparcada el 24-dic (`docs/ideas/aparcadas/siete-caidas.md`).
 
 ## Opinión
-Sí, con un cambio de centro. **La pregunta del título es floja:** quien escala fuera ya se ha caído más de siete veces, así que sabe que no es literal. Lo que casi nadie sabe viene después: el fabricante no te manda contar caídas, sino mirar **cuánto usas la cuerda** (cada semana, hasta un año). El siete pasa de tema a segundo gancho.
-**Riesgo principal:** material. Los tres medidos dan pocos seguidores por 1.000 vistas: Pies de gato 0,8 · Mosquetón 0,8 · Cuerda y arnés que se rompen por dentro 1,2 (skip 34 %, 6,9 envíos y 5,5 guardados por 1.000 a los 4 días). Se hace por envíos y guardados, no por seguidores.
-**Publicación:** no pegarlo a «¿Te colgarías de esto?» (27-dic): también es material y, con el arranque C, la misma forma y casi la misma pregunta.
+Sí. No llegar a una chapa le ha pasado a todo el que escala de primero, y la cinta panic abre un debate que ya existe. **Riesgo principal:** que se lea como anuncio de un producto; por eso no se dice la marca ni el modelo y el centro es la situación. **Segundo riesgo:** es chapar otra vez. «La sexta chapa» (E136) está en otro chat: no publicarlos la misma semana.
 
 ## Por qué se pararía
-- **¿Le importa?** Se juega algo: es la cuerda de la que cuelga. Y dinero: a nadie le gusta tirar una.
-- **¿No lo sabe ya?** Que siete no es literal, muchos sí. Que una cuerda sin estrenar también se retira, que una sola caída puede jubilarla y que el uso semanal la deja en un año, casi nadie.
+- **¿Le importa?** Lo ha vivido (faltarle dos dedos), se juega una caída y, además, el orgullo: que le digan que hace trampa.
+- **¿No lo sabe ya?** Muchos la han visto; pocos saben cuándo tiene sentido y casi nadie que no conviene dejarla puesta.
 
 ## Mensaje
-El número de la etiqueta no es un contador de tus caídas. A la cuerda la jubilan una caída muy dura, el daño y el calendario.
-**Se lleva:** su plazo según lo que escala. **Se reconoce en 1 s:** tiene que elegir a qué cuerda se ata.
+Una cinta larga y rígida no es trampa: es un apaño para cuando no hay presa mejor, y se cambia por una normal en cuanto llegas.
+**Se lleva:** el orden (un paso más si lo ves seguro → si no, cinta larga → cámbiala por una normal). **Se reconoce en 1 s:** el brazo estirado y la chapa ahí mismo.
 
 ## Los 3 arranques (`arranques.jpg`)
-| | Forma | Voz (0–5 s) | Pregunta del s 2 | Se responde | Claridad | Curiosidad | En juego | Verdad |
+| | Forma | Voz (0–6 s) | Pregunta del s 2 | Se responde | Claridad | Curiosidad | En juego | Verdad |
 |---|---|---|---|---|---|---|---|---|
-| A · Te quedan cuatro (el de Andrés) | `choque` | En tu cuerda pone siete caídas. Seis. Cinco. Te quedan cuatro. ¿Y a cero, a la basura? | ¿Cómo que me quedan cuatro? | s 9 | 5 | 3 | 4 | 4 |
-| B · Esta es la octava | `peligro` | En tu cuerda pone siete caídas. Ya las has gastado. Esta es la octava. ¿Aguanta? | ¿Se va a romper? | s 9 | 5 | 4 | 5 | 4 |
-| **C · ¿A cuál te atas? (recomendado)** | `decision` | ¿A cuál te atas? Esta lleva muchas caídas. Esta, una. Y esta, ninguna. Solo una vale. | Yo cogería la nueva, ¿no? | s 21 | 4 | 5 | 4 | 5 |
+| **A · Le faltan dos dedos (recomendado)** | `peligro` | Le faltan dos dedos para llegar. Si se suelta ahora, vuela. Y entonces saca esto. ¿Es trampa? | ¿Llega o se cae? → ¿y eso vale? | s 8 y s 40 | 5 | 4 | 5 | 5 |
+| B · «¡Eso es trampa!» | `choque` | «¡Eso es trampa!» Se lo gritan por sacar una cinta larga. Y todos de acuerdo. ¿Y esto no? | ¿Qué ha hecho? | s 3 y s 40 | 4 | 4 | 3 | 4 |
+| C · No llegas | `decision` | No llegas a la chapa. La última está ahí abajo. ¿Te estiras, subes sin chapar… o sacas esto? | ¿Qué haría yo? | s 26 | 5 | 4 | 5 | 5 |
 
-- **Por qué C:** la respuesta es la contraria a la que darías, aguanta abierta hasta el s 21 y cada cuerda que se descarta es un criterio del fabricante. La pista está a la vista (el año, 2014): da para comentar.
-- **A y B** se contestan en el s 9 («aguanta, claro») y hay que abrir otra pregunta deprisa. B tiene el mejor fotograma 0 de los tres.
-- **Contra C:** es una pregunta escrita (T7, T14), hay tres etiquetas que leer y nadie cae en el fotograma 0. El crítico prefiere A.
-- **Envío (los tres):** a quien lleva años con la misma cuerda.
-- **Sonido (C):** viento y pájaros desde el fotograma 0; cartón que gira en cada etiqueta; silencio corto antes de «solo una vale».
-- **Los 4 fallos (C):** retraso: no, la 1.ª frase ya es la decisión · confusión: riesgo bajo, «te atas» se entiende al ver las cuerdas · irrelevancia: no · desinterés: no, la nueva pierde.
+- **Por qué A:** un solo sujeto grande, el hueco se ve sin leer nada y hay dos preguntas seguidas. El objeto raro sale en el s 3, cuando ya importa.
+- **Contra A:** la primera pregunta (¿llega?) se cierra en el s 8; a partir de ahí tira la del debate.
+- **Contra B:** quien no escala no ve qué ha hecho mal; se juega orgullo, no una caída. **Contra C:** misma forma que «¿Te colgarías de esto?» y primera persona, como «El suelo se va».
+- **Envío (A):** a su amigo bajito, o al que protesta cada vez que otro saca una.
+- **Sonido (A):** viento y respiración desde el fotograma 0; roce del pie; silencio; un solo «clac» en el s 8.
+- **Los 4 fallos (A):** retraso: no, «le faltan dos dedos» y se ve a qué · confusión: baja, sin jerga («chapa» no sale en el gancho) · irrelevancia: no · desinterés: no, la cinta sorprende a quien no la conoce y pica a quien sí.
 
-## Guion (C, ≈ 46 s)
+## Guion (A, ≈ 47 s)
 | s | Voz | Pantalla | Bucle |
 |---|---|---|---|
-| 0–6 | ¿A cuál te atas? Esta lleva muchas caídas. Esta, una. Y esta, ninguna. Solo una vale. | Tres cabos con su etiqueta; ella va a por el cero → un plano por cuerda → vuelve a dudar | abre 1: ¿cuál? |
-| 6–12 | ¿La nueva? Lleva más de diez años en un armario. Sin estrenar, diez es el máximo. Fuera. | Lupa en «2014»; hojas de calendario que caen; la cuerda va a la papelera | |
-| 12–19 | ¿La de una? Fue saliendo de la reunión, sin nada chapado. Una caída así de dura, y se cambia. Fuera. | La caída entera: pasa por delante de su compañera y sigue; tirón seco. Segunda cuerda a la papelera | |
-| 19–24 | Queda la de muchas: caídas normales, de este año y revisada. Pero… ¿no ponía siete? | Se la ata, sonríe… y ve la etiqueta de fábrica: «N.º DE CAÍDAS 7» | cierra 1, abre 2: ¿y el siete? |
-| 24–34 | Siete de laboratorio: ochenta kilos de metal, casi cinco metros, menos de tres de cuerda, atada a un punto fijo. En las tuyas cede todo: tu cuerpo, el arnés, quien te asegura. | Torre de ensayo: el bloque cae y el contador sube golpe a golpe; en la octava, corte. Luego una caída suya, con quien asegura subiendo en el tirón. Fuente en pantalla | cierra 2 |
-| 34–41 | ¿Dura para siempre? No: cada día la gasta. Si escalas cada semana, hasta un año. Varias veces al mes, hasta tres. | La etiqueta se da la vuelta: ahora es un calendario que se gasta. «Orientativo · manual de Mammut» | abre y cierra 3 |
-| 41–44 | Y con la funda rota o un bulto, hoy mismo. | La cuerda pasa por sus manos y se para en el bulto | |
-| 44–46 | Mándaselo a quien lleva años con la misma. | Vuelve el fotograma 0, con dos cabos vacíos | |
+| 0–6 | Le faltan dos dedos para llegar. Si se suelta ahora, vuela. Y entonces saca esto. ¿Es trampa? | La mano, la chapa y el vacío en un plano; de lado, estirada; el pie tiembla y caen chinas; saca la barra amarilla; la punta se queda a un dedo de la chapa | abre 1: ¿llega? · abre 2: ¿es trampa? |
+| 6–12 | Es una cinta larga y rígida. La punta va abierta… y se cierra sola al tocar la chapa. | De cerca y despacio: el gatillo, abierto, toca la chapa y salta. Clac (s 8). Al lado, un segundo, la versión casera: una cinta normal con un palito pegado | cierra 1 |
+| 12–19 | Muchos te dirán que sí. Pero encadenar con las cintas ya puestas también ayuda, y ahí casi nadie protesta. | El que grita «¡trampa!» desde el suelo; corte: él, en su vía, con todas las cintas colgadas esperándole | giro |
+| 19–27 | Lo que importa es cuándo la sacas. ¿Hay una presa buena un paso más arriba, y lo ves seguro? Da ese paso y chapa a la cintura: sacas menos cuerda. | Dos versiones de ella a la vez: la estirada saca mucha cuerda (se ve crecer el bucle); la que da un paso, casi nada | abre 3: ¿y si no la hay? |
+| 27–32 | ¿No la hay? Entonces sí. Llegas sin estirarte al límite. | El mismo hueco del principio, ahora tranquila, con el brazo doblado | cierra 3 |
+| 32–40 | Pero no la dejes ahí. Tan rígida, puede quedar mal apoyada en la chapa. En cuanto llegues: pon una normal, pasa la cuerda y, solo entonces, quita la larga. | Se tuerce en la chapa. Luego 1 · 2 · 3 en pantalla: la cuerda está siempre dentro de al menos una cinta | |
+| 40–47 | ¿Trampa? Solo si luego dices que no la usaste. Mándaselo al que siempre lleva una colgada. | En el bar: «¿cómo la hiciste?»; ella esconde la barra amarilla detrás; vuelve al fotograma 0 | cierra 2 |
 
-Si sale A o B: el gancho ocupa 0–9 y se cierra con «Por el número no se tira. Pero hay tres cosas que sí la jubilan» (nunca un «aguanta» a secas); sigue desde «Siete de laboratorio»; la caída dura y la cuerda sin estrenar pasan a la parte de qué la jubila.
+Si sale B o C, cambia solo el gancho: el cuerpo sigue igual desde «Es una cinta larga y rígida» (en B, el giro de las cintas puestas ya va dentro y se quita del s 12).
 
 ## Las 4 preguntas
-1. **Frena el dedo:** tener que elegir de cuál cuelgas. 2. **Segundo gancho:** s 19, «¿no ponía siete caídas?». 3. **Retiene hasta el final:** qué cuerda queda y, después, si esa dura para siempre. 4. **Ya saben:** que la etiqueta lleva un número; no que hay plazos por uso.
+1. **Frena el dedo:** el hueco de dos dedos entre la mano y la chapa. 2. **Segundo gancho:** s 12, el que protesta lleva las cintas puestas. 3. **Retiene hasta el final:** ¿es trampa o no? 4. **Ya saben:** que existe y que hay gente que la critica; no cuándo usarla ni que hay que cambiarla.
 
-## Prueba del fotograma 0 (C)
-Escaladora de frente, con el arnés puesto y la pared detrás, ya agarrando el cabo del «0 caídas», el equivocado; se juega de cuál va a colgar.
-1. ¿Persona con algo en juego? **Sí**, más suave que en B. 2. ¿1.ª frase ≤ 5 palabras clave, con algo en juego u orden? **Sí.** 3. ¿Un desconocido sabe en el s 1 qué se juega? **Sí** (cuerdas, pared, elegir). 4. ¿F0 ya criticado y sin cambiar? **No.**
+## Prueba del fotograma 0 (A)
+Escaladora estirada del todo, con la cinta a dos dedos de la chapa y el vacío debajo; se juega la caída.
+1. ¿Persona con algo en juego? **Sí.** 2. ¿1.ª frase ≤ 5 palabras clave, con número o algo en juego? **Sí** («faltan», «dos dedos», «llegar»). 3. ¿Un desconocido sabe en el s 1 qué se juega? **Sí**, no llega. 4. ¿F0 ya criticado y sin cambiar? **No.**
 
 ## Revisión sí/no
-Sin sonido: sí · algo en juego en el s 1: sí · pregunta abierta hasta el s 21: sí · gancho cada 6–10 s: sí · un solo mensaje: sí · cumple lo que promete: sí · motivo para mandarlo o guardarlo: sí (los plazos) · física y seguridad: sí, con los límites de abajo · parecido a los últimos: el cuerpo no; la pregunta de C se parece a la del friend.
+Sin sonido: sí · algo en juego en el s 1: sí · pregunta abierta: sí, la del debate hasta el s 40 · gancho cada 6–10 s: sí · un solo mensaje: sí · cumple lo que promete: sí · motivo para mandarlo o guardarlo: sí · física y seguridad: sí, con los límites de abajo · parecido a los últimos: la familia (chapar), no el problema ni la entrada.
 
-**No repite:** de E116, solo una frase (funda o bulto), sin la prueba de doblar ni el alma. De E41, nada: no se nombra ni se explica el factor de caída.
+**No repite:** «La segunda chapa» cuenta el suelo y la cuerda en la boca; aquí solo se le toma una frase (chapar a la cintura). «Tres errores al chapar» va de cómo se coloca la cuerda.
 
-## Fuentes (vistas el 23-dic-2026)
-| Hecho | Fuente | Lo que NO dice |
-|---|---|---|
-| Ensayo: masa de metal de 80 kg, factor 1,77, cuerda a un punto fijo; una simple aguanta al menos 5 seguidas | Petzl, «What is the impact force of a rope?» | No liga el número con la vida de la cuerda |
-| En una caída real absorben el cuerpo, el arnés, el aparato y quien asegura | Petzl, la misma | No da cifras de caídas normales |
-| Caída de 4,8 m; si se rompe en la octava, el número es siete | Mammut, «How climbing ropes are tested» | |
-| «Menos de tres metros de cuerda» | Cálculo: 4,8 / 1,77 = 2,7. weighmyrack da 2,8 | |
-| Caída dura (factor ≥ 1): cambio inmediato | Mammut, manual de cuerdas (PDF HI-MAM-026-5) | UIAA/BMC es más suave: por encima de 1, «considera» bajarla de uso |
-| Sin usar, máx. 10 años · 1–2 veces al año, 7 · al mes, 5 · varias al mes, 3 · cada semana, 1 · casi a diario, menos de 1 | Mammut, el mismo manual, tabla 4a | Es orientativo. UIAA/BMC habla de unos 3 años con uso regular |
-| El uso la gasta: absorbe menos cuantos más metros lleva | UIAA, «About Ageing of Climbing Ropes» (Schubert, 2000) | No da plazos por semanas |
-| Más de 10 años, funda gastada, bulto, caída o carga importante, químicos: cambiarla | Petzl, «When should my rope be replaced?» | |
-- https://www.petzl.com/BE/en/Sport/What-is-the-impact-force-of-a-rope- · https://www.petzl.com/INT/en/Sport/When-should-my-rope-be-replaced-
-- https://static.mammut.com/file/HI-MAM-026-5.pdf · https://www.mammut.com/at/en/stories-guides/test-climbing-ropes · https://theuiaa.org/documents/safety/Recommendations_Standard_101_BMC.pdf
-- **Que la caída saliendo de la reunión sin chapar llega a factor 2** viene de E41 (Petzl, verificado el 11-nov); hoy la página no cargó.
-- **No se dice en el vídeo:** cuántas caídas normales aguanta (no hay fuente) ni que una cuerda vieja «no se rompe» (un artículo de la UIAA de 2000 lo sugiere; justo lo que no queremos que se entienda).
+## Fuentes (vistas el 24-dic-2026)
+Tabla completa, con lo que cada una NO dice, en `docs/conocimiento/chapar.md`.
+- Usos, longitudes, punta que se cierra sola y debate: Gripped, «A Tool, Not a Cheat» — https://gripped.com/profiles/a-tool-not-a-cheat-understanding-the-panic-draw/
+- Chapar por encima de la cabeza saca más cuerda; un paso más suele dar mejor presa; cinta rígida para chapas lejanas y **cambiarla por una normal en cuanto se pueda**: guías AMGA en la web del American Alpine Club — https://americanalpineclub.org/publications/accidents/know-the-ropes-protection/
+- Demasiado rígida = mala posición en la chapa: Petzl — https://www.petzl.com/se/en/Sport/Positioning-the-quickdraw-and-clipping-the-rope
+- **Matiz:** lo de Petzl es sobre poner dos gomas en una cinta normal, no sobre la cinta rígida; que esta se cargue de lado lo dice un divulgador sin titulación indicada. Por eso la voz dice «puede quedar mal apoyada», no «se suelta».
+- El remate («solo si luego dices que no la usaste») es opinión nuestra. Gripped dice «quizá sí, quizá no» y pide ser claro con el estilo.
+- **Sin fuente, no se dice:** cuántos centímetros se ganan, cuánta caída se ahorra, ni que se suelte sola.
 
-## Crítico (23-dic)
-1. Obligatorio: en el F0 de C ella estaba de espaldas y quieta. **Aplicado:** de frente, grande y con la mano ya en la cuerda equivocada; «2014» más grande.
-2. Obligatorio: podía entenderse que las caídas normales no cuentan. **Aplicado:** «caídas normales, de este año y revisada», «cada día la gasta», y A y B sin «aguanta» a secas.
-3. Conviene: recomendar A, por ser lo pedido y porque C repite la forma del friend. **No aplicado, decide Andrés:** A se contesta en el s 9. Sí se han redibujado sus caídas, que no se leían como caídas.
-Comprobó en la fuente los datos de Petzl y Mammut. No comprobó la reunión en factor 2, UIAA/BMC ni weighmyrack.
+## Crítico (24-dic)
+1. Obligatorio: «sube» sin límite podía entenderse como subir sin chapar. **Aplicado:** «un paso más arriba, y lo ves seguro».
+2. Conviene: faltaba el orden al cambiar la cinta. **Aplicado:** normal, cuerda y solo entonces quitar la larga.
+3. Punto débil del gancho: apenas se veía el vacío y el «clac» cerraba la duda en el s 5. **Aplicado:** F0 con mano, chapa y vacío juntos; «clac» en el s 8.
+4. Opcional: enseñar la versión casera para que no parezca publicidad. **Aplicado** (s 6–12).
+El F0 de A pasa la prueba. Comprobó en la fuente las guías AMGA y Gripped; no Petzl ni Kong.
 
 ## Predicción (7 días)
-Skip 30–38 % · seguidores 1–2 por 1.000 · envíos por encima de los 6,9 por 1.000 de E116.
+Skip 26–33 % · seguidores 3–5 por 1.000 · comentarios por encima de lo normal (debate).
 
 ## Decisiones de Andrés
-- 23-dic: idea con OK. Arranque pedido: la etiqueta y un contador que baja; forma `choque`. Desarrollo: la caída de laboratorio frente a la tuya y qué jubila la cuerda. Que nadie entienda que es eterna; criterios de un fabricante; sin número de caídas normales sin fuente; sin repetir E116 ni E41. Envío: quien lleva años con la misma cuerda.
-- 23-dic: la voz de Danny la pasa él. Parar en la hoja; nada de escenas sin su OK.
-- 23-dic 17:01: «no subas nada de momento».
-- 23-dic 17:01: seguir nuestro estilo visual; 3D sí, pero el vídeo tiene que tener que ver con los otros.
+- 24-dic: «¿Siete caídas?» no le convence («no sé si este es tan bueno»); la vuelta del roce con la cornisa tampoco («no es un tema tan común»). Propone la cinta panic.
+- 24-dic 09:28: le parece bien «¿Esto es trampa?» como tema y pide la propuesta. **No es el OK de la puerta 1.**
+- 23-dic: no subir nada de momento. Seguir nuestro estilo; 3D sí, pero que el vídeo tenga que ver con los otros. La voz de Danny la pasa él.
 
 ## Contexto para quien produzca
-- **Solo para la hoja:** `src/historias/Etiqueta/` (`roca.ts` pinta la pared; `piezas.tsx`, etiqueta, exprés, soga y madeja; `planos.tsx` y `escenas.tsx`, los 15 planos). Hoja: `npx remotion still src/index.ts HojaEtiqueta out/e140.jpg --timeout=300000`. Un plano: `EtiquetaPlano` con `{"solo": 0–14}`.
-- La persona y la cámara son las de «El suelo se va» (`Vertigo/mundo.tsx`). La pared tarda ~1 s por fotograma: con cámara en movimiento, pintarla una vez y mover la imagen, o usar `paso={2}`.
-- Pies lejos de las exprés y una sola cuerda por plano. En la caída de la reunión falta dibujar bien el aparato de quien asegura.
-- El vídeo saldrá en 2027: en la voz, «más de diez años», nunca «doce». El siete es un ejemplo; el mínimo es cinco.
-- Al pie: los seis plazos de Mammut, «mira el manual de la tuya» y apuntar la fecha de estreno en la bolsa.
+- **Solo para la hoja:** `src/historias/Panic/` (`piezas.tsx`, `planos.tsx`, `Arranques.tsx`), que reutiliza pared, cuerda y exprés de `src/historias/Etiqueta/` y la figura de `Vertigo/mundo.tsx`. Hoja: `npx remotion still src/index.ts HojaPanic out/e140.jpg --timeout=300000`. Un plano: `PanicPlano` con `{"solo": 0–14}`.
+- La pared tarda ~1 s por fotograma: con cámara en movimiento, pintarla una vez y mover la imagen.
+- Sin marca ni nombre comercial en voz ni en pantalla; en el pie se puede decir «cinta panic», que es como se busca.
+- Vocabulario: «chapa» y «cinta» se aclaran con la imagen la primera vez.
+- Quien asegura, siempre con la mano en la cuerda de freno. La cuerda pasa primero por la cinta larga y luego por la normal; nunca queda fuera de las dos.
 - Falta: OK, `guion.json`, bucles, voz.
