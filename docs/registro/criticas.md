@@ -99,3 +99,4 @@ _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ign
 | 23-dic | E139 El anillo | propuesta v1 | el enganche no se ve, solo lo cuenta el texto; pie ilegible | (oblig.) enganche visible con muesca; 16 y 50 kg; «unos diecisiete» → aplicadas |
 | 24-dic | E139 El anillo | propuesta v3 | enganche y caída no se ven; anillo diminuto | (oblig.) F0: anillo topando en el reborde, pies fuera → aplicada; plano de perfil en corte |
 | 24-dic | E139 El anillo | F0 con cazo real | el dedo pasa por encima del cazo; no se ve por qué se engancha | (oblig.) dedo dentro del hueco y anillo tras el labio; 1 s de perfil → aplicadas |
+| 2026-12-23 | E136 La sexta chapa también es suelo | propuesta v1 | s 1 sin suelo a la vista, demasiada calma | (oblig.) sin «7 m» en el s 5; nada de cuerda floja hasta la 5.ª; «once caídas» y no «accidentes así»; la comba, con «si» → aplicadas |
