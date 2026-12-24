@@ -1,4 +1,4 @@
-# Radar de virales · 2026-12-21 (reels de los últimos 60 días)
+# Radar de virales · 2026-12-24 (reels de los últimos 60 días)
 
 Generado por `tools/radar.mjs`; no editar a mano. Método y uso: `docs/radar-metodo.md`.
 
@@ -22,6 +22,7 @@ Generado por `tools/radar.mjs`; no editar a mano. Método y uso: `docs/radar-met
 | @knot.cartoon | nicho | 134084 | 71 | 38872 | 0.29 | 5 |
 | @levitationtraining | nicho | 30316 | 60 | 6343 | 0.21 | 5 |
 | @pordentro.origen | formato | 176144 | 114 | 33730 | 0.19 | 5 |
+| @scuola.di.arrampicata | nicho | 21989 | 65 | 2597 | 0.12 | 5 |
 | @datosmotion | formato | 103254 | 87 | 11502 | 0.11 | 5 |
 | @boldr.climbing | nicho | 4014 | 16 | 22215 | 5.53 | 4 |
 | @diariodeescalada_ | nicho | 7022 | 15 | 30760 | 4.38 | 4 |
@@ -144,6 +145,11 @@ Generado por `tools/radar.mjs`; no editar a mano. Método y uso: `docs/radar-met
 - **95.8×** orgánico · @pordentro.origen · 3231494 vistas · 3701 com. (1.1/1k) · 2026-10-29 · [ver](https://www.instagram.com/reel/DfFjTTNGS8t/) — El punto más infeliz de tu vida llega a los 47 años. Y después, la felicidad vuelve a subir 📈 El economista David Blanchflower juntó encuestas de 132 países y 
 - **94.6×** orgánico · @pordentro.origen · 3192400 vistas · 962 com. (0.3/1k) · 2026-11-30 · [ver](https://www.instagram.com/reel/DgYQvA-R3Ar/) — ¿Por qué tu pareja es tu pareja? No fue el destino De todas las personas que te has cruzado, elegiste a una. Tú dirás que fue el destino, pero antes de enamorar
 - **76.3×** orgánico · @pordentro.origen · 2572730 vistas · 1297 com. (0.5/1k) · 2026-10-24 · [ver](https://www.instagram.com/reel/De4doMolaGV/) — ¿Qué pasaría si uno solo de tus antepasados no hubiera conocido a quien conoció? No estarías aquí 🧬 Cada persona tiene 2 padres, 4 abuelos, 8 bisabuelos… y el 
+- **18.1×** orgánico · @scuola.di.arrampicata · 47051 vistas · 101 com. (2.1/1k) · 2026-11-11 · [ver](https://www.instagram.com/reel/Dfm9_UvCCkZ/) — 
+- **5×** orgánico · @scuola.di.arrampicata · 13001 vistas · 3 com. (0.2/1k) · 2026-11-26 · [ver](https://www.instagram.com/reel/DgNl3vViNGk/) — Hai tre prese sulla tacca e ne usi una. Scrivi TEST e ti mando il test del punto debole. Costruiscilo tu, un pezzo alla volta: → Mano aperta: dita distese, come
+- **4.6×** orgánico · @scuola.di.arrampicata · 12044 vistas · 15 com. (1.2/1k) · 2026-11-21 · [ver](https://www.instagram.com/reel/DgAt5nXDbw7/) — Non sono le braccia: sono le tue anche. Scrivi TEST e ti mando il test del punto debole. Costruiscilo tu, un pezzo alla volta: → Il tuo peso scende da un punto,
+- **4.4×** orgánico · @scuola.di.arrampicata · 11551 vistas · 20 com. (1.7/1k) · 2026-11-09 · [ver](https://www.instagram.com/reel/DfhqCKARLKo/) — Commenta TEST e ti mando in privato il test del punto debole, gratis 👇 Se vai in ghisa su un 6a che chiudi, non è detto che ti manchi solo forza nelle dita. Co
+- **4.3×** orgánico · @scuola.di.arrampicata · 11255 vistas · 69 com. (6.1/1k) · 2026-11-09 · [ver](https://www.instagram.com/reel/DfgsTPqRmN1/) — Commenta TEST e ti mando in privato il test del punto debole, gratis 👇 Scalare di più non fa salire di grado. E quasi tutti se ne accorgono dopo un anno fermi,
 - **1339.9×** orgánico · @datosmotion · 15412012 vistas · 6699 com. (0.4/1k) · 2026-11-03 · [ver](https://www.instagram.com/reel/DfSvSUYR1Iv/) — Si mañana cae una bomba nuclear cerca, ¿sabrías qué hacer en los primeros 10 minutos? La mochila de 72 horas que pide Europa y las tres reglas oficiales: entra,
 - **543.2×** orgánico · @datosmotion · 6247908 vistas · 3136 com. (0.5/1k) · 2026-11-02 · [ver](https://www.instagram.com/reel/DfQMtY6RnCV/) — Europa, Suecia, Alemania, Reino Unido y el Pentágono piden lo mismo: aguantar días sin luz. ¿Es por la IA? Lo que dicen los documentos oficiales, y lo que Españ
 - **234.8×** orgánico · @datosmotion · 2700981 vistas · 6808 com. (2.5/1k) · 2026-12-04 · [ver](https://www.instagram.com/reel/DghK_njp_UE/) — 86 requisitos para ser el hombre ideal… y tu amigo no pasa del primero 😅 ¿Cuántos cumples tú? Envíaselo a ese amigo que sigue soltero. #parejas #humor #dating 
@@ -186,23 +192,3 @@ Generado por `tools/radar.mjs`; no editar a mano. Método y uso: `docs/radar-met
 - **3.5×** orgánico · @olaiaventura · 49753 vistas · 11 com. (0.2/1k) · 2026-10-25 · [ver](https://www.instagram.com/reel/De7VKzuNBjD/) — Cada debilidad necesita un entrenamiento específico. La clave está en saber qué te limita para poder mejorarlo. 🔥 Y para explicártelo, hoy contamos con la ayud
 - **4.2×** orgánico · @belayers.app · 10284 vistas · 17 com. (1.7/1k) · 2026-10-26 · [ver](https://www.instagram.com/reel/De9OIgdMA-e/) — Sabemos que a veces es difícil encontrar compañero para escalar cuando tú cordada te falla Por eso en BELAYERS podrás filtrar por estilo, grado, lugar y fecha p
 - **5.2×** orgánico · @thatsmuchbeta · 457926 vistas · 18 com. (0/1k) · 2026-10-30 · [ver](https://www.instagram.com/reel/DfINMJoPz2F/) — Twist dem hips! #climbing #bouldering #climb Every wall angle and combinations of holds is unique. This principle focuses on knee clearance and skeletal alignme
-
-## No se pudieron leer (cuenta personal, nombre mal escrito o privada)
-
-- @climb_at_life: Invalid user id
-- @sendsmaster: Invalid user id
-- @sima.k202: Invalid user id
-- @roca_neta: Invalid user id
-- @controleacima: (#4) Application request limit reached
-- @hownot_2: (#4) Application request limit reached
-- @mieuxgrimper: (#4) Application request limit reached
-- @bastion.zero: (#4) Application request limit reached
-- @caving.stories: (#4) Application request limit reached
-- @45segundosdeciencia: (#4) Application request limit reached
-- @schokkvisual: (#4) Application request limit reached
-- @curiosotactico: (#4) Application request limit reached
-- @datosmotion: (#4) Application request limit reached
-- @oscarboix.ia: (#4) Application request limit reached
-- @peloderana3d: (#4) Application request limit reached
-- @yanoloverasigual: (#4) Application request limit reached
-- @pordentro.origen: (#4) Application request limit reached
