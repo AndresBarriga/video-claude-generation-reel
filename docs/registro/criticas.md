@@ -94,3 +94,5 @@ _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ign
 | 2026-12-23 | E131 Claro, eres alto | propuesta v1 | F0 con figuras pequeñas y palmo diminuto | (oblig.) reescribir frases copiadas de betaclimblab: estudio, cadera, envío → aplicadas |
 | 23-dic | E130 El friend | propuesta v1 | friend diminuto y cinta tapada: no se ve que cuelga | (oblig.) F0 colgada de verdad; gatillo solo sin carga → aplicadas |
 | 2026-12-23 | E137 Los últimos cinco metros | propuesta v1 | F0 tranquilo, figuras pequeñas; «CASI ABAJO» no amenaza | (oblig.) F0 grande; «aprieta abajo» falla en HMS; «así» sin fuente → aplicadas |
+| 2026-12-24 | E142 Te faltan dos minutos | propuesta | F0: la mano que suelta compite con la fila 1–5 | Campus: menores de 18; regleta: sin soltarse, calentar, dolor |
+| 2026-12-24 | E143 Cinco, cuatro, tres | propuesta | F0 se lee como lista; el reto llega tarde | (oblig.) colgadas: margen, agarre sin arqueo completo, parar si duele → aplicadas |

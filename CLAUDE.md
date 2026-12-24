@@ -11,6 +11,8 @@ Reels animados de escalada en español (Instagram principal; TikTok y YouTube Sh
 ## Las 8 reglas duras (detalle en el manual)
 Tres puertas (sin OK de Andrés no se construye) · verdad con fuente y seguridad estricta · sentido de tres formas · nada duplicado · no re-renderizar ni hacer push sin OK; nunca claves · seguidores solo reales (`maestra.csv`; la columna `seguidores` de `publicados.csv` es una estimación mala) · **el sistema (manual, teorías, estrategia) se cambia en la revisión de los lunes, o antes si Andrés lo pide**; en un chat de vídeo, lo nuevo se apunta como propuesta · nombres, no códigos, al hablar con Andrés.
 
+**Si Andrés pasa un enlace o una cuenta de Instagram:** añade la cuenta a `datos/radar-cuentas.json` si no está (`docs/radar-metodo.md`).
+
 ## Dónde está todo
 | Ruta | Qué |
 |---|---|

@@ -79,9 +79,12 @@ if (ENTERA) {
 const todas = leer('datos/radar-cuentas.json', { cuentas: [] }).cuentas;
 // RADAR_CUENTAS="a,b": solo lee esas cuentas (menos llamadas a la API); las demás conservan su último dato
 const SOLO = (process.env.RADAR_CUENTAS || '').split(',').map((x) => x.trim().replace(/^@/, '').toLowerCase()).filter(Boolean);
-const lista = SOLO.length ? todas.filter((c) => SOLO.includes((c.user || c).replace(/^@/, '').toLowerCase())) : todas;
+const lista = SOLO.length ? todas.filter((c) => SOLO.includes((c.user || c).replace(/^@/, '').toLowerCase())) : todas.filter((c) => !c.pausa);
 const ok = [], fallos = [];
 const previo = leer('datos/radar.json', { cuentas: [] }).cuentas;
+// La API corta a mitad de lista: primero las cuentas sin dato o con dato viejo, para que no se queden siempre fuera las mismas
+const alDia = new Set(previo.filter((x) => !x.nota?.includes('(dato anterior)')).map((x) => x.user));
+lista.sort((a, b) => alDia.has(a.user) - alDia.has(b.user));
 if (SOLO.length) for (const v of previo) if (!SOLO.includes(v.user.toLowerCase())) ok.push(v);
 for (const c of lista) {
   const user = (c.user || c).replace(/^@/, '');

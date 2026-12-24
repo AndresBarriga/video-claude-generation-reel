@@ -1,5 +1,5 @@
 {
-  "_uso": "Cuentas de referencia para tools/radar.mjs. Solo Business/Creator. El radar propone nuevas en docs/radar.md (candidatas); si valen, se añaden aquí. Campo opcional \"tipo\": \"formato\" para cuentas de animación fuera de escalada (se miran por gancho/ritmo/visual, no por tema).",
+  "_uso": "Cuentas de referencia para tools/radar.mjs. Solo Business/Creator. El radar propone nuevas en docs/radar.md (candidatas); si valen, se añaden aquí. Campo opcional \"tipo\": \"formato\" para cuentas de animación fuera de escalada (se miran por gancho/ritmo/visual, no por tema). \"pausa\": true = guardada pero no se lee (sobre todo carruseles; ahorra API). \"alerta\": false = no entra en el aviso diario (tools/alerta.mjs).",
   "cuentas": [
     {
       "user": "diariodeescalada_",
@@ -75,7 +75,8 @@
     },
     {
       "user": "daptis.app",
-      "nota": "EN · app; rayos X de la polea A2. De Andrés 6-dic"
+      "nota": "EN · app; rayos X de la polea A2. De Andrés 6-dic",
+      "alerta": false
     },
     {
       "user": "sima.k202",
@@ -140,7 +141,8 @@
     },
     {
       "user": "knot.cartoon",
-      "nota": "de Andrés (10-dic); animación de nudos"
+      "nota": "de Andrés (10-dic); animación de nudos",
+      "alerta": false
     },
     {
       "user": "betasmilenares",
@@ -207,6 +209,88 @@
       "user": "pordentro.origen",
       "nota": "de Andrés (13-dic) · divulgación «por dentro»: sacar el método de sus virales",
       "tipo": "formato"
+    },
+    {
+      "user": "cruxcoachai",
+      "nota": "EN · de ahí salen El suelo se va y Cuarenta y cinco grados; app de IA, ojo a sus anuncios · recuperada de enlaces de Andrés (23-dic)"
+    },
+    {
+      "user": "montes.travel",
+      "nota": "ES · montaña y mapas; mecanismo de La culpa es de un árbol · recuperada de enlaces de Andrés (23-dic)"
+    },
+    {
+      "user": "bum_yokohama",
+      "nota": "JA · viaje por dentro del antebrazo (186K); origen de Si estos sueltan · recuperada de enlaces de Andrés (23-dic)"
+    },
+    {
+      "user": "prlenclaro",
+      "nota": "ES · seguridad en el trabajo; grillete 191K · recuperada de enlaces de Andrés (23-dic)",
+      "tipo": "formato"
+    },
+    {
+      "user": "saber.bombero",
+      "nota": "ES · seguridad y rescate; mosquetón 252K · recuperada de enlaces de Andrés (23-dic)",
+      "tipo": "formato"
+    },
+    {
+      "user": "elprofefibra",
+      "nota": "ES · entrenamiento; origen de ¿Tienes el físico de un escalador? · recuperada de enlaces de Andrés (23-dic)",
+      "tipo": "formato"
+    },
+    {
+      "user": "sistemacima",
+      "nota": "ES · propuso las 5 fases del escalador · recuperada de enlaces de Andrés (23-dic)"
+    },
+    {
+      "user": "escaladatips",
+      "nota": "ES · técnica limpia comparando el mismo paso · recuperada de enlaces de Andrés (23-dic)"
+    },
+    {
+      "user": "vagabond.resoling",
+      "nota": "EN · cuerda por dentro, material · recuperada de enlaces de Andrés (23-dic)"
+    },
+    {
+      "user": "cumbrecuriosa",
+      "nota": "ES · rótulo corto y diagrama (casco roto) · recuperada de enlaces de Andrés (23-dic)"
+    },
+    {
+      "user": "climbpals.app",
+      "nota": "EN · carrusel de cinco presas, origen de Cinco presas · recuperada de enlaces de Andrés (23-dic)",
+      "pausa": true
+    },
+    {
+      "user": "ps.camilachia",
+      "nota": "ES · psicología; carrusel de ansiedad de primero · recuperada de enlaces de Andrés (23-dic)",
+      "pausa": true
+    },
+    {
+      "user": "psico_escalada",
+      "nota": "ES · psicología; carruseles guardados · recuperada de enlaces de Andrés (23-dic)",
+      "pausa": true
+    },
+    {
+      "user": "mente.vertical",
+      "nota": "ES · psicología; carruseles guardados · recuperada de enlaces de Andrés (23-dic)",
+      "pausa": true
+    },
+    {
+      "user": "sergioccafyde",
+      "nota": "ES · respiración; carrusel guardado · recuperada de enlaces de Andrés (23-dic)",
+      "pausa": true
+    },
+    {
+      "user": "piashwortshik.ps",
+      "nota": "ES · chapa a los pies; carrusel guardado · recuperada de enlaces de Andrés (23-dic)",
+      "pausa": true
+    },
+    {
+      "user": "fisiotrainermx",
+      "nota": "ES · consejos; carrusel guardado · recuperada de enlaces de Andrés (23-dic)",
+      "pausa": true
+    },
+    {
+      "user": "alex_pastor01",
+      "nota": "ES · entrenador, 53,7K; enlace de Andrés (24-dic); mezcla consejo y venta"
     }
   ]
 }
