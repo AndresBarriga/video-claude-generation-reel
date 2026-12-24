@@ -1,0 +1,22 @@
+{ "bajoVoz": 0.3, "efectos": [
+  { "nombre": "musica", "inicio": { "escena": 0 }, "fin": { "escena": "cierre", "final": true }, "volumen": 0.1, "bucle": true, "fundido": [0.05, 0.6] },
+  { "nombre": "zas", "inicio": { "escena": 0 }, "duracion": 0.5, "volumen": 0.6 },
+  { "nombre": "roce", "inicio": { "escena": 0, "palabra": "ni" }, "duracion": 0.45, "volumen": 0.6 },
+  { "nombre": "golpe", "inicio": { "escena": 0, "palabra": "bloque." }, "duracion": 0.8, "volumen": 0.8 },
+  { "nombre": "clic", "inicio": { "escena": "aguante", "palabra": "fuerza." }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "golpe", "inicio": { "escena": "numeros", "palabra": "cinco" }, "duracion": 0.6, "volumen": 0.55 },
+  { "nombre": "golpe", "inicio": { "escena": "numeros", "palabra": "cuatro" }, "duracion": 0.6, "volumen": 0.6 },
+  { "silencio": true, "inicio": { "escena": "numeros", "final": true, "mas": -0.22 }, "duracion": 0.22 },
+  { "nombre": "chasquido", "inicio": { "escena": "promesa", "palabra": "prueba" }, "duracion": 0.5, "volumen": 0.4 },
+  { "nombre": "clic", "inicio": { "escena": "colgadas", "palabra": "Diez" }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "zas", "inicio": { "escena": "colgadas", "palabra": "descansas", "mas": -0.2 }, "duracion": 0.5, "volumen": 0.35 },
+  { "nombre": "zas", "inicio": { "escena": "dominadas", "palabra": "Sube" }, "duracion": 0.5, "volumen": 0.6 },
+  { "nombre": "roce", "inicio": { "escena": "dominadas", "palabra": "baja" }, "duracion": 0.45, "volumen": 0.35 },
+  { "nombre": "golpe", "inicio": { "escena": "bloques", "mas": 0.5 }, "duracion": 0.6, "volumen": 0.4 },
+  { "nombre": "roce", "inicio": { "escena": "bloques", "palabra": "intentos" }, "duracion": 0.45, "volumen": 0.45 },
+  { "nombre": "clic", "inicio": { "escena": "prueba", "palabra": "última" }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "chasquido", "inicio": { "escena": "prueba", "palabra": "igual" }, "duracion": 0.5, "volumen": 0.5 },
+  { "nombre": "golpe", "inicio": { "escena": "novato", "palabra": "Sin" }, "duracion": 0.6, "volumen": 0.5 },
+  { "nombre": "clic", "inicio": { "escena": "cierre", "palabra": "presume" }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "zas", "inicio": { "escena": "cierre", "final": true, "mas": -0.24 }, "duracion": 0.24, "volumen": 0.5 }
+] }

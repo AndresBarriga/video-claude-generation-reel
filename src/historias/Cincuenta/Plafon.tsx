@@ -9,12 +9,12 @@ import { Cam, Capa, Crono, EnCajon, Pildora, Svg, cl, lerp, suave, EL, RO, SUELO
 const GR = ["#6F8296", "#53667A", "#3B4C5E"];
 const HOLDS = Array.from({ length: 78 }, (_, i) => ({ x: -160 + (i % 9) * 172 + (random(`pa${i}`) - 0.5) * 90, y: -120 + Math.floor(i / 9) * 205 + (random(`pb${i}`) - 0.5) * 80, w: 0.5 + random(`pc${i}`) * 0.4, c: [GR, GR, AZ, VD, RS][Math.floor(random(`pd${i}`) * 5)] }));
 /** Pared llena de presas; las del paso, en amarillo. */
-export const Muro: React.FC = () => <g>
-  <defs><Madera /><linearGradient id="pl-w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#3B5566" /><stop offset="1" stopColor="#1F313E" /></linearGradient></defs>
-  <rect x={-900} y={-900} width={3000} height={2600} fill="url(#pl-w)" />{[-340, 270, 880, 1490].map((x) => <path key={x} d={`M${x} -900 V${SUELO}`} stroke="#172631" strokeWidth={7} />)}{[-200, 410, 1020].map((y) => <path key={y} d={`M-900 ${y} H2100`} stroke="#172631" strokeWidth={7} />)}
+export const Muro: React.FC<{ w?: [string, string]; suelo?: [string, string] }> = ({ w = ["#3B5566", "#1F313E"], suelo = ["#C9892F", "#E9B45C"] }) => <g>
+  <defs><Madera /><linearGradient id={`pl-w${w[0].slice(1)}`} x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor={w[0]} /><stop offset="1" stopColor={w[1]} /></linearGradient></defs>
+  <rect x={-900} y={-900} width={3000} height={2600} fill={`url(#pl-w${w[0].slice(1)})`} />{[-340, 270, 880, 1490].map((x) => <path key={x} d={`M${x} -900 V${SUELO}`} stroke="#172631" strokeWidth={7} />)}{[-200, 410, 1020].map((y) => <path key={y} d={`M-900 ${y} H2100`} stroke="#172631" strokeWidth={7} />)}
   <g opacity={0.62}>{HOLDS.filter((h) => Math.hypot(h.x - 690, h.y - 420) > 130 && Math.hypot(h.x - 430, h.y - 800) > 110 && Math.hypot(h.x - 404, h.y - 1206) > 110 && Math.hypot(h.x - 620, h.y - 1196) > 110).map((h, i) => <Presa key={i} x={h.x} y={h.y} c={h.c[0]} s={h.c[1]} o={h.c[2]} w={h.w} />)}</g>
   <Presa x={430} y={812} c={NA[0]} s={NA[1]} /><Presa x={690} y={424} c={NA[0]} s={NA[1]} aro={1} /><Presa x={600} y={1436} c={NA[0]} s={NA[1]} pie /><Presa x={400} y={1436} c={NA[0]} s={NA[1]} pie /><Presa x={404} y={1206} c={NA[0]} s={NA[1]} pie /><Presa x={620} y={1196} c={NA[0]} s={NA[1]} pie />
-  <rect x={-900} y={SUELO} width={3000} height={1100} fill="#C9892F" /><rect x={-900} y={SUELO} width={3000} height={28} fill="#E9B45C" />
+  <rect x={-900} y={SUELO} width={3000} height={1100} fill={suelo[0]} /><rect x={-900} y={SUELO} width={3000} height={28} fill={suelo[1]} />
 </g>;
 /** Lance: t 0 = agachado, 1 = arriba. falta = px que le faltan a la mano. cae = px de caída. */
 export const Lance: React.FC<{ q?: "el" | "ella"; t: number; falta?: number; cae?: number; g?: Gesto }> = ({ q = "el", t, falta = 0, cae = 0, g = "esfuerzo" }) => {

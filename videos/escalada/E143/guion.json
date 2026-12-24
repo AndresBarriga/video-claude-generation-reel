@@ -1,0 +1,126 @@
+{
+ "id": "E143",
+ "titulo": "Veinte dominadas y ni un bloque (la sesión 5-4-3)",
+ "nicho": "escalada",
+ "forma": "choque",
+ "pregunta": "¿Cómo que veinte dominadas y ni un bloque?",
+ "se_responde_s": 27,
+ "envio": "el amigo que presume de dominadas",
+ "f0_prueba": true,
+ "fuentes": [
+  "Saeterbakken et al. 2024 (PMC10798940): más de 15 repeticiones, sesgo de resistencia; 1–5 RM, fuerza máxima",
+  "López-Rivera, vía Lattice: 3–5 series de 10 s con 3 min",
+  "Performance Monastery, Max Hangs: margen de 1–5 s",
+  "Hörst: dominadas explosivas 3 × 3–5 con 3 min (trainingforclimbing.com/?p=12645, nicros.com/?p=1679)",
+  "Bloque límite: Hörst (3–5 movimientos) y Moja Gear (3–4 problemas, 4–6 intentos, 2–3 min, 48 h)",
+  "Lattice: 6–12 meses de escalada antes de la regleta"
+ ],
+ "plantilla": "Rutina",
+ "tipo_publicacion": "normal",
+ "verificado": true,
+ "bucles": {
+  "L1": "¿Cómo que veinte dominadas y ni un bloque?",
+  "L2": "¿Cuál es la prueba de que lo he hecho bien?",
+  "L3": "¿Y si llevo poco escalando?"
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "gancho",
+   "texto": "Veinte dominadas... y ni un bloque.",
+   "abre": [
+    "L1"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "aguante",
+   "texto": "Entrenas más aguante que fuerza.",
+   "claves": [
+    "aguante"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "numeros",
+   "texto": "La fuerza son tres números: cinco, cuatro, tres."
+  },
+  {
+   "tipo": "texto",
+   "visual": "promesa",
+   "texto": "Y al final, la prueba de que lo has hecho bien.",
+   "claves": [
+    "prueba"
+   ],
+   "abre": [
+    "L2"
+   ],
+   "cierra": [
+    "L1"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "colgadas",
+   "texto": "Cinco colgadas, en caliente. Diez segundos, en un canto donde aguantarías algo más. Y descansas tres minutos.",
+   "claves": [
+    "Cinco",
+    "caliente."
+   ],
+   "cambio": "del anillo de 10 s al descanso"
+  },
+  {
+   "tipo": "texto",
+   "visual": "dominadas",
+   "texto": "Cuatro series de tres dominadas. Sube explosivo, baja controlado.",
+   "claves": [
+    "Cuatro",
+    "explosivo,"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "bloques",
+   "texto": "Y tres bloques, cortos y casi imposibles. Cuatro intentos a cada uno, descansando entre medias.",
+   "claves": [
+    "bloques,",
+    "imposibles."
+   ],
+   "cambio": "tres muros, intentos y descanso"
+  },
+  {
+   "tipo": "texto",
+   "visual": "prueba",
+   "texto": "¿La prueba? La última te sale igual que la primera.",
+   "claves": [
+    "igual"
+   ],
+   "cierra": [
+    "L2"
+   ],
+   "abre": [
+    "L3"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "novato",
+   "texto": "¿Menos de un año escalando? Sin colgadas, de momento.",
+   "claves": [
+    "año"
+   ],
+   "cierra": [
+    "L3"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cierre",
+   "texto": "Mándaselo al que presume de dominadas.",
+   "claves": [
+    "Mándaselo"
+   ],
+   "pausa": 2.4
+  }
+ ]
+}

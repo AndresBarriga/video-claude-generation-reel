@@ -2,16 +2,10 @@
 import React from "react";
 import { AbsoluteFill } from "remotion";
 import { fuenteTexto, fuenteTitulo } from "../../tema";
-import { Espalda, type Gesto } from "../Giro/Espalda";
-import { Fondo, Tabla, Tono } from "../Cincuenta/sala";
+import { Barra, Dominada, Vel } from "./piezas";
+import { Fondo, Tabla } from "../Cincuenta/sala";
 import { Cam, Colgado, EnCajon, SUELO, T, AM, RO, VE } from "../Cincuenta/comun";
 import { Lance, Muro } from "../Cincuenta/Plafon";
-const BY = 540;
-/** Barra de dominadas anclada a la pared. */
-const Barra: React.FC = () => <g>{[-300, 300].map((x) => <g key={x}><rect x={540 + x - 26} y={BY - 90} width={52} height={120} rx={10} fill="#39424F" /><rect x={540 + x - 9} y={BY - 40} width={18} height={50} fill="#8A95A8" /></g>)}<rect x={225} y={BY - 2} width={660} height={26} rx={13} fill="#0B1A23" opacity={0.4} /><rect x={225} y={BY - 14} width={630} height={26} rx={13} fill="#C6D0DA" /><rect x={235} y={BY - 11} width={610} height={7} rx={3} fill="#fff" opacity={0.7} /></g>;
-/** Dominada: t 0 = colgada, 1 = barbilla por encima. */
-const Dominada: React.FC<{ t: number; q?: "el" | "ella"; g?: Gesto }> = ({ t, q = "ella", g = "esfuerzo" }) => { const y = BY + 424 - 236 * t; return <Tono q={q}><Espalda gesto={g} corto={q === "el"} p={{ cadera: { x: 540, y }, incl: 0, manoD: { x: 540 + 118, y: BY - 4 }, manoI: { x: 540 - 118, y: BY - 4 }, codoD: 1, codoI: -1, pieD: { x: 590, y: y + 326 }, pieI: { x: 490, y: y + 332 }, puntaD: 48, puntaI: 48 }} /></Tono>; };
-const Vel: React.FC = () => <g stroke="#fff" strokeWidth={13} strokeLinecap="round" opacity={0.65}>{[[330, 1010, 150], [750, 1040, 130], [430, 1130, 110], [660, 1150, 120]].map(([x, y, h], i) => <path key={i} d={`M${x} ${y} v${h}`} />)}</g>;
 type F = { t: string[]; col?: string; sub: string; z: [number, number, number]; m: React.ReactNode; n?: string; nc?: string; crono?: [string, number, string]; fila?: number };
 const Num: React.FC<{ n: string; c: string }> = ({ n, c }) => <div style={{ position: "absolute", right: 34, top: 1010, fontFamily: fuenteTitulo, fontWeight: 800, fontSize: n.length > 1 ? 330 : 470, lineHeight: 0.9, color: c, WebkitTextStroke: `34px ${T}`, paintOrder: "stroke fill" }}>{n}</div>;
 const Crono: React.FC<{ v: [string, number, string] }> = ({ v: [t, k, c] }) => <svg viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}><g transform="translate(850 1150)"><circle r={185} fill={T} stroke="#fff" strokeWidth={12} /><circle r={152} fill="none" stroke="#33404F" strokeWidth={26} /><circle r={152} fill="none" stroke={c} strokeWidth={26} strokeDasharray={`${k * 955} 1000`} transform="rotate(-90)" /><text textAnchor="middle" y={34} fontFamily={fuenteTitulo} fontWeight={800} fontSize={104} fill="#fff">{t}</text></g></svg>;
