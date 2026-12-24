@@ -12,7 +12,9 @@
  "f0_prueba": true,
  "bucles": {
   "L1": "¿Hasta dónde caes?",
-  "L2": "¿Cuál de las tres causas quitas?"
+  "L2": "¿Cuál de las tres causas quitas?",
+  "L3": "¿Esto pasa de verdad? (rótulo)",
+  "L4": "¿Cuánta cuerda floja puedes dejar? (rótulo)"
  },
  "fuentes": [
   "DAV, KLEVER y VKAÖ, Kletterhallen-Unfallstatistik 2025",
@@ -23,11 +25,11 @@
  ],
  "escenas": [
   { "visual": "gancho", "tipo": "gancho", "texto": "Sexta chapa. Del suelo ya ni te acuerdas. Y se te va un pie. ¿Hasta dónde caes?", "claves": ["Sexta", "suelo", "pie.", "caes?"], "abre": ["L1"] },
-  { "visual": "suma", "tipo": "texto", "texto": "Suma. Vas por encima de la quinta y has sacado cuerda para chapar: tres metros. Si a quien te asegura le cuelga cuerda floja hasta el suelo: dos más. Lo que estira y lo que sube quien asegura: otros dos. Siete. Y estás a siete.", "claves": ["tres", "floja", "dos", "estira", "Siete.", "siete."], "cierra": ["L1"], "cambio": "un tramo de color por causa, de los pies hacia abajo; con el tercero toca la colchoneta" },
+  { "visual": "suma", "tipo": "texto", "texto": "Suma. Vas por encima de la quinta y has sacado cuerda para chapar: tres metros. Si a quien te asegura le cuelga cuerda floja hasta el suelo: dos más. Lo que estira y lo que sube quien asegura: otros dos. Siete. Y estás a siete.", "claves": ["tres", "floja", "dos", "estira", "Siete.", "siete."], "cierra": ["L1"], "cambio": "una columna vacía de 7 m se llena con un tramo por causa; con el tercero toca la colchoneta" },
+  { "visual": "dato", "tipo": "texto", "texto": "En dos mil veinticinco, en rocódromos alemanes y austriacos, hubo once caídas al suelo de primero. Solo tres, por debajo de la quinta.", "claves": ["once", "tres", "quinta."], "abre": ["L3"], "cierra": ["L3"], "cambio": "las once marcas entran una a una en la pared: tres abajo, ocho arriba" },
   { "visual": "quita", "tipo": "texto", "texto": "Ahora quita una. ¿Cuál?", "claves": ["quita", "¿Cuál?"], "abre": ["L2"] },
-  { "visual": "dato", "tipo": "texto", "texto": "En dos mil veinticinco, en rocódromos alemanes y austriacos, hubo once caídas al suelo de primero. Solo tres, por debajo de la quinta.", "claves": ["once", "tres", "quinta."], "cambio": "las once marcas entran una a una en la pared: tres abajo, ocho arriba" },
-  { "visual": "repite", "tipo": "texto", "texto": "Sin la cuerda de chapar, no llegas. Pero sin ella no chapas. Si nada estira, tampoco. Pero el golpe es más seco. Sin la cuerda floja, tampoco. Y esa sobra.", "claves": ["chapar,", "estira,", "seco.", "floja,", "sobra."], "cierra": ["L2"], "cambio": "la misma caída tres veces, cada una sin su tramo: a 3 m, a 2 m y a 2 m" },
-  { "visual": "regla", "tipo": "texto", "texto": "Si aseguras: hasta la quinta, nada de cuerda floja. Luego, que no te baje del arnés. Le das para chapar y, en cuanto chapa, recoges.", "claves": ["quinta,", "arnés.", "recoges."], "cambio": "cuerda justa en las cinco primeras; del suelo al arnés en la sexta; da, clic, recoge" },
+  { "visual": "repite", "tipo": "texto", "texto": "Sin la cuerda de chapar, no llegas. Pero sin ella no chapas. Sin la cuerda floja, tampoco. Y esa sobra.", "claves": ["chapar,", "floja,", "sobra."], "cierra": ["L2"], "cambio": "la misma caída dos veces, cada una sin su tramo: a 3 m y a 2 m" },
+  { "visual": "regla", "tipo": "texto", "texto": "Si aseguras: hasta la quinta, nada de cuerda floja. Luego, que no te baje del arnés. Le das para chapar y, en cuanto chapa, recoges.", "claves": ["quinta,", "arnés.", "recoges."], "abre": ["L4"], "cierra": ["L4"], "cambio": "cuerda justa en las cinco primeras; del suelo al arnés en la sexta; da, clic, recoge" },
   { "visual": "cierre", "tipo": "cierre", "texto": "Mándaselo a quien te asegura.", "claves": ["asegura."] }
  ]
 }

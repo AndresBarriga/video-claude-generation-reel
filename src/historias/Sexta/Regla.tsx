@@ -13,7 +13,7 @@ export const PRegla: React.FC<P> = ({ d, pal }) => {
   if (f < fl) { // hasta la quinta
     const dy = (9.1 - 6.4) * 376, r = sv(tr(f, fna - 2, fna + 12)), v = entre(conSuelo(420, 1.0, 1490), conSuelo(330, 0.362 + 0.0002 * f, 1530), sv(tr(f, 7, 30))), z = v.z, sub = sv(tr(f, 6, 40)), p = mueve(chapando(0.25 + 0.75 * sub), dy);
     return <AbsoluteFill><Cam v={v} f={f}><Escena p={p} g="normal" ult={2} larga={2.3} c={0.42 * (1 - r)} e={manos(tr(f, fna - 4, fna + 14))} ge={r > 0.6 ? "alivio" : "normal"} luz={r > 0.5 ? VE : RO} kl={f > fna - 12 ? 0.9 : 0} w={gr(z)} sala={{ fuera: [3.9, 7.0], dy }} encima={CH.slice(0, 5).map((m, i) => <Rot key={m} x={X0 + 170} y={Y(m) - 14} t={`${i + 1}.ª`} z={z} k={pop(f, 24 + i * 4, 7)} tam={48} c={i === 4 ? T : "#fff"} f={i === 4 && f > fq - 4 ? AM : "#54677F"} />)} /></Cam>
-      <Pill t="TENSA" x={250} y={1200} k={pop(f, fna + 8, 8)} c={T} f={VE} tam={84} /><Tic x={250} y={1125} k={pop(f, ff - 2, 8)} /></AbsoluteFill>;
+      <Pill t="¿CUÁNTA PUEDES DEJAR?" x={440} y={585} k={pop(f, 1, 8) * (1 - tr(f, fq - 12, fq - 6))} c={T} f={AM} tam={56} r={-2} /><Pill t="TENSA" x={250} y={1200} k={pop(f, fna + 8, 8)} c={T} f={VE} tam={84} /><Tic x={250} y={1125} k={pop(f, ff - 2, 8)} /></AbsoluteFill>;
   }
   if (f < fd) { // que no baje del arnés
     const sub = sv(tr(f, fba - 4, far - 2)), caeB = sv(tr(f, fl + 4, fno)), c = mix(mix(0.04, 0.42, caeB), 0.04, sub), v = entre(conSuelo(430, 1.2, 1470), conSuelo(430, 1.42, 1500), sv(tr(f, fl, fl + 18))), ok = sub > 0.85, yl = SUELO - 346;

@@ -1,6 +1,6 @@
 # E136 · La sexta chapa también es suelo
 
-**Estado: borrador completo con su voz (23-dic), 49,4 s, qa-final sin fallos. Falta el OK de Andrés (puerta 2), el agente `revisor` y la ficha.**
+**Estado: borrador 2 (24-dic), 45,9 s, qa-final y bucles sin fallos. Falta el OK de Andrés (puerta 2), el agente `revisor` y la ficha.**
 OK de Andrés (puerta 1): 2026-12-23 17:07 («sí, vamos al 1»)
 
 ## Opinión
@@ -103,6 +103,15 @@ Skip 28–35 % · seguidores 4–8/1K. Por debajo de «La segunda chapa» (25,9 
 - 17:07: OK a la A. «Está bien, pero mejora un poco los muñecos y mira bien proporciones.» La B no le gustaba. Que haya un zoom a la comba en algún momento.
 
 - 17:20: pasa la voz de Danny (v4).
+- 24-dic 9:06: «Está chulo, pero no sé si tanto cálculo lía un poco». Le propuse rehacerlo con un texto más corto; a las 9:27, tras volver a verlo: «no es tan malo».
+- 24-dic 9:30: las once caídas son «de los puntos fuertes»: se quedan. «Si nada estira» y «el golpe es más seco», fuera. La columna de 7 m no lo tiene claro: va en el borrador 2 para que la juzgue viéndola.
+
+## Borrador 2 (24-dic): qué cambia respecto al guion de arriba
+- Orden: gancho, suma, **dato**, quita, repite, regla, cierre. El dato va tras «y estás a siete» para no cortar «quita una, ¿cuál?».
+- Fuera la segunda repetición (sin estirón). Quedan dos caídas: sin sacar cuerda (3 m) y sin cuerda floja (2 m).
+- Columna vacía de 7 m desde «Suma»: se llena con cada causa.
+- Rótulos nuevos «¿PASA DE VERDAD?» y «¿CUÁNTA PUEDES DEJAR?»: abren pregunta en el dato y en la regla. El borrador 1 fallaba `bucles` en la regla.
+- `voz.mp3` es la voz de Danny recortada y reordenada, sin volver a grabar. La original está en el commit e93adcb. Tramos de la voz apretada: 0–18,85 · 20,44–28,26 · 18,85–20,44 · 28,26–32,05 · 35,49–fin.
 
 ## Contexto para quien produzca
 - **Dibujo (`src/historias/Sexta/`):** `Muneco.tsx` (los de siempre, de perfil: algo más de 6 cabezas de alto, manga corta, músculo, arnés con perneras), `poses.ts` (escala, chapas y posturas; `faltan` dice si una mano o un pie no llega), `mundo.tsx` (sala, cuerda, `Escena` completa, `Vertigo` para el F0 y los tramos) `comun.tsx` (cámaras y rótulos) y las escenas: `Inicio`, `Suma` (con «quita una»), `Dato`, `Repite`, `Regla` (con el cierre). SVG: renderiza en 5 min. 376 px = 1 m; él mide 1,78 y ella 1,65; exprés de 26 cm.
