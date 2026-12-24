@@ -357,6 +357,15 @@
    ]
   },
   {
+   "silencio": true,
+   "inicio": {
+    "escena": "respuesta",
+    "palabra": "pierdes",
+    "mas": -0.36
+   },
+   "duracion": 0.24
+  },
+  {
    "nombre": "zas",
    "inicio": {
     "escena": "respuesta",
