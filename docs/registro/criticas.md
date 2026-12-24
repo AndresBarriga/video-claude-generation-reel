@@ -94,3 +94,4 @@ _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ign
 | 2026-12-23 | E131 Claro, eres alto | propuesta v1 | F0 con figuras pequeñas y palmo diminuto | (oblig.) reescribir frases copiadas de betaclimblab: estudio, cadera, envío → aplicadas |
 | 23-dic | E130 El friend | propuesta v1 | friend diminuto y cinta tapada: no se ve que cuelga | (oblig.) F0 colgada de verdad; gatillo solo sin carga → aplicadas |
 | 23-dic | E139 El anillo | propuesta v1 | el enganche no se ve, solo lo cuenta el texto; pie ilegible | (oblig.) enganche visible con muesca; 16 y 50 kg; «unos diecisiete» → aplicadas |
+| 24-dic | E139 El anillo | propuesta v3 | enganche y caída no se ven; anillo diminuto | (oblig.) F0: anillo topando en el reborde, pies fuera → aplicada; plano de perfil en corte |

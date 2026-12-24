@@ -8,7 +8,7 @@
  "verificado": true,
  "forma": "peligro",
  "pregunta": "¿Se queda colgado o pierde el dedo?",
- "se_responde_s": 11,
+ "se_responde_s": 12,
  "envio": "a quien acaba de empezar y aún escala con anillo",
  "f0_prueba": true,
  "fuentes": [
@@ -33,14 +33,14 @@
   {
    "tipo": "texto",
    "visual": "laboratorio",
-   "texto": "En un laboratorio, de media, el dedo se perdió con dieciséis kilos. En otro, aguantó cincuenta. Tú pesas más.",
+   "texto": "En un laboratorio, con dieciséis kilos de media se perdió el dedo. En otro, cedió con cincuenta. Tú pesas más.",
    "claves": ["dieciséis", "cincuenta.", "más."],
    "cambio": "16 → 50 → tu peso"
   },
   {
    "tipo": "texto",
    "visual": "respuesta",
-   "texto": "Colgado no te quedas: o se sale el anillo, o se rompe la piel, o pierdes el dedo.",
+   "texto": "Así que colgado no te quedas: o se sale el anillo, o se rompe la piel, o pierdes el dedo.",
    "claves": ["anillo,", "piel,", "dedo."],
    "cambio": "tres iconos, uno por palabra",
    "abre": ["L2"],
@@ -64,8 +64,8 @@
   {
    "tipo": "texto",
    "visual": "fuera",
-   "texto": "Así que fuera antes de escalar.",
-   "claves": ["fuera"]
+   "texto": "Fuera antes de escalar.",
+   "claves": ["Fuera"]
   },
   {
    "tipo": "texto",

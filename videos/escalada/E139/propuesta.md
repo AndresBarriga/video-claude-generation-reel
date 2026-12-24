@@ -1,6 +1,6 @@
 # E139 · El anillo (la mano se abre, el anillo no)
 
-**Estado: puerta 1 aprobada (23-dic); borrador visto y devuelto (24-dic). Vigente: la v3 de abajo, pendiente de OK.** Hoja: `arranques.jpg`.
+**Estado: puerta 1 aprobada (23-dic); borrador visto y devuelto (24-dic). Vigente: la v3 de abajo, pendiente de OK.** Hoja vigente: `arranque-v2.jpg` (la primera, `arranques.jpg`).
 OK de Andrés (puerta 1): 2026-12-23 17:23 («Sí, hazlo»)
 
 ## Opinión
@@ -38,15 +38,15 @@ Tu dedo aguanta tu peso por los tendones; por la piel, no. El anillo tira de la 
 
 Se arreglan sus tres notas: (1) gancho con su propia pregunta y el cuerpo entero en juego; (2) se dice qué pasa: no te quedas colgado; (3) ningún plano se repite, y el 3D solo donde aporta.
 
-| s | Voz (103 palabras, ~36 s) | Pantalla | Técnica |
+| s | Voz (104 palabras, ~36 s) | Pantalla | Técnica |
 |---|---|---|---|
-| 0–5 | Se te engancha el anillo al caer. ¿Te quedas colgado… o pierdes el dedo? | Desde arriba: la mano con la alianza, enorme, su cara y el vacío → de lado, el tirón, con su amiga debajo → el enganche, de cerca → de frente, colgado, mirándose el dedo → la mano entera ante la cara | 2D; el enganche, 3D |
-| 5–12 | En un laboratorio, de media, el dedo se perdió con dieciséis kilos. En otro, aguantó cincuenta. Tú pesas más. | Ensayo con discos; la escala marca 16, 50 y «TÚ». Fuente desde que se nombra cada estudio (de 4 a 35 kg · ~50 kg hasta romperse la piel o salirse el anillo) | 2D |
-| 12–18 | Colgado no te quedas: o se sale el anillo, o se rompe la piel, o pierdes el dedo. | Cae a la colchoneta; tres iconos, uno por palabra: anillo que se va, tirita, dedo vendado. Sin sangre | 2D |
-| 18–22 | Y eso que, colgado de una mano, ese dedo ya carga unos diecisiete. | Cuerpo entero colgado de una mano en un techo, por debajo; 70 kg ÷ 4 dedos | 2D |
-| 22–26 | Pero ahí tiran los tendones. El anillo solo tira de la piel. | Rayos X con el tendón encendido → el dedo, de perfil, con el anillo arrugando la piel | 3D → 2D |
-| 26–28 | Así que fuera antes de escalar. | La alianza, a la mochila; se cierra la cremallera | 2D (hecho) |
-| 28–32 | O de silicona: el anillo bueno es el que se rompe. | El anillo se parte en el aire, cae de pie y enseña los cinco dedos | 2D |
+| 0–5 | Se te engancha el anillo al caer. ¿Te quedas colgado… o pierdes el dedo? | Desde arriba: el dedo encajado en la muesca, el anillo topando, los otros dedos sueltos, su cara y el vacío → de lado, el tirón, pies en el aire, su amiga debajo → el enganche en corte: el dedo pasa el reborde, el anillo no → de frente, colgado, mirándose el dedo → la mano entera ante la cara | 2D |
+| 5–12 | En un laboratorio, con dieciséis kilos de media se perdió el dedo. En otro, cedió con cincuenta. Tú pesas más. | Ensayo con discos; la escala marca 16, 50 y «TÚ». Fuente desde que se nombra cada estudio (de 4 a 35 kg · ~50 kg hasta romperse la piel o salirse el anillo) | 2D |
+| 12–18 | Así que colgado no te quedas: o se sale el anillo, o se rompe la piel, o pierdes el dedo. | Cae a la colchoneta; tres iconos, uno por palabra: anillo que se va, tirita, dedo vendado. Sin sangre | 2D |
+| 18–23 | Y eso que, colgado de una mano, ese dedo ya carga unos diecisiete. | Cuerpo entero colgado de una mano en un techo, por debajo; 70 kg ÷ 4 dedos | 2D |
+| 23–27 | Pero ahí tiran los tendones. El anillo solo tira de la piel. | Rayos X con el tendón encendido → el dedo, de perfil, con el anillo arrugando la piel | 3D → 2D |
+| 27–29 | Fuera antes de escalar. | La alianza, a la mochila; se cierra la cremallera | 2D (hecho) |
+| 29–32 | O de silicona: el anillo bueno es el que se rompe. | El anillo se parte en el aire, cae de pie y enseña los cinco dedos | 2D |
 | 32–36 | Mándaselo a quien acaba de empezar y aún lleva anillo. | A pie de pared, la amiga le señala el anillo; él lo mira y lo esconde → fotograma 0 | 2D |
 
 - **Primera frase:** «Se te engancha el anillo», no «Te caes»: los arranques de caída están muy vistos (Andrés, 11-dic) y «Se te va el pie» es de E60.
@@ -54,21 +54,21 @@ Se arreglan sus tres notas: (1) gancho con su propia pregunta y el cuerpo entero
 - **Prueba del F0:** ¿algo en juego? Sí, cuelga de un anillo sobre el vacío. ¿≤ 5 palabras clave? Sí. ¿Un desconocido lo entiende en el s 1? Sí. ¿F0 repetido? No.
 - **Silicona:** en Jewett 2021 se rompió siempre el anillo (5 kg con la mano abierta, 10 con el puño): va en la fuente, no en la voz.
 
-## Las 4 preguntas
-1. **Qué frena el dedo:** tu propia mano, con alianza, y tu pie en el aire.
-2. **Segundo gancho:** s 12, ese dedo ya carga algo parecido cada vez que te cuelgas. Tercero: s 24, «¿no quieres quitártelo?».
-3. **Qué retiene hasta el final:** por qué tan poco (s 16–22) y qué hacer si no te lo quitas (s 24–32).
-4. **Qué sabe ya la gente:** que «no se escala con anillos». No sabe el porqué.
+## Las 4 preguntas (v3)
+1. **Qué frena el dedo:** alguien cuelga del vacío por el anillo, y una pregunta que cualquiera se hace.
+2. **Segundo gancho:** s 18, ese dedo ya carga más que eso cada vez que te cuelgas de una mano. ¿Entonces por qué se pierde?
+3. **Qué retiene hasta el final:** la respuesta (s 12–18), el porqué (s 23–27) y qué anillo sí (s 29–32).
+4. **Qué sabe ya la gente:** que «no se escala con anillos». No sabe qué pasa ni por qué.
 
-## Prueba del fotograma 0
-F0 (A): tú, en primera persona, agarrado a una presa con la alianza puesta, mientras el pie se sale del apoyo; te juegas el dedo.
+## Prueba del fotograma 0 (v3)
+F0: visto desde arriba, un novato cuelga del anillo, enganchado en el reborde de una presa, con los pies en el aire.
 1. ¿Persona u objeto real con algo en juego? **Sí.**
-2. ¿Primera frase ≤ 5 palabras clave, con algo en juego? **Sí** (resbalas, anillo, puesto).
-3. ¿Un desconocido sabe en el s 1 qué se juega? **Sí:** resbala y lleva anillo, dicho y visto.
-4. ¿F0 ya criticado y sin cambiar? **No.**
+2. ¿Primera frase ≤ 5 palabras clave, con algo en juego? **Sí** (engancha, anillo, caer).
+3. ¿Un desconocido sabe en el s 1 qué se juega? **Sí:** título, cara y anillo topando en la presa. El anillo es pequeño a tamaño de móvil; el plano del s 2 lo aclara.
+4. ¿F0 ya criticado y sin cambiar? **No:** cambiado tras el crítico del 24-dic.
 
-## Revisión sí/no
-Sin sonido: sí · algo en juego en el s 1: sí · pregunta abierta: sí, la primera cae en el s 9 y la segunda ya está abierta · gancho cada 6–10 s: sí · un solo mensaje: sí · cumple lo que promete: sí · motivo para mandarlo: sí · física y seguridad: sí, con los límites de abajo · parecido a los últimos: el rocódromo se repite, pero en primera persona, otra pared y otros colores; E60 va de agarrar la cinta, la presa o la cuerda, aquí nadie agarra nada.
+## Revisión sí/no (v3)
+Sin sonido: sí · algo en juego en el s 1: sí · siempre una pregunta abierta: sí (`bucles`) · respuesta después del s 8: sí, s 12 · un solo mensaje: sí · cumple lo que promete: sí · motivo para mandarlo: sí · parecido a los últimos: vista desde arriba como E134, pero con la mano y la cara en primer término; E60 va de agarrarse al caer, no del anillo.
 
 ## Fuentes
 | Hecho | Fuente | Lo que NO dice |
@@ -104,6 +104,12 @@ Skip 30–40 % · seguidores 1–3 por 1.000 vistas. **No tenemos pruebas de que
 3. Obligatorio: 17 por dedo y «diez kilos, o menos» decían de más. **Aplicado:** «unos diecisiete», un solo dedo con la cuenta en pantalla, y «de media, con entre cinco y diez kilos».
 No vio lesión explícita. No pudo abrir los estudios: las cifras las comprobé yo en los resúmenes y extractos, no en el texto completo.
 
+## Crítico (24-dic, sobre la v3)
+1. Obligatorio: el enganche y la caída no se veían. **Aplicado:** en el F0 el dedo va encajado en la muesca con el anillo topando y los demás dedos sueltos; pies en el aire en el s 1; el s 2 es un corte de perfil donde el dedo pasa y el anillo no.
+2. Conviene: «aguantó cincuenta» decía de más y el tramo es denso. **Aplicado en parte:** «cedió con cincuenta»; en pantalla, qué cedió (piel o anillo que se sale). Se quedan los dos estudios: con uno solo, los 16 kg son atacables.
+3. Conviene: que «colgado no te quedas» se vea como deducción. **Aplicado:** «Tú pesas más. Así que colgado no te quedas…».
+No vio lesión explícita. A vigilar: que la base del anular no parezca estirada.
+
 ## Decisiones de Andrés
 - 23-dic 16:29: idea OK, falta la puerta 1.
 - 23-dic 16:42 (encargo): arranque con la mano con alianza en un canto y el pie que resbala; forma `peligro`; cortar antes de la lesión; vídeo corto; explicar por qué basta tan poco frente a lo que cuelga de un dedo al escalar y qué hacer con el anillo. Sin sangre ni dedo arrancado. Decir en la predicción que no hay pruebas de que funcione en escalada. Conseguir el estudio y buscar casos sin inventar ninguno. No repetir «Cuando caes, tu mano» (E60). Envío: a quien se acaba de casar o escala con anillos. Solo la puerta 1, con los 3 arranques dibujados; no construir hasta su OK.
@@ -125,7 +131,7 @@ No vio lesión explícita. No pudo abrir los estudios: las cifras las comprobé 
 - La silicona en gris claro, el metal en oro: que se distingan sin leer.
 - En «laboratorio», mano entera y anillo cargado hacia la punta, como en el estudio; nada de aspecto de cadáver.
 - **Construido (23-dic):** `Escenas1.tsx` (gancho, medidor, laboratorio), `Escenas2.tsx` (el resto), `Bolsillo.tsx` (2D), `comun.tsx`. Todo va anclado a palabras: con la voz real se recoloca solo.
-- **2D (24-dic):** `mundo2d.tsx` = rocódromo, novato y amiga proyectados con la cámara de Vertigo (`Roco`, `Canto`, `Cuerpo`, `ManoP` con dedos, uñas y alianza); `Hoja2.tsx` = los planos del gancho. El plano 3D lleva `tinta: 0.28` para casar con el 2D sin contorno.
+- **2D (24-dic):** `mundo2d.tsx` = rocódromo, novato y amiga proyectados con la cámara de Vertigo (`Roco`, `Canto`, `Cuerpo`, `ManoP` con dedos, uñas y alianza); `Hoja2.tsx` = los planos del gancho; `Perfil.tsx` = el enganche en corte (`tira` 0–1). Los planos 3D que queden (rayos X) llevan `tinta: 0.28` para casar con el 2D sin contorno.
 - **La piel se cuenta con arrugas, nunca con un resalte claro** (parecía hueso al aire). **Nunca la mano en puño vista por detrás** (parecen dedos cortados).
 - **Render:** ~1,3 s por fotograma. Por tramos en dos procesos y unir sin recodificar; la pista, aparte, con `soloAudio` en los datos.
 - Ideal antes de producir: leer el texto completo de Jewett 2021 (por qué su cifra triplica la de 1999).
