@@ -108,3 +108,25 @@ pregunta: «¿y por qué no mejora?» · se_responde_s: 9 (después tira «¿cu�
 **Fuentes nuevas:** 27crags, Tom Randall (Lattice), tres factores limitantes frecuentes; Lattice, «Training tips: working weaknesses». El emparejamiento caída → día es síntesis nuestra: decir «suele», no «siempre».
 **Riesgos:** ~62 s; tema cercano a «6b en el roco» (E77); el tramo del día 3 es el más largo.
 **Predicción:** skip 28–35 % · guardados altos.
+
+## v4 (24-dic, 09:23) — sustituye a la v3. SIN OK de Andrés. No producir.
+Andrés: copiar solo el mensaje y mejorar mucho el skip.
+**Por qué cae la v3:** «una de estas tres» anuncia lista (caidas.md, Grados E77), responde al s 5 y repite la misma imagen. Arranques de cuerpo/entrenamiento: E108 39–44 %, E106 40,5 %, E113 43 %, E69 41 %. Mejores: algo absurdo que haces tú (E63 16,4 %) o una escena vivida con diálogo (E6 16,7 %, E3 19 %). Muestra pequeña y confundida con tema y fecha.
+**Idea:** las 3 caídas del gancho parecen la misma; se rebobinan y cada una esconde una causa distinta. Cada causa = un día. La palabra «entrenar» no sale en el arranque.
+
+| s (aprox.) | Voz | Se ve |
+|---|---|---|
+| 0–3 | Pagas cincuenta euros al mes por caerte. | F0: escalador grande a punto de soltarse. Pip del torno → resbala → corte antes de aterrizar. Contador 50 € |
+| 3–6 | Y siempre parece la misma caída. | Pip, 100 €; pip, 150 €: otra ropa, otro bloque, otro encuadre; siempre se corta antes del suelo |
+| 6–9 | No lo es. Mírala otra vez. | ◀◀ rebobina hasta la primera |
+| 9–17 | Aquí se te va el pie. Te falta colocarte. Ese día, bloques fáciles: de diez a catorce, bien hechos. | Cámara lenta, diana en el pie; luego los hace limpios. Tira: día 1 |
+| 17–26 | Aquí ni llegas a cogerla. Te falta fuerza. Cinco bloques muy duros, tres intentos, y descansa entre uno y otro. | La mano se queda a un dedo; tablero a oscuras. Día 2 |
+| 26–37 | Y esta engaña: el paso te sale… pero arriba, ya no. Te falta aguante. Cuatro bloques seguidos, tres minutos de descanso, cuatro rondas. | Mismo gesto abajo (sale) y arriba (la mano se abre), antebrazo hinchado. Día 3 |
+| 37–42 | Las mismas horas. La misma cuota. Pero cada día arregla una caída. | Las 3 caídas a la vez, ahora las tres salen |
+| 42–48 | ¿Llevas menos de un año? Quédate con la primera. Mándaselo al que lleva tres años haciendo los mismos bloques. | Pip del torno → enlaza con el F0 |
+
+En vías (metros fáciles · 2–3 cerca del máximo · dobles): rótulo pequeño y pie, no voz.
+**Aperturas por dibujar:** A `choque` la de arriba (recomendada) · B `misterio`/diálogo «—¿Qué toca hoy? —Escalar.» y cae, tres días seguidos · C `reto` «Mira su pie.» y la caída se congela.
+pregunta: «¿cómo que no es la misma?» · se_responde_s: 9, 17 y 26 (una causa cada vez) · envio: el que lleva años en los mismos bloques.
+Pendiente: comprobar que 50 €/mes es una cuota normal; matiz «suele» en el pie.
+**Predicción:** skip 25–32 %, confianza baja.
