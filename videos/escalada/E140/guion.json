@@ -1,0 +1,155 @@
+{
+ "id": "E140",
+ "titulo": "¿Esto es trampa? (la cinta larga y rígida)",
+ "nicho": "escalada",
+ "plantilla": "Panic",
+ "formato": "divulgativo",
+ "verificado": true,
+ "forma": "decision",
+ "pregunta": "¿Qué haría yo, y eso vale?",
+ "se_responde_s": 30,
+ "envio": "a quien siempre se baja en esa chapa",
+ "f0_prueba": true,
+ "fuentes": [
+  "American Alpine Club, Know the Ropes: Protection (Funderburke y Delap, guías AMGA): cinta rígida para chapas lejanas, un paso más suele dar mejor presa, chapar por encima de la cabeza alarga la caída, cambiarla por una normal.",
+  "Gripped, A Tool, Not a Cheat: usos y punta que se cierra sola."
+ ],
+ "bucles": {
+  "L1": "¿Qué haría yo?",
+  "L2": "¿Es trampa?",
+  "L3": "¿Cuándo sí y cuándo no?"
+ },
+ "cola": 0.6,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "nollegas",
+   "texto": "No llegas a la chapa.",
+   "claves": [
+    "chapa."
+   ],
+   "cambio": "plano 3D desde la chapa",
+   "abre": [
+    "L1"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "bola",
+   "texto": "Aquí estás bien, pero lo de arriba se hace bola.",
+   "claves": [
+    "bien,",
+    "bola."
+   ],
+   "cambio": "presa buena en verde → la zona de arriba se pone roja"
+  },
+  {
+   "tipo": "texto",
+   "visual": "decide",
+   "texto": "¿Te metes sin chapar… o sacas esto?",
+   "claves": [
+    "chapar…",
+    "esto?"
+   ],
+   "cambio": "primera persona: la última chapa, muy abajo → la cinta larga de cerca"
+  },
+  {
+   "tipo": "texto",
+   "visual": "trampa",
+   "texto": "¿Es trampa?",
+   "claves": [
+    "trampa?"
+   ],
+   "cambio": "uno le grita «¡trampa!» desde abajo; ella sigue tarareando",
+   "abre": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "clic",
+   "texto": "Es una cinta larga y rígida. La punta va abierta: la enganchas, tiras… y se cierra sola.",
+   "claves": [
+    "rígida.",
+    "abierta:",
+    "sola."
+   ],
+   "cambio": "gatillo rojo → tirón → clic → verde"
+  },
+  {
+   "tipo": "texto",
+   "visual": "depende",
+   "texto": "Pero no siempre hace falta. Depende de lo que tengas encima.",
+   "claves": [
+    "siempre",
+    "encima."
+   ],
+   "cambio": "la cámara sube por la pared y se para antes de enseñar qué hay",
+   "abre": [
+    "L3"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "sube",
+   "texto": "¿Hay otra buena un paso más arriba, y lo ves seguro? Sube y chapa a la cintura: menos cuerda fuera y, si fallas, menos caída.",
+   "claves": [
+    "seguro?",
+    "cintura:",
+    "menos"
+   ],
+   "cambio": "dos versiones de ella a la vez: la que se estira saca mucha cuerda; la que sube, casi nada"
+  },
+  {
+   "tipo": "texto",
+   "visual": "desdeaqui",
+   "texto": "¿Lo bueno se acaba aquí? Pues desde aquí: enganchas, pasas la cuerda y te metes en la bola con la chapa puesta.",
+   "claves": [
+    "aquí?",
+    "cuerda",
+    "puesta."
+   ],
+   "cambio": "la cuerda entra en el mosquetón de abajo y solo entonces avanza",
+   "cierra": [
+    "L1",
+    "L3"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "cambia",
+   "texto": "Luego no la dejes ahí: tan rígida, puede quedar mal apoyada. En cuanto vuelvas a estar bien, pon una normal, pasa la cuerda y, solo entonces, quita la larga.",
+   "claves": [
+    "apoyada.",
+    "normal,",
+    "cuerda",
+    "larga."
+   ],
+   "cambio": "se tuerce en la chapa → 1 · 2 · 3; la cuerda siempre dentro de una"
+  },
+  {
+   "tipo": "texto",
+   "visual": "quetrampa",
+   "texto": "¿Y es trampa? Si no estás encadenando, ¿trampa de qué? Quieres pasar ese paso… y pasarlo bien.",
+   "claves": [
+    "trampa?",
+    "encadenando,",
+    "bien."
+   ],
+   "cambio": "rótulo «encadenar = subir sin caerte»; el que gritaba, atascado en la misma chapa: «¿me la dejas?»",
+   "cierra": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cierre",
+   "texto": "Mándaselo a quien siempre se baja en esa chapa.",
+   "claves": [
+    "Mándaselo",
+    "chapa."
+   ],
+   "cambio": "vuelve al fotograma 0"
+  }
+ ]
+}
