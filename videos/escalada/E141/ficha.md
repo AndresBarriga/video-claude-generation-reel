@@ -1,19 +1,26 @@
-# E141 · Esto te tiene que parar. Y gira. — borrador con voz, 23-dic
-Voz de Danny grabada por Andrés (49,9 s; 44,2 s tras apretar silencios; 136/140 palabras alineadas con Whisper). Plantilla `Tornillo`: roca, tornillo, chapa, cinta y mano en 3D a escala real (`src/historias/Tornillo/escena3d.ts`); personajes de la cuenta. OK de puerta 1: 23-dic 17:21. **Falta el OK de la puerta 3 para publicar.**
+# E141 · Esto te tiene que parar. Y gira. — final 24-dic
+Voz de Danny grabada por Andrés (49,9 s; 44,2 s tras apretar silencios; 136/140 palabras alineadas con Whisper). Plantilla `Tornillo`: roca, tornillo, chapa, cinta y mano en 3D a escala real (`src/historias/Tornillo/escena3d.ts`); personajes de la cuenta. OK de puerta 1: 23-dic 17:21. Andrés pide el pie y el bundle el 24-dic 10:45 («Dame el caption y el bundle»): se toma como OK al vídeo (puerta 3); la fecha la pone él. Falta publicarlo y pasar el enlace.
 
 ## Pie
 Esta chapa te tiene que parar… y gira. ¿Te colgarías? 🔩
-Suele ser la tuerca, que se ha aflojado: el tornillo sigue dentro, pero si la tuerca se suelta, la chapa se va detrás.
-Guárdalo. Antes de colgarte de una chapa, mira:
+
+Suele ser la tuerca, floja. El tornillo sigue dentro, pero si la tuerca se suelta, la chapa se va detrás.
+
+Guárdalo. Antes de colgarte de una chapa:
 1. Que no gire.
-2. Que no tenga óxido, sobre todo en el tornillo.
+2. Que no tenga óxido.
 3. Que la roca no suene a hueco ni esté agrietada.
-¿Dudas? No te cuelgues, y avisa a quien equipa la zona.
-Ojo: el del vídeo mide 7 cm, pero los hay más largos, y otros van pegados con resina y no llevan tuerca: si se mueven, no te fíes. Y que brille no garantiza que esté bien por dentro.
-Esto explica cómo funciona, no cómo se coloca.
+¿Dudas? No te cuelgues y avisa a quien equipa la zona.
+
+Lo que no cabía en el vídeo:
+· Este tornillo mide 7 cm. Los hay más largos, y otros van pegados con resina, sin tuerca: si uno de esos se mueve, tampoco te cuelgues.
+· Los 400 kilos son la fuerza del tirón al caer unos 2 metros, no lo que pesas.
+· Que brille no garantiza que esté bien por dentro.
+
 📄 EN 959 · Petzl · DAV/UIAA (2020 y 2025) · Alpine Club of Canada
+
 Mándaselo a quien siempre dice «eso aguanta» 👇
-#escalada #escaladadeportiva #seguridadenescalada #chapas #ultimopegue
+#escalada #escaladadeportiva #chapas #seguridadenescalada #ultimopegue
 
 ## Comentario fijado
 ¿Te has encontrado alguna vez una chapa que giraba? ¿Qué hiciste? 👇

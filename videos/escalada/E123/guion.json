@@ -1,136 +1,129 @@
 {
  "id": "E123",
- "titulo": "Tu semana de escalador (cada día, un trabajo)",
+ "titulo": "Empezó después que tú",
  "nicho": "escalada",
- "molde_gancho": "gemelos (mismos tres días, solo uno mejora) + medidor fijo",
- "motor_radar": "2 gemelos + 3 medidor fijo",
- "f0_prueba": true,
- "plantilla": "Semana",
- "tipo_publicacion": "normal",
+ "plantilla": "Adelanta",
+ "formato": "explicativo",
  "verificado": true,
+ "forma": "comparacion",
+ "molde_gancho": "comparacion (ella empezó después y ya te ha adelantado)",
+ "motor_radar": "2 gemelos: mismos días, una diferencia",
+ "pregunta": "¿Qué hace ella que tú no?",
+ "se_responde_s": 10,
+ "envio": "El amigo que siempre va contigo a lo que salga",
+ "f0_prueba": true,
  "fuentes": [
-  "Eterna Climb, «Rutina de entrenamiento de escalada» (3 días: movimiento, límite, 4x4; vías: metros fáciles, 2–3 vías cerca del máximo con 10–15 min, dobles; principiantes: límite y 4x4 tras 6–12 meses).",
-  "Lattice / UKClimbing (Tom Randall): con 3 días, vías ≥2 sesiones de resistencia, bloque ≥1.",
-  "James Lucas, «Moonboard Your Way to Max Power»: bloque al límite en Moonboard."
+  "Eterna Climb, «Rutina de entrenamiento de escalada»",
+  "Lattice / UKClimbing (Tom Randall)",
+  "James Lucas, «Moonboard Your Way to Max Power»"
  ],
  "bucles": {
-  "L1": "¿Qué hace distinto el que mejora?",
-  "L2": "¿Qué toca cada día?"
+  "L1": "¿Qué hace ella que tú no?",
+  "L2": "¿Qué hay detrás del viernes?",
+  "L3": "¿Llegará él a la presa de ella?"
  },
  "escenas": [
   {
+   "visual": "gancho",
    "tipo": "gancho",
+   "texto": "Tu amiga empezó después que tú y ya te ha adelantado. Y vais los mismos días. ¿Qué hace ella que tú no?",
+   "claves": [
+    "después",
+    "adelantado.",
+    "mismos",
+    "ella"
+   ],
    "abre": [
     "L1"
-   ],
-   "visual": "abre",
-   "texto": "Los dos van tres días al roco. Uno va con los colegas y se mete en lo primero que ve.",
-   "claves": [
-    "roco.",
-    "colegas",
-    "primero"
    ]
   },
   {
-   "tipo": "gancho",
-   "abre": [
-    "L1"
-   ],
-   "visual": "diferencia",
-   "texto": "El otro lleva un plan. Guárdatelo: vale para bloque y para vías.",
+   "visual": "pista",
+   "tipo": "texto",
+   "texto": "Tú te subes a lo que salga. Ella ya sabe a qué va.",
    "claves": [
-    "plan.",
-    "Guárdatelo:",
-    "bloque",
-    "vías."
+    "salga.",
+    "sabe"
    ]
   },
   {
-   "tipo": "gancho",
-   "abre": [
-    "L1"
-   ],
-   "visual": "dia1",
-   "texto": "Día uno, movimiento: diez a catorce bloques que te salgan a la primera o a la segunda. En vías, muchos metros fáciles.",
+   "visual": "lunes",
+   "tipo": "texto",
+   "texto": "El lunes, a moverse bien: de diez a catorce bloques que le salgan a la primera o a la segunda.",
    "claves": [
-    "uno,",
-    "movimiento:",
+    "lunes,",
+    "moverse",
     "catorce",
-    "primera",
-    "metros"
+    "primera"
+   ],
+   "abre": [
+    "L2"
    ]
   },
   {
-   "tipo": "gancho",
-   "abre": [
-    "L1"
-   ],
-   "visual": "dia2",
-   "texto": "Día dos, límite. Tablero tipo Moonboard: se encienden las presas y vas a muerte. Cinco bloques, tres intentos, dos minutos entre intento e intento. En vías, dos o tres cerca de tu máximo, con diez minutos entre una y otra.",
+   "visual": "miercoles",
+   "tipo": "texto",
+   "texto": "El miércoles, a tope: cinco bloques muy duros, tres intentos a cada uno y dos minutos de descanso entre intentos.",
    "claves": [
-    "dos,",
-    "límite.",
-    "Moonboard:",
-    "muerte.",
-    "Cinco",
-    "minutos",
-    "máximo,",
-    "diez"
+    "miércoles,",
+    "tope:",
+    "cinco",
+    "tres",
+    "minutos"
    ]
   },
   {
-   "tipo": "gancho",
-   "abre": [
-    "L1"
-   ],
-   "visual": "dia3",
-   "texto": "Día tres, aguante: cuatro por cuatro. Eliges cuatro bloques, dos o tres grados por debajo de tu límite, y los encadenas uno detrás de otro, casi sin descanso. Eso es una ronda. Descansas tres minutos y repites hasta hacer cuatro. En la cuarta ya no sabes ni cómo te llamas. En vías, dobles: la misma vía dos veces seguidas.",
+   "visual": "viernes",
+   "tipo": "texto",
+   "texto": "Y falta el peor: el viernes. A aguantar: cuatro bloques seguidos, tres minutos de descanso, y así cuatro rondas.",
    "claves": [
-    "tres,",
-    "aguante:",
+    "peor:",
+    "viernes.",
+    "aguantar:",
     "cuatro",
-    "encadenas",
-    "ronda.",
     "minutos",
-    "llamas.",
-    "dobles:",
-    "seguidas."
+    "rondas."
+   ],
+   "abre": [
+    "L3"
+   ],
+   "cierra": [
+    "L2"
    ]
   },
   {
-   "tipo": "gancho",
-   "abre": [
-    "L1"
-   ],
    "visual": "descanso",
+   "tipo": "texto",
    "texto": "Y entre medias, descanso. Sí, el sofá también cuenta.",
    "claves": [
     "descanso.",
     "sofá"
+   ],
+   "cierra": [
+    "L1"
    ]
   },
   {
-   "tipo": "gancho",
-   "abre": [
-    "L1"
-   ],
    "visual": "aviso",
-   "texto": "¿Llevas menos de un año escalando? Quédate con el día uno.",
+   "tipo": "texto",
+   "texto": "¿Llevas menos de un año escalando? Quédate con el lunes.",
    "claves": [
     "año",
-    "uno."
+    "lunes."
    ]
   },
   {
-   "tipo": "gancho",
-   "abre": [
-    "L1"
-   ],
    "visual": "cierre",
-   "texto": "Mándaselo al que lleva tres años haciendo los mismos bloques.",
+   "tipo": "texto",
+   "texto": "Escalar por divertirte está genial. Pero si quieres alcanzarla, guárdate su semana. Y mándaselo a quien siempre va a lo que salga.",
    "claves": [
-    "Mándaselo",
-    "bloques."
+    "genial.",
+    "alcanzarla,",
+    "guárdate",
+    "Mándaselo"
+   ],
+   "cierra": [
+    "L3"
    ]
   }
  ]
