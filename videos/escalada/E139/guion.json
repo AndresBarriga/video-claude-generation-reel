@@ -7,8 +7,8 @@
  "gl": "swangle",
  "verificado": true,
  "forma": "peligro",
- "pregunta": "¿Se le va el dedo?",
- "se_responde_s": 9,
+ "pregunta": "¿Se queda colgado o pierde el dedo?",
+ "se_responde_s": 11,
  "envio": "a quien acaba de empezar y aún escala con anillo",
  "f0_prueba": true,
  "fuentes": [
@@ -17,73 +17,68 @@
   "DAV, folleto Boulderschein y reglas de rocódromo: sin anillos, pueden engancharse en una presa."
  ],
  "bucles": {
-  "L1": "¿Cuánto aguanta ese dedo?",
+  "L1": "¿Te quedas colgado o pierdes el dedo?",
   "L2": "¿Por qué tan poco, si de ese dedo te cuelgas?",
-  "L3": "¿Y si no me lo quiero quitar?"
+  "L3": "¿Qué anillo sí?"
  },
  "escenas": [
   {
    "tipo": "gancho",
    "visual": "gancho",
-   "texto": "Resbalas con el anillo puesto. La mano se te abre. El anillo… no.",
+   "texto": "Se te engancha el anillo al caer. ¿Te quedas colgado… o pierdes el dedo?",
    "claves": [],
-   "cambio": "primera persona → el pie, de cerca → la mano se abre → el anillo topa con el reborde",
+   "cambio": "cuerpo entero sujeto por el anillo → tirón → el enganche, de cerca → colgado, mirando el dedo → la mano ante la cara",
    "abre": ["L1"]
   },
   {
    "tipo": "texto",
-   "visual": "medidor",
-   "texto": "¿Cuánto aguanta tu dedo?",
-   "claves": ["dedo?"]
+   "visual": "laboratorio",
+   "texto": "En un laboratorio, de media, el dedo se perdió con dieciséis kilos. En otro, aguantó cincuenta. Tú pesas más.",
+   "claves": ["dieciséis", "cincuenta.", "más."],
+   "cambio": "16 → 50 → tu peso"
   },
   {
    "tipo": "texto",
-   "visual": "laboratorio",
-   "texto": "En un laboratorio, de media, dieciséis kilos. En otro, cincuenta. Tú pesas más.",
-   "claves": ["dieciséis", "cincuenta.", "más."],
-   "cambio": "16 → 50 → tu peso, por encima de las dos",
+   "visual": "respuesta",
+   "texto": "Colgado no te quedas: o se sale el anillo, o se rompe la piel, o pierdes el dedo.",
+   "claves": ["anillo,", "piel,", "dedo."],
+   "cambio": "tres iconos, uno por palabra",
    "abre": ["L2"],
    "cierra": ["L1"]
   },
   {
    "tipo": "texto",
    "visual": "diecisiete",
-   "texto": "Y eso que, colgado de una mano, ese dedo ya carga unos diecisiete. Y no pasa nada.",
-   "claves": ["diecisiete.", "nada."]
+   "texto": "Y eso que, colgado de una mano, ese dedo ya carga unos diecisiete.",
+   "claves": ["diecisiete."]
   },
   {
    "tipo": "texto",
    "visual": "piel",
-   "texto": "Porque ahí tiran los tendones. El anillo tira de la piel. Y cuando la piel cede, se acabó.",
-   "claves": ["tendones.", "piel.", "acabó."],
-   "cambio": "la fuerza por el tendón → el anillo se ladea y tira de la piel → corte",
-   "cierra": ["L2"]
+   "texto": "Pero ahí tiran los tendones. El anillo solo tira de la piel.",
+   "claves": ["tendones.", "piel."],
+   "cambio": "rayos X con el tendón → el dedo, de perfil",
+   "cierra": ["L2"],
+   "abre": ["L3"]
   },
   {
    "tipo": "texto",
    "visual": "fuera",
    "texto": "Así que fuera antes de escalar.",
-   "claves": ["fuera"],
-   "abre": ["L3"]
+   "claves": ["fuera"]
   },
   {
    "tipo": "texto",
    "visual": "silicona",
-   "texto": "¿No te lo quitas? Silicona: se rompía, de media, con entre cinco y diez kilos.",
-   "claves": ["Silicona:", "rompía,", "diez"],
-   "cambio": "el mismo resbalón con silicona: el anillo salta y la mano sale entera"
-  },
-  {
-   "tipo": "texto",
-   "visual": "bueno",
-   "texto": "El anillo bueno es el que se rompe.",
-   "claves": ["bueno", "rompe."],
+   "texto": "O de silicona: el anillo bueno es el que se rompe.",
+   "claves": ["silicona:", "rompe."],
+   "cambio": "se parte en el aire → colchoneta → la mano, entera",
    "cierra": ["L3"]
   },
   {
    "tipo": "cierre",
    "visual": "cierre",
-   "texto": "Mándaselo a quien acaba de empezar y aún escala con anillo.",
+   "texto": "Mándaselo a quien acaba de empezar y aún lleva anillo.",
    "claves": ["empezar"]
   }
  ],

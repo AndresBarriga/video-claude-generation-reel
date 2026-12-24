@@ -88,12 +88,12 @@ export const dibuja = (o) => {
   const cam = camara(o.cam); s.background = new THREE.Color(o.lab ? "#E8EDEC" : "#173C44"); r.setRenderTarget(t1); r.clear(); r.render(s, cam);
   const cm = []; s.traverse((m) => { if (!m.isMesh) return; if (m.userData.raya) { m.visible = false; return; } const x = new THREE.ShaderMaterial({ side: 2, uniforms: { id: { value: m.userData.id || 2 } }, vertexShader: "varying vec3 n;void main(){n=normalize(normalMatrix*normal);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}", fragmentShader: "varying vec3 n;uniform float id;void main(){gl_FragColor=vec4(normalize(n),id);}" }); m.material.dispose(); m.material = x; cm.push(x); });
   s.background = null; r.setClearColor(0, 0); r.setRenderTarget(t2); r.clear(); r.render(s, cam);
-  const qs = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({ uniforms: { a: { value: t1.texture }, b: { value: t2.texture }, d: { value: t2.depthTexture }, px: { value: new THREE.Vector2(1 / W, 1 / H) } }, vertexShader: "varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}",
-    fragmentShader: `varying vec2 u;uniform sampler2D a,b,d;uniform vec2 px;float Z(vec2 p){float z=texture2D(d,p).r*2.-1.;return 2.*.1*160./(160.1-z*159.9);}
+  const qs = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({ uniforms: { a: { value: t1.texture }, b: { value: t2.texture }, d: { value: t2.depthTexture }, px: { value: new THREE.Vector2(1 / W, 1 / H) }, tin: { value: o.tinta ?? 1 } }, vertexShader: "varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}",
+    fragmentShader: `varying vec2 u;uniform sampler2D a,b,d;uniform vec2 px;uniform float tin;float Z(vec2 p){float z=texture2D(d,p).r*2.-1.;return 2.*.1*160./(160.1-z*159.9);}
     void main(){vec3 c=texture2D(a,u).rgb;float e=0.,f=0.;vec4 n0=texture2D(b,u);float z0=Z(u);
     for(int i=0;i<16;i++){float t=float(i)*.3927;vec2 o=vec2(cos(t),sin(t));vec4 n=texture2D(b,u+o*px*${(3.4 * EB).toFixed(2)});float z=Z(u+o*px*${(3.4 * EB).toFixed(2)});bool un=(abs(n.a-3.)<.1||abs(n0.a-3.)<.1);
     if(abs(n.a-n0.a)>.05&&!un)e+=1.;if(un&&abs(n.a-n0.a)>.5)f+=.5;if(abs(z-z0)>.14*max(1.,z0/7.))e+=.8;vec4 m=texture2D(b,u+o*px*${Math.max(1.2, 1.9 * EB).toFixed(2)});if(n0.a>1.5&&m.a>1.5&&dot(m.xyz,n0.xyz)<.55)f+=.8;}
-    float k=clamp(smoothstep(1.5,5.,e)+.62*smoothstep(1.5,5.,f),0.,1.);c=mix(c,vec3(.006,.012,.03),k);gl_FragColor=vec4(c,1.);
+    float k=clamp(smoothstep(1.5,5.,e)+.62*smoothstep(1.5,5.,f),0.,1.);c=mix(c,mix(c*c*.55,vec3(.006,.012,.03),tin),k*mix(.75,1.,tin));gl_FragColor=vec4(c,1.);
     #include <colorspace_fragment>
     }` })), s2 = new THREE.Scene(); s2.add(qs); r.setRenderTarget(null); r.render(s2, new THREE.Camera());
   const fijas = new Set([gCanto, pieDeGato(), apoyoPie(), ...Object.values(rell)]); g.traverse((m) => m.isMesh && !fijas.has(m.geometry) && m.geometry.dispose()); cm.forEach((x) => x.dispose()); qs.material.dispose(); qs.geometry.dispose(); l.shadow.map && l.shadow.map.dispose(); return r.domElement;

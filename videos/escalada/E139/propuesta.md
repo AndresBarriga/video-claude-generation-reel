@@ -1,6 +1,6 @@
 # E139 · El anillo (la mano se abre, el anillo no)
 
-**Estado: aprobada (arranque A, rocódromo). Borrador sin voz enseñado el 23-dic a las 18:00; falta el OK de Andrés (puerta 2) y la voz de Danny, que la pasa él. El texto exacto está en `guion.json` y `texto-voz.txt`.** Hoja: `arranques.jpg`.
+**Estado: puerta 1 aprobada (23-dic); borrador visto y devuelto (24-dic). Vigente: la v3 de abajo, pendiente de OK.** Hoja: `arranques.jpg`.
 OK de Andrés (puerta 1): 2026-12-23 17:23 («Sí, hazlo»)
 
 ## Opinión
@@ -33,18 +33,26 @@ Tu dedo aguanta tu peso por los tendones; por la piel, no. El anillo tira de la 
 - **Sonido (A):** rocódromo de fondo desde el fotograma 0; chirrido de goma; clic seco del metal contra la presa; silencio en el s 4.
 - **Los 4 fallos (A):** retraso: no, «anillo» es la 4.ª palabra · confusión: no, sin jerga · irrelevancia: riesgo medio, quien no lleva anillo · desinterés: medio, el consejo suena; la cifra y el porqué, no.
 
-## Guion vigente (A, 105 palabras, ~37 s con voz simulada)
-| s | Voz | Pantalla | Bucle |
+## v3 (24-dic): gancho nuevo, consecuencia dicha y planos distintos
+**Hoja: `arranque-v2.jpg`. Pendiente del OK de Andrés antes de rehacer el vídeo.** El borrador del 23-dic queda descartado.
+
+Se arreglan sus tres notas: (1) gancho con su propia pregunta y el cuerpo entero en juego; (2) se dice qué pasa: no te quedas colgado; (3) ningún plano se repite, y el 3D solo donde aporta.
+
+| s | Voz (103 palabras, ~36 s) | Pantalla | Técnica |
 |---|---|---|---|
-| 0–4,6 | Resbalas con el anillo puesto. La mano se te abre. El anillo… no. | Primera persona: mano con alianza y pie saliéndose → el pie, de cerca, se va → los dedos se abren → el anillo topa con el reborde. **Corte antes del tirón** | abre 1 |
-| 4,6–6,3 | ¿Cuánto aguanta tu dedo? | Todo se apaga menos el anillo; escala con «?» | |
-| 6,3–11,6 | En un laboratorio, de media, dieciséis kilos. En otro, cincuenta. Tú pesas más. | Ensayo: mano entera, se tira del anillo hacia la punta con discos; la escala marca 16, 50 y «TÚ». Fuente desde que se nombra cada estudio | abre 2, cierra 1 |
-| 11,6–17,1 | Y eso que, colgado de una mano, ese dedo ya carga unos diecisiete. Y no pasa nada. | 70 kg repartidos en cuatro dedos, solo el del anillo resaltado: ≈ 17 kg ✓ | |
-| 17,1–23,2 | Porque ahí tiran los tendones. El anillo tira de la piel. Y cuando la piel cede, se acabó. | Rayos X: huesos y tendón que se enciende hasta el antebrazo → el anillo se ladea y arruga la piel → corte a «SE ACABÓ» | cierra 2 |
-| 23,2–25,3 | Así que fuera antes de escalar. | La alianza, al bolsillo de la mochila; se cierra la cremallera | abre 3 |
-| 25,3–30,6 | ¿No te lo quitas? Silicona: se rompía, de media, con entre cinco y diez kilos. | El anillo pasa a silicona → mismo resbalón: se parte → la mano, entera; 5–10 kg | |
-| 30,6–33 | El anillo bueno es el que se rompe. | Los dos anillos: el partido ✓, el de oro ✗ | cierra 3 |
-| 33–37,5 | Mándaselo a quien acaba de empezar y aún escala con anillo. | Primera persona: va a por la presa con el anillo puesto; el pie empieza a irse → fotograma 0 | |
+| 0–5 | Se te engancha el anillo al caer. ¿Te quedas colgado… o pierdes el dedo? | Desde arriba: la mano con la alianza, enorme, su cara y el vacío → de lado, el tirón, con su amiga debajo → el enganche, de cerca → de frente, colgado, mirándose el dedo → la mano entera ante la cara | 2D; el enganche, 3D |
+| 5–12 | En un laboratorio, de media, el dedo se perdió con dieciséis kilos. En otro, aguantó cincuenta. Tú pesas más. | Ensayo con discos; la escala marca 16, 50 y «TÚ». Fuente desde que se nombra cada estudio (de 4 a 35 kg · ~50 kg hasta romperse la piel o salirse el anillo) | 2D |
+| 12–18 | Colgado no te quedas: o se sale el anillo, o se rompe la piel, o pierdes el dedo. | Cae a la colchoneta; tres iconos, uno por palabra: anillo que se va, tirita, dedo vendado. Sin sangre | 2D |
+| 18–22 | Y eso que, colgado de una mano, ese dedo ya carga unos diecisiete. | Cuerpo entero colgado de una mano en un techo, por debajo; 70 kg ÷ 4 dedos | 2D |
+| 22–26 | Pero ahí tiran los tendones. El anillo solo tira de la piel. | Rayos X con el tendón encendido → el dedo, de perfil, con el anillo arrugando la piel | 3D → 2D |
+| 26–28 | Así que fuera antes de escalar. | La alianza, a la mochila; se cierra la cremallera | 2D (hecho) |
+| 28–32 | O de silicona: el anillo bueno es el que se rompe. | El anillo se parte en el aire, cae de pie y enseña los cinco dedos | 2D |
+| 32–36 | Mándaselo a quien acaba de empezar y aún lleva anillo. | A pie de pared, la amiga le señala el anillo; él lo mira y lo esconde → fotograma 0 | 2D |
+
+- **Primera frase:** «Se te engancha el anillo», no «Te caes»: los arranques de caída están muy vistos (Andrés, 11-dic) y «Se te va el pie» es de E60.
+- **«Colgado no te quedas» es deducción**, no un dato: tu peso supera la fuerza de los dos ensayos. No hay casos publicados en escaladores.
+- **Prueba del F0:** ¿algo en juego? Sí, cuelga de un anillo sobre el vacío. ¿≤ 5 palabras clave? Sí. ¿Un desconocido lo entiende en el s 1? Sí. ¿F0 repetido? No.
+- **Silicona:** en Jewett 2021 se rompió siempre el anillo (5 kg con la mano abierta, 10 con el puño): va en la fuente, no en la voz.
 
 ## Las 4 preguntas
 1. **Qué frena el dedo:** tu propia mano, con alianza, y tu pie en el aire.
@@ -100,6 +108,7 @@ No vio lesión explícita. No pudo abrir los estudios: las cifras las comprobé 
 - 23-dic 16:29: idea OK, falta la puerta 1.
 - 23-dic 16:42 (encargo): arranque con la mano con alianza en un canto y el pie que resbala; forma `peligro`; cortar antes de la lesión; vídeo corto; explicar por qué basta tan poco frente a lo que cuelga de un dedo al escalar y qué hacer con el anillo. Sin sangre ni dedo arrancado. Decir en la predicción que no hay pruebas de que funcione en escalada. Conseguir el estudio y buscar casos sin inventar ninguno. No repetir «Cuando caes, tu mano» (E60). Envío: a quien se acaba de casar o escala con anillos. Solo la puerta 1, con los 3 arranques dibujados; no construir hasta su OK.
 - 24-dic 09:03 (sobre el borrador): «está chulo, aunque no sé si engancha lo suficiente al principio y hay muchos planos parecidos. ¿Cuál es la consecuencia del anillo? ¿Te quedas enganchado o qué?». **No es el OK de la puerta 2.** Recuento: unos 27 de los 37 s son la misma mano sobre la misma presa morada, y el vídeo nunca dice que puedes perder el dedo. El texto va a cambiar: no generar aún la voz.
+- 24-dic 09:06: «Ok sí» a dibujar el gancho nuevo y el texto antes de rehacer; «igual tampoco 3D en todo si no aporta. 2D mejorado va bien».
 - La voz de Danny la pasa él (no pedirla por API).
 - Se trabaja en `video/E139`; a `main`, no.
 - 23-dic 16:57: «termina» = acabar la propuesta. **No es el OK de la puerta 1.**
@@ -116,6 +125,7 @@ No vio lesión explícita. No pudo abrir los estudios: las cifras las comprobé 
 - La silicona en gris claro, el metal en oro: que se distingan sin leer.
 - En «laboratorio», mano entera y anillo cargado hacia la punta, como en el estudio; nada de aspecto de cadáver.
 - **Construido (23-dic):** `Escenas1.tsx` (gancho, medidor, laboratorio), `Escenas2.tsx` (el resto), `Bolsillo.tsx` (2D), `comun.tsx`. Todo va anclado a palabras: con la voz real se recoloca solo.
+- **2D (24-dic):** `mundo2d.tsx` = rocódromo, novato y amiga proyectados con la cámara de Vertigo (`Roco`, `Canto`, `Cuerpo`, `ManoP` con dedos, uñas y alianza); `Hoja2.tsx` = los planos del gancho. El plano 3D lleva `tinta: 0.28` para casar con el 2D sin contorno.
 - **La piel se cuenta con arrugas, nunca con un resalte claro** (parecía hueso al aire). **Nunca la mano en puño vista por detrás** (parecen dedos cortados).
 - **Render:** ~1,3 s por fotograma. Por tramos en dos procesos y unir sin recodificar; la pista, aparte, con `soloAudio` en los datos.
 - Ideal antes de producir: leer el texto completo de Jewett 2021 (por qué su cifra triplica la de 1999).
