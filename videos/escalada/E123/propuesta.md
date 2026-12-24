@@ -130,3 +130,22 @@ En vías (metros fáciles · 2–3 cerca del máximo · dobles): rótulo pequeñ
 pregunta: «¿cómo que no es la misma?» · se_responde_s: 9, 17 y 26 (una causa cada vez) · envio: el que lleva años en los mismos bloques.
 Pendiente: comprobar que 50 €/mes es una cuota normal; matiz «suele» en el pie.
 **Predicción:** skip 25–32 %, confianza baja.
+
+## v5 (24-dic, 09:31) — sustituye a la v4. SIN OK de Andrés. No producir.
+Andrés: la v4 no es lo que quería; el mensaje es **entrenar según la semana**. Tiene razón: la v4 iba de por qué te caes. La semana vuelve a ser el eje; de la v4 solo queda el dinero y el pip del torno.
+**Mensaje:** vas tres días y repites el mismo; mismas horas, cada día un objetivo.
+
+| s (aprox.) | Voz | Se ve |
+|---|---|---|
+| 0–3 | Pagas cincuenta euros al mes por repetir el lunes. | F0: escalador grande a punto de soltarse, «LUNES». Pip del torno, se le va la mano, corte antes de aterrizar |
+| 3–6 | El miércoles, otro lunes. El viernes, otro lunes. | Pip, pip: mismo paso, otra ropa y otro encuadre; la tira L-X-V se rellena «LUNES · LUNES · LUNES» |
+| 6–9 | Las mismas horas dan para otra semana. | ◀◀ La tira se vacía |
+| 9–17 | Lunes: moverte bien. De diez a catorce bloques que te salgan a la primera o a la segunda. | Día 1 actual |
+| 17–25 | Miércoles: a muerte. Cinco bloques muy duros, tres intentos, y descansa entre uno y otro. | Día 2 actual (tablero a oscuras) |
+| 25–35 | Viernes: aguantar. Cuatro bloques seguidos, descansas tres minutos, y así cuatro rondas. | Día 3 actual |
+| 35–39 | Y entre medias, descanso. Sí, el sofá también cuenta. | Actual (voz reutilizable) |
+| 39–47 | ¿Llevas menos de un año escalando? Quédate con el día uno. Mándaselo al que lleva tres años haciendo los mismos bloques. | «SEMANAS DESPUÉS»: el paso del gancho, ahora le sale. Voz reutilizable. Pip → F0 |
+
+En vías: rótulo y pie. **forma:** `choque` · **pregunta:** «¿cómo que repito el lunes?» y luego «¿qué toca cada día?» · **se_responde_s:** 9 → 35 · **segundo gancho:** s 6 · **envio:** el que siempre hace los mismos bloques.
+**Aperturas por dibujar:** A la de arriba · B `misterio` «—¿Qué toca hoy? —Escalar.» lunes, miércoles y viernes · C `reto` «¿Qué hiciste el miércoles?» y se queda en blanco.
+**Predicción:** skip 27–34 %, confianza baja.
