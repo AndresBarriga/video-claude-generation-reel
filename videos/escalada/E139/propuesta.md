@@ -99,6 +99,7 @@ No vio lesión explícita. No pudo abrir los estudios: las cifras las comprobé 
 ## Decisiones de Andrés
 - 23-dic 16:29: idea OK, falta la puerta 1.
 - 23-dic 16:42 (encargo): arranque con la mano con alianza en un canto y el pie que resbala; forma `peligro`; cortar antes de la lesión; vídeo corto; explicar por qué basta tan poco frente a lo que cuelga de un dedo al escalar y qué hacer con el anillo. Sin sangre ni dedo arrancado. Decir en la predicción que no hay pruebas de que funcione en escalada. Conseguir el estudio y buscar casos sin inventar ninguno. No repetir «Cuando caes, tu mano» (E60). Envío: a quien se acaba de casar o escala con anillos. Solo la puerta 1, con los 3 arranques dibujados; no construir hasta su OK.
+- 24-dic 09:03 (sobre el borrador): «está chulo, aunque no sé si engancha lo suficiente al principio y hay muchos planos parecidos. ¿Cuál es la consecuencia del anillo? ¿Te quedas enganchado o qué?». **No es el OK de la puerta 2.** Recuento: unos 27 de los 37 s son la misma mano sobre la misma presa morada, y el vídeo nunca dice que puedes perder el dedo. El texto va a cambiar: no generar aún la voz.
 - La voz de Danny la pasa él (no pedirla por API).
 - Se trabaja en `video/E139`; a `main`, no.
 - 23-dic 16:57: «termina» = acabar la propuesta. **No es el OK de la puerta 1.**
