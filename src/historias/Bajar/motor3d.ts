@@ -14,7 +14,7 @@ export const prepara = (url) => listo ??= (async () => {
   r = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true, alpha: true, premultipliedAlpha: false }); r.setSize(W, H, false); r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFShadowMap; r.toneMapping = THREE.NoToneMapping;
   grad = new THREE.DataTexture(new Uint8Array([70, 70, 70, 150, 205, 245, 255, 255]), 8, 1, THREE.RedFormat); grad.magFilter = grad.minFilter = THREE.LinearFilter; grad.needsUpdate = true;
   t1 = new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType, samples: 4 }); t2 = new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType, magFilter: THREE.NearestFilter, minFilter: THREE.NearestFilter, depthTexture: new THREE.DepthTexture(W, H, THREE.FloatType) });
-  mano = new Mano(b); if (globalThis.DEP) for (const y of [0, .1, .2, .3, .4]) { const v = mano.v.filter((v) => Math.abs(v.y - y) < .06); console.error('muñeca', y, v.length, ['x', 'z'].map((k) => [Math.min(...v.map((q) => q[k])).toFixed(2), Math.max(...v.map((q) => q[k])).toFixed(2)].join('..')).join('  ')); }
+  mano = new Mano(b);
 })();
 export const toon = (c, o = {}) => new THREE.MeshToonMaterial({ color: c, gradientMap: grad, side: 2, ...o });
 export const malla = (geo, c, id) => { const m = new THREE.Mesh(geo, toon(c)); m.userData.id = id; return m; };
@@ -35,8 +35,24 @@ const uña = (d) => d === "thumb" ? new THREE.Vector3(-0.55, -0.1, 0.8) : new TH
 /** Puño alrededor de una cuerda: k 0 = floja (dedos abiertos, sin apretar) · 1 = cerrada. */
 export const puno = (k, pulgar) => { const a = (x, y, z, s) => [L(x, 74, k), L(y, 100, k), L(z, 58, k), s]; return { index: a(40, 38, 20, -3), middle: a(43, 42, 22, 0), ring: a(46, 45, 24, 2), pinky: a(49, 48, 26, 4), thumb: pulgar ?? [L(5, 26, k), L(0, 34, k), L(8, 30, k), L(6, 34, k)] }; };
 /** Ángulos del pulgar para que la yema llegue a `t` (en el marco de la mano). */
-const pulgarA = (q, t) => { const c = mano.cadena("thumb"), lim = [[-40, 60], [-60, 70], [-10, 60], [-25, 60]], coste = (a) => { const M = mano.fk({ ...q, thumb: a }), y = mano.hueso[c[3]].clone().applyMatrix4(M[c[2]]); return y.distanceToSquared(t) * 40 + a.reduce((s, v) => s + (v / 90) ** 2, 0) * 0.03; }; let a = [0, 0, 5, 5], k = coste(a);
-  for (let d = 16; d > 0.5; d *= 0.6) for (let i = 0; i < 5; i++) for (let j = 0; j < 4; j++) for (const g of [-1, 1]) { const n = a.slice(); n[j] = Math.min(lim[j][1], Math.max(lim[j][0], n[j] + g * d)); const kn = coste(n); if (kn < k) { k = kn; a = n; } } if (globalThis.DEP) console.error('pulgar', a.map((v) => v.toFixed(0)).join(), Math.sqrt(k / 40).toFixed(3), t.toArray().map((v) => v.toFixed(2)).join()); return a; };
+const pulgarA = (q, t) => { const c = mano.cadena("thumb"), lim = [[-40, 60], [-75, 70], [-10, 60], [-25, 75]], coste = (a) => { const M = mano.fk({ ...q, thumb: a }), y = mano.hueso[c[3]].clone().applyMatrix4(M[c[2]]); return y.distanceToSquared(t) * 40 + a.reduce((s, v) => s + (v / 90) ** 2, 0) * 0.03; }; let a = [0, 0, 5, 5], k = coste(a);
+  for (let d = 16; d > 0.5; d *= 0.6) for (let i = 0; i < 5; i++) for (let j = 0; j < 4; j++) for (const g of [-1, 1]) { const n = a.slice(); n[j] = Math.min(lim[j][1], Math.max(lim[j][0], n[j] + g * d)); const kn = coste(n); if (kn < k) { k = kn; a = n; } } return a; };
+/** Agarre de verdad: cierra cada dedo alrededor de un mango de radio R (eje = X de la mano, en y, z) hasta que lo toca sin atravesarlo,
+ *  y el pulgar monta sobre el índice y el corazón. Se calcula una vez por mango. */
+const RD = { index: 0.088, middle: 0.09, ring: 0.085, pinky: 0.074 }, guardado = {};
+export const TA = -0.2; // el mango cruza la palma en diagonal: más cerca de los nudillos en el índice que en el meñique
+export const agarre = (R, y = 0.8, z = -0.24 - R, monta = true, sep = [5, 1, -5, -11]) => guardado[[R, y, z, monta, sep]] ??= (() => {
+  const q = { index: [0, 0, 0, 0], middle: [0, 0, 0, 0], ring: [0, 0, 0, 0], pinky: [0, 0, 0, 0], thumb: [10, 20, 20, 20] }, f = (p) => Math.hypot((p.y - y - TA * p.x) / Math.hypot(1, TA), p.z - z) - R;
+  for (const d of ["index", "middle", "ring", "pinky"]) {
+    const c = mano.cadena(d), b = c.map((n) => mano.hueso[n]), ab = { index: sep[0], middle: sep[1], ring: sep[2], pinky: sep[3] }[d], lim = [[20, 95], [20, 112], [10, 80]];
+    const coste = (a) => { const M = mano.fk({ ...q, [d]: [...a, ab] }); let C = 0; for (let s = 0; s < 3; s++) for (const k of [0.15, 0.4, 0.65, 0.9]) { const v = f(b[s].clone().lerp(b[s + 1], k).applyMatrix4(M[c[s]])) - RD[d] * (s === 2 ? 0.85 : 1); C += v < 0 ? v * v * 120 : v * v * [0.6, 2, 3][s]; } return C + ((a[2] - a[1] * 0.6) / 90) ** 2 * 0.05; };
+    let mj, mc = 1e9; for (const i of [[60, 70, 40], [80, 90, 50], [45, 100, 60], [85, 60, 40]]) { let a = i.slice(), k = coste(a); for (let e = 14; e > 0.3; e *= 0.6) for (let t = 0; t < 6; t++) for (let j = 0; j < 3; j++) for (const g of [-1, 1]) { const n = a.slice(); n[j] = Math.min(lim[j][1], Math.max(lim[j][0], n[j] + g * e)); const kn = coste(n); if (kn < k) { k = kn; a = n; } } if (k < mc) { mc = k; mj = a; } }
+    q[d] = [...mj, ab];
+  }
+  if (monta) { const M = mano.fk(q), m = (d, k) => mano.hueso[`${d}-finger-phalanx-intermediate`].clone().lerp(mano.hueso[`${d}-finger-phalanx-distal`], k).applyMatrix4(M[`${d}-finger-phalanx-intermediate`]); const t = m("index", 0.6).lerp(m("middle", 0.6), 0.35); t.z -= 0.17; q.thumb = pulgarA(q, t); }
+  return q;
+})();
+export const mezQ = (a, b, t) => Object.fromEntries(Object.keys(a).map((d) => [d, a[d].map((v, i) => L(v, b[d][i], t))]));
 /** Mano con antebrazo y manga. Base: dedos +Y, dorso +Z, pulgar −X (derecha). `izq` = la izquierda (reflejada en z). pos = muñeca. */
 export const ponMano = (g, { q, pos, rot, izq, codo, pulgar, piel = PIEL, manga = MANGA }) => {
   const M4 = new THREE.Matrix4().compose(V(pos), new THREE.Quaternion().setFromEuler(new THREE.Euler(rot[0] * G, rot[1] * G, rot[2] * G, "ZYX")), new THREE.Vector3(1, 1, 1)); if (izq) M4.premultiply(new THREE.Matrix4().makeScale(1, 1, -1)); 

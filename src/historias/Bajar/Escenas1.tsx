@@ -24,7 +24,7 @@ export const DosManos: React.FC<P> = ({ pal }) => {
 /** «Ha abierto de más. Y la de abajo iba floja»: la causa, a cámara lenta. */
 export const Fallo: React.FC<P> = ({ d, pal }) => {
   const f = useCurrentFrame(), fO = pal("abierto") ?? 6, fM = pal("más") ?? 27, fB = pal("abajo") ?? 55, fF = pal("floja") ?? 75;
-  const c = cam3(cam3(CM, { pos: [4.2, 1.1, 10.6], mira: [.66, -.4, 0] }, sv(tr(f, 0, 24))), { pos: [3.4, -1.3, 5.6], mira: [.62, -2.0, 0] }, sv(tr(f, fB - 6, fB + 14)) * (1 + .05 * tr(f, fB + 14, d)));
+  const c = cam3(cam3(CM, { pos: [4.2, 1.1, 10.6], mira: [.66, -.4, 0] }, sv(tr(f, 0, 24))), { pos: [3.7, -1.3, 6.3], mira: [.86, -2.0, 0] }, sv(tr(f, fB - 6, fB + 14)) * (1 + .05 * tr(f, fB + 14, d)));
   const k = sv(tr(f, fO, fM + 2)), m = L(1, 2, k), fr = L(1, .22, sv(tr(f, fB, fF + 4))), dos = tr(f, fB - 4, fB + 5);
   return <><Fondo x={-f * .3} y={-160 * sv(tr(f, fB - 6, fB + 14))} s={1 + .3 * sv(tr(f, fB - 6, fB + 14))} apaga={.38 * dos} /><Manos o={{ cam: c, morro: m, freno: fr, fase: pasa(f, [[0, 1.6], [fO, 1.6], [fM, 5], [fF, 11]]), foco: "freno", fk: dos }} />
     <Capa>{f < fB - 2 && <><Flecha x={proy([1.75, -.2, 0], c).x} y={proy([1.75, -.2, 0], c).y} a={-90} largo={300} k={k} c={RO} /></>}{[[400, 600], [1330, 1900]].map(([y0, y1]) => <Rayas key={y0} f={f} k={tr(f, fB, fF)} x={proy([1.1, y0 < 900 ? -1.1 : -2.9, 0], c).x} y0={y0} y1={y1} an={80} />)}{f > fF - 4 && <Placa x={420} y={1500} t="FLOJA" col={RO} tinta="#fff" k={tr(f, fF - 2, fF + 6)} />}</Capa></>;

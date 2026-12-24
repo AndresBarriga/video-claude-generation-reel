@@ -3,9 +3,11 @@ import React from "react";
 import { fuenteTitulo } from "../../tema";
 import type { Cam as Cam3 } from "./Manos";
 import type { Cam, K, V } from "./sala";
-export { cl, Flecha, L, rebote, sv, Titular, tr } from "../Friend/comun";
-import { cl, L, rebote, sv } from "../Friend/comun";
-export type P = { e: any; d: number; pal: (w: string) => number | undefined };
+export { cl, L, rebote, sv, Titular, tr } from "../Friend/comun";
+import { cl, Flecha as Fl, L, rebote, sv } from "../Friend/comun";
+/** La flecha, sin el puntito que deja cuando todavía no ha empezado a crecer. */
+export const Flecha: typeof Fl = (p) => ((p as any).k ?? 1) < .08 ? null : <Fl {...(p as any)} />;
+export type P = { e: any; d: number; dT?: number; pal: (w: string) => number | undefined };
 export const T = "#141B26", AM = "#FFC83D", RO = "#FF5A3C", VE = "#35B06A";
 /** Plano desde arriba (cerca de ella, con el suelo debajo) y plano general. */
 export const alta = (h: number, z = 0): Cam => ({ pos: [1.35 + .2 * z, h + 1.45 + .1 * z, 2.05 + .3 * z], mira: [-.04, h - .16, .62], f: 960 });
@@ -19,7 +21,7 @@ export const cam3 = (a: Cam3, b: Cam3, t: number): Cam3 => ({ pos: a.pos.map((v,
 export const pasa = (f: number, v: [number, number][]) => { let s = 0; for (let i = 0; i < f; i++) { let j = v.length - 1; while (j > 0 && v[j][0] > i) j--; const [a, va] = v[j], n = v[j + 1]; s += (n ? L(va, n[1], cl((i - a) / Math.max(1, n[0] - a))) : va) / 30; } return s; };
 export const Capa: React.FC<{ children: React.ReactNode }> = ({ children }) => <svg viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>{children}</svg>;
 /** Rótulo en placa. k = entrada (0–1, con rebote). */
-export const Placa: React.FC<{ x: number; y: number; t: string; k?: number; col?: string; tam?: number; tinta?: string }> = ({ x, y, t, k = 1, col = AM, tam = 92, tinta = T }) => { const w = t.length * tam * .6 + 56; return k <= .01 ? null : <g transform={`translate(${x} ${y}) scale(${.5 + .5 * rebote(k)})`} opacity={cl(k * 3)}><rect x={-w / 2} y={-tam * .72} width={w} height={tam * 1.44} rx={tam * .34} fill={col} stroke={T} strokeWidth={12} /><text y={tam * .36} textAnchor="middle" fontFamily={fuenteTitulo} fontWeight={800} fontSize={tam} fill={tinta}>{t}</text></g>; };
+export const Placa: React.FC<{ x: number; y: number; t: string; k?: number; col?: string; tam?: number; tinta?: string }> = ({ x, y, t, k = 1, col = AM, tam = 92, tinta = T }) => { const w = t.length * tam * (/\d/.test(t) ? .6 : .66) + 56; return k <= .01 ? null : <g transform={`translate(${x} ${y}) scale(${.5 + .5 * rebote(k)})`} opacity={cl(k * 3)}><rect x={-w / 2} y={-tam * .72} width={w} height={tam * 1.44} rx={tam * .34} fill={col} stroke={T} strokeWidth={12} /><text y={tam * .36} textAnchor="middle" fontFamily={fuenteTitulo} fontWeight={800} fontSize={tam} fill={tinta}>{t}</text></g>; };
 /** Metros que quedan, pegados a la regla. */
 export const Metros: React.FC<{ c: K; m: number; k?: number; t?: string }> = ({ c, m, k = 1, t }) => { const p = c.p([-1.02, Math.max(.45, m), .02]); return <Placa x={Math.max(150, p.x - 130)} y={p.y} t={t ?? `${Math.max(0, Math.round(m))} m`} k={k} tam={80} />; };
 /** Cronómetro de un segundo. */

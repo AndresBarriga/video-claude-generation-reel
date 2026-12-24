@@ -1,6 +1,6 @@
 # E137 · Los últimos cinco metros
 
-**Estado: arranque A aprobado; borrador sin voz enseñado el 23-dic; falta el OK de Andrés (puerta 2) y la voz de Danny.** Hoja: `arranques.png`.
+**Estado: arranque A aprobado; segundo borrador sin voz (24-dic); falta el OK de Andrés (puerta 2) y la voz de Danny.** Hoja: `arranques.png`.
 
 OK de Andrés (puerta 1): 2026-12-23 (arranque A)
 
@@ -83,6 +83,8 @@ Comprobó en las fuentes las cifras del informe, Petzl y Mammut.
 Skip 26–34 % · seguidores 1,5–4 por 1.000 vistas.
 
 ## Decisiones de Andrés
+- 24-dic 09:04: **sigue el tubo** («se entendía mejor») y **nota en pantalla** con el reparto: tubo 9 de 12, GriGri o Neox 2, nudo 1, con «el informe no dice cuánto se usa cada aparato» debajo. El plano de los doce cayendo se queda («está chulo»). Las manos del GriGri, rehechas («son horribles, ponle más esfuerzo»).
+- 24-dic 08:57: el borrador «está bien»; duda si hace falta 3D en todo. Mezcla acordada: primeros planos en 3D solo cuando la mano hace algo; el resto, el rocódromo.
 - 23-dic 16:42: forma `cuenta-atras`; una sola causa que se ve ocurrir, sin lista de consejos; no culpar al GriGri; no enseñar la caída hecha al principio; no repetir E85 ni E101; el envío es a quien te baja. La voz de Danny la pasa él. Sin escenas hasta su OK.
 - 23-dic 17:10: **OK al arranque A.** «Ten cuidado con que los aparatos de belay, manos y todo eso estén BIEN hechos y se entiendan muy bien, es lo más importante; tenemos dibujos del GriGri en el repo».
 - 23-dic 17:00: se sube con bundle (su GitHub no está conectado).
@@ -93,6 +95,8 @@ Skip 26–34 % · seguidores 1,5–4 por 1.000 vistas.
   - *Tubo asistido:* manual del Smart 2.0, figuras 2 y 6. La cuerda entra por arriba, da la vuelta al mosquetón y la de freno **sale por encima del morro y cuelga por delante**; el pulgar empuja en la muesca de debajo y los otros cuatro dedos rodean la cuerda; la otra mano, más abajo. En la hoja de la puerta 1 estaba mal (salía por el centro).
   - *GriGri:* lámina de Petzl «Lowering» y el dibujo del repo (`Freno/grigri.ts`: placas plateadas, palanca negra). La izquierda tira de la palanca hacia quien asegura; la derecha, en la cuerda de freno, que sube por delante y entra por arriba.
   - *Nudo (HMS):* al bajar, los dos cabos lo más paralelos posible y la mano de freno lejos del mosquetón (Club Alpino Suizo y Jugend+Sport, «Bergsporttechnik»). Por eso la mano está arriba.
+- **Manos:** `agarre()` (en `motor3d.ts`) cierra cada dedo alrededor del mango hasta tocarlo; `empuna()` coloca la mano sobre una palanca o una cuerda en cualquier ángulo. Usar esto, no ángulos a mano.
+- «FLOJA» y «CERRADA» comparten encuadre a propósito: se comparan.
 - `morro` 0 = bloqueado · 1 = horizontal (bajar normal) · 2 = abierto de más · `freno` 0 = floja, 1 = cerrada · `foco` enciende una mano.
 - El tubo es genérico: sin marca ni forma copiada. **Evitar:** señalar un aparato; enseñar el golpe; decir que «se relajó»; una mano fuera de la cuerda en el gesto bueno.
 - **Sonido:** `sonido/` lleva la música de siempre y tres efectos propios (`zumbido` = cuerda que corre, `rebobina`, `tictac`).

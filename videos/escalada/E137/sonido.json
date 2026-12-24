@@ -357,30 +357,6 @@
    "volumen": 0.3
   },
   {
-   "nombre": "clic",
-   "inicio": {
-    "escena": "bien",
-    "palabra": "los"
-   },
-   "volumen": 0.4
-  },
-  {
-   "nombre": "clic",
-   "inicio": {
-    "escena": "bien",
-    "palabra": "manda"
-   },
-   "volumen": 0.45
-  },
-  {
-   "nombre": "clic",
-   "inicio": {
-    "escena": "bien",
-    "palabra": "mano:"
-   },
-   "volumen": 0.5
-  },
-  {
    "nombre": "roce",
    "inicio": {
     "escena": "bien",
@@ -503,6 +479,68 @@
     "mas": 0.35
    },
    "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "dato",
+    "palabra": "Con",
+    "mas": 0.6
+   },
+   "volumen": 0.45
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "dato",
+    "palabra": "Con",
+    "mas": 0.87
+   },
+   "volumen": 0.45
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "dato",
+    "palabra": "Con",
+    "mas": 1.13
+   },
+   "volumen": 0.45
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "bien",
+    "palabra": "misma"
+   },
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "bien",
+    "palabra": "que",
+    "mas": -0.15
+   },
+   "volumen": 0.3
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "bien",
+    "palabra": "cerrada,"
+   },
+   "volumen": 0.45,
+   "duracion": 0.7
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "bien",
+    "palabra": "dejando",
+    "mas": -0.1
+   },
+   "volumen": 0.28
   }
  ]
 }
