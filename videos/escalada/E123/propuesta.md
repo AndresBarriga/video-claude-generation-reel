@@ -177,20 +177,24 @@ Hoja rehecha (`HojaSemana`): bloques, paredes y camisetas distintas; lo único f
 pregunta: «¿cómo que el mismo grado?» → «¿qué hace ella?» · se_responde_s: 12 · envio: el que siempre va a lo que salga.
 
 ## v7 (24-dic, 09:46) — arranque B ELEGIDO por Andrés («esa comparación pica»). Falta su OK al guion (puerta 1).
-**Mensaje:** mismas horas; mejora quien cada día va a una cosa. **forma:** `comparacion` · **pregunta:** «¿y qué hace ella?» · **se_responde_s:** 10 (el principio) → 36 (la semana entera) · **envio:** la amiga (o el amigo) que ya te ha pasado.
+**Mensaje:** mismas horas; mejora quien cada día va a una cosa. **forma:** `comparacion` · **pregunta:** «¿y qué hace ella?» · **se_responde_s:** 10 (el principio) → 36 (la semana entera) · **envio:** quien va contigo «a lo que salga».
 
 | s (aprox.) | Voz | Se ve |
 |---|---|---|
-| 0–4 | Tu amiga empezó después que tú. Y ya te ha pasado. | Ella saca el paso, grande · él sentado mirando arriba · los dos |
-| 4–7 | Mismo roco. Mismos días. | Dos tiras L-X-V iguales |
+| 0–4 | Tu amiga empezó después que tú. Y ya te ha adelantado. | F0: los dos grandes, ella coge la última presa y él la mira sentado en la colchoneta · él cerca · ella cerca |
+| 4–7 | Mismo rocódromo. Mismos días. | Dos tiras L-X-V iguales |
 | 7–11 | Tú vas a lo que salga. Ella, cada día a una cosa. | Él cae riéndose en tres bloques distintos · la tira de ella se vacía |
 | 11–19 | El lunes, a moverse bien: de diez a catorce bloques que le salgan a la primera o a la segunda. | Ella, fluida; contador 1→14 |
-| 19–27 | El miércoles, a tope: cinco bloques muy duros, tres intentos a cada uno y dos minutos de descanso entre intentos. | Tablero a oscuras; 1/3, 2/3, 3/3 |
+| 19–27 | El miércoles, a tope: cinco bloques muy duros, tres intentos a cada uno y dos minutos de descanso entre intentos. | Rótulo «ANTES, CALIENTA»; tablero a oscuras; 1/3, 2/3, 3/3; «4 MIN ENTRE BLOQUES» |
 | 27–36 | El viernes, a aguantar: cuatro bloques seguidos, tres minutos de descanso, y así cuatro rondas. | Encadena; RONDA 1→4; rótulo «2–3 grados por debajo de tu tope» |
 | 36–39 | Y entre medias, descanso. Sí, el sofá también cuenta. | Ella en el sofá (voz ya grabada) |
 | 39–42 | ¿Llevas menos de un año escalando? Quédate con el día uno. | Tira: solo LUNES encendido (voz ya grabada) |
-| 42–49 | Escalar por divertirte está genial. Pero si quieres alcanzarla, guárdate su semana. Y mándaselo a quien ya te ha pasado. | «SEMANAS DESPUÉS»: él llega a la presa donde ella espera; choque de manos → F0 |
+| 42–49 | Escalar por divertirte está genial. Pero si quieres alcanzarla, guárdate su semana. Y mándaselo a quien siempre va a lo que salga. | «SEMANAS DESPUÉS»: él llega a la presa donde ella espera; choque de manos → F0 |
 
 En vías (muchos metros fáciles · 2–3 cerca del máximo, 10–15 min · dobles): lámina final y pie.
 Fuentes: las de v2 (Eterna Climb; Lattice/UKC). **Producción:** los días hay que redibujarlos con ella y el acabado nuevo; de lo hecho se aprovechan ritmo, tablero y dos frases de voz.
-**Predicción:** skip 25–32 %, confianza baja.
+**Predicción:** skip 28–36 %, confianza baja (el crítico pondría 30–38 %).
+**Entre días (sin voz):** 1 s de corte a él ese mismo día, a lo que salga. Antes del viernes prueba la presa del F0 y se cae: segundo gancho visual (s 27).
+**Pie:** «Si te duelen los dedos, ese día no.»
+**Crítico (24-dic):** F0 solo con ella → los dos (obligatorio, aplicado) · la lista de 25 s pierde la comparación → cortes a él (aplicado) · calentar y 4 min entre bloques (aplicado) · «pasado» → «adelantado» (aplicado).
+Hoja: `HojaSemanaElegida`.

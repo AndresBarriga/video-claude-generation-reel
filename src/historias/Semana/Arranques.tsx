@@ -76,9 +76,20 @@ export const FILAS: { n: string; d: string; f: F[] }[] = [
     { t: ["MIÉRCOLES"], col: AM, tam: 150, sub: "El miércoles, ese otro.", z: [620, 700, 1.5, -3], tira: LS(2), m: <Esc z={3}><Bloque t="estira" z={3} /><El t="estira" r={1} /></Esc> },
     { t: ["¿Y POR QUÉ", "NO MEJORO?"], col: RO, tam: 130, sub: "¿Y por qué no mejoro?", z: [540, 1210, 1.6], tira: LS(3), m: <Esc z={0}><Sentado x={530} r={2} nod={6} /></Esc> }] },
 ];
-export const HojaSemana: React.FC = () => <AbsoluteFill style={{ background: T, fontFamily: fuenteTitulo }}>
-  {FILAS.map((r, j) => <React.Fragment key={j}>
+const Hoja: React.FC<{ filas: typeof FILAS }> = ({ filas }) => <AbsoluteFill style={{ background: T, fontFamily: fuenteTitulo }}>
+  {filas.map((r, j) => <React.Fragment key={j}>
     <div style={{ position: "absolute", left: 24, top: 18 + j * 760, color: "#fff", fontSize: 46, fontWeight: 800 }}>{r.n} <span style={{ color: AM, fontSize: 34 }}>· {r.d}</span></div>
     {r.f.map((f, i) => <div key={i} style={{ position: "absolute", left: 24 + i * 384, top: 86 + j * 760, width: 368, height: 654, overflow: "hidden", borderRadius: 14 }}><div style={{ transform: "scale(.3407)", transformOrigin: "0 0" }}><Cuadro f={f} /></div><div style={{ position: "absolute", left: 10, top: 10, background: T, color: "#fff", fontSize: 24, padding: "2px 12px", borderRadius: 10 }}>{[0, 1, 2, 3, 5][i]} s</div></div>)}
   </React.Fragment>)}
 </AbsoluteFill>;
+
+export const HojaSemana: React.FC = () => <Hoja filas={FILAS} />;
+/** Fila B elegida por Andrés (24-dic 09:46), con el F0 corregido: los dos grandes en el mismo encuadre. */
+const Dos: React.FC<{ dy?: number; g?: Gesto }> = ({ dy = 330, g = "alivio" }) => <Esc z={0}><g transform={`translate(-40 ${dy})`}><Bloque t="ella" z={0} /><Ella g={g} /></g><Sentado x={850} mira={-82} nod={34} /></Esc>;
+const ELEGIDA: typeof FILAS = [{ n: "Empezó después que tú", d: "los dos desde el primer fotograma", f: [
+  { t: ["EMPEZÓ DESPUÉS", "QUE TÚ"], col: AM, tam: 124, sub: "Tu amiga empezó después", z: [690, 1085, 1.32], m: <Dos /> },
+  { t: ["EMPEZÓ DESPUÉS", "QUE TÚ"], col: AM, tam: 124, sub: "que tú.", z: [800, 1390, 1.75, 3], m: <Dos /> },
+  { t: ["Y YA TE HA", "ADELANTADO"], col: RO, tam: 132, sub: "Y ya te ha adelantado.", z: [520, 790, 1.75, -3], m: <Dos /> },
+  { ...FILAS[1].f[3], t: ["MISMO SITIO,", "MISMOS DÍAS"], sub: "Mismo rocódromo. Mismos días." },
+  { ...FILAS[1].f[4], sub: "Tú vas a lo que salga." }] }];
+export const HojaSemanaElegida: React.FC = () => <Hoja filas={ELEGIDA} />;

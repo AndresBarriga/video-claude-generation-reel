@@ -95,3 +95,4 @@ _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ign
 | 23-dic | E130 El friend | propuesta v1 | friend diminuto y cinta tapada: no se ve que cuelga | (oblig.) F0 colgada de verdad; gatillo solo sin carga → aplicadas |
 | 2026-12-24 | E142 Te faltan dos minutos | propuesta | F0: la mano que suelta compite con la fila 1–5 | Campus: menores de 18; regleta: sin soltarse, calentar, dolor |
 | 2026-12-24 | E143 Cinco, cuatro, tres | propuesta | F0 se lee como lista; el reto llega tarde | (oblig.) colgadas: margen, agarre sin arqueo completo, parar si duele → aplicadas |
+| 24-dic | E123 Tu semana (v7, arranque B) | propuesta v7 | F0 solo ella escalando; la comparación no se ve | (oblig.) F0 los dos grandes, rótulo entero, «adelantado» → aplicadas |
