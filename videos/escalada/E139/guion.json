@@ -12,13 +12,13 @@
  "f0_prueba": true,
  "fuentes": [
   "Kupfer et al. 1999, J Hand Surg Am 24(6):1249-1253: 44 dedos de cadáver, anillo de metal; amputación con 154 N de media (de 36 a 346 N); la fuerza máxima coincide con la rotura de la piel.",
-  "Jewett et al. 2021, J Hand Surg Am 46(11):1030.e1-1030.e5: silicona 53 N de media (99,9 N con el puño cerrado) y se rompe siempre el anillo; metal 495 N.",
+  "Jewett et al. 2021, J Hand Surg Am 46(11):1030.e1-1030.e5: anillo de metal, 495 N de media hasta romperse la piel o salirse el anillo.",
   "DAV, folleto Boulderschein y reglas de rocódromo: sin anillos, pueden engancharse en una presa."
  ],
  "bucles": {
   "L1": "¿Te quedas colgado o pierdes el dedo?",
   "L2": "¿Por qué tan poco, si de ese dedo te cuelgas?",
-  "L3": "¿Qué anillo sí?"
+  "L3": "¿Y qué hago con el anillo?"
  },
  "escenas": [
   {
@@ -63,21 +63,15 @@
   {
    "tipo": "texto",
    "visual": "fuera",
-   "texto": "Fuera antes de escalar.",
-   "claves": ["Fuera"]
-  },
-  {
-   "tipo": "texto",
-   "visual": "silicona",
-   "texto": "O de silicona: el anillo bueno es el que se rompe.",
-   "claves": ["silicona:", "rompe."],
-   "cambio": "se parte en el aire → colchoneta → la mano, entera",
+   "texto": "Por eso, escala siempre sin anillo.",
+   "claves": ["siempre", "sin", "anillo."],
+   "cambio": "el anillo, a la mochila → la mano desnuda en el cazo",
    "cierra": ["L3"]
   },
   {
    "tipo": "cierre",
    "visual": "cierre",
-   "texto": "Mándaselo a quien acaba de empezar y aún lleva anillo.",
+   "texto": "Mándaselo a quien acaba de empezar y aún lo lleva.",
    "claves": ["empezar"]
   }
  ],

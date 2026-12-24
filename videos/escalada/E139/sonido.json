@@ -505,8 +505,7 @@
    "nombre": "clic",
    "inicio": {
     "escena": "fuera",
-    "palabra": "Fuera",
-    "mas": 0.42
+    "mas": 0.43
    },
    "volumen": 0.55
   },
@@ -514,98 +513,45 @@
    "nombre": "cremallera",
    "inicio": {
     "escena": "fuera",
-    "palabra": "Fuera",
     "mas": 0.5
    },
    "volumen": 0.7,
-   "duracion": 0.72,
+   "duracion": 0.5,
    "fundido": [
     0.02,
     0.05
    ]
   },
   {
-   "nombre": "tintineo",
-   "inicio": {
-    "escena": "silicona",
-    "palabra": "silicona:",
-    "mas": -0.15
-   },
-   "volumen": 0.3,
-   "duracion": 0.6,
-   "fundido": [
-    0.01,
-    0.2
-   ]
-  },
-  {
-   "nombre": "clic",
-   "inicio": {
-    "escena": "silicona",
-    "palabra": "silicona:"
-   },
-   "volumen": 0.45
-  },
-  {
    "nombre": "zas",
    "inicio": {
-    "escena": "silicona",
-    "palabra": "el",
-    "mas": -0.1
+    "escena": "fuera",
+    "palabra": "siempre",
+    "mas": -0.08
    },
    "volumen": 0.4
   },
   {
-   "nombre": "golpe",
+   "nombre": "roce",
    "inicio": {
-    "escena": "silicona",
-    "palabra": "el",
-    "mas": 0.1
-   },
-   "volumen": 0.45,
-   "duracion": 0.6
-  },
-  {
-   "nombre": "crujido",
-   "inicio": {
-    "escena": "silicona",
-    "palabra": "bueno"
+    "escena": "fuera",
+    "palabra": "siempre",
+    "mas": 0.05
    },
    "volumen": 0.4,
-   "duracion": 1.2,
+   "duracion": 0.4,
    "fundido": [
-    0.1,
-    0.05
+    0.02,
+    0.1
    ]
-  },
-  {
-   "silencio": true,
-   "inicio": {
-    "escena": "silicona",
-    "palabra": "rompe.",
-    "mas": -0.24
-   },
-   "duracion": 0.18
-  },
-  {
-   "nombre": "chasquido",
-   "inicio": {
-    "escena": "silicona",
-    "palabra": "rompe.",
-    "mas": -0.06
-   },
-   "volumen": 0.7,
-   "duracion": 0.6,
-   "ignoraSilencio": true
   },
   {
    "nombre": "clic",
    "inicio": {
-    "escena": "silicona",
-    "palabra": "rompe.",
-    "mas": 0.2
+    "escena": "fuera",
+    "palabra": "anillo."
    },
-   "volumen": 0.45
+   "volumen": 0.5
   },
   {
    "nombre": "zas",

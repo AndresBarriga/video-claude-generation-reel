@@ -6,8 +6,8 @@ import { AMA, cl, CREMA, L, Mueve, rebote, sv, T, Tit, tr } from "./piezas";
 import { AMIGA, camara, Cuerpo, NOVATO, Roco, sum, type V } from "./mundo2d";
 import { DesdeElCanto, Lienzo } from "./planos";
 export const Cierre: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), w = (x: string, y: number) => pal(x) ?? y, y = w("aún", 74) - 2, an = w("anillo.", 94), fin = d - 15, dos = f >= y - 4;
-  const tit = <Tit l={dos ? ["Y AÚN LLEVA", "ANILLO"] : ["MÁNDASELO A QUIEN", "ACABA DE EMPEZAR"]} k={dos ? tr(f, y - 4, y + 3) : tr(f, 0, 6)} tam={dos ? 116 : 90} />;
+  const f = useCurrentFrame(), w = (x: string, y: number) => pal(x) ?? y, y = w("aún", 74) - 2, an = w("lleva.", 94), fin = d - 15, dos = f >= y - 4;
+  const tit = <Tit l={dos ? ["Y AÚN", "LO LLEVA"] : ["MÁNDASELO A QUIEN", "ACABA DE EMPEZAR"]} k={dos ? tr(f, y - 4, y + 3) : tr(f, 0, 6)} tam={dos ? 116 : 90} />;
   if (f >= fin) { const u = tr(f, fin, d - 1); return <><Mueve s={1 + 0.03 * u} ox={760} oy={740}><DesdeElCanto antes marca={0} g={u > 0.6 ? "miedo" : "normal"} pat={0.8 * u} osc={0.5 * u} /></Mueve>{tit}</>; }
   const z = sv(tr(f, y - 8, an - 4)), c = camara({ pos: [L(0, -0.05, z), L(1.72, 1.98, z), 5.3], mira: [L(0, -0.05, z), L(1.42, 1.72, z), 1.2], f: L(2100 + 3 * Math.min(f, y - 8), 2850, z) }), res = Math.sin(f / 9) * 0.006, h1: V = [-0.5, 1.24 + res, 1.2], h2: V = [0.52, 1.24 - res, 1.2], se = rebote(tr(f, 26, 36)), mira = tr(f, 34, 42), mD: V = [0.3, 0.34 + 0.02 * Math.sin(f / 5), 0.34], anP = c.p(sum(h1, sum(mD, [-0.022, 0.13, 0.01])));
   return <><Lienzo fondo={CREMA}><Roco c={c} ojo={[0, 1.7, 5.3]} sin={[9, 10, 11]} />

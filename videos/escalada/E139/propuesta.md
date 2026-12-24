@@ -1,6 +1,6 @@
 # E139 · El anillo (la mano se abre, el anillo no)
 
-**Estado: puerta 1 aprobada (23-dic; arranque y texto v3, 24-dic 09:45). Borrador sin voz v2, todo en 2D, enseñado el 24-dic: falta su OK (puerta 2).** Hoja vigente: `arranque-v2.jpg` (la primera, `arranques.jpg`).
+**Estado: puertas 1 y 2 aprobadas (borrador, 24-dic 10:23, con un cambio: sin silicona). Falta la voz de Danny, que manda él en mp3, y el OK del final (puerta 3).** Hoja vigente: `arranque-v2.jpg` (la primera, `arranques.jpg`).
 OK de Andrés (puerta 1): 2026-12-23 17:23 («Sí, hazlo»)
 
 ## Opinión
@@ -38,26 +38,25 @@ Tu dedo aguanta tu peso por los tendones; por la piel, no. El anillo tira de la 
 
 Se arreglan sus tres notas: (1) gancho con su propia pregunta y el cuerpo entero en juego; (2) se dice qué pasa: no te quedas colgado; (3) ningún plano se repite, y sin 3D.
 
-| s | Voz (104 palabras, ~36 s) | Pantalla | Técnica |
+| s | Voz (95 palabras, ~33 s) | Pantalla | Técnica |
 |---|---|---|---|
 | 0–5 | Se te engancha el anillo al caer. ¿Te quedas colgado… o pierdes el dedo? | Pegado a la pared, por encima de un cazo normal: la mano ya se ha abierto y solo queda dentro el anular, medio doblado, con la alianza trabada detrás del labio; su cara y el vacío → de perfil, el tirón, descolgado de la pared y con los pies al aire, su amiga debajo → el mismo cazo en corte: el anillo, por debajo del borde, topa con la cara interior → de frente, colgado, mirándose el dedo → la mano entera ante la cara | 2D |
 | 5–12 | En un laboratorio, con dieciséis kilos de media se perdió el dedo. En otro, cedió con cincuenta. Tú pesas más. | Ensayo con una mano de maniquí y discos; al decir «Tú», el que cuelga es él; la escala marca 16, 50 y «TÚ». Fuente desde que se nombra cada estudio (de 4 a 35 kg · ~50 kg hasta romperse la piel o salirse el anillo) | 2D |
 | 12–18 | Así que colgado no te quedas: o se sale el anillo, o se rompe la piel, o pierdes el dedo. | Cae a la colchoneta, «COLGADO» con una equis; tres fichas, una por palabra: anillo que se va, tirita, dedo vendado. Sin sangre | 2D |
 | 18–23 | Y eso que, colgado de una mano, ese dedo ya carga unos diecisiete. | De espaldas, colgado de una mano en la tabla de dedos → la mano desde arriba; 70 kg ÷ 4 dedos | 2D |
 | 23–27 | Pero ahí tiran los tendones. El anillo solo tira de la piel. | Rayos X dibujados, con el tendón encendido → el dedo en corte: el anillo quieto y la piel arrugándose | 2D |
-| 27–29 | Fuera antes de escalar. | La alianza, a la mochila; se cierra la cremallera | 2D (hecho) |
-| 29–32 | O de silicona: el anillo bueno es el que se rompe. | Cambia la alianza por una de silicona → el mismo enganche: se estira, se parte y la mano sale entera | 2D |
-| 32–36 | Mándaselo a quien acaba de empezar y aún lleva anillo. | A pie de pared, la amiga le señala el anillo; él lo mira → vuelve a agarrar el cazo → fotograma 0 | 2D |
+| 27–29,5 | Por eso, escala siempre sin anillo. | La alianza, a la mochila → la mano desnuda en el mismo cazo, contento; «SIN ANILLO» ✓ | 2D |
+| 29,5–33 | Mándaselo a quien acaba de empezar y aún lo lleva. | A pie de pared, la amiga le señala el anillo; él lo mira → vuelve a agarrar el cazo → fotograma 0 | 2D |
 
 - **Primera frase:** «Se te engancha el anillo», no «Te caes»: los arranques de caída están muy vistos (Andrés, 11-dic) y «Se te va el pie» es de E60.
 - **«Colgado no te quedas» es deducción**, no un dato: tu peso supera la fuerza de los dos ensayos. No hay casos publicados en escaladores.
 - **Prueba del F0:** ¿algo en juego? Sí, cuelga de un anillo sobre el vacío. ¿≤ 5 palabras clave? Sí. ¿Un desconocido lo entiende en el s 1? Sí. ¿F0 repetido? No.
-- **Silicona:** en Jewett 2021 se rompió siempre el anillo (5 kg con la mano abierta, 10 con el puño): va en la fuente, no en la voz.
+- **Silicona: fuera del vídeo y del pie** (Andrés, 24-dic): el consejo es escalar siempre sin anillo.
 
 ## Las 4 preguntas (v3)
 1. **Qué frena el dedo:** alguien cuelga del vacío por el anillo, y una pregunta que cualquiera se hace.
 2. **Segundo gancho:** s 18, ese dedo ya carga más que eso cada vez que te cuelgas de una mano. ¿Entonces por qué se pierde?
-3. **Qué retiene hasta el final:** la respuesta (s 12–18), el porqué (s 23–27) y qué anillo sí (s 29–32).
+3. **Qué retiene hasta el final:** la respuesta (s 12–18), el porqué (s 23–27) y qué hacer con el anillo (s 27–29).
 4. **Qué sabe ya la gente:** que «no se escala con anillos». No sabe qué pasa ni por qué.
 
 ## Prueba del fotograma 0 (v3)
@@ -98,7 +97,7 @@ Sin sonido: sí · algo en juego en el s 1: sí · siempre una pregunta abierta:
 En el vídeo no se dice ni se insinúa que pase a menudo escalando. Va en el pie.
 
 ## Pie (borrador)
-¿Escalas con anillo? El dedo que te sujeta no aguanta igual si el que tira es el anillo. Es una lesión rara y no hemos encontrado ningún caso publicado en una presa, pero los rocódromos alemanes piden quitárselo. Cifras: 16 kg de media en un estudio (de 4 a 35) y unos 50 en otro, con dedos de cadáver. Guárdalo: 1) fuera antes de calentar 2) a un bolsillo con cremallera, no a la bolsa de magnesio 3) si no te lo quitas, silicona fina.
+¿Escalas con anillo? El dedo que te sujeta no aguanta igual si el que tira es el anillo. Es una lesión rara y no hemos encontrado ningún caso publicado en una presa, pero los rocódromos alemanes piden quitárselo. Cifras: 16 kg de media en un estudio (de 4 a 35) y unos 50 en otro, con dedos de cadáver. Guárdalo: 1) fuera antes de calentar 2) a un bolsillo con cremallera, no a la bolsa de magnesio 3) siempre: también para calentar o para una sola vía.
 
 ## Predicción (7 días)
 Skip 30–40 % · seguidores 1–3 por 1.000 vistas. **No tenemos pruebas de que este tema funcione en escalada:** ni un vídeo nuestro ni uno del radar. La referencia más cercana es «Cuando caes, tu mano» (mano y lesión): skip 26 %, ~1,9 seguidores/1K. Se espera peor skip porque a quien no lleva anillo no le toca. Si pasa de 3/1K o baja del 28 %, el tema «lo que llevas puesto» merece otro vídeo.
@@ -128,6 +127,7 @@ Descartado: meter más las dos últimas falanges. Desde arriba el dedo parecía 
 - 24-dic 09:06: «Ok sí» a dibujar el gancho nuevo y el texto antes de rehacer; «igual tampoco 3D en todo si no aporta. 2D mejorado va bien».
 - 24-dic 09:25: el F0 «debería ser mejor, ahora se ve una presa falsa»; ¿cómo se engancha de verdad un anillo? «Seguro que no es un cazo con una extensión rara en forma de pinza». **Tampoco es el OK.** Rehecho con un cazo real.
 - 24-dic 09:45: **«Ok»** al arranque con el cazo real y al texto → rehacer el vídeo entero, sin voz. «Intenta no abusar del 3D, por favor, que se pierde un poco la identidad» → **cero 3D**, también en los rayos X; el cazo y las presas, en tonos planos, sin degradados.
+- 24-dic 10:23, sobre el borrador en 2D: **«Medio flojo, pero ok. Dame la voz y te mando mp3»** → OK de la puerta 2. «Recomendar un anillo de silicona no tiene sentido; para mí sería siempre: escala sin anillo» → fuera la silicona; el texto queda en 95 palabras.
 - La voz de Danny la pasa él (no pedirla por API).
 - Se trabaja en `video/E139`; a `main`, no.
 - 23-dic 16:57: «termina» = acabar la propuesta. **No es el OK de la puerta 1.**
@@ -136,7 +136,7 @@ Descartado: meter más las dos últimas falanges. Desde arriba el dedo parecía 
 
 ## Contexto para quien produzca
 - **Todo en 2D (Andrés, 24-dic): sin 3D, «que se pierde la identidad».** Tonos planos, sin degradados ni facetas en presas y manos. La versión en 3D del 23-dic se borró (está en el historial de la rama).
-- **Archivos** (`src/historias/Anillo/`): `mundo2d.tsx` = rocódromo, novato, amiga y manos proyectados con la cámara de Vertigo; `cazo.tsx` = el cazo por bandas, las presas del fondo y la mano (`cuelga` del anular, `agarra` el cazo o `"canto"` sobre una regleta); `planos.tsx` = los planos del gancho, animables; `Perfil.tsx` = el enganche en corte, también con silicona; una escena por archivo (`Gancho.tsx`, `Laboratorio.tsx`…) con `piezas.tsx` en común; `Bolsillo.tsx` = la mochila; `Hoja2.tsx` = la hoja del arranque.
+- **Archivos** (`src/historias/Anillo/`): `mundo2d.tsx` = rocódromo, novato, amiga y manos proyectados con la cámara de Vertigo; `cazo.tsx` = el cazo por bandas, las presas del fondo y la mano (`cuelga` del anular, `agarra` el cazo o `"canto"` sobre una regleta); `planos.tsx` = los planos del gancho, animables; `Perfil.tsx` = el enganche en corte; una escena por archivo (`Gancho.tsx`, `Laboratorio.tsx`…) con `piezas.tsx` en común; `Bolsillo.tsx` = la mochila; `Hoja2.tsx` = la hoja del arranque.
 - **Todo va anclado a palabras:** con la voz real se recoloca solo. Ojo con «te», «el» y «o», que se repiten: `pal()` da la primera.
 - **Probar planos:** `npx remotion still src/index.ts F0Anillo out/x.jpg --props='{"que":"canto|lado|perfil|frente|cerca","cams":[{…}]}'`.
 - **Sin presas inventadas.** El anillo se traba detrás del labio, con el dedo medio doblado dentro.

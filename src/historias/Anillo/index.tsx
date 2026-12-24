@@ -13,8 +13,7 @@ import { Gancho } from "./Gancho";
 import { Laboratorio } from "./Laboratorio";
 import { Piel } from "./Piel";
 import { Respuesta } from "./Respuesta";
-import { Silicona } from "./Silicona";
-const ESC: Record<string, React.FC<P>> = { gancho: Gancho, laboratorio: Laboratorio, respuesta: Respuesta, diecisiete: Diecisiete, piel: Piel, fuera: Fuera, silicona: Silicona, cierre: Cierre };
+const ESC: Record<string, React.FC<P>> = { gancho: Gancho, laboratorio: Laboratorio, respuesta: Respuesta, diecisiete: Diecisiete, piel: Piel, fuera: Fuera, cierre: Cierre };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-zñ0-9]/g, "");
 export const Anillo: React.FC<{ datos: Datos }> = ({ datos }) => {
   const { fps, durationInFrames } = useVideoConfig(), n = datos.escenas.length, ini1 = datos.escenas[1].inicio ?? 0, iniN = datos.escenas[n - 1].inicio ?? 1e9;
