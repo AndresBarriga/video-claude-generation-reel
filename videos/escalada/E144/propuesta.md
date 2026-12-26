@@ -1,6 +1,6 @@
 # E144 · La tocas y se te va (saltar a una presa y quedarse)
 
-**Estado: puerta 1 aprobada; borrador sin voz en marcha.**
+**Estado: borrador sin voz hecho (26-dic, 34 s). Falta el OK de Andrés (puerta 2) antes de pedir la voz.**
 OK de Andrés (puerta 1): 2026-12-26 (09:08, «sí, dale con ganas»: arranque A, guion v2 y plan visual del momento cero)
 
 ## Opinión
@@ -49,7 +49,13 @@ Sustituye a la curva de `clave.png`: parecía clase de física y él salta recto
 - **3D:** cámara, pared y magnesio, y el primer plano de la mano. Los personajes, el dibujo de la cuenta sobre el esqueleto de Claro, eres alto (`src/historias/Toca/Cero.tsx`). No pasar de perfil: de frente la cara sale mal.
 - **Una cosa cada vez:** contador y marcas mientras sube; solo el 0 en la congelación; rayas solo al comparar.
 - **Cifras (caída libre; 400 px = 1 m):** v = √(2·9,8·d): a 37 cm del punto más alto, 10 km/h; a 2 cm, 2; con 20 cm de sobra, 7 km/h y 0,2 s hasta el cero. Son del dibujo, no de un estudio.
-- Pendiente: en la hoja él lleva gorro y barba (los del rig); en el vídeo, como en el arranque A.
+- Él sale sin gorro, como en el arranque A (`sinGorro` en `Altos/Cuerpo3`).
+
+### Lo que cambió al animar (borrador 1)
+- **Gancho:** los dos llegan casi a la vez (en la hoja, ella esperaba agachada), porque la voz dice «los dos tocan la presa». Cámara lentísima y zoom hasta que a él se le va.
+- **Regla final:** «Agárrala antes del momento cero» se ve de perfil, con él haciéndolo bien y el contador de 7 a 0.
+- **Envío:** el amigo del gorro la roza y se cae dos veces; él lo mira colgado al lado. Los últimos 13 fotogramas enlazan con el F0.
+- **Sonido propio** (`sonidos.py`): tono que baja con la velocidad, corte de música en el cero y golpe grave.
 
 ## Las 4 preguntas
 Freno: alguien a punto de tocar y el titular que lo cuenta · segundo gancho: s 11, los dedos · hasta el final: falta ver si a él le sale · ya saben: que se resbala; no, qué cambia si saltas más.
@@ -84,6 +90,8 @@ Skip 29–36 % · guardados 10–20/1K · seguidores 1,5–3/1K (bloque; la refe
 - 26-dic 09:08 · OK al plan visual: «dale con ganas». Primero ver el momento cero en movimiento, luego el resto.
 
 ## Contexto para quien produzca
+- Escenas en `src/historias/Toca/`: `salto.ts` (física: 400 px = 1 m), `Cero.tsx` (pared que gira), `EscCero.tsx` (momento cero), `EscMano.tsx` (mano 3D). Los tiempos salen de las palabras: con la voz real se recolocan solos, menos la duración de `freno.wav` (1,87 s de «sube» a «presa»), que hay que ajustar.
+- `ahoraEl` lleva `pausa` de 0,6 s: el salto se oye sin voz.
 - Referencia: `radar/boldr.climbing-18136406185783219/` (fotogramas, voz, `gemini.json`).
 - Dibujo: `src/historias/Toca/sala.tsx` (pared, presas y 7 poses); personajes `Espalda` del kit con los colores de E142. 3D solo donde dice «Cómo se ve el momento cero».
 - **Vocabulario:** no usar «coger» (en gran parte de Latinoamérica es sexual, y el 55 % del público es de allí): agarrar, quedarse.

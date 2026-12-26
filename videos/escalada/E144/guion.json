@@ -72,7 +72,8 @@
    "texto": "Ahora él.",
    "cierra": [
     "L2"
-   ]
+   ],
+   "pausa": 0.6
   },
   {
    "tipo": "cierre",

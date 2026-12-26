@@ -1,24 +1,17 @@
 // E144 · el momento cero: el salto congelado y la cámara que lo rodea. Personajes de la cuenta (dibujo plano) sobre esqueleto en 3D (Altos/Cuerpo3).
 import React from "react";
-import { random } from "remotion";
 import type { Gesto } from "../Giro/Espalda";
 import { Agarre } from "../Altos/Pared3";
 import { Cuerpo3 } from "../Altos/Cuerpo3";
 import { camara, TALLA, type Pose } from "../Altos/esqueleto";
 import { GS, NA } from "../Altos/muro";
 import { Pared, META, SALE, PIE, SUELO } from "./sala";
-const v3 = (x: number, y: number, n: number) => ({ x, y, n }), N = 82;
+const ROPA = { el: { "--e-top": "#D8543F", "--e-topS": "#A53A2A", "--e-malla": "#39424F", "--e-mallaS": "#262D37", "--e-pelo": "#2A1D15", "--e-peloL": "#4B3527" }, ella: { "--e-top": "#E9B23C", "--e-topS": "#B98420", "--e-malla": "#2E5E63", "--e-mallaS": "#1E4347" } } as Record<string, React.CSSProperties>;
 /** Los dos con la misma talla: en este vídeo solo cambia cuánto suben. */
-export const Quien3: React.FC<{ q: "el" | "ella"; p: Pose; g?: Gesto; az?: number; x0?: number; sombra?: boolean; cae?: number; ropa?: string[] }> = ({ q, p, x0 = 540, ...o }) => {
+export const Quien3: React.FC<{ q: "el" | "ella"; p: Pose; g?: Gesto; az?: number; x0?: number; sombra?: boolean; cae?: number; /** el amigo del gorro */ amigo?: boolean }> = ({ q, p, x0 = 540, amigo, ...o }) => {
   const k = TALLA[q], pp: any = { ...p }; for (const c of ["cadera", "hombros", "manoD", "manoI", "pieD", "pieI"]) { const a = (p as any)[c]; pp[c] = { x: a.x * k, y: a.y * k, n: a.n * k }; }
-  return <g transform={`scale(${1 / k})`}><Cuerpo3 q={q} p={pp} x0={x0 * k} {...o} /></g>;
+  return <g transform={`scale(${1 / k})`}><Cuerpo3 q={q} p={pp} x0={x0 * k} estilo={amigo ? undefined : ROPA[q]} sinGorro={!amigo} {...o} /></g>;
 };
-/** En el aire: dy = px por debajo del punto más alto; justo = brazos a tope, solo las yemas. */
-export const vuela = (x: number, dy: number, o: Partial<Pose> = {}): Pose => ({ cadera: v3(x, 1000 + dy, 168), hombros: v3(x, 826 + dy, 128), giro: 0, mira: 90, nod: 24, manoD: v3(x + 56, META + 26 + dy, N), manoI: v3(x - 56, META + 26 + dy, N), agD: 0.1, agI: 0.1, pieD: v3(x + 58, 1318 + dy, 214), pieI: v3(x - 52, 1290 + dy, 236), pieGD: -24, pieGI: 24, talonD: 34, talonI: 34, codoD: v3(1, 0.4, 0.6), codoI: v3(-1, 0.4, 0.6), rodD: v3(0.5, -0.2, -1), rodI: v3(-0.5, -0.2, -1), ...o });
-/** Ella pasando la presa: cuerpo más alto, codos doblados, manos sobre el canto. */
-export const pasa = (x: number, sube = 0, cierra = 1): Pose => vuela(x, -96 - sube, { manoD: v3(x + 66, META + 4 - (cierra ? 0 : sube), N), manoI: v3(x - 66, META + 4 - (cierra ? 0 : sube), N), agD: cierra, agI: cierra });
-/** Magnesio parado en el aire alrededor de las manos (posiciones en 3D). */
-export const Motas: React.FC<{ x: number; az: number; x0: number; n?: number; y?: number }> = ({ x, az, x0, n = 46, y = META + 40 }) => { const C = camara(az, x0); return <g fill="#fff">{Array.from({ length: n }, (_, i) => { const a = random(`ma${i}`) * 6.28, r = 60 + random(`mr${i}`) * 230, p = { x: x + Math.cos(a) * r, n: N + 40 + Math.sin(a) * r * 0.8 }, s = 4 + random(`ms${i}`) * 11; return p.n < 8 ? null : <circle key={i} cx={C.x(p)} cy={y + (random(`my${i}`) - 0.42) * 420} r={s} opacity={0.5 + random(`mo${i}`) * 0.45} />; })}</g>; };
 /** Pared, presas del salto y sala, desde cualquier ángulo. az 0 = de espaldas, 90 = de perfil. */
 export const Esc: React.FC<{ az?: number; x0?: number; xs?: number[]; noche?: number; children?: React.ReactNode }> = ({ az = 0, x0 = 540, xs = [540], noche = 0, children }) => {
   const C = camara(az, x0), corte = 860, xc = C.x({ x: corte, n: 0 }), w = 64 * C.s, id = React.useId().replace(/:/g, ""), g = { az, x0 };
