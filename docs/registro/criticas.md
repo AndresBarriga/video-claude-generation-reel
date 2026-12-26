@@ -108,3 +108,4 @@ _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ign
 | 24-dic | E139 El anillo | F0 con cazo real | el dedo pasa por encima del cazo; no se ve por qué se engancha | (oblig.) dedo dentro del hueco y anillo tras el labio; 1 s de perfil → aplicadas |
 | 2026-12-23 | E136 La sexta chapa también es suelo | propuesta v1 | s 1 sin suelo a la vista, demasiada calma | (oblig.) sin «7 m» en el s 5; nada de cuerda floja hasta la 5.ª; «once caídas» y no «accidentes así»; la comba, con «si» → aplicadas |
 | 2026-12-23 | E138 Esto era un arnés | propuesta v1 | F0 sin vacío, pie puesto y sin época: no se ve el riesgo | (oblig.) F0 con caída visible y 1926; cuerda bien pasada por el mosquetón → aplicadas |
+| 2026-12-26 | E144 La tocas y se te va | propuesta v1 | — | en el s 0 no tocaba la presa que dice tocar; «agarra al pararte» contradecía Fuss y Niegl → «antes de caer» — aplicado |

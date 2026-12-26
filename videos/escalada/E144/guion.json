@@ -1,0 +1,83 @@
+{
+ "id": "E144",
+ "titulo": "La tocas y se te va",
+ "nicho": "escalada",
+ "forma": "comparacion",
+ "pregunta": "¿Qué hace ella que él no?",
+ "se_responde_s": 19,
+ "envio": "el amigo que siempre la roza y se cae",
+ "f0_prueba": true,
+ "plantilla": "Toca",
+ "tipo_publicacion": "normal",
+ "verificado": true,
+ "bucles": {
+  "L1": "¿Qué hace ella que él no?",
+  "L2": "¿Le saldrá a él?"
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "gancho",
+   "texto": "Los dos tocan la presa. A él se le va. Ella se queda.",
+   "abre": [
+    "L1"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "lento",
+   "texto": "Otra vez, más despacio."
+  },
+  {
+   "tipo": "texto",
+   "visual": "cero",
+   "texto": "Él sube, y se para justo en la presa. Es el momento cero: a partir de ahí, solo cae.",
+   "claves": [
+    "cero:"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "cae5",
+   "texto": "En una décima ya ha bajado cinco centímetros. Y eso lo frenan los dedos.",
+   "claves": [
+    "cinco"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "piernas",
+   "texto": "Ella empuja más con las piernas. Su momento cero queda por encima.",
+   "claves": [
+    "piernas."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "subiendo",
+   "texto": "Así que llega a la presa todavía subiendo. Y le da tiempo a cerrar la mano.",
+   "claves": [
+    "subiendo."
+   ],
+   "cierra": [
+    "L1"
+   ],
+   "abre": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "ahoraEl",
+   "texto": "Ahora él.",
+   "cierra": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "visual": "cierre",
+   "texto": "Salta más alto que la presa. Agárrala antes del momento cero. Y mándaselo a quien siempre la roza."
+  }
+ ]
+}
