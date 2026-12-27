@@ -109,3 +109,4 @@ _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ign
 | 2026-12-23 | E136 La sexta chapa también es suelo | propuesta v1 | s 1 sin suelo a la vista, demasiada calma | (oblig.) sin «7 m» en el s 5; nada de cuerda floja hasta la 5.ª; «once caídas» y no «accidentes así»; la comba, con «si» → aplicadas |
 | 2026-12-23 | E138 Esto era un arnés | propuesta v1 | F0 sin vacío, pie puesto y sin época: no se ve el riesgo | (oblig.) F0 con caída visible y 1926; cuerda bien pasada por el mosquetón → aplicadas |
 | 2026-12-26 | E144 La tocas y se te va | propuesta v1 | — | en el s 0 no tocaba la presa que dice tocar; «agarra al pararte» contradecía Fuss y Niegl → «antes de caer» — aplicado |
+| 2026-12-27 | E145 Le faltan cinco metros | propuesta v1 | — | «Cortó por donde no era» confunde; F0 con figura pequeña; (oblig.) s 33: 35 doblados no llegan solos, paso de nudo. Aplicado salvo F0 |

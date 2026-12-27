@@ -117,6 +117,7 @@ import { Croquis } from "./historias/Croquis";
 import { HojaAltos, HojaAltosElegido } from "./historias/Altos/Arranques";
 import { HojaRosca } from "./historias/Rosca/Arranques";
 import { HojaEtiqueta } from "./historias/Etiqueta/Arranques";
+import { HojaNavaja, StoryNavaja } from "./historias/Navaja/Arranques";
 import { FondoPanic, HojaPanic } from "./historias/Panic/Arranques";
 import { Rutina } from "./historias/Rutina";
 import { HojaRutina, HojaRutina2 } from "./historias/Rutina/Arranques";
@@ -154,6 +155,8 @@ export const Root: React.FC = () => (
   <Still id="HojaTornillo" component={HojaTornillo} width={1944} height={2300} />
   <Still id="PortadaPanic" component={PortadaPanic} width={1080} height={1920} />
   <Still id="FondoPanic" component={FondoPanic} width={1080} height={1920} defaultProps={{ n: "chapa" as const }} />
+  <Still id="HojaNavaja" component={HojaNavaja} width={1944} height={2300} defaultProps={{}} />
+  <Still id="StoryNavaja" component={StoryNavaja} width={1080} height={1920} defaultProps={{ n: 1 as 1 | 2 }} />
   <Still id="PanicPlano" component={HojaPanic} width={1080} height={1920} defaultProps={{ solo: 0 }} />
   <Still id="HojaPanic" component={HojaPanic} width={2584} height={2274} defaultProps={{}} />
   <Still id="EtiquetaPlano" component={HojaEtiqueta} width={1080} height={1920} defaultProps={{ solo: 0 }} />

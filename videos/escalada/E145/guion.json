@@ -1,0 +1,27 @@
+{
+ "id": "E145",
+ "titulo": "Le faltan cinco metros (¿por dónde cortas la cuerda?)",
+ "nicho": "escalada",
+ "plantilla": "Navaja",
+ "formato": "acertijo",
+ "verificado": false,
+ "forma": "reto",
+ "pregunta": "¿Por dónde había que cortar?",
+ "se_responde_s": 35,
+ "envio": "tu compañero de cuerda, a ver por dónde corta él",
+ "f0_prueba": true,
+ "fuentes": ["Aritmética propia: 15 + 35/2 = 32,5 m ≥ 30; quedan 35 m ≥ 30", "Alpinesavvy, Head scratcher: can you solve this rappel problem? (mismo acertijo con 100/80 m)", "docs/conocimiento/reuniones-descenso.md: cuerda doblada = más del doble de la distancia"],
+ "bucles": { "L1": "¿Por dónde había que cortar?", "L2": "¿Por qué cortar tu única cuerda?", "L3": "¿Llega esta vez?" },
+ "escenas": [
+  { "tipo": "gancho", "visual": "faltan", "texto": "Le faltan cinco metros. Y no hay más cuerda.", "claves": ["cinco", "cuerda."], "cambio": "colgado lejos del suelo → primer plano de la punta", "abre": ["L1"] },
+  { "tipo": "texto", "visual": "corto", "texto": "Tuvo que cortarla. Y cortó mal. ¿Por dónde cortas tú?", "claves": ["mal.", "tú?"], "cambio": "navaja → rebobina hasta arriba" },
+  { "tipo": "texto", "visual": "pared", "texto": "Sesenta metros de pared, una sola parada a la mitad… y cincuenta de cuerda.", "claves": ["Sesenta", "parada", "cincuenta"], "cambio": "la cámara baja por la pared; la cuerda cae y no toca el suelo", "abre": ["L2"] },
+  { "tipo": "texto", "visual": "doblada", "texto": "Para recuperarla tienes que bajar con ella doblada. Y doblada no llega ni a la parada.", "claves": ["doblada.", "parada."], "cambio": "la cuerda se dobla: 50 → 25, se queda 5 por encima" },
+  { "tipo": "texto", "visual": "corta", "texto": "Así que la cortas. Un trozo se queda atado arriba, con un lazo al final. El resto pasa doblado por ese lazo.", "claves": ["cortas.", "lazo", "doblado"], "cambio": "dos colores: azul fijo, naranja doblado", "cierra": ["L2"] },
+  { "tipo": "texto", "visual": "mitad", "texto": "Él cortó por la mitad. Llega a la parada, tira, la recupera… y ahora son veinticinco para bajar treinta.", "claves": ["mitad.", "veinticinco", "treinta."], "cambio": "baja, recupera, vuelve a bajar y se para: el fotograma 0" },
+  { "tipo": "texto", "visual": "piensa", "texto": "Última oportunidad: ¿cuántos metros dejas arriba?", "claves": ["Última", "arriba?"], "cambio": "rebobina; marcas de 5, 15, 25 y 35 en la cuerda", "abre": ["L3"], "pausa": 1.2 },
+  { "tipo": "texto", "visual": "quince", "texto": "Quince. Llegas a la parada, tiras y recuperas treinta y cinco. La atas ahí, sin doblar: treinta y cinco para bajar treinta.", "claves": ["Quince.", "recuperas", "treinta."], "cambio": "para en el lazo, pasa a las dos hebras, llega a la parada; ata y baja en un cabo hasta el suelo", "cierra": ["L1", "L3"] },
+  { "tipo": "texto", "visual": "aviso", "texto": "Es un acertijo, no un plan: en la pared de verdad, mide cada bajada antes de subir.", "claves": ["acertijo,", "mide"], "cambio": "en el suelo, sin cuerda, mira arriba; croquis con las distancias" },
+  { "tipo": "cierre", "visual": "cierre", "texto": "Mándaselo a tu compañero, a ver por dónde corta.", "claves": ["compañero,", "corta."], "cambio": "la navaja vuelve a la cuerda → fotograma 0" }
+ ]
+}
