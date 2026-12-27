@@ -6,7 +6,7 @@ import { Barra, Dominada, Vel } from "./piezas";
 import { Fondo, Tabla } from "../Cincuenta/sala";
 import { Cam, Colgado, EnCajon, SUELO, T, AM, RO, VE } from "../Cincuenta/comun";
 import { Lance, Muro } from "../Cincuenta/Plafon";
-type F = { t: string[]; col?: string; sub: string; z: [number, number, number]; m: React.ReactNode; n?: string; nc?: string; crono?: [string, number, string]; fila?: number };
+export type F = { t: string[]; col?: string; sub: string; z: [number, number, number]; m: React.ReactNode; n?: string; nc?: string; crono?: [string, number, string]; fila?: number };
 const Num: React.FC<{ n: string; c: string }> = ({ n, c }) => <div style={{ position: "absolute", right: 34, top: 1010, fontFamily: fuenteTitulo, fontWeight: 800, fontSize: n.length > 1 ? 330 : 470, lineHeight: 0.9, color: c, WebkitTextStroke: `34px ${T}`, paintOrder: "stroke fill" }}>{n}</div>;
 const Crono: React.FC<{ v: [string, number, string] }> = ({ v: [t, k, c] }) => <svg viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}><g transform="translate(850 1150)"><circle r={185} fill={T} stroke="#fff" strokeWidth={12} /><circle r={152} fill="none" stroke="#33404F" strokeWidth={26} /><circle r={152} fill="none" stroke={c} strokeWidth={26} strokeDasharray={`${k * 955} 1000`} transform="rotate(-90)" /><text textAnchor="middle" y={34} fontFamily={fuenteTitulo} fontWeight={800} fontSize={104} fill="#fff">{t}</text></g></svg>;
 /** 5 · 4 · 3 apilados: los tres trabajos de la sesión. */
@@ -56,7 +56,7 @@ const FILAS2: typeof FILAS = [
     { t: ["EL MISMO", "BLOQUE"], col: RO, sub: "El mismo bloque.", z: [600, 830, 1.3], n: "40", nc: RO, m: Cae },
     { t: ["¿MÁS", "INTENTOS?"], col: AM, sub: "¿Más intentos?", z: [610, 1290, 1.4], m: <><Fondo /><EnCajon x={440} f={5} q="ella" cara="dolor" cansa={1} /></> },
     { t: ["MÁS FUERZA"], col: VE, sub: "Más fuerza.", z: [620, 830, 1.4], m: Tira }, SESION] }];
-const Hoja: React.FC<{ filas: typeof FILAS }> = ({ filas }) => <AbsoluteFill style={{ background: T, fontFamily: fuenteTitulo }}>
+export const Hoja: React.FC<{ filas: typeof FILAS }> = ({ filas }) => <AbsoluteFill style={{ background: T, fontFamily: fuenteTitulo }}>
   {filas.map((r, j) => <React.Fragment key={j}>
     <div style={{ position: "absolute", left: 24, top: 18 + j * 760, color: "#fff", fontSize: 46, fontWeight: 800 }}>{r.n} <span style={{ color: AM, fontSize: 34 }}>· {r.d}</span></div>
     {r.f.map((f, i) => <div key={i} style={{ position: "absolute", left: 24 + i * 384, top: 86 + j * 760, width: 368, height: 654, overflow: "hidden", borderRadius: 14 }}><div style={{ transform: "scale(.3407)", transformOrigin: "0 0" }}><Cuadro f={f} /></div><div style={{ position: "absolute", left: 10, top: 10, background: T, color: "#fff", fontSize: 24, padding: "2px 12px", borderRadius: 10 }}>{[0, 1, 2, 3, 5][i]} s</div></div>)}

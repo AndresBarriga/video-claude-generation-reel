@@ -1,0 +1,78 @@
+# E146 · Este vídeo es tu cronómetro (test del bloqueo)
+
+**Estado: propuesta del 27-dic-2026, a la espera de que Andrés elija arranque y dé el OK de la puerta 1.** Hoja: `arranques.png`.
+
+## Opinión
+Sí. Los tres tests publicados trajeron el 44 % de los seguidores del 13 al 27-dic con el 25 % de las vistas (`docs/evidencia/muse-2026-12-27.md`). Este cambia de músculo y de mecánica: **el reloj del vídeo corre en tiempo real y sirve de cronómetro**, así que hay que guardarlo para usarlo.
+**Riesgo principal:** es casi un solo gesto durante 55 s. Se resuelve con cortes (cara, brazo, pared, estudio) sin que el reloj pare nunca.
+**Segundo riesgo:** que se lea como gimnasio. Por eso va el corte a la pared en el s 14.
+
+## Por qué se pararía
+- **¿Le importa?** Se mide a sí mismo y pica con el compañero.
+- **¿No lo sabe ya?** Casi nadie tiene un número con el que comparar su bloqueo.
+
+## Mensaje
+Aguantar con el brazo doblado es lo que haces al soltar la otra mano. Mídelo, apúntalo y repítelo en un mes. **Se reconoce en 1 s:** alguien arriba de la barra que no puede bajar.
+
+## Los 3 arranques
+| | Forma | Pregunta del s 2 | Se responde | Claridad | Curiosidad | En juego | Verdad |
+|---|---|---|---|---|---|---|---|
+| **A · Este vídeo es tu cronómetro** (recomendado) | `reto` | ¿Hasta dónde llego yo? | s 28 / 36 | 5 | 4 | 4 | 5 |
+| B · Se te abre el brazo | `misterio` | Si no son los dedos, ¿qué es? | s 14 | 4 | 5 | 4 | 4 |
+| C · Uno de los dos baja ya | `comparacion` | ¿Quién? | s 3 | 5 | 4 | 3 | 5 |
+
+- **Por qué A:** es lo único que no hemos hecho y convierte el vídeo en una herramienta.
+- **Por qué no B:** es el problema más vivido, pero el plano se parece al de «Veinte dominadas y ni un bloque» (7-ene). **Por qué no C:** contesta en el s 3.
+- **Envío:** al que presume de dominadas. **Sonido:** tictac suave desde el fotograma 0, respiración que se acelera, un toque en 28 y otro en 36.
+- **Los 4 fallos (A):** retraso: no · confusión: se ve la barra, el suelo y el cajón apartado · irrelevancia: no · desinterés: no.
+
+## Prueba del fotograma 0
+F0: una escaladora sostiene la barbilla por encima de la barra con el reloj a cero; se juega aguantar o bajar (orgullo).
+1. ¿Persona con algo en juego? **Sí.** 2. ¿Frase corta con orden? **Sí** («no bajes»). 3. ¿Lo entiende quien no escala en el s 1? **Sí.** 4. ¿F0 nuevo, sin críticas pendientes? **Sí.**
+
+## Guion (el texto exacto manda en `guion.json`)
+**El reloj de pantalla = el segundo real del vídeo, sin saltos.** Las frases de 28 y 36 caen en su segundo exacto.
+| s | Voz | Pantalla | Bucle |
+|---|---|---|---|
+| 0–2 | Barbilla arriba. Y no bajes. | Ella arriba, reloj en marcha | abre: ¿hasta dónde llego? |
+| 2–6 | Calienta y guárdalo: este vídeo es tu cronómetro. | Rótulo «PRIMERO CALIENTA»; los dos, con sus relojes y «¿hasta dónde llegas?» | abre: ¿quién baja primero? |
+| 6–13 | Sube con un cajón. Manos al ancho de los hombros, barbilla sin apoyar. Si duele, baja. | Tres detalles, uno por frase | |
+| 13–19 | En la pared lo haces cada vez que sueltas una mano: el otro brazo aguanta doblado. | Corte a la pared | ¿para qué sirve? |
+| 19–27 | Y ojo: en un estudio, en ellas esto iba casi tan ligado al grado como los dedos. En ellos, bastante menos. | Barras: ellos 0,76 / 0,49 · ellas 0,66 / 0,64 | |
+| 28 | Veintiocho: chicas, ya estáis en la zona media de la tabla. | Marca verde; a él le tiemblan los brazos | |
+| 36 | Treinta y seis: chicos, ahora. | Marca verde; él baja | cierra: quién |
+| 41–49 | ¿Sigues arriba? Chicas, desde cuarenta y cuatro, por encima. Chicos, desde cincuenta y cinco. | Ella sigue | cierra: hasta dónde |
+| 50–55 | Apunta tu tiempo y mándaselo al que presume de dominadas. | Ella baja; el reloj llega a 55 y vuelve a cero | |
+
+## Las 4 preguntas
+Qué frena el dedo: una orden y un reloj ya corriendo · segundo gancho: el estudio (s 19) y las marcas (28, 36) · qué retiene: llegar a tu marca y ver quién baja · qué sabe ya la gente: que cansa, no cuánto es normal.
+
+## Revisión sí/no
+Sin sonido: sí · algo en juego: sí · pregunta abierta hasta el s 28: sí · gancho cada 6–10 s: sí · un mensaje: sí · cumple lo prometido: sí · envío y guardado: sí · física y seguridad: sí · **parecido: ojo** con «Veinte dominadas» (7-ene, misma barra): otra sala, otro reparto y al menos una semana entre los dos.
+
+## Fuentes
+- **Tiempos:** Climbro (2023), zona media de su tabla: hombres 36–54 s, mujeres 28–43 s. Climbro **no dice** qué población hay detrás: en pantalla «tabla orientativa de Climbro», nunca «la media de los escaladores».
+- **Protocolo:** Baláš y Strejcová (2010): barra de 2,5 cm, manos al ancho de los hombros, barbilla sin tocar la barra; termina cuando baja de la barra.
+- **Ellas y ellos:** Baláš et al. (2012), 205 escaladores (136 hombres, 69 mujeres), cifras citadas en Frontiers 2024 (fspor.2024.1410636). Es relación con el grado, no causa. Leído a través del segundo estudio, no del original.
+- **Buscado sin éxito (27-dic):** los segundos por grado de Baláš y Strejcová; están en una figura que no se pudo abrir. Servirían también para «Test de dedos → grado».
+
+## Crítico (27-dic, aplicado)
+1. Obligatorio: el aviso de calentar llegaba en el s 11 → s 2. 2. Obligatorio: la frase del estudio no decía «grado» → lo dice. 3. Conviene: no se veía que cuelga → suelo, hueco y cajón. Forma: era `reto`, no `cuenta-atras`.
+
+## Predicción (7 días)
+Skip 33–39 % (los tests saltan más y convierten igual) · 2,5–3,5 seguidores/1K · guardados ≥ 25/1K. Si baja de 2 seguidores/1K, se replantea la línea de tests.
+
+## Decisiones de Andrés
+- 27-dic 14:35 · Trae el informe de Muse: «lo harías?». Claude propone el test del bloqueo.
+- 27-dic 16:19 · «Sí» a preparar la propuesta con 3 arranques. No es el OK de la puerta 1.
+
+## Contexto para quien produzca
+- Bocetos: `src/historias/Bloqueo/`. Reutiliza la figura de espaldas y la sala es nueva.
+- **Sin comprobar:** agarre con las palmas al frente. Mirarlo en el protocolo antes de decirlo o dibujarlo como regla; con las palmas hacia la cara se aguanta distinto.
+- Entre 28 y 36 hay 4–5 s sin voz: ahí crece el temblor de él.
+- El rocódromo tiene que verse cuanto antes (presas detrás de la barra) para que no parezca gimnasio.
+- La voz tiene que clavar 28 y 36: pedir esas frases sueltas y colocarlas; si no, el cronómetro miente.
+- El codo doblado del dibujo, cerrado de verdad (barbilla por encima, no a la altura).
+- Pie: cómo usarlo (sube con un cajón, dale al play y engánchate cuando el reloj pase por cero), tabla completa, «si te duele el codo o el hombro, para».
+- Comentario fijado: «Mi tiempo: __ s. ¿El tuyo?».
+- **Fecha:** 14–16 de enero. No pegado a «Los últimos cinco metros» (10-ene).
