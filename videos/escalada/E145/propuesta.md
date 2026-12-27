@@ -86,6 +86,7 @@ Skip 28–35 % · envíos altos para la cuenta · seguidores 60–180. Más come
 - 27-dic 09:30 · Lo ve; quiere que sea original, que la gente se involucre y cuidado con el gancho. Abierto a más de un acertijo.
 - 27-dic 09:39 · «Por dónde cortas» no se entendía de entrada; luego aclara que estaba medio dormido y sin leer. Se mantiene el gancho sin cuentas.
 - 27-dic 09:42 · «Sí, lo entiendo, puedes probar a hacerlo»: OK a preparar propuesta, story y arranques. No es el OK de la puerta 1.
+- 27-dic 14:35 · «Déjalo apuntado»: aparcado, sin arranque elegido.
 
 ## Contexto para quien produzca
 - Bocetos: `src/historias/Navaja/` (`HojaNavaja`, `StoryNavaja`). El personaje lleva la manga y la piel de la mano de primer plano de «¿Esto es trampa?».
