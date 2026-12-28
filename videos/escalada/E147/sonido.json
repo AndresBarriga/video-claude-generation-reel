@@ -1,0 +1,375 @@
+{
+ "bajoVoz": 0.3,
+ "efectos": [
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "cierre",
+    "final": true
+   },
+   "volumen": 0.1,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.6
+   ]
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "gancho"
+   },
+   "volumen": 0.6,
+   "duracion": 0.45
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "ella"
+   },
+   "volumen": 0.55,
+   "duracion": 0.45
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "ninguno."
+   },
+   "volumen": 0.4,
+   "duracion": 0.4
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "gancho",
+    "palabra": "Los"
+   },
+   "volumen": 0.4,
+   "duracion": 0.3
+  },
+  {
+   "nombre": "palma",
+   "inicio": {
+    "escena": "pista",
+    "palabra": "fáciles:"
+   },
+   "volumen": 0.5,
+   "duracion": 0.28
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "pista",
+    "palabra": "blanco."
+   },
+   "volumen": 0.4,
+   "duracion": 0.3
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "pista",
+    "palabra": "Los",
+    "mas": -0.1
+   },
+   "volumen": 0.45,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "pista",
+    "palabra": "negro."
+   },
+   "volumen": 0.45,
+   "duracion": 0.6
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "goma",
+    "palabra": "goma"
+   },
+   "volumen": 0.6,
+   "duracion": 0.45
+  },
+  {
+   "nombre": "tic",
+   "inicio": {
+    "escena": "goma",
+    "palabra": "Donde"
+   },
+   "volumen": 0.4,
+   "duracion": 0.05
+  },
+  {
+   "nombre": "tic",
+   "inicio": {
+    "escena": "goma",
+    "palabra": "Donde",
+    "mas": 0.27
+   },
+   "volumen": 0.4,
+   "duracion": 0.05
+  },
+  {
+   "nombre": "tic",
+   "inicio": {
+    "escena": "goma",
+    "palabra": "Donde",
+    "mas": 0.54
+   },
+   "volumen": 0.4,
+   "duracion": 0.05
+  },
+  {
+   "nombre": "tic",
+   "inicio": {
+    "escena": "goma",
+    "palabra": "Donde",
+    "mas": 0.81
+   },
+   "volumen": 0.4,
+   "duracion": 0.05
+  },
+  {
+   "nombre": "tic",
+   "inicio": {
+    "escena": "goma",
+    "palabra": "Donde",
+    "mas": 1.08
+   },
+   "volumen": 0.4,
+   "duracion": 0.05
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "goma",
+    "palabra": "pisado."
+   },
+   "volumen": 0.6,
+   "duracion": 0.45
+  },
+  {
+   "nombre": "palma",
+   "inicio": {
+    "escena": "encima",
+    "mas": 0.12
+   },
+   "volumen": 0.7,
+   "duracion": 0.28
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "debajo",
+    "mas": 0.2
+   },
+   "volumen": 0.55,
+   "duracion": 0.45
+  },
+  {
+   "nombre": "palma",
+   "inicio": {
+    "escena": "debajo",
+    "palabra": "engancha",
+    "mas": 0.2
+   },
+   "volumen": 0.5,
+   "duracion": 0.28
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "lado",
+    "mas": 0.2
+   },
+   "volumen": 0.55,
+   "duracion": 0.45
+  },
+  {
+   "nombre": "palma",
+   "inicio": {
+    "escena": "lado",
+    "palabra": "prueba",
+    "mas": 0.15
+   },
+   "volumen": 0.5,
+   "duracion": 0.28
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "pared",
+    "palabra": "aprieta"
+   },
+   "volumen": 0.7,
+   "duracion": 0.45
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "roca",
+    "mas": -0.05
+   },
+   "volumen": 0.5,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "roca",
+    "palabra": "pequeños",
+    "mas": -0.1
+   },
+   "volumen": 0.35,
+   "duracion": 0.5
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "cuatro",
+    "mas": -0.15
+   },
+   "duracion": 0.4
+  },
+  {
+   "nombre": "bien",
+   "inicio": {
+    "escena": "cuatro",
+    "palabra": "Uno.",
+    "mas": -0.03
+   },
+   "volumen": 0.32,
+   "duracion": 0.5,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "bien",
+   "inicio": {
+    "escena": "cuatro",
+    "palabra": "Dos.",
+    "mas": -0.03
+   },
+   "volumen": 0.32,
+   "duracion": 0.5,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "bien",
+   "inicio": {
+    "escena": "cuatro",
+    "palabra": "Tres.",
+    "mas": -0.03
+   },
+   "volumen": 0.32,
+   "duracion": 0.5,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "bien",
+   "inicio": {
+    "escena": "cuatro",
+    "palabra": "cuatro.",
+    "mas": -0.03
+   },
+   "volumen": 0.32,
+   "duracion": 0.5,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "palma",
+   "inicio": {
+    "escena": "cuatro",
+    "palabra": "Dos.",
+    "mas": 0.1
+   },
+   "volumen": 0.4,
+   "duracion": 0.28
+  },
+  {
+   "nombre": "palma",
+   "inicio": {
+    "escena": "cuatro",
+    "palabra": "cuatro.",
+    "mas": 0.25
+   },
+   "volumen": 0.4,
+   "duracion": 0.28
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "engana",
+    "palabra": "cayó",
+    "mas": -0.1
+   },
+   "volumen": 0.8,
+   "duracion": 0.45
+  },
+  {
+   "nombre": "caeaire",
+   "inicio": {
+    "escena": "engana",
+    "palabra": "cayó",
+    "mas": 0.05
+   },
+   "volumen": 0.5,
+   "duracion": 0.6
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "engana",
+    "palabra": "también",
+    "mas": 0.1
+   },
+   "volumen": 0.7,
+   "duracion": 0.8
+  },
+  {
+   "nombre": "bien",
+   "inicio": {
+    "escena": "engana",
+    "palabra": "otra.",
+    "mas": -0.05
+   },
+   "volumen": 0.3,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "blanco,"
+   },
+   "volumen": 0.4,
+   "duracion": 0.3
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "negro,"
+   },
+   "volumen": 0.4,
+   "duracion": 0.3
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "Mándaselo",
+    "mas": -0.1
+   },
+   "volumen": 0.4,
+   "duracion": 0.5
+  }
+ ]
+}
