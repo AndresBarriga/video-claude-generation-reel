@@ -18,6 +18,6 @@
   { "nombre": "golpe", "inicio": { "escena": "verde", "palabra": "tres" }, "duracion": 0.6, "volumen": 0.5 },
   { "nombre": "clic", "inicio": { "escena": "descanso", "palabra": "cinco" }, "duracion": 0.3, "volumen": 0.5 },
   { "nombre": "chasquido", "inicio": { "escena": "cierre", "mas": 0.55 }, "duracion": 0.5, "volumen": 0.5 },
-  { "nombre": "clic", "inicio": { "escena": "cierre", "palabra": "a" }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "clic", "inicio": { "escena": "cierre", "palabra": "ver" }, "duracion": 0.3, "volumen": 0.5 },
   { "nombre": "zas", "inicio": { "escena": "cierre", "final": true, "mas": -0.24 }, "duracion": 0.24, "volumen": 0.5 }
 ] }

@@ -9,7 +9,7 @@
  "forma": "misterio",
  "pregunta": "¿Por qué se me abre el brazo, y cuánto debería aguantar?",
  "se_responde_s": 10,
- "envio": "el compañero que presume de dominadas",
+ "envio": "tu compañero, a ver quién aguanta más arriba",
  "f0_prueba": true,
  "fuentes": [
   "Climbro 2023 (tabla de bloqueo): menos de 20 s = los dos tramos más bajos de siete, en ambos sexos; el corte es nuestro",
@@ -104,13 +104,13 @@
   {
    "tipo": "cierre",
    "visual": "cierre",
-   "texto": "Repite la prueba en un mes. Y mándaselo al que presume de dominadas, a ver cuánto aguanta arriba.",
+   "texto": "Repite la prueba en un mes. Y mándaselo a tu compañero, a ver quién aguanta más arriba.",
    "claves": [
     "mes.",
-    "dominadas,",
+    "compañero,",
     "arriba."
    ],
-   "cambio": "vuelve al desplome: el brazo aguanta y la mano llega",
+   "cambio": "el brazo aguanta y llega a la presa → los dos en la barra, él empieza a ceder",
    "cierra": [
     "L3"
    ]

@@ -53,10 +53,11 @@ export const EscVerde: React.FC<P> = ({ pal, d }) => {
 const Sentado: React.FC<{ x: number; a: Aspecto; f: number; mira: 1 | -1 }> = ({ x, a, f, mira }) => { const r = Math.sin(f * 0.22) * 2; return <g><rect x={x - 125} y={PISO - 142} width={250} height={166} rx={16} fill="#D8A35E" /><path d={`M${x - 110} ${PISO - 132} h220`} stroke="#FFE0AE" strokeWidth={8} strokeLinecap="round" /><rect x={x - 45} y={PISO - 88} width={90} height={28} rx={14} fill="#5A3618" /><Escalador x={x} y={PISO - 172} s={2.1} quien="joe" mira={mira} aspecto={a} pies="#E2533F" cara="alivio" angulos={{ torso: 8 + r, cabeza: 6 - r, brazoA: [28, 58], brazoB: [20, 50], piernaA: [88, 4], piernaB: [78, -8] }} /></g>; };
 export const EscDescanso: React.FC<P> = ({ d }) => { const f = useCurrentFrame(); return <><Bar z={1.16} cy={1060}><Sentado x={215} a={EL} f={f} mira={1} /><Sentado x={865} a={ELLA} f={f + 9} mira={-1} /></Bar><Capa><g transform={`translate(540 920) scale(${pop(f + 2)})`}><Crono x={0} y={0} t="5:00" k={c01(f / (d * 0.75))} c={AM} r={185} /></g></Capa></>; };
 export const EscCierre: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), me = pal("un") ?? 29, y = (pal("Y") ?? 39) - 1, av = pal("a") ?? 114, ag = pal("aguanta") ?? 131;
+  const f = useCurrentFrame(), me = pal("un") ?? 29, y = (pal("Y") ?? 39) - 1, av = pal("ver") ?? 98, ag = pal("aguanta") ?? 131;
   if (f >= d - 6) return <Gancho f={0} a={72} />;
   if (f < y) return <><Svg><Cam cx={570} cy={1010} z={1.3 + 0.001 * f}><Desplome abre={0} mano={suave(f, 6, 18)} llega={suave(f, 6, 18)} /></Cam></Svg><Pildora t="EN UN MES" y={1500} k={f - me + 8} c={VE} tinta={T} s={96} /></>;
-  const k = f - y, quieto = f >= av, t = quieto ? 1 - 0.75 * suave(f, d - 26, d - 10) : 0.5 - 0.5 * Math.cos((k / ((av - y) / 3.5)) * 2 * Math.PI);
-  return <><Bar z={quieto ? 1.24 + 0.24 * suave(f, av, av + 10) : 1.24} cy={quieto ? lerp(800, 760, suave(f, av, av + 10)) : 800}><Figura q="el" t={t} g={quieto ? (f > ag + 6 ? "miedo" : "esfuerzo") : "alivio"} tb={quieto ? tiembla(f, 2 + 5 * suave(f, av, d - 20)) : 0} /></Bar>
-    {quieto && <Reloj n={interpolate(f, [av + 2, d - 14], [0, 13], cl)} de={20} c={f > d - 26 ? RO : AM} />}</>;
+  // los dos con los pies en el cajón; en «a ver» los levantan a la vez y él cede el primero
+  const sube = suave(f, av, av + 8), cede = suave(f, ag + 6, d - 9);
+  return <><Bar v={1} z={1.06 + 0.0006 * (f - y)} cy={870}><Cajon x={285} /><Cajon x={795} /><Figura q="el" x={285} t={1 - 0.16 * cede} caja={1 - sube} tb={f > ag ? tiembla(f, 5) : 0} rayas={false} g={f < av - 2 ? "normal" : "esfuerzo"} /><Figura q="ella" x={795} t={1} caja={1 - sube} g={f < av - 2 ? "normal" : f > ag + 12 ? "alivio" : "esfuerzo"} /></Bar>
+    {f >= av - 2 && <Reloj n={interpolate(f, [av + 4, d - 8], [0, 31], cl)} de={40} c={AM} x={540} y={1180} r={118} />}</>;
 };

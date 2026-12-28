@@ -16,10 +16,10 @@ Repite la prueba en un mes 👇
 Mi tiempo arriba: __ s. ¿El tuyo? 👇
 
 ## Producción
-- Voz de Danny generada por Andrés (28-dic), montada directamente, sin borrador mudo previo. Whisper 98/100 palabras. 34,4 s.
+- Voz de Danny generada por Andrés (28-dic), montada directamente, sin borrador mudo previo. 
 - Relojes acelerados: no son tiempo real y no se dice que lo sean.
 - Revisor (28-dic): 3 obligatorios corregidos (repeticiones con salto y bajada brusca, parada de la mitad demasiado corta, gancho quieto) y también arnés sin cuerda, reloj 5:00 y contador de dominadas.
-- **Abierto:** el cierre es casi el mismo que el de «Veinte dominadas» (7-ene).
+- Cierre cambiado (28-dic, 15:03): Andrés graba solo la última frase para no repetir la de «Veinte dominadas» (7-ene); empalmada en la pausa tras «en un mes». Original en `voz-danny-v1.mp3`.
 
 ## Predicción y qué se prueba
 Skip 30–36 % · 2,5–3,5 seguidores/1K · guardados ≥ 25/1K. Si baja de 2 seguidores/1K, se replantea la línea de tests.
