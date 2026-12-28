@@ -61,6 +61,7 @@ Skip 26–33 % · vistas por encima de la mediana · seguidores 0,7–1,5/1K.
 - 28-dic 12:20 · No calcar el vídeo del protector: «molaría cómo una cuerda se puede romper» y le gustan los visuales de la cuerda por dentro.
 - 28-dic 15:04 · Pide la propuesta escrita y ver cómo quedaría.
 - 28-dic 15:25 · Pregunta si es rapelando y propone una caída en la que la cuerda va por un pico, con el consejo de meter una cinta más larga para que no roce. Quiere verlo contado antes de que se haga nada. **Sin OK de la puerta 1.**
+- 28-dic 17:11 · OK a dibujar los tres arranques con la caída y el pico (no es el OK de la puerta 1).
 
 ## Vuelta propuesta (28-dic, a la espera de Andrés; no construir)
 En vez de rapelando, **una caída de primero con la cuerda junto a un pico de roca**, contada dos veces:
