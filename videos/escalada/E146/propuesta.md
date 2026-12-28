@@ -9,6 +9,7 @@
 - **Al pie, no en voz:** tabla (ellas 28–43 s, ellos 36–54 s, «orientativa de Climbro»), el dato del estudio, «si te duele el codo o el hombro, para», y palmas hacia fuera (así lo pide Hörst).
 - **Zona de riesgo:** rojo + verde son ~20 s seguidos de ejercicio. Cada parada, un plano o una marca nueva.
 - **Fecha:** 14–16 de enero, con al menos una semana desde «Veinte dominadas» (7-ene).
+- **Ajuste 28-dic 11:48 (Andrés):** nombrar el lock-off y llegar antes a la prueba. El término va en la 2.ª frase, no en la 1.ª (jerga); la prueba empieza hacia el s 6. En `arranque-v3.png`, los fotogramas 2 y 3 («¿DEDOS?», «¿O BRAZO?») pasan a uno solo: «BLOQUEO = LOCK-OFF». El cajón se ve y va en el pie, no en la voz de la prueba. «Otra» = baja del todo y vuelve a subir: tiene que verse.
 - **Decisiones de Andrés:** 28-dic 11:39 «¿por qué no más tipo entrenamiento?» · 11:42 «Sí» a esta versión. Falta su OK al arranque dibujado (puerta 1).
 
 ## v2 (28-dic): fuera el cronómetro en tiempo real. Manda esto; lo de abajo es la v1 (`guion-v1.json`)

@@ -7,8 +7,8 @@
  "tipo_publicacion": "normal",
  "verificado": true,
  "forma": "misterio",
- "pregunta": "¿Qué me falta, si no son los dedos?",
- "se_responde_s": 17,
+ "pregunta": "¿Por qué se me abre el brazo, y cuánto debería aguantar?",
+ "se_responde_s": 10,
  "envio": "el compañero que presume de dominadas",
  "f0_prueba": true,
  "fuentes": [
@@ -37,14 +37,13 @@
   },
   {
    "tipo": "texto",
-   "visual": "brazo",
-   "texto": "Quizá no te faltan dedos. Quizá te falta brazo. Haz esta prueba y te digo qué entrenar.",
+   "visual": "lockoff",
+   "texto": "Puede que te falte bloqueo: el lock-off.",
    "claves": [
-    "dedos.",
-    "brazo.",
-    "prueba"
+    "bloqueo:",
+    "lock-off."
    ],
-   "cambio": "zoom a la mano, zoom al codo, corte a la barra",
+   "cambio": "zoom al codo; rótulo BLOQUEO = LOCK-OFF",
    "abre": [
     "L2"
    ]
@@ -52,9 +51,9 @@
   {
    "tipo": "texto",
    "visual": "como",
-   "texto": "En caliente: súbete con un cajón, barbilla por encima de la barra, y aguanta.",
+   "texto": "Pruébalo, en caliente: barbilla por encima de la barra, y aguanta.",
    "claves": [
-    "caliente:",
+    "Pruébalo,",
     "barbilla",
     "aguanta."
    ],
@@ -80,7 +79,7 @@
   {
    "tipo": "texto",
    "visual": "verde",
-   "texto": "¿Más de veinte? Sube y para cuatro segundos arriba. Baja del todo, sube otra vez y para a la mitad. A la tercera, para casi abajo. Repite hasta que no puedas, tres series.",
+   "texto": "¿Más de veinte? Sube y para cuatro segundos arriba. Otra, y para a la mitad. Otra, y para casi abajo. Hasta que no puedas, tres series.",
    "claves": [
     "Más",
     "arriba.",
@@ -95,7 +94,7 @@
   {
    "tipo": "texto",
    "visual": "descanso",
-   "texto": "En los dos, descansa cinco minutos entre series.",
+   "texto": "Y entre series, cinco minutos.",
    "claves": [
     "cinco",
     "minutos"
