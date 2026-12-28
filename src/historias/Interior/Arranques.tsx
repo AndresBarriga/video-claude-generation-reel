@@ -3,6 +3,9 @@ import React from "react";
 import { fuenteTitulo } from "../../tema";
 import { Cabo } from "../Rompe/comun";
 import { AM, Flecha, HojaFilas, RO, T, VE, type Fila } from "../../piezas/HojaFilas";
+import { LABIO, Labio, Techo, A, B, FA, FB, Cuerda } from "./pico";
+import { POSE } from "../../piezas/kit";
+import { Aro } from "../../piezas/HojaFilas";
 import { Baja, Canto, DesdeArriba, EnCanto, Fina, Hebra, Mesa, Pelada, Punta, recta, type Rotura } from "./dibujo";
 const Txt: React.FC<{ x: number; y: number; t: string; s?: number; c?: string }> = ({ x, y, t, s = 90, c = "#fff" }) => <text x={x} y={y} textAnchor="middle" fontFamily={fuenteTitulo} fontWeight={800} fontSize={s} fill={c} stroke={T} strokeWidth={s * 0.2} paintOrder="stroke" strokeLinejoin="round">{t}</text>;
 const CUATRO: [Rotura, number, number][] = [["filo", 290, 830], ["piedra", 790, 830], ["quimico", 290, 1400], ["calor", 790, 1400]];
@@ -39,3 +42,36 @@ const FILAS: Fila[] = [
     { t: ["DOBLE DE PESO", "¼ DE ROCE"], tam: 98, col: AM, sub: "Con el doble, cuatro veces menos.", m: <Mesa><Barra y={860} k={0.92} kg="80 kg" c={VE} que="se corta aquí" /><Barra y={1270} k={0.23} kg="160 kg" c={RO} que="se corta aquí" /></Mesa> }] },
 ];
 export const HojaInterior: React.FC = () => <HojaFilas filas={FILAS} />;
+
+/* ---- 2.ª hoja (28-dic, idea de Andrés): una caída con la cuerda contra un pico ---- */
+const SUELTO: [number, number] = [330, 520], CAE: [number, number] = [320, 900], CUELGA2: [number, number] = [400, 1120];
+const Gemelas: React.FC<{ y: [number, number]; pose?: typeof POSE.cae; tapa?: boolean; marca?: boolean }> = ({ y, pose = POSE.cae, tapa, marca }) => <g>{[false, true].map((l, i) => <g key={i}><clipPath id={`gm${i}`}><rect x={i * 540} y={0} width={540} height={1920} /></clipPath><g clipPath={`url(#gm${i})`}><g transform={`translate(${i * 540 - 60} 330) scale(.86)`}><Techo larga={l} quien={y} pose={pose} tapa={tapa} cara={pose === POSE.cae ? "miedo" : "normal"} ella={l}>{marca && !l && <Aro x={LABIO[0]} y={LABIO[1]} r={62} c={RO} />}{marca && l && <Aro x={LABIO[0]} y={LABIO[1]} r={62} c={VE} />}</Techo></g></g></g>)}<path d="M540 0 V1920" stroke="#fff" strokeWidth={12} /></g>;
+const Z = (x: number, y: number, z: number): [number, number, number] => [x, y, z];
+const PICO: Fila[] = [
+  { n: "A · Mira su cuerda, no a él", d: "Peligro (recomendado). La caída se congela justo antes", f: [
+    { t: ["SE CAE"], col: RO, sub: "Se cae.", z: Z(430, 760, 1.25), m: <Techo quien={SUELTO} floja /> },
+    { t: ["NO LE MIRES", "A ÉL"], col: "#fff", sub: "Pero no le mires a él.", z: Z(430, 930, 1.2), m: <Techo quien={CAE} floja /> },
+    { t: ["MIRA", "SU CUERDA"], sub: "Mira su cuerda.", z: Z(480, 1010, 2.1), m: <Techo quien={[330, 1010]}><Aro x={LABIO[0]} y={LABIO[1]} r={58} w={8} /></Techo> },
+    { t: ["VA TENSA", "Y RESBALA"], col: RO, sub: "Va tensa, y resbala por el pico.", z: Z(640, 1000, 1.35), m: <Labio corta={1} /> },
+    { t: ["¿AGUANTA?"], sub: "¿Aguanta?", z: Z(640, 1000, 1.7), m: <Labio corta={3} /> }] },
+  { n: "B · Misma caída", d: "Comparación. Una cuerda se corta y la otra no", f: [
+    { t: ["MISMA", "CAÍDA"], sub: "La misma caída.", m: <Gemelas y={[330, 640]} /> },
+    { t: ["UNA", "SE CORTA"], col: RO, sub: "Una de las dos cuerdas se corta.", m: <Gemelas y={CUELGA2} pose={POSE.colgado} /> },
+    { t: ["¿CUÁL?"], sub: "¿Cuál?", m: <Gemelas y={CUELGA2} pose={POSE.colgado} tapa /> },
+    { t: ["AQUÍ", "ROZA"], col: RO, sub: "En una, la cuerda dobla en el pico.", m: <Gemelas y={CUELGA2} pose={POSE.colgado} tapa marca /> },
+    { t: ["CAMBIA", "UNA COSA"], sub: "Y solo cambia una cosa.", z: Z(540, 1300, 1.7), m: <Gemelas y={CUELGA2} pose={POSE.colgado} tapa /> }] },
+  { n: "C · Aguanta tu caída. Esto no", d: "Choque. Lo que la prueba de la cuerda no mira", f: [
+    { t: ["TU CUERDA", "AGUANTA ESTO"], col: VE, sub: "Tu cuerda aguanta esto.", z: Z(430, 900, 1.2), m: <Techo quien={CAE} floja /> },
+    { t: ["Y ESTO"], col: VE, sub: "Y esto.", z: Z(430, 980, 1.3), m: <Techo quien={CUELGA2} pose={POSE.colgado} cara="normal" /> },
+    { t: ["ESTO,", "LA NORMA NO"], col: RO, sub: "Un canto, la norma no lo pide.", z: Z(640, 1000, 1.35), m: <Labio abre={0} corta={0} /> },
+    { t: ["LO NARANJA", "SE ABRE"], col: RO, sub: "La funda se abre.", z: Z(640, 1000, 1.45), m: <Labio abre={0.6} corta={0} /> },
+    { t: ["Y DENTRO…"], sub: "Y dentro, hilo a hilo…", z: Z(640, 1000, 1.7), m: <Labio corta={2} /> }] },
+  { n: "Las escenas del cuerpo", d: "el arreglo es una cinta", s: ["s 20", "s 24", "s 28", "s 32", "s 36"], f: [
+    { t: ["CINTA", "CORTA"], col: RO, sub: "Con cinta corta, dobla en el pico.", z: Z(500, 1010, 1.95), m: <Techo quien={[330, 1010]} pose={POSE.colgado} cara="normal"><Aro x={LABIO[0]} y={LABIO[1]} r={56} w={8} c={RO} /></Techo> },
+    { t: ["CINTA", "LARGA"], col: VE, sub: "Con una larga, pasa por fuera.", z: Z(500, 1010, 1.95), m: <Techo larga quien={[330, 1010]} pose={POSE.colgado} cara="normal" ella><Aro x={LABIO[0]} y={LABIO[1]} r={56} w={8} c={VE} /></Techo> },
+    { t: ["MISMA CAÍDA", "NO LA TOCA"], col: VE, sub: "Misma caída. Ya no la toca.", z: Z(430, 960, 1.2), m: <Techo larga quien={CUELGA2} pose={POSE.colgado} cara="normal" ella /> },
+    { t: ["PERO CAES", "ALGO MÁS"], sub: "Si caes antes de la siguiente, caes algo más.", z: Z(430, 1330, 1.2), m: <Techo larga soloA quien={[420, 1500]} pose={POSE.colgado} cara="normal" ella><g fill="none" strokeLinecap="round"><path d="M180 1430 H280 M180 1530 H280 M230 1448 V1512" stroke={T} strokeWidth={22} /><path d="M180 1430 H280 M180 1530 H280 M230 1448 V1512" stroke={AM} strokeWidth={11} /></g></Techo> },
+    { t: ["MIRA QUÉ HAY", "DEBAJO"], tam: 100, sub: "Mira que no haya una repisa.", z: Z(430, 1470, 1.1), m: <Techo larga soloA quien={[420, 1450]} pose={POSE.cae} cara="miedo" ella><path d="M630 1790 L340 1800 L300 1826 L400 1890 L640 1930 Z" fill="#A79A90" stroke="#4A3F44" strokeWidth={9} strokeLinejoin="round" /><path d="M630 1790 L340 1800 L300 1826 L640 1822 Z" fill="#E3DACF" /><Aro x={410} y={1806} r={118} c={RO} /></Techo> }] },
+];
+void A; void B; void FA; void FB; void Cuerda;
+export const HojaPico: React.FC = () => <HojaFilas filas={PICO} />;

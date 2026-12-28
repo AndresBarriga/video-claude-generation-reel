@@ -70,7 +70,18 @@ En vez de rapelando, **una caída de primero con la cuerda junto a un pico de ro
 3. Montaje corto: piedra, ácido, calor.
 4. Rebobina hasta la chapa: cinta corta → cinta larga. Misma caída: la cuerda ya no toca el pico.
 5. Pero: con cinta larga caes un poco más; mira que no haya repisa ni suelo debajo.
-Forma: `comparacion`. Ventaja frente al rápel: el arreglo es un gesto que el espectador puede hacer. Apoyo: el informe NKF/UIAA propone la cinta larga para alejar la cuerda del canto; más casos en `videos/escalada/E95/propuesta.md`. Falta fuente para el punto 5.
+Forma: según el arranque. Ventaja frente al rápel: el arreglo es un gesto que el espectador puede hacer. Apoyo: el informe NKF/UIAA propone la cinta larga para alejar la cuerda del canto; más casos en `videos/escalada/E95/propuesta.md`.
+
+**Hoja nueva: `arranques-pico.png`** (`src/historias/Interior/pico.tsx`).
+| | Forma | Pregunta del s 2 | A favor / en contra |
+|---|---|---|---|
+| **A · Mira su cuerda, no a él** (recomendada) | `peligro` | ¿Aguanta? | persona en juego y una orden rara; la misma forma que El anillo y la chapa que gira |
+| B · Misma caída | `comparacion` | ¿Qué cambia? | lleva directa al arreglo; dos figuras pequeñas en el F0 |
+| C · Aguanta tu caída. Esto no | `choque` | ¿Qué no aguanta? | la mejor frase para quien no escala; arranca más lenta |
+
+**Física que hay que respetar:** el canto es el labio de un techo. La chapa que se alarga es la de **debajo** del techo; la cuerda va tensa de esa a la de encima y, con cinta corta, dobla y resbala en el labio. Una cinta larga en la chapa de la que cuelgas no quita la cuerda del canto: solo cambia qué tramo lo toca.
+**El pero:** alargar aumenta un poco la caída (VDiff, «Extending Climbing Gear») si te caes antes de chapar la siguiente. No dibujarlo colgando de la de encima.
+**Ojo:** la norma EN 892 no pide resistencia al canto, pero los fabricantes sí hacen ensayos propios: no decir «nadie lo prueba».
 
 ## Contexto para quien produzca
 - Bocetos: `src/historias/Interior/`. Junto a una persona, la cuerda va a escala; gorda, solo en primer plano o vista desde el canto. **Siempre atado al arnés.**
