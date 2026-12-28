@@ -13,7 +13,10 @@ export const Quien3: React.FC<{ q: "el" | "ella"; p: Pose; g?: Gesto; az?: numbe
   return <g transform={`scale(${1 / k})`}><Cuerpo3 q={q} p={pp} x0={x0 * k} estilo={amigo ? undefined : ROPA[q]} sinGorro={!amigo} {...o} /></g>;
 };
 /** Pared, presas del salto y sala, desde cualquier ángulo. az 0 = de espaldas, 90 = de perfil. */
-export const Esc: React.FC<{ az?: number; x0?: number; xs?: number[]; noche?: number; children?: React.ReactNode }> = ({ az = 0, x0 = 540, xs = [540], noche = 0, children }) => {
+/** La presa que no existe: contorno verde a trazos, 40 px (10 cm) por encima de la de verdad. */
+const Fantasma: React.FC<{ x: number; az: number; x0: number; k: number }> = ({ x, az, x0, k }) => { const C = camara(az, x0), px = C.x({ x, n: 0 }), e = { fill: "#4CC38A", fillOpacity: 0.32, stroke: "#6BE3A8", strokeWidth: 5, strokeDasharray: "15 10", strokeLinejoin: "round" as const };
+  return <g opacity={k} transform={`translate(0 ${META - 40})`}>{C.c > 0.5 ? <path transform={`translate(${px} 0)`} d="M-114 -14 Q-90 -30 0 -31 Q90 -30 115 -14 Q120 12 60 24 Q0 31 -60 23 Q-120 12 -114 -14 Z" {...e} /> : <path transform={`translate(${px - 96} 0)`} d="M0 -10 Q30 -22 52 -8 Q84 -6 118 -26 V26 Q70 24 34 20 Q-4 14 0 -10 Z" {...e} />}</g>; };
+export const Esc: React.FC<{ az?: number; x0?: number; xs?: number[]; noche?: number; /** presa imaginaria, 10 cm por encima (0–1) */ fantasma?: number; children?: React.ReactNode }> = ({ az = 0, x0 = 540, xs = [540], noche = 0, fantasma = 0, children }) => {
   // el canto se acerca al girar: de perfil, la base de las presas queda pegada a la pared
   const C = camara(az, x0), k = Math.max(0, Math.min(1, (az - 6) / 60)), corte = 860 - 220 * k * k * (3 - 2 * k), xc = C.x({ x: corte, n: 0 }), w = 64 * C.s, id = React.useId().replace(/:/g, ""), g = { az, x0 };
   return <g>
@@ -23,6 +26,6 @@ export const Esc: React.FC<{ az?: number; x0?: number; xs?: number[]; noche?: nu
     {az > 0 && <g><rect x={xc + w} y={-1200} width={1800} height={2900} fill="#2E2C52" />{[-120, 380, 880, 1380].map((y) => <g key={y}><path d={`M${xc + w} ${y} H${xc + w + 170 * C.s} M${xc + w + 6} ${y + 8} L${xc + w + 170 * C.s} ${y + 250}`} stroke="#4B4880" strokeWidth={20} /></g>)}<rect x={xc + w + 160 * C.s} y={-1200} width={34 * C.s} height={2840} fill="#5E5B95" /><rect x={xc} y={-1200} width={w} height={2840} fill="#DDBE90" />{[0.3, 0.52, 0.74].map((t) => <path key={t} d={`M${xc + w * t} -1200 V1640`} stroke="#BC9762" strokeWidth={4} />)}<rect x={xc} y={-1200} width={11 * C.s} height={2840} fill="#8683BD" />
       <rect x={-1600} y={SUELO} width={4400} height={1200} fill="#1F6E72" /><rect x={-1600} y={SUELO} width={4400} height={32} fill="#3C9A97" /></g>}
     {noche > 0 && <rect x={-1600} y={-1400} width={4400} height={4400} fill="#0E1026" opacity={noche} />}
-    {xs.map((x) => <g key={x}>{[-82, 82].map((d) => <Agarre key={d} x={x + d} y={PIE + 12} col={GS} pie w={0.8} {...g} />)}{[-88, 88].map((d) => <Agarre key={d} x={x + d} y={SALE} col={GS} w={0.95} {...g} />)}<Agarre x={x} y={META} col={NA} w={1.5} {...g} /></g>)}
+    {xs.map((x) => <g key={x}>{[-82, 82].map((d) => <Agarre key={d} x={x + d} y={PIE + 12} col={GS} pie w={0.8} {...g} />)}{[-88, 88].map((d) => <Agarre key={d} x={x + d} y={SALE} col={GS} w={0.95} {...g} />)}{fantasma > 0 && <Fantasma x={x} az={az} x0={x0} k={fantasma} />}<Agarre x={x} y={META} col={NA} w={1.5} {...g} /></g>)}
     {children}</g>;
 };
