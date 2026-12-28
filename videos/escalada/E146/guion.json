@@ -37,13 +37,13 @@
   },
   {
    "tipo": "texto",
-   "visual": "lockoff",
-   "texto": "Puede que te falte bloqueo: el lock-off.",
+   "visual": "bloqueo",
+   "texto": "Puede que te falte bloqueo: aguantar con el brazo doblado.",
    "claves": [
     "bloqueo:",
-    "lock-off."
+    "doblado."
    ],
-   "cambio": "zoom al codo; rótulo BLOQUEO = LOCK-OFF",
+   "cambio": "zoom al codo; rótulo BLOQUEO",
    "abre": [
     "L2"
    ]
