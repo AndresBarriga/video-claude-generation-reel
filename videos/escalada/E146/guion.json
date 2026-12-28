@@ -1,27 +1,119 @@
 {
  "id": "E146",
- "titulo": "Este vídeo es tu cronómetro (test del bloqueo)",
+ "titulo": "Se te abre el brazo (test del bloqueo)",
  "nicho": "escalada",
  "plantilla": "Bloqueo",
  "formato": "test",
  "tipo_publicacion": "normal",
  "verificado": true,
- "forma": "reto",
- "pregunta": "¿Hasta dónde llego yo?",
- "se_responde_s": 28,
+ "forma": "misterio",
+ "pregunta": "¿Qué me falta, si no son los dedos?",
+ "se_responde_s": 16,
  "envio": "el compañero que presume de dominadas",
- "f0_prueba": true,
- "fuentes": ["Climbro, Strength and endurance testing (2023): zona media de su tabla, hombres 36–54 s, mujeres 28–43 s", "Baláš y Strejcová 2010: protocolo del bloqueo", "Baláš et al. 2012, citado en Frontiers 2024 (10.3389/fspor.2024.1410636): r² dedos/bloqueo 0,76/0,49 hombres, 0,66/0,64 mujeres"],
- "bucles": { "L1": "¿Hasta dónde llego yo?", "L2": "¿Para qué sirve esto escalando?", "L3": "¿Quién baja primero?" },
+ "f0_prueba": false,
+ "fuentes": [
+  "Climbro, Strength and endurance testing (2023): zona media de su tabla, hombres 36–54 s, mujeres 28–43 s",
+  "Baláš y Strejcová 2010: protocolo del bloqueo",
+  "Baláš et al. 2012, citado en Frontiers 2024 (10.3389/fspor.2024.1410636): r² dedos/bloqueo 0,76/0,49 hombres, 0,66/0,64 mujeres"
+ ],
+ "bucles": {
+  "L1": "¿Por qué se me abre el brazo?",
+  "L2": "¿Cuánto debería aguantar?",
+  "L3": "¿Y yo, estoy en la media?"
+ },
  "escenas": [
-  { "tipo": "gancho", "visual": "arriba", "texto": "Barbilla arriba. Y no bajes.", "claves": ["arriba.", "bajes."], "cambio": "el reloj ya corre; primer plano de la cara", "abre": ["L1"] },
-  { "tipo": "texto", "visual": "crono", "texto": "Calienta y guárdalo: este vídeo es tu cronómetro.", "claves": ["Calienta", "cronómetro."], "cambio": "él y ella, cada uno con su reloj; las dos marcas verdes", "abre": ["L3"] },
-  { "tipo": "texto", "visual": "como", "texto": "Sube con un cajón. Manos al ancho de los hombros, barbilla sin apoyar. Si duele, baja.", "claves": ["cajón.", "apoyar.", "baja."], "cambio": "tres detalles señalados, uno por frase" },
-  { "tipo": "texto", "visual": "paraque", "texto": "En la pared lo haces cada vez que sueltas una mano: el otro brazo aguanta doblado.", "claves": ["sueltas", "doblado."], "cambio": "corte a la pared: el brazo aguanta y la otra mano llega", "abre": ["L2"], "cierra": ["L2"] },
-  { "tipo": "texto", "visual": "estudio", "texto": "Y ojo: en un estudio, en ellas esto iba casi tan ligado al grado como los dedos. En ellos, bastante menos.", "claves": ["grado", "dedos.", "menos."], "cambio": "dos parejas de barras: dedos y bloqueo" },
-  { "tipo": "texto", "visual": "v28", "texto": "Veintiocho: chicas, ya estáis en la zona media de la tabla.", "claves": ["Veintiocho:", "media."], "cambio": "la marca de 28 se enciende; a él le tiemblan los brazos" },
-  { "tipo": "texto", "visual": "v36", "texto": "Treinta y seis: chicos, ahora.", "claves": ["Treinta", "chicos,"], "cambio": "se enciende la de 36; él baja justo después", "cierra": ["L3"] },
-  { "tipo": "texto", "visual": "v43", "texto": "¿Sigues arriba? Chicas, desde cuarenta y cuatro, por encima. Chicos, desde cincuenta y cinco.", "claves": ["¿Sigues", "encima.", "cincuenta"], "cambio": "ella sigue; el reloj entra en verde", "cierra": ["L1"] },
-  { "tipo": "cierre", "visual": "cierre", "texto": "Apunta tu tiempo y mándaselo al que presume de dominadas.", "claves": ["Apunta", "dominadas."], "cambio": "ella baja; el reloj llega a 55 y vuelve a cero" }
+  {
+   "tipo": "gancho",
+   "visual": "abre",
+   "texto": "Sueltas una mano… y el otro brazo se te abre.",
+   "claves": [
+    "Sueltas",
+    "abre."
+   ],
+   "cambio": "desplome de perfil: el codo se abre y la presa se aleja; no se ve la caída",
+   "abre": [
+    "L1"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "brazo",
+   "texto": "Quizá no te faltan dedos. Quizá te falta brazo. Y eso se mide en veinte segundos.",
+   "claves": [
+    "dedos.",
+    "brazo.",
+    "veinte"
+   ],
+   "cambio": "zoom al codo → corte a la barra con el reloj a cero",
+   "abre": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "como",
+   "texto": "En caliente: súbete con un cajón, barbilla por encima de la barra, y aguanta sin apoyarla.",
+   "claves": [
+    "caliente:",
+    "barbilla",
+    "aguanta"
+   ],
+   "cambio": "sube, aparta los pies del cajón; el reloj arranca"
+  },
+  {
+   "tipo": "texto",
+   "visual": "veinte",
+   "texto": "¿Bajas antes de veinte? Ahí tienes trabajo.",
+   "claves": [
+    "veinte?",
+    "trabajo."
+   ],
+   "cambio": "reloj acelerado hasta 20; él baja, ella sigue",
+   "cierra": [
+    "L1"
+   ],
+   "abre": [
+    "L3"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "tabla",
+   "texto": "En la zona media de la tabla, ellas aguantan de veintiocho a cuarenta y tres segundos. Ellos, de treinta y seis a cincuenta y cuatro.",
+   "claves": [
+    "media",
+    "ellas",
+    "Ellos,"
+   ],
+   "cambio": "el reloj sigue y se encienden dos tramos",
+   "cierra": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "estudio",
+   "texto": "Y ojo: en un estudio, en ellas esto iba casi tan ligado al grado como los dedos. En ellos, bastante menos.",
+   "claves": [
+    "ojo:",
+    "grado",
+    "menos."
+   ],
+   "cambio": "dos parejas de barras"
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cierre",
+   "texto": "Apunta tu tiempo y mándaselo al que presume de dominadas, a ver cuánto aguanta arriba.",
+   "claves": [
+    "Apunta",
+    "dominadas,",
+    "arriba."
+   ],
+   "cambio": "vuelve al desplome del principio: ahora el brazo aguanta",
+   "cierra": [
+    "L3"
+   ]
+  }
  ]
 }

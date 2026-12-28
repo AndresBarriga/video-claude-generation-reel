@@ -2,6 +2,15 @@
 
 **Estado: propuesta del 27-dic-2026, a la espera de que Andrés elija arranque y dé el OK de la puerta 1.** Hoja: `arranques.png`.
 
+## v2 (28-dic): fuera el cronómetro en tiempo real. Manda esto; lo de abajo es la v1 (`guion-v1.json`)
+- **Por qué:** quien lo ve está en el sofá, no en una barra: «calienta y cuélgate» no le toca en el s 2. Obliga a 55 s con silencios, y un bloque de ejercicio de más de 8 s hunde la curva (`docs/caidas.md`). Abre en una barra, como un gimnasio.
+- **Qué queda:** el reloj, como medidor en pantalla y acelerado. Nunca se dice que sea tiempo real.
+- **Gancho nuevo** (`misterio`): síntoma vivido + test, las plantillas «sintoma-no-es» y «reto-te-mide» juntas. Con «quizá»: el síntoma puede ser también de dedos o de pies.
+- **«Veinte»:** en la tabla de Climbro, menos de 20 s cae en los dos tramos más bajos de siete, para ellas (5–19) y para ellos (9–26). Vale para los dos con una sola cifra.
+- **Pendiente:** dibujar el fotograma 0 nuevo (por eso `f0_prueba: false`) y pasar otra vez la crítica. Que no se parezca al de «Veinte dominadas y ni un bloque» (7-ene): perfil y desplome, se abre el codo, no se queda a un palmo.
+- **Predicción v2:** skip 30–36 % · 2,5–3,5 seguidores/1K.
+- 28-dic 11:38 · Andrés duda de que el cronómetro funcione, pide el texto y repasar las estructuras de gancho.
+
 ## Opinión
 Sí. Los tres tests publicados trajeron el 44 % de los seguidores del 13 al 27-dic con el 25 % de las vistas (`docs/evidencia/muse-2026-12-27.md`). Este cambia de músculo y de mecánica: **el reloj del vídeo corre en tiempo real y sirve de cronómetro**, así que hay que guardarlo para usarlo.
 **Riesgo principal:** es casi un solo gesto durante 55 s. Se resuelve con cortes (cara, brazo, pared, estudio) sin que el reloj pare nunca.
