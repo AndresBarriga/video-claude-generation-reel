@@ -1,25 +1,25 @@
 {
  "id": "E146",
- "titulo": "Se te abre el brazo (test del bloqueo)",
+ "titulo": "Se te abre el brazo (test + entreno)",
  "nicho": "escalada",
  "plantilla": "Bloqueo",
- "formato": "test",
+ "formato": "test+entreno",
  "tipo_publicacion": "normal",
  "verificado": true,
  "forma": "misterio",
  "pregunta": "¿Qué me falta, si no son los dedos?",
- "se_responde_s": 16,
+ "se_responde_s": 17,
  "envio": "el compañero que presume de dominadas",
- "f0_prueba": false,
+ "f0_prueba": true,
  "fuentes": [
-  "Climbro, Strength and endurance testing (2023): zona media de su tabla, hombres 36–54 s, mujeres 28–43 s",
-  "Baláš y Strejcová 2010: protocolo del bloqueo",
-  "Baláš et al. 2012, citado en Frontiers 2024 (10.3389/fspor.2024.1410636): r² dedos/bloqueo 0,76/0,49 hombres, 0,66/0,64 mujeres"
+  "Climbro 2023 (tabla de bloqueo): menos de 20 s = los dos tramos más bajos de siete, en ambos sexos; el corte es nuestro",
+  "Climbing.com, Overcoming the pull-up hurdle: silla, 5 s arriba + 5 s de bajada, ×5, 5 min de descanso, 3 series",
+  "Eric Hörst, trainingforclimbing.com: paradas de 4 s arriba, a 90° y a 120°, hasta el fallo; 5 min; 2.ª y 3.ª serie"
  ],
  "bucles": {
   "L1": "¿Por qué se me abre el brazo?",
-  "L2": "¿Cuánto debería aguantar?",
-  "L3": "¿Y yo, estoy en la media?"
+  "L2": "¿Cuál de los dos entrenos me toca?",
+  "L3": "¿Lo mejoro?"
  },
  "escenas": [
   {
@@ -38,13 +38,13 @@
   {
    "tipo": "texto",
    "visual": "brazo",
-   "texto": "Quizá no te faltan dedos. Quizá te falta brazo. Y eso se mide en veinte segundos.",
+   "texto": "Quizá no te faltan dedos. Quizá te falta brazo. Haz esta prueba y te digo qué entrenar.",
    "claves": [
     "dedos.",
     "brazo.",
-    "veinte"
+    "prueba"
    ],
-   "cambio": "zoom al codo → corte a la barra con el reloj a cero",
+   "cambio": "zoom a la mano, zoom al codo, corte a la barra",
    "abre": [
     "L2"
    ]
@@ -52,65 +52,66 @@
   {
    "tipo": "texto",
    "visual": "como",
-   "texto": "En caliente: súbete con un cajón, barbilla por encima de la barra, y aguanta sin apoyarla.",
+   "texto": "En caliente: súbete con un cajón, barbilla por encima de la barra, y aguanta.",
    "claves": [
     "caliente:",
     "barbilla",
-    "aguanta"
+    "aguanta."
    ],
-   "cambio": "sube, aparta los pies del cajón; el reloj arranca"
+   "cambio": "sube, deja el cajón; el reloj corre acelerado hasta 20 y se parte en rojo y verde",
+   "cierra": [
+    "L1"
+   ]
   },
   {
    "tipo": "texto",
-   "visual": "veinte",
-   "texto": "¿Bajas antes de veinte? Ahí tienes trabajo.",
+   "visual": "rojo",
+   "texto": "¿Menos de veinte segundos? Súbete con el cajón, aguanta cinco arriba y baja en otros cinco. Cinco veces, tres series.",
    "claves": [
-    "veinte?",
-    "trabajo."
+    "Menos",
+    "cinco",
+    "tres"
    ],
-   "cambio": "reloj acelerado hasta 20; él baja, ella sigue",
-   "cierra": [
-    "L1"
-   ],
+   "cambio": "camino rojo: el dibujo hace cada gesto; contador 5 + 5",
    "abre": [
     "L3"
    ]
   },
   {
    "tipo": "texto",
-   "visual": "tabla",
-   "texto": "En la zona media de la tabla, ellas aguantan de veintiocho a cuarenta y tres segundos. Ellos, de treinta y seis a cincuenta y cuatro.",
+   "visual": "verde",
+   "texto": "¿Más de veinte? Sube y para cuatro segundos arriba. Baja del todo, sube otra vez y para a la mitad. A la tercera, para casi abajo. Repite hasta que no puedas, tres series.",
    "claves": [
-    "media",
-    "ellas",
-    "Ellos,"
+    "Más",
+    "arriba.",
+    "mitad.",
+    "abajo."
    ],
-   "cambio": "el reloj sigue y se encienden dos tramos",
+   "cambio": "camino verde: tres paradas, cada una deja su marca en la barra lateral",
    "cierra": [
     "L2"
    ]
   },
   {
    "tipo": "texto",
-   "visual": "estudio",
-   "texto": "Y ojo: en un estudio, en ellas esto iba casi tan ligado al grado como los dedos. En ellos, bastante menos.",
+   "visual": "descanso",
+   "texto": "En los dos, descansa cinco minutos entre series.",
    "claves": [
-    "ojo:",
-    "grado",
-    "menos."
+    "cinco",
+    "minutos"
    ],
-   "cambio": "dos parejas de barras"
+   "cambio": "los dos sentados en el cajón; reloj 5:00"
   },
   {
    "tipo": "cierre",
    "visual": "cierre",
-   "texto": "Apunta tu tiempo y mándaselo al que presume de dominadas, a ver cuánto aguanta arriba.",
+   "texto": "Repite la prueba en un mes. Y mándaselo al que presume de dominadas, a ver cuánto aguanta arriba.",
    "claves": [
-    "Apunta",
+    "mes.",
     "dominadas,",
     "arriba."
    ],
-   "cambio": "vuelve al desplome del principio: ahora el brazo aguanta",
+   "cambio": "vuelve al desplome: el brazo aguanta y la mano llega",
    "cierra": [
     "L3"
    ]

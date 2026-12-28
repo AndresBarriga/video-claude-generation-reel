@@ -2,6 +2,15 @@
 
 **Estado: propuesta del 27-dic-2026, a la espera de que Andrés elija arranque y dé el OK de la puerta 1.** Hoja: `arranques.png`.
 
+## v3 (28-dic): test + el entreno que te toca. Manda esto y `guion.json`
+- **Por qué:** faltaba «¿y si no llego?». Las rutinas (Físico 3,60 · 3 rondas 3,15) convirtieron algo más que el Test de dedos (2,99) y se guardaron el doble (Muse, 27-dic).
+- **Arranque:** `arranque-v3.png`. F0: una escaladora en un desplome acaba de soltar una mano y el codo del otro brazo se le abre; se juega llegar a la presa. Prueba del F0: persona con algo en juego sí · frase corta sí · se entiende sin escalar sí · F0 nuevo sí.
+- **Los dos entrenos salen de fuentes** (en `guion.json`); **el corte en 20 s es nuestro**, orientativo: decirlo en el pie.
+- **Al pie, no en voz:** tabla (ellas 28–43 s, ellos 36–54 s, «orientativa de Climbro»), el dato del estudio, «si te duele el codo o el hombro, para», y palmas hacia fuera (así lo pide Hörst).
+- **Zona de riesgo:** rojo + verde son ~20 s seguidos de ejercicio. Cada parada, un plano o una marca nueva.
+- **Fecha:** 14–16 de enero, con al menos una semana desde «Veinte dominadas» (7-ene).
+- **Decisiones de Andrés:** 28-dic 11:39 «¿por qué no más tipo entrenamiento?» · 11:42 «Sí» a esta versión. Falta su OK al arranque dibujado (puerta 1).
+
 ## v2 (28-dic): fuera el cronómetro en tiempo real. Manda esto; lo de abajo es la v1 (`guion-v1.json`)
 - **Por qué:** quien lo ve está en el sofá, no en una barra: «calienta y cuélgate» no le toca en el s 2. Obliga a 55 s con silencios, y un bloque de ejercicio de más de 8 s hunde la curva (`docs/caidas.md`). Abre en una barra, como un gimnasio.
 - **Qué queda:** el reloj, como medidor en pantalla y acelerado. Nunca se dice que sea tiempo real.

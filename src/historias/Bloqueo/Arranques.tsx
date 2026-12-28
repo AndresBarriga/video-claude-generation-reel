@@ -2,6 +2,7 @@
 import React from "react";
 import { Hoja, type F } from "../Rutina/Arranques";
 import { Lance, Muro } from "../Cincuenta/Plafon";
+import { Desplome } from "./Pared";
 import { AM, BarraL, Bloqueo, Reloj, RO, Sala, VE, type Q } from "./piezas";
 const CERCA: [number, number, number] = [540, 850, 1.24], CARA: [number, number, number] = [540, 640, 2.1], DOS: [number, number, number] = [540, 880, 1.02];
 const Uno = (p: { s?: number; c?: string; q?: Q; t?: number; tb?: number; g?: "esfuerzo" | "miedo" | "alivio"; k?: number; ry?: number; rx?: number; marcas?: boolean }) => <><Sala /><BarraL /><Bloqueo q={p.q ?? "ella"} t={p.t} tb={p.tb} g={p.g} />{p.s !== undefined && <Reloj s={p.s} c={p.c} x={p.rx ?? 815} y={p.ry ?? 1035} k={p.k ?? 0.66} marcas={p.marcas} />}</>;
@@ -28,3 +29,11 @@ const FILAS: { n: string; d: string; f: F[] }[] = [
     { t: ["¿Y TÚ?"], col: VE, sub: "¿Y tú, cuánto aguantas?", z: [810, 800, 1.5], crono: ["34", 0.567, AM], m: <Pareja solo a={32} b={34} ta={0} ga="miedo" ca={RO} /> }] },
 ];
 export const HojaBloqueo: React.FC = () => <Hoja filas={FILAS} />;
+/** v2 (28-dic): síntoma en la pared y prueba. */
+const FILAS2: typeof FILAS = [{ n: "Se te abre el brazo", d: "Misterio. Si no son los dedos, ¿qué es?", f: [
+  { t: ["SE TE ABRE", "EL BRAZO"], col: RO, sub: "Sueltas una mano…", z: [560, 1090, 1.22], m: <Desplome abre={0.25} /> },
+  { t: ["SE TE ABRE", "EL BRAZO"], col: RO, sub: "…y el otro brazo se te abre.", z: [560, 1090, 1.3], m: <Desplome abre={1} marca /> },
+  { t: ["¿DEDOS?"], col: AM, sub: "Quizá no te faltan dedos.", z: [600, 1010, 2.5], m: <Desplome abre={1} cerca /> },
+  { t: ["¿O BRAZO?"], col: RO, sub: "Quizá te falta brazo.", z: [530, 1040, 1.9], m: <Desplome abre={0.6} cerca /> },
+  { t: ["HAZ ESTA", "PRUEBA"], col: VE, sub: "Haz esta prueba.", z: CERCA, crono: ["0", 0, AM], m: <Uno /> }] }];
+export const HojaBloqueo2: React.FC = () => <Hoja filas={FILAS2} />;
