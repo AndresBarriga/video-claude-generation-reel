@@ -1,0 +1,139 @@
+{
+ "id": "E147",
+ "nicho": "escalada",
+ "titulo": "Cuatro apoyos (las marcas negras)",
+ "plantilla": "Marcas",
+ "formato": "tecnica",
+ "verificado": false,
+ "forma": "reto",
+ "pregunta": "¿Dónde están los cuatro apoyos?",
+ "se_responde_s": 25,
+ "envio": "el que en la pared solo mira las manos",
+ "f0_prueba": true,
+ "fuentes": [
+  "Vertical Endeavors, Hack the System: Think Like a Route Setter (goma debajo = punta; al lado = talón; magnesia = manos)",
+  "Outdoor Rack Builder, How to Read Climbing Routes with Air Karate (apoyo sin magnesia y negro de goma; el talón también marca)",
+  "Mountain Project, foro, 2021 (en roca los apoyos se ennegrecen) — opinión de usuarios"
+ ],
+ "bucles": {
+  "L1": "¿Dónde están los cuatro apoyos?",
+  "L3": "¿Cómo se pisa cada uno?",
+  "L4": "¿Me puedo fiar?"
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "gancho",
+   "texto": "Aquí hay cuatro apoyos. Y ella no ve ninguno. ¿Los ves tú?",
+   "claves": [],
+   "abre": [
+    "L1"
+   ],
+   "cambio": "ella → sus pies en el aire → la pared sola"
+  },
+  {
+   "tipo": "texto",
+   "visual": "pista",
+   "texto": "Las manos son fáciles: sigue lo blanco. Los pies… sigue lo negro.",
+   "claves": [
+    "blanco.",
+    "negro."
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "goma",
+   "texto": "Es la goma de los pies de gato. Donde hay, alguien ha pisado. Y el sitio te dice cómo.",
+   "claves": [
+    "goma",
+    "cómo."
+   ],
+   "abre": [
+    "L3"
+   ],
+   "cambio": "salta de roca a roco con la misma repisa"
+  },
+  {
+   "tipo": "texto",
+   "visual": "encima",
+   "texto": "Encima: se pisa.",
+   "claves": [
+    "Encima:"
+   ],
+   "pausa": 0.35
+  },
+  {
+   "tipo": "texto",
+   "visual": "debajo",
+   "texto": "Debajo: engancha la punta.",
+   "claves": [
+    "Debajo:"
+   ],
+   "pausa": 0.35
+  },
+  {
+   "tipo": "texto",
+   "visual": "lado",
+   "texto": "Al lado: prueba el talón.",
+   "claves": [
+    "lado:"
+   ],
+   "cierra": [
+    "L3"
+   ],
+   "pausa": 0.35
+  },
+  {
+   "tipo": "texto",
+   "visual": "pared",
+   "texto": "Y si no hay presa, aprieta la suela contra la pared.",
+   "claves": [
+    "suela"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "roca",
+   "texto": "En roca es donde más ayuda: hay pies tan pequeños que no se ven.",
+   "claves": [
+    "roca",
+    "pequeños"
+   ],
+   "cambio": "roco → roca y se acerca a un apoyo diminuto"
+  },
+  {
+   "tipo": "texto",
+   "visual": "cuatro",
+   "texto": "Uno. Dos. Tres. Y cuatro.",
+   "claves": [],
+   "cierra": [
+    "L1"
+   ],
+   "abre": [
+    "L4"
+   ],
+   "cambio": "se encienden y ella sube por ellos",
+   "pausa": 1.0
+  },
+  {
+   "tipo": "texto",
+   "visual": "engana",
+   "texto": "Ojo: el que se cayó también dejó marca. Si no te cuadra, prueba otra.",
+   "claves": [
+    "Ojo:",
+    "otra."
+   ],
+   "cierra": [
+    "L4"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cierre",
+   "texto": "En bloque o con cuerda, antes de subir: lo blanco, manos. Lo negro, pies. Mándaselo al que solo mira las manos.",
+   "claves": []
+  }
+ ],
+ "tipo_publicacion": "normal",
+ "cola": 1.2
+}
