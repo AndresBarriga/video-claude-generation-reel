@@ -1,6 +1,8 @@
 # E144 · La tocas y se te va (saltar a una presa y quedarse)
 
-**Estado: arranque A y guion v2 aprobados (26-dic 09:01). Falta su visto bueno a cómo se ve el momento cero (`momento-cero.png`) antes de animar. No construir.**
+**Estado: final hecho el 28-dic (ver `ficha.md`). Falta el OK de Andrés para publicar.**
+OK de Andrés (puerta 2): 2026-12-28 (11:39, manda la voz: «hazte ese bien hecho, ten cuidado que se entienda todo bien»)
+OK de Andrés (puerta 1): 2026-12-26 (09:08, «sí, dale con ganas»: arranque A, guion v2 y plan visual del momento cero)
 
 ## Opinión
 Buena, y con la mejor referencia que tenemos: @boldr.climbing, animado, 4.014 seguidores, 206.724 vistas (9,3× su mediana; radar 24-dic), 27 s. Se calca su esqueleto y se añaden dos cosas nuestras: un estudio y él repitiéndolo bien.
@@ -48,7 +50,13 @@ Sustituye a la curva de `clave.png`: parecía clase de física y él salta recto
 - **3D:** cámara, pared y magnesio, y el primer plano de la mano. Los personajes, el dibujo de la cuenta sobre el esqueleto de Claro, eres alto (`src/historias/Toca/Cero.tsx`). No pasar de perfil: de frente la cara sale mal.
 - **Una cosa cada vez:** contador y marcas mientras sube; solo el 0 en la congelación; rayas solo al comparar.
 - **Cifras (caída libre; 400 px = 1 m):** v = √(2·9,8·d): a 37 cm del punto más alto, 10 km/h; a 2 cm, 2; con 20 cm de sobra, 7 km/h y 0,2 s hasta el cero. Son del dibujo, no de un estudio.
-- Pendiente: en la hoja él lleva gorro y barba (los del rig); en el vídeo, como en el arranque A.
+- Él sale sin gorro, como en el arranque A (`sinGorro` en `Altos/Cuerpo3`).
+
+### Lo que cambió al animar (borrador 1)
+- **Gancho:** los dos llegan casi a la vez (en la hoja, ella esperaba agachada), porque la voz dice «los dos tocan la presa». Cámara lentísima y zoom hasta que a él se le va.
+- **Regla final:** «Agárrala antes del momento cero» se ve de perfil, con él haciéndolo bien y el contador de 7 a 0.
+- **Envío:** el amigo del gorro la roza y se cae dos veces; él lo mira colgado al lado. Los últimos 13 fotogramas enlazan con el F0.
+- **Sonido propio** (`sonidos.py`): tono que baja con la velocidad, corte de música en el cero y golpe grave.
 
 ## Las 4 preguntas
 Freno: alguien a punto de tocar y el titular que lo cuenta · segundo gancho: s 11, los dedos · hasta el final: falta ver si a él le sale · ya saben: que se resbala; no, qué cambia si saltas más.
@@ -80,8 +88,12 @@ Skip 29–36 % · guardados 10–20/1K · seguidores 1,5–3/1K (bloque; la refe
 - 26-dic 07:55 · Un vídeo ajeno grabado con persona real no sirve de prueba para los nuestros.
 - 26-dic 08:22 · Elige el arranque A. Pide explicar «el momento 0 y cuando llega a la pared» → guion v2.
 - 26-dic 09:01 · Guion v2: «Sí, está bien». Mucho esfuerzo en que el momento cero se entienda muy bien; ahí «igual considera 3D» (matiza el «sin 3D» de las 07:57). Quiere saber cómo se verá antes de empezar.
+- 26-dic 09:08 · OK al plan visual: «dale con ganas». Primero ver el momento cero en movimiento, luego el resto.
+- 28-dic 11:39 · Da por bueno el borrador y manda la voz de Danny. Prioridad: que se entienda todo.
 
 ## Contexto para quien produzca
+- Escenas en `src/historias/Toca/`: `salto.ts` (física: 400 px = 1 m), `Cero.tsx` (pared que gira), `EscCero.tsx` (momento cero), `EscMano.tsx` (mano 3D). Los tiempos salen de las palabras: con la voz real se recolocan solos, menos la duración de `freno.wav` (1,87 s de «sube» a «presa»), que hay que ajustar.
+- `ahoraEl` lleva `pausa` de 0,6 s: el salto se oye sin voz.
 - Referencia: `radar/boldr.climbing-18136406185783219/` (fotogramas, voz, `gemini.json`).
 - Dibujo: `src/historias/Toca/sala.tsx` (pared, presas y 7 poses); personajes `Espalda` del kit con los colores de E142. 3D solo donde dice «Cómo se ve el momento cero».
 - **Vocabulario:** no usar «coger» (en gran parte de Latinoamérica es sexual, y el 55 % del público es de allí): agarrar, quedarse.

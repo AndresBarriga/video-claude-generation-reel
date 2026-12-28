@@ -111,3 +111,4 @@ _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ign
 | 2026-12-26 | E144 La tocas y se te va | propuesta v1 | — | en el s 0 no tocaba la presa que dice tocar; «agarra al pararte» contradecía Fuss y Niegl → «antes de caer» — aplicado |
 | 2026-12-27 | E145 Le faltan cinco metros | propuesta v1 | — | «Cortó por donde no era» confunde; F0 con figura pequeña; (oblig.) s 33: 35 doblados no llegan solos, paso de nudo. Aplicado salvo F0 |
 | 2026-12-27 | E146 Este vídeo es tu cronómetro | propuesta v1 | no se ve claro que cuelgue; parece gimnasio | (oblig.) calentar antes de colgarse; estudio: decir «grado» → aplicado |
+| 2026-12-28 | E144 La tocas y se te va | final (revisor) | — | de perfil, la presa flotaba delante de la pared (obligatorio); magnesio sobre las manos; no se sabía que la mano era de ella — aplicado |

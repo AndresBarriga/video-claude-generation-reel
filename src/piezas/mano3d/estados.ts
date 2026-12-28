@@ -8,6 +8,8 @@ const suelta = { index: [12, 28, 16, -4], middle: [16, 30, 18, 0], ring: [18, 32
 export const ESTADOS: Partial<Record<Tipo, Record<string, Estado>>> = {
   cazo: {
     agarra: { pos: [-0.12, -1.2, 1.36], rot: [-14, 0, 0], ap: { index: [-0.36, -0.12, 0.42], middle: [-0.1, -0.15, 0.42], ring: [0.16, -0.14, 0.42], pinky: [0.33, -0.08, 0.45], thumb: [-0.72, -0.05, 0.8] } },
+    // E144: solo las yemas en el labio, dedos casi rectos
+    yemas: { pos: [-0.1, -1.62, 1.42], rot: [-10, 0, 0], ap: { index: [-0.36, 0.02, 0.8], middle: [-0.1, 0.03, 0.8], ring: [0.16, 0.02, 0.8], pinky: [0.38, -0.02, 0.78] }, fijo: { thumb: [6, 8, 10, 12] } },
     fuera: { pos: [-0.1, -1.5, 2.1], rot: [-4, 0, 0], fijo: suelta },
   },
   regleta: {

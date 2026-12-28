@@ -93,7 +93,7 @@ import { Cinta } from "./historias/Cinta";
 import { LaPuertaBocetos } from "./historias/LaPuerta/Bocetos";
 import { LaPuerta } from "./historias/LaPuerta";
 
-const PLANTILLAS: Record<string, React.FC<{ datos: Datos }>> = { Croquis, ChatRechazo, Vacio, Pegue, Bloque, Pierna, Traductor, Beta, Presa, Asmr, Hippies, Puerta, Pump, Rapel, Asegurador, Poleas, Everest, Cuerda, Nanga, Ferrata, FreeBase, Suelta, Factor, Chapa, Descanso, Grossglockner, Honnold, Poses: Poses as any, Catalogo: Catalogo as any, Agarra, Freno, Gatos, Cinta, InfoDemo: InfoDemo as any, GatosV2, CintaV2, CintaV2R, PumpV2, Miedo, PoleasV2, Grados, GradosB, TestDedos, Boreal, Apretar, Aprietas, AprietasV2, Fisico, Fuerza, Frenada, Descuelgue, Ninguno, Maniobra, Palo, Nudo, Reuniones, Kalymnos, Potrero, Mosqueton, Check, Partner, Movil, Sietec, Michi, Hitos, Posicion, Edad, Tormenta, Codo, Botas, Rompe, Corazon, FrenadaPortada: FrenadaPortada as any, FrenadaPortadaE80: FrenadaPortadaE80 as any, DescuelguePortada: DescuelguePortada as any, LaPuertaBocetos, LaPuerta, Desplome, Talon, Tablero, Tram, Semana, Circuito, Setter, Presas, Altos, Friend, Vertigo, Cincuenta, Adelanta, Rutina, Anillo, Sexta, Cien, Tornillo, Bajar, Panic, Bloqueo };
+const PLANTILLAS: Record<string, React.FC<{ datos: Datos }>> = { Croquis, ChatRechazo, Vacio, Pegue, Bloque, Pierna, Traductor, Beta, Presa, Asmr, Hippies, Puerta, Pump, Rapel, Asegurador, Poleas, Everest, Cuerda, Nanga, Ferrata, FreeBase, Suelta, Factor, Chapa, Descanso, Grossglockner, Honnold, Poses: Poses as any, Catalogo: Catalogo as any, Agarra, Freno, Gatos, Cinta, InfoDemo: InfoDemo as any, GatosV2, CintaV2, CintaV2R, PumpV2, Miedo, PoleasV2, Grados, GradosB, TestDedos, Boreal, Apretar, Aprietas, AprietasV2, Fisico, Fuerza, Frenada, Descuelgue, Ninguno, Maniobra, Palo, Nudo, Reuniones, Kalymnos, Potrero, Mosqueton, Check, Partner, Movil, Sietec, Michi, Hitos, Posicion, Edad, Tormenta, Codo, Botas, Rompe, Corazon, FrenadaPortada: FrenadaPortada as any, FrenadaPortadaE80: FrenadaPortadaE80 as any, DescuelguePortada: DescuelguePortada as any, LaPuertaBocetos, LaPuerta, Desplome, Talon, Tablero, Tram, Semana, Circuito, Setter, Presas, Altos, Friend, Vertigo, Cincuenta, Adelanta, Rutina, Anillo, Sexta, Cien, Tornillo, Bajar, Panic, Toca, Bloqueo };
 const Video: React.FC<{ datos: Datos }> = ({ datos }) => {
   const C = (datos.plantilla && PLANTILLAS[datos.plantilla]) || Reel;
   return <C datos={datos} />;
@@ -124,8 +124,8 @@ import { FondoPanic, HojaPanic } from "./historias/Panic/Arranques";
 import { Rutina } from "./historias/Rutina";
 import { HojaRutina, HojaRutina2 } from "./historias/Rutina/Arranques";
 import { Cincuenta } from "./historias/Cincuenta";
+import { Toca } from "./historias/Toca";
 import { HojaToca, HojaTocaClave } from "./historias/Toca/Arranques";
-import { VinetasCero } from "./historias/Toca/Vinetas";
 import { HojaCincuenta, HojaCincuentaElegido } from "./historias/Cincuenta/Arranques";
 import { HojaSemana, HojaSemanaElegida } from "./historias/Semana/Arranques";
 import { Sexta } from "./historias/Sexta";
@@ -175,7 +175,6 @@ export const Root: React.FC = () => (
   <Still id="HojaCincuentaElegido" component={HojaCincuentaElegido} width={1944} height={764} />
   <Still id="HojaToca" component={HojaToca} width={1944} height={2300} />
   <Still id="HojaTocaClave" component={HojaTocaClave} width={1944} height={764} />
-  <Still id="VinetasCero" component={VinetasCero} width={1704} height={2170} />
   <Still id="HojaGiro" component={HojaGiro} width={2160} height={1606} />
       <Still id="GuiaDib" component={GuiaDib as any} width={1080} height={1300} defaultProps={{ id: "abierta" }} />
   <Still id="CalcoDebug" component={CalcoDebug as any} width={739} height={1600} defaultProps={{ k: 1, mal: true }} />

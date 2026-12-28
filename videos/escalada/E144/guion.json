@@ -72,12 +72,19 @@
    "texto": "Ahora él.",
    "cierra": [
     "L2"
-   ]
+   ],
+   "pausa": 0.6
   },
   {
-   "tipo": "cta",
+   "tipo": "cierre",
    "visual": "cierre",
    "texto": "Salta más alto que la presa. Agárrala antes del momento cero. Y mándaselo a quien siempre la roza."
   }
+ ],
+ "gl": "swangle",
+ "fuentes": [
+  "Fuss y Niegl, Instrumented Climbing Holds and Dynamics of Sport Climbing (The Engineering of Sport 6, 2006): doble dyno; agarrar antes del punto muerto baja el pico de fuerza en los dedos",
+  "Caída libre desde parado: ½ · 9,8 · 0,1² = 4,9 cm",
+  "Climbing Tech Tips 17 y Philadelphia Rock Gyms: empujar con cadera y piernas"
  ]
 }
