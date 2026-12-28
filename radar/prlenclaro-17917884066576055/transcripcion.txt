@@ -1,0 +1,10 @@
+[  0.0–  4.0] Este grillete se está abriendo solo y lleva una carga colgando.
+[  4.0–  5.3] El bulón va roscado.
+[  5.3–  8.8] Si la cinta se apoya en él y se mueve, lo hace girar.
+[  8.8– 11.1] Vuelta a vuelta, se desenrosca.
+[ 11.1– 12.2] Dale la vuelta.
+[ 12.2– 17.0] El bulón arriba en el gancho y las cintas abajo en la curva.
+[ 17.0– 19.2] Enróscalo siempre hasta el tope.
+[ 19.2– 21.7] Y si va a quedarse puesto o hay vibraciones,
+[ 21.7– 23.5] usa uno con tuerca y pasador.
+[ 23.5– 25.8] ¿Tú cómo lo pones con el bulón arriba o abajo?
