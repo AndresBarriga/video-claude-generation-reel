@@ -1,6 +1,7 @@
 # E144 · La tocas y se te va (saltar a una presa y quedarse)
 
-**Estado: borrador sin voz hecho (26-dic, 34 s). Falta el OK de Andrés (puerta 2) antes de pedir la voz.**
+**Estado: final hecho el 28-dic (ver `ficha.md`). Falta el OK de Andrés para publicar.**
+OK de Andrés (puerta 2): 2026-12-28 (11:39, manda la voz: «hazte ese bien hecho, ten cuidado que se entienda todo bien»)
 OK de Andrés (puerta 1): 2026-12-26 (09:08, «sí, dale con ganas»: arranque A, guion v2 y plan visual del momento cero)
 
 ## Opinión
@@ -88,6 +89,7 @@ Skip 29–36 % · guardados 10–20/1K · seguidores 1,5–3/1K (bloque; la refe
 - 26-dic 08:22 · Elige el arranque A. Pide explicar «el momento 0 y cuando llega a la pared» → guion v2.
 - 26-dic 09:01 · Guion v2: «Sí, está bien». Mucho esfuerzo en que el momento cero se entienda muy bien; ahí «igual considera 3D» (matiza el «sin 3D» de las 07:57). Quiere saber cómo se verá antes de empezar.
 - 26-dic 09:08 · OK al plan visual: «dale con ganas». Primero ver el momento cero en movimiento, luego el resto.
+- 28-dic 11:39 · Da por bueno el borrador y manda la voz de Danny. Prioridad: que se entienda todo.
 
 ## Contexto para quien produzca
 - Escenas en `src/historias/Toca/`: `salto.ts` (física: 400 px = 1 m), `Cero.tsx` (pared que gira), `EscCero.tsx` (momento cero), `EscMano.tsx` (mano 3D). Los tiempos salen de las palabras: con la voz real se recolocan solos, menos la duración de `freno.wav` (1,87 s de «sube» a «presa»), que hay que ajustar.

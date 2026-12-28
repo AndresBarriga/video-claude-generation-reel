@@ -15,9 +15,11 @@ export const acierto = (x: number, g: number, mira = 90) => g < 0 ? sube(x, -PAL
 export const EscGancho: React.FC<P> = ({ d, pal }) => {
   const f = useCurrentFrame(), fA = pal("Él") ?? pal("él") ?? 58, fE = (pal("Ella") ?? 84) - 3, fQ = pal("queda.") ?? 100;
   // tiempo: la llegada a velocidad real, cámara lentísima mientras «los dos tocan la presa», y otra vez real
-  const suelta = fA - 3, lento = 0.052, g = f < 3 ? f : f < suelta ? 3 + (f - 3) * lento : 3 + (suelta - 3) * lento + (f - suelta);
+  const suelta = Math.max(fA - 3, (pal("va.") ?? 70) - 9), lento = 0.052, g = f < 3 ? f : f < suelta ? 3 + (f - 3) * lento : 3 + (suelta - 3) * lento + (f - suelta);
   const gEl = Math.max(0, g - 2.2), gElla = g - 1.8, tc = T(SUELO_DY), imp = gEl - tc, sh = golpe(imp), ac = 0.86 * (1 - (1 - tr(f, 5, 15)) ** 3) + 0.14 * tr(f, 15, suelta), sal = sv(tr(f, suelta - 1, suelta + 5)), ella = sv(tr(f, fE, fE + 12));
-  const z = mix(mix(1.09, 1.47, ac), 1.07, sal) + 0.33 * ella, cy = mix(mix(1040, 846, ac), 1045, sal) - 225 * ella, cx = 540 + 190 * ella;
+  // «la presa»: la cámara se va a los dedos de él, que ya resbalan
+  const fL = (pal("tocan") ?? 13) + 12, ded = sv(tr(f, fL, fL + 7)), zD = 2.35 + 0.15 * tr(f, fL + 7, suelta);
+  const z = mix(mix(mix(1.09, 1.42, ac), zD, ded), 1.07, sal) + 0.33 * ella, cy = mix(mix(mix(1040, 852, ac), 730, ded), 1045, sal) - 225 * ella, cx = mix(mix(540, XL + 6, ded), 540, sal) + 190 * ella;
   return <AbsoluteFill><Cam x={cx} y={cy} z={z} sy={sh}><Esc xs={[XL, XR]} noche={0.22 * ac * (1 - sal)}>
     <Aire x={XR} y={1290} k={1 - f / 7} />
     <Quien3 q="el" p={fallo(XL, gEl)} g={f < suelta - 6 ? "esfuerzo" : imp > 6 ? "normal" : "miedo"} cae={0} />

@@ -14,7 +14,8 @@ export const Quien3: React.FC<{ q: "el" | "ella"; p: Pose; g?: Gesto; az?: numbe
 };
 /** Pared, presas del salto y sala, desde cualquier ángulo. az 0 = de espaldas, 90 = de perfil. */
 export const Esc: React.FC<{ az?: number; x0?: number; xs?: number[]; noche?: number; children?: React.ReactNode }> = ({ az = 0, x0 = 540, xs = [540], noche = 0, children }) => {
-  const C = camara(az, x0), corte = 860, xc = C.x({ x: corte, n: 0 }), w = 64 * C.s, id = React.useId().replace(/:/g, ""), g = { az, x0 };
+  // el canto se acerca al girar: de perfil, la base de las presas queda pegada a la pared
+  const C = camara(az, x0), k = Math.max(0, Math.min(1, (az - 6) / 60)), corte = 860 - 220 * k * k * (3 - 2 * k), xc = C.x({ x: corte, n: 0 }), w = 64 * C.s, id = React.useId().replace(/:/g, ""), g = { az, x0 };
   return <g>
     {az > 0 && <g><defs><linearGradient id="ce-f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#6A67A3" /><stop offset="1" stopColor="#8F8CC0" /></linearGradient></defs><rect x={-1600} y={-1400} width={4400} height={3100} fill="url(#ce-f)" />
       <g transform={`translate(${(90 - az) * 7} 0)`}><path d="M-900 420 H60 L190 1640 H-900 Z" fill="#7B78B2" /><path d="M60 420 L190 1640 H244 L104 420 Z" fill="#5E5B95" />{[[-300, 700, "#8E8BC4"], [-120, 560, "#C79A4A"], [-20, 900, "#8E8BC4"], [-220, 1050, "#C79A4A"], [20, 1300, "#8E8BC4"]].map(([x, y, c]) => <path key={`${x}${y}`} transform={`translate(${x} ${y}) scale(.6)`} d="M-60 -10 Q-52 -30 -10 -32 Q50 -30 58 -8 Q56 28 10 34 Q-50 30 -60 -10 Z" fill={c as string} />)}</g></g>}

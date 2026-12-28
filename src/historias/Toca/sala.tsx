@@ -9,7 +9,7 @@ export const SUELO = 1640, META = 540, SALE = 1040, PIE = 1500;
 export const JUSTO = 1012, SOBRA = 856;
 export const Pared: React.FC = () => <g>
   <defs><linearGradient id="to-w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#59568F" /><stop offset="1" stopColor="#38365F" /></linearGradient></defs>
-  <rect x={-1600} y={-1400} width={4400} height={3100} fill="url(#to-w)" />
+  <rect x={-9000} y={-1400} width={11800} height={3100} fill="url(#to-w)" />
   {[-700, -80, 540, 1160, 1780].map((x) => <path key={x} d={`M${x} -1400 V${SUELO}`} stroke="#2E2C52" strokeWidth={7} />)}{[-420, 260, 900].map((y) => <path key={y} d={`M-1600 ${y} H2800`} stroke="#2E2C52" strokeWidth={7} />)}
   {Array.from({ length: 22 * 16 }, (_, i) => <circle key={i} cx={-1400 + (i % 22) * 175} cy={-1050 + Math.floor(i / 22) * 168} r={5.5} fill="#2A284B" />)}
   <path d="M430 1160 L650 1160 L540 960 Z" fill="#6D69A8" /><path d="M540 960 L650 1160 L540 1110 Z" fill="#4C4980" />

@@ -10,12 +10,12 @@ def banda(x,fc,q=1.2):  # filtro de estado variable con frecuencia que cambia
         g=2*np.sin(np.pi*min(fc[i],SR/7)/SR); lo+=g*bp; hi=x[i]-lo-bp/q; bp+=g*hi; o[i]=bp
     return o
 # freno: aire y tono que bajan como baja la velocidad (lineal hasta 0)
-T=t(1.87); v=1-T/1.87; ph=2*np.pi*np.cumsum(70+330*v)/SR
+T=t(1.70); v=1-T/1.70; ph=2*np.pi*np.cumsum(70+330*v)/SR
 w("freno",banda(rng.normal(size=len(T)),180+2600*v,1.4)*v**.8*.9+.22*np.sin(ph)*v**.7+.08*np.sin(2*ph)*v,.8)
 # cero: golpe grave y un zumbido finísimo que se queda flotando
-T=t(3.2); g=np.sin(2*np.pi*np.cumsum(38+60*np.exp(-T*14))/SR)*np.exp(-T*2.6)
+T=t(3.5); g=np.sin(2*np.pi*np.cumsum(38+60*np.exp(-T*14))/SR)*np.exp(-T*2.6)
 b=sum(a*np.sin(2*np.pi*f*T+p)*(1-np.exp(-T*3)) for f,a,p in[(1244.5,.05,0),(1248,.05,1),(1864.7,.025,2),(2489,.012,.5)])*np.exp(-T*.55)
-c=banda(rng.normal(size=len(T)),900,.8)*np.exp(-T*22)*.5; f=np.minimum(1,(3.2-T)/.25); w("cero",(g+b+c)*f,.95)
+c=banda(rng.normal(size=len(T)),900,.8)*np.exp(-T*22)*.5; f=np.minimum(1,(3.5-T)/.3); w("cero",(g+b+c)*f,.95)
 # aire: vuelve el tiempo, caída
 T=t(.75); k=T/.75; w("caeaire",banda(rng.normal(size=len(T)),300+2400*k**1.5,1.1)*np.sin(np.pi*np.minimum(1,k*1.04))**1.3,.8)
 # palma: la mano contra la presa

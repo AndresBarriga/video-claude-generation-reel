@@ -9,7 +9,7 @@ import { META } from "./sala";
 const X = 540;
 export const AZ = 77;
 /** Cámara compartida por él y por ella para poder compararlos: de espaldas → de perfil. */
-export const camGiro = (k: number) => ({ x: mix(X, 480, k), y: mix(786, 752, k), z: mix(1.24, 1.44, k) });
+export const camGiro = (k: number) => ({ x: mix(X, 462, k), y: mix(786, 752, k), z: mix(1.24, 1.44, k) });
 export const EscCero: React.FC<P> = ({ d, pal }) => {
   const f = useCurrentFrame(), f0 = 11, fz = (pal("presa.") ?? 62) + 5, fg = fz + 7, fs = (pal("solo") ?? 150) - 2, fr = (pal("partir") ?? 120) - 3;
   const u = (fz - f) / (fz - f0), dyS = f < f0 ? mix(AGACHA, DESPEGA, (tr(f, 1, f0)) ** 1.7) : f < fz ? DESPEGA * u * u : 0;
@@ -21,7 +21,7 @@ export const EscCero: React.FC<P> = ({ d, pal }) => {
     <Marcas x={X} dy={dy} o={(1 - tr(f, fg, fg + 9)) * (f < fz ? 1 : 0.8)} />
     <Quien3 q="el" az={az} p={sube(X, dy, { en: f >= fz, tiembla: enc ? 0 : 0 })} g={f >= fs + 2 ? "miedo" : f < fz ? "esfuerzo" : "normal"} />
     {f >= fz - 1 && <Motas x={X} az={az} x0={X} t={tm} n={84} />}
-    <Raya x0={mix(X - 330, 150, giro)} x1={mix(X + 330, 640, giro)} y={META - 14} c={AM} k={tr(f, fr, fr + 10)} /><Cero x={mix(X - 330, 236, giro)} y={META - 14} c={AM} k={pop(f, fr + 2, 8)} /></Esc></Cam>
+    <Raya x0={mix(X - 330, 150, giro)} x1={mix(X + 330, 562, giro)} y={META - 14} c={AM} k={tr(f, fr, fr + 10)} /><Cero x={mix(X - 330, 236, giro)} y={META - 14} c={AM} k={pop(f, fr + 2, 8)} /></Esc></Cam>
     <Contador v={f < fz ? Math.max(1, v) : v} c={f < fz ? "#fff" : enc ? AM : RO} k={pop(f, 8, 6)} s={f < fz ? 1 : 1 + 0.42 * Math.exp(-(f - fz) / 5) + 0.16 * (enc ? 1 : 0)} />
     {f >= fz && f < fz + 3 && <AbsoluteFill style={{ background: "#fff", opacity: 0.55 * (1 - (f - fz) / 3) }} />}{void d}</AbsoluteFill>;
 };

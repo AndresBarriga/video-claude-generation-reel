@@ -10,7 +10,7 @@ import { AGACHA, DESPEGA, G, PALMO, kmh, sube } from "./salto";
 import { META } from "./sala";
 const X = 540, ALTO = 118;
 /** Las dos rayas: el cero de él, en la presa; el de ella, un palmo por encima. */
-export const Rayas: React.FC<{ k: number; palmo?: number; x0?: number; x1?: number; xc?: number }> = ({ k, palmo = 1, x0 = 150, x1 = 640, xc = 236 }) => <g><Raya x0={x0} x1={x1} y={META - 14 - PALMO} c={VE} k={k} /><Cero x={xc} y={META - 14 - PALMO} c={VE} k={k > 0.3 ? sv((k - 0.3) / 0.5) : 0} r={34} />{palmo > 0 && <g opacity={palmo}><path d={`M${xc + 92} ${META - 26} V${META - 80} M${xc + 76} ${META - 64} L${xc + 92} ${META - 82} L${xc + 108} ${META - 64}`} stroke="#fff" strokeWidth={9} strokeLinecap="round" strokeLinejoin="round" fill="none" /></g>}</g>;
+export const Rayas: React.FC<{ k: number; palmo?: number; x0?: number; x1?: number; xc?: number }> = ({ k, palmo = 1, x0 = 150, x1 = 562, xc = 236 }) => <g><Raya x0={x0} x1={x1} y={META - 14 - PALMO} c={VE} k={k} /><Cero x={xc} y={META - 14 - PALMO} c={VE} k={k > 0.3 ? sv((k - 0.3) / 0.5) : 0} r={34} />{palmo > 0 && <g opacity={palmo}><path d={`M${xc + 92} ${META - 26} V${META - 80} M${xc + 76} ${META - 64} L${xc + 92} ${META - 82} L${xc + 108} ${META - 64}`} stroke="#fff" strokeWidth={9} strokeLinecap="round" strokeLinejoin="round" fill="none" /></g>}</g>;
 /** Lo que falta de salto, en puntos: uno cada misma fracción de segundo. */
 const Camino: React.FC<{ x: number; desde: number; k: number }> = ({ x, desde, k }) => { const D = desde + PALMO, n = 9; return <g>{Array.from({ length: n + 1 }, (_, i) => { const u = 1 - i / n, y = META - 14 - PALMO + D * u * u, e = sv(k * (n + 3) - i); return e <= 0 ? null : <circle key={i} cx={x} cy={y} r={11 * e} fill={VE} stroke={T} strokeWidth={5} />; })}</g>; };
 export const EscPiernas: React.FC<P> = ({ d, pal }) => {
@@ -23,7 +23,7 @@ export const EscPiernas: React.FC<P> = ({ d, pal }) => {
     <Quien3 q="ella" az={AZ * giro} p={sube(X, alto, { nod: 28 })} g="esfuerzo" />
     {fl > 0 && [-1, 1].map((l) => { const y = 1470 - 26 * ((f * 0.9) % 10) / 10 - 40 * tr(f, fp - 2, fp + 5); return <path key={l} d={`M${X + l * 262} ${y} V${y - 190 * fl} M${X + l * 262 - 44} ${y - 190 * fl + 50} L${X + l * 262} ${y - 190 * fl} L${X + l * 262 + 44} ${y - 190 * fl + 50}`} stroke={VE} strokeWidth={22} strokeLinecap="round" strokeLinejoin="round" fill="none" opacity={fl * (1 - tr(f, fp + 2, fp + 6))} />; })}
     {f > fr && <Motas x={X} az={AZ * giro} x0={X} n={22} t={4} semilla="p" />}
-    {giro > 0.9 && <><Raya x0={150} x1={640} y={META - 14} c={AM} k={tr(f, fs + 6, fs + 16)} /><Cero x={236} y={META - 14} c={AM} k={pop(f, fs + 10, 8)} r={34} /></>}
+    {giro > 0.9 && <><Raya x0={150} x1={562} y={META - 14} c={AM} k={tr(f, fs + 6, fs + 16)} /><Cero x={236} y={META - 14} c={AM} k={pop(f, fs + 10, 8)} r={34} /></>}
     <Camino x={470} desde={ALTO + 6} k={tr(f, fc - 4, fx - 8)} /><Rayas k={tr(f, fq + 4, fx)} palmo={sv(tr(f, fx - 2, fx + 5))} /></Esc></Cam>{void d}</AbsoluteFill>;
 };
 export const EscSubiendo: React.FC<P> = ({ d, pal }) => {
@@ -34,7 +34,7 @@ export const EscSubiendo: React.FC<P> = ({ d, pal }) => {
   const C = camGiro(1), zr = 1 - sv(tr(f, 0, 16)), z = C.z + 0.14 * sv(tr(f, ft - 8, fY)) + 0.44 * zr;
   return <AbsoluteFill><Cam x={C.x + 14 * sv(tr(f, ft - 8, fY)) - 60 * zr} y={C.y - 60 * sv(tr(f, ft - 8, fY)) - 118 * zr} z={z} sy={lat}><Esc az={AZ} noche={0.5}>
     <Quien3 q="ella" az={AZ} p={sube(X, dy, { en: f >= fp, nod: 28 })} g={f > fp ? "normal" : "esfuerzo"} />
-    <Raya x0={150} x1={640} y={META - 14} c={AM} k={1} /><Cero x={236} y={META - 14} c={AM} r={34} /><Rayas k={1} palmo={0} />
+    <Raya x0={150} x1={562} y={META - 14} c={AM} k={1} /><Cero x={236} y={META - 14} c={AM} r={34} /><Rayas k={1} palmo={0} />
     {f >= fp && <><Motas x={X} az={AZ} x0={X} n={34} t={5 + 0.03 * (f - fp)} semilla="q" />{[0, 1, 2].map((i) => { const k = ((f * 0.055 + i / 3) % 1), y = META + 330 - 150 * k; return <path key={i} d={`M${300 - 34} ${y + 34} L300 ${y} L${300 + 34} ${y + 34}`} stroke={VE} strokeWidth={17} strokeLinecap="round" strokeLinejoin="round" fill="none" opacity={Math.sin(k * Math.PI) * sv(tr(f, ft - 4, ft + 4))} />; })}</>}</Esc></Cam>
     <Contador v={kmh(D * u * u)} c={VE} k={pop(f, 11, 7)} s={1 + 0.3 * Math.exp(-Math.max(0, f - fp) / 5) * (f >= fp ? 1 : 0) + 0.14 * pul} /></AbsoluteFill>;
 };

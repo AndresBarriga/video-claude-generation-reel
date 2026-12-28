@@ -34,7 +34,7 @@ export const EscCierre: React.FC<P> = ({ d, pal }) => {
     // «agárrala antes del momento cero»: él, de perfil; cierra la mano mientras el contador llega a cero
     const g = f - fg + 2, k = tr(f, fg + 2, fc + 2), u = uf * (1 - k), dy = -PALMO + D * u * u, ag = sv(tr(f, fg + 6, fg + 24)), C = camGiro(1), fin = f - fc - 2, hang = fin > 0 ? cuelgaDy(T(PALMO) + fin * 0.5) : dy;
     return <AbsoluteFill><Cam x={C.x + 6} y={C.y - 30 - 26 * k} z={C.z + 0.06 + 0.1 * k}><Esc az={AZ} noche={0.5 - 0.25 * sv(tr(fin, 0, 8))}>
-      <Rayas k={1} palmo={0} /><Raya x0={150} x1={640} y={META - 14} c={AM} k={1} />
+      <Rayas k={1} palmo={0} /><Raya x0={150} x1={562} y={META - 14} c={AM} k={1} />
       <Motas x={540} az={AZ} x0={540} n={40} t={4 + 0.04 * g + (fin > 0 ? fin * 0.4 : 0)} semilla="w" />
       <Quien3 q="el" az={AZ} p={sube(540, hang, { en: true, ag, nod: 26, vaiven: fin > 0 ? 18 * Math.sin(fin * 0.2) : 0 })} g={ag > 0.9 ? "alivio" : "esfuerzo"} />
       <Cero x={236} y={META - 14 - PALMO} c={VE} k={1} r={34 * (1 + 0.6 * Math.max(0, 1 - Math.abs(fin - 1) / 7))} /></Esc></Cam>

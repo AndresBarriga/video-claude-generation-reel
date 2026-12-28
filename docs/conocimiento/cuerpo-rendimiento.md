@@ -35,3 +35,9 @@
 - Campus: 5 semanas mejoraron el bloque en 16 hombres de 7a+ o más (Stien 2021): no dice nada de niveles más bajos. UIAA: solo veteranos; BMC: menores de 18, nunca sin pies ni en dinámico; Morrison y Schöffl (BMC) van más lejos: menores de 18, no al campus.
 - Plafón: 3–5 movimientos al máximo, minutos entre intentos (Hörst); parar antes de que baje la calidad (Lattice).
 - Sesión 5-4-3 (E143, propuesta): dominadas explosivas 3 × 3–5, parar cuando baja la potencia (Hörst, trainingforclimbing.com/?p=12645), 3 min entre series (Hörst, nicros.com/?p=1679); bloque límite 3–4 problemas, 4–6 intentos, 2–3 min, 1–2 veces por semana y 48 h entre sesiones (mojagear.com/?p=51255). La combinación 5-4-3 es nuestra, no está probada en un estudio.
+
+## Lances: llegar y que no se te vaya (E144, 28-dic)
+- **Momento cero:** el instante en que dejas de subir y empiezas a caer. Si coincide con la presa, no queda margen: en una décima ya has bajado 5 cm (caída libre, ½·9,8·0,1²).
+- **Consejo:** empujar con las piernas, apuntar por encima de la presa y agarrarla aún subiendo.
+- **Fuente:** Fuss y Niegl, *Instrumented Climbing Holds and Dynamics of Sport Climbing* (The Engineering of Sport 6, 2006), doble lance: quienes lo logran saltan más de lo necesario y agarran antes del punto muerto; cuanto más cerca de él, mayor pico de fuerza en los dedos.
+- **Lo que NO dice:** no hemos leído el texto completo, solo resúmenes; sin número de escaladores ni cifras. Es a dos manos y sin pies: con los pies puestos, el consejo habitual es agarrar en el punto muerto (*deadpoint*).

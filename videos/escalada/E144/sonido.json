@@ -38,27 +38,27 @@
    "nombre": "yemas",
    "inicio": {
     "escena": 0,
-    "mas": 0.7
+    "mas": 0.75
    },
    "volumen": 0.3,
-   "duracion": 0.95
+   "duracion": 1.1
   },
   {
    "nombre": "caeaire",
    "inicio": {
     "escena": 0,
-    "palabra": "él",
-    "mas": -0.05
+    "palabra": "va.",
+    "mas": -0.33
    },
    "volumen": 0.55,
-   "duracion": 0.7
+   "duracion": 0.6
   },
   {
    "nombre": "golpe",
    "inicio": {
     "escena": 0,
     "palabra": "va.",
-    "mas": -0.1
+    "mas": 0.06
    },
    "volumen": 0.8,
    "duracion": 0.8
@@ -107,7 +107,7 @@
     "mas": 0.36
    },
    "volumen": 0.6,
-   "duracion": 1.87
+   "duracion": 1.7
   },
   {
    "silencio": true,
@@ -116,7 +116,7 @@
     "palabra": "presa.",
     "mas": 0.14
    },
-   "duracion": 2.75
+   "duracion": 3.2
   },
   {
    "nombre": "cero",
@@ -126,7 +126,7 @@
     "mas": 0.16
    },
    "volumen": 0.95,
-   "duracion": 3.2,
+   "duracion": 3.5,
    "ignoraSilencio": true
   },
   {
@@ -405,7 +405,7 @@
    "inicio": {
     "escena": "cierre",
     "palabra": "mándaselo",
-    "mas": 0.3
+    "mas": 0.33
    },
    "volumen": 0.5,
    "duracion": 0.28
@@ -415,7 +415,7 @@
    "inicio": {
     "escena": "cierre",
     "palabra": "quien",
-    "mas": 0.12
+    "mas": 0.17
    },
    "volumen": 0.6,
    "duracion": 0.7
@@ -425,7 +425,7 @@
    "inicio": {
     "escena": "cierre",
     "palabra": "siempre",
-    "mas": 0.75
+    "mas": 0.92
    },
    "volumen": 0.5,
    "duracion": 0.28
@@ -435,7 +435,7 @@
    "inicio": {
     "escena": "cierre",
     "palabra": "roza.",
-    "mas": 0.3
+    "mas": 0.75
    },
    "volumen": 0.65,
    "duracion": 0.7
