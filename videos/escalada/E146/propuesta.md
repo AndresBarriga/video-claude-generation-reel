@@ -1,6 +1,8 @@
 # E146 · Este vídeo es tu cronómetro (test del bloqueo)
 
-**Estado: propuesta del 27-dic-2026, a la espera de que Andrés elija arranque y dé el OK de la puerta 1.** Hoja: `arranques.png`.
+**Estado: en producción (28-dic).** Hoja: `arranques.png`.
+
+OK de Andrés (puerta 1): 2026-12-28 (11:54: tras pedirle el OK al arranque y al texto, manda la voz ya grabada con el texto definitivo; se monta directamente con ella)
 
 ## v3 (28-dic): test + el entreno que te toca. Manda esto y `guion.json`
 - **Por qué:** faltaba «¿y si no llego?». Las rutinas (Físico 3,60 · 3 rondas 3,15) convirtieron algo más que el Test de dedos (2,99) y se guardaron el doble (Muse, 27-dic).

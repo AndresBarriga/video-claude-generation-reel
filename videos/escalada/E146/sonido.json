@@ -1,0 +1,23 @@
+{ "bajoVoz": 0.3, "efectos": [
+  { "nombre": "musica", "inicio": { "escena": 0 }, "fin": { "escena": "cierre", "final": true }, "volumen": 0.1, "bucle": true, "fundido": [0.05, 0.6] },
+  { "nombre": "roce", "inicio": { "escena": 0 }, "duracion": 0.45, "volumen": 0.6 },
+  { "nombre": "zas", "inicio": { "escena": 0, "palabra": "abre.", "mas": -0.35 }, "duracion": 0.5, "volumen": 0.6 },
+  { "nombre": "golpe", "inicio": { "escena": "bloqueo", "palabra": "bloqueo:" }, "duracion": 0.6, "volumen": 0.55 },
+  { "nombre": "roce", "inicio": { "escena": "bloqueo", "palabra": "aguantar" }, "duracion": 0.45, "volumen": 0.45 },
+  { "nombre": "zas", "inicio": { "escena": "como", "palabra": "y" }, "duracion": 0.5, "volumen": 0.4 },
+  { "nombre": "clic", "inicio": { "escena": "como", "palabra": "aguanta." }, "duracion": 0.3, "volumen": 0.5 },
+  { "silencio": true, "inicio": { "escena": "como", "final": true, "mas": -0.25 }, "duracion": 0.25 },
+  { "nombre": "golpe", "inicio": { "escena": "rojo", "palabra": "veinte" }, "duracion": 0.6, "volumen": 0.65 },
+  { "nombre": "roce", "inicio": { "escena": "rojo", "palabra": "cajón," }, "duracion": 0.45, "volumen": 0.4 },
+  { "nombre": "clic", "inicio": { "escena": "rojo", "palabra": "baja" }, "duracion": 0.3, "volumen": 0.45 },
+  { "nombre": "golpe", "inicio": { "escena": "rojo", "palabra": "tres" }, "duracion": 0.6, "volumen": 0.5 },
+  { "nombre": "chasquido", "inicio": { "escena": "verde", "palabra": "veinte?" }, "duracion": 0.5, "volumen": 0.4 },
+  { "nombre": "clic", "inicio": { "escena": "verde", "palabra": "para" }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "clic", "inicio": { "escena": "verde", "palabra": "mitad." }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "clic", "inicio": { "escena": "verde", "palabra": "casi" }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "golpe", "inicio": { "escena": "verde", "palabra": "tres" }, "duracion": 0.6, "volumen": 0.5 },
+  { "nombre": "clic", "inicio": { "escena": "descanso", "palabra": "cinco" }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "chasquido", "inicio": { "escena": "cierre", "mas": 0.55 }, "duracion": 0.5, "volumen": 0.5 },
+  { "nombre": "clic", "inicio": { "escena": "cierre", "palabra": "a" }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "zas", "inicio": { "escena": "cierre", "final": true, "mas": -0.24 }, "duracion": 0.24, "volumen": 0.5 }
+] }
