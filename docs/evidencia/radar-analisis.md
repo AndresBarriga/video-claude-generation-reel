@@ -1,5 +1,7 @@
 # Análisis del radar (lo más nuevo arriba)
 
+> ⚠️ 2026-12-28: `docs/radar.md` es del 2026-12-24 (la Action «Radar de virales» de hoy lunes no se ha ejecutado). Análisis de hoy no hecho; pendientes sin analisis.md: climbr_app (2), scuola.di.arrampicata (3), tuzzo.outdoors, yanoloverasigual.
+
 ## Resumen vigente (se actualiza cada lunes)
 Confianza: alta = ≥2 cuentas y ≥5 reels orgánicos · media = 1–2 cuentas · baja = 1 reel o confundido por tamaño/CTA.
 
