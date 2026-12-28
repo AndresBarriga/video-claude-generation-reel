@@ -90,6 +90,7 @@ Skip 29–36 % · guardados 10–20/1K · seguidores 1,5–3/1K (bloque; la refe
 - 26-dic 09:01 · Guion v2: «Sí, está bien». Mucho esfuerzo en que el momento cero se entienda muy bien; ahí «igual considera 3D» (matiza el «sin 3D» de las 07:57). Quiere saber cómo se verá antes de empezar.
 - 26-dic 09:08 · OK al plan visual: «dale con ganas». Primero ver el momento cero en movimiento, luego el resto.
 - 28-dic 11:39 · Da por bueno el borrador y manda la voz de Danny. Prioridad: que se entienda todo.
+- 28-dic 12:17 · Le gusta el vídeo, pero duda del consejo: «¿no debería ser justo cuando los km están a 0? Si te pasas puedes cogerla, pero más difícil». Comprobado con el estudio de 2010 (`docs/conocimiento/cuerpo-rendimiento.md`): el consejo vale para el salto a dos manos, pero el dibujo exagera (20 cm de sobra, 7 km/h). **Propuesto, sin OK:** 10 cm y 5 km/h; voz «Agárrala justo antes del momento cero» (solo esa frase); fuente en pantalla «Fuss y Niegl, 2010»; en el pie, aclarar que con un pie o una mano en la pared se agarra en el cero.
 
 ## Contexto para quien produzca
 - Escenas en `src/historias/Toca/`: `salto.ts` (física: 400 px = 1 m), `Cero.tsx` (pared que gira), `EscCero.tsx` (momento cero), `EscMano.tsx` (mano 3D). Los tiempos salen de las palabras: con la voz real se recolocan solos, menos la duración de `freno.wav` (1,87 s de «sube» a «presa»), que hay que ajustar.
