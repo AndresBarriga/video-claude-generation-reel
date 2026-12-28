@@ -10,8 +10,10 @@ import { EscGancho, EscLento } from "./EscGancho";
 import { EscCero } from "./EscCero";
 import { EscCae5 } from "./EscMano";
 import { EscPiernas, EscSubiendo } from "./EscElla";
-import { EscAhora, EscCierre } from "./EscCierre";
-const ESCENAS: Record<string, React.FC<P>> = { gancho: EscGancho, lento: EscLento, cero: EscCero, cae5: EscCae5, piernas: EscPiernas, subiendo: EscSubiendo, ahoraEl: EscAhora, cierre: EscCierre };
+import { EscMedido } from "./EscMedido";
+import { EscAhora, EscRegla } from "./EscRegla";
+import { EscCierre } from "./EscCierre";
+const ESCENAS: Record<string, React.FC<P>> = { gancho: EscGancho, lento: EscLento, cero: EscCero, cae5: EscCae5, piernas: EscPiernas, subiendo: EscSubiendo, medido: EscMedido, ahoraEl: EscAhora, regla: EscRegla, cierre: EscCierre };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 export const Toca: React.FC<{ datos: Datos }> = ({ datos }) => {
   const { fps, durationInFrames } = useVideoConfig(), f = useCurrentFrame(), n = datos.escenas.length, ini1 = datos.escenas[1]?.inicio ?? 0, fin = datos.palabras.find((p) => norm(p.w) === "mandaselo")?.start ?? 1e9;

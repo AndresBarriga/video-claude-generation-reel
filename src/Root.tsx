@@ -126,7 +126,6 @@ import { HojaRutina, HojaRutina2 } from "./historias/Rutina/Arranques";
 import { Cincuenta } from "./historias/Cincuenta";
 import { Toca } from "./historias/Toca";
 import { HojaToca, HojaTocaClave } from "./historias/Toca/Arranques";
-import { BocetoRegla } from "./historias/Toca/Regla";
 import { HojaCincuenta, HojaCincuentaElegido } from "./historias/Cincuenta/Arranques";
 import { HojaSemana, HojaSemanaElegida } from "./historias/Semana/Arranques";
 import { Sexta } from "./historias/Sexta";
@@ -175,7 +174,6 @@ export const Root: React.FC = () => (
   <Still id="HojaCincuenta" component={HojaCincuenta} width={1944} height={2300} />
   <Still id="HojaCincuentaElegido" component={HojaCincuentaElegido} width={1944} height={764} />
   <Still id="HojaToca" component={HojaToca} width={1944} height={2300} />
-  <Still id="BocetoRegla" component={BocetoRegla} width={3360} height={1980} />
   <Still id="HojaTocaClave" component={HojaTocaClave} width={1944} height={764} />
   <Still id="HojaGiro" component={HojaGiro} width={2160} height={1606} />
       <Still id="GuiaDib" component={GuiaDib as any} width={1080} height={1300} defaultProps={{ id: "abierta" }} />

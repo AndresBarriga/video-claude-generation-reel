@@ -68,22 +68,35 @@
   },
   {
    "tipo": "texto",
+   "visual": "medido",
+   "texto": "Lo midieron en cincuenta y siete saltos. Los que salieron, todos así."
+  },
+  {
+   "tipo": "texto",
    "visual": "ahoraEl",
-   "texto": "Ahora él.",
+   "texto": "Ahora él."
+  },
+  {
+   "tipo": "texto",
+   "visual": "regla",
+   "texto": "Imagina otra presa, diez centímetros más arriba. Salta a por esa. Y agarra la de verdad al pasar.",
+   "claves": [
+    "diez",
+    "centímetros"
+   ],
    "cierra": [
     "L2"
-   ],
-   "pausa": 0.6
+   ]
   },
   {
    "tipo": "cierre",
    "visual": "cierre",
-   "texto": "Salta más alto que la presa. Agárrala antes del momento cero. Y mándaselo a quien siempre la roza."
+   "texto": "Y mándaselo a quien siempre la roza."
   }
  ],
  "gl": "swangle",
  "fuentes": [
-  "Fuss y Niegl, Instrumented Climbing Holds and Dynamics of Sport Climbing (The Engineering of Sport 6, 2006): doble dyno; agarrar antes del punto muerto baja el pico de fuerza en los dedos",
+  "Fuss y Niegl, Biomechanics of the two-handed dyno technique for sport climbing (2010): 9 escaladores, 57 saltos, 18 logrados, todos antes del punto muerto; saltar al menos 10 cm más de lo necesario",
   "Caída libre desde parado: ½ · 9,8 · 0,1² = 4,9 cm",
   "Climbing Tech Tips 17 y Philadelphia Rock Gyms: empujar con cadera y piernas"
  ]

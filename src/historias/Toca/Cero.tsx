@@ -1,5 +1,6 @@
 // E144 · el momento cero: el salto congelado y la cámara que lo rodea. Personajes de la cuenta (dibujo plano) sobre esqueleto en 3D (Altos/Cuerpo3).
 import React from "react";
+import { useCurrentFrame } from "remotion";
 import type { Gesto } from "../Giro/Espalda";
 import { Agarre } from "../Altos/Pared3";
 import { Cuerpo3 } from "../Altos/Cuerpo3";
@@ -14,8 +15,8 @@ export const Quien3: React.FC<{ q: "el" | "ella"; p: Pose; g?: Gesto; az?: numbe
 };
 /** Pared, presas del salto y sala, desde cualquier ángulo. az 0 = de espaldas, 90 = de perfil. */
 /** La presa que no existe: contorno verde a trazos, 40 px (10 cm) por encima de la de verdad. */
-const Fantasma: React.FC<{ x: number; az: number; x0: number; k: number }> = ({ x, az, x0, k }) => { const C = camara(az, x0), px = C.x({ x, n: 0 }), e = { fill: "#4CC38A", fillOpacity: 0.32, stroke: "#6BE3A8", strokeWidth: 5, strokeDasharray: "15 10", strokeLinejoin: "round" as const };
-  return <g opacity={k} transform={`translate(0 ${META - 40})`}>{C.c > 0.5 ? <path transform={`translate(${px} 0)`} d="M-114 -14 Q-90 -30 0 -31 Q90 -30 115 -14 Q120 12 60 24 Q0 31 -60 23 Q-120 12 -114 -14 Z" {...e} /> : <path transform={`translate(${px - 96} 0)`} d="M0 -10 Q30 -22 52 -8 Q84 -6 118 -26 V26 Q70 24 34 20 Q-4 14 0 -10 Z" {...e} />}</g>; };
+const Fantasma: React.FC<{ x: number; az: number; x0: number; k: number }> = ({ x, az, x0, k }) => { const f = useCurrentFrame(), C = camara(az, x0), px = C.x({ x, n: 0 }), e = { strokeDashoffset: -f * 0.9, fill: "#4CC38A", fillOpacity: 0.5, stroke: "#8DF5C0", strokeWidth: 8, strokeDasharray: "18 12", strokeLinejoin: "round" as const, vectorEffect: "non-scaling-stroke" as const }, q = (v: number) => { const t = Math.max(0, Math.min(1, (v - 0.35) / 0.4)); return t * t * (3 - 2 * t); };
+  return <g opacity={Math.min(1, k * 1.6)} transform={`translate(0 ${META - 40 * k + 2.2 * Math.sin(f * 0.16)})`}>{q(C.c) > 0 && <path opacity={q(C.c)} transform={`translate(${px - 58 * C.s} 0) scale(${C.c} 1)`} d="M-114 -14 Q-90 -30 0 -31 Q90 -30 115 -14 Q120 12 60 24 Q0 31 -60 23 Q-120 12 -114 -14 Z" {...e} />}{q(C.s) > 0 && <path opacity={q(C.s)} transform={`translate(${px + 93 * C.c} 0) scale(${C.s} 1)`} d="M-118 -10 Q-88 -22 -66 -8 Q-34 -6 0 -26 V26 Q-48 24 -84 20 Q-122 14 -118 -10 Z" {...e} />}</g>; };
 export const Esc: React.FC<{ az?: number; x0?: number; xs?: number[]; noche?: number; /** presa imaginaria, 10 cm por encima (0–1) */ fantasma?: number; children?: React.ReactNode }> = ({ az = 0, x0 = 540, xs = [540], noche = 0, fantasma = 0, children }) => {
   // el canto se acerca al girar: de perfil, la base de las presas queda pegada a la pared
   const C = camara(az, x0), k = Math.max(0, Math.min(1, (az - 6) / 60)), corte = 860 - 220 * k * k * (3 - 2 * k), xc = C.x({ x: corte, n: 0 }), w = 64 * C.s, id = React.useId().replace(/:/g, ""), g = { az, x0 };

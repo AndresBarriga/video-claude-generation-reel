@@ -3,7 +3,7 @@
 import type { Pose } from "../Altos/esqueleto";
 import { META, SALE, PIE } from "./sala";
 export const N = 82, G = 0.5 * 9.8 * 400 / 900; // px por fotograma² (a 30 fps), ya con el ½
-export const DESPEGA = 150, AGACHA = 330, PALMO = 80, COLGADO = -22, SUELO_DY = 424;
+export const DESPEGA = 150, AGACHA = 330, /** lo que sube de más quien lo hace bien: 40 px = 10 cm (Fuss y Niegl, 2010) */ PALMO = 40, COLGADO = -22, SUELO_DY = 424;
 /** Velocidad (km/h) a d px del punto más alto. */
 export const kmh = (d: number) => Math.sqrt(2 * 9.8 * Math.max(0, d) / 400) * 3.6;
 /** Fotogramas (a velocidad real) hasta el punto más alto desde d px por debajo. */
@@ -11,7 +11,7 @@ export const T = (d: number) => Math.sqrt(d / G);
 const v3 = (x: number, y: number, n: number) => ({ x, y, n }), L = (a: number, b: number, t: number) => a + (b - a) * t;
 const sv = (x: number) => { const t = Math.max(0, Math.min(1, x)); return t * t * (3 - 2 * t); };
 type O = { /** manos en la presa de arriba */ en?: boolean; /** 0 yemas – 1 mano cerrada */ ag?: number; /** vaivén de las piernas */ vaiven?: number; tiembla?: number; mira?: number; nod?: number };
-/** Subiendo o colgado. dy 330 = agachado en la salida · 150 = despega · 0 = roza la presa · −80 = lo más alto de ella. */
+/** Subiendo o colgado. dy 330 = agachado en la salida · 150 = despega · 0 = roza la presa · −40 = lo más alto de ella. */
 export const sube = (x: number, dy: number, { en, ag = 0, vaiven = 0, tiembla = 0, mira = 90, nod }: O = {}): Pose => {
   const suelta = sv((215 - dy) / 120), pies = sv((DESPEGA + 4 - dy) / 95), pliega = sv((dy - 150) / 180), t = tiembla;
   const hx = L(88, en ? 64 : 56, suelta), my = en ? META + L(26, 4, ag) + Math.max(0, dy) * (ag > 0.5 ? 0 : 1) : L(SALE + 5, META + 26 + dy, suelta), arco = Math.sin(suelta * Math.PI) * 46;
@@ -28,6 +28,6 @@ export const cae = (x: number, dy: number): Pose => {
 };
 /** En la colchoneta. k 0 = recién caído, en cuclillas · 1 = de pie, mirando arriba. */
 export const suelo = (x: number, k: number): Pose => ({ cadera: v3(x - 10, L(1428, 1302, k), L(262, 236, k)), hombros: v3(x - 14, L(1276, 1130, k), L(300, 238, k)), giro: 0, mira: 90, nod: L(4, 26, k), manoD: v3(x + L(176, 104, k), L(1470, 1330, k), 262), manoI: v3(x - L(198, 124, k), L(1470, 1330, k), 262), dirD: L(128, 168, k), dirI: L(-128, -168, k), fija: 1, agD: 0.4, agI: 0.4, pieD: v3(x + 96, 1632, 170), pieI: v3(x - 92, 1632, 180), pieGD: -40, pieGI: 40, rodD: v3(1, -0.3, -0.2), rodI: v3(-1, -0.3, -0.2), codoD: v3(1, 0.1, 0.3), codoI: v3(-1, 0.1, 0.3) });
-/** Colgada de la presa tras agarrarla. g = fotogramas reales desde que se cierra la mano (a 80 px de sobra). */
+/** Colgada de la presa tras agarrarla. g = fotogramas reales desde que se cierra la mano (a PALMO px de su punto más alto). */
 export const cuelgaDy = (g: number) => { const t = T(PALMO); if (g < t) return -PALMO + G * (t - g) ** 2; const b = g - t, d = COLGADO - -PALMO; return Math.min(COLGADO + 14 * Math.exp(-b / 7) * Math.max(0, Math.sin((b - T(d)) * 0.5)), -PALMO + G * b * b); };
 export const vaiven = (g: number) => (g < 0 ? 0 : 84 * Math.sin(g * 0.21) * Math.exp(-g / 34));

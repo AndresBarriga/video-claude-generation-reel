@@ -1,6 +1,6 @@
 # E144 · La tocas y se te va (saltar a una presa y quedarse)
 
-**Estado: final hecho el 28-dic (ver `ficha.md`). Falta el OK de Andrés para publicar.**
+**Estado: final 2 hecho el 28-dic, con la presa imaginaria (ver `ficha.md`). Falta el OK de Andrés para publicar.**
 OK de Andrés (puerta 2): 2026-12-28 (11:39, manda la voz: «hazte ese bien hecho, ten cuidado que se entienda todo bien»)
 OK de Andrés (puerta 1): 2026-12-26 (09:08, «sí, dale con ganas»: arranque A, guion v2 y plan visual del momento cero)
 
@@ -12,7 +12,7 @@ Riesgos: (1) es un salto de bloque y nuestro público es sobre todo de cuerda; (
 ¿Le importa? Sí: rozar la presa y caerse da rabia y le pasa a cualquiera. ¿No lo sabe ya? Cree que le falta fuerza o altura; pocos saben que llegar justo carga más los dedos.
 
 ## Mensaje
-Si solo la rozas, salta más arriba que la presa y agárrala antes del momento cero (cuando dejas de subir y empiezas a caer).
+Imagina otra presa 10 cm más arriba, salta a por esa y agarra la de verdad al pasar (aún subiendo). *(28-dic; antes: «agárrala antes del momento cero».)*
 
 ## Arranques (hoja: `arranques.png`; el resto del vídeo, `clave.png`)
 | | forma | pregunta (s 2) | se responde | envío | clar. / curios. / juego / verdad |
@@ -24,7 +24,7 @@ Sonido: magnesio y zapatilla al saltar, palmada en la presa, golpe en la colchon
 Cuatro fallos (A): retraso, en «tocan» · confusión, no: se ve · irrelevancia, titular en «tú» · desinterés, los dos saltan igual y solo uno se queda.
 C es la más rara, pero la menos clara para quien no escala.
 
-## Guion v2 (~32 s, arranque A; el texto exacto, en `guion.json`)
+## Guion v2 (~32 s, arranque A; desde el s 25 lo sustituye el final 2: texto exacto en `guion.json`)
 | s | Voz | Se ve |
 |---|---|---|
 | 0–4 | Los dos tocan la presa. A él se le va. Ella se queda. | F0: él con los dedos en la presa, resbalando; luego salta ella. Abre L1 |
@@ -91,7 +91,8 @@ Skip 29–36 % · guardados 10–20/1K · seguidores 1,5–3/1K (bloque; la refe
 - 26-dic 09:08 · OK al plan visual: «dale con ganas». Primero ver el momento cero en movimiento, luego el resto.
 - 28-dic 11:39 · Da por bueno el borrador y manda la voz de Danny. Prioridad: que se entienda todo.
 - 28-dic 12:17 · Le gusta el vídeo, pero duda del consejo: «¿no debería ser justo cuando los km están a 0? Si te pasas puedes cogerla, pero más difícil». Comprobado con el estudio de 2010 (`docs/conocimiento/cuerpo-rendimiento.md`): el consejo vale para el salto a dos manos, pero el dibujo exagera (20 cm de sobra, 7 km/h). **Propuesto, sin OK:** 10 cm y 5 km/h; voz «Agárrala justo antes del momento cero» (solo esa frase); fuente en pantalla «Fuss y Niegl, 2010»; en el pie, aclarar que con un pie o una mano en la pared se agarra en el cero.
-- 28-dic 15:02 · «Quiero que el mensaje quede concreto, chulo y real, que nadie tenga dudas». **Propuesto, sin OK (boceto: `boceto-cierre.png`):** el cierre pasa a la presa imaginaria: «Imagina otra presa, diez centímetros más arriba. Salta a por esa. Y agarra la de verdad al pasar.» (nadie controla una décima; sí hacia dónde salta). Y una frase de prueba tras «cerrar la mano»: «Lo midieron en cincuenta y siete saltos. Los que salieron, todos así.» (en pantalla: 57 saltos · 18 salieron). Sustituye a «justo antes del momento cero» de las 12:17; 10 cm, 5 km/h y la fuente de 2010 se mantienen. Duración prevista ~39 s.
+- 28-dic 15:02 · «Quiero que el mensaje quede concreto, chulo y real, que nadie tenga dudas». **Propuesto (boceto: `boceto-cierre.png`):** el cierre pasa a la presa imaginaria: «Imagina otra presa, diez centímetros más arriba. Salta a por esa. Y agarra la de verdad al pasar.» (nadie controla una décima; sí hacia dónde salta). Y una frase de prueba tras «cerrar la mano»: «Lo midieron en cincuenta y siete saltos. Los que salieron, todos así.» (en pantalla: 57 saltos · 18 salieron). Sustituye a «justo antes del momento cero» de las 12:17; 10 cm, 5 km/h y la fuente de 2010 se mantienen. Duración prevista ~39 s.
+- 28-dic 15:07 · OK: manda la voz de las frases nuevas. Hecho el final 2 (39,6 s). «Ahora él» va antes de la regla: él es quien la aplica, en un solo salto.
 
 ## Contexto para quien produzca
 - Escenas en `src/historias/Toca/`: `salto.ts` (física: 400 px = 1 m), `Cero.tsx` (pared que gira), `EscCero.tsx` (momento cero), `EscMano.tsx` (mano 3D). Los tiempos salen de las palabras: con la voz real se recolocan solos, menos la duración de `freno.wav` (1,87 s de «sube» a «presa»), que hay que ajustar.
