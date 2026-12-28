@@ -16,6 +16,7 @@ Repite la prueba en un mes 👇
 Mi tiempo arriba: __ s. ¿El tuyo? 👇
 
 ## Producción
+- **OK de Andrés al vídeo final (puerta 3): 2026-12-28, 15:22.**
 - Voz de Danny generada por Andrés (28-dic), montada directamente, sin borrador mudo previo. 
 - Relojes acelerados: no son tiempo real y no se dice que lo sean.
 - Revisor (28-dic): 3 obligatorios corregidos (repeticiones con salto y bajada brusca, parada de la mitad demasiado corta, gancho quieto) y también arnés sin cuerda, reloj 5:00 y contador de dominadas.
