@@ -68,6 +68,10 @@ Skip 29–35 % (más largo: vigilar el tramo de la tercera caída, 32–42 s) ·
 
 - 29-dic 10:54: «Justo donde necesitamos 3D es en el grigri. En lo otro debería ser 2D. Y 36 s me parece poco». Rehecho: interior en 3D, personas en 2D, ~50 s con una tercera caída. Falta: arranque y OK de la puerta 1.
 
+- 29-dic 11:14: «Vale, hazlo así, pero pon esfuerzo de verdad»: arranque A, borrador sin voz y subir la propuesta.
+
+OK de Andrés (puerta 1): 2026-12-29
+
 ## Contexto para quien produzca
 - Referencia: `docs/evidencia/referencias.md`, @my.pixel.thoughts (el del grigri, 41,6K, 11,6×). Se copia el recorrido (caída → cuerda → aparato → transparente), no el pixel art ni los planos.
 - Dibujo: `src/historias/Dentro/abierto3d.ts` y `Abierto.tsx` (grigri abierto, 3D: `giro`, `fase`, `freno`, `fantasma`), `Bajar/aparato3d.ts` (cerrado, 3D; `agarra`, y `ella` para vestir a quien asegura), `Sexta/mundo.tsx` y `poses.ts` (personas y pared, 2D).
