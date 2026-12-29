@@ -2,13 +2,14 @@
 // E137 · los tres aparatos con el recorrido REAL de la cuerda (láminas de Petzl «Lowering» y manual Mammut Smart 2.0, fig. 2 y 6).
 // La cuerda del escalador entra por arriba, da la vuelta al mosquetón y la de freno sale por encima del morro y cuelga por delante.
 import * as THREE from "three";
+import { REPARTO } from "../../piezas/kit/Personas";
 import { agarre, cuerda, fino, G, ID, L, malla, MANGA, mezQ, pinta, placa, ponMano, puno, tubo, V } from "./motor3d";
 export { ID, prepara, proy } from "./motor3d";
 const AC = "#D3DAE2", ACS = "#8C99A8", NE = "#2F3646", U = [0.4, 0.917]; // U: dirección de la cuerda hacia el escalador
 const gira = (a, [x, y, z = 0]) => [x * Math.cos(a) - y * Math.sin(a), x * Math.sin(a) + y * Math.cos(a), z];
-const baja = (p) => [[p[0] + 3.4 * U[0] * 2.2, p[1] + 3.4 * U[1] * 2.2, 0], [p[0] + 3.4 * U[0], p[1] + 3.4 * U[1], 0], [p[0] + 1.2 * U[0], p[1] + 1.2 * U[1], 0], [p[0] + 0.35 * U[0], p[1] + 0.35 * U[1], 0], p];
+export const baja = (p) => [[p[0] + 3.4 * U[0] * 2.2, p[1] + 3.4 * U[1] * 2.2, 0], [p[0] + 3.4 * U[0], p[1] + 3.4 * U[1], 0], [p[0] + 1.2 * U[0], p[1] + 1.2 * U[1], 0], [p[0] + 0.35 * U[0], p[1] + 0.35 * U[1], 0], p];
 /** Quien asegura (tronco, arnés, anilla) y el mosquetón de seguro, cuyo lado ancho pasa por el origen. */
-const arnes = (g, giroMosq = 0.55) => {
+export const arnes = (g, giroMosq = 0.55) => {
   const c = ID.cuerpo, tr = malla(new THREE.CylinderGeometry(1.45, 1.26, 5.4, 40), MANGA, c); tr.scale.z = 1.25; tr.position.set(-3.3, 2.72, 0); tr.rotation.z = 0.05; g.add(tr);
   const pa = malla(new THREE.CylinderGeometry(1.24, 1.5, 1.9, 40), "#6A5C50", c + 1); pa.scale.z = 1.25; pa.position.set(-3.2, -0.95, 0); g.add(pa);
   for (const z of [-0.95, 0.95]) { const p = malla(new THREE.CylinderGeometry(0.98, 0.8, 6, 32), "#6A5C50", c + 2); p.position.set(-3.05, -4.4, z); p.rotation.z = -0.05; g.add(p); const b = malla(new THREE.CylinderGeometry(1.06, 1.05, 0.42, 36, 1), "#8E2A66", c + 3); b.position.set(-3.08, -2.55, z); b.rotation.z = 0.16; g.add(b); }
@@ -19,7 +20,7 @@ const arnes = (g, giroMosq = 0.55) => {
   const f = p(1.1, 0), an = tubo([[f[0] + 0.02, f[1] + 0.03, 0], [f[0] - 0.12, f[1] + 0.17, 0], [-1.5, 0.02, 0], [-1.72, 0.02, 0], [-1.78, -0.45, 0], [-1.72, -0.95, 0], [-1.45, -0.95, 0], [f[0] - 0.12, f[1] - 0.14, 0]], 0.085, "#C2338A", ID.mosq + 2, true); an.scale.z = 1.9; g.add(an);
 };
 /** Mano que empuña un mango de radio R: el punto `c` queda en el centro del puño, `ang` (grados) es hacia dónde apunta el mango por el lado del pulgar. */
-const empuna = (g, { c, ang = 90, R, izq, codo, q, abre = 0, y = 0.8, z = -0.24 - R }) => { const a = (ang - 168.7) * G, w = [c[0] + Math.sin(a) * y, c[1] - Math.cos(a) * y, izq ? -(c[2] ?? 0) - z : (c[2] ?? 0) - z + abre]; ponMano(g, { q: q ?? agarre(R, y, z), pos: w, rot: [0, 0, a / G], izq, codo }); return w; };
+export const empuna = (g, { c, ang = 90, R, izq, codo, q, abre = 0, y = 0.8, z = -0.24 - R }) => { const a = (ang - 168.7) * G, w = [c[0] + Math.sin(a) * y, c[1] - Math.cos(a) * y, izq ? -(c[2] ?? 0) - z : (c[2] ?? 0) - z + abre]; ponMano(g, { q: q ?? agarre(R, y, z), pos: w, rot: [0, 0, a / G], izq, codo }); return w; };
 /* ---------- tubo asistido (genérico) ---------- */
 const CUERPO = [[-0.34, 0.36], [-0.1, 0.47], [0.4, 0.42], [0.95, 0.33], [1.16, 0.22], [1.15, 0.03], [1.03, 0.0], [0.93, 0.12], [0.7, 0.14], [0.52, 0.02], [0.42, -0.2], [0.24, -0.44], [0.0, -0.5], [-0.22, -0.38], [-0.4, -0.05]];
 const HUECO = [[-0.1, -0.3], [0.04, -0.36], [0.17, -0.22], [0.27, 0.1], [0.2, 0.25], [0.06, 0.2], [-0.06, 0.0]];
@@ -33,7 +34,7 @@ export const tuboAsistido = (g, m) => {
 };
 /** La mano que frena, en la cuerda. k 1 = puño cerrado · 0 = floja. */
 const CERRADA = () => ({ ...agarre(0.066, 0.66, -0.285, false, [8, 1, -7, -15]), thumb: [-31, -73, -10, -25] }); // el pulgar queda por dentro, tapado por el puño
-const freno = (g, c, k, yF, codo) => { const y = L(0.8, 0.66, k), z = L(-0.32, -0.285, k); return empuna(g, { c, R: 0.066, y, z, q: mezQ(puno(0, [30, 20, 8, 6]), CERRADA(), k), abre: 0.1 * (1 - k), codo: codo ?? [-2.5, yF - 1.3, 1.9] }); };
+export const freno = (g, c, k, yF, codo) => { const y = L(0.8, 0.66, k), z = L(-0.32, -0.285, k); return empuna(g, { c, R: 0.066, y, z, q: mezQ(puno(0, [30, 20, 8, 6]), CERRADA(), k), abre: 0.1 * (1 - k), codo: codo ?? [-2.5, yF - 1.3, 1.9] }); };
 /** Dónde queda el puño de la mano guía: la cuerda cuelga justo delante de la punta del morro. */
 const colgada = (a) => { const p = gira(a, [1.16, 0.4]); return p[0] + 0.24; };
 export type _ = 0;
@@ -78,4 +79,7 @@ const escenaHms = (g, o) => {
   if (o.freno !== undefined) freno(g, m, k, m[1], [-2.6, m[1] - 1.9, 2.1]);
 };
 const TIPOS = { tubo: escenaTubo, grigri: escenaGrigri, hms: escenaHms };
-export const dibuja = (o) => { fino.k = o.cam.pos[2] > 20 ? .45 : 1; const g = new THREE.Group(); if (o.arnes !== false) arnes(g, o.giroMosq); TIPOS[o.tipo ?? "tubo"](g, o); return pinta(g, o.cam, o.foco && { de: o.foco === "guia" ? [6, 8] : o.foco === "freno" ? [2, 4] : [20, 22], k: o.fk ?? 1 }); };
+/** Viste a quien asegura como la ella del kit: manga corta mostaza, malla azul y arnés amarillo. */
+export const vesteElla = (g) => { const C = REPARTO.ella, n = { [MANGA]: C.chaqueta, "#6A5C50": "#35425A", "#8E2A66": "#C98F1E", "#C2338A": "#F2B632", "#C99068": C.piel }, k = Object.fromEntries(Object.entries(n).map(([a, b]) => [new THREE.Color(a).getHexString(), b])), fuera = [];
+  g.traverse((x) => { if (!x.isMesh) return; if ([ID.freno + 1, ID.guia + 1].includes(x.userData.id)) return fuera.push(x); const c = k[x.material.color.getHexString()]; if (c) { x.material = x.material.clone(); x.material.color.set(c); } }); fuera.forEach((x) => x.parent.remove(x)); };
+export const dibuja = (o) => { fino.k = o.cam.pos[2] > 20 ? .45 : 1; const g = new THREE.Group(); if (o.arnes !== false) arnes(g, o.giroMosq); TIPOS[o.tipo ?? "tubo"](g, o); if (o.ella) vesteElla(g); return pinta(g, o.cam, o.foco && { de: o.foco === "guia" ? [6, 8] : o.foco === "freno" ? [2, 4] : [20, 22], k: o.fk ?? 1 }); };

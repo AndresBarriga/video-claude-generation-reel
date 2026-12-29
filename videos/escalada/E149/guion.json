@@ -4,37 +4,41 @@
  "estado": "propuesta",
  "forma": "misterio",
  "pregunta": "¿Cómo para eso a una persona que cae?",
- "se_responde_s": 11,
+ "se_responde_s": 18,
  "envio": "quien te asegura con grigri",
  "f0_prueba": true,
  "escenas": [
   {
    "visual": "gancho",
-   "texto": "Se ha caído. Y la tiene que parar esto. ¿Cómo lo hace?"
+   "texto": "Se ha caído. Y lo tiene que parar esto. ¿Cómo lo hace?"
   },
   {
    "visual": "dentro",
-   "texto": "Por dentro no hay motor. Hay una pieza que gira: la leva."
+   "texto": "Ábrelo. Dentro no hay motor. Hay una pieza que gira: la leva."
   },
   {
    "visual": "lento",
-   "texto": "Si le das cuerda sin tirones, pasa."
+   "texto": "La cuerda le da la vuelta. Si la sacas sin tirones, pasa."
   },
   {
    "visual": "muerde",
-   "texto": "Pero ella se ha caído: tirón. La leva gira… y la muerde."
+   "texto": "Pero se ha caído: tirón. La cuerda arrastra la leva, la leva gira… y la aplasta contra esta placa. Quieto."
   },
   {
    "visual": "otra",
-   "texto": "Otra vez. Mismo grigri, misma caída. Y ahora no frena."
+   "texto": "Otra vez. La misma caída, el mismo grigri. Y ahora no para."
   },
   {
    "visual": "porque",
-   "texto": "Mira la mano. Ha agarrado el aparato entero. La leva no puede girar, y la cuerda sigue."
+   "texto": "Mira la mano: ha agarrado el aparato entero. La leva no puede girar. Y la cuerda sigue."
+  },
+  {
+   "visual": "suelta",
+   "texto": "Y una más. Nadie toca el aparato… pero nadie sujeta la cuerda de abajo. ¿Frena? Puede que sí. Puede que no. Esa mano ayuda a la leva a girar."
   },
   {
    "visual": "regla",
-   "texto": "El grigri, libre. Y tu mano, siempre en la cuerda de abajo: la de freno. Sin ella, la leva puede no morder."
+   "texto": "Así que el grigri, libre. Y una mano siempre en la cuerda de freno."
   },
   {
    "visual": "cta",
