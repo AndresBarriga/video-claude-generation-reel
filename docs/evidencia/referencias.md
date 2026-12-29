@@ -72,3 +72,11 @@ Lectura: solo betaclimblab y curiouslyshort tienen números claramente buenos; l
 - **Diferencia con nuestro test de chapaje:** el suyo dice algo sobre ti (diagnóstico); el nuestro examina si sabes. Hipótesis, sin datos de conversión de ninguno de los dos comparables.
 - **Aprovechable:** la pregunta «¿qué te frena?» como reel (encaja con «Llevas 2 años en 6b», en cola). La app no: Andrés descartó la capa de entrenamientos (19-dic).
 - **Sin ver:** el perfil @scuola.di.arrampicata (pide login); añadido al radar.
+
+## @my.pixel.thoughts (29-dic) · «cómo funciona» en pixel art, sin voz
+335 seguidores, 19 reels, mediana 3,6K. Vista entera por Chrome.
+- **«How a GriGri catches a fall»** (DhYD2v5gV8H, 27 s): **41,6K, 11,6×**, ~7,5 envíos/1K. Escaladora → la cámara baja por la cuerda hasta el aparato (s 2,5) → se vuelve transparente (s 4) → la leva deja pasar la cuerda → caída con reloj («+0,09 s… +0,20 s») → la leva muerde y se ven los hilos (s 12) → palanca → «Always hold the brake rope».
+- **«How a belay tube pinches a rope»** (DhWAJLaSRg3, 30 s, el enlace de Andrés): 3,4K, 0,95×, ~17 envíos/1K. Mismo formato, sin caída y con explicación de dobleces.
+- Otros aparatos: Revo 9,2K, ocho 6,6K. Top rope contra primero 40,7K.
+- **Lectura (n = 2, hipótesis):** el formato solo no basta; el que tiró tiene aparato conocido y una caída que se resuelve.
+- **Idea, sin OK:** «Por dentro del grigri»: la misma caída dos veces; en la segunda, la mano agarra el aparato entero y la leva no gira.
