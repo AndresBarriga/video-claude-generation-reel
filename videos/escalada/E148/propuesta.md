@@ -57,6 +57,7 @@ Sin sonido: sí · algo en juego: sí · pregunta abierta hasta el s 33: sí · 
 Skip 26–33 % · vistas por encima de la mediana · seguidores 0,7–1,5/1K.
 
 ## Decisiones de Andrés
+- **29-dic (sobre el borrador 1):** «No me parece tan bueno, que se supone que corta la cuerda? el roce poco a poco? la radiografia3d de la cuerdat ambien se puede mejorar». Tiene razón: el borrador enseñaba la cuerda resbalando a lo largo de un pico romo. Lo que corta es la cuerda TENSA barriendo DE LADO un canto afilado (UIAA/NKF 2025, https://theuiaa.org/documents/safety/UIAA_NFK_SHARPEDGES_2025.pdf). Prueba nueva: `src/historias/Interior/Prueba3D.tsx` + `cuerda3d.ts`. Pendiente de su OK: rehacer la caída con péndulo y el texto.
 - 24-dic · Descartó la cuerda que se corta con un canto por poco común (`gustos.md`, E140).
 - 28-dic 12:20 · No calcar el vídeo del protector: «molaría cómo una cuerda se puede romper» y le gustan los visuales de la cuerda por dentro.
 - 28-dic 15:04 · Pide la propuesta escrita y ver cómo quedaría.

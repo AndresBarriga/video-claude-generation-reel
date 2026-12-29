@@ -129,6 +129,7 @@ import { Cincuenta } from "./historias/Cincuenta";
 import { Toca } from "./historias/Toca";
 import { Marcas } from "./historias/Marcas";
 import { HojaMarcas } from "./historias/Marcas/Arranques";
+import { Prueba3D } from "./historias/Interior/Prueba3D";
 import { Interior } from "./historias/Interior";
 import { HojaInterior, HojaPico } from "./historias/Interior/Arranques";
 import { HojaToca, HojaTocaClave } from "./historias/Toca/Arranques";
@@ -183,6 +184,7 @@ export const Root: React.FC = () => (
   <Still id="HojaMarcas" component={HojaMarcas} width={1944} height={3060} />
   <Still id="HojaInterior" component={HojaInterior} width={1944} height={3060} />
   <Still id="HojaPico" component={HojaPico} width={1944} height={3060} />
+  <Composition id="Prueba3D" component={Prueba3D} width={1080} height={1920} fps={30} durationInFrames={215} />
   <Still id="HojaToca" component={HojaToca} width={1944} height={2300} />
   <Still id="HojaTocaClave" component={HojaTocaClave} width={1944} height={764} />
   <Still id="HojaGiro" component={HojaGiro} width={2160} height={1606} />
