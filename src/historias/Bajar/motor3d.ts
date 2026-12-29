@@ -5,7 +5,9 @@ import * as THREE from "three";
 import { LoopSubdivision } from "three-subdivide";
 import { mergeVertices } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 import { Mano } from "../../piezas/mano3d/mano";
-export const W = 1080, H = 1920, G = Math.PI / 180, V = (a) => new THREE.Vector3(...a), L = (a, b, t) => a + (b - a) * t;
+// REMOTION_BORRADOR=1: el 3D se pinta a media resolución (unas 3 veces más rápido). El final, siempre completo.
+const EB = process.env.REMOTION_BORRADOR ? 0.5 : 1;
+export const W = 1080 * EB, H = 1920 * EB, G = Math.PI / 180, V = (a) => new THREE.Vector3(...a), L = (a, b, t) => a + (b - a) * t;
 export const ss = (a, b, t) => { t = Math.min(1, Math.max(0, (t - a) / (b - a))); return t * t * (3 - 2 * t); };
 export const PIEL = "#C99068", MANGA = "#3F7F86", ID = { freno: 2, guia: 6, aparato: 20, mosq: 23, cuerda: 26, cuerpo: 40 };
 let r, t1, t2, grad, mano, listo;
@@ -76,7 +78,7 @@ export const pinta = (g, cam0, foco) => {
   const cam = camara(cam0); r.setClearColor(0, 0); r.setRenderTarget(t1); r.clear(); r.render(s, cam);
   const cm = []; s.traverse((x) => { if (!x.isMesh) return; const y = new THREE.ShaderMaterial({ side: 2, uniforms: { id: { value: x.userData.id || 1 } }, vertexShader: "varying vec3 n;void main(){n=normalize(normalMatrix*normal);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}", fragmentShader: "varying vec3 n;uniform float id;void main(){gl_FragColor=vec4(normalize(n),id);}" }); x.material.dispose(); x.material = y; cm.push(y); });
   r.setRenderTarget(t2); r.clear(); r.render(s, cam);
-  const qs = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({ uniforms: { a: { value: t1.texture }, b: { value: t2.texture }, d: { value: t2.depthTexture }, px: { value: new THREE.Vector2(1 / W, 1 / H) }, F: { value: new THREE.Vector3(foco?.de?.[0] ?? -1, foco?.de?.[1] ?? -1, foco?.k ?? 0) } }, vertexShader: "varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}",
+  const qs = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({ uniforms: { a: { value: t1.texture }, b: { value: t2.texture }, d: { value: t2.depthTexture }, px: { value: new THREE.Vector2(1 / 1080, 1 / 1920) }, F: { value: new THREE.Vector3(foco?.de?.[0] ?? -1, foco?.de?.[1] ?? -1, foco?.k ?? 0) } }, vertexShader: "varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}",
     fragmentShader: `varying vec2 u;uniform sampler2D a,b,d;uniform vec2 px;uniform vec3 F;float Z(vec2 p){float z=texture2D(d,p).r*2.-1.;return 2.*.2*400./(400.2-z*399.8);}
     float en(float i){return step(F.x-.5,i)*step(i,F.y+.5);}
     void main(){vec4 c4=texture2D(a,u);vec3 c=c4.a>0.?c4.rgb/c4.a:c4.rgb;float e=0.,f=0.,h=0.;vec4 n0=texture2D(b,u);float z0=Z(u);

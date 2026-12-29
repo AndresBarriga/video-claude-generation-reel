@@ -94,14 +94,16 @@ import { Cinta } from "./historias/Cinta";
 import { LaPuertaBocetos } from "./historias/LaPuerta/Bocetos";
 import { LaPuerta } from "./historias/LaPuerta";
 
-const PLANTILLAS: Record<string, React.FC<{ datos: Datos }>> = { Croquis, ChatRechazo, Vacio, Pegue, Bloque, Pierna, Traductor, Beta, Presa, Asmr, Hippies, Puerta, Pump, Rapel, Asegurador, Poleas, Everest, Cuerda, Nanga, Ferrata, FreeBase, Suelta, Factor, Chapa, Descanso, Grossglockner, Honnold, Poses: Poses as any, Catalogo: Catalogo as any, Agarra, Freno, Gatos, Cinta, InfoDemo: InfoDemo as any, GatosV2, CintaV2, CintaV2R, PumpV2, Miedo, PoleasV2, Grados, GradosB, TestDedos, Boreal, Apretar, Aprietas, AprietasV2, Fisico, Fuerza, Frenada, Descuelgue, Ninguno, Maniobra, Palo, Nudo, Reuniones, Kalymnos, Potrero, Mosqueton, Check, Partner, Movil, Sietec, Michi, Hitos, Posicion, Edad, Tormenta, Codo, Botas, Rompe, Corazon, FrenadaPortada: FrenadaPortada as any, FrenadaPortadaE80: FrenadaPortadaE80 as any, DescuelguePortada: DescuelguePortada as any, LaPuertaBocetos, LaPuerta, Desplome, Talon, Tablero, Tram, Semana, Circuito, Setter, Presas, Altos, Friend, Vertigo, Cincuenta, Adelanta, Rutina, Anillo, Sexta, Cien, Tornillo, Bajar, Panic, Toca, Marcas, Interior, Bloqueo, Giro };
+const PLANTILLAS: Record<string, React.FC<{ datos: Datos }>> = { Croquis, ChatRechazo, Vacio, Pegue, Bloque, Pierna, Traductor, Beta, Presa, Asmr, Hippies, Puerta, Pump, Rapel, Asegurador, Poleas, Everest, Cuerda, Nanga, Ferrata, FreeBase, Suelta, Factor, Chapa, Descanso, Grossglockner, Honnold, Poses: Poses as any, Catalogo: Catalogo as any, Agarra, Freno, Gatos, Cinta, InfoDemo: InfoDemo as any, GatosV2, CintaV2, CintaV2R, PumpV2, Miedo, PoleasV2, Grados, GradosB, TestDedos, Boreal, Apretar, Aprietas, AprietasV2, Fisico, Fuerza, Frenada, Descuelgue, Ninguno, Maniobra, Palo, Nudo, Reuniones, Kalymnos, Potrero, Mosqueton, Check, Partner, Movil, Sietec, Michi, Hitos, Posicion, Edad, Tormenta, Codo, Botas, Rompe, Corazon, FrenadaPortada: FrenadaPortada as any, FrenadaPortadaE80: FrenadaPortadaE80 as any, DescuelguePortada: DescuelguePortada as any, LaPuertaBocetos, LaPuerta, Desplome, Talon, Tablero, Tram, Semana, Circuito, Setter, Presas, Altos, Friend, Vertigo, Cincuenta, Adelanta, Rutina, Anillo, Sexta, Cien, Tornillo, Bajar, Panic, Toca, Marcas, Interior, Bloqueo, Giro, Dentro };
 const Video: React.FC<{ datos: Datos }> = ({ datos }) => {
   const C = (datos.plantilla && PLANTILLAS[datos.plantilla]) || Reel;
   return <C datos={datos} />;
 };
+/** Hoja de contacto en una sola página: muchos momentos del vídeo a la vez (`fr` = fotogramas). La usa tools/tira.mjs; con 3D es ~10 veces más rápido que `hoja`. */
+const Tira: React.FC<{ datos: Datos; fr: number[]; cols: number; esc: number; total: number }> = ({ datos, fr, cols, esc, total }) => <div style={{ position: "absolute", inset: 0, background: "#000" }}>{fr.map((n, i) => <div key={i} style={{ position: "absolute", left: (i % cols) * (1080 * esc + 6), top: Math.floor(i / cols) * (1920 * esc + 6), width: 1080 * esc, height: 1920 * esc, overflow: "hidden" }}><div style={{ position: "absolute", width: 1080, height: 1920, transform: `scale(${esc})`, transformOrigin: "0 0" }}><Freeze frame={n}><Sequence durationInFrames={total}><Video datos={datos} /></Sequence></Freeze></div><div style={{ position: "absolute", left: 4, top: 4, background: "#000", color: "#fff", font: "700 18px sans-serif", padding: "1px 6px" }}>{(n / 30).toFixed(1)}</div></div>)}</div>;
 import type { Datos } from "./tipos";
-import { Still } from "remotion";
-import { HojaDentro } from "./historias/Dentro/Arranques";
+import { Freeze, Sequence, Still } from "remotion";
+import { Dentro } from "./historias/Dentro";
 import { HojaBajar } from "./historias/Bajar/Arranques";
 import { Bajar } from "./historias/Bajar";
 import { HojaFriend } from "./historias/Friend/Arranques";
@@ -149,7 +151,6 @@ const vacio: Datos = { id: "_ejemplo", titulo: "", nicho: "otro", fps: 30, durac
 
 export const Root: React.FC = () => (
   <>
-  <Still id="HojaDentro" component={HojaDentro} width={1944} height={3820} />
   <Still id="HojaBajar" component={HojaBajar} width={1944} height={2300} />
   <Still id="PortadaVertigo" component={PortadaVertigo} width={1080} height={1920} />
   <Still id="F0Anillo" component={F0Anillo} width={1080} height={1920} defaultProps={{}} />
@@ -196,6 +197,7 @@ export const Root: React.FC = () => (
       <Still id="GuiaDib" component={GuiaDib as any} width={1080} height={1300} defaultProps={{ id: "abierta" }} />
   <Still id="CalcoDebug" component={CalcoDebug as any} width={739} height={1600} defaultProps={{ k: 1, mal: true }} />
   <Still id="CarruselPierna" component={CarruselPierna as any} width={1080} height={1350} defaultProps={{ n: 1 }} />
+  <Composition id="Tira" component={Tira as any} width={1080} height={1920} fps={30} durationInFrames={150} defaultProps={{ id: "_ejemplo", datos: vacio, fr: [0], cols: 6, esc: 0.25, total: 150 } as any} calculateMetadata={async ({ props }: any) => { const datos: Datos = await (await fetch(staticFile(`datos/${props.id}.json`))).json(), n = props.fr.length; return { durationInFrames: Math.ceil(datos.duracion * 30) + 15, width: Math.min(n, props.cols) * (1080 * props.esc + 6), height: Math.ceil(n / props.cols) * (1920 * props.esc + 6), props: { ...props, datos: { ...datos, voz: undefined }, total: Math.ceil(datos.duracion * 30) + 15 } }; }} />
   <Composition
     id="Reel"
     component={Video}

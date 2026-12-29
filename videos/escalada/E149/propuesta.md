@@ -31,9 +31,9 @@ Tres caídas: frena · agarras el aparato · sueltas la cuerda. **3D solo en el 
 | Escena | s | Voz | Pantalla |
 |---|---|---|---|
 | gancho | 0–4 | Se ha caído. Y lo tiene que parar esto. ¿Cómo lo hace? | él cae (2D) → la cámara baja a quien asegura (2D) → el grigri en primer plano (3D) |
-| dentro | 4–9 | Ábrelo. Dentro no hay motor. Hay una pieza que gira: la leva. | se quita la tapa (3D); la leva se enciende |
-| lento | 9–13 | La cuerda le da la vuelta. Si la sacas sin tirones, pasa. | la cuerda corre alrededor de la leva abierta; la mano, en la cuerda de freno |
-| muerde | 13–20 | Pero se ha caído: tirón. La cuerda arrastra la leva, la leva gira… y la aplasta contra esta placa. Quieto. | cámara lenta: gira, muerde. Corte a 2D: él se queda colgado. **La mano de freno, siempre en su cuerda** |
+| dentro | 4–9 | Por dentro no hay motor. Hay una pieza que gira: la leva. | la tapa se vuelve cristal y se va (3D); la leva se enciende |
+| lento | 9–13 | La cuerda la rodea. Un muelle la mantiene abierta: sin tirones, la cuerda pasa. | recorrido de la cuerda → muelle → pantalla partida: arriba él saca cuerda para chapar, abajo la cuerda pasa |
+| muerde | 13–20 | Pero se ha caído: tirón. La leva gira con la cuerda… y la aplasta contra esta placa. Quieto. | pantalla partida: arriba cae y se queda colgado, abajo la leva gira y muerde. **La mano de freno, siempre en su cuerda** |
 | otra | 20–25 | Otra vez. La misma caída, el mismo grigri. Y ahora no para. | rebobina (2D); cae y sigue cayendo; corte antes del suelo |
 | porque | 25–32 | Mira la mano: ha agarrado el aparato entero. La leva no puede girar. Y la cuerda sigue. | 3D: la mano sobre el aparato, transparente; la leva quieta y la cuerda corriendo |
 | suelta | 32–42 | Y una más. Nadie toca el aparato… pero nadie sujeta la cuerda de abajo. ¿Frena? Puede que sí. Puede que no. Esa mano ayuda a la leva a girar. | 3D: la cuerda de freno, suelta; la leva empieza a girar y duda. No se enseña el final |
@@ -53,8 +53,9 @@ Tres caídas: frena · agarras el aparato · sueltas la cuerda. **3D solo en el 
 - Petzl, ficha técnica GRIGRI+ (D0001300K): al caer, el aparato pivota en el mosquetón, la leva pivota y la cuerda queda pinzada; «any obstruction of the device or cam will negate the blocking action on the rope»; sin la mano en el lado de freno «the rope tension may be insufficient to initiate blocking».
 - Petzl, «Belaying with the GRIGRI»: no sujetar el aparato con toda la mano ni bloquear la leva.
 - Petzl, GRIGRI (D0015400B): la leva y el cuerpo tienen que poder girar siempre.
-- Wikipedia, «GriGri»: la cuerda pasa junto a la leva si va despacio. **Buscar fuente del fabricante de «sin tirones, pasa» antes de la voz.**
-- **Lo que no dicen:** cuánta fuerza hace falta para que gire, ni cuántas veces pasa. No se dan cifras. El muelle que abre la leva solo sale en el pie de la referencia: no se menciona.
+- Petzl, patente EP0688581 / US5577576: la cuerda rodea la leva por la garganta, pasa entre la leva y una zapata fija y sale por encima; un muelle de torsión empuja la leva a la posición abierta mientras la tensión no llega a un umbral; por encima, la tensión la gira y pinza la cuerda. Es la patente de un descensor de Petzl con el mismo mecanismo, no la del GRIGRI: vale para el principio, no para medidas.
+- First Ascent, «The Gear Geek: Cam-Style Belay Devices»: el muelle del GRIGRI mantiene la leva abierta y por eso la cuerda desliza al dar cuerda; si la leva no puede girar, el aparato solo cambia de dirección la cuerda.
+- **Lo que no dicen:** cuánta fuerza hace falta para que gire, ni cuántas veces pasa. No se dan cifras. El muelle está dibujado a la vista y simplificado: en el aparato real no se ve desde delante.
 
 ## Crítico (29-dic, aplicado)
 1. (oblig.) En el F0 no se veía la caída: redibujado, de primero y en el aire. 2. (oblig.) El grigri parecía frenar solo: la mano de freno sale en todos los planos en los que frena. 3. «Despacio, pasa» sonaba a que una caída lenta no frena: cambiado. (Críticas al guion de 36 s; el de 50 s no ha pasado por el crítico.)
@@ -70,9 +71,11 @@ Skip 29–35 % (más largo: vigilar el tramo de la tercera caída, 32–42 s) ·
 
 - 29-dic 11:14: «Vale, hazlo así, pero pon esfuerzo de verdad»: arranque A, borrador sin voz y subir la propuesta.
 
+- 29-dic, cambios de texto de Claude en el borrador (por confirmar): «Ábrelo» → «Por dentro» (con el mosquetón puesto no se puede abrir) y el muelle, que explica por qué la cuerda pasa.
+
 OK de Andrés (puerta 1): 2026-12-29
 
 ## Contexto para quien produzca
 - Referencia: `docs/evidencia/referencias.md`, @my.pixel.thoughts (el del grigri, 41,6K, 11,6×). Se copia el recorrido (caída → cuerda → aparato → transparente), no el pixel art ni los planos.
-- Dibujo: `src/historias/Dentro/abierto3d.ts` y `Abierto.tsx` (grigri abierto, 3D: `giro`, `fase`, `freno`, `fantasma`), `Bajar/aparato3d.ts` (cerrado, 3D; `agarra`, y `ella` para vestir a quien asegura), `Sexta/mundo.tsx` y `poses.ts` (personas y pared, 2D).
-- Falta: contrastar el interior con un despiece del fabricante; el recorrido de la cuerda y el giro de la leva son coherentes, pero no se han cotejado con un diagrama de Petzl.
+- Dibujo: `src/historias/Dentro/grigri3d.ts` (un solo grigri 3D: `giro`, `ap`, `fase`, `velo`, `fantasma`, `agarra`, `mano`), `Barranco.tsx` y `mundo.tsx` (sitio y personas, 2D), `Escenas1–4.tsx`. Hoja rápida: `node tools/tira.mjs E149 0,1,2`. Borrador: `REMOTION_BORRADOR=1`.
+- Interior cotejado con la patente (recorrido, muelle y zapata). Sigue siendo un esquema: la forma de la leva y el sitio del muelle no son los del aparato real.

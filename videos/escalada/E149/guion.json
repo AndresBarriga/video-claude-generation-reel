@@ -1,48 +1,137 @@
 {
  "id": "E149",
  "titulo": "Por dentro del grigri",
- "estado": "propuesta",
+ "nicho": "escalada",
+ "plantilla": "Dentro",
+ "formato": "explicativo",
+ "gl": "swangle",
+ "verificado": true,
+ "estado": "borrador",
  "forma": "misterio",
  "pregunta": "¿Cómo para eso a una persona que cae?",
  "se_responde_s": 18,
  "envio": "quien te asegura con grigri",
  "f0_prueba": true,
+ "bucles": {
+  "L1": "¿Cómo lo para?",
+  "L2": "¿Por qué ahora no para?",
+  "L3": "¿Frena si nadie sujeta la cuerda?",
+  "L4": "¿Qué tengo que hacer con las manos?"
+ },
+ "fuentes": [
+  "Petzl, ficha técnica GRIGRI D0015500K",
+  "Petzl, ficha técnica GRIGRI+ D0001300K",
+  "Petzl, patente EP0688581 / US5577576 (recorrido de la cuerda, muelle y zapata)",
+  "First Ascent, The Gear Geek: Cam-Style Belay Devices (muelle)"
+ ],
  "escenas": [
   {
    "visual": "gancho",
-   "texto": "Se ha caído. Y lo tiene que parar esto. ¿Cómo lo hace?"
+   "tipo": "gancho",
+   "texto": "Se ha caído. Y lo tiene que parar esto. ¿Cómo lo hace?",
+   "abre": [
+    "L1"
+   ],
+   "claves": []
   },
   {
    "visual": "dentro",
-   "texto": "Ábrelo. Dentro no hay motor. Hay una pieza que gira: la leva."
+   "tipo": "texto",
+   "texto": "Por dentro no hay motor. Hay una pieza que gira: la leva.",
+   "claves": [
+    "leva."
+   ],
+   "cambio": "la tapa se vuelve cristal → la leva se enciende"
   },
   {
    "visual": "lento",
-   "texto": "La cuerda le da la vuelta. Si la sacas sin tirones, pasa."
+   "tipo": "texto",
+   "texto": "La cuerda la rodea. Un muelle la mantiene abierta: sin tirones, la cuerda pasa.",
+   "claves": [
+    "muelle",
+    "pasa."
+   ],
+   "cambio": "recorrido de la cuerda → muelle → pasa"
   },
   {
    "visual": "muerde",
-   "texto": "Pero se ha caído: tirón. La cuerda arrastra la leva, la leva gira… y la aplasta contra esta placa. Quieto."
+   "tipo": "texto",
+   "texto": "Pero se ha caído: tirón. La leva gira con la cuerda… y la aplasta contra esta placa. Quieto.",
+   "claves": [
+    "tirón.",
+    "aplasta",
+    "Quieto."
+   ],
+   "cierra": [
+    "L1"
+   ],
+   "cambio": "arriba cae, abajo gira y muerde",
+   "pausa": 0.6
   },
   {
    "visual": "otra",
-   "texto": "Otra vez. La misma caída, el mismo grigri. Y ahora no para."
+   "tipo": "texto",
+   "texto": "Otra vez. La misma caída, el mismo grigri. Y ahora no para.",
+   "claves": [
+    "no",
+    "para."
+   ],
+   "abre": [
+    "L2"
+   ],
+   "cambio": "rebobina → cae y no para"
   },
   {
    "visual": "porque",
-   "texto": "Mira la mano: ha agarrado el aparato entero. La leva no puede girar. Y la cuerda sigue."
+   "tipo": "texto",
+   "texto": "Mira la mano: ha agarrado el aparato entero. La leva no puede girar. Y la cuerda sigue.",
+   "claves": [
+    "mano:",
+    "entero.",
+    "sigue."
+   ],
+   "abre": [
+    "L4"
+   ],
+   "cierra": [
+    "L2"
+   ],
+   "cambio": "la mano por fuera → transparente"
   },
   {
    "visual": "suelta",
-   "texto": "Y una más. Nadie toca el aparato… pero nadie sujeta la cuerda de abajo. ¿Frena? Puede que sí. Puede que no. Esa mano ayuda a la leva a girar."
+   "tipo": "texto",
+   "texto": "Y una más. Nadie toca el aparato… pero nadie sujeta la cuerda de abajo. ¿Frena? Puede que sí. Puede que no. Esa mano ayuda a la leva a girar.",
+   "claves": [
+    "nadie",
+    "¿Frena?",
+    "ayuda"
+   ],
+   "abre": [
+    "L3"
+   ],
+   "cierra": [
+    "L3"
+   ],
+   "cambio": "mano fuera → la leva duda → vuelve la mano"
   },
   {
    "visual": "regla",
-   "texto": "Así que el grigri, libre. Y una mano siempre en la cuerda de freno."
+   "tipo": "texto",
+   "texto": "Así que el grigri, libre. Y una mano siempre en la cuerda de freno.",
+   "claves": [
+    "libre.",
+    "siempre"
+   ],
+   "cierra": [
+    "L4"
+   ]
   },
   {
-   "visual": "cta",
-   "texto": "Mándaselo a quien te asegura con grigri."
+   "visual": "cierre",
+   "tipo": "cta",
+   "texto": "Mándaselo a quien te asegura con grigri.",
+   "claves": []
   }
  ]
 }
