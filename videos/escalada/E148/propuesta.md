@@ -87,6 +87,9 @@ Forma: según el arranque. Ventaja frente al rápel: el arreglo es un gesto que 
 **El pero:** alargar aumenta un poco la caída (VDiff, «Extending Climbing Gear») si te caes antes de chapar la siguiente. No dibujarlo colgando de la de encima.
 **Ojo:** la norma EN 892 no pide resistencia al canto, pero los fabricantes sí hacen ensayos propios: no decir «nadie lo prueba».
 
+## Borrador 1 (29-dic, sin voz, 47 s): a la espera de Andrés (puerta 2)
+Escenas en `src/historias/Interior/Caida1.tsx` y `Caida2.tsx`; mundo y física en `pico.tsx`. 12 de 25 cuerdas = 48 %. Dudas: el tramo del dato (s 14–21) se hace largo; propuesta de recorte: «Es rarísimo. Pero casi la mitad de las roturas conocidas fue por un filo.»
+
 ## Contexto para quien produzca
 - Bocetos: `src/historias/Interior/`. Junto a una persona, la cuerda va a escala; gorda, solo en primer plano o vista desde el canto. **Siempre atado al arnés.**
 - En pantalla, «28 %: causa desconocida» junto a las cifras.

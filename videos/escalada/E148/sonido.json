@@ -1,0 +1,384 @@
+{
+ "bajoVoz": 0.3,
+ "efectos": [
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "cierre",
+    "final": true
+   },
+   "volumen": 0.1,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.6
+   ]
+  },
+  {
+   "nombre": "caeaire",
+   "inicio": {
+    "escena": "cae"
+   },
+   "volumen": 0.7,
+   "duracion": 0.6
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "cae",
+    "palabra": "mira"
+   },
+   "volumen": 0.7,
+   "duracion": 0.8
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "cae",
+    "palabra": "resbala"
+   },
+   "volumen": 0.8,
+   "duracion": 0.45
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "cae",
+    "palabra": "por"
+   },
+   "volumen": 0.7,
+   "duracion": 0.45
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "cae",
+    "palabra": "¿Aguanta?",
+    "mas": -0.1
+   },
+   "volumen": 0.6,
+   "duracion": 0.3
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "dentro",
+    "mas": 0.1
+   },
+   "volumen": 0.5,
+   "duracion": 0.45
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "dentro",
+    "palabra": "blanco",
+    "mas": -0.3
+   },
+   "volumen": 0.35,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "dentro",
+    "palabra": "filo"
+   },
+   "volumen": 0.55,
+   "duracion": 0.3
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "dentro",
+    "palabra": "hilo"
+   },
+   "volumen": 0.55,
+   "duracion": 0.3
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "dentro",
+    "palabra": "hilo",
+    "mas": 0.3
+   },
+   "volumen": 0.6,
+   "duracion": 0.3
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "dentro",
+    "palabra": "Así"
+   },
+   "volumen": 0.7,
+   "duracion": 0.3
+  },
+  {
+   "nombre": "tic",
+   "inicio": {
+    "escena": "dato",
+    "palabra": "mitad",
+    "mas": -0.27
+   },
+   "volumen": 0.5,
+   "duracion": 0.05
+  },
+  {
+   "nombre": "tic",
+   "inicio": {
+    "escena": "dato",
+    "palabra": "mitad",
+    "mas": -0.18300000000000002
+   },
+   "volumen": 0.5,
+   "duracion": 0.05
+  },
+  {
+   "nombre": "tic",
+   "inicio": {
+    "escena": "dato",
+    "palabra": "mitad",
+    "mas": -0.09600000000000003
+   },
+   "volumen": 0.5,
+   "duracion": 0.05
+  },
+  {
+   "nombre": "tic",
+   "inicio": {
+    "escena": "dato",
+    "palabra": "mitad",
+    "mas": -0.009000000000000008
+   },
+   "volumen": 0.5,
+   "duracion": 0.05
+  },
+  {
+   "nombre": "tic",
+   "inicio": {
+    "escena": "dato",
+    "palabra": "mitad",
+    "mas": 0.07799999999999996
+   },
+   "volumen": 0.5,
+   "duracion": 0.05
+  },
+  {
+   "nombre": "tic",
+   "inicio": {
+    "escena": "dato",
+    "palabra": "mitad",
+    "mas": 0.16499999999999992
+   },
+   "volumen": 0.5,
+   "duracion": 0.05
+  },
+  {
+   "nombre": "tic",
+   "inicio": {
+    "escena": "dato",
+    "palabra": "mitad",
+    "mas": 0.252
+   },
+   "volumen": 0.5,
+   "duracion": 0.05
+  },
+  {
+   "nombre": "tic",
+   "inicio": {
+    "escena": "dato",
+    "palabra": "mitad",
+    "mas": 0.33899999999999997
+   },
+   "volumen": 0.5,
+   "duracion": 0.05
+  },
+  {
+   "nombre": "tic",
+   "inicio": {
+    "escena": "dato",
+    "palabra": "mitad",
+    "mas": 0.42599999999999993
+   },
+   "volumen": 0.5,
+   "duracion": 0.05
+  },
+  {
+   "nombre": "tic",
+   "inicio": {
+    "escena": "dato",
+    "palabra": "mitad",
+    "mas": 0.5129999999999999
+   },
+   "volumen": 0.5,
+   "duracion": 0.05
+  },
+  {
+   "nombre": "tic",
+   "inicio": {
+    "escena": "dato",
+    "palabra": "mitad",
+    "mas": 0.5999999999999999
+   },
+   "volumen": 0.5,
+   "duracion": 0.05
+  },
+  {
+   "nombre": "tic",
+   "inicio": {
+    "escena": "dato",
+    "palabra": "mitad",
+    "mas": 0.6869999999999999
+   },
+   "volumen": 0.5,
+   "duracion": 0.05
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "rebobina",
+    "mas": 0.05
+   },
+   "volumen": 0.6,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "rebobina",
+    "palabra": "cinta:"
+   },
+   "volumen": 0.4,
+   "duracion": 0.3
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "rebobina",
+    "palabra": "dobla"
+   },
+   "volumen": 0.35,
+   "duracion": 0.6
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "larga",
+    "palabra": "más",
+    "mas": -0.1
+   },
+   "volumen": 0.5,
+   "duracion": 0.45
+  },
+  {
+   "nombre": "bien",
+   "inicio": {
+    "escena": "larga",
+    "palabra": "fuera.",
+    "mas": -0.05
+   },
+   "volumen": 0.3,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "caeaire",
+   "inicio": {
+    "escena": "larga",
+    "palabra": "Misma"
+   },
+   "volumen": 0.6,
+   "duracion": 0.6
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "larga",
+    "palabra": "Misma",
+    "mas": 0.55
+   },
+   "volumen": 0.7,
+   "duracion": 0.8
+  },
+  {
+   "nombre": "bien",
+   "inicio": {
+    "escena": "larga",
+    "palabra": "ni",
+    "mas": 0.1
+   },
+   "volumen": 0.3,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "caeaire",
+   "inicio": {
+    "escena": "pega",
+    "palabra": "caes"
+   },
+   "volumen": 0.6,
+   "duracion": 0.6
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "pega",
+    "palabra": "caes",
+    "mas": 0.8
+   },
+   "volumen": 0.7,
+   "duracion": 0.8
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "pega",
+    "palabra": "poco"
+   },
+   "volumen": 0.4,
+   "duracion": 0.3
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "pega",
+    "palabra": "repisa",
+    "mas": -0.1
+   },
+   "volumen": 0.35,
+   "duracion": 0.6
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "mira"
+   },
+   "volumen": 0.25,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "bien",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "cuerda."
+   },
+   "volumen": 0.25,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "caeaire",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "Mándaselo",
+    "mas": -0.1
+   },
+   "volumen": 0.5,
+   "duracion": 0.6
+  }
+ ]
+}
