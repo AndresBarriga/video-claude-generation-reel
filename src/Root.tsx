@@ -101,6 +101,7 @@ const Video: React.FC<{ datos: Datos }> = ({ datos }) => {
 };
 import type { Datos } from "./tipos";
 import { Still } from "remotion";
+import { HojaDentro } from "./historias/Dentro/Arranques";
 import { HojaBajar } from "./historias/Bajar/Arranques";
 import { Bajar } from "./historias/Bajar";
 import { HojaFriend } from "./historias/Friend/Arranques";
@@ -144,6 +145,7 @@ const vacio: Datos = { id: "_ejemplo", titulo: "", nicho: "otro", fps: 30, durac
 
 export const Root: React.FC = () => (
   <>
+  <Still id="HojaDentro" component={HojaDentro} width={1944} height={3060} />
   <Still id="HojaBajar" component={HojaBajar} width={1944} height={2300} />
   <Still id="PortadaVertigo" component={PortadaVertigo} width={1080} height={1920} />
   <Still id="F0Anillo" component={F0Anillo} width={1080} height={1920} defaultProps={{}} />

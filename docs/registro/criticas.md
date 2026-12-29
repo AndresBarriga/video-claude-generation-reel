@@ -113,3 +113,4 @@ _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ign
 | 2026-12-27 | E146 Este vídeo es tu cronómetro | propuesta v1 | no se ve claro que cuelgue; parece gimnasio | (oblig.) calentar antes de colgarse; estudio: decir «grado» → aplicado |
 | 2026-12-28 | E144 La tocas y se te va | final (revisor) | — | de perfil, la presa flotaba delante de la pared (obligatorio); magnesio sobre las manos; no se sabía que la mano era de ella — aplicado |
 | 2026-12-28 | E144 La tocas y se te va | final 2 (revisor) | — | el ✓ salía junto a 0 km/h y contradecía el mensaje (obligatorio); la presa imaginaria parecía una sombra (obligatorio); figuras atravesando la colchoneta — aplicado |
+| 2026-12-29 | E149 Por dentro del grigri | propuesta v1 | F0: la caída no se ve, parece sentada | (oblig.) F0 con caída real; mano de freno visible al morder — aplicado |

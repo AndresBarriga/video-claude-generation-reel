@@ -1,0 +1,44 @@
+{
+ "id": "E149",
+ "titulo": "Por dentro del grigri",
+ "estado": "propuesta",
+ "forma": "misterio",
+ "pregunta": "¿Cómo para eso a una persona que cae?",
+ "se_responde_s": 11,
+ "envio": "quien te asegura con grigri",
+ "f0_prueba": true,
+ "escenas": [
+  {
+   "visual": "gancho",
+   "texto": "Se ha caído. Y la tiene que parar esto. ¿Cómo lo hace?"
+  },
+  {
+   "visual": "dentro",
+   "texto": "Por dentro no hay motor. Hay una pieza que gira: la leva."
+  },
+  {
+   "visual": "lento",
+   "texto": "Si le das cuerda sin tirones, pasa."
+  },
+  {
+   "visual": "muerde",
+   "texto": "Pero ella se ha caído: tirón. La leva gira… y la muerde."
+  },
+  {
+   "visual": "otra",
+   "texto": "Otra vez. Mismo grigri, misma caída. Y ahora no frena."
+  },
+  {
+   "visual": "porque",
+   "texto": "Mira la mano. Ha agarrado el aparato entero. La leva no puede girar, y la cuerda sigue."
+  },
+  {
+   "visual": "regla",
+   "texto": "El grigri, libre. Y tu mano, siempre en la cuerda de abajo: la de freno. Sin ella, la leva puede no morder."
+  },
+  {
+   "visual": "cta",
+   "texto": "Mándaselo a quien te asegura con grigri."
+  }
+ ]
+}

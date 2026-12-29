@@ -65,6 +65,7 @@ const escenaGrigri = (g, o) => {
   d.rotation.z = gi; g.add(d); const E = R(0.28, 0.58), X = 1.16, yF = o.yF ?? -1.35, k = o.freno ?? 1;
   g.add(cuerda([...baja(E), R(0.2, 0.26), R(0.34, 0.02), R(0.56, 0.16), R(0.64, 0.5), R(0.76, 0.68), R(0.95, 0.66), [X - 0.02, 0.48, 0], [X, 0.1, 0], [X - 0.01, yF + 0.5, 0], [X - 0.05, yF, 0], [X - 0.08, yF - 0.6, 0], [X - 0.25, yF - 1.7, 0.1], [X - 0.7, yF - 3.6, 0.3], [X - 1, yF - 6, 0.4]], o.fase));
   if (o.guia !== false) { const c = R(...h(0.88, 0.02)), f = (pg - 90) * 0.75 * G; empuna(g, { c: [c[0], c[1], -0.02], ang: pg + gi / G, R: 0.115, izq: true, codo: [c[0] - 0.8 * Math.cos(f) - 2.5 * Math.cos(f * 0.9), c[1] - 0.8 * Math.sin(f) - 2.5 * Math.sin(f * 0.9) - 0.5, 1.5] }); }
+  if (o.agarra) empuna(g, { c: [0.12, 0.12, 0.1], ang: 96, R: 0.3, izq: false, codo: [-2.6, -1.7, 2.6] }); // E149: la mano agarra el aparato entero (mal)
   if (o.freno !== undefined) freno(g, [X - 0.05, yF, 0], k, yF);
 };
 /* ---------- nudo dinámico en el mosquetón HMS: los dos cabos suben paralelos (así se baja y así frena más) ---------- */
