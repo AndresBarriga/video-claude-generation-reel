@@ -16,7 +16,7 @@ export const EnRoca: React.FC<P> = ({ d, pal }) => {
 export const Cuatro: React.FC<P> = ({ d, pal }) => {
   const f = useCurrentFrame(), w = [pal("Uno.") ?? 4, pal("Dos.") ?? 16, pal("Tres.") ?? 28, pal("cuatro.") ?? 44], k = w.map((a) => sv(tr(f, a - 3, a + 6)));
   const p0 = mezcla(busca(20), PISA12, { c: tr(f, w[0], w[1] + 6), pI: tr(f, w[0] + 1, w[0] + 11), pD: tr(f, w[1] + 1, w[1] + 11) }), p = f < w[2] - 2 ? p0 : mezcla(PISA12, PISA34, { c: tr(f, w[2] + 4, w[3] + 12), mD: tr(f, w[3] - 6, w[3] + 8), mI: 1, pI: tr(f, w[2] + 1, w[2] + 13), pD: tr(f, w[3] - 1, w[3] + 12) });
-  return <AbsoluteFill><Cam x={560} y={mix(1110, 1040, sv(tr(f, w[2], w[3] + 14)))} z={1.36}><RocaM>{APOYOS.map((a, i) => <Aro key={i} x={a.x} y={a.y} k={k[i]} n={String(i + 1)} />)}<Quien p={p} g={f > w[3] + 6 ? "alivio" : "normal"} /></RocaM></Cam>{void d}</AbsoluteFill>;
+  return <AbsoluteFill><Cam x={560} y={mix(1110, 985, sv(tr(f, w[2], w[3] + 14)))} z={mix(1.5, 1.3, sv(tr(f, w[2], w[3] + 14)))}><RocaM>{APOYOS.map((a, i) => <Aro key={i} x={a.x} y={a.y} k={k[i]} n={String(i + 1)} />)}<Quien p={p} g={f > w[3] + 6 ? "alivio" : "normal"} /></RocaM></Cam>{void d}</AbsoluteFill>;
 };
 const FALSA = { x: 812, y: 1262 };
 export const Engana: React.FC<P> = ({ d, pal }) => {
@@ -24,8 +24,8 @@ export const Engana: React.FC<P> = ({ d, pal }) => {
   const base = { ...PISA12, pieD: { x: FALSA.x, y: FALSA.y - 6 } }, falsa = <image href={img("pared-goma.png")} x={FALSA.x - 95} y={FALSA.y - 70} width={190} height={190} />;
   if (f < fs) { const e = sv(tr(f, fc - 9, fc)), c = Math.max(0, f - fc), y = 1.5 * c * c, fuera = Math.min(y, 1500);
     const p = c <= 0 ? { ...base, pieD: { x: FALSA.x + 6 * e, y: FALSA.y - 6 + 120 * e }, puntaD: 34 * e, incl: 4 * e } : { ...base, cadera: { x: 548 - 0.6 * c, y: 1092 + fuera }, incl: 4 - 0.7 * Math.min(c, 14), manoD: { x: 690, y: 760 + fuera }, manoI: { x: 402, y: 800 + fuera }, dirD: -60, dirI: -120, pieD: { x: FALSA.x - 40, y: 1382 + fuera }, pieI: { x: 420, y: 1420 + fuera }, puntaD: 34, puntaI: 20 };
-    return <AbsoluteFill><Cam x={560} y={1090} z={1.3} sy={golpe(f - fc - 20, 14)}><RocaM>{falsa}<Quien q="el" p={p} g={c > 0 || e > 0.3 ? "miedo" : "normal"} /><Aro x={FALSA.x} y={FALSA.y} r={104} c={RO} k={sv(tr(f, ft, ft + 9))} />{f > ft + 7 && <path d={`M${FALSA.x + 66} ${FALSA.y - 112} l44 44 m0 -44 l-44 44`} stroke={RO} strokeWidth={17} strokeLinecap="round" />}</RocaM></Cam></AbsoluteFill>; }
-  const t = tr(f, fo, fo + 12), p = mezcla({ ...base, incl: 0 }, PISA12, { c: t, pD: t, pI: 1 }); const ok = pop(f, fo + 12, 8);
+    return <AbsoluteFill><Cam x={580} y={1104} z={1.5} sy={golpe(f - fc - 20, 14)}><RocaM>{falsa}<Quien q="el" p={p} g={c > 0 || e > 0.3 ? "miedo" : "normal"} /><Aro x={FALSA.x} y={FALSA.y} r={104} c={RO} k={sv(tr(f, ft, ft + 9))} />{f > ft + 7 && <path d={`M${FALSA.x + 66} ${FALSA.y - 112} l44 44 m0 -44 l-44 44`} stroke={RO} strokeWidth={17} strokeLinecap="round" />}</RocaM></Cam></AbsoluteFill>; }
+  const t = tr(f, fs + 9, fs + 21), p = mezcla({ ...base, incl: 0 }, PISA12, { c: t, pD: t, pI: 1 }); const ok = pop(f, fo - 1, 8);
   return <AbsoluteFill><Cam x={mix(600, 580, t)} y={1110} z={1.5}><RocaM>{falsa}<Quien q="el" p={p} g={ok > 0 ? "alivio" : "normal"} />{ok > 0 && <><Aro x={APOYOS[1].x} y={APOYOS[1].y} k={ok} c={VE} /><path d={`M${APOYOS[1].x + 54} ${APOYOS[1].y + 100} l22 24 l44 -54`} stroke={VE} strokeWidth={17} strokeLinecap="round" strokeLinejoin="round" fill="none" /></>}</RocaM></Cam>{void d}</AbsoluteFill>;
 };
 /** De pie en la colchoneta, leyendo el bloque. t = hacia dónde señala (0 manos, 1 pies); s = brazo levantado. */

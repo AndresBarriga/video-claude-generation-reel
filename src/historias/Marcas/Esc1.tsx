@@ -10,7 +10,7 @@ import { Cerca, Grande, Zapa } from "./Zapa";
 export const Gancho: React.FC<P> = ({ d, pal }) => {
   const f = useCurrentFrame(), f1 = (pal("Y") ?? 50) - 2, f2 = (pal("Los") ?? 95) - 2;
   if (f < f1) return <AbsoluteFill><Cam x={556} y={1094 + 8 * tr(f, 0, f1)} z={1.42 + 0.05 * tr(f, 0, f1)}><RocaM><Quien p={busca(f)} g="esfuerzo" /></RocaM></Cam><Titular l={["4 APOYOS", "¿LOS VES?"]} /></AbsoluteFill>;
-  if (f < f2) { const g = f - f1; return <AbsoluteFill><Cam x={552 + 5 * Math.sin(f / 4.2)} y={1118} z={1.66 + 0.1 * tr(g, 0, 40)}><RocaM><Quien p={busca(f)} g="miedo" /></RocaM></Cam><Titular l={["ELLA NO VE", "NINGUNO"]} col={RO} /></AbsoluteFill>; }
+  if (f < f2) { const g = f - f1; return <AbsoluteFill><Cam x={552 + 5 * Math.sin(f / 4.2)} y={1104} z={1.4 + 0.05 * tr(g, 0, 40)}><RocaM><Quien p={busca(f)} g="miedo" /></RocaM></Cam><Titular l={["ELLA NO VE", "NINGUNO"]} col={RO} /></AbsoluteFill>; }
   const g = f - f2; return <AbsoluteFill><Cam x={564} y={1150} z={1.42 + 0.16 * tr(g, 0, d - f2)}><RocaM /></Cam><Titular l={["¿LOS VES", "TÚ?"]} k={pop(f, f2 - 3, 6)} />
     <svg viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}><g transform="translate(930 1500)"><circle r={62} fill={T} stroke="#fff" strokeWidth={8} /><path d={`M0 -44 A44 44 0 ${tr(g, 4, d - f2) > 0.5 ? 1 : 0} 1 ${44 * Math.sin(6.28 * Math.min(0.999, tr(g, 4, d - f2)))} ${-44 * Math.cos(6.28 * Math.min(0.999, tr(g, 4, d - f2)))} L0 0 Z`} fill={AM} /></g></svg></AbsoluteFill>;
 };
@@ -24,9 +24,9 @@ export const Pista: React.FC<P> = ({ d, pal }) => {
 export const Goma: React.FC<P> = ({ d, pal }) => {
   const f = useCurrentFrame(), fg = pal("goma") ?? 10, fD = (pal("Donde") ?? 60) - 1, fa = pal("alguien") ?? 75, fY = (pal("Y") ?? 100) - 2;
   const y = f < fg ? mix(560, 0, sv(tr(f, 0, fg + 4))) : f < fD - 10 ? 0 : -760 * sv(tr(f, fD - 12, fD + 4)), roza = 34 * Math.sin((f - fg) / 2.6) * tr(f, fg + 2, fg + 6) * (1 - tr(f, fD - 18, fD - 12)), sale = f >= fD - 12;
-  const n = f < fD ? 0 : Math.min(5, Math.floor((f - fD) / 8)), roco = n % 2 === 1, fin = f >= fY;
-  if (fin) { const g = f - fY, l = [["ambar", 0], ["azul", 1], ["verde", 2]] as const; return <AbsoluteFill><Cam x={540} y={1080} z={1}><RocoFondo />{l.map(([c, i]) => { const k = pop(f, fY + 2 + i * 5, 8); return k <= 0 ? null : <g key={c} transform={`translate(540 ${700 + i * 400}) scale(${k})`}><Grande n={c} x={0} y={0} k={0.5} /></g>; })}</Cam>{void g}</AbsoluteFill>; }
-  return <AbsoluteFill><Cam x={540} y={1060} z={1.12 + 0.04 * tr(f, fD, fY)}>{roco ? <><RocoFondo /><Grande n="ambar" y={1086} k={0.86} /></> : <Cerca goma={f < fD ? tr(f, fg + 4, fD - 14) : 1} />}
+  const n = f < fD ? 0 : Math.min(3, Math.floor((f - fD) / 13)), roco = n % 2 === 1, fin = f >= fY;
+  if (fin) { const g = f - fY, l = [["ambar", 0], ["azul", 1], ["verde", 2]] as const; return <AbsoluteFill><Cam x={540} y={1080} z={1}><RocoFondo />{l.map(([c, i]) => { const k = pop(f, fY - 6 + i * 5, 8); return k <= 0 ? null : <g key={c} transform={`translate(540 ${700 + i * 400}) scale(${k})`}><Grande n={c} x={0} y={0} k={0.5} /></g>; })}</Cam>{void g}</AbsoluteFill>; }
+  return <AbsoluteFill><Cam x={540} y={1060} z={1.12 + 0.04 * tr(f, fD, fY)}>{roco ? <><RocoFondo /><Grande n="ambar" y={1066} k={0.68} /></> : <Cerca goma={f < fD ? tr(f, fg + 4, fD - 14) : 1} />}
     {f < fD + 5 && <Zapa x={545 + roza} y={(sale ? y : -y) + 994} s={1.55} rot={2} pierna={-98} aplasta={f > fg && !sale ? 1 : 0} />}
     {f >= fa && <Huella x={540} y={1010} k={tr(f, fa, fa + 8)} />}</Cam>{void d}</AbsoluteFill>;
 };

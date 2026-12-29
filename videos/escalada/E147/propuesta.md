@@ -63,6 +63,7 @@ Skip 31–37 % · guardados 12–25/1K · seguidores 2–3,5/1K.
 - 28-dic 15:25 · **OK a producir**, con el arranque que Claude crea mejor (C). El negro, «menos cutre». Le funciona cambiar de roca a roco en unos fotogramas. Mensaje: leer la vía, manos y pies; las manos son más intuitivas, los pies están donde lo negro. Más relevante en roca, donde a veces los pies son muy pequeños y no se ven; sobre todo en bloque, aunque también con cuerda.
 - 28-dic 16:02 · Los s 39–40 (lámina con cuatro fichas) «no me convencen tanto» → sustituida por ella leyendo el bloque desde el suelo.
 - 28-dic 17:11 · Borrador 1: «¡Muy bueno!». **OK de la puerta 2.** Pregunta cuándo subirlo. OK a subir el borrador al repo.
+- 29-dic 10:12 · Manda la voz de Danny (`voz-danny.mp3`) y pide el final.
 
 ## Contexto para quien produzca
 - Roca, presas y goma: `tools/piezas-marcas.py` → `public/piezas/marcas/`; posiciones en `src/historias/Marcas/mundo.json`.

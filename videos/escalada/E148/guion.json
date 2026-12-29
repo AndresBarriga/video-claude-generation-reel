@@ -1,135 +1,110 @@
 {
  "id": "E148",
  "nicho": "escalada",
- "titulo": "Un hilo menos (cómo se rompe una cuerda)",
+ "titulo": "Mira su cuerda (la caída contra el pico)",
  "plantilla": "Interior",
  "formato": "divulgativo",
  "verificado": false,
- "forma": "cuenta-atras",
- "pregunta": "¿Aguanta hasta que llegue abajo?",
- "se_responde_s": 33,
- "envio": "quien sube contigo",
+ "forma": "peligro",
+ "pregunta": "¿Aguanta la cuerda?",
+ "se_responde_s": 12,
+ "envio": "quien escala contigo",
  "f0_prueba": true,
  "fuentes": [
   "NKF y UIAA, Sharp edges and rope cuts, 2025 (128 roturas 1969–2018; 48 % filo, 28 % sin causa conocida, 12 % piedras, 9 % químicos, 3 % calor; 80→160 kg = 1/4 del recorrido, ensayo de Edelrid)",
-  "UIAA 110, nota explicativa, oct. 2025 (el alma lleva casi toda la carga; la funda protege del roce) — habla de cuerdas estáticas"
+  "UIAA 110, nota explicativa, oct. 2025 (el alma lleva casi toda la carga; la funda protege del roce) — habla de cuerdas estáticas",
+  "VDiff, Extending Climbing Gear: alargar aumenta un poco la caída; importa más si el borde es afilado"
  ],
  "bucles": {
-  "L1": "¿Aguanta hasta que llegue abajo?",
-  "L2": "¿Qué la está cortando?",
-  "L3": "¿Quiénes son los otros culpables?",
-  "L4": "¿Cómo lo evito?"
+  "L1": "¿Aguanta la cuerda?",
+  "L2": "¿Qué falló?",
+  "L3": "¿Tiene pega el arreglo?"
  },
  "escenas": [
   {
    "tipo": "gancho",
-   "visual": "cortando",
-   "texto": "Su cuerda se está cortando. Y él no lo sabe.",
+   "visual": "cae",
+   "texto": "Se cae. Pero no le mires a él: mira su cuerda. Va tensa, y resbala por este pico. ¿Aguanta?",
    "claves": [
-    "cortando.",
-    "sabe."
+    "cuerda.",
+    "pico.",
+    "¿Aguanta?"
    ],
    "abre": [
     "L1"
    ],
-   "cambio": "lupa → primer plano → él, tranquilo"
+   "cambio": "caída a cámara lenta → congelado → la cuerda en el pico"
   },
   {
    "tipo": "texto",
    "visual": "dentro",
-   "texto": "Lo naranja protege. Lo blanco es casi todo lo que te sujeta. Y ya le quedan cuatro hilos.",
+   "texto": "Lo naranja protege. Lo blanco es casi todo lo que te sujeta. Y un filo lo corta hilo a hilo. Así que… puede que no.",
    "claves": [
     "naranja",
     "blanco",
-    "cuatro"
-   ],
-   "abre": [
-    "L2"
-   ],
-   "cambio": "la funda se abre en abanico"
-  },
-  {
-   "tipo": "texto",
-   "visual": "filo",
-   "texto": "La corta el filo. La cuerda va tensa, se desliza por el canto, y es como pasarle un cuchillo. Así acabó casi la mitad de las roturas conocidas.",
-   "claves": [
-    "filo.",
-    "cuchillo.",
-    "mitad"
-   ],
-   "cierra": [
-    "L2"
-   ],
-   "abre": [
-    "L3"
-   ],
-   "cambio": "salta otro hilo; barra 48 %"
-  },
-  {
-   "tipo": "texto",
-   "visual": "tres",
-   "texto": "Tres hilos. Y hay más culpables.",
-   "claves": [
-    "Tres",
-    "culpables."
-   ]
-  },
-  {
-   "tipo": "texto",
-   "visual": "otros",
-   "texto": "Una piedra la aplasta. El ácido de una batería se la come. Y el calor del roce la funde.",
-   "claves": [
-    "piedra",
-    "ácido",
-    "calor"
-   ],
-   "cierra": [
-    "L3"
-   ],
-   "cambio": "un corte por culpable, con él siempre en una esquina"
-  },
-  {
-   "tipo": "texto",
-   "visual": "peso",
-   "texto": "¿Y con el doble de peso? Basta con que se deslice cuatro veces menos.",
-   "claves": [
-    "doble",
-    "cuatro"
-   ],
-   "abre": [
-    "L4"
-   ]
-  },
-  {
-   "tipo": "texto",
-   "visual": "llega",
-   "texto": "Dos hilos. Y toca suelo por los pelos. No cuentes con esa suerte.",
-   "claves": [
-    "Dos",
-    "suerte."
+    "filo"
    ],
    "cierra": [
     "L1"
+   ],
+   "cambio": "la funda se abre; los hilos saltan"
+  },
+  {
+   "tipo": "texto",
+   "visual": "dato",
+   "texto": "Es rarísimo que una cuerda se rompa. Pero en casi la mitad de las roturas que se conocen, fue un filo.",
+   "claves": [
+    "rarísimo",
+    "mitad"
+   ],
+   "abre": [
+    "L2"
+   ],
+   "cambio": "48 de cada 100"
+  },
+  {
+   "tipo": "texto",
+   "visual": "rebobina",
+   "texto": "Rebobina. La culpa es de esta cinta: es corta, y la cuerda dobla justo en el pico.",
+   "claves": [
+    "Rebobina.",
+    "corta,"
+   ],
+   "cierra": [
+    "L2"
    ]
   },
   {
    "tipo": "texto",
-   "visual": "mira",
-   "texto": "Es rarísimo: ciento veintiocho roturas conocidas en casi cincuenta años. Pero mira por dónde va a rozar tu cuerda, y sepárala del canto.",
+   "visual": "larga",
+   "texto": "Aquí, debajo del techo, pon una más larga, y la cuerda pasa por fuera. Misma caída. Y ni lo toca.",
    "claves": [
-    "rarísimo:",
-    "sepárala"
+    "larga,",
+    "fuera."
+   ],
+   "abre": [
+    "L3"
+   ],
+   "cambio": "cinta corta → larga → misma caída"
+  },
+  {
+   "tipo": "texto",
+   "visual": "pega",
+   "texto": "Eso sí: si te caes antes de la siguiente chapa, caes un poco más. Mira que no haya una repisa debajo.",
+   "claves": [
+    "más.",
+    "repisa"
    ],
    "cierra": [
-    "L4"
-   ],
-   "cambio": "chapa con cinta larga: la cuerda ya no toca"
+    "L3"
+   ]
   },
   {
    "tipo": "cierre",
    "visual": "cierre",
-   "texto": "Mándaselo a quien sube contigo.",
+   "texto": "Antes de seguir, mira por dónde va a ir tu cuerda. Mándaselo a quien escala contigo.",
    "claves": [
+    "cuerda.",
     "contigo."
    ]
   }

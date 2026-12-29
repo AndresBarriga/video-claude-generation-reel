@@ -62,6 +62,7 @@ Skip 26–33 % · vistas por encima de la mediana · seguidores 0,7–1,5/1K.
 - 28-dic 15:04 · Pide la propuesta escrita y ver cómo quedaría.
 - 28-dic 15:25 · Pregunta si es rapelando y propone una caída en la que la cuerda va por un pico, con el consejo de meter una cinta más larga para que no roce. Quiere verlo contado antes de que se haga nada. **Sin OK de la puerta 1.**
 - 28-dic 17:11 · OK a dibujar los tres arranques con la caída y el pico (no es el OK de la puerta 1).
+- 29-dic 10:12 · «Creo que el hook A es el mejor… ¿tú?» y pide el texto. Elegido el **A**. Falta su OK al texto para construir.
 
 ## Vuelta propuesta (28-dic, a la espera de Andrés; no construir)
 En vez de rapelando, **una caída de primero con la cuerda junto a un pico de roca**, contada dos veces:
@@ -78,6 +79,8 @@ Forma: según el arranque. Ventaja frente al rápel: el arreglo es un gesto que 
 | **A · Mira su cuerda, no a él** (recomendada) | `peligro` | ¿Aguanta? | persona en juego y una orden rara; la misma forma que El anillo y la chapa que gira |
 | B · Misma caída | `comparacion` | ¿Qué cambia? | lleva directa al arreglo; dos figuras pequeñas en el F0 |
 | C · Aguanta tu caída. Esto no | `choque` | ¿Qué no aguanta? | la mejor frase para quien no escala; arranca más lenta |
+
+**Guion 2 (29-dic, arranque A):** el texto está en `guion.json` y sustituye a la tabla de arriba, que es la versión de rápel. Fuera piedra, ácido, calor y el doble de peso: un solo mensaje, el pico y la cinta.
 
 **Física que hay que respetar:** el canto es el labio de un techo. La chapa que se alarga es la de **debajo** del techo; la cuerda va tensa de esa a la de encima y, con cinta corta, dobla y resbala en el labio. Una cinta larga en la chapa de la que cuelgas no quita la cuerda del canto: solo cambia qué tramo lo toca.
 **El pero:** alargar aumenta un poco la caída (VDiff, «Extending Climbing Gear») si te caes antes de chapar la siguiente. No dibujarlo colgando de la de encima.
