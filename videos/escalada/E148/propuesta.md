@@ -57,6 +57,7 @@ Sin sonido: sí · algo en juego: sí · pregunta abierta hasta el s 33: sí · 
 Skip 26–33 % · vistas por encima de la mediana · seguidores 0,7–1,5/1K.
 
 ## Decisiones de Andrés
+- **30-dic, 14:17:** manda la voz de Danny (da por bueno el borrador 2).
 - **30-dic (sobre la prueba 3D):** «Si ahora está muy bien, envía borrador». Borrador 2: caída DE FRENTE (`Frente.tsx`), corte en 3D (`cuerda3d.ts`), arreglo de perfil. El barrido de lado sale de que las dos chapas no están alineadas: al tensarse, la cuerda busca la línea recta (geometría nuestra, sin fuente directa). El péndulo NO toca el filo: ese tramo cuelga por encima.
 - **29-dic (sobre el borrador 1):** «No me parece tan bueno, que se supone que corta la cuerda? el roce poco a poco? la radiografia3d de la cuerdat ambien se puede mejorar». Tiene razón: el borrador enseñaba la cuerda resbalando a lo largo de un pico romo. Lo que corta es la cuerda TENSA barriendo DE LADO un canto afilado (UIAA/NKF 2025, https://theuiaa.org/documents/safety/UIAA_NFK_SHARPEDGES_2025.pdf). Prueba nueva: `src/historias/Interior/Prueba3D.tsx` + `cuerda3d.ts`. Pendiente de su OK: rehacer la caída con péndulo y el texto.
 - 24-dic · Descartó la cuerda que se corta con un canto por poco común (`gustos.md`, E140).

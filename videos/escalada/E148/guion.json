@@ -48,7 +48,8 @@
    "cierra": [
     "L1"
    ],
-   "cambio": "la funda se vuelve de cristal; los hilos se cortan; parte"
+   "cambio": "la funda se vuelve de cristal; los hilos se cortan; parte",
+   "pausa": 0.8
   },
   {
    "tipo": "texto",

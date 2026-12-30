@@ -22,6 +22,7 @@ export const Interior: React.FC<{ datos: Datos }> = ({ datos }) => {
     })}
     {/* gancho y envío llevan titular grande: lo que dice la voz va abajo */}
     {f / fps < ini1 - 0.03 && <Dicho corte={/[.!?:]$/} palabras={datos.palabras.filter((p) => p.start < ini1 - 0.01)} t={f / fps} />}
+    {f / fps >= (datos.escenas[3]?.inicio ?? 1e9) && f / fps < fin - 0.1 && <div style={{ position: "absolute", top: 0, width: 1080, height: 480, background: "linear-gradient(rgba(16,20,34,.68), rgba(16,20,34,.54) 58%, rgba(16,20,34,0))" }} />}
     {f / fps < fin - 0.17 && <Subtitulos maxLetras={24} palabras={datos.palabras.filter((p) => p.start >= ini1 - 0.01 && p.start < fin - 0.2)} acento="#fff" estilo="arriba" claves={datos.escenas.flatMap((e) => e.claves ?? [])} />}
   </AbsoluteFill>;
 };

@@ -7,6 +7,8 @@ import { Cam, golpe, mix, pop, sv, tr, T, AM, RO, VE } from "../Toca/piezas";
 import { Titular } from "../Friend/comun";
 import { Aro } from "../Marcas/mundo";
 import { ALTO, cae, G, poseCae, TENSA } from "./Caida1";
+import { K0 } from "./Caida1";
+import { img } from "../Marcas/mundo";
 import { Frente, TENSA_F } from "./Frente";
 import { A, FA, LABIO, tramo, Vista, FB, type V } from "./pico";
 const entre = (a: V, b: V, t: number): V => [mix(a[0], b[0], t), mix(a[1], b[1], t)];
@@ -25,19 +27,21 @@ export const Larga: React.FC<P> = ({ d, pal }) => {
   const g = f - fM, k = g, c = cae(k), z = sv(tr(f, fn - 6, fn + 6)), ok = pop(f, fn + 4, 8); // a velocidad real
   return <AbsoluteFill><Cam x={mix(470, 500, z)} y={mix(860, 1030, z)} z={mix(1.2, 1.95, z)} sy={golpe(k - TENSA, 15)}><Vista q={[c.q[0] - 84 * sv(tr(k, 4, TENSA + 6)), c.q[1]]} fa={FA(true)} ang={poseCae(k, c.j)} L={c.L} cara={c.j > 14 ? "normal" : "miedo"} verde={1}><Aro x={LABIO[0]} y={LABIO[1]} r={56} c={VE} k={sv(tr(f, fn - 2, fn + 8))} /><Tic x={LABIO[0] + 78} y={LABIO[1] - 62} k={ok} s={0.9} /></Vista></Cam>{void d}</AbsoluteFill>;
 };
+const REP = "M660 1896 L604 1912 L430 1918 L322 1932 L300 1966 L366 2006 L462 2030 L548 2096 L602 2230";
+const Repisa: React.FC = () => <g><clipPath id="rp"><path d={`${REP.replace("M660 1896 L604", "M604")} Z`} /></clipPath><g clipPath="url(#rp)"><image href={img("roca.jpg")} x={200} y={1700} width={1000} height={1194} /><path d="M660 1960 L430 1966 L300 1970 V2300 H660 Z" fill="#2B2430" opacity={0.35} /></g><path d="M604 1912 L430 1918 L322 1932 L300 1966 L366 2006 L462 2030 L548 2096 L602 2230" fill="none" stroke="#4A3F44" strokeWidth={9} strokeLinejoin="round" /><path d="M596 1918 L430 1925 L328 1938" fill="none" stroke="#F4E9D6" strokeWidth={9} strokeLinecap="round" /></g>;
 /* La pega: se cae sin haber chapado la de arriba. Cuelga de A; la cinta queda vertical. */
 const INI: V = [404, 800], FL: V = [A[0] - 22, A[1] + 160], CORTO = 1622, LARGOY = 1694;
 export const Pega: React.FC<P> = ({ d, pal }) => {
   const f = useCurrentFrame(), fs = pal("caes") ?? 18, fx = (() => { const m = pal("poco"); return m ?? 90; })(), fr = pal("repisa") ?? 135, fM = (pal("Mira") ?? 112) - 2;
   const k = Math.max(0, f - fs), kT = Math.sqrt((LARGOY - INI[1]) / G), j = k - kT, e = j > 0 ? 26 * Math.exp(-j / 9) * Math.sin(j / 4) : 0, y = j < 0 ? INI[1] + G * k * k : LARGOY + e, t = sv(k / kT), x = mix(INI[0], 512, sv(tr(k, kT * 0.5, kT + 14)));
-  const fa = entre(FA(true), FL, sv(tr(k, kT - 6, kT))), z = sv(tr(f, fM - 4, fM + 14)), L = 420; void t;
-  const Raya: React.FC<{ y: number; c: string; txt: string; k: number }> = ({ y: yy, c, txt, k: kk }) => kk <= 0 ? null : <g opacity={Math.min(1, kk * 2)}><path d={`M212 ${yy} H${212 + 190 * kk}`} stroke={T} strokeWidth={18} strokeLinecap="round" /><path d={`M212 ${yy} H${212 + 190 * kk}`} stroke={c} strokeWidth={9} strokeLinecap="round" strokeDasharray="22 16" /><text x={212} y={yy + (c === "#fff" ? -20 : 58)} fontFamily={fuenteTitulo} fontWeight={800} fontSize={46} fill={c} stroke={T} strokeWidth={12} paintOrder="stroke" strokeLinejoin="round">{txt}</text></g>;
-  return <AbsoluteFill><Cam x={mix(480, 500, z)} y={mix(1270, 1560, z)} z={mix(0.98, 1.42, z)} sy={golpe(j, 14)}><Vista q={[x, y]} fa={fa} ang={k < 1 ? POSE.agarre : j < 0 ? mezclaA(POSE.agarre, POSE.cae, sv(k / 6)) : mezclaA(POSE.cae, POSE.colgado, sv(j / 12))} L={L + (j > 0 ? e : 0)} sinB verde={1} cara={f > fr ? "miedo" : k > 0 && j < 16 ? "miedo" : "normal"}>
-    <g><path d="M640 1922 L330 1930 L292 1952 L392 2010 L650 2060 Z" fill="#9A897A" stroke="#4A3F44" strokeWidth={9} strokeLinejoin="round" /><path d="M640 1922 L330 1930 L292 1952 L640 1950 Z" fill="#E3DACF" /></g><Raya y={CORTO} c="#fff" txt="corta" k={sv(tr(f, fx - 6, fx + 5))} /><Raya y={LARGOY} c={AM} txt="larga" k={sv(tr(f, fx, fx + 11))} /><Aro x={440} y={1936} r={110} c={RO} k={sv(tr(f, fr - 5, fr + 7))} /></Vista></Cam>{void d}</AbsoluteFill>;
+  const fa = entre([470, 1214], FL, sv(tr(k, kT - 6, kT))), z = sv(tr(f, fM - 4, fM + 14)), L = 420; void t;
+  const Raya: React.FC<{ y: number; c: string; txt: string; k: number }> = ({ y: yy, c, txt, k: kk }) => kk <= 0 ? null : <g opacity={Math.min(1, kk * 2)}><path d={`M212 ${yy} H${212 + 250 * kk}`} stroke={T} strokeWidth={18} strokeLinecap="round" /><path d={`M212 ${yy} H${212 + 250 * kk}`} stroke={c} strokeWidth={9} strokeLinecap="round" strokeDasharray="22 16" /><text x={212} y={yy + (c === "#fff" ? -20 : 58)} fontFamily={fuenteTitulo} fontWeight={800} fontSize={46} fill={c} stroke={T} strokeWidth={12} paintOrder="stroke" strokeLinejoin="round">{txt}</text></g>;
+  return <AbsoluteFill><Cam x={mix(480, 500, z)} y={mix(1290, 1610, z)} z={mix(0.98, 1.42, z)} sy={golpe(j, 14)}><Vista q={[x, y]} fa={fa} ang={k < 1 ? POSE.agarre : j < 0 ? mezclaA(POSE.agarre, POSE.cae, sv(k / 6)) : mezclaA(POSE.cae, POSE.colgado, sv(j / 12))} L={L + (j > 0 ? e : 0)} sinB verde={1} atras={<Repisa />} cara={f > fr ? "miedo" : k > 0 && j < 16 ? "miedo" : "normal"}>
+    {sv(tr(f, fx, fx + 11)) > 0 && <g fill="none" strokeLinecap="round" strokeLinejoin="round">{[[T, 24], [AM, 13]].map(([c, w]) => <path key={c} d={`M392 ${CORTO + 8} V${mix(CORTO + 8, LARGOY - 10, sv(tr(f, fx, fx + 11)))} m-18 -18 l18 18 l18 -18`} stroke={c as string} strokeWidth={w as number} />)}</g>}<Raya y={CORTO} c="#fff" txt="cinta corta" k={sv(tr(f, fx - 6, fx + 5))} /><Raya y={LARGOY} c={AM} txt="cinta larga" k={sv(tr(f, fx, fx + 11))} /><Aro x={440} y={1936} r={110} c={RO} k={sv(tr(f, fr - 5, fr + 7))} /></Vista></Cam>{void d}</AbsoluteFill>;
 };
 export const Cierre: React.FC<P> = ({ d, pal }) => {
   const f = useCurrentFrame(), fm = pal("mira") ?? 25, fc = pal("cuerda.") ?? 65, fq = (pal("Mándaselo") ?? 80) - 3;
   if (f < fq) { const k = sv(tr(f, fm, fc)), s = sv(tr(f, fc - 12, fc)), fa = entre([A[0] - 14, A[1] + 44], FA(true), s), via = tramo(entre(FA(false), FA(true), s), FB), D = "M" + [...via, [470, 420]].map((p) => p.join(" ")).join(" L");
     return <AbsoluteFill><Cam x={490} y={1120 - 60 * tr(f, 0, fq)} z={1.36}><Vista q={[486, 1384]} fa={fa} ang={POSE.agarreMira} sinB L={250} cara="normal" verde={s}><path d={D} fill="none" stroke={T} strokeWidth={22} strokeLinejoin="round" strokeLinecap="round" pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - k} opacity={0.5} /><path d={D} fill="none" stroke={s > 0.9 ? VE : AM} strokeWidth={13} strokeLinejoin="round" strokeLinecap="round" pathLength={1} strokeDasharray="1 1" strokeDashoffset={1 - k} /></Vista></Cam></AbsoluteFill>; }
-  return <AbsoluteFill><Cam x={668} y={720} z={mix(1.4, 1.28, sv(tr(f, fq, d)))}><Frente k={3.2} /></Cam><Titular l={["A QUIEN ESCALA", "CONTIGO"]} k={pop(f, fq, 7)} tam={108} /></AbsoluteFill>;
+  return <AbsoluteFill><Cam x={668} y={760} z={mix(1.4, 1.28, sv(tr(f, fq, d)))}><Frente k={mix(4.4, K0, tr(f, fq, d))} /></Cam><Titular l={["MÁNDASELO A QUIEN", "ESCALA CONTIGO"]} k={pop(f, fq, 7)} tam={92} /></AbsoluteFill>;
 };
