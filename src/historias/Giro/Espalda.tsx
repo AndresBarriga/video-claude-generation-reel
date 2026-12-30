@@ -7,7 +7,7 @@ export type Pt = { x: number; y: number };
 export type Postura = { cadera: Pt; incl: number; manoD: Pt; manoI: Pt; pieD: Pt; pieI: Pt; dirD?: number; dirI?: number; palmaD?: boolean; codoD?: 1 | -1; codoI?: 1 | -1; codoDP?: Pt; codoIP?: Pt; rodD?: 1 | -1; rodI?: 1 | -1; mira?: number; puntaD?: number; puntaI?: number };
 // Otro personaje: variables CSS --e-top, --e-piel… en un <g style>, y `corto` para quitar la melena.
 // Colores de la escaladora de siempre (REPARTO.ella); el resto, un tono de sombra.
-export const A = REPARTO.ella, v = (n: string, d: string) => `var(--e-${n}, ${d})`, PIEL = v("piel", A.piel!), PIELS = v("pielS", A.pielSombra!), TOP = v("top", A.chaqueta!), TOPS = v("topS", A.chaquetaSombra!), MALLA = v("malla", A.pantalon!), MALLAS = v("mallaS", "#1F2937"), PELO = v("pelo", A.pelo!), PELOL = v("peloL", "#5A3B28"), GATO = "#D9472F", OJO = "#141B26";
+export const A = REPARTO.ella, v = (n: string, d: string) => `var(--e-${n}, ${d})`, PIEL = v("piel", A.piel!), PIELS = v("pielS", A.pielSombra!), TOP = v("top", A.chaqueta!), TOPS = v("topS", A.chaquetaSombra!), MALLA = v("malla", A.pantalon!), MALLAS = v("mallaS", "#1F2937"), PELO = v("pelo", A.pelo!), PELOL = v("peloL", "#5A3B28"), GATO = v("gato", "#D9472F"), OJO = "#141B26";
 export const ik = (a: Pt, b: Pt, l1: number, l2: number, s: number): Pt => {
   const dx = b.x - a.x, dy = b.y - a.y, D = Math.hypot(dx, dy) || 1, d = Math.min(l1 + l2 - 0.5, Math.max(Math.abs(l1 - l2) + 1, D)), k = (l1 * l1 - l2 * l2 + d * d) / (2 * d), h = Math.sqrt(Math.max(0, l1 * l1 - k * k)), ux = dx / D, uy = dy / D;
   return { x: a.x + ux * k - uy * h * s, y: a.y + uy * k + ux * h * s };

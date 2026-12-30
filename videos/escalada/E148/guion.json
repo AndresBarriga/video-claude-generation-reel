@@ -1,7 +1,7 @@
 {
  "id": "E148",
  "nicho": "escalada",
- "titulo": "Mira su cuerda (la caída contra el pico)",
+ "titulo": "Mira su cuerda (la caída contra el filo)",
  "plantilla": "Interior",
  "formato": "divulgativo",
  "verificado": false,
@@ -24,21 +24,22 @@
   {
    "tipo": "gancho",
    "visual": "cae",
-   "texto": "Se cae. Pero no le mires a él: mira su cuerda. Va tensa, y resbala por este pico. ¿Aguanta?",
+   "texto": "Se cae. Pero no le mires a él: mira su cuerda. Va tensa, y barre este filo de lado. Como un cuchillo. ¿Aguanta?",
    "claves": [
     "cuerda.",
-    "pico.",
+    "filo",
+    "cuchillo.",
     "¿Aguanta?"
    ],
    "abre": [
     "L1"
    ],
-   "cambio": "caída a cámara lenta → congelado → la cuerda en el pico"
+   "cambio": "caída de frente a cámara lenta → el barrido de cerca → 3D"
   },
   {
    "tipo": "texto",
    "visual": "dentro",
-   "texto": "Lo naranja protege. Lo blanco es casi todo lo que te sujeta. Y un filo lo corta hilo a hilo. Así que… puede que no.",
+   "texto": "Lo naranja protege. Lo blanco es casi todo lo que te sujeta. Y el filo lo corta hilo a hilo. Así que… puede que no.",
    "claves": [
     "naranja",
     "blanco",
@@ -47,14 +48,14 @@
    "cierra": [
     "L1"
    ],
-   "cambio": "la funda se abre; los hilos saltan"
+   "cambio": "la funda se vuelve de cristal; los hilos se cortan; parte"
   },
   {
    "tipo": "texto",
    "visual": "dato",
-   "texto": "Es rarísimo que una cuerda se rompa. Pero en casi la mitad de las roturas que se conocen, fue un filo.",
+   "texto": "Es rarísimo. Pero casi la mitad de las roturas conocidas fue por un filo.",
    "claves": [
-    "rarísimo",
+    "rarísimo.",
     "mitad"
    ],
    "abre": [
@@ -65,7 +66,7 @@
   {
    "tipo": "texto",
    "visual": "rebobina",
-   "texto": "Rebobina. La culpa es de esta cinta: es corta, y la cuerda dobla justo en el pico.",
+   "texto": "Rebobina. La culpa es de esta cinta: es corta, y la cuerda dobla justo en el filo.",
    "claves": [
     "Rebobina.",
     "corta,"
@@ -110,5 +111,6 @@
   }
  ],
  "cola": 1.2,
- "tipo_publicacion": "normal"
+ "tipo_publicacion": "normal",
+ "gl": "swangle"
 }

@@ -8,30 +8,38 @@ import { Titular } from "../Friend/comun";
 import { Aro } from "../Marcas/mundo";
 import { fuenteTexto } from "../../tema";
 import { Cabo } from "../Rompe/comun";
-import { Mesa, Pelada, Pelos, recta } from "./dibujo";
-import { FA, FB, LABIO, LabioVivo, nudoDe, Vista, type V } from "./pico";
+import { Mesa, Pelos, recta } from "./dibujo";
+import { FB, nudoDe, type V } from "./pico";
+import { Frente, TENSA_F, XC, YL } from "./Frente";
+import { Lienzo } from "./Prueba3D";
+import type { Est } from "./cuerda3d";
 export const ALTO: V = [452, 470], G = 1.36;
 export const LARGO = Math.hypot(FB[0] - nudoDe(ALTO)[0], FB[1] - nudoDe(ALTO)[1]) + 26;
 export const TENSA = Math.sqrt((FB[1] + LARGO + 26 - ALTO[1]) / G);
 /** Caída con física: k = fotogramas reales desde que se suelta. Tras tensar, estirón y péndulo. */
 export const cae = (k: number, L = LARGO): { q: V; j: number; L: number } => { const c = Math.max(0, k), yT = FB[1] + L + 26, kT = Math.sqrt((yT - ALTO[1]) / G); if (c < kT) return { q: [ALTO[0] - 118 * sv(c / kT), ALTO[1] + G * c * c], j: -1, L }; const j = c - kT, e = 74 * Math.exp(-j / 10) * Math.sin(j / 4) + 30 * (1 - Math.exp(-j / 6)); return { q: [334 + 66 * (1 - Math.exp(-j / 26) * Math.cos(j / 13)), yT + e], j, L: L + e }; };
 export const poseCae = (k: number, j: number) => (j < 0 ? mezclaA(POSE.agarre, POSE.cae, sv(k / 6)) : mezclaA(POSE.cae, POSE.colgado, sv(j / 12)));
+/** Cámara y estado de la cuerda 3D: x = de lado sobre el filo, corte = cuánto ha entrado el filo. */
+const est = (o: { x: number; corte: number; cristal: number; az?: number; d?: number; cx?: number; f: number; suelta?: number; mueve?: number }): Est => { const az = o.az ?? 0.9, d = o.d ?? 13, cx = o.cx ?? o.x * 0.45; return { cristal: o.cristal, x: o.x, corte: o.corte, suelta: o.suelta, tension: 1, tiembla: 0.014 * Math.sin(o.f * 2.4) * (o.mueve ?? 1), cam: [cx + d * Math.sin(az), 2.6, d * Math.cos(az)], mira: [cx, 0.15, 0.2], fov: 32 }; };
+const Cielo3: React.FC<{ children: React.ReactNode; sx?: number }> = ({ children, sx = 0 }) => <AbsoluteFill style={{ background: "linear-gradient(#5E9CC4,#BFDDE8)" }}><div style={{ position: "absolute", inset: 0, transform: `translateX(${sx}px)` }}>{children}</div></AbsoluteFill>;
+const X1 = -0.1, C1 = -0.8; // cómo queda al acabar el gancho
 export const Cae: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fp = pal("Pero") ?? 18, fm = pal("mira") ?? 48, fv = (pal("Va") ?? 66) - 2, fr = pal("resbala") ?? 90, fi = pal("pico.") ?? 115, fa = pal("¿Aguanta?") ?? 135;
-  if (f < fv) { // cámara lenta: tensa justo al decir «mira»
-    const k = f < fm ? mix(3.2, TENSA, (f / fm) ** 1.15) : TENSA + (f - fm) * 0.42, c = cae(k), z = sv(tr(f, fp + 6, fm + 10));
-    return <AbsoluteFill><Cam x={mix(500, 500, z)} y={mix(760, 1010, z)} z={mix(1.32, 1.95, z)} sy={golpe(f - fm, 16)}><Vista q={c.q} fa={FA(false)} ang={poseCae(k + 4, c.j)} L={c.L} rot={-5 * tr(f, 0, 20) * (1 - tr(f, fm, fm + 10))} cara="miedo"><Aro x={LABIO[0]} y={LABIO[1]} r={62} k={sv(tr(f, fm + 3, fm + 14))} /></Vista></Cam>
+  const f = useCurrentFrame(), fp = pal("Pero") ?? 18, fm = pal("mira") ?? 48, fv = (pal("Va") ?? 66) - 2, fb = pal("barre") ?? 90, fc = (pal("Como") ?? 125) - 3, fa = pal("¿Aguanta?") ?? 150; void d;
+  if (f < fv) { const k = f < fm ? mix(3.2, TENSA_F, (f / fm) ** 1.15) : TENSA_F + (f - fm) * 0.16, z = sv(tr(f, fp + 6, fm + 8)); // tensa justo al decir «mira»
+    return <AbsoluteFill><Cam x={mix(668, 430, z)} y={mix(720, 900, z)} z={mix(1.28, 1.75, z)} sy={golpe(f - fm, 16)}><Frente k={k} t={0.12 * tr(f, fm, fv)}><Aro x={XC[0] + 8} y={YL} r={62} k={sv(tr(f, fm + 3, fm + 14))} /></Frente></Cam>
       {f < fp - 2 ? <Titular l={["SE CAE"]} col={RO} /> : f < fm - 1 ? <Titular l={["NO LE MIRES", "A ÉL"]} col="#fff" k={pop(f, fp - 4, 6)} /> : <Titular l={["MIRA", "SU CUERDA"]} k={pop(f, fm - 3, 6)} />}</AbsoluteFill>; }
-  const g = f - fv, corre = 150 * sv(tr(f, fv, fr)) + 230 * sv(tr(f, fr, fa - 4)), ab = sv(tr(f, fi - 4, fi + 12)), co = tr(f, fa - 3, fa + 5);
-  return <AbsoluteFill><Cam x={mix(640, 610, tr(g, 0, d - fv))} y={1000} z={mix(1.25, 1.62, sv(tr(g, 0, d - fv)))} sx={golpe(f - fa, 12)}><LabioVivo abre={ab > 0.02 ? 0.35 + 0.65 * ab : 0} corta={co} corre={corre} tiembla={f < fa - 3 ? 1.6 * Math.sin(f * 1.9) : 0} /></Cam>
-    {f < fa - 3 ? <Titular l={["VA TENSA", "Y RESBALA"].slice(0, f < fr - 2 ? 1 : 2)} col={f < fr - 2 ? "#fff" : RO} /> : <Titular l={["¿AGUANTA?"]} k={pop(f, fa - 3, 6)} />}</AbsoluteFill>;
+  if (f < fc) { const t = 0.12 + 0.88 * sv(tr(f, fb - 2, fb + 18)), g = f - fv; // se endereza de golpe y barre el filo
+    return <AbsoluteFill><Cam x={mix(330, 350, tr(g, 0, fc - fv))} y={1000} z={mix(2.7, 3.1, tr(g, 0, fc - fv))} sx={golpe(f - fb, 12)}><Frente k={TENSA_F + 2 + g * 0.1} t={t} rastro={tr(f, fb, fb + 8)} tiembla={1.2 * Math.sin(f * 2.1)}><Flecha k={sv(tr(f, fb + 2, fb + 16))} /></Frente></Cam>
+      <Titular l={f < fb - 3 ? ["VA TENSA"] : ["Y BARRE", "EL FILO"]} col={f < fb - 3 ? "#fff" : RO} k={f < fb - 3 ? 1 : pop(f, fb - 3, 6)} /></AbsoluteFill>; }
+  const t = sv(tr(f, fc, fa - 2)), q = f >= fa - 2; // en 3D: el filo entra en la funda
+  return <Cielo3 sx={golpe(f - fa, 10)}><Lienzo e={est({ f, x: mix(-1.6, X1, t), corte: mix(-1.12, C1, t), cristal: 0, az: mix(0.98, 0.92, t), d: 12.2, mueve: q ? 0.4 : 1 })} />{q ? <Titular l={["¿AGUANTA?"]} k={pop(f, fa - 3, 6)} /> : <Titular l={["COMO UN", "CUCHILLO"]} col={RO} k={pop(f, fc, 6)} />}</Cielo3>;
 };
+const Flecha: React.FC<{ k: number }> = ({ k }) => k <= 0 ? null : <g transform={`translate(${XC[0] + 6} ${YL + 78})`} fill="none" strokeLinecap="round" strokeLinejoin="round">{[[T, 22], [AM, 12]].map(([c, w]) => <path key={c} d={`M0 0 H${150 * k} m-20 -18 l20 18 l-20 18`} stroke={c as string} strokeWidth={w as number} />)}</g>;
 export const Dentro: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), fb = pal("blanco") ?? 36, fL = pal("Lo") ?? 0, fy = (pal("Y") ?? 90) - 2, fh = pal("hilo") ?? 120, fa = (pal("Así") ?? 145) - 2, fq = pal("puede") ?? 165; void fL;
-  if (f < fy) { const z = sv(tr(f, fb - 12, fb + 8)); return <AbsoluteFill><Cam x={540} y={mix(1080, 960, z)} z={mix(0.98, 1.72, z) + 0.05 * tr(f, fb, fy)}><Mesa><Pelada x={540} y={1290} k={0.04 + 0.96 * sv(tr(f, 2, 20))} /></Mesa></Cam></AbsoluteFill>; }
-  // hilo a hilo: salta uno por golpe de voz; en «puede que no» solo queda uno
-  const paso = [fy + 10, fh - 1, fh + 8, fa + 2], n = paso.reduce((a, p) => a + tr(f, p, p + 4), 0), ult = Math.max(...paso.map((p) => golpe(f - p, 13)).map(Math.abs));
-  return <AbsoluteFill><Cam x={612} y={1000} z={mix(1.45, 1.9, sv(tr(f, fy, fq)))} sx={ult}><LabioVivo abre={1} corta={n} corre={90 * sv(tr(f, fy, fa))} tiembla={n >= 3.9 ? 2.4 * Math.sin(f * 2.3) : 1.2 * Math.sin(f * 1.7)} /></Cam>{void d}</AbsoluteFill>;
+  const f = useCurrentFrame(), fb = pal("blanco") ?? 36, fy = (pal("Y") ?? 90) - 2, fL = pal("lo") ?? 110, fa = (pal("Así") ?? 145) - 2, fn = (pal("puede") ?? 165) + 9;
+  // (la rotura entra en «que no») al decir «blanco» la funda se vuelve de cristal; «y el filo…»: barre y corta; en «no» parte
+  const cr = sv(tr(f, fb - 12, fb + 6)), co = f < fy ? C1 : mix(C1, 0.42, tr(f, fy + 3, fa) ** 0.85), sw = sv(tr(f, fy, fa)), x = mix(X1, 1.55, sw), ro = tr(f, fn, fn + 4), su = 2.3 * (1 - Math.exp(-Math.max(0, f - fn) / 5)) + 0.02 * Math.max(0, f - fn); void fL;
+  return <Cielo3 sx={golpe(f - fn, 26) + (f > fy + 8 && f < fa ? golpe((f - fy - 8) % 14, 5) : 0)}><Lienzo e={est({ f, x, corte: mix(co, 1.4, ro), cristal: cr, suelta: f < fn ? 0 : su, az: mix(0.92, 1.04, sv(tr(f, 0, d))), d: mix(12.2, 11.2, sv(tr(f, fb - 12, fa))) + 3 * sv(tr(f, fn, fn + 14)), cx: mix(X1 * 0.45, 0.6, sw), mueve: f > fa ? 2.6 : f < fy ? 0.4 : 1 })} /><div style={{ position: "absolute", top: 0, width: 1080, height: 470, background: "linear-gradient(rgba(20,27,38,.72), rgba(20,27,38,.55) 70%, rgba(20,27,38,0))" }} /></Cielo3>;
 };
 /** 25 cuerdas colgando de un filo: 12 de 25 = 48 %. */
 const ROTAS = [1, 3, 4, 7, 9, 11, 12, 15, 17, 20, 22, 23];
