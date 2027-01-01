@@ -61,3 +61,13 @@
 | ASCA, «Nuts and Bolts» | En roca dura suele romper antes el acero; en blanda falla la roca | — |
 | Alpine Club of Canada, Fixed Gear | Chapa que gira = tornillo sin tensión; no es insegura por sí sola, pero la tuerca puede estar floja. Si se mueve el tornillo, no fiarse | Con qué frecuencia falla |
 | Black Diamond, «Bolts are always bomber, right?» | Un caso real: tuerca floja, la chapa salió volando en una caída | — |
+
+## Leer un seguro antes de colgarte (E151, verificado 1-ene-2027)
+**Regla:** óxido picado o en escamas, tornillo que asoma mucho, tornillo que gira entero o grieta a menos de una mano abierta: no te cuelgues; si puedes, baja escalando hasta el último bueno y avisa.
+| Fuente | Dice | NO dice |
+|---|---|---|
+| Alpine Club of Canada, Fixed Gear | Óxido superficial en la chapa puede no ser peligroso; picado, en escamas o profundo debilita. Si gira el tornillo, la expansión no agarra bien | Que una mancha sea segura |
+| BMC, How to spot a bad bolt | Cautela a menos de una mano abierta de grietas, techos y cantos; bajar escalando hasta el último bueno | Que vaya a fallar |
+| American Alpine Institute, Checking Bolt Security | Mucha rosca fuera de la tuerca puede ser señal de alarma | Cuánto es mucho; única fuente directa, y es una escuela de guías |
+| Petzl, Revisión de anclajes | Los anclajes mecánicos pueden oxidarse por dentro; con dudas, no usar o duplicar | — |
+| UIAA, Anchor Failures 2024 | La corrosión bajo tensión no siempre se ve | Con qué frecuencia |

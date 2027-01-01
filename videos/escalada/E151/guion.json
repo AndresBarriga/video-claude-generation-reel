@@ -1,0 +1,95 @@
+{
+  "id": "E151",
+  "titulo": "¿Te cuelgas o te bajas? (esta chapa te está avisando)",
+  "nicho": "escalada",
+  "plantilla": "Aviso",
+  "formato": "explicativo",
+  "gl": "swangle",
+  "verificado": true,
+  "forma": "decision",
+  "pregunta": "¿Yo me colgaría de esa?",
+  "se_responde_s": 27,
+  "envio": "quien escala contigo en vías viejas o poco repetidas",
+  "f0_prueba": true,
+  "bucles": {
+    "L1": "¿Me cuelgo o me bajo?",
+    "L3": "¿Cuál es el aviso que no está en la chapa?",
+    "L4": "¿Y qué hago si lo veo?"
+  },
+  "fuentes": [
+    "Alpine Club of Canada, Fixed Gear",
+    "BMC, How to spot a bad bolt",
+    "Petzl, Revisión de anclajes",
+    "UIAA, Anchor Failures 2024"
+  ],
+  "escenas": [
+    {
+      "visual": "gancho",
+      "tipo": "gancho",
+      "texto": "Vas cansado. Y la chapa está así. ¿Te cuelgas o te bajas? Te está avisando: léela.",
+      "abre": [
+        "L1"
+      ],
+      "cambio": "la mano en la cinta, chapa dudosa en grande → su cara → muy cerca → la última, muy abajo",
+      "claves": []
+    },
+    {
+      "visual": "oxido",
+      "tipo": "texto",
+      "texto": "Óxido. Si está picado o en escamas, no te cuelgues. ¿Solo mancha? Tampoco te fíes, y menos junto al mar.",
+      "claves": [
+        "escamas,",
+        "mancha?"
+      ]
+    },
+    {
+      "visual": "gira",
+      "tipo": "texto",
+      "texto": "Empújala. Si gira la chapa, la tuerca puede estar floja. Si gira el tornillo entero, ya no agarra bien la roca.",
+      "abre": [
+        "L3"
+      ],
+      "cambio": "gira solo la chapa → gira todo y se abre la roca",
+      "claves": [
+        "chapa,",
+        "entero,"
+      ]
+    },
+    {
+      "visual": "mano",
+      "tipo": "texto",
+      "texto": "Y el último no está en la chapa. Abre la mano. ¿Hay una grieta más cerca que eso? Desconfía.",
+      "abre": [
+        "L4"
+      ],
+      "cierra": [
+        "L3",
+        "L1"
+      ],
+      "cambio": "la mano se abre junto a la chapa → la grieta se enciende",
+      "claves": [
+        "mano.",
+        "grieta"
+      ]
+    },
+    {
+      "visual": "haces",
+      "tipo": "texto",
+      "texto": "¿Ves alguno? No te cuelgues. Si puedes, baja escalando hasta la última buena. Y avisa a quien equipa la zona.",
+      "cierra": [
+        "L4"
+      ],
+      "cambio": "suelta la cinta → baja → descansa en la buena",
+      "claves": [
+        "cuelgues.",
+        "buena."
+      ]
+    },
+    {
+      "visual": "cierre",
+      "tipo": "cierre",
+      "texto": "Ojo: a veces se rompen sin avisar. Guárdalo para tu próxima vía.",
+      "claves": []
+    }
+  ]
+}

@@ -115,3 +115,4 @@ _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ign
 | 2026-12-28 | E144 La tocas y se te va | final 2 (revisor) | — | el ✓ salía junto a 0 km/h y contradecía el mensaje (obligatorio); la presa imaginaria parecía una sombra (obligatorio); figuras atravesando la colchoneta — aplicado |
 | 2026-12-29 | E149 Por dentro del grigri | propuesta v1 | F0: la caída no se ve, parece sentada | (oblig.) F0 con caída real; mano de freno visible al morder — aplicado |
 | 2027-01-01 | E150 No sueltes la mano de abajo | propuesta v1 | mano diminuta; no se ve qué pasa si la abre | (oblig.) orden en 1.ª frase; respaldo visible cuando ella suelta — aplicado |
+| 2027-01-01 | E151 Esta chapa te está avisando | propuesta v1 | F0: chapa pequeña, no se ve el riesgo | (oblig.) chapa grande; (oblig.) el óxido que solo mancha tampoco es seguro; la rosca, sin afirmar — aplicado |
