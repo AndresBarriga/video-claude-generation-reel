@@ -1,0 +1,25 @@
+{
+ "id": "E150",
+ "titulo": "No sueltes la mano de abajo (rápel con prusik)",
+ "estado": "propuesta",
+ "forma": "peligro",
+ "pregunta": "¿Y entonces cómo deshago el nudo sin caerme?",
+ "se_responde_s": 24,
+ "envio": "el amigo con el que rapelas y que baja sin prusik",
+ "f0_prueba": true,
+ "bucles": {
+  "L1": "¿Cómo deshago el nudo sin soltar la mano?",
+  "L2": "¿Qué lleva ella que él no?",
+  "L3": "¿Cuándo puedo soltar?"
+ },
+ "escenas": [
+  { "visual": "gancho", "texto": "No sueltes esa mano. Tienes un nudo debajo.", "abre": ["L1"] },
+  { "visual": "freno", "texto": "Con este aparato, esa mano es tu freno. Si la abres, te vas.", "cambio": "silueta fantasma que cae" },
+  { "visual": "ella", "texto": "Ella tiene el mismo nudo y el mismo aparato. Y suelta las dos. ¿Qué lleva que tú no?", "abre": ["L2"], "cambio": "abre las manos y no baja; nudo de respaldo ya hecho" },
+  { "visual": "arriba", "texto": "Lo puso antes de bajar. Y lo probó: sin desatarse de la pared, se colgó de la cuerda y abrió la mano de abajo. Aguantó.", "cambio": "rebobina; suelta y aguanta" },
+  { "visual": "prusik", "texto": "Es un prusik: un cordino enrollado a la cuerda, debajo del aparato. Si sueltas, se aprieta y muerde.", "cierra": ["L2"], "cambio": "se quita el «?»; primer plano: muerde" },
+  { "visual": "corto", "texto": "Pero corto: si toca el aparato, puede no morder.", "abre": ["L3"] },
+  { "visual": "ahora", "texto": "A media pared, igual: deja que el prusik muerda, sin soltar todavía. ¿Aguanta? Haz un nudo en la cuerda, por debajo, como ella. Ahora sí: suelta.", "cierra": ["L1", "L3"], "cambio": "muerde; nudo de respaldo; suelta" },
+  { "visual": "cta", "texto": "Mándaselo a quien rapela contigo." }
+ ]
+}
