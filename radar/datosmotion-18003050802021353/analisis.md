@@ -1,0 +1,13 @@
+# @datosmotion · 18003050802021353
+6.076.569 vistas · 501,9× su mediana (12.108) · 116.143 seg. · 1.189 com. (0,2/1k) · 2026-12-26 · 95 s · es · [ver](https://www.instagram.com/reel/DhbNsSZx2U9/)
+
+**Capas:** Gancho (0–3 s): voz «Dicen que los Reyes Magos eran cuatro. ¿Qué le pasó al cuarto?» con palabra a palabra («Dicen», «Qué le pasó») sobre render 3D nocturno de mantos y antorchas de espaldas · Detonante: algo que creías cerrado (eran 3) tiene un hueco · Retención: «Llegó tarde, 33 años tarde» (4 s) + promesa de prueba «en una pared, bajo Roma, están todos» → cuento en episodios: cada joya gastada es un capítulo (casa → camello → soldados de Herodes ≈42 s → la perla ≈66 s) → vuelta a la pregunta «¿Y en Roma? Cuéntalos. Cuatro» (≈78 s) · Formato: 3D cinematográfico, rótulos blancos pequeños palabra a palabra, sin personaje fijo · Tema: leyenda de Artaban · Envío: emoción navideña + dato para la cena de Reyes · Distribución/CTA: nada en voz; en el pie «comenta carpeta» para vender cómo hacer vídeos así (no para el tema).
+**Mecanismo del gancho:** «Dicen que…» + pregunta de misterio sobre una tradición que todos conocen; lo de «bajo Roma» abre un bucle que se cierra al final.
+**Recursos visuales:** escenarios 3D por capítulo (puerta con sombras de lanzas, colina con tres cruces), rótulo mínimo; no hay gráficos ni cifras en pantalla en los fotogramas vistos.
+**Estructura de retención:** 0–12 s misterio + promesa · 12–73 s cuento con 3 pruebas/joyas · 73–80 s revelación moral · 80–94 s cierre del bucle (pintura de 1.700 años, «el evangelio nunca dijo que fueran tres») + gesto práctico («deja agua para un camello más»).
+**Contrafactual (motor):** la pregunta «¿qué le pasó al cuarto?» y el bucle de Roma que se paga al final; en fecha (26-dic, antes de Reyes).
+**Motivo de envío:** regalo emocional de temporada, «mira esto antes del 6».
+**¿Contenido o regalo?** Orgánico en el tema; el «comenta carpeta» del pie vende un curso y da 0,2/1k. Solo hay fotogramas hasta 59 s (de 95): no he podido ver si el último fotograma tiene CTA.
+**¿Se puede repetir?** El formato sí (leyenda poco conocida de algo familiar, cuento por capítulos); el 502× no: lo empuja la fecha y una leyenda ya muy viral. La transcripción tiene un tramo ininteligible (≈29 s).
+**Principio:** Toma algo que todos creen saber, pregunta por la pieza que falta y paga la promesa del principio en el último tramo.
+**Para nosotros:** «Dicen que el Everest lo subieron dos. ¿Y el tercero?» (o la primera ascensión con un personaje olvidado): historia por capítulos con una prueba prometida al inicio que se enseña al final, y verificar fuente.
