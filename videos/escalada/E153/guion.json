@@ -1,0 +1,91 @@
+{
+ "id": "E153",
+ "nicho": "escalada",
+ "titulo": "Tu asegurador empieza con un diez",
+ "plantilla": "Diez",
+ "formato": "divulgativo",
+ "verificado": false,
+ "forma": "cuenta-atras",
+ "pregunta": "¿Con cuánto acabaría el mío?",
+ "se_responde_s": 8,
+ "envio": "quien te asegura",
+ "f0_prueba": true,
+ "fuentes": [
+  "DAV, Panorama 5/2018, Sicherungsfehler in Kletterhallen: soltar largo rato el cabo de freno y mucha cuerda floja abajo son de los fallos graves",
+  "Los puntos son nuestros (decirlo en el pie)"
+ ],
+ "bucles": {
+  "L1": "¿Con cuánto acaba?",
+  "L2": "¿Qué es lo peor?",
+  "L3": "¿Qué es un diez?"
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "nota",
+   "texto": "Este tiene tu vida en la mano. Nota: diez.",
+   "claves": [
+    "diez."
+   ],
+   "abre": [
+    "L1"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "fallos",
+   "texto": "¿Charla? Menos dos. ¿El móvil? Menos dos. ¿Cuerda al suelo? Menos cuatro.",
+   "claves": [
+    "¿Charla?",
+    "móvil?",
+    "suelo?"
+   ],
+   "cambio": "un fallo por corte: 8, 6, 2"
+  },
+  {
+   "tipo": "texto",
+   "visual": "cero",
+   "texto": "Y falta lo peor. ¿Suelta la mano de abajo? Cero. Da igual lo demás.",
+   "claves": [
+    "peor.",
+    "Cero."
+   ],
+   "abre": [
+    "L2"
+   ],
+   "cierra": [
+    "L1",
+    "L2"
+   ],
+   "cambio": "zoom a la mano, la suelta, la cuerda corre",
+   "pausa": 0.35
+  },
+  {
+   "tipo": "texto",
+   "visual": "diez",
+   "texto": "Otra vez. Te mira. Cuerda justa. Cerca, y un paso al lado. Y esa mano no se suelta nunca. Diez.",
+   "claves": [
+    "mira.",
+    "justa.",
+    "lado.",
+    "nunca.",
+    "Diez."
+   ],
+   "abre": [
+    "L3"
+   ],
+   "cierra": [
+    "L3"
+   ],
+   "cambio": "cada arreglo suma: 3, 6, 8, 10"
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cierre",
+   "texto": "¿Qué nota saca el tuyo? Mándaselo. Sin decir nada.",
+   "claves": [
+    "nota"
+   ]
+  }
+ ]
+}

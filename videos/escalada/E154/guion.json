@@ -1,0 +1,97 @@
+{
+ "id": "E154",
+ "nicho": "escalada",
+ "titulo": "Ser alto es hacer trampa",
+ "plantilla": "Trampa",
+ "formato": "divulgativo",
+ "verificado": false,
+ "forma": "choque",
+ "pregunta": "¿Cómo que trampa?",
+ "se_responde_s": 25,
+ "envio": "el amigo alto que dice que es técnica",
+ "f0_prueba": true,
+ "fuentes": [
+  "Opinión (Andrés, 1-ene). Comentarios de «Claro, eres alto» sin nombre",
+  "En reserva para los comentarios: Draga y otros 2025, Frontiers (hombres de bloque)"
+ ],
+ "bucles": {
+  "L1": "¿Es trampa o no?",
+  "L2": "¿Qué no cuenta el alto?"
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "trampa",
+   "texto": "Ser alto es hacer trampa. Él estira el brazo. Ella, ni de broma.",
+   "claves": [
+    "trampa.",
+    "broma."
+   ],
+   "abre": [
+    "L1"
+   ],
+   "cambio": "él llega a las dos; ella se queda corta"
+  },
+  {
+   "tipo": "texto",
+   "visual": "comentarios",
+   "texto": "Lo decís vosotros: «ventaja casi siempre». Y si el paso es morfo, no llegas y punto.",
+   "claves": [
+    "siempre».",
+    "morfo,",
+    "punto."
+   ],
+   "cambio": "comentarios con sus me gusta; ella salta y no llega"
+  },
+  {
+   "tipo": "texto",
+   "visual": "peso",
+   "texto": "Vale. Pero hay una parte que el alto no cuenta. Más alto suele ser más peso. Y cuelga de los mismos dedos.",
+   "claves": [
+    "cuenta.",
+    "peso.",
+    "dedos."
+   ],
+   "abre": [
+    "L2"
+   ],
+   "cambio": "él disimula → los dos colgados de la misma regleta"
+  },
+  {
+   "tipo": "texto",
+   "visual": "encogido",
+   "texto": "Y cuando el paso se encoge, a él le sobran rodillas.",
+   "claves": [
+    "encoge,",
+    "rodillas."
+   ],
+   "cierra": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "cuenta",
+   "texto": "Aun así, hay más alejes que pasos encogidos. Así que sí: un poco de trampa es.",
+   "claves": [
+    "alejes",
+    "encogidos.",
+    "sí:",
+    "trampa"
+   ],
+   "cierra": [
+    "L1"
+   ],
+   "cambio": "pila de alejes contra pila de encogidos → sello"
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cierre",
+   "texto": "¿Tú qué prefieres: ser alto o ser ligero? Mándaselo al alto que dice que es técnica.",
+   "claves": [
+    "alto",
+    "ligero?"
+   ]
+  }
+ ]
+}

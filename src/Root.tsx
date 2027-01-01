@@ -94,7 +94,7 @@ import { Cinta } from "./historias/Cinta";
 import { LaPuertaBocetos } from "./historias/LaPuerta/Bocetos";
 import { LaPuerta } from "./historias/LaPuerta";
 
-const PLANTILLAS: Record<string, React.FC<{ datos: Datos }>> = { Croquis, ChatRechazo, Vacio, Pegue, Bloque, Pierna, Traductor, Beta, Presa, Asmr, Hippies, Puerta, Pump, Rapel, Asegurador, Poleas, Everest, Cuerda, Nanga, Ferrata, FreeBase, Suelta, Factor, Chapa, Descanso, Grossglockner, Honnold, Poses: Poses as any, Catalogo: Catalogo as any, Agarra, Freno, Gatos, Cinta, InfoDemo: InfoDemo as any, GatosV2, CintaV2, CintaV2R, PumpV2, Miedo, PoleasV2, Grados, GradosB, TestDedos, Boreal, Apretar, Aprietas, AprietasV2, Fisico, Fuerza, Frenada, Descuelgue, Ninguno, Maniobra, Palo, Nudo, Reuniones, Kalymnos, Potrero, Mosqueton, Check, Partner, Movil, Sietec, Michi, Hitos, Posicion, Edad, Tormenta, Codo, Botas, Rompe, Corazon, FrenadaPortada: FrenadaPortada as any, FrenadaPortadaE80: FrenadaPortadaE80 as any, DescuelguePortada: DescuelguePortada as any, LaPuertaBocetos, LaPuerta, Desplome, Talon, Tablero, Tram, Semana, Circuito, Setter, Presas, Altos, Friend, Vertigo, Cincuenta, Adelanta, Rutina, Anillo, Sexta, Cien, Tornillo, Bajar, Panic, Toca, Marcas, Interior, Bloqueo, Giro, Dentro, Palanca };
+const PLANTILLAS: Record<string, React.FC<{ datos: Datos }>> = { Croquis, ChatRechazo, Vacio, Pegue, Bloque, Pierna, Traductor, Beta, Presa, Asmr, Hippies, Puerta, Pump, Rapel, Asegurador, Poleas, Everest, Cuerda, Nanga, Ferrata, FreeBase, Suelta, Factor, Chapa, Descanso, Grossglockner, Honnold, Poses: Poses as any, Catalogo: Catalogo as any, Agarra, Freno, Gatos, Cinta, InfoDemo: InfoDemo as any, GatosV2, CintaV2, CintaV2R, PumpV2, Miedo, PoleasV2, Grados, GradosB, TestDedos, Boreal, Apretar, Aprietas, AprietasV2, Fisico, Fuerza, Frenada, Descuelgue, Ninguno, Maniobra, Palo, Nudo, Reuniones, Kalymnos, Potrero, Mosqueton, Check, Partner, Movil, Sietec, Michi, Hitos, Posicion, Edad, Tormenta, Codo, Botas, Rompe, Corazon, FrenadaPortada: FrenadaPortada as any, FrenadaPortadaE80: FrenadaPortadaE80 as any, DescuelguePortada: DescuelguePortada as any, LaPuertaBocetos, LaPuerta, Desplome, Talon, Tablero, Tram, Semana, Circuito, Setter, Presas, Altos, Friend, Vertigo, Cincuenta, Adelanta, Rutina, Anillo, Sexta, Cien, Tornillo, Bajar, Panic, Toca, Marcas, Interior, Bloqueo, Giro, Dentro, Palanca, Diez };
 const Video: React.FC<{ datos: Datos }> = ({ datos }) => {
   const C = (datos.plantilla && PLANTILLAS[datos.plantilla]) || Reel;
   return <C datos={datos} />;
@@ -137,6 +137,11 @@ import { Marcas } from "./historias/Marcas";
 import { HojaMarcas } from "./historias/Marcas/Arranques";
 import { Prueba3D } from "./historias/Interior/Prueba3D";
 import { Interior } from "./historias/Interior";
+import { Diez } from "./historias/Diez";
+import { FondoDiez, HojaDiezRoca } from "./historias/Diez/Roca";
+import { HojaTrampa } from "./historias/Deseo/Trampa";
+import { HojaDiez } from "./historias/Diez/Arranques";
+import { HojaDeseo } from "./historias/Deseo/Arranques";
 import { HojaInterior, HojaPico } from "./historias/Interior/Arranques";
 import { HojaToca, HojaTocaClave } from "./historias/Toca/Arranques";
 import { HojaCincuenta, HojaCincuentaElegido } from "./historias/Cincuenta/Arranques";
@@ -191,6 +196,11 @@ export const Root: React.FC = () => (
   <Still id="HojaCincuenta" component={HojaCincuenta} width={1944} height={2300} />
   <Still id="HojaCincuentaElegido" component={HojaCincuentaElegido} width={1944} height={764} />
   <Still id="HojaMarcas" component={HojaMarcas} width={1944} height={3060} />
+  <Still id="FondoDiez" component={FondoDiez} width={1080} height={1920} />
+  <Still id="HojaDiezRoca" component={HojaDiezRoca} width={1944} height={2300} />
+  <Still id="HojaTrampa" component={HojaTrampa} width={1944} height={2300} />
+  <Still id="HojaDiez" component={HojaDiez} width={1944} height={2300} />
+  <Still id="HojaDeseo" component={HojaDeseo} width={1944} height={2300} />
   <Still id="HojaInterior" component={HojaInterior} width={1944} height={3060} />
   <Still id="HojaPico" component={HojaPico} width={1944} height={3060} />
   <Composition id="Prueba3D" component={Prueba3D} width={1080} height={1920} fps={30} durationInFrames={215} />

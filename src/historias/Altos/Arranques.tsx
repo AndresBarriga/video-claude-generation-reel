@@ -11,14 +11,14 @@ const EL = { "--e-top": REPARTO.el.chaqueta, "--e-topS": REPARTO.el.chaquetaSomb
 const TALLA = { el: 1, ella: 0.83 };
 const Quien: React.FC<{ q: "el" | "ella"; p: Postura; g?: Gesto }> = ({ q, p, g }) => { const k = TALLA[q], f = (a: Pt) => ({ x: a.x / k, y: a.y / k }); return <g style={q === "el" ? EL : undefined} transform={`scale(${k})`}><Espalda p={{ ...p, cadera: f(p.cadera), manoD: f(p.manoD), manoI: f(p.manoI), pieD: f(p.pieD), pieI: f(p.pieI), codoDP: p.codoDP && f(p.codoDP) }} gesto={g} corto={q === "el"} /></g>; };
 /** Paso largo: mismos pies, misma mano de abajo; la amarilla queda lejos. */
-const Largo: React.FC<{ x: number; q: "el" | "ella"; llega?: number; g?: Gesto; cota?: boolean }> = ({ x, q, llega = 1, g = "esfuerzo", cota }) => {
+export const Largo: React.FC<{ x: number; q: "el" | "ella"; llega?: number; g?: Gesto; cota?: boolean }> = ({ x, q, llega = 1, g = "esfuerzo", cota }) => {
   const el = q === "el", m = el ? { x: x + 62, y: 700 - 104 * llega } : { x: x + 62, y: 760 - 64 * llega };
   const p: Postura = { cadera: { x: x - 6, y: el ? 1052 - 40 * llega : 1072 - 20 * llega }, incl: el ? 2 : 3, manoD: m, manoI: { x: x - 118, y: 800 }, pieD: { x: x + 92, y: 1330 }, pieI: { x: x - 96, y: 1330 }, codoD: 1, codoI: -1 };
   return <g><Presa x={x - 118} y={812} c={AZ[0]} s={AZ[1]} /><Presa x={x + 62} y={602} c={NA[0]} s={NA[1]} aro={1} /><Presa x={x + 96} y={1346} c={RS[0]} s={RS[1]} pie /><Presa x={x - 100} y={1346} c={RS[0]} s={RS[1]} pie /><Quien q={q} p={p} g={g} />
     {cota && <g stroke={RO} strokeWidth={11} strokeLinecap="round"><path d={`M${x + 186} 596 V${m.y - 26} M${x + 162} 596 h48 M${x + 162} ${m.y - 26} h48`} /></g>}</g>;
 };
 /** Pie alto: colgados de la misma presa, el pie va a la amarilla. t 0 = lo intenta, 1 = se pone de pie. */
-const Alto: React.FC<{ x: number; q: "el" | "ella"; t?: number; cae?: number; g?: Gesto }> = ({ x, q, t = 0, cae = 0, g = "esfuerzo" }) => {
+export const Alto: React.FC<{ x: number; q: "el" | "ella"; t?: number; cae?: number; g?: Gesto }> = ({ x, q, t = 0, cae = 0, g = "esfuerzo" }) => {
   const el = q === "el", cad = el ? { x: x - 34 - 30 * cae, y: 1048 + 22 * cae } : { x: x - 14 - 26 * t, y: 966 - 66 * t };
   const p: Postura = { cadera: cad, incl: el ? -7 - 6 * cae : 2, manoD: { x: x + 38 + 24 * t, y: 624 }, manoI: t ? { x: x - 104, y: 506 } : { x: x - 38, y: 624 }, pieD: { x: x + 138 + 62 * cae, y: 974 + 74 * cae }, puntaD: 30 * cae, pieI: el ? { x: x - 108 - 20 * cae, y: 1352 } : { x: x - 88, y: 1208 - 60 * t }, puntaI: 24, codoD: 1, codoI: -1 };
   return <g><Presa x={x} y={636} c={AZ[0]} s={AZ[1]} w={1.25} />{t > 0 && <Presa x={x - 104} y={516} c={AZ[0]} s={AZ[1]} />}<Presa x={x + 142} y={992} c={NA[0]} s={NA[1]} aro={1} pie /><Quien q={q} p={p} g={g} />{cae > 0 && <path d={`M${x + 226} 962 l34 -20 M${x + 236} 1000 h40 M${x + 222} 1034 l30 22`} stroke={RO} strokeWidth={11} strokeLinecap="round" />}</g>;
