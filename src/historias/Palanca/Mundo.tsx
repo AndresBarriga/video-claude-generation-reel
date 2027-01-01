@@ -43,7 +43,7 @@ export const EL = { top: "#8C4FA3", topS: "#643574", piel: "#B9794E", pielS: "#8
 export const ELLA = { top: "#2F8F83", topS: "#1F665D", piel: "#EBC3A0", pielS: "#C9966F", malla: "#5B3B52", mallaS: "#412839", pelo: "#A2542B", peloL: "#C97943" };
 const rojo = (c: typeof EL, r: number) => r <= 0 ? c : { ...c, piel: mezclaCol(c.piel, "#E5452F", r * 0.55), pielS: mezclaCol(c.pielS, "#A92A1B", r * 0.55) };
 /** Escalador con su nudo y la cuerda hasta la chapa; de ahí baja por las demás hasta quien asegura. `r` 0–1 = brazos cargados. */
-export const Cordada: React.FC<{ p: Pos; g?: Gesto; q?: "el" | "ella"; r?: number; tensa?: number; ase?: Pos; gAse?: Gesto; cae?: number }> = ({ p, g = "esfuerzo", q = "el", r = 0, tensa = 0, ase, gAse = "normal", cae }) => {
+export const Cordada: React.FC<{ p: Pos; g?: Gesto; q?: "el" | "ella"; r?: number; tensa?: number; ase?: Pos; gAse?: Gesto; cae?: number; /** otra camiseta */ ropa?: Partial<typeof EL> }> = ({ p, g = "esfuerzo", q = "el", r = 0, tensa = 0, ase, gAse = "normal", cae, ropa }) => {
   const n = anillo(q, p), m = MOS(CHAPAS[0]), otra = q === "el" ? "ella" : "el", s = 1 - tensa;
   const arriba = curva([[m.x, m.y], [m.x + (n.x - m.x) * 0.3, m.y + (n.y - m.y) * 0.3 + 46 * s], [m.x + (n.x - m.x) * 0.7, m.y + (n.y - m.y) * 0.7 + 64 * s], [n.x + 8, n.y - 22]]);
   const f = ase && anillo(otra, ase), h = ase?.mI, u = MOS(CHAPAS[2]);
@@ -52,7 +52,7 @@ export const Cordada: React.FC<{ p: Pos; g?: Gesto; q?: "el" | "ella"; r?: numbe
     {ase && f && h && <><Cuerda d={curva([[u.x, u.y], [h.x + (u.x - h.x) * 0.5, (u.y + h.y) / 2 + 40], [h.x, h.y + 6], [f.x + 12, f.y - 18]])} />
       <g transform={`translate(${ase.cad.x - 260} ${SUELO - 2})`}>{[0, 1, 2].map((i) => <Cuerda key={i} d={`M${-80 + i * 6} ${-6 - i * 14} q-17 -8 0 -14 H${76 - i * 7} q19 6 2 14`} />)}</g>
       <Muneco q={otra} p={ase} g={gAse} col={q === "el" ? ELLA : EL} sinGorro entre={<><Cuerda d={curva([[ase.cad.x - 186, SUELO - 12], [ase.cad.x - 90, SUELO - 40], [ase.mD.x - 8, ase.mD.y + 50], [ase.mD.x + 2, ase.mD.y - 4], [f.x - 4, f.y + 44], [f.x + 10, f.y + 16]])} /><Freno p={f} a={ase.t} /></>} /></>}
-    <Muneco q={q} p={p} g={g} cae={cae} col={rojo(q === "el" ? EL : ELLA, r)} sinGorro entre={<><Cuerda d={arriba} /><g transform={`translate(${n.x} ${n.y}) scale(.72) translate(${-n.x} ${-n.y})`}><Ocho p={n} a={p.t} /></g></>} />
+    <Muneco q={q} p={p} g={g} cae={cae} col={rojo({ ...(q === "el" ? EL : ELLA), ...ropa }, r)} sinGorro entre={<><Cuerda d={arriba} /><g transform={`translate(${n.x} ${n.y}) scale(.72) translate(${-n.x} ${-n.y})`}><Ocho p={n} a={p.t} /></g></>} />
   </g>; };
 /** El tirón dibujado: sale de los dedos hacia fuera de la pared y crece con los kilos. */
 export const Tira: React.FC<{ kg: number; z: number; k?: number }> = ({ kg, z, k = 1 }) => { const f = useCurrentFrame(), a = W(LAR + 0.03, 0.13), b = W(LAR + 0.03, 0.13 + (0.1 + (kg - 20) * 0.021) * k), g = Math.atan2(b.y - a.y, b.x - a.x), h = 62 / z, p = (o: number, r = h) => `${b.x + Math.cos(g + o) * r} ${b.y + Math.sin(g + o) * r}`, c = kg >= 32.5 ? RO : kg >= 28.5 ? AM : VE, e = 1 + 0.08 * Math.sin(f / 2.5); if (k <= 0.05) return null; const d = `M${a.x} ${a.y} L${b.x} ${b.y}`, t = `M${p(0)} L${p(2.1)} L${p(-2.1)} Z`; return <g strokeLinecap="round" strokeLinejoin="round"><path d={d} stroke={T} strokeWidth={(46 * e) / z} /><path d={t} fill={T} stroke={T} strokeWidth={26 / z} /><path d={d} stroke={c} strokeWidth={(24 * e) / z} /><path d={t} fill={c} stroke={c} strokeWidth={6 / z} /></g>; };

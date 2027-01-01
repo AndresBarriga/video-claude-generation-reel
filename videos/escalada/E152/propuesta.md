@@ -95,6 +95,7 @@ Skip 31–37 % · guardados 8–14/1K · envíos 8–14/1K · seguidores 2–3,5
 - 1-ene 12:56: «Venga sí, hazlo y lo dejamos para dentro de bastante. Intenta darle una vuelta de tuerca a ver cuál es mejor» → OK a la puerta 1 y al push de la propuesta; sin fecha, lejos; el arranque lo elige Claude tras darle otra vuelta (D).
 - 1-ene 13:30: «Ok» al borrador sin voz (puerta 2), sin cambios. Siguiente: voz de Danny y final.
 - 1-ene 13:31: «Pídela tú» → la voz de Danny, por la API, para este vídeo.
+- 1-ene 13:50–13:56 (sobre el final): el vídeo en general está bien. **El arranque no le convence** («posibilidad de skip alto», es un pálpito). **El grito de «¡cadera!» le parece una tontería: fuera.** → `arranques-2.png`: tres arranques sin medidor (1 ¿Cuál se cae?, recomendado · 2 Se le abren los dedos · 3 Se cae) y cierre con prueba que haces tú solo. Falta que elija. Solo cambian el principio y el final; de «La cadera» a «al soltarse» se reutiliza la voz.
 
 ## Contexto para quien produzca
 - Leer: `radar/cruxcoachai-18003056052023898/analisis.md`, la autopsia de `videos/escalada/E115/ficha.md` y el guion de E135 (no repetir sus tres gestos ni su tablero).

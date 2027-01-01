@@ -18,7 +18,7 @@ Modelo simple: 70 kg, pared a 30°, 1,7 m de pies a manos, sin moverse. Es solo 
 `portada.png` (fotograma 0).
 
 ## Producción
-- Final del 1-ene: 35,0 s, −14,4 LUFS, pico −2,2 dBTP; qa-final y zonas OK (bucle SSIM 0,98). **Falta el OK de Andrés (puerta 3) y la fecha: nunca antes del 2-feb.**
+- Final del 1-ene: 35,0 s, −14,4 LUFS, pico −2,2 dBTP; qa-final y zonas OK (bucle SSIM 0,98). **Sin OK: Andrés pide otro arranque y otro cierre (1-ene, 13:56); pie pendiente de ese cambio.** (Fecha: puerta 3 y la fecha: nunca antes del 2-feb.**
 - Voz de Danny por API (`voz-api.mp3`, pedida por Andrés el 1-ene). Para rehacer: `npm run voz -- E152 --audio videos/escalada/E152/voz-api.mp3` → `tools/alinear-fw.py E152` → `afina.py` (las cifras «36» y «26») → render.
 - El audio final se normalizó aparte (loudnorm I=−13,6, TP=−2): el render normal dejaba el pico en −0,5 dBTP.
 - Revisor: «Mándaselo» no salía escrito (obligatorio); el medidor se paraba en 35 sin soltarse; un trozo de ventana parecía un fallo. Aplicado todo.
