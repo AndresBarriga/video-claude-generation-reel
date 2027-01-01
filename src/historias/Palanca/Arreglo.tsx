@@ -27,12 +27,12 @@ export const MiraHueco: React.FC<P> = ({ pal, d }) => {
   const p = agarrado(di, { k: E2, gi: Math.max(1 - ab, q), ag: 1 - 0.2 * ab * (1 - q), v: tiembla(f, 2 * ab * (1 - q)) });
   const ver: Vista = { x: -285, y: -215, z: 1.75 }, abajo: Vista = { x: 20, y: 1290, z: 1.5 }, todo: Vista = { x: -130, y: 600, z: 0.6 };
   const v = f < kg - 2 ? { ...ver, z: 1.75 + 0.12 * sv(f / kg) } : f < kc + 5 ? { ...abajo, z: 1.5 + 0.1 * tr(f, kg, kc + 5) } : todo, abre = f >= kg - 2 && f < kc + 5;
-  return <AbsoluteFill><Cam v={v} s={f >= kc && f < kc + 6 ? 6 : 0} f={f}><Fondo /><Roca /><Suelo /><Cordada q="ella" p={p} g={q > 0.7 ? "alivio" : ab > 0.5 ? "esfuerzo" : "normal"} r={ab * (1 - q)} ase={asegura(ASE_X, f >= kc ? 1 : 0)} gAse={f >= kc && f < kc + 24 ? "miedo" : "normal"} />{!abre && <Hueco d={di} e={E2} k={sv(tr(f, kh - 8, kh + 4))} c={c} z={v.z} />}</Cam>
+  return <AbsoluteFill><Cam v={v} s={f >= kc && f < kc + 6 ? 6 : 0} f={f}><Fondo /><Roca k={E2} /><Suelo /><Cordada q="ella" p={p} g={q > 0.7 ? "alivio" : ab > 0.5 ? "esfuerzo" : "normal"} r={ab * (1 - q)} ase={asegura(ASE_X, f >= kc ? 1 : 0)} gAse={f >= kc && f < kc + 24 ? "miedo" : "normal"} />{!abre && <Hueco d={di} e={E2} k={sv(tr(f, kh - 8, kh + 4))} c={c} z={v.z} />}</Cam>
     {f < kg - 2 && <Pill t={ab > 0.5 ? "SE ABRE" : "EL HUECO"} x={540} y={1330} k={ab > 0.5 ? pop(f, ka - 4) : pop(f, kh - 2)} f={c} tam={92} />}
     {abre ? <Bocata k={pop(f, kc - 2)} x={330} y={440} /> : f >= kc + 5 && <Bocata k={0.55} x={470} y={1010} />}
   </AbsoluteFill>; };
 /** Quien asegura mira arriba; la cámara sube por la cuerda y llega al mismo cuadro del principio. */
 export const Cierre: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), s0 = d - 24, s = sv(tr(f, s0, d - 5)), v = entre({ x: 60, y: 1310, z: 1.42 }, CERCANO, s), kq = pal("quien") ?? 12;
+  const f = useCurrentFrame(), s0 = d - 24, s = sv(tr(f, s0, d - 5)), v = entre({ x: 60, y: 1290 - 20 * sv(f / s0), z: 1.3 + 0.16 * sv(f / s0) }, CERCANO, s), kq = pal("quien") ?? 12;
   return s >= 1 ? <AbsoluteFill><Limite f={0} /><Titulo y={262} tam={128} l={[{ t: "UN KILO MÁS", k: 1, c: AM }, { t: "Y SE SUELTA", k: 1 }]} /></AbsoluteFill> : <AbsoluteFill><Plano v={v}><Cordada p={agarrado(0.434, { ag: 0.8 })} g="esfuerzo" r={1} ase={asegura(ASE_X)} /></Plano>
-    <div style={{ opacity: 1 - tr(f, s0 - 2, s0 + 4) }}><Titulo y={400} tam={112} l={[{ t: "A QUIEN", k: pop(f, kq - 2) }, { t: "TE ASEGURA", k: pop(f, kq + 3), c: AM }]} /></div></AbsoluteFill>; };
+    <div style={{ opacity: 1 - tr(f, s0 - 2, s0 + 4) }}><Titulo y={300} tam={112} l={[{ t: "MÁNDASELO", k: pop(f, (pal("Mándaselo") ?? 0) - 4) }, { t: "A QUIEN", k: pop(f, kq - 2) }, { t: "TE ASEGURA", k: pop(f, kq + 3), c: AM }]} /></div></AbsoluteFill>; };

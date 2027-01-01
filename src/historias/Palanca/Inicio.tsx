@@ -23,7 +23,7 @@ const Hecho: React.FC<{ t: string; k: number; y: number }> = ({ t, k, y }) => k 
 /** Rebobina: 34 → 26, y las dos cosas que no han cambiado. */
 export const Antes: React.FC<P> = ({ pal }) => {
   const f = useCurrentFrame(), t = sv(tr(f, 3, 24)), d = mix(dist(34), dist(26), t), k1 = pal("peso.") ?? 80, k2 = pal("presa.") ?? 110, reb = f > 1 && f < 27;
-  const c1 = k1 - 16, c2 = k2 - 20, m = W(LAR), b = agarrado(d).cad, corte: Vista | null = f >= c2 ? { x: m.x - 20, y: m.y + 60, z: 4.1 - 0.5 * sv((f - c2) / 30) } : f >= c1 ? { x: b.x - 40, y: b.y - 20, z: 2.5 + 0.2 * sv((f - c1) / 40) } : null;
+  const c1 = k1 - 16, c2 = k2 - 20, m = W(LAR), b = agarrado(d).cad, corte: Vista | null = f >= c2 ? { x: m.x - 20, y: m.y + 60, z: 4.1 - 0.5 * sv((f - c2) / 30) } : f >= c1 ? { x: b.x - 40, y: b.y - 105, z: 2.0 + 0.16 * sv((f - c1) / 40) } : null;
   return <AbsoluteFill><Plano v={corte ?? entre(CERCANO, { x: -385, y: -385, z: 1.7 }, sv(tr(f, 3, 30)))}><Cordada p={agarrado(d, { ag: 1, v: reb ? tiembla(f, 3) : Math.sin(f / 11) * 2 })} g={t > 0.8 ? "normal" : "esfuerzo"} r={1 - t} />{!corte && <Tira kg={tiron(d)} z={1.9} />}</Plano>
     {reb && <><AbsoluteFill style={{ background: `repeating-linear-gradient(0deg, rgba(255,255,255,.2) 0 5px, transparent 5px ${30 + (f % 3) * 9}px)` }} /><svg viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}><g transform={`translate(${840 - (f % 8) * 3} 560)`} fill="#fff" stroke={T} strokeWidth={14} strokeLinejoin="round" paintOrder="stroke"><path d="M0 -64 V64 L-92 0 Z M100 -64 V64 L8 0 Z" /></g></svg></>}
     <Medidor kg={tiron(d)} o={corte ? 0 : 1} /><Hecho t="PESA LO MISMO" k={f < c2 ? pop(f, k1 - 4) : 0} y={1330} /><Hecho t="MISMA PRESA" k={pop(f, k2 - 6)} y={1330} />

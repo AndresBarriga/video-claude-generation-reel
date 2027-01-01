@@ -2,7 +2,7 @@
 
 OK de Andrés (puerta 1): 2027-01-01 (12:56)
 
-**Estado: borrador con OK de Andrés (puerta 2, 1-ene 13:30); falta la voz de Danny y el final. El guion vigente es `guion.json`; la tabla de abajo es la v2 y se conserva por el razonamiento.**
+**Estado: borrador con OK de Andrés (puerta 2, 1-ene 13:30); final hecho el 1-ene, falta su OK (puerta 3). El guion vigente es `guion.json`; la tabla de abajo es la v2 y se conserva por el razonamiento.**
 
 ## v3 · la vuelta de tuerca al arranque
 - **Elegido: D · «Un kilo más y se suelta»** (cuenta atrás). Empieza en 34 de 35, rebobina a 26, descarta peso y presa, y vuelve a pasar la escena entera: «¿Qué ha cambiado?». El espectador busca la diferencia antes de que se la digan (s 10).

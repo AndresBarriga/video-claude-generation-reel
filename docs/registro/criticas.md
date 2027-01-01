@@ -117,3 +117,4 @@ _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ign
 | 2027-01-01 | E150 No sueltes la mano de abajo | propuesta v1 | mano diminuta; no se ve qué pasa si la abre | (oblig.) orden en 1.ª frase; respaldo visible cuando ella suelta — aplicado |
 | 2027-01-01 | E151 Esta chapa te está avisando | propuesta v1 | F0: chapa pequeña, no se ve el riesgo | (oblig.) chapa grande; (oblig.) el óxido que solo mancha tampoco es seguro; la rosca, sin afirmar — aplicado |
 | 2027-01-01 | E152 Un kilo más y se suelta | propuesta v1 | «aguanta 35 kilos» se lee como peso levantado | (oblig.) es tirón hacia fuera, no carga total de los dedos → aplicada |
+| 2027-01-01 | E152 Un kilo más y se suelta | final (revisor) | — | «Mándaselo» no salía escrito (obligatorio); el medidor llegaba a 35 sin soltarse — aplicado |

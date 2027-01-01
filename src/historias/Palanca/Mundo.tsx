@@ -23,7 +23,8 @@ export const Fondo: React.FC<{ px?: number }> = ({ px = 0 }) => <g>
   <path d="M-4000 1330 Q-2400 1080 -1200 1290 T900 1260 V2400 H-4000 Z" fill="#4F8270" />
   {[-2300, -1980, -1500, -1290, -900, -690].map((x, i) => <g key={x} transform={`translate(${x} ${1310 + (i % 3) * 40}) scale(${0.8 + (i % 3) * 0.25})`}><path d="M0 -190 L58 -70 H32 L74 10 H-74 L-32 -70 H-58 Z" fill="#2F5E52" /><path d="M0 -190 L-58 -70 H-32 L-74 10 H-20 Z" fill="#3D7464" /></g>)}
 </g>;
-export const Roca: React.FC = () => <g>
+/** `k` = talla de quien escala: su canto de mano queda a su altura (ella es más baja). */
+export const Roca: React.FC<{ k?: number }> = ({ k = 1 }) => <g>
   <path d={`${poli(BORDE)} L9000 -4000 L9000 4000 Z`} fill="#C98B57" />
   <path d={`${poli(BORDE)} ${poli([...BORDE].reverse().map(([s, n], i) => [s, n - 0.17 - (i % 3) * 0.05] as [number, number])).replace("M", "L")} Z`} fill="#E0A870" />
   {[[-3.4, 0.5], [-1.4, 0.7], [0.55, 0.6], [2.6, 0.8], [4.6, 0.6]].map(([s, h], i) => <path key={i} d={poli([[s, -0.24], [s + h * 0.5, -0.9], [s + h, -1.15], [s + h * 0.7, -1.9], [s - 0.1, -1.6], [s - 0.25, -0.7]]) + " Z"} fill={i % 2 ? "#B87845" : "#D69A64"} opacity={0.75} />)}
@@ -32,8 +33,8 @@ export const Roca: React.FC = () => <g>
   {/* chorreras grises */}
   {[1.5, 2.7, -1.2].map((s, i) => <path key={i} d={poli([[s + 0.9, -0.3], [s + 0.3, -0.42], [s - 0.5, -0.36]])} stroke="#9AA3A8" strokeWidth={26} opacity={0.45} fill="none" strokeLinecap="round" strokeLinejoin="round" />)}
   {/* magnesio donde se agarra */}
-  {[[LAR, 0.9], [LAR + 0.75, 0.6], [0.86, 0.5]].map(([s, o], i) => { const p = W(s, -0.07); return <ellipse key={i} cx={p.x} cy={p.y} rx={40} ry={24} fill="#fff" opacity={0.45 * o} />; })}
-  <Canto s={LAR} g={1.5} /><Canto s={0} /><Canto s={0.24} g={0.9} /><Canto s={LAR + 0.75} /><Canto s={0.86} g={0.8} /><Canto s={-0.85} g={0.9} /><Canto s={-1.5} /><Canto s={2.95} g={0.9} />
+  {[[LAR * k, 0.9], [LAR + 0.75, 0.6], [0.86, 0.5]].map(([s, o], i) => { const p = W(s, -0.07); return <ellipse key={i} cx={p.x} cy={p.y} rx={40} ry={24} fill="#fff" opacity={0.45 * o} />; })}
+  <Canto s={LAR * k} g={1.5} /><Canto s={0} /><Canto s={0.24 * k} g={0.9} /><Canto s={LAR + 0.75} /><Canto s={0.86} g={0.8} /><Canto s={-0.85} g={0.9} /><Canto s={-1.5} /><Canto s={2.95} g={0.9} />
   {[...CHAPAS, 2.8].map((s) => <Chapa key={s} s={s} />)}
 </g>;
 export const Suelo: React.FC = () => <g><path d={`M-4000 ${SUELO - 4} Q-1400 ${SUELO - 16} -600 ${SUELO} T2600 ${SUELO - 30} V4200 H-4000 Z`} fill="#A98256" /><path d={`M-4000 ${SUELO - 4} Q-1400 ${SUELO - 16} -600 ${SUELO} T2600 ${SUELO - 30}`} stroke="#CFAA78" strokeWidth={18} fill="none" />{[-1500, -1120, -260, 240, 620].map((x, i) => <g key={x} transform={`translate(${x} ${SUELO + 30 + (i % 2) * 60})`}><path d="M-60 14 Q-50 -26 -6 -30 Q44 -26 58 14 Z" fill="#8A6844" /><path d="M-60 14 Q-50 -26 -6 -30 Q10 -10 -10 14 Z" fill="#C29A6A" /></g>)}{[-1800, -900, 60].map((x) => <path key={x} d={`M${x} ${SUELO} q-14 -60 -34 -72 M${x} ${SUELO} q0 -70 8 -92 M${x} ${SUELO} q16 -50 40 -62`} stroke="#5C8A4E" strokeWidth={9} fill="none" strokeLinecap="round" />)}</g>;
