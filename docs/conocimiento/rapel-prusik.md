@@ -9,6 +9,7 @@
 | Machard: desbloqueo fácil y bloquea en los dos sentidos. Prusik: bloquea en los dos sentidos | Petzl, «Nudos autobloqueantes» https://www.petzl.com/INT/es/Sport/Nudos-autobloqueantes | No dice cuál es mejor para rapelar |
 | Antes de soltarte de la reunión, cuélgate del sistema y comprueba la instalación | Petzl, «Descender en varios largos con cuerda simple» | **No menciona soltar la mano ni probar el autobloqueante** |
 | Probar que el nudo aguanta, todavía anclado | REI https://www.rei.com/learn/expert-advice/how-to-rappel.html (con la mano de freno puesta) · Flower y Oakley, Climbing https://www.aol.com/news/rappelling-climbing-most-dangerous-activity-170250277.html · de Bruin (Weber State) https://staff.weber.edu/derekdebruin/research/Rappelling.pdf | De Bruin: un autor, 3 repeticiones por caso |
+| Si en la prueba resbala, añade una vuelta y vuelve a cerrar el mosquetón | REI, misma página | Cuántas vueltas hacen falta: depende de cuerda y cordino |
 | Si vas a soltar la cuerda, nudo de respaldo ~30 cm por debajo; no fiarse de un solo autobloqueante | Flower y Oakley (Climbing) | Petzl no lo pide en su página |
 | Corto: si toca el aparato puede fallar | REI · de Bruin (con cordino largo falló 1 de 3) | — |
 | En la pernera falló al quedar boca abajo (0 de 3) | de Bruin | Otros autores sí admiten la pernera |

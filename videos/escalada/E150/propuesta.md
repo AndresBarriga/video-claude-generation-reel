@@ -21,30 +21,32 @@ Con un aparato de tubo, la mano de abajo es el freno. Para poder soltarla necesi
 | C | decisión | él colgado, manos marcadas 1 y 2 | «Hay un nudo en tu cuerda. ¿Qué mano sueltas?» | 4 | 4 | 5 | 4 |
 
 **Recomendada: A**, con B como segundo gancho (s 9). B parte la pantalla y deja las figuras pequeñas. C la acierta cualquiera que rapele.
-Tres líneas: *¿y entonces cómo deshago el nudo?* · se responde en el s 24 (el prusik) y se remata en el s 36 («ahora sí») · a quien rapela contigo.
+Tres líneas: *¿y entonces cómo deshago el nudo?* · el prusik sale en el s 14, pero cómo soltar no se contesta hasta el s 39–43 · a quien rapela contigo.
 Los 4 fallos (A): retraso no · confusión no (sin «rápel» ni «prusik» en la 1.ª frase) · irrelevancia: algo, para quien solo hace rocódromo · desinterés no.
 
 ## Prueba del fotograma 0
 Quién, haciendo qué y qué se juega: un escalador colgado de la cuerda ve un lío debajo de su mano de freno; si la suelta, se cae.
 1. ¿Persona con algo en juego? **Sí.** 2. ¿1.ª frase corta con algo en juego? **Sí:** es una orden. 3. ¿Lo entiende en 1 s quien no escala? **Sí.** 4. ¿F0 ya criticado sin cambiar? **No.**
 
-## Guion (~44 s)
+## Guion v2 (~45 s) · momentos clave en `clave.png`
+**Idea de animación: la cámara sigue la cuerda y no corta casi nunca.** Baja por ella hasta el suelo, vuelve a la mano, pasa a ella, sube a la reunión y baja otra vez. Personas en 2D; **3D solo en las vueltas del cordino**.
+
 | Escena | s | Voz | Pantalla |
 |---|---|---|---|
-| gancho | 0–4 | No sueltes esa mano. Tienes un nudo debajo. | los dedos ya se abren → se cierran de golpe; plano abierto: 30 m de aire |
-| freno | 4–9 | Con este aparato, esa mano es tu freno. Si la abres, te vas. | primer plano del aparato de tubo; una silueta suya cae y se corta antes del suelo |
-| ella | 9–15 | Ella tiene el mismo nudo y el mismo aparato. Y suelta las dos. ¿Qué lleva que tú no? | ella abre las manos y no baja; **un «?» tapa el cordino desde que aparece y el nudo de respaldo ya está hecho, a la vista** |
-| arriba | 15–22 | Lo puso antes de bajar. Y lo probó: sin desatarse de la pared, se colgó de la cuerda y abrió la mano de abajo. Aguantó. | ◀◀ a la reunión; el cabo de anclaje sigue puesto y flojo |
-| prusik | 22–29 | Es un prusik: un cordino enrollado a la cuerda, debajo del aparato. Si sueltas, se aprieta y muerde. | se quita el «?»; rótulo «PRUSIK · nudo machard»; primer plano: las vueltas se aprietan |
-| corto | 29–32 | Pero corto: si toca el aparato, puede no morder. | cordino largo que choca con el aparato ✗ / corto ✓ |
-| ahora | 32–42 | A media pared, igual: deja que el prusik muerda, sin soltar todavía. ¿Aguanta? Haz un nudo en la cuerda, por debajo, como ella. Ahora sí: suelta. | muerde, nudo de respaldo ~30 cm por debajo; con las dos manos deshace el lío |
-| cta | 42–44 | Mándaselo a quien rapela contigo. | ella **deshace el nudo de respaldo** y sigue bajando; vuelve él, con el lío: enlaza con el F0 |
+| gancho | 0–4 | No sueltes esa mano. Tienes un nudo debajo. | los dedos se abren y se cierran de golpe; la cámara cae por la cuerda, pasa el lío, llega al suelo y vuelve |
+| freno | 4–8 | Esa mano es tu freno. Si la abres, te vas. | rótulo «aparato de tubo»; una silueta suya cae y se corta antes del suelo |
+| ella | 8–14 | Ella tiene el mismo nudo. Y suelta las dos. ¿Qué lleva que tú no? | abre las manos y no baja; «?» sobre el cordino, nudo de respaldo ya hecho y a la vista |
+| prusik | 14–20 | Un prusik: un cordino enrollado a la cuerda, debajo del aparato. Corto, que no lo toque. | se quita el «?»; «PRUSIK · nudo machard» |
+| falla | 20–26 | Pero antes de bajar lo probó. Atada a la pared, aflojó la mano… y no mordió. | la cámara sube por la cuerda; cabo de anclaje puesto; la mano sigue en la cuerda, que resbala un palmo. Silencio corto |
+| muerde | 26–33 | Le faltaba una vuelta. La añade y prueba otra vez. Cada vuelta aprieta la cuerda… y muerde. | 3D muy cerca: una vuelta más, se cierran y la cuerda se para |
+| ahora | 33–43 | A media pared, igual: deja que muerda, sin soltar todavía. ¿Aguanta? Haz un nudo en la cuerda, por debajo, como ella. Ahora sí: suelta. | muerde, nudo de respaldo ~30 cm por debajo; con las dos manos deshace el lío |
+| cta | 43–45 | Mándaselo a quien rapela contigo. | ella deshace el respaldo y sigue; vuelve él, con el lío: enlaza con el F0 |
 
 ## Las 4 preguntas
-1. **Qué frena el dedo:** la mano que va a soltarse con el suelo lejos. 2. **Segundo gancho:** s 9, «y suelta las dos». 3. **Qué retiene:** qué tapa el «?» (s 22) y cuándo se puede soltar (s 38). 4. **Qué sabe ya la gente:** «ponte un prusik»; no suele saber cómo comprobarlo.
+1. **Qué frena el dedo:** la mano que va a soltarse con el suelo lejos. 2. **Segundo gancho:** s 9, «y suelta las dos». 3. **Qué retiene:** qué tapa el «?» (s 14), por qué no mordió (s 24) y cuándo se puede soltar (s 42). 4. **Qué sabe ya la gente:** «ponte un prusik»; no suele saber cómo comprobarlo.
 
 ## Revisión sí/no
-Sin sonido: sí · algo en juego en el s 1: sí · pregunta abierta hasta el s 24: sí · gancho cada 6–10 s: sí · un mensaje: sí · cumple la promesa: sí · motivo de envío: sí · física y seguridad: sí, con lo de abajo · **¿se repite?: no.** Ningún vídeo nuestro explica el prusik. ¿Llega tu cuerda? es la cuerda corta y el nudo final; Gobright, el rápel simultáneo; Ninguno se cayó escalando, el paso de la cuerda por la reunión; Le faltan cinco metros (sin producir), dónde cortar.
+Sin sonido: sí · algo en juego en el s 1: sí · pregunta abierta hasta el s 39: sí · gancho cada 6–10 s: sí · un mensaje: sí · cumple la promesa: sí · motivo de envío: sí · física y seguridad: sí, con lo de abajo · **¿se repite?: no.** Ningún vídeo nuestro explica el prusik. ¿Llega tu cuerda? es la cuerda corta y el nudo final; Gobright, el rápel simultáneo; Ninguno se cayó escalando, el paso de la cuerda por la reunión; Le faltan cinco metros (sin producir), dónde cortar.
 
 ## Prusik o machard
 El nudo que dibuja Petzl es un **machard**; «anillo de prusik» es como llama al cordino. Propuesta: **decir «prusik», dibujar machard y rotular «PRUSIK · nudo machard»**. Se cumple lo que pidió Andrés y se evita el comentario «eso no es un prusik».
@@ -62,11 +64,12 @@ Skip 29–35 % (¿Llega tu cuerda? hizo 21,6 %, pero con un caso real en directo
 
 ## Decisiones de Andrés
 - 1-ene: OK a la idea; nombrar el prusik. Gancho con el nudo por debajo y la mano a punto de soltarse, el suelo lejos. Prohibir el gesto y dejar el porqué para el último tercio. Verificar con Petzl dónde va el nudo, prusik frente a machard y la prueba de bloqueo.
-- Pendiente: elegir arranque; rótulo prusik/machard; fecha.
+- 1-ene 12:53: «Yo haría el A e intentaría hacer muy buena animación y algo más interesante». **Arranque A elegido.** No es el OK de la puerta 1: el guion cambia (v2).
+- Pendiente: OK al guion v2; rótulo prusik/machard; fecha.
 
 ## Contexto para quien produzca
 - Leer `docs/conocimiento/rapel-prusik.md`. Piezas en `src/historias/Prusik/dibujo.tsx` (`Rapelador`, `Vueltas`, `Lio`, `Puño`); los bocetos no son escenas finales.
-- El porqué llega en el s 22 de 44: algo antes del último tercio, para dejar sitio a la comprobación. El «ahora sí» cae en el s 38.
+- El porqué (las vueltas que aprietan) llega en el s 26–33 de 45 y el «ahora sí» en el s 42. Que falle por falta de vueltas sale de REI: «si resbala, añade una vuelta». La v2 no ha pasado por el crítico.
 - **Evitar:** ella sin manos sin el «?» o el cordino y el nudo de respaldo a la vista · cordino por encima del aparato o en la pernera · vueltas que tocan el aparato · él soltando y salvándose · grigri en la mano.
 - La cuerda va dibujada en un solo cabo; en la final, **dos cabos** y el cordino alrededor de los dos.
 - Publicar separado de Por dentro del grigri (misma lección de la mano de freno) y de Un hilo menos (16-ene, también `peligro`). Hueco propuesto: vie 22-ene.

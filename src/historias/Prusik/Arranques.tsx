@@ -3,9 +3,10 @@ import React from "react";
 import { Hoja } from "../Etiqueta/Arranques";
 import type { F } from "../Etiqueta/planos";
 import type { Cam } from "../Vertigo/mundo";
-import { AMA, Hueco, N, ParedMedia, ROJ, T } from "../Navaja/dibujo";
+import { AMA, Anclaje, Hueco, Sogas, N, ParedMedia, ROJ, T } from "../Navaja/dibujo";
 import { ELLA, Lio, Puño, Rapelador, Vueltas } from "./dibujo";
 import { Gorda } from "../Navaja/dibujo";
+import { Mano } from "../Panic/cinta";
 const cam: Cam = { pos: [0, 0, 1], mira: [0, 0, 0], f: 1000 };
 const VE = "#4CC38A";
 const El = ({ id, cara = "miedo" as const, s = 2.5 }: { id: string; cara?: "miedo" | "serio" | "esfuerzo"; s?: number }) => <ParedMedia x={790}><Rapelador id={id} v={[470, 1040]} pared={790} s={s} cara={cara} cabeza={40} lio={440} /></ParedMedia>;
@@ -47,3 +48,20 @@ export const FILAS: { n: string; d: string; f: F[] }[] = [
   ] },
 ];
 export const HojaPrusik: React.FC<{ solo?: number }> = ({ solo }) => <Hoja filas={FILAS} solo={solo} />;
+
+/** Desde los ojos del que rapela: la cuerda cae 30 m hasta el suelo. */
+const Picado = () => <g><rect width={1080} height={1920} fill="#5E9C6B" />
+  {Array.from({ length: 70 }, (_, i) => { const a = i * 2.4, r = 90 + i * 13, x = 500 + Math.cos(a) * r, y = 1080 + Math.sin(a) * r * 1.2, k = 9 + i * 0.5; return <g key={i}><circle cx={x + 5} cy={y + 6} r={k} fill="#2F5C43" /><circle cx={x} cy={y} r={k} fill={i % 3 ? "#3F7256" : "#4F8562"} /></g>; })}
+  <path d="M1080 -20 H700 L560 1010 L574 1120 L1080 1500 Z" fill="#CDD3DE" /><path d="M700 -20 L560 1010 L574 1120 L1080 1500" fill="none" stroke="#69728A" strokeWidth={9} />{["M820 -20 L596 980", "M980 -20 L640 960", "M1080 420 L640 1040", "M1080 900 L610 1090"].map((d) => <path key={d} d={d} stroke="#69728A" strokeWidth={5} opacity={0.45} />)}
+  <path d="M250 1940 L440 1940 L512 1085 L504 1085 Z" fill="#B8460E" /><path d="M270 1940 L420 1940 L511 1085 L505 1085 Z" fill="#FF6A1F" />
+  <Lio v={[446, 1440]} s={0.95} /><g transform="translate(345 1800) rotate(7)"><Mano detras brazo={[-420, 420]} /><Mano /></g></g>;
+const Arriba = ({ id }: { id: string }) => <ParedMedia x={790}><path d="M484 1290 C400 1080 560 800 716 772" fill="none" stroke={T} strokeWidth={26} strokeLinecap="round" /><path d="M484 1290 C400 1080 560 800 716 772" fill="none" stroke="#3D7FD0" strokeWidth={14} strokeLinecap="round" /><Rapelador id={id} v={[470, 1310]} pared={790} s={2.3} cara="serio" cabeza={36} quien={ELLA} lio={2000} arriba={790} /><Vueltas v={[527, 1282]} s={2.2} a={32} arnes={[484, 1292]} n={3} /><Anclaje v={[721, 760]} s={1.1} /></ParedMedia>;
+const Macro = ({ n, mal }: { n: number; mal?: boolean }) => <ParedMedia x={930}><Gorda w={mal ? 84 : 78} d="M540 -20 V1940" /><Vueltas v={[540, 1140]} s={n > 3 ? 13 : 12} a={0} arnes={[40, mal ? 1060 : 1000]} n={n} />{mal ? <g fill="none" stroke={ROJ} strokeWidth={26} strokeLinecap="round" strokeLinejoin="round"><path d="M760 1300 V960 M700 1030 L760 956 L820 1030" /></g> : <g fill="none" stroke={VE} strokeWidth={24} strokeLinecap="round" strokeLinejoin="round"><path d="M840 1140 H730 M776 1094 L726 1140 L776 1186" /></g>}</ParedMedia>;
+const CLAVE: typeof FILAS = [{ n: "Lo nuevo", d: "0: la caída por la cuerda · 1–3: la prueba que falla · 5: ahora sí", f: [
+  { cam, t: ["30 METROS", "DE AIRE"], col: ROJ, sub: "Tienes un nudo debajo.", m: () => <Picado /> },
+  { cam, t: ["LO PROBÓ", "ARRIBA"], sub: "Atada a la pared, aflojó la mano.", m: () => <Arriba id="k1" /> },
+  { cam, t: ["Y NO", "MORDIÓ"], col: ROJ, sub: "Y no mordió.", m: () => <Macro n={3} mal /> },
+  { cam, t: ["UNA VUELTA", "MÁS"], col: VE, sub: "Le faltaba una vuelta.", m: () => <Macro n={4} /> },
+  { cam, t: ["AHORA", "SÍ"], col: VE, sub: "Ahora sí: suelta.", m: () => <Ellas id="k5" prusik /> },
+] }];
+export const HojaPrusikClave: React.FC<{ solo?: number }> = ({ solo }) => <Hoja filas={CLAVE} solo={solo} />;

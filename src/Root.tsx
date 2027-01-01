@@ -122,7 +122,7 @@ import { HojaEtiqueta } from "./historias/Etiqueta/Arranques";
 import { Bloqueo } from "./historias/Bloqueo";
 import { HojaBloqueo, HojaBloqueo2 } from "./historias/Bloqueo/Arranques";
 import { HojaNavaja, StoryNavaja } from "./historias/Navaja/Arranques";
-import { HojaPrusik } from "./historias/Prusik/Arranques";
+import { HojaPrusik, HojaPrusikClave } from "./historias/Prusik/Arranques";
 import { FondoPanic, HojaPanic } from "./historias/Panic/Arranques";
 import { Rutina } from "./historias/Rutina";
 import { HojaRutina, HojaRutina2 } from "./historias/Rutina/Arranques";
@@ -169,6 +169,7 @@ export const Root: React.FC = () => (
   <Still id="HojaBloqueo2" component={HojaBloqueo2} width={1944} height={770} defaultProps={{}} />
   <Still id="HojaBloqueo" component={HojaBloqueo} width={1944} height={2300} defaultProps={{}} />
   <Still id="HojaNavaja" component={HojaNavaja} width={1944} height={2300} defaultProps={{}} />
+      <Still id="HojaPrusikClave" component={HojaPrusikClave} width={1944} height={770} defaultProps={{}} />
       <Still id="HojaPrusik" component={HojaPrusik} width={1944} height={3060} defaultProps={{}} />
   <Still id="StoryNavaja" component={StoryNavaja} width={1080} height={1920} defaultProps={{ n: 1 as 1 | 2 }} />
   <Still id="PanicPlano" component={HojaPanic} width={1080} height={1920} defaultProps={{ solo: 0 }} />

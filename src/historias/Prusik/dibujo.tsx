@@ -12,9 +12,9 @@ export const Lio: React.FC<{ v: P; s?: number }> = ({ v, s = 1 }) => <g transfor
   <Sogas w={17} d="M0 -90 C-70 -60 -84 10 -20 30 C50 50 84 -10 40 -44 C0 -72 -70 -20 -52 40 C-36 92 50 84 62 30 C72 -20 10 -50 -18 -6 C-40 34 10 60 0 110" />
   <Sogas w={17} d="M-66 -14 C-20 -40 40 20 74 -8" /></g>;
 /** Cordino enrollado a la cuerda (machard: vueltas y los dos cabos al arnés). */
-export const Vueltas: React.FC<{ v: P; s: number; a?: number; arnes?: P }> = ({ v, s, a = 30, arnes }) => <g strokeLinecap="round">
+export const Vueltas: React.FC<{ v: P; s: number; a?: number; arnes?: P; /** vueltas */ n?: number }> = ({ v, s, a = 30, arnes, n = 5 }) => <g strokeLinecap="round">
   {arnes && [[-9, CORDS, 6], [-9, CORD, 3.4], [9, CORDS, 6], [9, CORD, 3.4]].map(([d, c, w], i) => <path key={i} d={`M${arnes[0]} ${arnes[1]} L${v[0] - 9 * s * Math.cos(a * Math.PI / 180) - (d as number) * s * Math.sin(a * Math.PI / 180)} ${v[1] - 9 * s * Math.sin(a * Math.PI / 180) + (d as number) * s * Math.cos(a * Math.PI / 180)}`} stroke={c as string} strokeWidth={(w as number) * s} />)}
-  <g transform={`translate(${v[0]} ${v[1]}) rotate(${a}) scale(${s})`}>{[-9, -4.5, 0, 4.5, 9].map((y) => <g key={y}><path d={`M-9 ${y + 1.5} L9 ${y - 1.5}`} stroke={CORDS} strokeWidth={6} /><path d={`M-9 ${y + 1.5} L9 ${y - 1.5}`} stroke={CORD} strokeWidth={3.4} /></g>)}</g></g>;
+  <g transform={`translate(${v[0]} ${v[1]}) rotate(${a}) scale(${s})`}>{Array.from({ length: n }, (_, i) => -9 + (i * 18) / (n - 1)).map((y) => <g key={y}><path d={`M-9 ${y + 1.5} L9 ${y - 1.5}`} stroke={CORDS} strokeWidth={6} /><path d={`M-9 ${y + 1.5} L9 ${y - 1.5}`} stroke={CORD} strokeWidth={3.4} /></g>)}</g></g>;
 type R = { v: P; pared: number; s?: number; id: string; cara?: Cara; cabeza?: number; quien?: Aspecto; prusik?: boolean; libres?: boolean; /** dedos abriéndose en la mano de freno */ abre?: boolean; lio?: number; fin?: number; arriba?: number };
 /** Colgado en rápel. `libres`: las dos manos en el aire; la cuerda cuelga del cordino. `lio`: px bajo la mano. */
 export const Rapelador: React.FC<R> = ({ v, pared, s = 2.3, id, cara = "serio", cabeza = 30, quien = QUIEN, prusik, libres, abre, lio = 420, fin = 1990, arriba = -40 }) => {
