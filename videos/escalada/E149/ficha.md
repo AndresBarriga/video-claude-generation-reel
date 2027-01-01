@@ -16,6 +16,7 @@ Esto es divulgación, no sustituye a la formación.
 ¿Cómo te enseñaron a dar cuerda rápido con el grigri? 👇
 
 ## Producción
+- **OK de Andrés al vídeo final (puerta 3): 2027-01-01, 13:04** («está muy bien, sí, guarda»). Fecha propuesta: jue 14-ene; falta que la confirme. Lo programa él en Meta.
 - Voz de Danny generada por Andrés (1-ene), 49,4 s; 41,4 s tras apretar silencios. Pausa de 0,6 s tras «Quieto» (campo `pausa`).
 - Fuentes: Petzl, fichas GRIGRI D0015500K y GRIGRI+ D0001300K (la mano de freno hace que actúe la leva; cualquier obstrucción del aparato o de la leva anula el bloqueo; sin sujetar la cuerda de freno la tensión puede no bastar; seguir sujetando aunque esté bloqueado). Petzl, patente EP0688581 (recorrido, zapata y muelle; es de un descensor con el mismo principio). First Ascent, «The Gear Geek» (el muelle mantiene la leva abierta).
 - Simplificado a propósito: forma de la leva y sitio del muelle. Conviene que lo mire alguien que haya desmontado uno.
