@@ -1,0 +1,22 @@
+{ "bajoVoz": 0.35, "efectos": [
+  { "nombre": "viento", "inicio": { "escena": 0 }, "volumen": 0.16, "bucle": true, "fundido": [0.05, 0.1] },
+  { "nombre": "musica", "inicio": { "escena": 0 }, "volumen": 0.09, "bucle": true, "fundido": [0.05, 0.1] },
+  { "nombre": "crujido", "inicio": { "escena": 0 }, "fin": { "escena": 0, "final": true }, "volumen": 0.5, "bucle": true, "fundido": [0.02, 0.05] },
+  { "nombre": "roce", "inicio": { "escena": 0, "mas": 0.1 }, "duracion": 0.5, "volumen": 0.6 },
+  { "nombre": "zas", "inicio": { "escena": "antes" }, "duracion": 0.6, "volumen": 0.6 },
+  { "nombre": "clic", "inicio": { "escena": "antes", "palabra": "peso.", "mas": -0.1 }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "clic", "inicio": { "escena": "antes", "palabra": "presa.", "mas": -0.2 }, "duracion": 0.3, "volumen": 0.5 },
+  { "nombre": "crujido", "inicio": { "escena": "otra", "mas": 0.9 }, "fin": { "escena": "otra", "final": true }, "volumen": 0.5, "bucle": true, "fundido": [1.2, 0.05] },
+  { "nombre": "golpe", "inicio": { "escena": "cadera", "palabra": "cadera." }, "duracion": 0.6, "volumen": 0.45 },
+  { "nombre": "zas", "inicio": { "escena": "palanca", "palabra": "Con" }, "duracion": 0.5, "volumen": 0.4 },
+  { "nombre": "crujido", "inicio": { "escena": "suelta" }, "fin": { "escena": "suelta", "palabra": "seis." }, "volumen": 0.55, "bucle": true, "fundido": [0.5, 0.02] },
+  { "silencio": true, "inicio": { "escena": "suelta", "palabra": "seis.", "mas": 0.02 }, "duracion": 0.32 },
+  { "nombre": "roce", "inicio": { "escena": "suelta", "palabra": "seis.", "mas": 0.33 }, "duracion": 0.4, "volumen": 0.8, "ignoraSilencio": true },
+  { "nombre": "golpe", "inicio": { "escena": "suelta", "palabra": "seis.", "mas": 0.83 }, "duracion": 0.8, "volumen": 0.8 },
+  { "nombre": "zas", "inicio": { "escena": "gira" }, "duracion": 0.5, "volumen": 0.55 },
+  { "nombre": "roce", "inicio": { "escena": "gira", "palabra": "gira" }, "duracion": 0.6, "volumen": 0.5 },
+  { "nombre": "clic", "inicio": { "escena": "gira", "palabra": "Veintiséis." }, "duracion": 0.3, "volumen": 0.6 },
+  { "nombre": "crujido", "inicio": { "escena": "hueco", "palabra": "abre,", "mas": -0.5 }, "fin": { "escena": "hueco", "palabra": "griten:" }, "volumen": 0.45, "bucle": true, "fundido": [0.3, 0.05] },
+  { "nombre": "golpe", "inicio": { "escena": "hueco", "palabra": "¡cadera!" }, "duracion": 0.5, "volumen": 0.4 },
+  { "nombre": "zas", "inicio": { "escena": "cierre", "final": true, "mas": -0.8 }, "duracion": 0.6, "volumen": 0.5 }
+] }

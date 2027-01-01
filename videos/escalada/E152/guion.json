@@ -1,0 +1,140 @@
+{
+ "id": "E152",
+ "titulo": "Un kilo más y se suelta",
+ "nicho": "escalada",
+ "estado": "borrador",
+ "forma": "cuenta-atras",
+ "pregunta": "¿Se suelta? ¿Y qué ha cambiado, si no ha cogido peso?",
+ "se_responde_s": 10,
+ "envio": "quien te asegura, para que te mire la cadera",
+ "f0_prueba": true,
+ "cola": 1,
+ "fuentes": [
+  "Cuenta propia (momentos respecto a los pies): T = 70·(0,9·sen30° + d·cos30°)/1,7. d = 0,20 m: 25,7 kg; d = 0,50 m: 36,4 kg.",
+  "Noé, Quaine y Martin (2001), Gait & Posture 13:86-94: en desplome, las manos cargan más.",
+  "Rock Run, Technique tips: overhangs: girar la cadera la mantiene cerca de la pared."
+ ],
+ "bucles": {
+  "L1": "¿qué ha cambiado?",
+  "L2": "¿se suelta?",
+  "L3": "¿cómo se los quita?",
+  "L4": "¿cómo sé si me pasa a mí?"
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "abre",
+   "texto": "Un kilo más y se suelta.",
+   "claves": [
+    "kilo",
+    "suelta."
+   ],
+   "abre": [
+    "L2",
+    "L1"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "antes",
+   "texto": "Hace un momento eran veintiséis. No ha cogido peso. Ni ha cambiado de presa.",
+   "claves": [
+    "veintiséis",
+    "peso.",
+    "presa."
+   ],
+   "cambio": "rebobina; la cifra baja de 34 a 26; dos comprobaciones"
+  },
+  {
+   "tipo": "texto",
+   "visual": "otra",
+   "texto": "Míralo otra vez. ¿Qué ha cambiado?",
+   "claves": [
+    "Míralo",
+    "cambiado?"
+   ],
+   "pausa": 1.1
+  },
+  {
+   "tipo": "texto",
+   "visual": "cadera",
+   "texto": "La cadera. Se le ha ido de la pared.",
+   "claves": [
+    "cadera.",
+    "pared."
+   ],
+   "cierra": [
+    "L1"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "palanca",
+   "texto": "Es como una bolsa de la compra: pegada al cuerpo, la llevas. Con el brazo estirado, no hay quien la aguante.",
+   "claves": [
+    "pegada",
+    "estirado,"
+   ],
+   "cambio": "de la bolsa pegada al brazo estirado"
+  },
+  {
+   "tipo": "texto",
+   "visual": "suelta",
+   "texto": "Un poco más lejos. Treinta y seis. Y se suelta.",
+   "claves": [
+    "lejos.",
+    "seis.",
+    "suelta."
+   ],
+   "cierra": [
+    "L2"
+   ],
+   "abre": [
+    "L3"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "tipo": "texto",
+   "visual": "gira",
+   "texto": "Otra vez. Mismos dedos. Pero ahora gira la cadera hacia la pared. Veintiséis. Diez kilos menos que al soltarse.",
+   "claves": [
+    "gira",
+    "Veintiséis.",
+    "Diez"
+   ],
+   "cierra": [
+    "L3"
+   ],
+   "abre": [
+    "L4"
+   ],
+   "cambio": "la cifra baja de 34 a 26"
+  },
+  {
+   "tipo": "texto",
+   "visual": "hueco",
+   "texto": "¿Y tú? Que te miren el hueco entre la cadera y la pared. Si se abre, que te griten: ¡cadera!",
+   "claves": [
+    "hueco",
+    "abre,",
+    "¡cadera!"
+   ],
+   "cierra": [
+    "L4"
+   ],
+   "cambio": "el hueco se abre; grito y giro",
+   "pausa": 1.0
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cierre",
+   "texto": "Mándaselo a quien te asegura.",
+   "claves": [
+    "asegura."
+   ]
+  }
+ ],
+ "plantilla": "Palanca",
+ "verificado": true
+}

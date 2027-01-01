@@ -43,3 +43,8 @@
 - **Fuente:** Fuss y Niegl, *Biomechanics of the two-handed dyno technique for sport climbing* (2010). 9 escaladores, 57 saltos, 18 logrados. Todos los logrados, antes del cero; justo en el cero, ninguno. Zona donde solo hubo aciertos: 2–8 cm por debajo y 0,06–0,13 s antes (≈ 2–5 km/h, cálculo nuestro). Pico en los dedos: 1,42 veces el peso a menos de 1 cm del cero; 1,23 más lejos.
 - **Los 10 cm** se miden en el centro del cuerpo: saltar 10 cm más de lo imprescindible para llegar. Frase útil: «imagina otra presa 10 cm más arriba y agarra la de verdad al pasar».
 - **Lo que NO dice:** pocos escaladores, un muro, unas presas; no probó pasarse mucho (nada más allá de ~8 cm antes). No vale para lances con un pie o una mano en la pared: ahí se mantiene «en el cero». Cifras sacadas de un extracto de la página de academia.edu, no del PDF leído entero.
+
+## Cuánto tira la cadera lejos (E152, 1-ene, cuenta propia)
+- Tirón hacia fuera en las dos manos = P·(s·sen α + d·cos α)/L. 70 kg, 30° de desplome, 1,7 m de pies a manos, peso a 0,9 m: 26 kg con el peso a 20 cm de la pared y 36 a 50 cm. **La resta (unos 10 kg por cada 30 cm) es lo sólido**; en vertical son unos 12.
+- NO dice cuánto cargan los dedos en total, ni vale como dato de estudio: siempre «modelo simple» y «tirón». Las cifras 16/6 de @cruxcoachai son de pared vertical.
+- En vertical, escaladores de élite llevaban el peso unos 5 cm más lejos que los novatos (Zampagni y otros 2011, resumen): no decir «los buenos van siempre pegados».
