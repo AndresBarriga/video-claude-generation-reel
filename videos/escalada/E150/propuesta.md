@@ -70,6 +70,9 @@ Skip 29–35 % (¿Llega tu cuerda? hizo 21,6 %, pero con un caso real en directo
 OK de Andrés (puerta 1): 2027-01-01
 
 ## Contexto para quien produzca
+- **Borrador 1 sin voz (1-ene), 40 s, a la espera de Andrés.** Escenas en `src/historias/Prusik/`: `cordino3d.ts` (cuerda doble, cordino, aparato, mano y nudo en 3D), `Picado.tsx` (mirar al vacío), `mundo.tsx` y `gente.tsx` (2D), `Esc1.tsx` y `Esc2.tsx`. Render completo: ~13 min.
+- Diferencias con el guion: al final ella deshace el lío, pero **no se la ve deshacer el nudo de respaldo** ni seguir bajando; el nudo de respaldo se aprieta solo en el primer plano. El 3D incluye también la mano y el aparato, no solo las vueltas.
+- Falta: OK de Andrés al borrador, voz de Danny, `revisor` y que alguien que rapele revise la maniobra.
 - Leer `docs/conocimiento/rapel-prusik.md`. Piezas en `src/historias/Prusik/dibujo.tsx` (`Rapelador`, `Vueltas`, `Lio`, `Puño`); los bocetos no son escenas finales.
 - El porqué (las vueltas que aprietan) llega en el s 26–33 de 45 y el «ahora sí» en el s 42. Que falle por falta de vueltas sale de REI: «si resbala, añade una vuelta». La v2 no ha pasado por el crítico.
 - **Evitar:** ella sin manos sin el «?» o el cordino y el nudo de respaldo a la vista · cordino por encima del aparato o en la pernera · vueltas que tocan el aparato · él soltando y salvándose · grigri en la mano.

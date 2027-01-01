@@ -21,7 +21,7 @@ export const Gancho: React.FC<P> = ({ d, pal }) => {
   if (f < c1) return <AbsoluteFill><Mundo v={entreV(V0, { x: 34, y: -46, z: 1.9 }, sv(f / c1) ** 2)}><ElF0 k={mix(0.62, 1, tr(f, 0, 9))} f={f} /></Mundo><Titular l={["NO SUELTES", "ESA MANO"]} col={RO} /></AbsoluteFill>;
   if (f < ft) { const ci = sv(tr(f, fm - 4, fm)), k = mix(mix(0.3, 0.02, tr(f, c1, fm - 6)), 1, ci), o: O = { cam: c3(C_MANO, { pos: [3.1, -0.8, 7.2], mira: [-0.2, -1.4, 0] }, tr(f, c1, ft)), n: 0, mano: { k, y: -1.5 + 0.06 * ci }, aparato: 0.55, fase: 0.5 * tr(f, c1, fm) ** 2, ...MANGA_EL };
     return <AbsoluteFill><div style={{ position: "absolute", inset: 0, transform: `translate(${golpe(f - fm, 12)}px, ${golpe(f - fm, 22)}px)` }}><Lejos y={-500} /><Cerca o={o} /></div><Titular l={["NO SUELTES", "ESA MANO"]} col={RO} k={1} /></AbsoluteFill>; }
-  const fn = pal("nudo") ?? 68, t0 = f - ft, baja = tr(f, fn - 1, d - 15), vu = sv(tr(f, d - 13, d)), h = mix(mix(ALTO, ALTO - 0.55, sv(tr(t0, 0, fn - ft))), 2.6, baja ** 1.9) + vu * (ALTO - 2.6);
+  const fn = pal("nudo") ?? 68, t0 = f - ft, baja = tr(f, fn - 1, d - 15), vu = sv(tr(f, d - 13, d)), h = mix(mix(ALTO, ALTO - 0.16, sv(tr(t0, 0, fn - ft))), 2.6, baja ** 1.9) + vu * (ALTO - 2.6);
   return <AbsoluteFill><Picado h={h} gira={0.1 * Math.sin(f / 7) + 0.25 * baja} /><Fuga k={Math.max(baja * (1 - vu) * (baja < 1 ? 1 : 0), vu * (1 - vu) * 4)} f={f} /><Titular l={["TIENES UN", "NUDO DEBAJO"]} k={pop(f, ft, 7)} /></AbsoluteFill>;
 };
 export const Freno: React.FC<P> = ({ d, pal }) => {
