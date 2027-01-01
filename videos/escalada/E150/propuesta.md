@@ -1,6 +1,6 @@
 # E150 · No sueltes la mano de abajo (rápel con prusik)
 
-**Estado: a la espera de que Andrés elija arranque y dé el OK de la puerta 1.** Hoja: `arranques.png`.
+**Estado: arranque A y guion v2 con OK de Andrés (1-ene, 12:58); en borrador sin voz.** Hoja: `arranques.png`.
 
 ## Opinión
 Sí, con dos cambios. (1) La idea decía que «el prusik de tu arnés te sujeta», pero solo si lo pusiste antes de bajar. Por eso hay dos personajes: él no lo lleva y no puede soltar; ella sí. (2) No se pasa de «no sueltes» a «suelta»: entre medias van la comprobación y un nudo de respaldo.
@@ -65,7 +65,9 @@ Skip 29–35 % (¿Llega tu cuerda? hizo 21,6 %, pero con un caso real en directo
 ## Decisiones de Andrés
 - 1-ene: OK a la idea; nombrar el prusik. Gancho con el nudo por debajo y la mano a punto de soltarse, el suelo lejos. Prohibir el gesto y dejar el porqué para el último tercio. Verificar con Petzl dónde va el nudo, prusik frente a machard y la prueba de bloqueo.
 - 1-ene 12:53: «Yo haría el A e intentaría hacer muy buena animación y algo más interesante». **Arranque A elegido.** No es el OK de la puerta 1: el guion cambia (v2).
-- Pendiente: OK al guion v2; rótulo prusik/machard; fecha.
+- 1-ene 12:58: «Ok» al guion v2, a construir el borrador sin voz y a subir los commits. Sin objeción al rótulo «PRUSIK · nudo machard» ni al vie 22-ene, que se le dijeron como opción por defecto.
+
+OK de Andrés (puerta 1): 2027-01-01
 
 ## Contexto para quien produzca
 - Leer `docs/conocimiento/rapel-prusik.md`. Piezas en `src/historias/Prusik/dibujo.tsx` (`Rapelador`, `Vueltas`, `Lio`, `Puño`); los bocetos no son escenas finales.
