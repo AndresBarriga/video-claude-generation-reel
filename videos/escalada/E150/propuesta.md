@@ -66,6 +66,7 @@ Skip 29–35 % (¿Llega tu cuerda? hizo 21,6 %, pero con un caso real en directo
 - 1-ene: OK a la idea; nombrar el prusik. Gancho con el nudo por debajo y la mano a punto de soltarse, el suelo lejos. Prohibir el gesto y dejar el porqué para el último tercio. Verificar con Petzl dónde va el nudo, prusik frente a machard y la prueba de bloqueo.
 - 1-ene 12:53: «Yo haría el A e intentaría hacer muy buena animación y algo más interesante». **Arranque A elegido.** No es el OK de la puerta 1: el guion cambia (v2).
 - 1-ene 12:58: «Ok» al guion v2, a construir el borrador sin voz y a subir los commits. Sin objeción al rótulo «PRUSIK · nudo machard» ni al vie 22-ene, que se le dijeron como opción por defecto.
+- 1-ene 14:04 (voz), al ver el borrador 1: el vídeo es útil, y lo del prusik y lo de no soltar la mano también, pero **el arranque le parece flojo porque muchos vídeos han empezado así**; pide darle una vuelta. Tres arranques nuevos en `arranques-2.png`: 1 el bocadillo (recomendado), 2 tus dos manos, 3 menos mal que lo probó. Pendiente de que elija.
 
 OK de Andrés (puerta 1): 2027-01-01
 

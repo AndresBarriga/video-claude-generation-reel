@@ -31,3 +31,6 @@ export const dibuja = (o) => {
   return pinta(g, o.cam);
 };
 void malla; void COS;
+import { ponMano } from "../Bajar/motor3d";
+/** Las dos manos abiertas delante de ti (primera persona). `a` 0–1: cuánto se abren. */
+export const dibujaManos = (o) => { const g = new THREE.Group(); for (const s of [-1, 1]) ponMano(g, { q: { index: [6, 10, 6, 9], middle: [3, 8, 5, 1], ring: [6, 10, 6, -7], pinky: [10, 12, 8, -16], thumb: [-8, -6, 4, 2] }, pos: [s * 1.15, -1.55, 0], rot: s > 0 ? [-18, 180, 16] : [-18, 0, 16], izq: s > 0, codo: [s * 2.6, -5.4, 2.4] }); g.traverse((x) => { if (!x.isMesh) return; if ([ID.freno, ID.guia].includes(x.userData.id)) x.material.color.set(o.piel); if ([ID.freno + 1, ID.guia + 1].includes(x.userData.id)) x.material.color.set(o.manga); }); return pinta(g, o.cam); };
