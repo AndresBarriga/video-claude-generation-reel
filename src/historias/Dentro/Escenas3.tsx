@@ -23,7 +23,7 @@ export const Porque: React.FC<P> = ({ pal, d }) => {
     <Cartel t="SIGUE" k={pop(f, (pal("sigue") ?? 162) - 2, 8)} c={RO} icono="no" /></AbsoluteFill>;
 };
 export const Suelta: React.FC<P> = ({ pal }) => {
-  const f = useCurrentFrame(), fn = (pal("Nadie") ?? 22) - 2, fp = pal("pero") ?? 68, fj = pal("sujeta") ?? 90, fb = pal("abajo") ?? 130, ff = (pal("Frena") ?? 144) - 2, fsi = (pal("Puede") ?? 160) - 1, fno = (pal("sí") ?? 180) + 7, fm = pal("Esa") ?? 216, fay = pal("ayuda") ?? 234, fgi = pal("girar") ?? 270;
+  const f = useCurrentFrame(), fn = (pal("Nadie") ?? 22) - 2, fp = pal("pero") ?? 68, fj = pal("sujeta") ?? 90, fb = pal("abajo") ?? 130, ff = (pal("Frena") ?? 144) - 2, fsi = (pal("Puede") ?? 160) - 1, fno = (pal("no") ?? 208) - 9, fm = pal("Esa") ?? 216, fay = pal("ayuda") ?? 234, fgi = pal("girar") ?? 270;
   // la franja de arriba: rebobina, se va, vuelve con la pregunta y se va cuando vuelve la mano
   const k = f < ff - 10 ? 1 - sv(tr(f, fn - 4, fn + 8)) : sv(tr(f, ff - 9, ff + 1)) * (1 - sv(tr(f, fm, fm + 12)));
   const m = f < fn + 8 ? mix(2.4, NUDO, sv(tr(f, 0, fn - 3))) : f < fno ? mix(5.4, 4.6, 1 - (1 - tr(f, ff - 9, fsi + 14)) ** 2) : mix(5.2, 2.5, tr(f, fno, fm + 12) ** 1.1), q = f >= fsi && f < fno ? sv(tr(f, fsi + 10, fsi + 22)) : 0;

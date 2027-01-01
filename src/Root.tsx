@@ -197,7 +197,7 @@ export const Root: React.FC = () => (
       <Still id="GuiaDib" component={GuiaDib as any} width={1080} height={1300} defaultProps={{ id: "abierta" }} />
   <Still id="CalcoDebug" component={CalcoDebug as any} width={739} height={1600} defaultProps={{ k: 1, mal: true }} />
   <Still id="CarruselPierna" component={CarruselPierna as any} width={1080} height={1350} defaultProps={{ n: 1 }} />
-  <Composition id="Tira" component={Tira as any} width={1080} height={1920} fps={30} durationInFrames={150} defaultProps={{ id: "_ejemplo", datos: vacio, fr: [0], cols: 6, esc: 0.25, total: 150 } as any} calculateMetadata={async ({ props }: any) => { const datos: Datos = await (await fetch(staticFile(`datos/${props.id}.json`))).json(), n = props.fr.length; return { durationInFrames: Math.ceil(datos.duracion * 30) + 15, width: Math.min(n, props.cols) * (1080 * props.esc + 6), height: Math.ceil(n / props.cols) * (1920 * props.esc + 6), props: { ...props, datos: { ...datos, voz: undefined }, total: Math.ceil(datos.duracion * 30) + 15 } }; }} />
+  <Composition id="Tira" component={Tira as any} width={1080} height={1920} fps={30} durationInFrames={150} defaultProps={{ id: "_ejemplo", datos: vacio, fr: [0], cols: 6, esc: 0.25, total: 150 } as any} calculateMetadata={async ({ props }: any) => { const datos: Datos = await (await fetch(staticFile(`datos/${props.id}.json`))).json(), n = props.fr.length; return { durationInFrames: Math.ceil(datos.duracion * 30) + 15, width: Math.round(Math.min(n, props.cols) * (1080 * props.esc + 6)), height: Math.round(Math.ceil(n / props.cols) * (1920 * props.esc + 6)), props: { ...props, datos: { ...datos, voz: undefined }, total: Math.ceil(datos.duracion * 30) + 15 } }; }} />
   <Composition
     id="Reel"
     component={Video}

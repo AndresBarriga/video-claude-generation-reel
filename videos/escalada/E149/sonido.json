@@ -208,7 +208,7 @@
     "mas": 0.2
    },
    "volumen": 0.35,
-   "duracion": 2.0,
+   "duracion": 1.5,
    "bucle": true,
    "fundido": [
     0.2,
@@ -285,7 +285,7 @@
    "inicio": {
     "escena": "otra",
     "palabra": "caída,",
-    "mas": 0.25
+    "mas": 0.46
    },
    "volumen": 0.5,
    "duracion": 0.7
@@ -356,7 +356,7 @@
    "inicio": {
     "escena": "porque",
     "palabra": "no",
-    "mas": -0.35
+    "mas": -0.05
    },
    "volumen": 0.45,
    "duracion": 0.35
@@ -446,7 +446,7 @@
    "inicio": {
     "escena": "suelta",
     "palabra": "que",
-    "mas": -0.2
+    "mas": -0.25
    },
    "volumen": 0.45,
    "duracion": 0.35
@@ -456,7 +456,7 @@
    "inicio": {
     "escena": "suelta",
     "palabra": "sí.",
-    "mas": -0.15
+    "mas": 0.02
    },
    "volumen": 0.6
   },

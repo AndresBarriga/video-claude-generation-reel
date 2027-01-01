@@ -75,6 +75,10 @@ Skip 29–35 % (más largo: vigilar el tramo de la tercera caída, 32–42 s) ·
 
 OK de Andrés (puerta 1): 2026-12-29
 
+- 1-ene 12:36: Andrés manda la voz de Danny con el texto del borrador (muelle y «Por dentro» incluidos): se toma como OK de la puerta 2.
+
+OK de Andrés (puerta 2): 2027-01-01
+
 ## Contexto para quien produzca
 - Referencia: `docs/evidencia/referencias.md`, @my.pixel.thoughts (el del grigri, 41,6K, 11,6×). Se copia el recorrido (caída → cuerda → aparato → transparente), no el pixel art ni los planos.
 - Dibujo: `src/historias/Dentro/grigri3d.ts` (un solo grigri 3D: `giro`, `ap`, `fase`, `velo`, `fantasma`, `agarra`, `mano`), `Barranco.tsx` y `mundo.tsx` (sitio y personas, 2D), `Escenas1–4.tsx`. Hoja rápida: `node tools/tira.mjs E149 0,1,2`. Borrador: `REMOTION_BORRADOR=1`.
