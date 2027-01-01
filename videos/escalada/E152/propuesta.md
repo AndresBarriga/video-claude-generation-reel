@@ -2,7 +2,7 @@
 
 OK de Andrés (puerta 1): 2027-01-01 (12:56)
 
-**Estado: borrador sin voz hecho (puerta 2). Falta su OK al borrador antes de pedir la voz. El guion vigente es `guion.json`; la tabla de abajo es la v2 y se conserva por el razonamiento.**
+**Estado: borrador con OK de Andrés (puerta 2, 1-ene 13:30); falta la voz de Danny y el final. El guion vigente es `guion.json`; la tabla de abajo es la v2 y se conserva por el razonamiento.**
 
 ## v3 · la vuelta de tuerca al arranque
 - **Elegido: D · «Un kilo más y se suelta»** (cuenta atrás). Empieza en 34 de 35, rebobina a 26, descarta peso y presa, y vuelve a pasar la escena entera: «¿Qué ha cambiado?». El espectador busca la diferencia antes de que se la digan (s 10).
@@ -93,6 +93,7 @@ Skip 31–37 % · guardados 8–14/1K · envíos 8–14/1K · seguidores 2–3,5
 - 17-dic: sí a juntar drop knee y «en el desplome te cuelgan las caderas» (salió como Fermín, parte dos).
 - 1-ene 12:39: probar la idea con dos cifras nuestras en kilos sobre los dedos, cadera lejos y cerca, con «modelo simple» en pantalla; calcular la palanca con peso y distancias dichos; no copiar 16/6; el crítico revisa la cuenta.
 - 1-ene 12:56: «Venga sí, hazlo y lo dejamos para dentro de bastante. Intenta darle una vuelta de tuerca a ver cuál es mejor» → OK a la puerta 1 y al push de la propuesta; sin fecha, lejos; el arranque lo elige Claude tras darle otra vuelta (D).
+- 1-ene 13:30: «Ok» al borrador sin voz (puerta 2), sin cambios. Siguiente: voz de Danny y final.
 
 ## Contexto para quien produzca
 - Leer: `radar/cruxcoachai-18003056052023898/analisis.md`, la autopsia de `videos/escalada/E115/ficha.md` y el guion de E135 (no repetir sus tres gestos ni su tablero).
