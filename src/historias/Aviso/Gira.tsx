@@ -1,0 +1,22 @@
+// E151 · empújala: gira la chapa y la marca del tornillo está quieta → giran los dos → por dentro ya no agarra.
+import React from "react";
+import { useCurrentFrame } from "remotion";
+import type { P } from "../../piezas/kit";
+import { sv, tr } from "../Friend/comun";
+import { proy } from "../Tornillo/escena3d";
+import { Gira as Arcos, mezclaCam, ROJO, T, vaiven, ventana } from "../Tornillo/comun";
+import type { Cam } from "../Tornillo/Escena";
+import { CER, Ivo, MED, Toma } from "./comun";
+const MET = { oxido: 0.15, claro: 0.7 };
+/** Raya de pintura en la punta del tornillo, girada `a` grados. */
+const Marca: React.FC<{ c: Cam; a: number }> = ({ c, a }) => { const P = (r: number) => { const t = (a * Math.PI) / 180, q = proy([-0.173, r * Math.cos(t), r * Math.sin(t)], c); return `${q.x} ${q.y}`; }, m = proy([-0.17, 0, 0], c).m; return <g strokeLinecap="round"><path d={`M${P(-0.034)} L${P(0.034)}`} stroke={T} strokeWidth={m * 0.03} /><path d={`M${P(-0.034)} L${P(0.034)}`} stroke="#FF3B6B" strokeWidth={m * 0.018} /></g>; };
+export const Gira: React.FC<P> = ({ pal, d }) => {
+  const f = useCurrentFrame(), w = (x: string, y: number) => pal(x) ?? y, a = w("Gira", 20) - 3, ch = w("chapa?", 36), fl = w("tuerca.", 78), b = fl + 9, en = w("entero?", 128), de = w("Ya", 140) - 2, po = w("Por", 176) - 2;
+  if (f < a) { const c = mezclaCam(MED(7.6, -1.3), MED(7, -1.1), sv(tr(f, 0, a))), t = sv(tr(f, 2, 9)) - 0.35 * sv(tr(f, 13, 20)); return <Toma o={{ cam: c, roca: {}, tornillo: { tuerca: 0.03 }, chapa: { giro: f < 7 ? 0 : -24 * Math.sin((f - 7) / 3.4) * Math.exp(-(f - 7) / 30), hueco: 0.02, ...MET } }}><Ivo c={c} cara="duda" dedo={[-0.95 + 0.45 * t, -0.85 + 0.45 * t]} /></Toma>; }
+  if (f < b) { const c = mezclaCam(CER(56, 1.75, [-0.12, -0.08, 0]), CER(58, 1.35, [-0.12, -0.04, 0]), sv(tr(f, a, fl))), q = proy([-0.15, 0, 0], c), g = 34 * Math.sin((f - a) / 5), nut = sv(tr(f, ch, fl)); return <Toma o={{ cam: c, roca: { cerca: true, tono: 0.3 }, tornillo: { tuerca: 0.012 + 0.03 * nut, tg: 2.4 * nut }, chapa: { giro: g, hueco: 0.014 + 0.02 * nut, ...MET } }}><Marca c={c} a={20} />{f > ch - 6 && f < ch + 30 && <g opacity={tr(f, ch - 6, ch) * (1 - tr(f, ch + 22, ch + 30))}><Arcos x={q.x} y={q.y} r={q.m * 0.33} w={18} c="#FFC83D" /></g>}</Toma>; }
+  if (f < de) { const c = mezclaCam(CER(56, 2.5, [-0.12, 0.08, 0]), CER(58, 2.35, [-0.12, 0.08, 0]), sv(tr(f, b, de))), q = proy([-0.15, 0, 0], c), g = 330 * sv(tr(f, b + 4, de)) ; return <Toma o={{ cam: c, roca: { cerca: true, tono: 0.3 }, tornillo: { tuerca: 0.004, tg: (-g * Math.PI) / 180 * -1, saca: 0.012 * Math.sin(f / 2) }, chapa: { giro: g, hueco: 0.004, ...MET } }}><Marca c={c} a={20 + g} />{f > en - 12 && <g opacity={tr(f, en - 12, en - 6)}><Arcos x={q.x} y={q.y} r={q.m * 0.62} w={22} c={ROJO} /></g>}</Toma>; }
+  if (f >= po) { const k = f - po, s = 0.03 + 0.05 * sv(tr(k, 4, 7)) + 0.07 * sv(tr(k, 15, 18)), c = mezclaCam(CER(15, 3.0, [0, -0.2, 0]), CER(15, 2.7, [0, -0.16, 0]), tr(f, po, d)), v = ventana(c, 1.0, 0.25), n = proy([-0.2 - s, 0, 0], c);
+    return <Toma o={{ cam: c, roca: { cerca: true }, tornillo: { abre: 0 }, chapa: { giro: 0, ...MET }, cinta: true, mueve: [-s, 0, 0] }} v={v}><path d={`M${n.x - 30} ${n.y - 150} h-170 m52 -52 l-52 52 l52 52`} stroke={T} strokeWidth={46} strokeLinecap="round" strokeLinejoin="round" fill="none" opacity={tr(k, 3, 7)} /><path d={`M${n.x - 30} ${n.y - 150} h-170 m52 -52 l-52 52 l52 52`} stroke={ROJO} strokeWidth={26} strokeLinecap="round" strokeLinejoin="round" fill="none" opacity={tr(k, 3, 7)} /></Toma>; }
+  const c = mezclaCam(CER(18, 2.5, [0.1, 0.02, 0]), CER(14, 2.1, [0.15, 0.02, 0]), sv(tr(f, de, d))), s = 0.05 + 0.045 * Math.sin((f - de) / 3.2), v = ventana(c, 0.85 * sv(tr(f, de, de + 10)) + 0.01 * Math.sin(f / 3), 0.25), h = proy([0.42, 0.1, 0], c), h2 = proy([0.42, -0.1, 0], c);
+  return <Toma o={{ cam: c, roca: { cerca: true }, tornillo: { abre: 0, saca: s, tg: f / 6 }, chapa: { giro: 330 + 2 * (f - de), hueco: s, ...MET } }} v={v}>{[h, h2].map((p, i) => <path key={i} d={i ? `M${p.x - 20} ${p.y + 130} V${p.y + 26} M${p.x - 48} ${p.y + 56} L${p.x - 20} ${p.y + 22} L${p.x + 8} ${p.y + 56}` : `M${p.x - 20} ${p.y - 130} V${p.y - 26} M${p.x - 48} ${p.y - 56} L${p.x - 20} ${p.y - 22} L${p.x + 8} ${p.y - 56}`} stroke={ROJO} strokeWidth={22} strokeLinecap="round" strokeLinejoin="round" fill="none" opacity={tr(f, de + 14, de + 22)} />)}</Toma>;
+};

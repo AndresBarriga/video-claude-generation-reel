@@ -100,6 +100,7 @@ Skip 32–40 % · seguidores 1–2 por 1.000 vistas · guardados por encima de e
 - 1-ene, 12:39: encarga este. Un escalador a punto de chapar; señales una a una (óxido raro, chapa que gira, tuerca que asoma, roca fisurada); cierre con qué haces si la ves y «guárdalo»; cada señal con fuente de equipadores, UIAA o fabricante, nada de opinión; comprobar que no choca con E48, E88 ni E141.
 - 1-ene, 12:54: elige «¿Te cuelgas o te bajas?». No es aún el OK al texto. Propone además cómo bajarse a mitad de vía (vía dura o chapa mala; dejar perrillo, dejar material o no dejarlo): va como vídeo aparte, en `docs/ideas/escalada.md`.
 - 1-ene, 12:59: OK. No contestó si dejaba la frase del tornillo que asoma; Claude la quita por tener una sola fuente (regla «si no está claro, fuera»). Quedan óxido, giro y grieta: ~39 s. La tabla de tiempos de arriba es anterior al recorte; manda `guion.json`.
+- 1-ene, 13:58, viendo el borrador: «no sé si me encanta… se ve un poquito aburrido», sobre todo el principio; pide un arreglo para hacerlo más interesante y terminarlo, para un día tonto. **Cambio:** arranque nuevo (forma `peligro`): se cuelga, el tornillo se mueve, rebobina; «por eso se movía» lo cierra a mitad. Texto recortado. Manda `guion.json`. F0 nuevo: un escalador recién colgado de una chapa dudosa, con el vacío debajo; se juega que se salga (las 4 preguntas: sí, sí, sí, no).
 
 ## Contexto para quien produzca
 - **Leer antes:** la ficha de E141 y `docs/conocimiento/material.md` (chapas).
@@ -107,3 +108,6 @@ Skip 32–40 % · seguidores 1–2 por 1.000 vistas · guardados por encima de e
 - **Hoja:** `src/historias/Aviso/Arranques.tsx`, sobre la roca y la chapa 3D de `Tornillo`. `npx remotion still src/index.ts HojaAviso out/aviso.png --gl=swangle --timeout=500000`. Tornillo fuera: `saca: 0.2, tuerca: -0.2`.
 - **Evitar:** el dedo que hace girar la chapa como F0; colgarse o cargar la chapa mala; girar algo con peso; contador de señales; decir «casi nadie»; decir que sin óxido es buena.
 - **Falta:** que lo mire alguien que equipe vías, sobre todo la rosca; leer el manual de la FEDME; dibujar la mano abierta en la roca (pieza nueva); revisar el agarre de la mano del F0 (el pulgar queda abajo).
+- **Borrador sin voz (1-ene):** plantilla `src/historias/Aviso/` (una escena por archivo; `comun.tsx` con cañón, mar, grieta, chorretones y el escalador que baja). La mano abierta es un tipo nuevo de `Tornillo/escena3d.ts` (`abierta`). Sonidos propios copiados de E141. Render por mitades: `npx remotion bundle src/index.ts --out-dir=out/b151` y dos `remotion render out/b151 Reel --frames=…`.
+- **Aviso de `qa`:** tres escenas pasan de 7 s, pero cada una cambia de plano dentro.
+- **Al poner la voz de Danny:** los cortes salen de las palabras; revisar las que se repiten («te», «está», «Si», «gira»): `pal()` coge la primera vez que suena.
