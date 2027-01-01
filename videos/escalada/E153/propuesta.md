@@ -44,6 +44,7 @@ El marcador no llega a 0 antes del fallo grave (10, 8, 6, 2, cero) · «mano de 
 Skip 28–34 % · envíos ≥12/1K · seguidores 2–3/1K. Hueco: dom 17-ene.
 
 ## Decisiones de Andrés
+- 1-ene, 13:31: «Están ok los dos, haz borradores y pide voz tú». Voz por API autorizada.
 - 1-ene: «El asegurador no está mal tampoco, no hace falta que sea 100 nuevo».
 - 1-ene (v1): «debería ser muy rápido y dinámico»; «habría que cambiar escenario porque parece literalmente otro vídeo».
 - 1-ene, 12:57: OK al arranque A («El del asegurador me gusta también»).

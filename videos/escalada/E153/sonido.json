@@ -110,6 +110,15 @@
    "duracion": 0.9
   },
   {
+   "silencio": true,
+   "inicio": {
+    "escena": "cero",
+    "palabra": "Cero.",
+    "mas": -0.35
+   },
+   "duracion": 0.33
+  },
+  {
    "nombre": "zas",
    "inicio": {
     "escena": "diez"

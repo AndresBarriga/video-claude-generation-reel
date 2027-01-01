@@ -1,0 +1,217 @@
+{
+ "bajoVoz": 0.3,
+ "efectos": [
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "cierre",
+    "final": true
+   },
+   "volumen": 0.1,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.5
+   ]
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "trampa",
+    "palabra": "trampa.",
+    "mas": 0.03
+   },
+   "volumen": 0.5,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "trampa",
+    "palabra": "Él"
+   },
+   "volumen": 0.5,
+   "duracion": 0.4
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "trampa",
+    "palabra": "Él",
+    "mas": 0.4
+   },
+   "volumen": 0.5,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "trampa",
+    "palabra": "Ella,",
+    "mas": -0.1
+   },
+   "volumen": 0.4,
+   "duracion": 0.4
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "trampa",
+    "palabra": "ni"
+   },
+   "volumen": 0.4,
+   "duracion": 0.4
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "comentarios",
+    "palabra": "«ventaja",
+    "mas": -0.4
+   },
+   "volumen": 0.6,
+   "duracion": 0.3
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "comentarios",
+    "palabra": "si",
+    "mas": -0.1
+   },
+   "volumen": 0.6,
+   "duracion": 0.3
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "comentarios",
+    "palabra": "no",
+    "mas": 0.15
+   },
+   "volumen": 0.55,
+   "duracion": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "peso"
+   },
+   "volumen": 0.35,
+   "duracion": 0.4
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "peso",
+    "palabra": "Más",
+    "mas": -0.1
+   },
+   "volumen": 0.35,
+   "duracion": 0.4
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "peso",
+    "palabra": "peso."
+   },
+   "volumen": 0.55,
+   "duracion": 0.7
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "peso",
+    "palabra": "cuelga"
+   },
+   "volumen": 0.5,
+   "duracion": 0.4
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "encogido"
+   },
+   "volumen": 0.35,
+   "duracion": 0.4
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "encogido",
+    "palabra": "sobran"
+   },
+   "volumen": 0.55,
+   "duracion": 0.5
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "aleje",
+    "palabra": "trampa.",
+    "mas": -0.45
+   },
+   "duracion": 0.4
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "aleje",
+    "palabra": "trampa."
+   },
+   "volumen": 0.55,
+   "duracion": 0.8
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "alto"
+   },
+   "volumen": 0.5,
+   "duracion": 0.3
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "ligero?"
+   },
+   "volumen": 0.5,
+   "duracion": 0.3
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "cierre",
+    "palabra": "técnica.",
+    "mas": -0.2
+   },
+   "volumen": 0.6,
+   "duracion": 0.3
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "aleje",
+    "palabra": "y"
+   },
+   "volumen": 0.5,
+   "duracion": 0.4
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "aleje",
+    "palabra": "y",
+    "mas": 0.2
+   },
+   "volumen": 0.5,
+   "duracion": 0.5
+  }
+ ]
+}

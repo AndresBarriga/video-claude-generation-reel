@@ -13,7 +13,7 @@ const Lejos: React.FC<{ k: number; g?: Gesto; fantasma?: boolean }> = ({ k, g, f
   <Presa x={422} y={812} c={AZ[0]} s={AZ[1]} /><Presa x={602} y={602} c={NA[0]} s={NA[1]} aro={1} /><Presa x={636} y={1346} c={RS[0]} s={RS[1]} pie /><Presa x={440} y={1346} c={RS[0]} s={RS[1]} pie />
   {fantasma && <Una k={0.83} p={P(0)} o={0.3} />}<Una k={k} p={P(t)} g={g} /></g>; };
 /** Salida sentada: mismas presas para las dos estaturas. */
-const Sentada: React.FC<{ k: number; g?: Gesto; choca?: boolean; x?: number; sube?: number }> = ({ k, g, choca, x = 540, sube = 0 }) => { const alto = k > 0.9, cy = SUELO - (alto ? 84 : 128) - 210 * sube; return <g>
+export const Sentada: React.FC<{ k: number; g?: Gesto; choca?: boolean; x?: number; sube?: number }> = ({ k, g, choca, x = 540, sube = 0 }) => { const alto = k > 0.9, cy = SUELO - (alto ? 84 : 128) - 210 * sube; return <g>
   <Presa x={x - 104} y={1150} c={AZ[0]} s={AZ[1]} /><Presa x={x + 106} y={1150} c={AZ[0]} s={AZ[1]} /><Presa x={x + 118} y={1500} c={NA[0]} s={NA[1]} pie aro={1} /><Presa x={x - 118} y={1516} c={RS[0]} s={RS[1]} pie /><Presa x={x + 20} y={912} c={AZ[0]} s={AZ[1]} />
   <Una k={k} g={g} p={{ cadera: { x: x - (alto ? 14 : 0), y: cy }, incl: alto ? -8 : 0, manoD: { x: x + (sube ? 20 : 102), y: sube ? 900 : 1138 }, manoI: { x: x - 100, y: 1138 }, pieD: { x: x + 114, y: 1484 }, pieI: { x: x - 114, y: 1500 }, codoD: 1, codoI: -1, rodD: -1, rodI: 1 }} />
   {choca && [[x + 250, 1370], [x - 262, 1390]].map(([a, b], i) => <path key={i} d={`M${a} ${b - 44} l${i ? -30 : 30} -26 M${a + (i ? -14 : 14)} ${b} h${i ? -42 : 42} M${a} ${b + 42} l${i ? -30 : 30} 24`} stroke={RO} strokeWidth={13} strokeLinecap="round" />)}</g>; };

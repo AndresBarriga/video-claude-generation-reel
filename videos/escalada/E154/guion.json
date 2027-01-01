@@ -2,7 +2,7 @@
  "id": "E154",
  "nicho": "escalada",
  "titulo": "Ser alto es hacer trampa",
- "plantilla": "Trampa",
+ "plantilla": "TrampaAlto",
  "formato": "divulgativo",
  "verificado": false,
  "forma": "choque",
@@ -71,18 +71,17 @@
   },
   {
    "tipo": "texto",
-   "visual": "cuenta",
-   "texto": "Aun así, hay más alejes que pasos encogidos. Así que sí: un poco de trampa es.",
+   "visual": "aleje",
+   "texto": "Pero llega un aleje… y se le olvida todo. Así que sí: trampa.",
    "claves": [
-    "alejes",
-    "encogidos.",
-    "sí:",
-    "trampa"
+    "aleje…",
+    "todo.",
+    "trampa."
    ],
    "cierra": [
     "L1"
    ],
-   "cambio": "pila de alejes contra pila de encogidos → sello"
+   "cambio": "del ovillo a la cruz: llega sobrado → sello TRAMPA"
   },
   {
    "tipo": "cierre",

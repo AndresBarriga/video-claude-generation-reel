@@ -28,7 +28,7 @@ F0: un alto coge sin esfuerzo una presa lejísimos; se juega el orgullo. 1. Sí.
 | 11–13 | Vale. Pero hay una parte que el alto no cuenta. | Él disimula |
 | 13–19 | Más alto suele ser más peso. Y cuelga de los mismos dedos. | Báscula; las dos manos en la misma regleta |
 | 19–24 | Y cuando el paso se encoge, a él le sobran rodillas. | Salida sentada: ella cabe, él hecho un ovillo |
-| 24–29 | Aun así, hay más alejes que pasos encogidos. Así que sí: un poco de trampa es. | Marcador de pasos; él sonríe |
+| 24–29 | Pero llega un aleje… y se le olvida todo. Así que sí: trampa. | Del ovillo a la cruz: llega sobrado, sonríe; sello TRAMPA |
 | 29–33 | ¿Tú qué prefieres: ser alto o ser ligero? Mándaselo al alto que dice que es técnica. | Vuelve al F0 |
 
 ## Las 4 preguntas
@@ -43,12 +43,14 @@ Frena: la acusación · 2.º gancho: «¿los mejores serán altísimos?» (s 11)
 - Encaja con Mermier 2000 (Claro, eres alto): la altura casi no explica el nivel general; un paso concreto, sí puede.
 
 ## Crítico
-Pendiente sobre la v2 (el del 1-ene fue sobre «Deseo concedido»): pasarlo antes del borrador.
+Hecho el 1-ene sobre la v3: nada obligatorio. Vigilar la lectura «ligero = mejor».
 
 ## Predicción (7 días)
 Skip 25–32 % · envíos ≥14/1K · comentarios por encima de Claro, eres alto (12) · seguidores 1,5–2,5/1K. Fecha: dom 24-ene.
 
 ## Decisiones de Andrés
+- 2-ene, 08:38: «un poco de trampa es… suena muy mal e irreal. Habrá que cambiar eso». OK (08:42) a: «Pero llega un aleje… y se le olvida todo. Así que sí: trampa.» Sustituye también a «hay más alejes que pasos encogidos» (dato sin fuente) y a las columnas. Voz entera de nuevo por API.
+- 1-ene, 13:31: «Están ok los dos, haz borradores y pide voz tú». Voz por API autorizada.
 - 1-ene: «alto vs bajo con otro enfoque distinto creo que funcionaría».
 - 1-ene (v1, Deseo concedido): «la creencia popular es que los altos llegan mejor a las presas y pueden hacer alejes, mira los comentarios del vídeo. Vamos a darle una vuelta y hacerlo medio polémico».
 - 1-ene, 12:57: OK al arranque A. «Algo del peso igual entra también. Igual tampoco hace falta estudio si es flojo, solo opinión. No pasa nada.»
