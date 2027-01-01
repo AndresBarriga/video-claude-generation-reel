@@ -19,12 +19,18 @@
    "abre": [
     "L1"
    ],
-   "cambio": "la cámara cae por la cuerda hasta el suelo y vuelve"
+   "cambio": "la cámara cae por la cuerda hasta el suelo y vuelve",
+   "claves": [],
+   "tipo": "gancho"
   },
   {
    "visual": "freno",
    "texto": "Esa mano es tu freno. Si la abres, te vas.",
-   "cambio": "silueta fantasma que cae"
+   "cambio": "silueta fantasma que cae",
+   "claves": [
+    "freno."
+   ],
+   "tipo": "texto"
   },
   {
    "visual": "ella",
@@ -32,7 +38,12 @@
    "abre": [
     "L2"
    ],
-   "cambio": "abre las manos y no baja; respaldo ya hecho"
+   "cambio": "abre las manos y no baja; respaldo ya hecho",
+   "claves": [
+    "mismo",
+    "dos."
+   ],
+   "tipo": "texto"
   },
   {
    "visual": "prusik",
@@ -40,7 +51,14 @@
    "cierra": [
     "L2"
    ],
-   "cambio": "se quita el «?»"
+   "cambio": "se quita el «?»",
+   "claves": [
+    "prusik:",
+    "cordino",
+    "debajo",
+    "Corto,"
+   ],
+   "tipo": "texto"
   },
   {
    "visual": "falla",
@@ -48,7 +66,12 @@
    "abre": [
     "L3"
    ],
-   "cambio": "la cámara sube por la cuerda; la cuerda resbala un palmo"
+   "cambio": "la cámara sube por la cuerda; la cuerda resbala un palmo",
+   "claves": [
+    "Atada",
+    "mordió."
+   ],
+   "tipo": "texto"
   },
   {
    "visual": "muerde",
@@ -56,7 +79,12 @@
    "cierra": [
     "L3"
    ],
-   "cambio": "3D: las vueltas se cierran"
+   "cambio": "3D: las vueltas se cierran",
+   "claves": [
+    "vuelta.",
+    "muerde."
+   ],
+   "tipo": "texto"
   },
   {
    "visual": "ahora",
@@ -64,11 +92,32 @@
    "cierra": [
     "L1"
    ],
-   "cambio": "muerde; nudo de respaldo; suelta"
+   "cambio": "muerde; nudo de respaldo; suelta",
+   "claves": [
+    "muerda,",
+    "¿Aguanta?",
+    "nudo",
+    "suelta."
+   ],
+   "tipo": "texto"
   },
   {
    "visual": "cta",
-   "texto": "Mándaselo a quien rapela contigo."
+   "texto": "Mándaselo a quien rapela contigo.",
+   "claves": [],
+   "tipo": "texto"
   }
+ ],
+ "nicho": "escalada",
+ "plantilla": "Prusik",
+ "formato": "divulgativo",
+ "verificado": false,
+ "gl": "swangle",
+ "fuentes": [
+  "Petzl, Descender en rápel",
+  "Petzl, Nudos autobloqueantes",
+  "REI, How to Rappel",
+  "Flower y Oakley, Climbing",
+  "de Bruin, Rappelling (Weber State)"
  ]
 }
