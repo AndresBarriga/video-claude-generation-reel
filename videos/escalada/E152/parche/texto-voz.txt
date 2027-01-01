@@ -1,0 +1,1 @@
+Uno de los dos se va a caer. ¿Cuál? <break time="1.2s" /> El morado. Y pesan lo mismo, en la misma presa. <break time="1.5s" /> Pruébalo calentando. Cuélgate de frente. Ahora gira la cadera. ¿Lo notas en los dedos? <break time="1.2s" /> Mándaselo a quien le echa la culpa a los dedos.

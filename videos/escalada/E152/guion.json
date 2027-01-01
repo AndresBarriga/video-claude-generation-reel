@@ -1,12 +1,12 @@
 {
  "id": "E152",
- "titulo": "Un kilo más y se suelta",
+ "titulo": "¿Cuál se cae?",
  "nicho": "escalada",
  "estado": "borrador",
- "forma": "cuenta-atras",
- "pregunta": "¿Se suelta? ¿Y qué ha cambiado, si no ha cogido peso?",
- "se_responde_s": 10,
- "envio": "quien te asegura, para que te mire la cadera",
+ "forma": "decision",
+ "pregunta": "¿Cuál de los dos se cae? ¿Y por qué él, si pesan lo mismo?",
+ "se_responde_s": 9,
+ "envio": "el amigo que siempre le echa la culpa a los dedos",
  "f0_prueba": true,
  "cola": 1,
  "fuentes": [
@@ -15,35 +15,40 @@
   "Rock Run, Technique tips: overhangs: girar la cadera la mantiene cerca de la pared."
  ],
  "bucles": {
-  "L1": "¿qué ha cambiado?",
-  "L2": "¿se suelta?",
-  "L3": "¿cómo se los quita?",
-  "L4": "¿cómo sé si me pasa a mí?"
+  "L1": "¿cuál se cae?",
+  "L2": "¿por qué él?",
+  "L3": "¿cómo se evita?",
+  "L4": "¿cómo lo noto yo?"
  },
  "escenas": [
   {
    "tipo": "gancho",
-   "visual": "abre",
-   "texto": "Un kilo más y se suelta.",
+   "visual": "cual",
+   "texto": "Uno de los dos se va a caer. ¿Cuál?",
    "claves": [
-    "kilo",
-    "suelta."
+    "caer.",
+    "¿Cuál?"
    ],
    "abre": [
-    "L2",
     "L1"
-   ]
+   ],
+   "pausa": 0.9
   },
   {
    "tipo": "texto",
-   "visual": "antes",
-   "texto": "Hace un momento eran veintiséis. No ha cogido peso. Ni ha cambiado de presa.",
+   "visual": "elmorado",
+   "texto": "El morado. Y pesan lo mismo, en la misma presa.",
    "claves": [
-    "veintiséis",
-    "peso.",
+    "morado.",
+    "mismo,",
     "presa."
    ],
-   "cambio": "rebobina; la cifra baja de 34 a 26; dos comprobaciones"
+   "abre": [
+    "L2"
+   ],
+   "cierra": [
+    "L1"
+   ]
   },
   {
    "tipo": "texto",
@@ -64,7 +69,10 @@
     "pared."
    ],
    "cierra": [
-    "L1"
+    "L2"
+   ],
+   "abre": [
+    "L3"
    ]
   },
   {
@@ -86,12 +94,6 @@
     "seis.",
     "suelta."
    ],
-   "cierra": [
-    "L2"
-   ],
-   "abre": [
-    "L3"
-   ],
    "pausa": 0.5
   },
   {
@@ -103,35 +105,36 @@
     "Veintiséis.",
     "Diez"
    ],
+   "cambio": "la cifra baja de 34 a 26",
    "cierra": [
     "L3"
    ],
    "abre": [
     "L4"
-   ],
-   "cambio": "la cifra baja de 34 a 26"
+   ]
   },
   {
    "tipo": "texto",
-   "visual": "hueco",
-   "texto": "¿Y tú? Que te miren el hueco entre la cadera y la pared. Si se abre, que te griten: ¡cadera!",
+   "visual": "prueba",
+   "texto": "Pruébalo calentando. Cuélgate de frente. Ahora gira la cadera. ¿Lo notas en los dedos?",
    "claves": [
-    "hueco",
-    "abre,",
-    "¡cadera!"
+    "Pruébalo",
+    "frente.",
+    "gira",
+    "dedos?"
    ],
    "cierra": [
     "L4"
    ],
-   "cambio": "el hueco se abre; grito y giro",
-   "pausa": 1.0
+   "cambio": "de frente → girada; de cuerpo entero a la mano"
   },
   {
    "tipo": "cierre",
-   "visual": "cierre",
-   "texto": "Mándaselo a quien te asegura.",
+   "visual": "culpa",
+   "texto": "Mándaselo a quien le echa la culpa a los dedos.",
    "claves": [
-    "asegura."
+    "culpa",
+    "dedos."
    ]
   }
  ],

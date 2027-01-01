@@ -32,11 +32,15 @@ export const Palanca: React.FC<P> = ({ pal, d }) => {
       <g strokeLinecap="round"><path d={`M${p.cad.x + 10} ${yc} H${h.x + 14}`} stroke={T} strokeWidth={28} /><path d={`M${p.cad.x + 10} ${yc} H${h.x + 14}`} stroke={col} strokeWidth={15} />{[p.cad.x + 10, h.x + 14].map((x) => <path key={x} d={`M${x} ${yc - 26} v52`} stroke={T} strokeWidth={20} />)}</g></Cam>
     <Pill t={r > 0.5 ? "LEJOS" : "CERCA"} x={540} y={1450} k={r > 0.5 ? pop(f, k + 7) : pop(f, (pal("pegada") ?? 30) - 2)} f={col} tam={92} />
   </AbsoluteFill>; };
+/** La caída desde que se sueltan las manos (g = fotogramas): vuela medio metro y la cuerda le para. */
+export const caer = (g: number) => {
+  const c0 = agarrado(0.5).cad, fin = { x: -235, y: 205 }, caida = tr(g, 0, 15), y = g < 15 ? cae(g, 0, 15, c0.y, fin.y + 46) : fin.y + 46 * Math.exp(-(g - 15) / 7) * Math.cos((g - 15) / 3.2), x = mix(c0.x, fin.x, sv(tr(g, 3, 24))) + 26 * Math.exp(-Math.max(0, g - 22) / 22) * Math.sin(Math.max(0, g - 22) / 9);
+  return { p: g < 6 ? mezclaPos(agarrado(0.5, { ag: 0.4 }), aire({ x, y }), sv(g / 6)) : mezclaPos(aire({ x, y }), colgado({ x, y }), sv(tr(g, 14, 30))), x, y, caida };
+};
 /** Pasa del límite: las manos se abren y la cuerda le para medio metro más abajo. */
 export const Suelta: React.FC<P> = ({ pal, d }) => {
   const f = useCurrentFrame(), k36 = pal("seis.") ?? 40, ks = k36 + 10, kl = pal("más") ?? 12, t = 0.15 * sv(tr(f, kl, k36 - 10)) + 0.85 * sv(tr(f, k36 - 2, k36 + 8)), di = mix(dist(34), 0.5, t), base = agarrado(di, { ag: 0.8 - 0.25 * t, ab: 0.6 + t, v: tiembla(f, 2 + 2 * t) });
-  const g = f - ks, c0 = agarrado(0.5).cad, fin = { x: -235, y: 205 }, caida = tr(g, 0, 15), y = g < 15 ? cae(g, 0, 15, c0.y, fin.y + 46) : fin.y + 46 * Math.exp(-(g - 15) / 7) * Math.cos((g - 15) / 3.2), x = mix(c0.x, fin.x, sv(tr(g, 3, 24))) + 26 * Math.exp(-Math.max(0, g - 22) / 22) * Math.sin(Math.max(0, g - 22) / 9);
-  const p = g <= 0 ? base : g < 6 ? mezclaPos(agarrado(0.5, { ag: 0.4 }), aire({ x, y }), sv(g / 6)) : mezclaPos(aire({ x, y }), colgado({ x, y }), sv(tr(g, 14, 30)));
+  const g = f - ks, { p: pc, x, y, caida } = caer(g), p = g <= 0 ? base : pc;
   const v = entre(CUERPO, { x: -300, y: 20, z: 1.12 }, sv(tr(g, -2, 16)));
   return <AbsoluteFill><Plano v={v} s={g > 13 && g < 22 ? 9 * (1 - (g - 13) / 9) : 0}>{g > 0 && <Estela x={x} y={y - 100} v={caida * (1 - tr(g, 13, 17))} z={v.z} />}<Cordada p={p} g={g > 0 && g < 26 ? "miedo" : g > 25 ? "alivio" : "esfuerzo"} r={g > 20 ? 0.5 : 1} tensa={sv(tr(g, 9, 15))} cae={caida * (1 - tr(g, 15, 22)) * 0.7} />{g < 0 && <><Hueco d={di} c={RO} z={v.z} /><Tira kg={tiron(di)} z={v.z} /></>}</Plano>
     <Medidor kg={g > 0 ? 36.4 : tiron(di)} top={1240} datos o={1 - tr(g, 8, 16)} late={g < 0 ? Math.sin(f * 1.4) * t : 0} />

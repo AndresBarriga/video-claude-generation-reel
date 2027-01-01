@@ -6,12 +6,14 @@ import { fuenteTitulo } from "../../tema";
 import { mix, sv, tr } from "../Altos/piezas";
 import { Cam, entre, Pill, pop, Titulo, type Vista } from "../Sexta/comun";
 import { T } from "../Sexta/mundo";
-import { agarrado, dist, LAR, tiron, W } from "./fisica";
+import { agarrado, colgado, dist, LAR, mezclaPos, tiron, W } from "./fisica";
 import { Medidor } from "./Hud";
 import { Cordada, Fondo, Roca, Suelo, Tira, VE, AM, RO } from "./Mundo";
 export const CERCANO: Vista = { x: -400, y: -415, z: 2.05 }, CUERPO: Vista = { x: -330, y: -205, z: 1.28 };
 export const tiembla = (f: number, a: number) => (Math.sin(f * 2.1) + 0.6 * Math.sin(f * 3.7)) * a;
 export const Plano: React.FC<{ v: Vista; s?: number; children?: React.ReactNode }> = ({ v, s = 0, children }) => { const f = useCurrentFrame(); return <Cam v={v} s={s} f={f}><Fondo px={(v.x + 330) * 0.3} /><Roca /><Suelo />{children}</Cam>; };
+/** Rayas y flechas de rebobinado durante los primeros `n` fotogramas. */
+export const Rebobina: React.FC<{ f: number; n: number }> = ({ f, n }) => f >= n ? null : <><AbsoluteFill style={{ background: `repeating-linear-gradient(0deg, rgba(255,255,255,.2) 0 5px, transparent 5px ${30 + (f % 3) * 9}px)` }} /><svg viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}><g transform={`translate(${590 - (f % 8) * 3} 620)`} fill="#fff" stroke={T} strokeWidth={14} strokeLinejoin="round" paintOrder="stroke"><path d="M0 -64 V64 L-92 0 Z M100 -64 V64 L8 0 Z" /></g></svg></>;
 /** F0 y final del vídeo: el mismo cuadro. */
 export const Limite: React.FC<{ f: number; v?: Vista }> = ({ f, v = CERCANO }) => { const kg = 34 + 0.35 * sv(f / 40), ab = Math.abs(Math.sin(f / 5)) * 0.9 + 0.3; return <>
   <Plano v={v} s={1.5}><Cordada p={agarrado(dist(kg), { ag: 0.82 - 0.1 * ab, ab, v: tiembla(f, 2.2) })} g="esfuerzo" r={1} /><Tira kg={34} z={v.z} />{[0, 1, 2, 3, 4].map((i) => { const u = ((f + i * 7) % 34) / 34, o = W(LAR - 0.03, 0.02); return <path key={i} d="M-6 -4 L5 -7 L8 3 L-2 7 Z" fill={i % 2 ? "#fff" : "#E0A870"} transform={`translate(${o.x - 4 + (i - 2) * 7 * (1 + u)} ${o.y + 14 + 420 * u * u}) rotate(${u * 300 + i * 60}) scale(${0.9 - 0.1 * i})`} opacity={1 - u} />; })}</Plano><Medidor kg={34} late={Math.sin(f * 1.3) * 0.8} /></>; };
@@ -30,8 +32,8 @@ export const Antes: React.FC<P> = ({ pal }) => {
   </AbsoluteFill>; };
 /** La repetición, entera y sin señalar nada: se ve el cuerpo completo mientras el número sube. */
 export const Otra: React.FC<P> = ({ d, pal }) => {
-  const f = useCurrentFrame(), t = tr(f, 16, d - 8), q = sv(t), kq = pal("¿Qué") ?? 40, di = mix(dist(26), dist(34), q), kg = tiron(di);
-  return <AbsoluteFill><Plano v={entre({ x: -385, y: -385, z: 1.7 }, CUERPO, sv(tr(f, 0, 14)))}><Cordada p={agarrado(di, { ag: 1 - 0.2 * q, ab: q * 0.6, v: tiembla(f, 2 * q) })} g={q > 0.5 ? "esfuerzo" : "normal"} r={q} /><Tira kg={kg} z={1.28} /></Plano>
-    <Medidor kg={kg} top={1290} lim={false} late={kg > 33 ? Math.sin(f * 1.3) * 0.6 : 0} /><Pill t="¿QUÉ HA CAMBIADO?" x={540} y={1165} k={pop(f, kq - 2)} c={T} f={AM} tam={64} />
+  const f = useCurrentFrame(), t = tr(f, 16, d - 8), q = sv(t), kq = pal("¿Qué") ?? 40, di = mix(dist(26), dist(34), q), kg = tiron(di), vu = sv(tr(f, 0, 12));
+  return <AbsoluteFill><Plano v={CUERPO}><Cordada tensa={1 - vu} p={vu < 1 ? mezclaPos(colgado({ x: -235, y: 205 }), agarrado(di), vu) : agarrado(di, { ag: 1 - 0.2 * q, ab: q * 0.6, v: tiembla(f, 2 * q) })} g={q > 0.5 ? "esfuerzo" : "normal"} r={q} />{vu >= 1 && <Tira kg={kg} z={1.28} />}</Plano>
+    <Rebobina f={f} n={13} /><Medidor kg={kg} top={1290} lim={false} o={tr(f, 6, 14)} late={kg > 33 ? Math.sin(f * 1.3) * 0.6 : 0} /><Pill t="¿QUÉ HA CAMBIADO?" x={540} y={1165} k={pop(f, kq - 2)} c={T} f={AM} tam={64} />
   </AbsoluteFill>; };
 export { RO };
