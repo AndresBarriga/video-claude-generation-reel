@@ -120,3 +120,4 @@ _Desde 21-dic: cada nota obligatoria lleva al final «→ aplicada» o «→ ign
 | 2027-01-01 | E152 Un kilo más y se suelta | final (revisor) | — | «Mándaselo» no salía escrito (obligatorio); el medidor llegaba a 35 sin soltarse — aplicado |
 | 2027-01-01 | E154 Ser alto es hacer trampa | guion v3 | F0 solo él cómodo: la trampa se entiende al s 3 | ninguna obligatoria; vigilar lectura «ligero = mejor» y pilas-podio |
 | 2027-01-02 | Aguanta un coche (E155) | propuesta v1 | la causa (tela fundiéndose) se veía en el s 3 | «cinta» ambigua con la exprés; maniobra sin «sin desatarte» ni quitar peso |
+| 2027-01-02 | Te la quieres llevar (E155) | guion v3 | F0: la mano no parece querer quitarla | (oblig.) sacar la cuerda de la exprés; segundo maillón antes de seguir bajando |
