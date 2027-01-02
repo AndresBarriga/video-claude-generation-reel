@@ -1,6 +1,7 @@
 # E155 · Te la quieres llevar (bajarte a mitad de vía dejando un maillón)
 
-**Estado (2-ene): Andrés elige el arranque A (09:28) y pide meter por qué se la quiere llevar y recomendar llevar maillones. Guion v5; falta su OK al texto (puerta 1).** Hoja: `arranques.png`. Primer enfoque (una cinta de tela que aguanta un coche y se funde), descartado por Andrés: `arranques-tela-descartado.png`.
+**Estado: arranque A y guion v5 con OK de Andrés; en borrador sin voz.** Hoja: `arranques.png`. Primer enfoque (cinta de tela), descartado: `arranques-tela-descartado.png`.
+OK de Andrés (puerta 1): 2027-01-02 09:35 («ok», a la pregunta de si daba el OK al texto y si se subía; en el mismo mensaje se le pidió confirmar los pasos 2 a 6)
 
 ## Opinión
 Sí. Es la maniobra que pidió Andrés, contada como acertijo: cuelgas de la exprés que te quieres llevar. Riesgo: los procedimientos reparten poco (T3); a favor, Cómo chapar es de los más guardados (15,9/1K).
