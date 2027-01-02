@@ -9,7 +9,7 @@ import { mezclaCam, Sello, T } from "../Tornillo/comun";
 import { Escena } from "../Tornillo/Escena";
 import { Canon, CER, Chorro, DUDA, Ivo, MED, Toma, ULT } from "./comun";
 export const Haces: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), w = (x: string, y: number) => pal(x) ?? y, no = w("No", 26), a = w("Si", 58) - 4, bu = w("buena.", 142), b = w("avisa", 160) - 6;
+  const f = useCurrentFrame(), w = (x: string, y: number) => pal(x) ?? y, no = w("No", 26), a = w("Si", 58) - 4, bu = w("buena.", 142), b = w("avisa", 160) - 2;
   if (f < a) { const c = mezclaCam(MED(7.2, -1.1), MED(6.8, -1.0), sv(tr(f, 0, a))), s = sv(tr(f, no - 2, no + 12)), q = proy([-0.1, -0.1, 0], c); return <Toma o={{ cam: c, roca: {}, ...DUDA, cinta: true, pend: 6 * s * Math.sin((f - no) / 4) * Math.exp(-(f - no) / 16) * (f > no ? 1 : 0) }}><Chorro c={c} o={0.75} /><Ivo c={c} cara={f < no ? "duda" : "miedo"} mano={[-0.62 + 0.32 * s, -2.75 - 1.45 * s]} /><Sello x={q.x + 150} y={q.y - 30} k={tr(f, no + 2, no + 10)} s={0.95} /></Toma>; }
   if (f < b) { const t = tr(f, a + 2, bu - 6), c = mezclaCam(cam(18, 23, [-2.7, -5.9, 0]), cam(18, 21, [-2.7, -14.9, 0]), sv(tr(f, a + 6, bu))), q = proy([-0.1, ULT, 0], c); return <Toma o={{ cam: c, roca: {}, ...DUDA }} d={-120 - 200 * t}><Ivo c={c} D={Math.min(1.999, 2 * t)} cara={f < bu - 10 ? "duda" : "chulo"} mira={[-0.6, ULT]} ultima baja /><Sello x={q.x + 150} y={q.y + 20} k={tr(f, bu - 2, bu + 7)} ok s={0.95} /></Toma>; }
   const k = rebote(tr(f, b, b + 10)), m = tr(f, b + 16, b + 23), c = CER(38, 2.5, [-0.15, -0.15, 0]), dY = 500 * (1 - k);
