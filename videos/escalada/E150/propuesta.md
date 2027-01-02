@@ -28,19 +28,18 @@ Los 4 fallos (A): retraso no · confusión no (sin «rápel» ni «prusik» en l
 Quién, haciendo qué y qué se juega: un escalador colgado de la cuerda ve un lío debajo de su mano de freno; si la suelta, se cae.
 1. ¿Persona con algo en juego? **Sí.** 2. ¿1.ª frase corta con algo en juego? **Sí:** es una orden. 3. ¿Lo entiende en 1 s quien no escala? **Sí.** 4. ¿F0 ya criticado sin cambiar? **No.**
 
-## Guion v2 (~45 s) · momentos clave en `clave.png`
-**Idea de animación: la cámara sigue la cuerda y no corta casi nunca.** Baja por ella hasta el suelo, vuelve a la mano, pasa a ella, sube a la reunión y baja otra vez. Personas en 2D; **3D solo en las vueltas del cordino**.
-
-| Escena | s | Voz | Pantalla |
-|---|---|---|---|
-| gancho | 0–4 | No sueltes esa mano. Tienes un nudo debajo. | los dedos se abren y se cierran de golpe; la cámara cae por la cuerda, pasa el lío, llega al suelo y vuelve |
-| freno | 4–8 | Esa mano es tu freno. Si la abres, te vas. | rótulo «aparato de tubo»; una silueta suya cae y se corta antes del suelo |
-| ella | 8–14 | Ella tiene el mismo nudo. Y suelta las dos. ¿Qué lleva que tú no? | abre las manos y no baja; «?» sobre el cordino, nudo de respaldo ya hecho y a la vista |
-| prusik | 14–20 | Un prusik: un cordino enrollado a la cuerda, debajo del aparato. Corto, que no lo toque. | se quita el «?»; «PRUSIK · nudo machard» |
-| falla | 20–26 | Pero antes de bajar lo probó. Atada a la pared, aflojó la mano… y no mordió. | la cámara sube por la cuerda; cabo de anclaje puesto; la mano sigue en la cuerda, que resbala un palmo. Silencio corto |
-| muerde | 26–33 | Le faltaba una vuelta. La añade y prueba otra vez. Cada vuelta aprieta la cuerda… y muerde. | 3D muy cerca: una vuelta más, se cierran y la cuerda se para |
-| ahora | 33–43 | A media pared, igual: deja que muerda, sin soltar todavía. ¿Aguanta? Haz un nudo en la cuerda, por debajo, como ella. Ahora sí: suelta. | muerde, nudo de respaldo ~30 cm por debajo; con las dos manos deshace el lío |
-| cta | 43–45 | Mándaselo a quien rapela contigo. | ella deshace el respaldo y sigue; vuelve él, con el lío: enlaza con el F0 |
+## Guion v3 (borrador 2, ~41 s) · arranque con selfi
+| Escena | Voz | Cambio en pantalla |
+|---|---|---|
+| gancho | Nadie está sujetando su cuerda. Ni ella. | la foto; la cámara cae hasta el suelo |
+| freno | Si lo haces tú, te caes. Esa mano de abajo es tu freno. | la silueta cae; los dedos se cierran de golpe |
+| lio | Y un día vas a necesitar las dos: se te lía la cuerda a media pared. | la cuerda se lía |
+| duda | ¿Qué lleva ella? | vuelve el selfi, zoom al «?» |
+| prusik | Un prusik: un cordino enrollado a la cuerda, debajo del aparato. Corto, que no lo toque. | se quita el «?» |
+| falla | Pero antes de bajar lo probó. Atada a la pared, aflojó la mano… y no mordió. | la cámara sube por la cuerda; la cuerda resbala un palmo |
+| muerde | Le faltaba una vuelta. La añade y prueba otra vez. Cada vuelta aprieta la cuerda… y muerde. | 3D: las vueltas se cierran |
+| ahora | A media pared, igual: deja que muerda, sin soltar todavía. ¿Aguanta? Haz un nudo en la cuerda, por debajo. Ahora sí: suelta. | muerde; la otra mano aprieta el nudo; suelta y deshace el lío |
+| cta | Mándaselo a quien rapela contigo. |  |
 
 ## Las 4 preguntas
 1. **Qué frena el dedo:** la mano que va a soltarse con el suelo lejos. 2. **Segundo gancho:** s 9, «y suelta las dos». 3. **Qué retiene:** qué tapa el «?» (s 14), por qué no mordió (s 24) y cuándo se puede soltar (s 42). 4. **Qué sabe ya la gente:** «ponte un prusik»; no suele saber cómo comprobarlo.
@@ -68,12 +67,13 @@ Skip 29–35 % (¿Llega tu cuerda? hizo 21,6 %, pero con un caso real en directo
 - 1-ene 12:58: «Ok» al guion v2, a construir el borrador sin voz y a subir los commits. Sin objeción al rótulo «PRUSIK · nudo machard» ni al vie 22-ene, que se le dijeron como opción por defecto.
 - 1-ene 14:04 (voz), al ver el borrador 1: el vídeo es útil, y lo del prusik y lo de no soltar la mano también, pero **el arranque le parece flojo porque muchos vídeos han empezado así**; pide darle una vuelta. Tres arranques nuevos en `arranques-2.png`: 1 el bocadillo (recomendado), 2 tus dos manos, 3 menos mal que lo probó. Pendiente de que elija.
 - 2-ene 08:41: «Nadie se come un bocadillo a esa altura. Me gusta ese tipo de arranque pero no con bocadillo». Sigue la idea (ella sin manos y tranquila), con una acción creíble: `arranques-3.png` (1 selfi, recomendado; 2 deshace el lío; 3 saluda). Pendiente de que elija.
+- 2-ene 08:47: el selfi es gracioso y mola; el lío es más real; no sabe cuál tendrá más gancho. 09:25: «Sí» a abrir con el selfi y poner el lío después.
+- 2-ene 09:59: «el 2D haz 2D mejorado». Aplicado: granito con relieve, luz de tarde, sombra en la pared, figura con volumen de Cuarenta y cinco grados (misma cara y proporciones) y casco. El 3D de manos y cordino, igual.
 
 OK de Andrés (puerta 1): 2027-01-01
 
 ## Contexto para quien produzca
-- **Borrador 1 sin voz (1-ene), 40 s, a la espera de Andrés.** Escenas en `src/historias/Prusik/`: `cordino3d.ts` (cuerda doble, cordino, aparato, mano y nudo en 3D), `Picado.tsx` (mirar al vacío), `mundo.tsx` y `gente.tsx` (2D), `Esc1.tsx` y `Esc2.tsx`. Render completo: ~13 min.
-- Diferencias con el guion: al final ella deshace el lío, pero **no se la ve deshacer el nudo de respaldo** ni seguir bajando; el nudo de respaldo se aprieta solo en el primer plano. El 3D incluye también la mano y el aparato, no solo las vueltas.
+- **Borrador 2 sin voz (2-ene), 41 s, a la espera de Andrés.** Escenas en `src/historias/Prusik/` (`Arranques2.tsx` tiene el móvil del selfi; `Textura.tsx` genera `public/piezas/rapel-roca.jpg`). Arreglado del borrador 1: la otra mano aprieta el nudo, se ve quitar el respaldo y seguir, y la cámara gira en el tramo que estaba parado. La forma es ahora `choque`. Render completo: ~15 min.
 - Falta: OK de Andrés al borrador, voz de Danny, `revisor` y que alguien que rapele revise la maniobra.
 - Leer `docs/conocimiento/rapel-prusik.md`. Piezas en `src/historias/Prusik/dibujo.tsx` (`Rapelador`, `Vueltas`, `Lio`, `Puño`); los bocetos no son escenas finales.
 - El porqué (las vueltas que aprietan) llega en el s 26–33 de 45 y el «ahora sí» en el s 42. Que falle por falta de vueltas sale de REI: «si resbala, añade una vuelta». La v2 no ha pasado por el crítico.
