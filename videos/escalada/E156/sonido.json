@@ -1,0 +1,359 @@
+{
+ "bajoVoz": 0.35,
+ "efectos": [
+  {
+   "nombre": "musica",
+   "inicio": {
+    "escena": 0
+   },
+   "volumen": 0.1,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.1
+   ]
+  },
+  {
+   "nombre": "viento",
+   "inicio": {
+    "escena": 0
+   },
+   "fin": {
+    "escena": "atras",
+    "final": true
+   },
+   "volumen": 0.28,
+   "bucle": true,
+   "fundido": [
+    0.05,
+    0.1
+   ]
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": 0,
+    "mas": 0.03
+   },
+   "duracion": 0.6,
+   "volumen": 0.7
+  },
+  {
+   "nombre": "crujido",
+   "inicio": {
+    "escena": "palmo"
+   },
+   "fin": {
+    "escena": "palmo",
+    "palabra": "queda"
+   },
+   "volumen": 0.45,
+   "bucle": true,
+   "fundido": [
+    0.2,
+    0.05
+   ]
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "palmo",
+    "palabra": "queda",
+    "mas": -0.1
+   },
+   "duracion": 0.5,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "palmo",
+    "palabra": "palmo.",
+    "mas": 0.72
+   },
+   "duracion": 0.7,
+   "volumen": 0.8
+  },
+  {
+   "nombre": "pajaros",
+   "inicio": {
+    "escena": "parado"
+   },
+   "fin": {
+    "escena": "parado",
+    "final": true
+   },
+   "volumen": 0.3,
+   "bucle": true,
+   "fundido": [
+    0.1,
+    0.2
+   ]
+  },
+  {
+   "nombre": "cable",
+   "inicio": {
+    "escena": "parado",
+    "palabra": "mucho"
+   },
+   "fin": {
+    "escena": "parado",
+    "palabra": "sale."
+   },
+   "volumen": 0.35,
+   "bucle": true,
+   "fundido": [
+    0.1,
+    0.1
+   ]
+  },
+  {
+   "nombre": "bisagra",
+   "inicio": {
+    "escena": "parado",
+    "palabra": "Primero,"
+   },
+   "duracion": 0.8,
+   "volumen": 0.35
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "parado",
+    "palabra": "atrás.",
+    "mas": 0.3
+   },
+   "duracion": 0.7,
+   "volumen": 0.7
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "sincro"
+   },
+   "duracion": 0.5,
+   "volumen": 0.4
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "sincro",
+    "palabra": "cadera"
+   },
+   "duracion": 0.3,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "clic",
+   "inicio": {
+    "escena": "sincro",
+    "palabra": "columpio."
+   },
+   "duracion": 0.3,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "pies",
+    "palabra": "alto",
+    "mas": -0.05
+   },
+   "duracion": 0.4,
+   "volumen": 0.8
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "dos",
+    "palabra": "cadera"
+   },
+   "duracion": 0.5,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "tres",
+    "palabra": "cadera"
+   },
+   "duracion": 0.5,
+   "volumen": 0.7
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "tres",
+    "palabra": "empuja"
+   },
+   "duracion": 0.6,
+   "volumen": 0.55
+  },
+  {
+   "nombre": "crujido",
+   "inicio": {
+    "escena": "rebota"
+   },
+   "fin": {
+    "escena": "rebota",
+    "final": true
+   },
+   "volumen": 0.5,
+   "bucle": true,
+   "fundido": [
+    0.1,
+    0.1
+   ]
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "rebota",
+    "palabra": "sola"
+   },
+   "duracion": 0.3,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "rebota",
+    "palabra": "rebotar"
+   },
+   "duracion": 0.3,
+   "volumen": 0.6
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "rebota",
+    "palabra": "cansa."
+   },
+   "duracion": 0.3,
+   "volumen": 0.7
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "flota"
+   },
+   "duracion": 0.35,
+   "volumen": 0.7,
+   "ignoraSilencio": true
+  },
+  {
+   "silencio": true,
+   "inicio": {
+    "escena": "flota",
+    "mas": 0.3
+   },
+   "duracion": 3.6
+  },
+  {
+   "nombre": "latido",
+   "inicio": {
+    "escena": "flota",
+    "mas": 0.6
+   },
+   "fin": {
+    "escena": "flota",
+    "palabra": "mano."
+   },
+   "volumen": 0.55,
+   "bucle": true,
+   "fundido": [
+    0.3,
+    0.1
+   ],
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "flota",
+    "palabra": "mano.",
+    "mas": 0.27
+   },
+   "duracion": 0.6,
+   "volumen": 0.9,
+   "ignoraSilencio": true
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "fallos",
+    "palabra": "Antes,"
+   },
+   "duracion": 0.4,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "fallos",
+    "palabra": "Antes,",
+    "mas": 1.0
+   },
+   "duracion": 0.5,
+   "volumen": 0.6
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "fallos",
+    "palabra": "Después,"
+   },
+   "duracion": 0.4,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "fallos",
+    "palabra": "Después,",
+    "mas": 1.1
+   },
+   "duracion": 0.6,
+   "volumen": 0.7
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "ahora",
+    "palabra": "él."
+   },
+   "duracion": 0.5,
+   "volumen": 0.5
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "ahora",
+    "palabra": "él.",
+    "mas": 0.75
+   },
+   "duracion": 0.5,
+   "volumen": 0.7
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "ahora",
+    "palabra": "él.",
+    "mas": 1.43
+   },
+   "duracion": 0.6,
+   "volumen": 0.9
+  },
+  {
+   "nombre": "zas",
+   "inicio": {
+    "escena": "cierre",
+    "mas": -0.4,
+    "final": true
+   },
+   "duracion": 0.4,
+   "volumen": 0.5
+  }
+ ]
+}

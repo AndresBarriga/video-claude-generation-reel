@@ -7,13 +7,13 @@ import type { Gesto } from "../Giro/Espalda";
 import { col as mezclaCol } from "../Tablero/comun";
 import { CHAPAS, LAR, MOS, SUELO, W } from "./fisica";
 export const RO = "#FF4D3D", VE = "#35C97A", AM = "#FFC83D";
-const pt = (s: number, n = 0) => { const p = W(s, n); return `${p.x.toFixed(1)} ${p.y.toFixed(1)}`; };
-const poli = (l: [number, number][]) => l.map(([s, n], i) => `${i ? "L" : "M"}${pt(s, n)}`).join(" ");
+export const pt = (s: number, n = 0) => { const p = W(s, n); return `${p.x.toFixed(1)} ${p.y.toFixed(1)}`; };
+export const poli = (l: [number, number][]) => l.map(([s, n], i) => `${i ? "L" : "M"}${pt(s, n)}`).join(" ");
 // borde de la roca: irregular, pero a ras de la pared donde apoyan manos y pies
-const BORDE: [number, number][] = [[-5.4, -0.1], [-4.6, 0.05], [-3.9, -0.03], [-3.1, 0.06], [-2.5, -0.02], [-1.7, 0.05], [-1.1, -0.03], [-0.6, 0.01], [-0.2, 0], [0.5, 0], [0.9, -0.03], [1.3, 0.01], [1.6, 0], [2, -0.01], [2.4, 0.06], [3, -0.02], [3.7, 0.09], [4.4, 0], [5.2, 0.1], [7, 0], [9, 0.05]];
+export const BORDE: [number, number][] = [[-5.4, -0.1], [-4.6, 0.05], [-3.9, -0.03], [-3.1, 0.06], [-2.5, -0.02], [-1.7, 0.05], [-1.1, -0.03], [-0.6, 0.01], [-0.2, 0], [0.5, 0], [0.9, -0.03], [1.3, 0.01], [1.6, 0], [2, -0.01], [2.4, 0.06], [3, -0.02], [3.7, 0.09], [4.4, 0], [5.2, 0.1], [7, 0], [9, 0.05]];
 /** Canto natural donde apoya una mano o un pie. */
-const Canto: React.FC<{ s: number; g?: number }> = ({ s, g = 1 }) => { const p = W(s); return <g transform={`translate(${p.x} ${p.y}) rotate(-30) scale(${g})`}><path d="M10 -12 L-20 -9 Q-30 -5 -26 2 L-12 9 L12 24 Z" fill="#E9BE8C" /><path d="M-27 1 L-12 9 L12 24 L12 12 L-8 2 Z" fill="#8E5B38" /><path d="M-19 -9 L6 -12" stroke="#FFF3E0" strokeWidth={5} strokeLinecap="round" opacity={0.9} /></g>; };
-const Chapa: React.FC<{ s: number }> = ({ s }) => { const p = W(s), m = MOS(s); return <g><path d={`M${p.x + 6} ${p.y - 12} l-16 6 l-2 18 l12 2 Z`} fill="#A9B4C0" stroke="#5B6878" strokeWidth={3} /><g transform={`translate(${m.x} ${m.y})`}><ellipse cy={-62} rx={8} ry={16} fill="none" stroke="#DDE4EB" strokeWidth={5} /><rect x={-6} y={-54} width={13} height={34} rx={4} fill="#7A55D6" /><path d="M0 -24 q11 0 10 13 q-1 18 -10 18 q-9 0 -10 -18 q-1 -13 10 -13 Z" fill="none" stroke="#98A4B2" strokeWidth={7} /><path d="M0 -24 q11 0 10 13 q-1 18 -10 18 q-9 0 -10 -18 q-1 -13 10 -13 Z" fill="none" stroke="#EEF2F6" strokeWidth={3.5} /></g></g>; };
+export const Canto: React.FC<{ s: number; g?: number }> = ({ s, g = 1 }) => { const p = W(s); return <g transform={`translate(${p.x} ${p.y}) rotate(-30) scale(${g})`}><path d="M10 -12 L-20 -9 Q-30 -5 -26 2 L-12 9 L12 24 Z" fill="#E9BE8C" /><path d="M-27 1 L-12 9 L12 24 L12 12 L-8 2 Z" fill="#8E5B38" /><path d="M-19 -9 L6 -12" stroke="#FFF3E0" strokeWidth={5} strokeLinecap="round" opacity={0.9} /></g>; };
+export const Chapa: React.FC<{ s: number }> = ({ s }) => { const p = W(s), m = MOS(s); return <g><path d={`M${p.x + 6} ${p.y - 12} l-16 6 l-2 18 l12 2 Z`} fill="#A9B4C0" stroke="#5B6878" strokeWidth={3} /><g transform={`translate(${m.x} ${m.y})`}><ellipse cy={-62} rx={8} ry={16} fill="none" stroke="#DDE4EB" strokeWidth={5} /><rect x={-6} y={-54} width={13} height={34} rx={4} fill="#7A55D6" /><path d="M0 -24 q11 0 10 13 q-1 18 -10 18 q-9 0 -10 -18 q-1 -13 10 -13 Z" fill="none" stroke="#98A4B2" strokeWidth={7} /><path d="M0 -24 q11 0 10 13 q-1 18 -10 18 q-9 0 -10 -18 q-1 -13 10 -13 Z" fill="none" stroke="#EEF2F6" strokeWidth={3.5} /></g></g>; };
 export const Fondo: React.FC<{ px?: number }> = ({ px = 0 }) => <g>
   <defs><linearGradient id="pl-c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#4F8FC6" /><stop offset=".55" stopColor="#A9D3E4" /><stop offset="1" stopColor="#FBE3BE" /></linearGradient></defs>
   <rect x={-6000} y={-4200} width={12000} height={5400} fill="url(#pl-c)" /><rect x={-6000} y={1190} width={12000} height={3000} fill="#8FB58A" />
@@ -24,7 +24,7 @@ export const Fondo: React.FC<{ px?: number }> = ({ px = 0 }) => <g>
   {[-2300, -1980, -1500, -1290, -900, -690].map((x, i) => <g key={x} transform={`translate(${x} ${1310 + (i % 3) * 40}) scale(${0.8 + (i % 3) * 0.25})`}><path d="M0 -190 L58 -70 H32 L74 10 H-74 L-32 -70 H-58 Z" fill="#2F5E52" /><path d="M0 -190 L-58 -70 H-32 L-74 10 H-20 Z" fill="#3D7464" /></g>)}
 </g>;
 /** `k` = talla de quien escala: su canto de mano queda a su altura (ella es más baja). */
-export const Roca: React.FC<{ k?: number }> = ({ k = 1 }) => <g>
+export const Roca: React.FC<{ k?: number; /** E156: altura (m) de la presa siguiente */ meta?: number }> = ({ k = 1, meta = LAR + 0.75 }) => <g>
   <path d={`${poli(BORDE)} L9000 -4000 L9000 4000 Z`} fill="#C98B57" />
   <path d={`${poli(BORDE)} ${poli([...BORDE].reverse().map(([s, n], i) => [s, n - 0.17 - (i % 3) * 0.05] as [number, number])).replace("M", "L")} Z`} fill="#E0A870" />
   {[[-3.4, 0.5], [-1.4, 0.7], [0.55, 0.6], [2.6, 0.8], [4.6, 0.6]].map(([s, h], i) => <path key={i} d={poli([[s, -0.24], [s + h * 0.5, -0.9], [s + h, -1.15], [s + h * 0.7, -1.9], [s - 0.1, -1.6], [s - 0.25, -0.7]]) + " Z"} fill={i % 2 ? "#B87845" : "#D69A64"} opacity={0.75} />)}
@@ -33,15 +33,15 @@ export const Roca: React.FC<{ k?: number }> = ({ k = 1 }) => <g>
   {/* chorreras grises */}
   {[1.5, 2.7, -1.2].map((s, i) => <path key={i} d={poli([[s + 0.9, -0.3], [s + 0.3, -0.42], [s - 0.5, -0.36]])} stroke="#9AA3A8" strokeWidth={26} opacity={0.45} fill="none" strokeLinecap="round" strokeLinejoin="round" />)}
   {/* magnesio donde se agarra */}
-  {[[LAR * k, 0.9], [LAR + 0.75, 0.6], [0.86, 0.5]].map(([s, o], i) => { const p = W(s, -0.07); return <ellipse key={i} cx={p.x} cy={p.y} rx={40} ry={24} fill="#fff" opacity={0.45 * o} />; })}
-  <Canto s={LAR * k} g={1.5} /><Canto s={0} /><Canto s={0.24 * k} g={0.9} /><Canto s={LAR + 0.75} /><Canto s={0.86} g={0.8} /><Canto s={-0.85} g={0.9} /><Canto s={-1.5} /><Canto s={2.95} g={0.9} />
+  {[[LAR * k, 0.9], [meta, 0.6], [0.86, 0.5]].map(([s, o], i) => { const p = W(s, -0.07); return <ellipse key={i} cx={p.x} cy={p.y} rx={40} ry={24} fill="#fff" opacity={0.45 * o} />; })}
+  <Canto s={LAR * k} g={1.5} /><Canto s={0} /><Canto s={0.24 * k} g={0.9} /><Canto s={meta} g={meta === LAR + 0.75 ? 1 : 1.5} /><Canto s={0.86} g={0.8} /><Canto s={-0.85} g={0.9} /><Canto s={-1.5} /><Canto s={2.95} g={0.9} />
   {[...CHAPAS, 2.8].map((s) => <Chapa key={s} s={s} />)}
 </g>;
 export const Suelo: React.FC = () => <g><path d={`M-4000 ${SUELO - 4} Q-1400 ${SUELO - 16} -600 ${SUELO} T2600 ${SUELO - 30} V4200 H-4000 Z`} fill="#A98256" /><path d={`M-4000 ${SUELO - 4} Q-1400 ${SUELO - 16} -600 ${SUELO} T2600 ${SUELO - 30}`} stroke="#CFAA78" strokeWidth={18} fill="none" />{[-1500, -1120, -260, 240, 620].map((x, i) => <g key={x} transform={`translate(${x} ${SUELO + 30 + (i % 2) * 60})`}><path d="M-60 14 Q-50 -26 -6 -30 Q44 -26 58 14 Z" fill="#8A6844" /><path d="M-60 14 Q-50 -26 -6 -30 Q10 -10 -10 14 Z" fill="#C29A6A" /></g>)}{[-1800, -900, 60].map((x) => <path key={x} d={`M${x} ${SUELO} q-14 -60 -34 -72 M${x} ${SUELO} q0 -70 8 -92 M${x} ${SUELO} q16 -50 40 -62`} stroke="#5C8A4E" strokeWidth={9} fill="none" strokeLinecap="round" />)}</g>;
 /** Reparto de este vídeo. */
 export const EL = { top: "#8C4FA3", topS: "#643574", piel: "#B9794E", pielS: "#8F5834", malla: "#33475B", mallaS: "#233342", pelo: "#201713", peloL: "#4A352A" };
 export const ELLA = { top: "#2F8F83", topS: "#1F665D", piel: "#EBC3A0", pielS: "#C9966F", malla: "#5B3B52", mallaS: "#412839", pelo: "#A2542B", peloL: "#C97943" };
-const rojo = (c: typeof EL, r: number) => r <= 0 ? c : { ...c, piel: mezclaCol(c.piel, "#E5452F", r * 0.55), pielS: mezclaCol(c.pielS, "#A92A1B", r * 0.55) };
+export const rojo = (c: typeof EL, r: number) => r <= 0 ? c : { ...c, piel: mezclaCol(c.piel, "#E5452F", r * 0.55), pielS: mezclaCol(c.pielS, "#A92A1B", r * 0.55) };
 /** Escalador con su nudo y la cuerda hasta la chapa; de ahí baja por las demás hasta quien asegura. `r` 0–1 = brazos cargados. */
 export const Cordada: React.FC<{ p: Pos; g?: Gesto; q?: "el" | "ella"; r?: number; tensa?: number; ase?: Pos; gAse?: Gesto; cae?: number; /** otra camiseta */ ropa?: Partial<typeof EL> }> = ({ p, g = "esfuerzo", q = "el", r = 0, tensa = 0, ase, gAse = "normal", cae, ropa }) => {
   const n = anillo(q, p), m = MOS(CHAPAS[0]), otra = q === "el" ? "ella" : "el", s = 1 - tensa;

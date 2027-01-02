@@ -1,0 +1,169 @@
+{
+ "id": "E156",
+ "titulo": "Se va hacia atrás",
+ "nicho": "escalada",
+ "estado": "borrador",
+ "plantilla": "Columpio",
+ "forma": "choque",
+ "pregunta": "¿Por qué se va hacia atrás si quiere subir?",
+ "se_responde_s": 11,
+ "envio": "el amigo que lo arregla todo tirando de brazos",
+ "f0_prueba": true,
+ "cola": 1,
+ "verificado": true,
+ "fuentes": [
+  "Climbing, Why to train dynamic climbing: presa justo encima = brazos rectos, inclinarse atrás y meter el tronco; un pie más alto que el otro suele ir mejor; coger en el momento sin peso; soltar pronto = no llegas, tarde = pierdes el impulso y caes.",
+  "Friction Labs, Dynoing basics: un solo impulso, dos o más gastan energía; pie dominante algo más alto; brazos estirados al empezar; empujar fuerte con los pies."
+ ],
+ "bucles": {
+  "L1": "¿por qué se va hacia atrás?",
+  "L2": "¿llegará él?",
+  "L3": "¿cómo se hace?",
+  "L4": "¿cuándo suelta la mano?"
+ },
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "visual": "atras",
+   "texto": "Quiere subir. Y se va hacia atrás.",
+   "claves": [
+    "subir.",
+    "atrás."
+   ],
+   "pausa": 0.5,
+   "abre": [
+    "L1"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "palmo",
+   "texto": "Él tira de brazos. Y se queda a un palmo.",
+   "claves": [
+    "brazos.",
+    "palmo."
+   ],
+   "pausa": 1.0,
+   "abre": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "parado",
+   "texto": "Como en un columpio parado: por mucho que tires, no sale. Primero, hacia atrás.",
+   "claves": [
+    "parado:",
+    "sale.",
+    "atrás."
+   ],
+   "pausa": 1.2,
+   "cambio": "del columpio parado al vuelo"
+  },
+  {
+   "tipo": "texto",
+   "visual": "sincro",
+   "texto": "Tu cadera es el columpio.",
+   "claves": [
+    "cadera",
+    "columpio."
+   ],
+   "pausa": 0.7,
+   "abre": [
+    "L3"
+   ],
+   "cierra": [
+    "L1"
+   ]
+  },
+  {
+   "tipo": "texto",
+   "visual": "pies",
+   "texto": "Uno: un pie más alto que el otro.",
+   "claves": [
+    "alto"
+   ],
+   "pausa": 0.3
+  },
+  {
+   "tipo": "texto",
+   "visual": "dos",
+   "texto": "Dos: brazos estirados y cadera fuera.",
+   "claves": [
+    "estirados",
+    "fuera."
+   ],
+   "pausa": 0.3
+  },
+  {
+   "tipo": "texto",
+   "visual": "tres",
+   "texto": "Tres: de golpe, cadera a la pared y empuja con las piernas.",
+   "claves": [
+    "golpe,",
+    "pared",
+    "piernas."
+   ],
+   "pausa": 0.4,
+   "abre": [
+    "L4"
+   ],
+   "cambio": "de la cadera fuera a la cadera dentro y arriba"
+  },
+  {
+   "tipo": "texto",
+   "visual": "rebota",
+   "texto": "Una sola vez: rebotar solo cansa.",
+   "claves": [
+    "sola",
+    "cansa."
+   ],
+   "pausa": 0.3
+  },
+  {
+   "tipo": "texto",
+   "visual": "flota",
+   "texto": "Y arriba, durante un instante, casi no pesas. Ahí va la mano.",
+   "claves": [
+    "instante,",
+    "pesas.",
+    "mano."
+   ],
+   "pausa": 0.8,
+   "cierra": [
+    "L3",
+    "L4"
+   ],
+   "cambio": "del tiempo casi parado a la velocidad real"
+  },
+  {
+   "tipo": "texto",
+   "visual": "fallos",
+   "texto": "Antes, no llegas. Después, ya caes.",
+   "claves": [
+    "Antes,",
+    "Después,"
+   ],
+   "pausa": 0.9
+  },
+  {
+   "tipo": "texto",
+   "visual": "ahora",
+   "texto": "Ahora él.",
+   "claves": [],
+   "pausa": 1.9,
+   "cierra": [
+    "L2"
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "visual": "cierre",
+   "texto": "Mándaselo a quien todo lo arregla tirando.",
+   "claves": [
+    "arregla",
+    "tirando."
+   ]
+  }
+ ]
+}
