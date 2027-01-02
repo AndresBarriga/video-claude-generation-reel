@@ -4,13 +4,19 @@ import { mix, sv } from "../Altos/piezas";
 import { agarrado, LAR, mezclaPos, W } from "../Palanca/fisica";
 export const E2 = 1.65 / 1.78, META = 2.36;
 export const en = (k: number, s: number, n: number): P2 => { const p = W(s, n); return { x: p.x * k, y: p.y * k }; };
-export const fuera = (k: number, d = 0.58) => agarrado(d, { k });
+/** Mano de atrás, un poco más alta que la de cámara: así los dos brazos quedan rectos a la vez. */
+const MI = (k: number) => ({ ...en(k, LAR + 0.035, 0.05), a: -4, ag: 1 });
+export const fuera = (k: number, d = 0.58): Pos => ({ ...agarrado(d, { k }), mI: MI(k) });
 /** Cadera pegada y brazos doblados. */
-export const dentro = (k: number, v = 0): Pos => { const c = en(k, 0.84, 0.25); return { ...agarrado(0.2, { k }), cad: { x: c.x + v, y: c.y }, t: -40, nod: 30, codoD: { x: 0.6, y: 1 }, codoI: { x: 0.6, y: 1 } }; };
+export const dentro = (k: number, v = 0): Pos => { const c = en(k, 0.84, 0.25); return { ...agarrado(0.2, { k }), mI: MI(k), cad: { x: c.x + v, y: c.y }, t: -40, nod: 30, codoD: { x: 0.6, y: 1 }, codoI: { x: 0.6, y: 1 } }; };
 /** Cuerpo arriba. `m` 0–1 = la mano va de su presa a la siguiente; `falta` = metros que le faltan. */
 export const arriba = (k: number, m: number, sube = 1, falta = 0): Pos => ({
-  cad: en(k, 0.98 + 0.16 * sube, 0.27), t: -27, mira: 90, nod: 26, mD: { ...en(k, mix(LAR, META - 0.03 - falta, m), 0.06 + 0.1 * Math.sin(Math.PI * m)), a: -8, ag: m <= 0.02 || (m >= 0.98 && !falta) ? 1 : 0.2 }, mI: { ...en(k, LAR - 0.05, 0.05), a: -4, ag: 1 },
-  pI: { ...en(k, 0.24, 0.15), a: -34 }, pD: { ...en(k, 0.14, 0.46), a: 24 }, codoD: { x: -0.7, y: 1 }, codoI: { x: -1, y: 0.5 }, rodD: { x: 1, y: -0.3 }, rodI: { x: 1, y: -0.3 } });
+  cad: en(k, 0.98 + 0.16 * sube, 0.27), t: -27, mira: 90, nod: 26, mD: { ...en(k, mix(LAR, META - 0.03 - falta, m), 0.06 - 0.03 * Math.sin(Math.PI * m)), a: -8, ag: m <= 0.02 || (m >= 0.98 && !falta) ? 1 : 0.2 }, mI: MI(k),
+  pI: { ...en(k, 0.24, 0.15), a: -34 }, pD: { ...en(k, 0.14, 0.46), a: 24 }, codoD: { x: 0.6, y: 1 }, codoI: { x: 0.6, y: 1 }, rodD: { x: 1, y: -0.3 }, rodI: { x: 1, y: -0.3 } });
+/** Suelta pronto: la cadera aún va por abajo y la mano se queda muy corta. */
+export const pronto = (): Pos => ({ ...arriba(1, 1, -0.75, 0.46), t: -32, nod: 34 });
+/** Suelta tarde: ya se ha separado de la pared y baja; la mano sale lejos y al aire. */
+export const tarde = (): Pos => ({ ...arriba(1, 0), cad: en(1, 0.84, 0.56), t: -36, nod: 30, mD: { ...en(1, 1.93, 0.44), a: 6, ag: 0.15 }, pD: { ...en(1, -0.05, 0.62), a: 30 } });
 /** u: 0 fuera · 1 dentro · 2 arriba · 3 mano en la presa. */
 export const gesto = (k: number, u: number): Pos => u < 1 ? mezclaPos(fuera(k), dentro(k), sv(u)) : u < 2 ? mezclaPos(dentro(k), arriba(k, 0), sv(u - 1)) : arriba(k, sv(u - 2));
 /** Por dónde ha pasado la cadera entre dos momentos del gesto. */

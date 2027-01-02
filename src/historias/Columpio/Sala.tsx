@@ -7,7 +7,7 @@ import { Pill, Titulo } from "../Altos/piezas";
 import { entre, type Vista } from "../Sexta/comun";
 import type { P2, Pos } from "../Sexta/Muneco";
 import { mezclaPos } from "../Palanca/fisica";
-import { arriba, caeA, camino, dentro, dePie, E2, en, fuera, gesto, META, SG } from "./gesto";
+import { arriba, caeA, camino, dentro, dePie, E2, en, fuera, gesto, META, pronto, SG, tarde } from "./gesto";
 import { angulo, enColumpio, Juego, ParqueFondo } from "./Parque";
 import { bucle } from "./Costa";
 import { Lona, Nave, Tablero } from "./Roco";
@@ -42,7 +42,7 @@ export const Pies: React.FC<P> = ({ pal }) => {
     <Paso n={1} t={"UN PIE\nMÁS ALTO"} k={pop(f, 2)} /></AbsoluteFill>; };
 /** 2 · Brazos estirados y cadera fuera: la luz de la cadera dibuja el camino. */
 export const Dos: React.FC<P> = ({ pal, d }) => {
-  const f = useCurrentFrame(), kb = pal("estirados") ?? 24, kc = pal("cadera") ?? 36, t = sv(tr(f, kc - 3, kc + 16)), p0 = fuera(E2, 0.2), b = sv(tr(f, 2, kb)), p = mezclaPos(mezclaPos(p0, fuera(E2, 0.36), b), fuera(E2), t), pts = Array.from({ length: 20 }, (_, i) => mezclaPos(fuera(E2, 0.36), fuera(E2), (t * i) / 19).cad);
+  const f = useCurrentFrame(), kb = pal("estirados") ?? 24, kc = pal("cadera") ?? 36, t = sv(tr(f, kc - 3, kc + 16)), p0 = fuera(E2, 0.2), b = sv(tr(f, 2, kb)), p = mezclaPos(mezclaPos(p0, fuera(E2, 0.47), b), fuera(E2, 0.64), t), pts = Array.from({ length: 20 }, (_, i) => mezclaPos(fuera(E2, 0.47), fuera(E2, 0.64), (t * i) / 19).cad);
   const v = entre({ x: -360, y: -470, z: 1.95 }, { x: -360, y: -330, z: 1.42 }, sv(tr(f, kc - 8, kc + 8)));
   return <AbsoluteFill><Sala q="ella" p={p} v={v} otro={dePie(MIRA, 1, { f, nod: 22 })}><Estela pts={t > 0.02 ? pts : [p.cad]} z={v.z} o={tr(f, kc - 8, kc)} /></Sala><Paso n={2} t={"BRAZOS LARGOS,\nCADERA FUERA"} k={pop(f, 2)} />{void d}</AbsoluteFill>; };
 /** 3 · De golpe: adentro y piernas, todo seguido. Primero a cámara lenta cerca; luego el camino completo de la cadera. */
@@ -61,10 +61,10 @@ export const Rebota: React.FC<P> = ({ pal }) => {
     <Pila v={1 - 0.88 * (Math.floor(n) + sv((n % 1) * 1.4)) / 3} k={pop(f, 3)} /></AbsoluteFill>; };
 /** Dos fallos rápidos: suelta pronto y no llega; suelta tarde y ya va para abajo. */
 export const Fallos: React.FC<P> = ({ pal }) => {
-  const f = useCurrentFrame(), k2 = (pal("Después,") ?? 45) - 2, b = f >= k2, h = b ? f - k2 : f, ks = b ? 22 : 17, corto = arriba(1, 1, 0.1, 0.34), alto = arriba(1, 0), bajo = arriba(1, 0.75, 0.25, 0.16);
-  const p = b ? (h < 9 ? mezclaPos(dentro(1), alto, sv(h / 9)) : h < ks ? mezclaPos(alto, bajo, sv((h - 10) / 11)) : caeA(bajo, h - ks, 1, -330)) : h < 3 ? mezclaPos(fuera(1, 0.45), dentro(1), sv(h / 3)) : h < ks ? mezclaPos(dentro(1), corto, sv((h - 3) / 9)) : caeA(corto, h - ks, 1, -350), g = h - ks, v: Vista = entre({ x: -400, y: -440, z: 1.42 }, { x: -410, y: -230, z: 1.16 }, sv(tr(g, 0, 12)));
+  const f = useCurrentFrame(), k2 = (pal("Después,") ?? 45) - 2, b = f >= k2, h = b ? f - k2 : f, ks = b ? 25 : 17, corto = pronto(), alto = arriba(1, 0), bajo = tarde();
+  const p = b ? (h < 9 ? mezclaPos(dentro(1), alto, sv(h / 9)) : h < ks ? mezclaPos(alto, bajo, sv((h - 12) / 12)) : caeA(bajo, h - ks, 1, -330)) : h < 3 ? mezclaPos(fuera(1, 0.45), dentro(1), sv(h / 3)) : h < ks ? mezclaPos(dentro(1), corto, sv((h - 3) / 9)) : caeA(corto, h - ks, 1, -350), g = h - ks, v: Vista = entre({ x: -400, y: -440, z: 1.42 }, { x: -410, y: -230, z: 1.16 }, sv(tr(g, 0, 12)));
   return <AbsoluteFill><Sala q="el" p={p} v={v} g={g > 0 ? "miedo" : "esfuerzo"} r={0.4} otro={dePie(MIRA, E2, { f, nod: g > 6 ? 6 : 30 })} gOtro={g > 2 ? "miedo" : "normal"} h={g > 12 ? Math.exp(-(g - 13) / 5) : 0} hx={b ? -330 : -350} s={g > 12 && g < 18 ? 9 : 0}><Tiza x={b ? bajo.mD.x : corto.mD.x} y={b ? bajo.mD.y : corto.mD.y} g={g} n={14} /><Polvo x={b ? -330 : -350} y={SG} g={g - 12} /></Sala>
-    <Momento u={b ? mix(0.5, 0.86, sv((h - 8) / 12)) : mix(0.04, 0.17, sv(h / 8))} k={1} /></AbsoluteFill>; };
+    <Momento u={b ? mix(0.5, 0.86, sv((h - 9) / 12)) : mix(0.04, 0.17, sv(h / 8))} k={1} mudo /></AbsoluteFill>; };
 /** Ahora él, a velocidad real. */
 export const Ahora: React.FC<P> = ({ pal }) => {
   const f = useCurrentFrame(), k0 = (pal("él.") ?? 10) + 4, a = tr(f, k0, k0 + 16), u = f < k0 + 19 ? 0 : f < k0 + 26 ? tr(f, k0 + 19, k0 + 26) : f < k0 + 34 ? 1 + tr(f, k0 + 26, k0 + 34) : 2 + tr(f, k0 + 33, k0 + 39), p = u <= 0 ? fuera(1, mix(0.3, 0.58, sv(a))) : gesto(1, u), g = f - k0 - 39, rec = g > 0 ? 18 * Math.exp(-g / 5) * Math.sin(g / 2) : 0;

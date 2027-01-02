@@ -43,7 +43,7 @@ export const Acantilado: React.FC<{ k?: number; tm?: number; sombra?: React.Reac
   {[LAR * k, META * k].map((s) => [0, 1, 2].map((i) => { const p = W(s - 0.02 + i * 0.05, -0.09 - i * 0.05); return <ellipse key={`${s}${i}`} cx={p.x} cy={p.y} rx={34 - i * 8} ry={20 - i * 4} fill="#fff" opacity={0.6 - i * 0.15} />; }))}
   <Mata s={0.66} n={-0.3} tm={tm} /><Mata s={2.9} n={-0.22} tm={tm} /><Mata s={-0.5} n={-0.5} tm={tm} />
   <Repisa s={LAR * k} g={1.5} /><Repisa s={META * k} g={1.5} /><Repisa s={0} g={1.1} /><Repisa s={0.24 * k} /><Repisa s={-0.85} /><Repisa s={-1.5} g={1.1} /><Repisa s={3.2} />
-  {[...CHAPAS, 2.85].map((s) => <Chapa key={s} s={s} />)}
+  {[...CHAPAS, 3.45].map((s) => { const p = W(s); return <g key={s}><Chapa s={s} /><g transform={`translate(${p.x} ${p.y}) scale(.5)`}><path d="M52 -34 L60 -2 L20 6 L-10 8 Q-19 0 -12 -10 L14 -26 Z" fill="#C4CDD8" stroke="#4B586A" strokeWidth={4} strokeLinejoin="round" /><path d="M52 -34 L60 -2 L46 1 L38 -32 Z" fill="#8E9BAC" /><circle cx={36} cy={-14} r={11} fill="#E9EEF4" stroke="#4B586A" strokeWidth={4} /><circle cx={36} cy={-14} r={4} fill="#4B586A" /><circle cx={-4} cy={-1} r={5.5} fill="#4B586A" /></g></g>; })}
 </g>;
 /** Matojo oscuro pegado al objetivo: da fondo a todo lo demás. */
 export const Delante: React.FC<{ v: Vista; tm: number }> = ({ v, tm }) => <Capa v={v} q={1.7}><g fill="#1F2A44">{Array.from({ length: 16 }, (_, i) => { const x = -1010 + i * 34, b = 12 * Math.sin(tm / 15 + i * 0.6), h = 60 + random(`dl${i}`) * 110; return <path key={i} d={`M${x - 15} 40 Q${x + b * 0.4} ${-h * 0.5} ${x + b + (random(`dm${i}`) - 0.5) * 70} ${-h} Q${x + 16 + b * 0.4} ${-h * 0.4} ${x + 17} 40 Z`} />; })}<path d="M-1200 20 Q-800 -40 -430 60 V700 H-1200 Z" /></g></Capa>;
