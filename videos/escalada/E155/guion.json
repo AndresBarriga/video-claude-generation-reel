@@ -30,6 +30,6 @@
     { "visual": "peso", "tipo": "texto", "texto": "¡Pilla! Que te sujete el maillón. Míralo bien antes de quitar nada.", "cambio": "se tensa → ella cuelga del maillón → lo mira", "claves": ["¡Pilla!", "antes"] },
     { "visual": "quita", "tipo": "texto", "texto": "Ahora sí: fuera las dos exprés.", "cierra": ["L1"], "abre": ["L3"], "claves": ["fuera"] },
     { "visual": "seguro", "tipo": "texto", "texto": "Ojo: bajas de un solo seguro. ¿No te fías? Para en el de abajo y pon otro maillón. Mete la cuerda que va a tu asegurador, ciérralo y quita esa exprés.", "cierra": ["L3"], "cambio": "plano general → para abajo → segundo maillón → los dos puestos", "claves": ["solo", "otro", "asegurador,"] },
-    { "visual": "cierre", "tipo": "cierre", "texto": "Lleva siempre un par en el arnés: cada uno vale unos cuatro euros. Guárdalo para el día que no llegues.", "claves": ["par", "cuatro"] }
+    { "visual": "cierre", "tipo": "cierre", "texto": "Lleva siempre un par en el arnés, homologados, no de ferretería: cada uno vale unos cuatro euros. Guárdalo para el día que no llegues.", "claves": ["par", "homologados,", "cuatro"] }
   ]
 }

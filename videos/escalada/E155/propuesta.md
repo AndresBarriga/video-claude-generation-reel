@@ -1,6 +1,6 @@
 # E155 · Te la quieres llevar (bajarte a mitad de vía dejando un maillón)
 
-**Estado: arranque A y guion v5 con OK de Andrés; borrador sin voz hecho el 2-ene (47 s); falta OK de Andrés (puerta 2).** Hoja: `arranques.png`. Primer enfoque (cinta de tela), descartado: `arranques-tela-descartado.png`.
+**Estado: arranque A y guion v5 con OK de Andrés; OK al borrador (puerta 2: 2-ene, 10:25); con la voz de Danny, falta el final.** Hoja: `arranques.png`. Primer enfoque (cinta de tela), descartado: `arranques-tela-descartado.png`.
 OK de Andrés (puerta 1): 2027-01-02 09:35 («ok», a la pregunta de si daba el OK al texto y si se subía; en el mismo mensaje se le pidió confirmar los pasos 2 a 6)
 
 ## Opinión
@@ -37,7 +37,7 @@ Una escaladora colgada tira de la exprés que la sujeta; se juega caerse.
 | 20–26 peso | ¡Pilla! Que te sujete el maillón. Míralo bien antes de quitar nada. | el peso pasa al maillón; la exprés del arnés sigue puesta, floja | |
 | 26–29 quita | Ahora sí: fuera las dos exprés. | salen limpias | cierra 1 |
 | 29–41 un seguro | Ojo: bajas de un solo seguro. ¿No te fías? Para en el de abajo y pon otro maillón. Mete la cuerda que va a tu asegurador, ciérralo y quita esa exprés. | se para a la altura del segundo; mismos gestos, ya rápidos; los dos puestos | abre y cierra 3 |
-| 41–46 cierre | Lleva siempre un par en el arnés: cada uno vale unos cuatro euros. Guárdalo para el día que no llegues. | dos maillones en el portamaterial, etiqueta «4 €» junto a la de «20 €»; baja recogiendo el resto; el maillón solo en la pared; enlaza con el F0 | |
+| 41–46 cierre | Lleva siempre un par en el arnés, homologados, no de ferretería: cada uno vale unos cuatro euros. Guárdalo para el día que no llegues. | dos maillones en el portamaterial, etiqueta «4 €» junto a la de «20 €»; baja recogiendo el resto; el maillón solo en la pared; enlaza con el F0 | |
 
 ## Las 4 preguntas
 1. **Qué frena:** una mano que va a quitar lo que la sujeta. 2. **Segundo gancho:** s 20, «antes de quitar nada»; tercero, s 29, «un solo seguro». 3. **Qué retiene:** cómo sale esa exprés (s 26). 4. **Qué sabe ya la gente:** «deja un maillón».
@@ -73,6 +73,7 @@ Skip 28–34 · guardados ≥ 12/1K · seguidores 1,5–3/1K.
 - 2-ene (09:28): le gusta el arranque A; decir por qué se la quiere llevar (precio) y recomendar llevar siempre maillones, que son baratos.
 
 - 2-ene (09:35): OK al guion v5.
+- 2-ene (10:25): OK al borrador y a meter voz; pide decir que se compren buenos maillones. Dudó si decir que esto es «cacharreo»: Claude lo deja fuera de la voz y pone «practícalo antes en el suelo» en el pie. El segundo maillón se queda.
 
 ## Contexto para quien produzca
 - Escenas en `src/historias/Tela/` (`maniobra.tsx` = chapa, exprés, maillón y cuerda en dm; `Banco` es el plano fijo). Hoja rápida: `node tools/tira.mjs E155 <segundos>`. Render: ~25 min.
