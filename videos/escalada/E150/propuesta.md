@@ -67,6 +67,7 @@ Skip 29–35 % (¿Llega tu cuerda? hizo 21,6 %, pero con un caso real en directo
 - 1-ene 12:53: «Yo haría el A e intentaría hacer muy buena animación y algo más interesante». **Arranque A elegido.** No es el OK de la puerta 1: el guion cambia (v2).
 - 1-ene 12:58: «Ok» al guion v2, a construir el borrador sin voz y a subir los commits. Sin objeción al rótulo «PRUSIK · nudo machard» ni al vie 22-ene, que se le dijeron como opción por defecto.
 - 1-ene 14:04 (voz), al ver el borrador 1: el vídeo es útil, y lo del prusik y lo de no soltar la mano también, pero **el arranque le parece flojo porque muchos vídeos han empezado así**; pide darle una vuelta. Tres arranques nuevos en `arranques-2.png`: 1 el bocadillo (recomendado), 2 tus dos manos, 3 menos mal que lo probó. Pendiente de que elija.
+- 2-ene 08:41: «Nadie se come un bocadillo a esa altura. Me gusta ese tipo de arranque pero no con bocadillo». Sigue la idea (ella sin manos y tranquila), con una acción creíble: `arranques-3.png` (1 selfi, recomendado; 2 deshace el lío; 3 saluda). Pendiente de que elija.
 
 OK de Andrés (puerta 1): 2027-01-01
 
