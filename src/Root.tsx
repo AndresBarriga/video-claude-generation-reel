@@ -115,6 +115,7 @@ import { Anillo } from "./historias/Anillo";
 import { F0Anillo, HojaAnillo2 } from "./historias/Anillo/Hoja2";
 import { HojaTornillo } from "./historias/Tornillo/Arranques";
 import { HojaAviso } from "./historias/Aviso/Arranques";
+import { HojaTela } from "./historias/Tela/Arranques";
 import { HojaVertigo } from "./historias/Vertigo/Arranques";
 import { Cien } from "./historias/Cien";
 import { PiezaCien } from "./historias/Cien/Piezas3D";
@@ -179,6 +180,7 @@ export const Root: React.FC = () => (
   <Still id="HojaRosca" component={HojaRosca} width={1944} height={2300} />
   <Still id="HojaTornillo" component={HojaTornillo} width={1944} height={2300} />
   <Still id="HojaAviso" component={HojaAviso} width={1944} height={2300} />
+  <Still id="HojaTela" component={HojaTela} width={1944} height={2300} />
   <Still id="PortadaPanic" component={PortadaPanic} width={1080} height={1920} />
   <Still id="FondoPanic" component={FondoPanic} width={1080} height={1920} defaultProps={{ n: "chapa" as const }} />
   <Still id="HojaBloqueo2" component={HojaBloqueo2} width={1944} height={770} defaultProps={{}} />
