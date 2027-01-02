@@ -3,7 +3,7 @@ import React, { useLayoutEffect, useRef, useState } from "react";
 import { continueRender, delayRender, staticFile } from "remotion";
 import { dibuja, dibujaManos, prepara } from "./cordino3d";
 export type C3 = { pos: number[]; mira: number[]; fov?: number };
-export type O = { cam: C3; n?: number; aprieta?: number; y?: number; largo?: number; fase?: number; mano?: { k: number; y: number }; aparato?: number; brilla?: number; nudo?: { y: number; k: number }; /** primera persona: solo las dos manos abiertas */ libres?: boolean; manga?: string; piel?: string };
+export type O = { cam: C3; n?: number; aprieta?: number; y?: number; largo?: number; fase?: number; mano?: { k: number; y: number }; /** la otra mano, que aprieta el nudo */ mano2?: { k: number; y: number }; aparato?: number; brilla?: number; nudo?: { y: number; k: number }; /** primera persona: solo las dos manos abiertas */ libres?: boolean; manga?: string; piel?: string };
 export const Cerca: React.FC<{ o: O }> = ({ o }) => {
   const ref = useRef<HTMLCanvasElement>(null), [listo, setListo] = useState(false), [h] = useState(() => delayRender("cordino", { timeoutInMilliseconds: 200000 }));
   useLayoutEffect(() => { let vivo = true; const pinta = () => { if (!vivo || !ref.current) return; const c = ref.current.getContext("2d")!; c.clearRect(0, 0, 1080, 1920); c.drawImage(o.libres ? dibujaManos(o) : dibuja(o), 0, 0); if (!listo) { setListo(true); continueRender(h); } };

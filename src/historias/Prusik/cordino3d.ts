@@ -27,6 +27,7 @@ export const dibuja = (o) => {
   if (yA < 6) { const d = new THREE.Group(); d.add(placa([[-0.42, 0.3], [0.42, 0.3], [0.34, -0.34], [-0.34, -0.34]], -0.17, 0.34, "#5B6B86", ID.aparato, [], 0.05)); for (const x of [-SX - 0.03, SX + 0.03]) d.add(placa([[x - 0.055, 0.2], [x + 0.055, 0.2], [x + 0.05, -0.24], [x - 0.05, -0.24]], 0.2, 0.03, "#2A3346", ID.aparato + 1, [], 0.01));
     const a = []; for (let i = 0; i < 12; i++) { const t = (i / 12) * Math.PI * 2; a.push([-0.42 + 0.52 * Math.cos(t), 0.12 + 0.27 * Math.sin(t), 0.3]); } d.add(tubo(a, 0.065, "#C7D0DA", ID.mosq, true, 90)); d.add(tubo([[-0.9, 0.12, 0.3], [-1.6, -0.5, 0.3], [-3.5, -2.1, 0.2], [-6, -4.2, 0]], 0.1, "#8A5BC7", ID.mosq + 2)); d.position.y = yA; g.add(d); }
   if (o.mano) { const R = 0.088, k = o.mano.k, q = mezQ(puno(0, [30, 20, 8, 6]), agarre(R), k), y = o.mano.y; empuna(g, { c: [0, y, 0], R, q, abre: 0.16 * (1 - k), codo: [-2.7, y - 1.5, 1.9] }); }
+  if (o.mano2) { const R = 0.088, k = o.mano2.k, y = o.mano2.y; empuna(g, { c: [0, y, 0], R, q: mezQ(puno(0, [30, 20, 8, 6]), agarre(R), k), abre: 0, izq: true, codo: [-2.9, y - 1.3, -1.7] }); g.traverse((x) => { if (!x.isMesh) return; if (x.userData.id === ID.guia && o.piel) x.material.color.set(o.piel); if (x.userData.id === ID.guia + 1 && o.manga) x.material.color.set(o.manga); }); }
   g.traverse((x) => { if (x.isMesh && o.manga && x.userData.id === ID.freno + 1) x.material.color.set(o.manga); if (x.isMesh && o.piel && x.userData.id === ID.freno) x.material.color.set(o.piel); });
   return pinta(g, o.cam);
 };

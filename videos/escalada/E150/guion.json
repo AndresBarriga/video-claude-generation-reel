@@ -1,56 +1,61 @@
 {
  "id": "E150",
- "titulo": "No sueltes la mano de abajo (rápel con prusik)",
+ "titulo": "Nadie está sujetando su cuerda (rápel con prusik)",
  "estado": "borrador",
- "forma": "peligro",
- "pregunta": "¿Y entonces cómo deshago el nudo sin caerme?",
+ "forma": "choque",
+ "pregunta": "¿Quién la sujeta, si lleva las dos manos ocupadas?",
  "se_responde_s": 39,
  "envio": "el amigo con el que rapelas y que baja sin prusik",
  "f0_prueba": true,
  "bucles": {
-  "L1": "¿Cómo deshago el nudo sin caerme?",
-  "L2": "¿Qué lleva ella que él no?",
-  "L3": "¿Por qué no mordió?"
+  "L1": "¿Qué lleva ella que él no?",
+  "L2": "¿Por qué no mordió?",
+  "L3": "¿Cómo deshago el lío con las dos manos?"
  },
  "escenas": [
   {
    "visual": "gancho",
-   "texto": "No sueltes esa mano. Tienes un nudo debajo.",
+   "texto": "Nadie está sujetando su cuerda. Ni ella.",
+   "cambio": "la foto; la cámara cae hasta el suelo",
+   "claves": [],
+   "tipo": "gancho",
    "abre": [
     "L1"
-   ],
-   "cambio": "la cámara cae por la cuerda hasta el suelo y vuelve",
-   "claves": [],
-   "tipo": "gancho"
+   ]
   },
   {
    "visual": "freno",
-   "texto": "Esa mano es tu freno. Si la abres, te vas.",
-   "cambio": "silueta fantasma que cae",
+   "texto": "Si lo haces tú, te caes. Esa mano de abajo es tu freno.",
+   "cambio": "la silueta cae; los dedos se cierran de golpe",
    "claves": [
+    "caes.",
     "freno."
    ],
    "tipo": "texto"
   },
   {
-   "visual": "ella",
-   "texto": "Ella tiene el mismo nudo. Y suelta las dos. ¿Qué lleva que tú no?",
-   "abre": [
-    "L2"
-   ],
-   "cambio": "abre las manos y no baja; respaldo ya hecho",
+   "visual": "lio",
+   "texto": "Y un día vas a necesitar las dos: se te lía la cuerda a media pared.",
+   "cambio": "la cuerda se lía",
    "claves": [
-    "mismo",
-    "dos."
+    "dos:",
+    "lía"
    ],
+   "tipo": "texto",
+   "abre": [
+    "L3"
+   ]
+  },
+  {
+   "visual": "duda",
+   "texto": "¿Qué lleva ella?",
+   "cambio": "vuelve el selfi, zoom al «?»",
+   "claves": [],
    "tipo": "texto"
   },
   {
    "visual": "prusik",
    "texto": "Un prusik: un cordino enrollado a la cuerda, debajo del aparato. Corto, que no lo toque.",
-   "cierra": [
-    "L2"
-   ],
    "cambio": "se quita el «?»",
    "claves": [
     "prusik:",
@@ -58,48 +63,51 @@
     "debajo",
     "Corto,"
    ],
-   "tipo": "texto"
+   "tipo": "texto",
+   "cierra": [
+    "L1"
+   ]
   },
   {
    "visual": "falla",
    "texto": "Pero antes de bajar lo probó. Atada a la pared, aflojó la mano… y no mordió.",
-   "abre": [
-    "L3"
-   ],
    "cambio": "la cámara sube por la cuerda; la cuerda resbala un palmo",
    "claves": [
     "Atada",
     "mordió."
    ],
-   "tipo": "texto"
+   "tipo": "texto",
+   "abre": [
+    "L2"
+   ]
   },
   {
    "visual": "muerde",
    "texto": "Le faltaba una vuelta. La añade y prueba otra vez. Cada vuelta aprieta la cuerda… y muerde.",
-   "cierra": [
-    "L3"
-   ],
    "cambio": "3D: las vueltas se cierran",
    "claves": [
     "vuelta.",
     "muerde."
    ],
-   "tipo": "texto"
+   "tipo": "texto",
+   "cierra": [
+    "L2"
+   ]
   },
   {
    "visual": "ahora",
-   "texto": "A media pared, igual: deja que muerda, sin soltar todavía. ¿Aguanta? Haz un nudo en la cuerda, por debajo, como ella. Ahora sí: suelta.",
-   "cierra": [
-    "L1"
-   ],
-   "cambio": "muerde; nudo de respaldo; suelta",
+   "texto": "A media pared, igual: deja que muerda, sin soltar todavía. ¿Aguanta? Haz un nudo en la cuerda, por debajo. Ahora sí: suelta.",
+   "cambio": "muerde; la otra mano aprieta el nudo; suelta y deshace el lío",
    "claves": [
     "muerda,",
     "¿Aguanta?",
     "nudo",
     "suelta."
    ],
-   "tipo": "texto"
+   "tipo": "texto",
+   "cierra": [
+    "L3"
+   ]
   },
   {
    "visual": "cta",
