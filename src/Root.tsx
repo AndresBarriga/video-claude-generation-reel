@@ -135,6 +135,7 @@ import { HojaBloqueo, HojaBloqueo2 } from "./historias/Bloqueo/Arranques";
 import { HojaNavaja, StoryNavaja } from "./historias/Navaja/Arranques";
 import { PrusikV } from "./historias/Prusik";
 import { HojaPrusik2, HojaPrusik3 } from "./historias/Prusik/Arranques2";
+import { RocaRapel } from "./historias/Prusik/Textura";
 import { PruebaCerca } from "./historias/Prusik/Cerca";
 import { HojaPrusik, HojaPrusikClave } from "./historias/Prusik/Arranques";
 import { FondoPanic, HojaPanic } from "./historias/Panic/Arranques";
@@ -195,6 +196,7 @@ export const Root: React.FC = () => (
   <Still id="HojaNavaja" component={HojaNavaja} width={1944} height={2300} defaultProps={{}} />
       <Still id="HojaPrusik3" component={HojaPrusik3} width={1944} height={1204} defaultProps={{}} />
       <Still id="HojaPrusik2" component={HojaPrusik2} width={1944} height={2300} defaultProps={{}} />
+      <Still id="RocaRapel" component={RocaRapel} width={1400} height={2400} />
       <Still id="PruebaCerca" component={PruebaCerca} width={1080} height={1920} defaultProps={{ i: 0 }} />
       <Still id="HojaPrusikClave" component={HojaPrusikClave} width={1944} height={770} defaultProps={{}} />
       <Still id="HojaPrusik" component={HojaPrusik} width={1944} height={3060} defaultProps={{}} />
