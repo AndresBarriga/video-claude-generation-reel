@@ -1,6 +1,16 @@
 # E155 · Aguanta un coche (qué dejar al bajarte a mitad de vía)
 
-**Estado: 3 arranques dibujados (2-ene); falta que Andrés elija y dé el OK al texto (puerta 1).** Hoja: `arranques.png`.
+**Estado (2-ene, 09:14): Andrés DESCARTA el enfoque de la tela («nadie dejaría una de tela para bajarse»). El concepto es la maniobra: cómo dejar un maillón (perrete) y bajarte a mitad de vía.** Lo de abajo sobre la tela y `arranques.png` queda solo como registro.
+
+## Enfoque v3 (propuesto, falta OK)
+**El acertijo de la maniobra:** «Estás colgado de esta exprés. Y te la quieres llevar. ¿Cómo la quitas sin caerte?» (`misterio`). La maniobra es la respuesta, paso a paso:
+1. Otra exprés, del arnés a la de la chapa: te cuelgas de ella y la cuerda queda sin peso (Climbinghouse).
+2. Maillón en la chapa, por debajo de la exprés (Barrabes, Chileclimbers, Petzl).
+3. Pides cuerda, la metes en el maillón **sin desatarte** y cierras la rosca. La cuerda sigue también en la exprés.
+4. «¡Pilla!»: cuelgas del maillón y compruebas que aguanta antes de quitar nada.
+5. Quitas las dos exprés y bajas recogiendo las demás.
+Segundo gancho: «Ahora cuelgas de un solo seguro». Si dudas de él, otro maillón en el de abajo (Barrabes, Alpinesavvy). Prusik, al pie.
+A favor: Cómo chapar, también maniobra, es el de más guardados (15,9/1K). En contra: T3.
 
 ## Opinión
 Sí. Contradice lo que se cree (lo que aguanta un coche no te aguanta a ti), se entiende sin escalar y la destrucción se ve. Deja una regla corta: **tela no, metal sí**.
@@ -69,6 +79,8 @@ Skip 27–33 · seguidores 1,5–3/1K · envíos ≥ 12/1K.
 - 2-ene: lo de pasar la cuerda por la chapa no pasa mucho: no decir «mucha gente lo hace».
 - 2-ene: no usar la broma del amigo fuerte. Quiere ver qué se hace, algo útil y que enganche.
 - 2-ene: «OK, go» a dibujar arranques; una comparación absurda, tipo coche colgado. Dijo tres toneladas; la norma da 2,2.
+
+- 2-ene (09:14): fuera la tela; el vídeo es cómo hacer la maniobra de dejar un maillón o de bajarte a mitad de vía.
 
 ## Contexto para quien produzca
 - Piezas en `src/historias/Tela/piezas.tsx` (`CintaTela` con `calor` y `roto`, `Maillon`, `Auto`, `Colgada`, `Valle`); hoja: `HojaTela`.
