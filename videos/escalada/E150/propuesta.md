@@ -36,6 +36,7 @@ Quién, haciendo qué y qué se juega: un escalador colgado de la cuerda ve un l
 | lio | Y un día vas a necesitar las dos: se te lía la cuerda a media pared. | la cuerda se lía |
 | duda | ¿Qué lleva ella? | vuelve el selfi, zoom al «?» |
 | prusik | Un prusik: un cordino enrollado a la cuerda, debajo del aparato. Corto, que no lo toque. | se quita el «?» |
+| hace | Tu mano lo baja contigo. Si la sueltas, se aprieta y te frena. | resbala con la mano; al soltar, se cierra y la cuerda se para |
 | falla | Pero antes de bajar lo probó. Atada a la pared, aflojó la mano… y no mordió. | la cámara sube por la cuerda; la cuerda resbala un palmo |
 | muerde | Le faltaba una vuelta. La añade y prueba otra vez. Cada vuelta aprieta la cuerda… y muerde. | 3D: las vueltas se cierran |
 | ahora | A media pared, igual: deja que muerda, sin soltar todavía. ¿Aguanta? Haz un nudo en la cuerda, por debajo. Ahora sí: suelta. | muerde; la otra mano aprieta el nudo; suelta y deshace el lío |
@@ -69,7 +70,9 @@ Skip 29–35 % (¿Llega tu cuerda? hizo 21,6 %, pero con un caso real en directo
 - 2-ene 08:41: «Nadie se come un bocadillo a esa altura. Me gusta ese tipo de arranque pero no con bocadillo». Sigue la idea (ella sin manos y tranquila), con una acción creíble: `arranques-3.png` (1 selfi, recomendado; 2 deshace el lío; 3 saluda). Pendiente de que elija.
 - 2-ene 08:47: el selfi es gracioso y mola; el lío es más real; no sabe cuál tendrá más gancho. 09:25: «Sí» a abrir con el selfi y poner el lío después.
 - 2-ene 09:59: «el 2D haz 2D mejorado». Aplicado: granito con relieve, luz de tarde, sombra en la pared, figura con volumen de Cuarenta y cinco grados (misma cara y proporciones) y casco. El 3D de manos y cordino, igual.
+- 2-ene 10:42: «Muy bien! Queda un poco explicar qué hace el prusik en sí, pero en general bien. OK a eso y mandar voz; si ves posible mejora en eso hazla, si no ahórrate». Añadida la escena `hace` («Tu mano lo baja contigo. Si la sueltas, se aprieta y te frena.»), sin render completo: se ve en la final. OK a subir los commits.
 
+OK de Andrés (puerta 2): 2027-01-02
 OK de Andrés (puerta 1): 2027-01-01
 
 ## Contexto para quien produzca

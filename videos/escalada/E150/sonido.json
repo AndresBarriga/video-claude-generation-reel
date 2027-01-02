@@ -521,6 +521,66 @@
    },
    "volumen": 0.45,
    "duracion": 0.5
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "hace",
+    "palabra": "Tu",
+    "mas": 0.1
+   },
+   "volumen": 0.45,
+   "duracion": 0.45
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "hace",
+    "palabra": "baja",
+    "mas": 0
+   },
+   "volumen": 0.45,
+   "duracion": 0.45
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "hace",
+    "palabra": "contigo.",
+    "mas": 0
+   },
+   "volumen": 0.45,
+   "duracion": 0.45
+  },
+  {
+   "nombre": "roce",
+   "inicio": {
+    "escena": "hace",
+    "palabra": "aprieta",
+    "mas": -0.1
+   },
+   "volumen": 0.7,
+   "duracion": 0.45
+  },
+  {
+   "nombre": "golpe",
+   "inicio": {
+    "escena": "hace",
+    "palabra": "aprieta",
+    "mas": 0.13
+   },
+   "volumen": 0.8,
+   "duracion": 0.8
+  },
+  {
+   "nombre": "bien",
+   "inicio": {
+    "escena": "hace",
+    "palabra": "frena.",
+    "mas": 0
+   },
+   "volumen": 0.3,
+   "duracion": 0.5
   }
  ]
 }

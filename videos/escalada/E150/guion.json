@@ -69,6 +69,17 @@
    ]
   },
   {
+   "visual": "hace",
+   "texto": "Tu mano lo baja contigo. Si la sueltas, se aprieta y te frena.",
+   "cambio": "resbala con la mano; al soltar, se cierra y la cuerda se para",
+   "claves": [
+    "contigo.",
+    "sueltas,",
+    "frena."
+   ],
+   "tipo": "texto"
+  },
+  {
    "visual": "falla",
    "texto": "Pero antes de bajar lo probó. Atada a la pared, aflojó la mano… y no mordió.",
    "cambio": "la cámara sube por la cuerda; la cuerda resbala un palmo",

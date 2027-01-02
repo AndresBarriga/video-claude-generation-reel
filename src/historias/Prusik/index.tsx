@@ -7,8 +7,8 @@ import { Sonidos } from "../../Sonidos";
 import type { P } from "../../piezas/kit";
 import { Dicho } from "../Toca/piezas";
 import { DudaE, Freno, Gancho, LioE, PrusikE } from "./Esc1";
-import { Ahora, Cta, Falla, Muerde } from "./Esc2";
-const ESCENAS: Record<string, React.FC<P>> = { gancho: Gancho, freno: Freno, lio: LioE, duda: DudaE, prusik: PrusikE, falla: Falla, muerde: Muerde, ahora: Ahora, cta: Cta };
+import { Ahora, Cta, Falla, Hace, Muerde } from "./Esc2";
+const ESCENAS: Record<string, React.FC<P>> = { gancho: Gancho, freno: Freno, lio: LioE, duda: DudaE, prusik: PrusikE, hace: Hace, falla: Falla, muerde: Muerde, ahora: Ahora, cta: Cta };
 const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-zñ0-9]/g, "");
 export const PrusikV: React.FC<{ datos: Datos }> = ({ datos }) => {
   const { fps, durationInFrames } = useVideoConfig(), f = useCurrentFrame(), n = datos.escenas.length, ini1 = datos.escenas[1]?.inicio ?? 0, fin = datos.palabras.find((p) => norm(p.w) === "mandaselo")?.start ?? 1e9;
