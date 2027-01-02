@@ -1,6 +1,6 @@
 # E155 · Te la quieres llevar (bajarte a mitad de vía dejando un maillón)
 
-**Estado: arranque A y guion v5 con OK de Andrés; en borrador sin voz.** Hoja: `arranques.png`. Primer enfoque (cinta de tela), descartado: `arranques-tela-descartado.png`.
+**Estado: arranque A y guion v5 con OK de Andrés; borrador sin voz hecho el 2-ene (47 s); falta OK de Andrés (puerta 2).** Hoja: `arranques.png`. Primer enfoque (cinta de tela), descartado: `arranques-tela-descartado.png`.
 OK de Andrés (puerta 1): 2027-01-02 09:35 («ok», a la pregunta de si daba el OK al texto y si se subía; en el mismo mensaje se le pidió confirmar los pasos 2 a 6)
 
 ## Opinión
@@ -72,7 +72,11 @@ Skip 28–34 · guardados ≥ 12/1K · seguidores 1,5–3/1K.
 
 - 2-ene (09:28): le gusta el arranque A; decir por qué se la quiere llevar (precio) y recomendar llevar siempre maillones, que son baratos.
 
+- 2-ene (09:35): OK al guion v5.
+
 ## Contexto para quien produzca
+- Escenas en `src/historias/Tela/` (`maniobra.tsx` = chapa, exprés, maillón y cuerda en dm; `Banco` es el plano fijo). Hoja rápida: `node tools/tira.mjs E155 <segundos>`. Render: ~25 min.
+- Sin voz, el pico de audio sale a +2,9 dB (qa-final falla): comprobar con la voz puesta.
 - Piezas en `src/historias/Tela/piezas.tsx` (`Maillon`, `Colgada`, `Valle`, `ramales`); hoja `HojaTela`. `CintaTela` y `Auto` ya no se usan.
 - La cuerda entra por el maillón; el ramal de ella, delante; el del asegurador, detrás y pasando por las exprés de abajo.
 - Calendario: febrero, separado de No sueltes la mano de abajo y de Esta chapa te está avisando.
